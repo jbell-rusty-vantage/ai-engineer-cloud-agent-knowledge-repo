@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "generator": {
+    "version": "1.2.0",
+    "sha256": "5c1f7a749fddb002ddb2289534d038a69d4011093a0256a1d58677949fec1909",
+    "semanticSha256": "f5a073b4b82968f65af11c2ad4c5332f971792185c033f28f412cbfd0ee55dd2",
+    "supportSha256": {
+      "knowledge.mjs": "ce5f4471ebf49af0d2b7d66d02dfcdf836f9a90514e60a75af7be19ac664f324",
+      "vendor/js-yaml.mjs": "efbc45850bf15f0c8ee3434983f512be656002d7507dc292c7ade4449b5d57fa",
+      "vendor/js-yaml.LICENSE": "a07bc24468b9654ce76a547d47a2db282d07733b715db4c73a98bd63961f9550",
+      "vendor/README.md": "4bff77e407a696223ad2cd527da364a7c5b78150995fbfa6ca17994900d401f6",
+      "retrieval.test.mjs": "7671204cf8a43712287b7210f02482a50333744ec44fed807d2578be5cd7915a",
+      "retrieval-benchmark.mjs": "a3eda820ee3bdcd916407d4838b99a6e563f0ecd5c470989578a8a7a48d81969",
+      "fixtures/ks-context-v1/manifest.json": "bfa2f7e8a90f8bbd5854711ae54850658c42f742ebc29178ec007f716c7f797b",
+      "fixtures/ks-context-v1/queries.json": "2f5e9747908646bcfa1e4ae8fe24f6240098b31bc1982b21e683dbd1660bd17a",
+      "fixtures/ks-context-v1/README.md": "a8f34e6fb9577f63d2b043d4fa0a01da64475226ac44796f220f90efc6a52665",
+      "fixtures/ks-context-v1/baseline-knowledge.mjs": "10899d131fb4adc73977227197fd00d99c89a5dbaf5de8c11d5482c572f87aea",
+      "fixtures/ks-context-v1/knowledge/service-boundaries.md": "ada97e4021b181ac7735e4fe0247d9a0fa5e80be8ae9ffd236f8b3335053bfe0",
+      "fixtures/ks-context-v1/knowledge/schema-read-and-ingestion.md": "2d9dec37076f7a8ace5d11003837c66f3b40a9433b94033913d3e8bb6855d39f",
+      "fixtures/ks-context-v1/knowledge/preparation-and-publication.md": "a71ef7fb6d1c4f24db48141edf9b07f8e77fa5ac1f977dc3712c179e3c713b4b",
+      "fixtures/ks-context-v1/knowledge/retrieval-and-evidence.md": "3c81b85685e84afdc2625b2fd9cef86c236eb7d1b62092b14388a6ec67a52c34",
+      "fixtures/ks-context-v1/knowledge/verification-and-admission.md": "c235bf4059be9f551fa30e1c6866a0e2165dfd589631a0af18662a952bca594f",
+      "fixtures/ks-context-v1/knowledge/durable-execution-and-recovery.md": "509cd0f98cf45388814fbaad93766295ca6f726e9336ead832c37dfc26e5ad04"
+    }
+  },
+  "sourceState": "Filesystem snapshot; may include uncommitted changes. No deployment or commit claim.",
+  "inputs": {
+    ".agent-docs/config.json": "3f2f8131c9c43bc60e1192e9002d3552668f3555cf6cce91331b8f493aaf21eb",
+    ".cursor/environment.json": "66642f6b44233384c154eb33e3fb7eea3fae30af57ce403eff7a4560030a89c8",
+    "ENTITY_TAXONOMY.md": "7d4f56d38f32afa19cbd19a599061dbf246940dd09c3e44fe568a4a2c0fa73de",
+    "README.md": "723efe41959c147a05727393c0697a00348b8dc7764c7ef3d2c4b546acb2d541",
+    "docs/ENVIRONMENT.md": "1ef57c4953e664e082172ac66ed36533e72c6e25185e4c1f19bfddd977d62620",
+    "docs/OPERATING-GUIDE.md": "6868dacbd6e1fcc55fa6cf44600a2eff787194f7bd32dd9585f37bdb5e8ac77a",
+    "package.json": "b6a28a159671c46120fb1533182ebc0fc48041c8a31e37f711d15111036e08aa"
+  },
+  "semantic": {
+    "inputs": {
+      ".agent-docs/modules.json": "fdde92e69c727659d16df07a9d28feed252b7168f0bb708dcb4b4dc191e50eb3",
+      ".cursor/environment.json": "66642f6b44233384c154eb33e3fb7eea3fae30af57ce403eff7a4560030a89c8",
+      "contracts/ingestion-intent.schema.json": "599327789daee0c2e11c22c17683627c06157bd339027f08a4a3417975d83bbe",
+      "scripts/build-schema-workspace.mjs": "94ebdc595e124f8db76064d71e6320b3d51cc4cccff6cecb386304f2cacdef48",
+      "scripts/research-cloud.mjs": "982edc19bbfb8011126deade64b7ba5356a484975b5ba260ac5f59940827c68c",
+      "scripts/sync-database-types.mjs": "2ebba26e117944e61e1fa6a8a58315232e7173a52dffefd6361b95953810c3b6",
+      "scripts/vendor-database-contract.mjs": "2c2d1722168c7479981cbeadc742580e183c60e5c13bb6dfb6c54c6cfd74b702",
+      "scripts/verify-environment.mjs": "acaa345f0d7ef5f00dee3a8a34c561866fd8b12cefd14d89627f445b4e8e7627",
+      "video-workspace/README.md": "a728b77369aba669a82fe2c50b1146fc48404eb96df33644c22930fe38a21941"
+    },
+    "inventories": {}
+  }
+}

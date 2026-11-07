@@ -1,0 +1,123 @@
+<!-- BEGIN GENERATED: semantic-map -->
+# Semantic code map
+
+Generated from reviewed module descriptions and current selected source files. Package dependencies/exports/script names are extracted from manifests; relationships and ownership are authored. This is not a complete import graph or proof that a designed capability is implemented.
+
+Paths below are repository-relative. Use the task routes, then search the module heading. Follow accepted architecture docs for decisions; proposed/reference/deprecated documents retain those labels.
+
+## Task routes
+
+- Change research commands or intents: [research-cli](#research-cli) → [intent-contract](#intent-contract)
+- Refresh a schema projection: [schema-projection](#schema-projection)
+- Choose a research video: [video-selection](#video-selection)
+
+## Modules
+
+| Module | Source | Responsibility | State |
+|---|---|---|---|
+| [research-cli](#research-cli) | scripts | Mission-scoped research, claim/status, intent, and artifact lifecycle command implementation. | implemented |
+| [schema-projection](#schema-projection) | scripts | Builds search-first schema snapshots and synchronizes a pinned database contract. | implemented |
+| [environment](#environment) | scripts | Checks pinned environment tooling and optional secret presence. | implemented |
+| [intent-contract](#intent-contract) | contracts | JSON schema for research ingestion intents. | implemented |
+| [video-selection](#video-selection) | video-workspace | Video qualification and prioritization operating guide. | implemented |
+
+## research-cli
+
+**scripts** · module · implemented
+
+Mission-scoped research, claim/status, intent, and artifact lifecycle command implementation.
+
+**Enter:** [`scripts/research-cloud.mjs`](../../scripts/research-cloud.mjs)
+**Interface:** research:cloud command tree.
+**Package:** not a standalone package
+**Export subpaths:** none declared. Declared metadata; build outputs are not read.
+**Declared internal package dependencies:** none declared
+**Other runtime dependencies:** none declared
+**Reviewed runtime/data relationships:** [intent-contract](#intent-contract)
+**Checks:** No specific test anchor registered.
+- Mutations require explicit apply/admission state; inspect command semantics before execution.
+
+**Architecture and detailed docs:**
+
+- [reference] [`README.md`](../../README.md) — Purpose, tooling and research CLI
+- [reference] [`docs/OPERATING-GUIDE.md`](../../docs/OPERATING-GUIDE.md) — Operating guide: procedures, supervised run prompts, invariants
+
+## schema-projection
+
+**scripts** · module · implemented
+
+Builds search-first schema snapshots and synchronizes a pinned database contract.
+
+**Enter:** [`scripts/build-schema-workspace.mjs`](../../scripts/build-schema-workspace.mjs), [`scripts/sync-database-types.mjs`](../../scripts/sync-database-types.mjs), [`scripts/vendor-database-contract.mjs`](../../scripts/vendor-database-contract.mjs)
+**Interface:** Schema projection/type sync commands.
+**Package:** not a standalone package
+**Export subpaths:** none declared. Declared metadata; build outputs are not read.
+**Declared internal package dependencies:** none declared
+**Other runtime dependencies:** none declared
+**Reviewed runtime/data relationships:** none declared
+**Checks:** No specific test anchor registered.
+- schema-workspace contains projections; ai-engineer-db-contract owns the canonical schema.
+
+**Architecture and detailed docs:**
+
+- [reference] [`README.md`](../../README.md) — Purpose, tooling and research CLI
+
+## environment
+
+**scripts** · module · implemented
+
+Checks pinned environment tooling and optional secret presence.
+
+**Enter:** [`scripts/verify-environment.mjs`](../../scripts/verify-environment.mjs), [`.cursor/environment.json`](../../.cursor/environment.json)
+**Interface:** verify:environment and explicitly authenticated verification.
+**Package:** not a standalone package
+**Export subpaths:** none declared. Declared metadata; build outputs are not read.
+**Declared internal package dependencies:** none declared
+**Other runtime dependencies:** none declared
+**Reviewed runtime/data relationships:** none declared
+**Checks:** No specific test anchor registered.
+
+**Architecture and detailed docs:**
+
+- [reference] [`README.md`](../../README.md) — Purpose, tooling and research CLI
+- [reference] [`docs/OPERATING-GUIDE.md`](../../docs/OPERATING-GUIDE.md) — Operating guide: procedures, supervised run prompts, invariants
+- [reference] [`docs/ENVIRONMENT.md`](../../docs/ENVIRONMENT.md) — Variables, readers and cloud-provider secret setup
+
+## intent-contract
+
+**contracts** · module · implemented
+
+JSON schema for research ingestion intents.
+
+**Enter:** [`contracts/ingestion-intent.schema.json`](../../contracts/ingestion-intent.schema.json)
+**Interface:** Validated intent payload shape.
+**Package:** not a standalone package
+**Export subpaths:** none declared. Declared metadata; build outputs are not read.
+**Declared internal package dependencies:** none declared
+**Other runtime dependencies:** none declared
+**Reviewed runtime/data relationships:** none declared
+**Checks:** No specific test anchor registered.
+
+**Architecture and detailed docs:**
+
+- [reference] [`ENTITY_TAXONOMY.md`](../../ENTITY_TAXONOMY.md) — Entity identity and ingestion rules
+
+## video-selection
+
+**video-workspace** · procedure · implemented
+
+Video qualification and prioritization operating guide.
+
+**Enter:** [`video-workspace/README.md`](../../video-workspace/README.md)
+**Interface:** Research CLI selection modes and preflight procedure.
+**Package:** not a standalone package
+**Export subpaths:** none declared. Declared metadata; build outputs are not read.
+**Declared internal package dependencies:** none declared
+**Other runtime dependencies:** none declared
+**Reviewed runtime/data relationships:** [research-cli](#research-cli)
+**Checks:** No specific test anchor registered.
+
+**Architecture and detailed docs:**
+
+- [reference] [`docs/OPERATING-GUIDE.md`](../../docs/OPERATING-GUIDE.md) — Operating guide: procedures, supervised run prompts, invariants
+<!-- END GENERATED: semantic-map -->

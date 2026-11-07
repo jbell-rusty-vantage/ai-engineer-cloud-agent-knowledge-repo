@@ -1,0 +1,134 @@
+{
+  "version": 1,
+  "groups": [
+    {
+      "path": "scripts",
+      "summary": "Research CLI, environment checks, and schema projections.",
+      "inventory": "none"
+    },
+    {
+      "path": "contracts",
+      "summary": "Research intent schemas.",
+      "inventory": "none"
+    },
+    {
+      "path": "video-workspace",
+      "summary": "Video selection and research procedure entry points.",
+      "inventory": "none"
+    }
+  ],
+  "modules": [
+    {
+      "id": "research-cli",
+      "path": "scripts",
+      "kind": "module",
+      "state": "implemented",
+      "summary": "Mission-scoped research, claim/status, intent, and artifact lifecycle command implementation.",
+      "entrypoints": [
+        "scripts/research-cloud.mjs"
+      ],
+      "interface": [
+        "research:cloud command tree."
+      ],
+      "tests": [],
+      "constraints": [
+        "Mutations require explicit apply/admission state; inspect command semantics before execution."
+      ],
+      "uses": [
+        "intent-contract"
+      ]
+    },
+    {
+      "id": "schema-projection",
+      "path": "scripts",
+      "kind": "module",
+      "state": "implemented",
+      "summary": "Builds search-first schema snapshots and synchronizes a pinned database contract.",
+      "entrypoints": [
+        "scripts/build-schema-workspace.mjs",
+        "scripts/sync-database-types.mjs",
+        "scripts/vendor-database-contract.mjs"
+      ],
+      "interface": [
+        "Schema projection/type sync commands."
+      ],
+      "tests": [],
+      "constraints": [
+        "schema-workspace contains projections; ai-engineer-db-contract owns the canonical schema."
+      ],
+      "uses": []
+    },
+    {
+      "id": "environment",
+      "path": "scripts",
+      "kind": "module",
+      "state": "implemented",
+      "summary": "Checks pinned environment tooling and optional secret presence.",
+      "entrypoints": [
+        "scripts/verify-environment.mjs",
+        ".cursor/environment.json"
+      ],
+      "interface": [
+        "verify:environment and explicitly authenticated verification."
+      ],
+      "tests": [],
+      "constraints": [],
+      "uses": []
+    },
+    {
+      "id": "intent-contract",
+      "path": "contracts",
+      "kind": "module",
+      "state": "implemented",
+      "summary": "JSON schema for research ingestion intents.",
+      "entrypoints": [
+        "contracts/ingestion-intent.schema.json"
+      ],
+      "interface": [
+        "Validated intent payload shape."
+      ],
+      "tests": [],
+      "constraints": [],
+      "uses": []
+    },
+    {
+      "id": "video-selection",
+      "path": "video-workspace",
+      "kind": "procedure",
+      "state": "implemented",
+      "summary": "Video qualification and prioritization operating guide.",
+      "entrypoints": [
+        "video-workspace/README.md"
+      ],
+      "interface": [
+        "Research CLI selection modes and preflight procedure."
+      ],
+      "tests": [],
+      "constraints": [],
+      "uses": [
+        "research-cli"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "task": "Change research commands or intents",
+      "modules": [
+        "research-cli",
+        "intent-contract"
+      ]
+    },
+    {
+      "task": "Refresh a schema projection",
+      "modules": [
+        "schema-projection"
+      ]
+    },
+    {
+      "task": "Choose a research video",
+      "modules": [
+        "video-selection"
+      ]
+    }
+  ]
+}
