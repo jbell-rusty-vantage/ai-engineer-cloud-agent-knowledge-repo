@@ -5,7 +5,7 @@ import { spawnSync } from "node:child_process";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const sourceFlag = process.argv.find((value) => value.startsWith("--source="))?.slice("--source=".length);
-const source = resolve(sourceFlag ?? process.env.AI_ENGINEER_DB_CONTRACT_PATH ?? resolve(ROOT, "..", "ai-engineer-db-contract"));
+const source = resolve(sourceFlag ?? process.env.AI_ENGINEER_DB_CONTRACT_PATH ?? resolve(ROOT, "..", "agent-engineer-db-contract"));
 const packagePath = resolve(source, "package.json");
 if (!existsSync(packagePath)) throw new Error(`Database contract package not found: ${packagePath}`);
 
