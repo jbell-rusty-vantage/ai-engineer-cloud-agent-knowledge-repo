@@ -1,0 +1,68 @@
+{
+  "video_id": "CvRngaQZQ3Y",
+  "searched": [
+    "knowledge/ledger/videos.jsonl",
+    "knowledge/reports/worlds-fair/",
+    "artifacts/runs/46a724fb-e57f-4d98-a1cb-0170cf6891ac/catalog.md",
+    "drive 03-organizations",
+    "agent-research-bundles"
+  ],
+  "matches": [
+    {
+      "kind": "organization",
+      "name": "LangChain",
+      "division": null,
+      "earlier_video_id": "cwjs1WAG9CM",
+      "earlier_title": "Building Context-Aware Reasoning Applications with LangChain and LangSmith: Harrison Chase",
+      "published_on": "2023-11-01",
+      "bundle_or_drive_path": "catalog.md row cwjs1WAG9CM; ./08-agent_architecture_harnesses/cwjs1WAG9CM__building-context-aware-reasoning-applications-with-langchain-and-langsmi/README.md",
+      "match_basis": "Catalog organization is LangChain. Speaker is Harrison Chase, a different person. The title also names LangSmith. No committed worlds-fair bundle; agent-research-bundles has no video folder."
+    },
+    {
+      "kind": "organization",
+      "name": "LangChain",
+      "division": null,
+      "earlier_video_id": "kTnfJszFxCg",
+      "earlier_title": "3 ingredients for building reliable enterprise agents - Harrison Chase, LangChain/LangGraph",
+      "published_on": "2025-07-23",
+      "bundle_or_drive_path": "catalog.md row kTnfJszFxCg; ./17-ai_platforms_developer_tooling/kTnfJszFxCg__3-ingredients-for-building-reliable-enterprise-agents-harrison-chase-lan/README.md",
+      "match_basis": "Catalog organization is LangChain. Speaker is Harrison Chase, a different person. The title also names LangGraph as a product line, not a separate company. No committed worlds-fair bundle; agent-research-bundles has no video folder."
+    },
+    {
+      "kind": "organization",
+      "name": "Harvey",
+      "division": null,
+      "earlier_video_id": "W1MiZChnkfA",
+      "earlier_title": "Scaling Enterprise-Grade RAG: Lessons from Legal Frontier - Calvin Qi (Harvey), Chang She (Lance)",
+      "published_on": "2025-07-29",
+      "bundle_or_drive_path": "catalog.md row W1MiZChnkfA; ./17-ai_platforms_developer_tooling/W1MiZChnkfA__scaling-enterprise-grade-rag-lessons-from-legal-frontier-calvin-qi-harve/README.md",
+      "match_basis": "Catalog title names Calvin Qi (Harvey) on a legal-frontier talk. The organization column is Lancedb. Same Harvey legal-AI company as this talk's customer example; different speaker. No committed worlds-fair bundle; agent-research-bundles has no video folder."
+    }
+  ],
+  "non_matches": [
+    {
+      "name": "Vivek Muppalla",
+      "reason": "Catalog row u3NofYYstaY, Cohere for VPs of AI, published 2025-02-05, organization Cohere. Shared given name Vivek only. Not Vivek Trivedy and not LangChain."
+    },
+    {
+      "name": "Harrison Chase",
+      "reason": "Same company, LangChain, on cwjs1WAG9CM and kTnfJszFxCg. Different person from Vivek Trivedy, so those rows are organization matches only."
+    },
+    {
+      "name": "Christopher Harrison",
+      "reason": "Catalog row DdaAABdAqZY, Piloting agents in GitHub Copilot, organization GitHub, published 2025-07-26. Different person and company. Surname overlap with Harrison Chase is not a person match."
+    },
+    {
+      "name": "Ritvik Pandya, JPMorgan Chase",
+      "reason": "Catalog row u1yaOeEX4e8, organization JPMorgan Chase, published 2026-07-23. Different speaker and company. The surname Chase is not Harrison Chase and not this speaker."
+    },
+    {
+      "name": "LangSplat",
+      "reason": "Search returns a 3D language Gaussian-splatting paper, not a LangChain product and not an earlier World's Fair speaker or company."
+    },
+    {
+      "name": "CvRngaQZQ3Y",
+      "reason": "This video is not an earlier match of itself."
+    }
+  ]
+}

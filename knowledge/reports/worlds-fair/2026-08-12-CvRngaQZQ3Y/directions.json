@@ -1,0 +1,35 @@
+{
+  "video_id": "CvRngaQZQ3Y",
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What does LangChain document as LangSmith Engine, and which repository, configuration, or demonstration implements the trace-mining loop of reading traces, finding issues, and preparing datasets?",
+      "entity_ids": ["e1", "o1", "p1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "How does LangChain Applied Research describe harness engineering and model-harness-task fit, including the strategy, the framework, and the tools used to run agents against traces?",
+      "entity_ids": ["e1", "o1", "p2", "p3", "p4", "l1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What public definitions and results exist for Terminal-Bench and for Harvey's lab legal benchmark as used in the trace-judging and trace-reading experiments?",
+      "entity_ids": ["b1", "b2", "c1", "c2", "o2", "m1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "Which papers, repositories, or official docs specify the distillation and fine-tuning methods the talk names—OPD, OPSD, SFT—and the path from GLM-5.2 traces onto a smaller model?",
+      "entity_ids": ["m2", "m3", "o1", "e1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "How do LangSmith tracing projects store and query production traces, including compaction and traces too long to fit in another model's context?",
+      "entity_ids": ["o1", "p1"],
+      "depends_on": []
+    }
+  ]
+}
