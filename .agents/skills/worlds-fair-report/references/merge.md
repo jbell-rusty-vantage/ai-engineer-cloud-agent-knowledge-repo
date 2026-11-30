@@ -1,6 +1,31 @@
 # Merge
 
-Git on `main` is the merge. The GitHub merge API returns `403 Resource not accessible by personal access token` with the token this automation has. Do not call that API. A 403 from it is not a blocked merge.
+Git on `main` is the merge. Use the commands in this file. Leave the GitHub pull-request merge API unused.
+
+## GitHub credential
+
+One fine-grained personal access token for `jbell-rusty-vantage` is stored in two runtime secrets. Both names hold that same current token.
+
+| Name | Reader |
+| --- | --- |
+| `GH_TOKEN` | `gh`, and git over HTTPS |
+| `GITHUB_PERSONAL_ACCESS_TOKEN` | GitHub MCP definitions that name it. See `docs/ENVIRONMENT.md`. |
+
+`gh` uses `GH_TOKEN` when it is set. Cursor's GitHub App installation is a separate login.
+
+Before the first push in a session:
+
+```bash
+gh api user --jq .login
+```
+
+Require `jbell-rusty-vantage`. Do not print either secret.
+
+A `401` with `Bad credentials` means the secret this process loaded is revoked. Regenerating a personal access token invalidates the previous value immediately, and a session keeps the values it started with. Stop. Report the variable name. Do not retry GitHub writes in this session.
+
+A `403` with `Resource not accessible by personal access token` means the token is missing the permission in the `x-accepted-github-permissions` response header. The previous token failed the pull-request merge API because that header required `contents=write`. The branch has not landed. Stop and follow the rejected-push steps below.
+
+The current token needs Contents and Pull requests access to this repository so `git push origin main` succeeds. On 2026-11-30, `GH_TOKEN` authenticated as `jbell-rusty-vantage`, and a merge call for a pull request that does not exist returned 404.
 
 Do not force-push. Do not merge a branch whose diff leaves the allowed paths.
 
@@ -19,7 +44,7 @@ Leave a branch open when it touches `knowledge/ledger/matthew-berman/`, `knowled
 
 ## Before a new video
 
-The ledger on `main` is not the whole story. A previous session may have committed on a branch and stopped when the merge API returned 403.
+The ledger on `main` is not the whole story. A previous session may have committed on a branch and stopped before the push to `main`.
 
 1. `git fetch origin`.
 2. List open pull requests into `main`. List remote branches that are not contained in `origin/main` (`git branch -r --no-merged origin/main`).
@@ -45,6 +70,6 @@ If `git push origin main` is rejected, stop. Append a `researching` ledger line 
 
 ## This session's own branch
 
-Open a pull request so the work is visible. Merge it with the same checkout, `git merge --no-ff`, and `git push origin main` sequence. Do not wait for the GitHub merge API.
+Open a pull request so the work is visible. Merge it with the same checkout, `git merge --no-ff`, and `git push origin main` sequence. Push the merge in this session.
 
 The bundle pull request merges before Drive upload. The `transmitted` ledger line is a second commit and a second merge. If the session dies after the first merge, the next session only transmits.
