@@ -4,7 +4,7 @@
 
 ## Before a new video
 
-Read the whole file. Group by `video_id`.
+Follow [merge](merge.md) first. A previous session's ledger line may be on an unmerged branch rather than on `main`. Read the ledger on `main` after those merges, and read the ledger at the tip of any unmerged report branch. Group by `video_id`.
 
 | Latest status | What this session does |
 | --- | --- |

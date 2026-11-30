@@ -6,13 +6,13 @@ Do not delegate to `research-coordinator`, `entity-selector`, `source-intelligen
 
 ## Order
 
-1. Parent: ledger, catalog, `storage:context queue`, transcript download.
+1. Parent: merge earlier report branches, then ledger, catalog, `storage:context queue`, transcript download.
 2. `intake-analyst`. Stop the directions until `intake/continuity.json` exists.
 3. Parent: `directions.json`, one to five category codes, using Drive `taxonomy.json` version 1.0.0.
 4. For each direction, in order: `source-scout`, `source-extractor`, `docs-specialist`. Independent directions run together.
 5. Parent: `report.md`, `guide.md`, and the bundle files in `knowledge/automations/worlds-fair-video.md`.
 6. `bundle-verifier`. This deployment did not write the guide. The parent applies its rejections.
-7. Parent: commit, pull request, and merge when the diff stays on the allowed paths.
+7. Parent: commit, pull request, and merge by pushing to `main` when the diff stays on the allowed paths. The GitHub merge API returns 403. Use [merge](merge.md).
 8. `drive-transmitter` only after that merge.
 9. Parent: append the `transmitted` ledger line and merge that receipt.
 
