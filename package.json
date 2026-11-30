@@ -18,6 +18,7 @@
     "schema:refresh": "npm run db:types && npm run schema:workspace",
     "typecheck": "tsc --noEmit",
     "research:cloud": "node scripts/research-cloud.mjs",
+    "storage:context": "node scripts/storage-context.mjs",
     "test:smoke": "bash scripts/cloud-smoke-test.sh",
     "test:parallel-claim": "node scripts/verify-parallel-claim.mjs"
   },

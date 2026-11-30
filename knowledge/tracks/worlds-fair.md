@@ -64,4 +64,4 @@ Prefer the stored transcript, the speaker's primary materials, the paper and its
 
 ## Video completion
 
-One automation session, one video, no table writes: [../automations/worlds-fair-video.md](../automations/worlds-fair-video.md). Progress is `knowledge/ledger/videos.jsonl`. The Drive catalog and taxonomy in `knowledge/ledger/drive.json` are the pre-research corpus. Transcripts stored after that catalog still need a bundle. Re-query the bucket before treating any count in this file as current.
+One automation session, one video, newest published first, no table writes. The session lead is [`.agents/skills/worlds-fair-report/SKILL.md`](../../.agents/skills/worlds-fair-report/SKILL.md). The procedure is [../automations/worlds-fair-video.md](../automations/worlds-fair-video.md). Progress is `knowledge/ledger/videos.jsonl`. Read objects with `npm run storage:context`. The Drive catalog and taxonomy in `knowledge/ledger/drive.json` are the pre-research corpus. Transcripts stored after that catalog still need a bundle. Re-query the bucket before treating any count in this file as current.

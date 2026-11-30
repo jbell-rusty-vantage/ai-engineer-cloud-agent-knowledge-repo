@@ -62,7 +62,7 @@ Use the narrowest tool that can answer the step.
 | Web discovery | Tavily MCP `tavily_search`, or the `tvly` CLI when `TAVILY_API_KEY` is in the environment |
 | Page extraction | Firecrawl MCP `firecrawl_scrape`, or the `firecrawl` CLI when `FIRECRAWL_API_KEY` is set |
 | Library and API documentation | Context7 MCP `resolve-library-id`, then `query-docs` |
-| World's Fair transcripts and stored research | Supabase project `supabase-blue-ocean`, read only. Locations: [tracks/worlds-fair.md](tracks/worlds-fair.md) |
+| World's Fair transcripts and stored research | `npm run storage:context` with `AIENG_DB_URL` and `AIENG_DB_SECRET_KEY`. Locations: [tracks/worlds-fair.md](tracks/worlds-fair.md) |
 | Rendered pages and interaction | Firecrawl interact or Agent Browser |
 
 Context7 MCP returned `Monthly quota exceeded` on 2026-11-30. The HTTPS API with `CONTEXT7_API_KEY` succeeded on the same day. When the MCP reports that quota error and the key is present, call these endpoints and do not print the key:
@@ -74,10 +74,10 @@ curl -sS -H "Authorization: Bearer $CONTEXT7_API_KEY" \
   "https://context7.com/api/v2/context?libraryId=/supabase/supabase&query=list%20storage%20buckets&type=txt&tokens=800"
 ```
 
-On 2026-11-30 the shell environment had `CONTEXT7_API_KEY` and did not have `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, or `AIENG_DB_*`. Tavily and Firecrawl MCP searches succeeded. Prefer the MCP servers for those two tools until `npm run verify:secrets` passes for the CLI.
+`npm run storage:context` reads bucket bytes with `AIENG_DB_URL` and `AIENG_DB_SECRET_KEY`. It does not use `AIENG_DB_ADMIN_DSN`. `npm run verify:secrets` still requires that DSN for the Postgres research CLI. Prefer MCP `tavily_search` and `firecrawl_scrape` when the `tvly` or `firecrawl` binary is absent. Do not print keys.
 
 ## Assignment check
 
 Before research, the prompt needs a track id and a question. When either is missing, stop and report that the assignment is incomplete. Leave the World's Fair video commands unused unless the assignment is the `worlds-fair` track and it explicitly asks for mission work.
 
-A session that completes one World's Fair video follows [automations/worlds-fair-video.md](automations/worlds-fair-video.md). That assignment is the `worlds-fair` track. It does not include mission seed, claim, or intent execution.
+A session that completes one World's Fair video loads [`.agents/skills/worlds-fair-report/SKILL.md`](../.agents/skills/worlds-fair-report/SKILL.md) and follows [automations/worlds-fair-video.md](automations/worlds-fair-video.md). The queue is newest published first. That assignment is the `worlds-fair` track. It does not include mission seed, claim, or intent execution.
