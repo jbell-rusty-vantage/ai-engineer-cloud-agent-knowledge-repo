@@ -1,5 +1,7 @@
 # AI industry entity taxonomy
 
+Report bundles preserve these divisions in prose and structured claims. Table writes wait until Mission Control ingestion is connected and the assignment authorizes them. The schema is in development.
+
 ## Design rule
 
 Primary divisions are canonical typed tables. Secondary divisions are versioned terms in the single-cardinality `entity_subtype` facet. Orthogonal properties—domain, modality, architecture role, access, deployment, lifecycle, maturity, sector, evidence state, and production concern—remain independent facets and may be multi-valued.

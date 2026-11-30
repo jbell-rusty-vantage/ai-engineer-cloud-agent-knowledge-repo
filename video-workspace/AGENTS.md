@@ -1,3 +1,5 @@
+This directory is the World's Fair video-selection track. Other research tracks and report bundles are in `knowledge/`.
+
 <!-- BEGIN GENERATED: semantic-map -->
 ## Code navigation: video-workspace
 

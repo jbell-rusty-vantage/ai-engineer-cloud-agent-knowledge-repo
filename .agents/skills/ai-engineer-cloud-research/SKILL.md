@@ -1,9 +1,11 @@
 ---
 name: ai-engineer-cloud-research
-description: "Run one-video-at-a-time AI Engineer industry research in a cloud agent (Cursor, Codex cloud, Claude Code on the web): inspect pre-research, coordinate shared work, resolve canonical entities, probe metrics, verify source attribution, upload reports, and submit or execute deterministic Supabase ingestion intents."
+description: "World's Fair video-mission path only. Inspect pre-research, coordinate one video, resolve entities, probe metrics, and stage ingestion intents when the assignment explicitly includes mission work. Report-bundle assignments follow knowledge/README.md and do not write tables."
 ---
 
 # AI Engineer cloud research
+
+This skill is the World's Fair video-mission path. For a report-bundle assignment, follow `knowledge/README.md` and leave database tables unchanged. Use the commands below when the assignment explicitly includes video selection, mission seed, leases, or intent work.
 
 Use Postgres as the shared progress ledger and `ai-engineer-cloud-bucket` as the private content-addressed artifact store. Run commands from the repository root with `npm run research:cloud -- ...`.
 
@@ -11,7 +13,7 @@ Use Postgres as the shared progress ledger and `ai-engineer-cloud-bucket` as the
 
 1. Run `npm run verify:environment`, then `npm run verify:research`.
 2. Read [schema routing](references/schema-routing.md). Drill into `schema-workspace/schemas/<schema>/README.md`, then open only the relevant table files. Read [evidence and verification](references/evidence-verification.md) before capturing or extracting sources.
-3. If the operator supplied a video, use it. Otherwise run `videos prioritize --strategy=balanced --limit=20`, choose exactly one of the returned videos, and state the score components that drove the choice. Use `--strategy=popular-media` when the operator explicitly wants audience reach to be a stronger starter-packet signal, `--strategy=chronology` for a timeline backfill, or `--strategy=entity-cluster --entity=<normalized-name>` for a declared entity campaign. Popularity is discovery context, never identity proof or evidence.
+3. If the operator supplied a video, use it. If the assignment asks for an autonomous World's Fair video and does not supply one, run `videos prioritize --strategy=balanced --limit=20`, choose exactly one of the returned videos, and state the score components that drove the choice. Use `--strategy=popular-media` when the operator explicitly wants audience reach to be a stronger starter-packet signal, `--strategy=chronology` for a timeline backfill, or `--strategy=entity-cluster --entity=<normalized-name>` for a declared entity campaign. Popularity is discovery context, never identity proof or evidence. A report-bundle assignment that names another track does not reach this step.
 4. Inspect the selected video with `video get --video-id=<id>`, then run `mission preflight --video-id=<id> --output=artifacts/runs/<run-id>/inputs/pre-mission-context.json`. Read that file before web research. Normalized-name overlap is context, not identity proof.
 5. Seed the shared graph with `progress seed --video-id=<id>`; every seed dry run and mutation performs the same pre-mission retrieval again. Review the dry run, then add `--apply`. Retain the returned mission ID.
 
