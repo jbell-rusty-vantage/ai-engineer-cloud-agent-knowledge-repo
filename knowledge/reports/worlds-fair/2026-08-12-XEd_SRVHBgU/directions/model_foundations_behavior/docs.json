@@ -1,0 +1,80 @@
+{
+  "video_id": "XEd_SRVHBgU",
+  "category_code": "model_foundations_behavior",
+  "package": "lm-eval",
+  "import_names": ["lm-eval", "lm_eval"],
+  "repository": "EleutherAI/lm-evaluation-harness",
+  "library_id": "/eleutherai/lm-evaluation-harness",
+  "query": "How to install lm-eval with the Hugging Face extra and run the leaderboard task group using --tasks=leaderboard",
+  "version": null,
+  "version_described": "Context7 versions is empty. The served pages are branch main of EleutherAI/lm-evaluation-harness (search lastUpdateDate 2026-11-11T09:13:43.176Z; source URLs use blob/main). The Announcement section still says a v0.4.0 release is available. That sentence is not a version pin for these pages.",
+  "section": "Leaderboard evaluations > Install",
+  "section_source": "https://github.com/eleutherai/lm-evaluation-harness/blob/main/lm_eval/tasks/leaderboard/README.md",
+  "configuration_section": "User Guide > lm-eval run > Model and Tasks",
+  "configuration_section_source": "https://github.com/eleutherai/lm-evaluation-harness/blob/main/docs/interface.md",
+  "context7_adds_claim": false,
+  "readme_capture_overwritten": false,
+  "readme_disagreement": "The captured Eleuther README Install block is clone, pip install -e ., then pip install \"lm_eval[hf]\". Context7 section Install > Installing Model Backends matches that quoted extra. Context7 section Leaderboard evaluations > Install, from lm_eval/tasks/leaderboard/README.md, uses pip install -e \".[math,ifeval,sentencepiece]\" instead. That file is not the captured README. Do not overwrite the README capture. Context7 does not return a literal --tasks=leaderboard command. The Hugging Face About capture does. Do not replace that About command with a Context7 example, and do not rewrite a Context7 example so the task name becomes leaderboard.",
+  "snippet_may_copy": {
+    "setup": {
+      "section": "Leaderboard evaluations > Install",
+      "source": "https://github.com/eleutherai/lm-evaluation-harness/blob/main/lm_eval/tasks/leaderboard/README.md",
+      "kind": "setup",
+      "language": "bash",
+      "body": "git clone --depth 1 https://github.com/EleutherAI/lm-evaluation-harness\ncd lm-evaluation-harness\npip install -e \".[math,ifeval,sentencepiece]\""
+    },
+    "configuration": {
+      "section": "User Guide > lm-eval run > Model and Tasks",
+      "source": "https://github.com/eleutherai/lm-evaluation-harness/blob/main/docs/interface.md",
+      "kind": "configuration",
+      "language": "text",
+      "body": "--tasks (`-t`) is a space or comma-separated list of task names or groups. Use `lm-eval ls tasks` to see available tasks."
+    },
+    "task_group_name": {
+      "section": "Tasks",
+      "source": "https://github.com/eleutherai/lm-evaluation-harness/blob/main/lm_eval/tasks/README.md",
+      "kind": "configuration",
+      "language": "text",
+      "body": "leaderboard: Task group used by Hugging Face's Open LLM Leaderboard v2. Those tasks are static and will not change through time. English."
+    }
+  },
+  "readme_agreement": {
+    "section": "Install > Installing Model Backends",
+    "source": "https://github.com/eleutherai/lm-evaluation-harness/blob/main/README.md",
+    "matches_capture": "captures/eleutherai-lm-evaluation-harness-readme.md",
+    "capture_commit_sha": "d6de81643928d653435c431bae19945d41d32520",
+    "body": "git clone --depth 1 https://github.com/EleutherAI/lm-evaluation-harness\ncd lm-evaluation-harness\npip install -e .\n\npip install \"lm_eval[hf]\""
+  },
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "lm-evaluation-harness",
+      "query": "install lm-eval leaderboard task group and --tasks=leaderboard configuration",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "libraryName": "lm-evaluation-harness",
+      "selected_id": "/eleutherai/lm-evaluation-harness",
+      "branch": "main",
+      "versions": [],
+      "lastUpdateDate": "2026-11-11T09:13:43.176Z",
+      "queries": [
+        "How to install lm-eval with the Hugging Face extra and run the leaderboard task group using --tasks=leaderboard",
+        "--tasks=leaderboard configuration command to run the Open LLM Leaderboard task group",
+        "leaderboard task group README run evaluation with --tasks leaderboard including model_args and batch_size",
+        "Leaderboard evaluations Install math ifeval sentencepiece and the command that runs the leaderboard group"
+      ]
+    },
+    "query_docs_called": true,
+    "literal_tasks_leaderboard_command_returned": false
+  },
+  "not_selected": [
+    {
+      "id": "/websites/deepwiki_eleutherai_lm-evaluation-harness",
+      "title": "LM Evaluation Harness (DeepWiki)",
+      "reason": "Mirror of the same repository. The captures name EleutherAI/lm-evaluation-harness, which matches /eleutherai/lm-evaluation-harness."
+    }
+  ]
+}

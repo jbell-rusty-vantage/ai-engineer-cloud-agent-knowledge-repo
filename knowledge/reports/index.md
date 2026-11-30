@@ -16,3 +16,4 @@
 | [matthew-berman/2026-11-30-5VXq3XJDko0](matthew-berman/2026-11-30-5VXq3XJDko0/) | `matthew-berman` | draft | 2026-11-30 | What 5VXq3XJDko0 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-12-I3bpdgFJCUY](worlds-fair/2026-08-12-I3bpdgFJCUY/) | `worlds-fair` | draft | 2026-11-30 | What the skills repo, Karpathy gist, Hubble, and Oz docs establish about I3bpdgFJCUY |
 | [matthew-berman/2026-11-30-InvNozrydNk](matthew-berman/2026-11-30-InvNozrydNk/) | `matthew-berman` | draft | 2026-11-30 | What InvNozrydNk adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-12-XEd_SRVHBgU](worlds-fair/2026-08-12-XEd_SRVHBgU/) | `worlds-fair` | draft | 2026-11-30 | What Adaption's AutoScientist pages, the adaption SDK, Invent a Dataset, and the scaling essay establish about XEd_SRVHBgU |

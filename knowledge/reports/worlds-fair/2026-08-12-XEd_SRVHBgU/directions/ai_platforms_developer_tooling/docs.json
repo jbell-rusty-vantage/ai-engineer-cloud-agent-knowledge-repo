@@ -1,0 +1,52 @@
+{
+  "video_id": "XEd_SRVHBgU",
+  "category_code": "ai_platforms_developer_tooling",
+  "package": "adaption",
+  "library_id": null,
+  "query": "python sdk install",
+  "version": null,
+  "section": null,
+  "context7_adds_claim": false,
+  "docs_source": "Setup text already captured by Firecrawl at https://docs.adaptionlabs.ai remains the docs source. Context7 does not add a claim.",
+  "snippet_may_copy": {
+    "source": "firecrawl_capture",
+    "url": "https://docs.adaptionlabs.ai/api/python#installation",
+    "section": "Installation",
+    "capture": "captures/03-python-api.md",
+    "note": "Copied from the Firecrawl capture of the Adaption Labs Python library page. Context7 has no page for this SDK."
+  },
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "adaption",
+      "query": "python sdk install pip install adaption setup configuration",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "adaption",
+      "query": "python sdk install",
+      "http_status": 200,
+      "matched_adaption_labs_sdk": false
+    },
+    "query_docs_called": false,
+    "query_docs_reason": "No Context7 library id matches the Adaption Labs Python package adaption. query-docs was not called."
+  },
+  "rejected_candidates": [
+    {
+      "id": "/python-adaptive/adaptive",
+      "title": "Adaptive",
+      "reason": "Different package (python-adaptive/adaptive). Not the Adaption Labs SDK installed as adaption."
+    },
+    {
+      "id": "/websites/adaptive_readthedocs_io_en",
+      "title": "Adaptive",
+      "reason": "Read the Docs mirror of python-adaptive/adaptive. Not the Adaption Labs SDK."
+    },
+    {
+      "id": "/websites/deepwiki_python-adaptive_adaptive",
+      "title": "Adaptive (DeepWiki)",
+      "reason": "DeepWiki page for python-adaptive/adaptive. Not the Adaption Labs SDK."
+    }
+  ]
+}

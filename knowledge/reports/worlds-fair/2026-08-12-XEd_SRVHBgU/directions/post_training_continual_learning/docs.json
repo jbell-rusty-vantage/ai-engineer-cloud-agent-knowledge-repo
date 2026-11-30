@@ -1,0 +1,47 @@
+{
+  "video_id": "XEd_SRVHBgU",
+  "category_code": "post_training_continual_learning",
+  "package": "adaption",
+  "library_id": "/websites/adaptionlabs_ai",
+  "title": "Adaptive Data",
+  "description": "Adaptive Data is a data-optimization platform that ingests, adapts, evaluates, and exports training data through an API and Python SDK for creating model-ready datasets.",
+  "query": "How to install the Adaption Python package with pip install adaption and configure the Adaption client with ADAPTION_API_KEY",
+  "version": null,
+  "versions": [],
+  "indexed_at": "2026-05-08T11:39:42.733Z",
+  "branch": "main",
+  "section": "Install Adaption Library",
+  "source": "https://docs.adaptionlabs.ai/api",
+  "setup": "pip install adaption",
+  "configuration": {
+    "section": "Initialize Adaption Client",
+    "source": "https://docs.adaptionlabs.ai/introduction/getting-started",
+    "text": "from adaption import Adaption\n\nclient = Adaption(api_key omitted; set ADAPTION_API_KEY)\n# Or set the ADAPTION_API_KEY environment variable and omit the argument"
+  },
+  "also_returned": [
+    {
+      "section": "Initialize Adaption Client using Environment Variable (Python)",
+      "source": "https://docs.adaptionlabs.ai/introduction/create-api-keys",
+      "text": "from adaption import Adaption\n\nclient = Adaption()  # reads ADAPTION_API_KEY"
+    },
+    {
+      "section": "Installation",
+      "source": "https://docs.adaptionlabs.ai/api/python",
+      "text": "To install the Adaption Python library, use pip: `pip install adaption`."
+    },
+    {
+      "section": "Getting Started > Authentication",
+      "source": "https://docs.adaptionlabs.ai/introduction/getting-started",
+      "text": "Authentication with the Adaption client can be done by providing an API key directly or by setting the ADAPTION_API_KEY environment variable."
+    }
+  ],
+  "autoscientist_query": "AutoScientist overview training_method instruction alignment target_win_rate max_iterations LoRA full fine-tuning gradient norm",
+  "autoscientist_section": null,
+  "autoscientist_note": "The same library id returned column mapping, dataset runs, and reasoning traces. It did not return a section for training_method, LoRA or full fine-tuning, target_win_rate, or gradient norm. No snippet was copied for those fields.",
+  "search": {
+    "libraryName": "adaption",
+    "query": "Adaption Labs Python SDK pip install adaption client setup AutoScientist SFT DPO target_win_rate gradient norm",
+    "result_count": 1,
+    "other_libraries_used": false
+  }
+}
