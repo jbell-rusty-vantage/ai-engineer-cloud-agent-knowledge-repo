@@ -1,0 +1,94 @@
+{
+  "video_id": "I3bpdgFJCUY",
+  "searched": [
+    "knowledge/ledger/videos.jsonl",
+    "knowledge/reports/worlds-fair/",
+    "artifacts/runs/44092f23-330e-426b-8695-37d79abc9a48/catalog.md",
+    "drive 03-organizations",
+    "agent-research-bundles"
+  ],
+  "drive_agent_research_bundles_folder_names": [
+    "5ZGyKWjQDr0",
+    "CvRngaQZQ3Y",
+    "jHMiYtjoJfA",
+    "ZTA0GwpAUak",
+    "README.md"
+  ],
+  "matches": [
+    {
+      "kind": "speaker",
+      "name": "Ben Holmes",
+      "division": null,
+      "organization": "Warp",
+      "earlier_video_id": "y6L5RkEqQ8g",
+      "earlier_title": "ChatGPT is poorly designed. So I fixed it",
+      "published_on": "2025-06-03",
+      "bundle_or_drive_path": "catalog.md row y6L5RkEqQ8g; ./17-ai_platforms_developer_tooling/y6L5RkEqQ8g__chatgpt-is-poorly-designed-so-i-fixed-it/README.md",
+      "match_basis": "Same speaker and same company. Catalog organization column is Warp. The title does not print a name. The AI Engineer speaker page for Ben Holmes lists this talk under Dev Rel Lead, Warp, and the YouTube description at https://www.youtube.com/watch?v=y6L5RkEqQ8g says Ben Holmes is at Warp. The subject is a ChatGPT design fix, not LLM knowledge bases. No committed worlds-fair bundle. agent-research-bundles has no y6L5RkEqQ8g folder."
+    },
+    {
+      "kind": "organization",
+      "name": "Warp",
+      "division": null,
+      "organization": "Warp",
+      "earlier_video_id": "y6L5RkEqQ8g",
+      "earlier_title": "ChatGPT is poorly designed. So I fixed it",
+      "published_on": "2025-06-03",
+      "bundle_or_drive_path": "catalog.md row y6L5RkEqQ8g; ./17-ai_platforms_developer_tooling/y6L5RkEqQ8g__chatgpt-is-poorly-designed-so-i-fixed-it/README.md",
+      "match_basis": "Same company, Warp. Catalog search for Warp returns this row and I3bpdgFJCUY only. This is the earlier row. Speaker is Ben Holmes, the same person as this talk. No committed bundle. agent-research-bundles has no Warp folder and no y6L5RkEqQ8g folder."
+    },
+    {
+      "kind": "topic",
+      "name": "notes into memory",
+      "division": null,
+      "organization": "ai-research-os",
+      "earlier_video_id": "ZRM_TfEZcIo",
+      "earlier_title": "Turn 10,994 Notes Into Memory - Paul Iusztin, Decoding AI & Louis-François Bouchard, Towards AI",
+      "published_on": "2026-06-26",
+      "bundle_or_drive_path": "catalog.md row ZRM_TfEZcIo; ./17-ai_platforms_developer_tooling/ZRM_TfEZcIo__turn-10994-notes-into-memory-paul-iusztin-decoding-ai-louis-francois-bou/README.md",
+      "match_basis": "Catalog title is turning a large notes corpus into memory, the same subject area as a personal LLM knowledge base. Speakers are Paul Iusztin and Louis-François Bouchard. Catalog organization column is ai-research-os. Different people and company. No committed bundle. agent-research-bundles has no ZRM_TfEZcIo folder."
+    }
+  ],
+  "non_matches": [
+    {
+      "name": "Ben Holmes",
+      "reason": "Catalog search for Holmes returns only I3bpdgFJCUY. The other Warp row, y6L5RkEqQ8g, is the same speaker and is recorded above. No third catalog row names Ben Holmes."
+    },
+    {
+      "name": "Ben Hylak",
+      "reason": "Ledger and catalog row jHMiYtjoJfA, Designing Agents (The Floor Is the Frontier), Raindrop, published 2026-08-12, transmitted bundle knowledge/reports/worlds-fair/2026-08-12-jHMiYtjoJfA. Shared given name Ben. Different surname, organization, and subject. Not the same person."
+    },
+    {
+      "name": "Ledger speakers",
+      "reason": "Latest ledger lines are ZTA0GwpAUak Samuel Denton, Applied Compute, transmitted; jHMiYtjoJfA Ben Hylak, Raindrop, transmitted; 5ZGyKWjQDr0 Shlok Khemani, independent, transmitted; CvRngaQZQ3Y Vivek Trivedy, LangChain and Harvey, transmitted. No ledger line names Ben Holmes or Warp."
+    },
+    {
+      "name": "5ZGyKWjQDr0",
+      "reason": "Lessons from Studying Every Memory System, Shlok Khemani, catalog organization column blank, published 2026-08-12. Committed bundle knowledge/reports/worlds-fair/2026-08-12-5ZGyKWjQDr0. The title is a survey of memory systems. It is not this talk's personal markdown knowledge base, and the speaker and company differ."
+    },
+    {
+      "name": "RAG catalog titles",
+      "reason": "Catalog titles that say RAG were searched and not recorded as the same subject. This recording does not describe a retrieval stack. Examples left out: TRjq7t2Ms5I Building Production-Ready RAG Applications, Jerry Liu, LlamaIndex, 2023-11-15; kPL-6-9MVyA RAG Agents in Prod, Douwe Kiela, Contextual, 2025-04-10; UM6sFg_jdlE RAG is dead, right??, Kuba Rogut, Turbopuffer, 2026-06-09. Different people and companies."
+    },
+    {
+      "name": "Cloudflare WARP",
+      "reason": "Search for the earlier Warp talk also surfaced Cloudflare WARP, a VPN product. That is not the company warp.dev. Not merged."
+    },
+    {
+      "name": "hub.md",
+      "reason": "The spoken close says hub.md. The page at that hostname is Generator Hub, a coworking space in Chișinău. It is not Warp and not Hubble. Not a company match."
+    },
+    {
+      "name": "agent-research-bundles",
+      "reason": "Folder 1EFuPLZd8eokrfXQDczJVDgcMV6BEIzxE contains 5ZGyKWjQDr0, CvRngaQZQ3Y, jHMiYtjoJfA, ZTA0GwpAUak, and README.md. No I3bpdgFJCUY folder and no Warp folder."
+    },
+    {
+      "name": "03-organizations.json",
+      "reason": "The Drive packet for this video lists only Warp, the company of this talk. It does not name an earlier video."
+    },
+    {
+      "name": "I3bpdgFJCUY",
+      "reason": "This video is not an earlier match of itself. Catalog row published 2026-08-12, organization Warp, speaker Ben Holmes."
+    }
+  ]
+}

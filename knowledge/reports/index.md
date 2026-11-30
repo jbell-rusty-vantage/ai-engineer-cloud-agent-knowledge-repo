@@ -14,3 +14,4 @@
 | [matthew-berman/2026-11-30-UZKnI7cug2Y](matthew-berman/2026-11-30-UZKnI7cug2Y/) | `matthew-berman` | draft | 2026-11-30 | What UZKnI7cug2Y adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-12-ZTA0GwpAUak](worlds-fair/2026-08-12-ZTA0GwpAUak/) | `worlds-fair` | draft | 2026-11-30 | What the RMSD post, AC2 docs, and SWE-bench establish about ZTA0GwpAUak |
 | [matthew-berman/2026-11-30-5VXq3XJDko0](matthew-berman/2026-11-30-5VXq3XJDko0/) | `matthew-berman` | draft | 2026-11-30 | What 5VXq3XJDko0 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-12-I3bpdgFJCUY](worlds-fair/2026-08-12-I3bpdgFJCUY/) | `worlds-fair` | draft | 2026-11-30 | What the skills repo, Karpathy gist, Hubble, and Oz docs establish about I3bpdgFJCUY |

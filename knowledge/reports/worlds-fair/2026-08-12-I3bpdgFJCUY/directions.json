@@ -1,0 +1,19 @@
+{
+  "video_id": "I3bpdgFJCUY",
+  "catalog_primary_category": "ai_platforms_developer_tooling",
+  "selection_note": "The August packet marks ai_platforms_developer_tooling as primary. The recording says the subject is LLM knowledge bases, not Warp's terminal or software factories. Taxonomy inclusion for platforms requires a builder substrate rather than one end-user application, so retrieval_search_knowledge is the primary direction. Oz is kept as a secondary ai_platforms direction because Holmes frames oz.dev and warp.dev/os as Warp's cloud platform for scheduled agent runs, and that section carries setup. orchestration_durable_execution is dropped: the recording does not describe retries, checkpoints, or crash recovery. Voice dictation is capture input inside the knowledge-base direction, not its own team. The general_purpose domain is a facet, not a team.",
+  "directions": [
+    {
+      "category_code": "retrieval_search_knowledge",
+      "question": "What repository, paper or gist, case study, and demonstration establish the LLM knowledge-base method Ben Holmes shows: raw markdown notes, the enrich-note skill, Karpathy's LLM wiki, Hubble, and the generated graph view?",
+      "entity_ids": ["e1", "e2", "r1", "r3", "p3", "p4", "p5", "p9", "p12", "c1", "l1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What docs, repository, case study, and demonstration describe Warp's Oz platform running the enrich and wiki skills on a schedule, including the Obsidian headless CLI sync and the optional Docker sandbox Holmes names?",
+      "entity_ids": ["e1", "o1", "o2", "o6", "o7", "p1", "p2", "p6", "p7", "p8", "p11", "c2"],
+      "depends_on": []
+    }
+  ]
+}
