@@ -1,0 +1,64 @@
+# Assertions
+
+`published_on` is 2023-02-15 because the opened watch page shows Uploaded at 2023-02-15. The Published at field is empty, and the capture does not include `datePublished` or `uploadDate`. Claims about what the speaker says use the stored caption object. Claims about the current product use the Leonardo homepage, the pricing page, and the element-training page, all retrieved on 2026-11-30 and undated. Claims about the checkpoint use the Hugging Face model card that calls itself a mirror and spells the deprecated slug `ruwnayml`. `c59` keeps those page figures off the upload date. `c60` keeps the title and description, which say unlimited, distinct from the captions, which do not.
+
+- `c1` is asserted from s1 at the intro. The caption name is Matt Berman.
+- `c2` is asserted from s1 at the opening pitch. The captions say absolutely free and mid-journey.
+- `c3` is asserted from s1 at the search-and-found lines. The line does not date the upload.
+- `c4` is asserted from s1 at the walkthrough promise.
+- `c5` is asserted from s1 at the product name. The caption spelling is leonardo.ai.
+- `c6` is asserted from s1 at the web-interface line. The file does not say mid-journey runs on Discord.
+- `c7` is asserted from s1 at the gallery lines.
+- `c8` is asserted from s1 at the remix lines.
+- `c9` is asserted from s1 at the control comparison.
+- `c10` is asserted from s1 at the deliberate 1.1 line.
+- `c11` is asserted from s1 at the paper art style lines.
+- `c12` is asserted from s1 at the Pokemon image he says he created.
+- `c13` is asserted from s1 at the Japanese Village generation.
+- `c14` is asserted from s1 at the timing comparison. He limits it to the few data points he has.
+- `c15` is asserted from s1 at the four-image setting. The caption spelling there is mid Journey.
+- `c16` is asserted from s1 at the 640 by 640 lines.
+- `c17` is asserted from s1 at his definitions of guidance scale and step count.
+- `c18` is asserted from s1 at the tiling and seed-image lines.
+- `c19` is asserted from s1 at the reused-prompt line. The prompt wording is not spoken.
+- `c20` is asserted from s1 at the model and negative-prompt lines. The caption spelling is stable diffusion 1.5.
+- `c21` is asserted from s1 at the second timing comparison.
+- `c22` is asserted from s1 at his quality judgment.
+- `c23` is asserted from s1 at the community-work line.
+- `c24` is asserted from s1 at the icon-set remix. The caption name is Leonardo creative.
+- `c25` is asserted from s1 at the icon-set comparison. Adobe is not named.
+- `c26` is asserted from s1 at the platform-model list.
+- `c27` is insufficient because the caption phrase does not support distinct model names.
+- `c28` is asserted from s1 at the isometric generation.
+- `c29` is asserted from s1 at the tuning and browsing lines.
+- `c30` is asserted from s1 at the community-model definition.
+- `c31` is asserted from s1 at the training-time line. He says he thinks it takes about 30 minutes.
+- `c32` is asserted from s1 at the sticker example. The caption string is stick sticker style.
+- `c33` is asserted from s1 at the cat-portrait line.
+- `c34` is asserted from s1 at the follow, remix, copy, seed, and model actions.
+- `c35` is asserted from s1 at the 11-image Pokemon set.
+- `c36` is asserted from s1 at the resolution lines.
+- `c37` is asserted from s1 at the Charizard prompt.
+- `c38` is asserted from s1 at the prompt-generation lines.
+- `c39` is asserted from s1 at the robotic-figure suggestion.
+- `c40` is asserted from s1 at the AI canvas introduction. The caption word is debated.
+- `c41` is asserted from s1 at his quality judgment of AI canvas.
+- `c42` is asserted from s1 at the canvas controls and the beta line.
+- `c43` is asserted from s1 at the interests and NSFW lines.
+- `c44` is asserted from s1 at the close. The caption phrase is a better and free alternative.
+- `c45` is insufficient because the captions do not say unlimited.
+- `c46` is asserted from s2 at the heading, channel, Uploaded at, Published at, and Length lines.
+- `c47` is asserted from s2 at the description paragraph and the Leonardo.ai line.
+- `c48` is asserted from s2 at the contents timestamps for prompt generation and AI Canvas.
+- `c49` is asserted from s3 at the heading, wordmark, login link, Start now control, footer link, and copyright line.
+- `c50` is asserted from s4 at the four individual plan blocks. The page shows no publication date.
+- `c51` is asserted from s4 at the Starter and Growth blocks.
+- `c52` is asserted from s4 at the unlimited-relaxed footnote and the Platform Models row.
+- `c53` is asserted from s4 at the Realtime Canvas and Flow State rows. The page does not equate those names with the caption features.
+- `c54` is asserted from s4 at the FAQ sentence on a 10 to 20 image set.
+- `c55` is asserted from s5 at the title and the mirror warning. The page spells the slug ruwnayml.
+- `c56` is asserted from s5 at the opening description and the 595k-step sentence.
+- `c57` is asserted from s5 at the developer and resource lines. The caption spelling is not on the card.
+- `c58` is asserted from s6 at the Elements definition and the training-time FAQ.
+- `c59` is asserted from s3, s4, s5, and s6 because those pages were retrieved on 2026-11-30 and do not date the cited figures to 2023-02-15.
+- `c60` is contested. s2 says unlimited in the title and description. s1 does not say unlimited and spells the comparator mid-journey and mid Journey.
