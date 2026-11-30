@@ -55,7 +55,7 @@ Project **supabase-blue-ocean** (`wkythqbofmckbuoothhn`) holds the private World
 | `ai-engineer-cloud-bucket` | Private mission scratch and intents, including `missions/ai-engineer-video-u3nofyystay/` |
 | `matthew-berman-transcripts` | 1,095 private transcripts at `matthew-berman/<video-id>.txt`. Inventory and download command: [`knowledge/corpora/matthew-berman/`](knowledge/corpora/matthew-berman/README.md) |
 
-No object bytes were copied into this repository. `npm run transcripts:matthew-berman` downloads the Matthew Berman files into `artifacts/runs/` when `AIENG_DB_URL` and `AIENG_DB_SECRET_KEY` are set.
+No object bytes were copied into this repository. In this cloud environment the Matthew Berman list is read with the Supabase connector and `knowledge/corpora/matthew-berman/list.sql`. The connector does not return the private file bytes. `npm run transcripts:matthew-berman` downloads into `artifacts/runs/` only when `AIENG_DB_URL` and `AIENG_DB_SECRET_KEY` are set.
 
 ## Included tooling
 

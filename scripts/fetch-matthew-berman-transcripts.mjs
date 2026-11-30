@@ -36,7 +36,7 @@ export function videoIdFromName(name) {
 function storageClient() {
   const url = process.env.AIENG_DB_URL;
   const key = process.env.AIENG_DB_SECRET_KEY;
-  if (!url || !key) throw new Error("AIENG_DB_URL and AIENG_DB_SECRET_KEY are required");
+  if (!url || !key) throw new Error("AIENG_DB_URL and AIENG_DB_SECRET_KEY are not set. In this cloud environment, list the objects with Supabase MCP execute_sql and knowledge/corpora/matthew-berman/list.sql. The connector can read storage.objects. It cannot return the private file bytes.");
   return createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
 }
 
