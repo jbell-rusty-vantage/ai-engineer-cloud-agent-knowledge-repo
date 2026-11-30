@@ -1,0 +1,23 @@
+{
+  "video_id": "zL1kLftVTlo",
+  "directions": [
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What paper, repository, and method description establish the on-policy self-distillation Ronak Malde describes—one model as teacher with a privileged hint, the student matched token by token on its own rollout, step-level divergence weights, and residual guidance—and which public paper is OPSD versus self-distillation policy optimization?",
+      "entity_ids": ["e1", "o1", "paper1", "paper2", "paper3", "paper4", "r1", "m1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "Which public benchmark pages and papers match the LiveCodeBench comparison with GRPO and the spoken Mercur Apex Agents result at 12B with on the order of 100 tool calls?",
+      "entity_ids": ["b1", "b2", "paper5", "o10", "m2", "m3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do Trajectory's own pages and the OpenClaw-RL repository establish about the strategy, the framework, and the tools for a continual-learning loop on production agent traces, keeping Trajectory distinct from Windsurf and from Google DeepMind?",
+      "entity_ids": ["o1", "o2", "o3", "r2", "r3", "p1", "c1", "c2", "c3"],
+      "depends_on": []
+    }
+  ]
+}
