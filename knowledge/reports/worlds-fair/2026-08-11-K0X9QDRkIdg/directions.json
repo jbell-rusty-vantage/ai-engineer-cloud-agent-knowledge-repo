@@ -1,0 +1,35 @@
+{
+  "video_id": "K0X9QDRkIdg",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "How did Anthropic's Applied AI team evolve the agent surface from the Messages API through the Claude Agent SDK to Claude managed agents, and what strategy, framework, and tools does that division use for the agent, environment, and session primitives?",
+      "entity_ids": ["e1", "e2", "o1", "p1", "p2", "p3", "p4", "m1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "How does Claude managed agents recover discarded context and rewrite memory, including context anxiety on Sonnet 4.5, session-log slices, dreaming, and organizational memory?",
+      "entity_ids": ["p1", "p9", "m2", "m3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "question": "How does Anthropic Applied AI keep a Claude managed-agents session durable when the sandbox or the agent loop fails, including the four session states, and what strategy, framework, and tools implement that recovery?",
+      "entity_ids": ["p1", "e2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What does a Claude managed-agents session log show an operator, and what time-to-first-token change does the brain-versus-hands split claim?",
+      "entity_ids": ["p1", "c1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "How do Claude managed agents keep credentials out of the model and let a customer run tool execution on a private network, including vaults, self-hosted sandboxes, and MCP tunnels?",
+      "entity_ids": ["p6", "p7", "p8", "proto1"],
+      "depends_on": []
+    }
+  ]
+}

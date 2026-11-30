@@ -1,0 +1,73 @@
+{
+  "video_id": "K0X9QDRkIdg",
+  "category_code": "context_engineering_memory",
+  "transport": "Context7 MCP resolve-library-id for libraryName anthropic returned Monthly quota exceeded. Search and context calls used the HTTPS API in knowledge/README.md and returned HTTP 200. No served-version header was present. A version note in the body named the release when one was requested.",
+  "package_named_by_capture": {
+    "source_id": "s8",
+    "capture": "captures/s8-cookbook-context-engineering-tools.md",
+    "install_line": "%pip install anthropic python-dotenv matplotlib",
+    "printed_sdk_version": "0.109.0",
+    "import": "import anthropic"
+  },
+  "libraries": [
+    {
+      "library_id": "/anthropics/anthropic-sdk-python",
+      "query": "pip install anthropic and Anthropic client setup",
+      "requested_version": "0.109.0",
+      "version": "v0.102.0",
+      "section": "Install the anthropic package with pip",
+      "locator_note": "Search selected /anthropics/anthropic-sdk-python (Anthropic SDK for Python). Indexed versions were v1.0.0, v1.13.0, v0.75.0, v0.102.0, v2.3.0, v1.17.0, and v2.0.0. Requesting 0.109.0, the version printed in capture s8, served v0.102.0, the closest indexed release of that line. Section source: https://github.com/anthropics/anthropic-sdk-python/blob/v0.102.0/README.md. It contains a fenced sh block: pip install anthropic. The same result also has Create a message with Anthropic client in Python, a fenced Python block that constructs Anthropic() and calls messages.create. Copy a setup snippet only from the named install section. The client-constructor block is a different section.",
+      "usable_for_snippet": true
+    },
+    {
+      "library_id": "/anthropics/anthropic-sdk-python",
+      "query": "beta.dreams.create memory store",
+      "requested_version": null,
+      "version": null,
+      "section": "Dreams.create signature, docstring, and request body",
+      "locator_note": "Sent without a version parameter. Sources are blob/main, not a release tag. Index lastUpdateDate on the search result was 2026-11-17. Section source: https://github.com/anthropics/anthropic-sdk-python/blob/main/src/anthropic/resources/beta/dreams.py. The fenced Python block is the client.beta.dreams.create method: inputs (one memory_store entry and one sessions entry), model, instructions, and POST /v1/dreams with the dreaming-2026-04-21 beta header. The same result also has BetaDreamMemoryStoreInputParam (https://github.com/anthropics/anthropic-sdk-python/blob/main/src/anthropic/types/beta/beta_dream_memory_store_input_param.py) and BetaDreamSessionsInputParam (https://github.com/anthropics/anthropic-sdk-python/blob/main/src/anthropic/types/beta/beta_dream_sessions_input_param.py), each with a fenced TypedDict. A version=0.109.0 query for beta.dreams.create returned no_relevant_snippets. A version=2.3.0 query returned POST /v1/memory_stores from https://github.com/anthropics/anthropic-sdk-python/blob/v2.3.0/api.md and did not return this dreams section. Copy a dreams snippet only from the named main-branch section. Context7 did not name a docs release for it.",
+      "usable_for_snippet": true
+    },
+    {
+      "library_id": "/anthropics/anthropic-sdk-python",
+      "query": "context_management clear_tool_uses context editing",
+      "requested_version": null,
+      "version": null,
+      "section": "BetaClearToolUses20250919EditParam",
+      "locator_note": "Sent without a version parameter. Sources are blob/main. Section source: https://github.com/anthropics/anthropic-sdk-python/blob/main/src/anthropic/types/beta/beta_clear_tool_uses_20250919_edit_param.py. The fenced Python block is the TypedDict whose type is clear_tool_uses_20250919, with clear_at_least, clear_tool_inputs, exclude_tools, keep, and trigger. The same result also has BetaContextManagementConfigParam (https://github.com/anthropics/anthropic-sdk-python/blob/main/src/anthropic/types/beta/beta_context_management_config_param.py), the context_management request type whose edits list includes that edit, and a fenced migration example under Replace tool_runner compaction_control with server-side context_management (https://github.com/anthropics/anthropic-sdk-python/blob/main/MIGRATION.md) that uses compact_20260112, a different edit type. A version=0.109.0 query for clear_tool_uses_20250919 context_management served v0.102.0 and did not return these headings. Copy a clear_tool_uses configuration snippet only from BetaClearToolUses20250919EditParam. Context7 did not name a docs release for it.",
+      "usable_for_snippet": true
+    },
+    {
+      "library_id": "/anthropics/anthropic-sdk-python",
+      "query": "memory tool type memory_20250818 beta messages create",
+      "requested_version": null,
+      "version": null,
+      "section": "Abstract methods a custom memory backend must implement",
+      "locator_note": "Sent without a version parameter. Sources are blob/main. Section source: https://github.com/anthropics/anthropic-sdk-python/blob/main/src/anthropic/lib/tools/_beta_builtin_memory_tool.py. The fenced Python block is the abstract view, create, str_replace, insert, delete, and rename methods on the memory_20250818 backend. The same result's POST /v1/messages entry in api.md does not show a tools list. Copy a memory-backend snippet only from the named section. Context7 did not name a docs release for it.",
+      "usable_for_snippet": true
+    }
+  ],
+  "skipped": [
+    {
+      "name": "python-dotenv",
+      "library_id": null,
+      "reason": "Named on the s8 install line next to anthropic. Not resolved. The direction's client calls are the anthropic package."
+    },
+    {
+      "name": "matplotlib",
+      "library_id": null,
+      "reason": "Named on the s8 install line next to anthropic. Not resolved. The direction's client calls are the anthropic package."
+    },
+    {
+      "name": "Claude Agent SDK",
+      "library_id": null,
+      "reason": "Captures s2 and s5 name the product and link docs. They do not name an installable package. Not resolved."
+    },
+    {
+      "name": "letta-ai/sleep-time-compute",
+      "library_id": null,
+      "reason": "The arXiv capture s4 names https://github.com/letta-ai/sleep-time-compute. That repository was not opened. Not documented."
+    }
+  ],
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said."
+}
