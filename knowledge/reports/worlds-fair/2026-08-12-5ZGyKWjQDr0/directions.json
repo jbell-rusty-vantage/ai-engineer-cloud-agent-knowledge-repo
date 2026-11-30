@@ -1,0 +1,23 @@
+{
+  "video_id": "5ZGyKWjQDr0",
+  "directions": [
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What do OpenAI, Anthropic, and Google document for ChatGPT, Claude, and Gemini consumer memory—saved facts, running profiles, conversation search, visibility, and update behavior—and which of Shlok Khemani's version claims do those pages support? Include his Claude-memory post and the RAG paper only as the method he says those products did not ship.",
+      "entity_ids": ["e1", "o1", "o2", "o4", "p1", "p2", "p4", "p5", "c1", "c2", "c3", "c4", "c5", "paper2", "paper3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "How do Claude Code, OpenClaw, and Hermes Agent document and store memory—markdown files, a heartbeat, knowledge bases, and skills—including the owner/repo, commit or tag, and the file path a snippet could be copied from?",
+      "entity_ids": ["o3", "o6", "o7", "p3", "p6", "p7", "r1", "r2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What does Gwern's Guardian Angels essay claim about one model per person, and which paper, repository, or official training method shows consumer running-profile memory moving into model weights?",
+      "entity_ids": ["e3", "paper1", "m2", "m3"],
+      "depends_on": []
+    }
+  ]
+}
