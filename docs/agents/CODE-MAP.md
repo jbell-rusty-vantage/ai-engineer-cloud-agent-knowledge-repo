@@ -11,6 +11,7 @@ Paths below are repository-relative. Use the task routes, then search the module
 - Refresh a schema projection: [schema-projection](#schema-projection)
 - Choose a research video: [video-selection](#video-selection)
 - Write a research report bundle: [knowledge-reports](#knowledge-reports)
+- Complete one World's Fair video report: [knowledge-reports](#knowledge-reports) → [environment](#environment)
 
 ## Modules
 
@@ -70,8 +71,8 @@ No module-specific architecture document registered. Do not infer a design decis
 
 Checks pinned environment tooling and optional secret presence.
 
-**Enter:** [`scripts/verify-environment.mjs`](../../scripts/verify-environment.mjs), [`.cursor/environment.json`](../../.cursor/environment.json)
-**Interface:** verify:environment and explicitly authenticated verification.
+**Enter:** [`scripts/verify-environment.mjs`](../../scripts/verify-environment.mjs), [`scripts/storage-context.mjs`](../../scripts/storage-context.mjs), [`.cursor/environment.json`](../../.cursor/environment.json)
+**Interface:** verify:environment, secret checks, and storage:context read-only bucket access.
 **Package:** not a standalone package
 **Export subpaths:** none declared. Declared metadata; build outputs are not read.
 **Declared internal package dependencies:** none declared
@@ -129,8 +130,8 @@ Video qualification and prioritization operating guide.
 
 File-based research tracks and source-attributed report bundles until ingestion is connected.
 
-**Enter:** [`knowledge/README.md`](../../knowledge/README.md)
-**Interface:** Track briefs and the report bundle contract.
+**Enter:** [`knowledge/README.md`](../../knowledge/README.md), [`.agents/skills/worlds-fair-report/SKILL.md`](../../.agents/skills/worlds-fair-report/SKILL.md)
+**Interface:** Track briefs, report bundles, and one World's Fair video report session, newest published first.
 **Package:** not a standalone package
 **Export subpaths:** none declared. Declared metadata; build outputs are not read.
 **Declared internal package dependencies:** none declared

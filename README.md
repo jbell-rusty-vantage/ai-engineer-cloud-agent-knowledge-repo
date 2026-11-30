@@ -67,7 +67,7 @@ No object bytes were copied into this repository.
 
 Skill sources are copied into `.agents/skills` and pinned by `skills-lock.json`. Cursor's cloud environment is defined in `.cursor/environment.json` and `.cursor/Dockerfile`. Codex cloud and Claude Code on the web use the setup script in [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md#setup-script-for-codex-cloud-and-claude-code-on-the-web).
 
-On 2026-11-30, Tavily MCP search and Firecrawl MCP search succeeded. Context7 MCP reported a monthly quota error; `GET https://context7.com/api/v2/libs/search` and `GET https://context7.com/api/v2/context` with `CONTEXT7_API_KEY` returned 200. The shell did not have `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, or `AIENG_DB_*`. Use the MCP servers for Tavily and Firecrawl until `npm run verify:secrets` passes. Commands and the Context7 fallback are in [knowledge/README.md](knowledge/README.md#tools).
+World's Fair report sessions load `.agents/skills/worlds-fair-report/SKILL.md` and read transcripts with `npm run storage:context` (`AIENG_DB_URL` and `AIENG_DB_SECRET_KEY`). `npm run verify:secrets` still requires `AIENG_DB_ADMIN_DSN` for the Postgres research CLI. Use MCP `tavily_search` and `firecrawl_scrape` when those CLIs are not on PATH. Context7 fallback commands are in [knowledge/README.md](knowledge/README.md#tools).
 
 ## Cloud agent setup
 

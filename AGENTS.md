@@ -42,6 +42,7 @@ Read `docs/agents/CODE-MAP.md` for source entrypoints, interfaces, dependencies,
 - Refresh a schema projection: schema-projection
 - Choose a research video: video-selection
 - Write a research report bundle: knowledge-reports
+- Complete one World's Fair video report: knowledge-reports → environment
 
 ### Task routes
 

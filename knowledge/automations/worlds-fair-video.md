@@ -2,7 +2,7 @@
 
 One Cursor automation session completes one video. It writes a source-attributed report bundle and a developer guide, appends the git ledger, and uploads the bundle to Google Drive. It leaves database tables unchanged.
 
-This file is the procedure. The chat prompt points here. Role limits live in `.cursor/agents/intake-analyst.md`, `source-scout.md`, `source-extractor.md`, `docs-specialist.md`, `bundle-verifier.md`, and `drive-transmitter.md`.
+This file is the procedure. The session lead loads `.agents/skills/worlds-fair-report/SKILL.md`. Role limits live in `.cursor/agents/intake-analyst.md`, `source-scout.md`, `source-extractor.md`, `docs-specialist.md`, `bundle-verifier.md`, and `drive-transmitter.md`.
 
 Do not delegate to `research-coordinator`, `entity-selector`, `source-intelligence`, `claim-evidence-specialist`, `evidence-verifier`, `metric-prober`, `intent-builder`, or `timeline-synthesizer`. Those roles are the database mission path in `docs/OPERATING-GUIDE.md`.
 
@@ -20,14 +20,14 @@ Do not delegate to `research-coordinator`, `entity-selector`, `source-intelligen
 
 1. Fetch `origin/main`. List open pull requests. Merge one only when the diff is limited to `knowledge/reports/worlds-fair/`, `knowledge/reports/index.md`, `knowledge/reports/index.json`, and `knowledge/ledger/`, and the bundle matches this procedure. Leave schema, contract, workflow, and procedure diffs open. If merge is blocked, and the pull request is for the video you would otherwise select, check out that branch and finish it. Do not force-push.
 2. Read `knowledge/ledger/videos.jsonl`. The latest line for a `video_id` wins. Resume a video whose status is `researching`, `bundle-ready`, or `merged` before selecting a new one. Finish open direction codes only. A `merged` video with no Drive receipt is a transmit-only resume.
-3. Select the next video only when nothing is open. Re-query. Do not trust a count written in an older document.
-   - Transcript ids are the object names `ai-engineer-transcripts/ai-dot-engineer/<video-id>.txt` in project `supabase-blue-ocean`. Read storage metadata only.
-   - Remove ids whose latest ledger status is `transmitted`.
-   - Read Drive `catalog.md` (`catalog_markdown_file_id` in `knowledge/ledger/drive.json`). Its row order is oldest published first. Pick the first catalog id that still has a transcript and is not transmitted.
-   - When every catalog id is transmitted or has no transcript, pick the remaining transcript with the earliest storage `created_at`. Storage time is not a publication date. Record both.
-   - On 2026-11-30 the bucket held 1,125 transcripts, 191 of them stored after the 2026-08-27 catalog, and none stored after 2026-10-01. Re-query before using those figures.
-   - `public.research_starter_videos` was absent on that date. If a starter table exists when you run, use its publication order for ids that also have a transcript. Still do not write it.
-4. Create `artifacts/runs/<uuid>/`. Read the transcript when the object exists. Read the video description and title from the database when a row exists, otherwise from the Drive video folder and the YouTube page. Absence of a transcript is allowed: write that in the summary and continue from the description.
+3. Select the next video only when nothing is open. Re-query. Do not trust a count written in an older document. Work newest published first.
+   - Create `artifacts/runs/<uuid>/`. Download Drive `catalog.md` (`catalog_markdown_file_id` in `knowledge/ledger/drive.json`) to that run. Do not commit it. Its row order is oldest published first.
+   - Run `npm run storage:context -- queue --catalog=artifacts/runs/<uuid>/catalog.md --ledger=knowledge/ledger/videos.jsonl --output=artifacts/runs/<uuid>/queue.json`.
+   - If `action` is `resume`, continue that video. Do not select another.
+   - If `action` is `select` and `date_basis` is `catalog_published`, use that video. It is the newest catalog `Published` date that still has a transcript at `ai-engineer-transcripts/ai-dot-engineer/<video-id>.txt` and is not transmitted. Same-day rows keep catalog order, later row first.
+   - If `date_basis` is `storage_created_at`, every dated catalog id is transmitted or has no transcript. That selection is the remaining transcript with the latest storage `created_at`. Storage time is not a publication date. Record both.
+   - Re-query the bucket before using any older object count. `public.research_starter_videos` was absent on 2026-11-30. If a starter table exists when you run, keep its `published_at` distinct from storage time. Still do not write it.
+4. Read the transcript from `artifacts/runs/<uuid>/inputs/transcript.txt` after `npm run storage:context -- get`. Read the video description and title from the database when a row exists, otherwise from the Drive video folder and the YouTube page. Absence of a transcript is allowed: write that in the summary and continue from the description.
 5. Run intake, then the continuity gate, then at most five direction teams, then parent synthesis, then an independent verify, then the pull request, then Drive upload.
 
 ## Intake

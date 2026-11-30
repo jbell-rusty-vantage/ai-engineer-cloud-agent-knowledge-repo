@@ -71,10 +71,11 @@
       "summary": "Checks pinned environment tooling and optional secret presence.",
       "entrypoints": [
         "scripts/verify-environment.mjs",
+        "scripts/storage-context.mjs",
         ".cursor/environment.json"
       ],
       "interface": [
-        "verify:environment and explicitly authenticated verification."
+        "verify:environment, secret checks, and storage:context read-only bucket access."
       ],
       "tests": [],
       "constraints": [],
@@ -121,10 +122,11 @@
       "state": "implemented",
       "summary": "File-based research tracks and source-attributed report bundles until ingestion is connected.",
       "entrypoints": [
-        "knowledge/README.md"
+        "knowledge/README.md",
+        ".agents/skills/worlds-fair-report/SKILL.md"
       ],
       "interface": [
-        "Track briefs and the report bundle contract."
+        "Track briefs, report bundles, and one World's Fair video report session, newest published first."
       ],
       "tests": [],
       "constraints": [
@@ -157,6 +159,13 @@
       "task": "Write a research report bundle",
       "modules": [
         "knowledge-reports"
+      ]
+    },
+    {
+      "task": "Complete one World's Fair video report",
+      "modules": [
+        "knowledge-reports",
+        "environment"
       ]
     }
   ]
