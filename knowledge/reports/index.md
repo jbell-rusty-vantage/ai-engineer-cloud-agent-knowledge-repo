@@ -19,3 +19,4 @@
 | [worlds-fair/2026-08-12-XEd_SRVHBgU](worlds-fair/2026-08-12-XEd_SRVHBgU/) | `worlds-fair` | draft | 2026-11-30 | What Adaption's AutoScientist pages, the adaption SDK, Invent a Dataset, and the scaling essay establish about XEd_SRVHBgU |
 | [matthew-berman/2026-11-30-rLqwal-ph7A](matthew-berman/2026-11-30-rLqwal-ph7A/) | `matthew-berman` | draft | 2026-11-30 | What rLqwal-ph7A adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-12-I6aiEf3aEFQ](worlds-fair/2026-08-12-I6aiEf3aEFQ/) | `worlds-fair` | draft | 2026-11-30 | What the talk, NeoCognition's site, and the adjacent lab pages establish about I6aiEf3aEFQ |
+| [worlds-fair/2026-08-12-WiqDvX6isc4](worlds-fair/2026-08-12-WiqDvX6isc4/) | `worlds-fair` | draft | 2026-11-30 | What Engram's pages, the talk essay, and the named papers establish about WiqDvX6isc4 |

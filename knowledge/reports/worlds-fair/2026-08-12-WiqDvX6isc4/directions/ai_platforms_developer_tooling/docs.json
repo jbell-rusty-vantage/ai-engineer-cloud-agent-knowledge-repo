@@ -1,0 +1,60 @@
+{
+  "video_id": "WiqDvX6isc4",
+  "category_code": "ai_platforms_developer_tooling",
+  "libraries": [],
+  "skipped": [
+    {
+      "name": "Engram",
+      "package": null,
+      "library_id": null,
+      "query": "Engram API for agents that learn on large knowledge workspaces setup and configuration",
+      "version": null,
+      "section": null,
+      "snippet_may_copy": null,
+      "query_docs_called": false,
+      "reason": "Captures s1 and s2 name Engram's first product as an API for agents that learn on very large shared knowledge workspaces. They do not name an npm or PyPI package. GitHub organization engram-lab has no public repositories. Context7 search for Engram returned other projects with the same name. None is that API, so no library id resolved and query-docs was not called.",
+      "lookup": {
+        "mcp": {
+          "tool": "resolve-library-id",
+          "libraryName": "Engram",
+          "query": "Engram API for agents that learn on large knowledge workspaces setup and configuration",
+          "result": "Monthly quota exceeded"
+        },
+        "https": {
+          "endpoint": "https://context7.com/api/v2/libs/search",
+          "libraryName": "Engram",
+          "query": "Engram API for agents that learn on large knowledge workspaces setup and configuration",
+          "http_status": 200,
+          "matched_engram_lab_api": false
+        }
+      },
+      "rejected_candidates": [
+        {
+          "id": "/gentleman-programming/engram",
+          "title": "Engram",
+          "reason": "Persistent memory system for AI coding agents. Different project from Engram Lab's workspace API."
+        },
+        {
+          "id": "/hyperengineering/engram",
+          "title": "Engram",
+          "reason": "Central memory service for agent lore. Different project from Engram Lab's workspace API."
+        },
+        {
+          "id": "/get-engram/engram",
+          "title": "Engram",
+          "reason": "Persistent memory service that stores conversation transcripts. Different project from Engram Lab's workspace API."
+        },
+        {
+          "id": "/devops-ia/helm-engram",
+          "title": "Helm Engram",
+          "reason": "Helm chart for Engram Cloud. Different project from Engram Lab's workspace API."
+        },
+        {
+          "id": "/nibzard/engramdb",
+          "title": "EngramDB",
+          "reason": "Agent memory database. Different project from Engram Lab's workspace API."
+        }
+      ]
+    }
+  ]
+}

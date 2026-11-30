@@ -1,0 +1,53 @@
+{
+  "video_id": "WiqDvX6isc4",
+  "category_code": "context_engineering_memory",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded. Search and context calls used the HTTPS API in knowledge/README.md and returned HTTP 200. No served-version header was present.",
+  "libraries": [
+    {
+      "library_id": "/websites/code_claude",
+      "query": "What survives compaction when Claude Code summarizes conversation history to fit the context window",
+      "version": null,
+      "section": "Add summarization instructions to CLAUDE.md for compaction",
+      "locator_note": "Chosen id is the code.claude.com docs library (title Claude Code, versions array empty, index lastUpdateDate 2026-11-21). Section source: https://code.claude.com/docs/en/agent-sdk/agent-loop. It contains a fenced markdown block of summary-preservation instructions. The same query also returned the capture heading What survives compaction from https://code.claude.com/docs/en/context-window as prose with no fence, and a fenced settings.json example under Re-inject context after compaction with SessionStart hook at https://code.claude.com/docs/en/hooks-guide. Copy a snippet only from the named section. Context7 did not name a docs version.",
+      "usable_for_snippet": true
+    },
+    {
+      "library_id": "/websites/developers_openai_api",
+      "query": "Server-side compaction responses compact endpoint encrypted compaction item explicit trigger",
+      "version": null,
+      "section": "POST /v1/responses/compact",
+      "locator_note": "Chosen id is the developers.openai.com API docs library (title OpenAI API, versions array empty, index lastUpdateDate 2026-11-21). Section source: https://developers.openai.com/api/reference/resources/responses/methods/compact. It describes the standalone compact call and includes a request example. The same query also returned Request compaction with an explicit trigger and a POST /v1/responses compaction_trigger example from the captured guide https://developers.openai.com/api/docs/guides/compaction. The literal heading Server-side compaction was not a heading in this result. Example model strings in the result are sample request fields, not a documentation version. Context7 did not name a docs version.",
+      "usable_for_snippet": true
+    },
+    {
+      "library_id": "/websites/opencode_ai",
+      "query": "compaction configuration keys compaction.auto keep.tokens buffer background agents.compaction.model",
+      "version": null,
+      "section": "Settings",
+      "locator_note": "Chosen id is the opencode.ai docs library. This query was sent without a version parameter. Section source: https://opencode.ai/docs/compaction.md. The Settings table lists auto, background, keep.tokens, and buffer. agents.compaction.model is the following Model section on that page, and Configure a separate model for compaction summaries with agents.compaction.model has a fenced jsonc block. Fenced compaction objects are also under Configure automatic context compaction with auto, keep.tokens, and buffer (https://opencode.ai/docs/config.md) and Configure compaction in opencode.jsonc (https://opencode.ai/docs/compaction.md). The library versions array is [\"v2\"] only. A version=v2 probe served https://opencode.ai/v2/docs/compaction and https://opencode.ai/v2/docs/config, which is not the captured https://opencode.ai/docs/compaction page, so v2 is not the version of the Settings section above.",
+      "usable_for_snippet": true
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Claude Code alternate ids",
+      "library_id": "/anthropics/claude-code",
+      "reason": "Resolve succeeded for Claude Code. /websites/code_claude matches the captured code.claude.com docs. Did not query /anthropics/claude-code (repo versions v2.1.39, v2.1.89, v2.1.278, v2.1.274, v2.1.250), /llmstxt/code_claude_llms_txt, /pjbrito/claude-code-docs, or /isamu/claude."
+    },
+    {
+      "name": "OpenAI API alternate ids",
+      "library_id": "/websites/developers_openai_api_reference",
+      "reason": "The captured guide library /websites/developers_openai_api already returned the responses compact section. Did not query the separate reference id, /openai/openai-openapi (spec versions 2.0.0 and 1.3.0), the raw OpenAPI mirror, or /websites/developers_openai_api_reference_resources."
+    },
+    {
+      "name": "OpenCode alternate ids",
+      "library_id": "/anomalyco/opencode",
+      "reason": "OpenCode resolved. Queried the docs library /websites/opencode_ai because the capture is https://opencode.ai/docs/compaction. Did not query the source repo /anomalyco/opencode, the Go project /opencode-ai/opencode, /websites/opencode_ai_zh-cn, or /websites/deepwiki_anomalyco_opencode."
+    },
+    {
+      "name": "Codex",
+      "library_id": null,
+      "reason": "The direction question names Codex. This assignment limits Context7 to the three captured products. No separate Codex library was resolved."
+    }
+  ]
+}
