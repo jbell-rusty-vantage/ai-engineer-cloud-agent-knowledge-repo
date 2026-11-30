@@ -1,0 +1,23 @@
+{
+  "video_id": "XEd_SRVHBgU",
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do Adaption Labs' AutoScientist and Adaptive Data pages, and the adaption Python library docs, establish about the platform's packaging, any official repository, a named case study, and a demonstration?",
+      "entity_ids": ["e1", "o1", "l1", "p1", "p2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What published method, repository, paper, case study, or demonstration supports gradient-free or continuous learning at Adaption Labs, given the talk describes co-optimizing data with the model rather than using the phrase gradient-free?",
+      "entity_ids": ["e1", "o1", "p1", "p2", "l1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "question": "What does Sara Hooker's paper On the Slow Death of Scaling, and the Open LLM Leaderboard, establish about whether pretraining size is still the highest-return axis?",
+      "entity_ids": ["e1", "paper1", "b1"],
+      "depends_on": []
+    }
+  ]
+}
