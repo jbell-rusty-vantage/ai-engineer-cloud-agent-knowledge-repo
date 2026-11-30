@@ -10,7 +10,8 @@ The AI Engineer World's Fair remains one research path. It is no longer the only
 GitHub: [`jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo`](https://github.com/jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo) (public). Durable mission orchestration belongs to Mission Control, which is not connected yet. The schema authority remains [`ai-engineer-db-contract`](https://github.com/jbell-rusty-vantage/agent-engineer-db-contract). While that schema is in development, agents leave database tables unchanged and commit markdown reports plus structured files.
 
 - [Knowledge work](knowledge/README.md): tracks, report bundles, attribution, and tool reach. This is the default for a recurring automation.
-- [Operating guide](docs/OPERATING-GUIDE.md): World's Fair video-mission procedure, used when an assignment explicitly includes that mission work.
+- [Operating guide](docs/OPERATING-GUIDE.md): World's Fair report automation prompt, and the video-mission procedure used when an assignment explicitly includes mission work.
+- [Subagents](docs/SUBAGENT-CONTRACT.md): same-machine roles, inherited Tavily, Firecrawl, and Supabase MCP, and the connector's limit on private bytes.
 - [Environment](docs/ENVIRONMENT.md): variable names, which script reads them, and how to set them.
 - [Entity taxonomy](ENTITY_TAXONOMY.md): entity divisions to preserve inside reports. Table writes wait for ingestion.
 - [Video selection](video-workspace/README.md): World's Fair ranking modes and the pre-mission query playbook.
@@ -19,9 +20,10 @@ GitHub: [`jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo`](https://g
 
 | Track | Use |
 | --- | --- |
-| [`worlds-fair`](knowledge/tracks/worlds-fair.md) | World's Fair talks, transcripts, and conference research |
+| [`worlds-fair`](knowledge/tracks/worlds-fair.md) | World's Fair talks and conference research. The automation starts at the newest public talk |
 | [`frontier-models`](knowledge/tracks/frontier-models.md) | Frontier models, labs, releases, access, and published prices |
 | [`developer-tooling`](knowledge/tracks/developer-tooling.md) | SDKs, frameworks, evals, gateways, editors, and protocols |
+| [`people`](knowledge/tracks/people.md) | One named person from primary sources |
 
 An automation names one track and one question, then commits one bundle under `knowledge/reports/<track>/<YYYY-MM-DD-slug>/`. The bundle contract, template, and empty catalog are in [`knowledge/reports/`](knowledge/reports/README.md). Expected cadence is once a day, or three to four times a week. Each run uses its own bundle id.
 
@@ -50,7 +52,7 @@ Project **supabase-blue-ocean** (`wkythqbofmckbuoothhn`) holds the private World
 
 | Bucket | What is there |
 | --- | --- |
-| `ai-engineer-transcripts` | 1,125 private transcripts at `ai-dot-engineer/<video-id>.txt` (about 20 MB) |
+| `ai-engineer-transcripts` | 1,125 private transcripts at `ai-dot-engineer/<video-id>.txt` (about 20 MB). The connector lists them with `knowledge/tracks/worlds-fair-transcripts.sql` and does not return the text. Upload time is not the talk date |
 | `research-reports` | 5 small private research objects (4,767 bytes) under one tenant prefix, created 2026-09-13 |
 | `ai-engineer-cloud-bucket` | Private mission scratch and intents, including `missions/ai-engineer-video-u3nofyystay/` |
 | `matthew-berman-transcripts` | 1,095 private transcripts at `matthew-berman/<video-id>.txt`. Inventory and download command: [`knowledge/corpora/matthew-berman/`](knowledge/corpora/matthew-berman/README.md) |
@@ -74,8 +76,8 @@ On 2026-11-30, Tavily MCP search and Firecrawl MCP search succeeded. Context7 MC
 
 1. Install the provider's GitHub app for this repository.
 2. Create an environment for it. Cursor uses `.cursor/environment.json`. Codex cloud and Claude Code on the web use the setup script in `docs/ENVIRONMENT.md`.
-3. Set `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, `AIENG_DB_ADMIN_DSN`, `AIENG_DB_URL`, and `AIENG_DB_SECRET_KEY` in the provider's environment settings when the research CLI or the CLIs need them. See [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md).
-4. Configure Supabase, Tavily, Firecrawl, Context7, and GitHub MCP servers in the provider when those are the access path.
+3. Set `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, `AIENG_DB_ADMIN_DSN`, `AIENG_DB_URL`, and `AIENG_DB_SECRET_KEY` in the provider's environment settings when the research CLI or the CLIs need them. See [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md). This config-as-code environment does not inject them. The report automation uses MCP instead.
+4. Configure Supabase, Tavily, Firecrawl, Context7, and GitHub MCP servers in the provider. Same-machine subagents inherit the parent's servers. See [docs/SUBAGENT-CONTRACT.md](docs/SUBAGENT-CONTRACT.md).
 5. Start an agent and ask it to run `npm run verify:environment`. Run `npm run verify:secrets` when the CLI needs authenticated access.
 
 ## Report assignment

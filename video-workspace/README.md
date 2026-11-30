@@ -1,6 +1,8 @@
 # Video selection workspace
 
-This file is the World's Fair video track. Other research directions, report bundles, and the private transcript bucket locator live in [`knowledge/`](../knowledge/README.md). Use the commands below when the assignment is a World's Fair video mission.
+This file is the World's Fair video-mission track. Other research directions, report bundles, and the private transcript bucket locator live in [`knowledge/`](../knowledge/README.md). Use the commands below when the assignment explicitly includes mission work.
+
+The report automation is a different order. It starts at the newest public talk and is pasted from [`docs/OPERATING-GUIDE.md`](../docs/OPERATING-GUIDE.md#worlds-fair-report-automation). It uses the Supabase connector, Tavily, and Firecrawl, and it does not run the commands below. Those commands need `public.research_starter_videos` and `AIENG_DB_*`. On 2026-11-30 the starter table was absent and this environment did not inject the secrets. Subagent rules are in [`docs/SUBAGENT-CONTRACT.md`](../docs/SUBAGENT-CONTRACT.md).
 
 This workspace is the durable policy and query entry point for choosing one research video. Candidate data stays in Postgres and is queried at run time; do not commit a soon-stale queue snapshot as operational truth.
 
@@ -52,7 +54,7 @@ The first bounded run remains `dQmseZ6kz8w`. It is nearly the oldest eligible it
 - `chronology`: timeline backfill; heavily favors oldest unpublished work while retaining a small continuity signal.
 - `entity-cluster --entity=<normalized-name>`: an explicitly declared campaign such as `anthropic`, `github`, or `ai engineer`.
 
-Do not use newest-first by default. It starves the historical timeline. Do not use likes or views as the primary key; they are age-biased, topic-biased, and do not measure research value. Do not let parallel cron workers independently choose: the scheduler should rank once, assign distinct IDs, and pass each worker an explicit video or mission scope.
+Do not use newest-first for this mission ranking. It starves the historical timeline. The report automation uses newest publication time because that assignment is one current talk per run, not a timeline backfill. Do not use likes or views as the primary key; they are age-biased, topic-biased, and do not measure research value. Do not let parallel cron workers independently choose: the scheduler should rank once, assign distinct IDs, and pass each worker an explicit video or mission scope.
 
 ## Query playbook
 

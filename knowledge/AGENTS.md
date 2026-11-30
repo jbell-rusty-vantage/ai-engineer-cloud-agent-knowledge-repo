@@ -1,6 +1,6 @@
 Research tracks, report bundles, and source-attribution rules live in this directory. Read `README.md` before a knowledge run.
 
-World's Fair video missions stay in `video-workspace/` and `docs/OPERATING-GUIDE.md`. A report assignment leaves database tables unchanged. Private Storage object bytes stay in the bucket.
+World's Fair video missions stay in `video-workspace/` and `docs/OPERATING-GUIDE.md`. The report automation and the subagent contract are in `docs/SUBAGENT-CONTRACT.md`. A report assignment leaves database tables unchanged. Private Storage object bytes stay in the bucket. The Supabase connector lists objects and does not return the file text.
 
 
 <!-- BEGIN GENERATED: semantic-map -->

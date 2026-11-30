@@ -121,6 +121,7 @@ Video qualification and prioritization operating guide.
 
 **Architecture and detailed docs:**
 
+- [reference] [`docs/SUBAGENT-CONTRACT.md`](../../docs/SUBAGENT-CONTRACT.md) — Subagent placement, inherited MCP servers, and Supabase connector limits
 - [reference] [`docs/OPERATING-GUIDE.md`](../../docs/OPERATING-GUIDE.md) — Operating guide: procedures, supervised run prompts, invariants
 
 ## knowledge-reports
@@ -143,4 +144,5 @@ File-based research tracks and source-attributed report bundles until ingestion 
 
 - [reference] [`README.md`](../../README.md) — Purpose, tracks, tooling, and report bundles
 - [accepted] [`knowledge/README.md`](../../knowledge/README.md) — Research tracks, report bundles, and attribution rules
+- [reference] [`docs/SUBAGENT-CONTRACT.md`](../../docs/SUBAGENT-CONTRACT.md) — Subagent placement, inherited MCP servers, and Supabase connector limits
 <!-- END GENERATED: semantic-map -->
