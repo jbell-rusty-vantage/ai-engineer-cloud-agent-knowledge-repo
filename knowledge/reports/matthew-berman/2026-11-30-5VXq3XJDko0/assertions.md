@@ -1,0 +1,54 @@
+# Assertions
+
+`published_on` is 2023-02-19 because the opened watch page shows Uploaded at 2023-02-19, and `datePublished` and `uploadDate` are both `2023-02-19T07:01:07-08:00`. The Published at field is empty. Claims about what the speaker says use the stored caption object. Claims about current plans use the SOUNDRAW pricing page and the Dreamtonics product page, both retrieved on 2026-11-30 and undated relative to the upload. Claims about MusicLM use the arXiv abstract submitted on 26 Jan 2023 and the examples page, which has no publication date of its own. `c45` and `c47` keep the 2026 prices off the upload date. `c48` keeps the host's "white paper" and "not even Alpha" lines distinct from the paper and the examples page.
+
+- `c1` is asserted from s1 at the opening. He names three levels.
+- `c2` is asserted from s1 at the first product. The caption spelling is sound draw dot IO.
+- `c3` is asserted from s1 at the mood options. The caption word for the control is move.
+- `c4` is asserted from s1 at the energy segments.
+- `c5` is asserted from s1 at Pro mode and the advanced details.
+- `c6` is asserted from s1 at Latin Pop, hip-hop, and the procedural reminder.
+- `c7` is asserted from s1 at themes, length, and tempo.
+- `c8` is asserted from s1 at the share link and the mid journey seed comparison.
+- `c9` is asserted from s1 at the download line. The spoken price is 16 a month, with no currency word.
+- `c10` is asserted from s1 at the pricing options. He says unlimited and bookmarks are free, and he says 16.99 per month with up to 50 songs per day.
+- `c11` is asserted from s1 at the second product. The first contiguous caption is synthesizer fee.
+- `c12` is asserted from s1 at the lyric request. The caption form is chat GPT.
+- `c13` is asserted from s1 at the line that ends on synthesizer and the next line that begins with V. He says he purchased it and that a basic version is stripped down.
+- `c14` is asserted from s1 at Natalie.
+- `c15` is asserted from s1 at the demo judgment. The lyric source there is captioned Chachi BT.
+- `c16` is insufficient because both sides of the past-lives contrast are spelled the same way.
+- `c17` is asserted from s1 at the vocal controls, including breathiness and gender.
+- `c18` is asserted from s1 at the line that drops the sound draw track under the vocals.
+- `c19` is asserted from s1 at dream tonics, Solaria, Buena, the count of 17, and the later dreamtonics spelling.
+- `c20` is asserted from s1 at the one-genre future line.
+- `c21` is asserted from s1 at the music LM intro. The comparison is captioned chat gbt.
+- `c22` is asserted from s1 at the white-paper lines. The early-stage wording is split across a line that ends on not and a line that begins even Alpha.
+- `c23` is asserted from s1 at the arcade caption he reads. He says Fast Pace and simple crashes or drum rolls.
+- `c24` is asserted from s1 at the reggaeton example.
+- `c25` is asserted from s1 at the authors and data-set lines. The captions do not speak the names.
+- `c26` is asserted from s1 at story mode. The conditioning phrase is captioned text prop.
+- `c27` is asserted from s1 at the Bella ciao examples. The caption spelling is acapella.
+- `c28` is asserted from s1 at the public-availability analogy and the painting. The analogy is captioned Chachi PT. The painting is captioned Persistence of memory by Salvador Dali.
+- `c29` is asserted from s1 at the close. He says the page lives on GitHub and that the first two tools are publicly available.
+- `c30` is asserted from s2 at the upload metadata. The title matches the order file. The channel is Matthew Berman. The length is 13:22.
+- `c31` is asserted from s2 at the description and the Links block. The description says MusicLM is like stable diffusion for music. The captions do not say stable diffusion.
+- `c32` is asserted from s2 at the contents timestamps.
+- `c33` is asserted from s3 at the wordmark, the Paid Plans heading, the Black Friday banner, and the 2026 footer. The prices have no publication date.
+- `c34` is asserted from s3 at the five plan blocks. Both dollar figures under each individual plan are printed with /mo. The page does not label which figure is the sale price.
+- `c35` is asserted from s3 because the captured page does not contain a free tier, bookmarks, a 50-song daily cap, or the phrase 16 a month.
+- `c36` is asserted from s4 at the title, the company name, the Black Friday 2026 banner, and the footer. The page does not date Studio 2 Pro to the upload.
+- `c37` is asserted from s4 at the 14-day trial, the $99.00 one-time license, the subscription FAQ, and the system requirements.
+- `c38` is asserted from s4 at Natalie, the from-$79 voices, the SOLARIA demo title, and the control list. Buena and a count of 17 are not on the page.
+- `c39` is asserted from s5 at the submission line, the title, and the thirteen authors. The submission date is 26 Jan 2023.
+- `c40` is asserted from s5 at the abstract and the comments. The abstract releases MusicCaps and does not use the host's labels white paper, internally at Google, or Alpha.
+- `c41` is asserted from s6 at the Google Research byline and the paper and dataset links. The page text does not contain white paper, Alpha, or GitHub.
+- `c42` is asserted from s6 at Story Mode and the melody sentence. The page says text prompt.
+- `c43` is asserted from s6 at the arcade and reggaeton captions. The arcade caption says fast-paced and cymbal crashes.
+- `c44` is asserted from s6 at the melody headers, the painting row, and the Instruments section. The painting line uses Salvador Dalí.
+- `c45` is asserted from s1, s2, and s3. The spoken prices, the description names, and the 2026 Creator amounts are different texts.
+- `c46` is asserted from s4. The retrieved page does not contain Buena or a count of 17.
+- `c47` is insufficient because neither product page dates its prices or catalog to 2023-02-19.
+- `c48` is insufficient because the abstract and the examples page do not say whether a visitor could generate MusicLM audio on the upload date, and they do not use the host's internal-only or Alpha wording.
+- `c49` is asserted from s2. The description does not name ChatGPT or those caption forms.
+- `c50` is insufficient because no ChatGPT page, Midjourney page, or mood-control page was opened.
