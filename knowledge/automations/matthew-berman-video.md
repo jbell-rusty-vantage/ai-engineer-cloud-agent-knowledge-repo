@@ -34,7 +34,7 @@ Copy `knowledge/reports/_template/` into `knowledge/reports/matthew-berman/<YYYY
 
 The transcript source uses `storage.project` `supabase-blue-ocean`, `storage.bucket` `matthew-berman-transcripts`, and `storage.object` `matthew-berman/<video-id>.txt`. The locator is that object path. A claim that the video said something is `asserted` against that source. A claim about the world is `asserted` only when a primary page that was opened states it. Otherwise it is `provisional` or `insufficient`.
 
-Append the bundle to `knowledge/reports/index.md` and `knowledge/reports/index.json`.
+Append the bundle to `knowledge/reports/index.md` and `knowledge/reports/index.json`. Append only this bundle's row. A World's Fair session may write those index files during this run. Keep every other track's row, including a row that landed on `origin/main` while this session was running.
 
 ## Ledger line
 
