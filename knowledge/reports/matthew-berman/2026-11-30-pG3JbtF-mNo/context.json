@@ -1,0 +1,111 @@
+{
+  "video_id": "pG3JbtF-mNo",
+  "published_on": "2023-03-03",
+  "published_on_note": "Published at is empty. Uploaded at is 2023-03-03, so published_on is the Uploaded at date. Metadata datePublished and uploadDate are both 2023-03-03T12:03:17-08:00. Storage created_at was not used. The CVPR 2020 citation year, the ECCV 2022 citation year, and the Replicate prices retrieved on 2026-11-30 are not this video date.",
+  "watch_title": "Free AI Photo Tools You Need To Know About",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "06:48",
+  "searches_used": 2,
+  "opens_used": 5,
+  "queries": [
+    "10 cent Arc",
+    "\"10 cent Arc\""
+  ],
+  "searches": [
+    {
+      "query": "10 cent Arc",
+      "tool": "tavily",
+      "include_domains": [
+        "replicate.com"
+      ],
+      "capture_path": "artifacts/runs/2dce7cf9-d9b3-477d-9798-4fd3ea800869/captures/search-01.json",
+      "note": "Domain filter returned unrelated Replicate pages. No photo-restoration model URL for the caption spelling. Snippets were not used as facts."
+    },
+    {
+      "query": "\"10 cent Arc\"",
+      "tool": "tavily",
+      "include_domains": [],
+      "capture_path": "artifacts/runs/2dce7cf9-d9b3-477d-9798-4fd3ea800869/captures/search-02.json",
+      "note": "Exact phrase with no domain filter. Results were unrelated pages. No model-card URL. Snippets were not used as facts."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=pG3JbtF-mNo",
+      "tool": "firecrawl",
+      "title": "Free AI Photo Tools You Need To Know About",
+      "retrieved_at": "2026-11-30T20:18:50Z",
+      "capture_path": "artifacts/runs/2dce7cf9-d9b3-477d-9798-4fd3ea800869/captures/youtube-pG3JbtF-mNo.md",
+      "sha256": "9a5a376d326047cde9f1f0bc80f41e004e02fdf7c78dd270ec887ef1e9dd03a5",
+      "note": "Title Free AI Photo Tools You Need To Know About. Channel Matthew Berman, https://www.youtube.com/@matthew_berman. Length field 06:48; metadata duration PT6M49S. Published at empty; Uploaded at 2023-03-03; datePublished and uploadDate 2023-03-03T12:03:17-08:00. Description Links lists five Replicate model URLs. Supports c4 and c53. Supplies the title, channel, and date that c67 says the transcript lacks. The visible title is the order-file title named in c68."
+    },
+    {
+      "url": "https://replicate.com/microsoft/bringing-old-photos-back-to-life",
+      "tool": "firecrawl",
+      "title": "microsoft/bringing-old-photos-back-to-life | Run with an API on Replicate",
+      "retrieved_at": "2026-11-30T20:20:05Z",
+      "capture_path": "artifacts/runs/2dce7cf9-d9b3-477d-9798-4fd3ea800869/captures/replicate-bringing-old-photos-back-to-life.md",
+      "sha256": "0f06d18756ad9296d07eb561ba438502eeb015307a2ab21a7a9000aa072edb79",
+      "note": "Model path microsoft/bringing-old-photos-back-to-life. Inputs: HR, whether the input image is high-resolution, default false; with_scratch, whether the input image is scratched, default false. Example logs name Overall restoration, Face Detection, Face Enhancement, and Blending. Readme cites Bringing Old Photos Back to Life, CVPR 2020 (Oral), authors Ziyu Wan, Bo Zhang, Dongdong Chen, Pan Zhang, Dong Chen, Jing Liao, and Fang Wen, and Old Photo Restoration via Deep Latent Space Translation, arXiv:2009.07047, year 2020. Bo Zhang, Dong Chen, and Fang Wen link to microsoft.com research profiles. The saved capture does not include an official-model flag or a run count. Page states about $0.0093 per run, or 107 runs per $1, and points at other models to try for free. It says predictions typically complete within 42 seconds. It does not document an index-out-of-range error or a pixel-size limit. Supports c75, c76, c77, c78, and c79. The stated run price is the page on 2026-11-30 and is not published_on. His family results and the price on 2023-03-03 stay open."
+    },
+    {
+      "url": "https://replicate.com/cjwbw/bigcolor",
+      "tool": "firecrawl",
+      "title": "cjwbw/bigcolor | Run with an API on Replicate",
+      "retrieved_at": "2026-11-30T20:20:05Z",
+      "capture_path": "artifacts/runs/2dce7cf9-d9b3-477d-9798-4fd3ea800869/captures/replicate-cjwbw-bigcolor.md",
+      "sha256": "5955291587e6e345b226b108c06b770ec4815aca6dc6bfcb602df4f3cfb1e87f",
+      "note": "Description-linked model. Page description is Colorization using a Generative Color Prior for Natural Images. Readme names BigColor, ECCV 2022, as a cog implementation of github.com/KIMGEONUNG/BigColor. Modes are Real Gray Colorization and Multi-modal class vector c. Default input file name is chaplin_1.jpeg. The sample prediction lists five output images. Run cost about $0.037, or 27 runs per $1. Supports c52 and c54. Leaves open c47, c48, c49, c51, c55, and c56: the page does not name Marilyn Monroe, Albert Einstein, or a blue bird."
+    },
+    {
+      "url": "https://replicate.com/arielreplicate/deoldify_image",
+      "tool": "firecrawl",
+      "title": "arielreplicate/deoldify_image | Run with an API on Replicate",
+      "retrieved_at": "2026-11-30T20:20:05Z",
+      "capture_path": "artifacts/runs/2dce7cf9-d9b3-477d-9798-4fd3ea800869/captures/replicate-arielreplicate-deoldify-image.md",
+      "sha256": "519418ff2e5040a1283b6e3a54bced8ada4daa504629eb2f78fd8a523498f053",
+      "note": "Description-linked model. Metadata description is Add colours to old images. Readme heading is DeOldify, called the easiest way to colorize images. Inputs are model_name Artistic or Stable, and render_factor default 35. Run cost about $0.042, or 23 runs per $1. Readme says the most advanced version is at MyHeritage In Color and says try a few images for free there. Example images have no captions. Supports c57 and c59. Leaves open c58, c60, and c61: the page text does not name a workman, a beam, or another title for a photograph."
+    },
+    {
+      "url": "https://replicate.com/tencentarc/gfpgan",
+      "tool": "firecrawl",
+      "title": "GFPGAN by tencentarc - AI Face Restoration Model",
+      "retrieved_at": "2026-11-30T20:20:41Z",
+      "capture_path": "artifacts/runs/2dce7cf9-d9b3-477d-9798-4fd3ea800869/captures/replicate-tencentarc-gfpgan.md",
+      "sha256": "137c5f3c707be009641d8a95afe44b9e5f9f516b52eaaf40347c3b570d58416e",
+      "note": "URL was listed under related models on the Microsoft model page. It is not in the watch-page description. Title is GFPGAN by tencentarc. Readme says GFPGAN aims at a practical algorithm for real-world face restoration and links github.com/TencentARC/GFPGAN and arxiv.org/abs/2101.04061. Inputs include version and scale, default scale 2. Run cost about $0.0025, or 400 runs per $1, on the page retrieved 2026-11-30. That price is not a ten-cent price and is not published_on. The caption spelling 10 cent Arc is not on the page. Leaves c38, c39, c40, c41, c42, and c83 open."
+    }
+  ],
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://replicate.com/google-research/maxim",
+    "https://replicate.com/jingyunliang/swinir",
+    "https://replicate.com/microsoft/bringing-old-photos-back-to-life",
+    "https://replicate.com/cjwbw/bigcolor",
+    "https://replicate.com/arielreplicate/deoldify_image",
+    "https://amzn.to/3GQFexg",
+    "https://amzn.to/3XsnBuC",
+    "https://amzn.to/3HkP1wX",
+    "https://amzn.to/3Xv0TlU",
+    "https://amzn.to/3kyghiH",
+    "https://amzn.to/3QSsHhx",
+    "https://amzn.to/3XMFFQc",
+    "https://amzn.to/3XICOaP",
+    "https://amzn.to/3XMFYKQ",
+    "https://amzn.to/3XOwYF1",
+    "https://amzn.to/3YdNChz",
+    "https://www.youtube.com/@matthew_berman?sub_confirmation=1"
+  ],
+  "unresolved": [
+    "Caption spelling 10 cent Arc: neither search produced a model URL, and no opened page prints that spelling. The opened GFPGAN page names GFPGAN by tencentarc and links github.com/TencentARC/GFPGAN, and states a run price of about $0.0025. It does not say that model is the captioned project.",
+    "Workman sitting on the beam: the deoldify page does not name that photograph or give it another title. Example images are unlabeled.",
+    "Replicate explore collection called image restoration was not opened. No description link or search result named that collection URL. Unnamed upscaling examples in c32 through c37 stay open. Description URLs https://replicate.com/google-research/maxim and https://replicate.com/jingyunliang/swinir were not opened.",
+    "The Microsoft model page does not document an index-out-of-range failure or an input pixel size. His family before-and-after results are not on that page. Marilyn Monroe, Albert Einstein, and the blue bird are not named on the BigColor page."
+  ]
+}
