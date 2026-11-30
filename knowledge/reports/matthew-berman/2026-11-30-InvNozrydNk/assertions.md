@@ -1,0 +1,75 @@
+# Assertions
+
+`published_on` is 2023-02-20 because the opened watch page shows Uploaded at 2023-02-20. The Published at field is empty, and the capture does not include `datePublished` or `uploadDate`. Claims about what the speaker says use the stored caption object. Claims about the current product use the pricing page, the February 18, 2026 help article, and the undated API page, all retrieved on 2026-11-30. Claims about the checkpoint use the Hugging Face model card that calls itself a mirror and spells the deprecated slug `ruwnayml`. `c68` keeps those page figures off the upload date. `c70` keeps the title, the description, and the captions as three texts.
+
+- `c1` is asserted from s1. matthew-berman/InvNozrydNk.txt; Opening, last leonardo.ai video and the reason for a deeper dive..
+- `c2` is asserted from s1. matthew-berman/InvNozrydNk.txt; Opening, growth since the previous leonardo.ai video..
+- `c3` is asserted from s1. matthew-berman/InvNozrydNk.txt; Opening, his suspicion about a future paid version..
+- `c4` is asserted from s1. matthew-berman/InvNozrydNk.txt; Opening, free status with a daily credit cap..
+- `c5` is asserted from s1. matthew-berman/InvNozrydNk.txt; Opening topic sentence, model options and custom training..
+- `c6` is asserted from s1. matthew-berman/InvNozrydNk.txt; Web interface, he points at the FAQs and the health..
+- `c7` is asserted from s1. matthew-berman/InvNozrydNk.txt; FAQ examples, moving Sprites called new to him..
+- `c8` is asserted from s1. matthew-berman/InvNozrydNk.txt; FAQ, what makes a good model, image-count bounds..
+- `c9` is asserted from s1. matthew-berman/InvNozrydNk.txt; FAQ, his look at community-model image counts..
+- `c10` is asserted from s1. matthew-berman/InvNozrydNk.txt; FAQ, what makes a good training set..
+- `c11` is asserted from s1. matthew-berman/InvNozrydNk.txt; FAQ, consistency versus variation..
+- `c12` is asserted from s1. matthew-berman/InvNozrydNk.txt; FAQ, bad data set and his Pokemon duplicate..
+- `c13` is asserted from s1. matthew-berman/InvNozrydNk.txt; FAQ, the good data set example..
+- `c14` is asserted from s1. matthew-berman/InvNozrydNk.txt; Fine-tune models, platform models and the RPG model..
+- `c15` is asserted from s1. matthew-berman/InvNozrydNk.txt; RPG model detail, the image-count readout..
+- `c16` is asserted from s1. matthew-berman/InvNozrydNk.txt; Platform models, deliberate 1.1 praised for detail..
+- `c17` is asserted from s1. matthew-berman/InvNozrydNk.txt; Image detail, metadata he says to copy..
+- `c18` is asserted from s1. matthew-berman/InvNozrydNk.txt; Base-model line, then the turn to community models..
+- `c19` is asserted from s1. matthew-berman/InvNozrydNk.txt; Community models introduction..
+- `c20` is asserted from s1. matthew-berman/InvNozrydNk.txt; Master chief community-model detail readout..
+- `c21` is asserted from s1. matthew-berman/InvNozrydNk.txt; Community models, the Gordon Ramsay and master chief example..
+- `c22` is asserted from s1. matthew-berman/InvNozrydNk.txt; Start of the training demonstration..
+- `c23` is asserted from s1. matthew-berman/InvNozrydNk.txt; Training steps, dataset upload of Marvel characters..
+- `c24` is asserted from s1. matthew-berman/InvNozrydNk.txt; Train-model popup, name, description, and the two resolutions..
+- `c25` is asserted from s1. matthew-berman/InvNozrydNk.txt; Train-model popup, resolution tied to the base model..
+- `c26` is asserted from s1. matthew-berman/InvNozrydNk.txt; Train-model popup, category and the sfw setting..
+- `c27` is asserted from s1. matthew-berman/InvNozrydNk.txt; Train-model popup, instance prompt set to a Marvel character..
+- `c28` is asserted from s1. matthew-berman/InvNozrydNk.txt; End of the training popup, duration and the completion email..
+- `c29` is asserted from s1. matthew-berman/InvNozrydNk.txt; His model list, Marvel characters left untrained..
+- `c30` is asserted from s1. matthew-berman/InvNozrydNk.txt; His model list, the week-old Pokemon set and the FAQ duplicate rule..
+- `c31` is asserted from s1. matthew-berman/InvNozrydNk.txt; His model list, the self-portrait set..
+- `c32` is asserted from s1. matthew-berman/InvNozrydNk.txt; His model list, the murakami set and his rights limit..
+- `c33` is asserted from s1. matthew-berman/InvNozrydNk.txt; Job status tab after the model list..
+- `c34` is asserted from s1. matthew-berman/InvNozrydNk.txt; Generation screen, finding a custom model..
+- `c35` is asserted from s1. matthew-berman/InvNozrydNk.txt; Generation, Chachi PT prompt on the Marvel characters model..
+- `c36` is asserted from s1. matthew-berman/InvNozrydNk.txt; Face-model generation, the James Bond Goldeneye prompt..
+- `c37` is asserted from s1. matthew-berman/InvNozrydNk.txt; Pokemon generation and the pixelation he attributes to the training images..
+- `c38` is asserted from s1. matthew-berman/InvNozrydNk.txt; Favorites, paper art style and browsing a model's images..
+- `c39` is asserted from s1. matthew-berman/InvNozrydNk.txt; Community generation, the Kobe Bryant prompt and the instance prompt..
+- `c40` is asserted from s1. matthew-berman/InvNozrydNk.txt; Close, the three model sources and his expectation that they improve..
+- `c41` is asserted from s1. matthew-berman/InvNozrydNk.txt; Product-name spellings across the opening, the interface, and the close..
+- `c42` is asserted from s1. matthew-berman/InvNozrydNk.txt; Prompt-tool spellings on the Marvel and Pokemon generations..
+- `c43` is asserted from s1. matthew-berman/InvNozrydNk.txt; Training-resolution mapping and the master chief base-model line..
+- `c44` is asserted from s1. matthew-berman/InvNozrydNk.txt; Full caption file, absence of the earlier timeline topics..
+- `c45` is asserted from s1. matthew-berman/InvNozrydNk.txt; Full caption file, credits and minutes without a dollar amount..
+- `c46` is insufficient from s1. The title's Midjourney line and its under-10-minutes line are not in the caption file. The stated training time is about 30 minutes.
+- `c47` is insufficient from s1. He only suspects a paid version very soon, while calling the product free. The captions do not say a paid plan is already on sale.
+- `c48` is insufficient from s1. The words cat category are followed by the characters selection. They do not name a category Cat.
+- `c49` is insufficient from s1. The phrase the newer version 2 does not carry a further numeral. Stable diffusion 2.1 is named only in later lines.
+- `c50` is insufficient from s1. One caption line reads Azure models are training and the next stretch is the job status tab. That line does not identify a vendor.
+- `c51` is insufficient from s1. He says he has trained four models, and he also says the Marvel characters test will not be trained. The file does not count that test among the four.
+- `c52` is asserted from s2. title; Uploaded by; Uploaded at; Published at; Length.
+- `c53` is asserted from s2. description block.
+- `c54` is asserted from s2. description contents list.
+- `c55` is asserted from s3. FREE plan block; footer copyright.
+- `c56` is asserted from s3. Essential, Premium, and Ultimate plan blocks; Fast Tokens comparison row.
+- `c57` is asserted from s3. Starter and Growth plan blocks.
+- `c58` is asserted from s3. FAQ token-reset paragraphs; Personal AI Model Training Limit row; Elements row.
+- `c59` is asserted from s4. article date; Tips and requirements for curating a good Dataset; character-likeness note.
+- `c60` is asserted from s4. Tips and requirements for curating a good Dataset.
+- `c61` is asserted from s4. Start Training step; Base Model advanced setting.
+- `c62` is asserted from s5. Overview.
+- `c63` is asserted from s5. Training the Custom Element parameter list; Generating your images note.
+- `c64` is asserted from s5. The page states both SD_1_0 in the prose and SDXL_1_0 in the example payload. Neither sentence is dropped.
+- `c65` is asserted from s5. training-duration note after the example payload.
+- `c66` is asserted from s6. mirror warning under the title Stable Diffusion v1-5 Model Card.
+- `c67` is asserted from s6. opening checkpoint paragraph; Model Details.
+- `c68` is insufficient from s3, s4, s5. Retrieval on 2026-11-30 and an article date of February 18, 2026 are not the upload date. The 200-credit cap, the 8-to-15 recipe, and the 512/768 mapping stay speech.
+- `c69` is insufficient from s2, s3, s4, s5, s6. The five opens did not include those model, product, or 2.1 pages. Counts and labels he reads stay speech.
+- `c70` is contested from s1, s2. The title, the description, and the captions disagree. The title says under 10 minutes and Midjourney. The description says Midjourney and does not say under 10 minutes. The captions say about 30 minutes and do not say Midjourney. No one duration is asserted.
+- `c71` is asserted from s2. description links.
