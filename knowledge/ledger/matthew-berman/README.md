@@ -9,6 +9,7 @@ This directory is not the World's Fair ledger. Do not append these videos to [`.
 | `catalog.json` | Where the order came from, and the 2026-11-30 full read of the bucket |
 | `publication-order.jsonl` | Oldest upload first. One video id and title per line. The automation does not reorder it |
 | `videos.jsonl` | Session progress. The latest line for a `video_id` wins |
+| `drive.json` | Upload destination. Folder `matthew-berman-bundles`. Not the World's Fair folder |
 
 `videos.jsonl` starts empty. The first session appends a `summarizing` line for index 1, `NH_dgSraJ2Y`.
 

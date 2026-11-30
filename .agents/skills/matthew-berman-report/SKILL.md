@@ -50,25 +50,30 @@ Read it from that file. The command fails on an empty or non-UTF-8 object. `byte
 
 ## Team
 
-Follow [team](references/team.md). Order is fixed: `berman-summarizer`, then `berman-context`, then the parent writes the bundle, then `berman-timeline`.
+Follow [team](references/team.md). Order is fixed: `berman-summarizer`, then `berman-context`, then parent synthesis of the bundle, then `berman-timeline` as part of that synthesis. `berman-drive` runs only after the merge.
+
+The summary of what he says and the research objectives taken from that summary have equal weight. A session that has a context pass and no summary is incomplete. A session that has a summary and no context pass is incomplete when the transcript names something a primary page can settle.
 
 ## Tools
 
 | Role | Tool | Limit |
 | --- | --- | --- |
 | Transcript bytes | `npm run storage:context` | One object, `matthew-berman/<video-id>.txt` |
-| Watch page and primary pages | Tavily, then Firecrawl | Four searches, then the watch page and at most two primary pages |
-| Timeline | Committed claims only | No new search |
+| Research objectives from the transcript | Tavily, then Firecrawl | Five Tavily searches and five Firecrawl opens. One open is the watch page |
+| Timeline | Committed claims only | Written at synthesis. No new search |
+| Drive | `berman-drive` | `knowledge/ledger/matthew-berman/drive.json` only |
 
 A Tavily snippet is a lead. A factual sentence needs a claim, an assertion, and a source that was opened. Save captures under `artifacts/runs/<uuid>/`. Do not commit them.
 
-Do not use `storage:context queue`. That command is the World's Fair catalog. Do not delegate to `intake-analyst`, `source-scout`, `source-extractor`, `docs-specialist`, `bundle-verifier`, `drive-transmitter`, `timeline-synthesizer`, or the mission roles.
+Do not use `storage:context queue`. That command is the World's Fair catalog. Do not delegate to `intake-analyst`, `source-scout`, `source-extractor`, `docs-specialist`, `bundle-verifier`, `drive-transmitter`, `timeline-synthesizer`, or the mission roles. Do not read `knowledge/ledger/videos.jsonl` or upload into `agent-research-bundles`.
 
 ## Finish
 
-Copy `knowledge/reports/_template/` to `knowledge/reports/matthew-berman/<YYYY-MM-DD-video-id>/`. The date in the bundle id is the session date. `published_on` in the report is the watch-page date. Status stays `draft`. Audiences are `course-platform` and `market-research`. Append the bundle to both report indexes. Append the timeline entry. Append a `reported` ledger line. Commit those paths. Open a pull request. Merge it only when the diff stays inside the paths in Start step 1.
+Copy `knowledge/reports/_template/` to `knowledge/reports/matthew-berman/<YYYY-MM-DD-video-id>/`. The date in the bundle id is the session date. `published_on` in the report is the watch-page date. Status stays `draft`. Audiences are `course-platform` and `market-research`. Append the bundle to both report indexes. Append only this bundle's row. Leave every other track's rows in place. Append the timeline entry during synthesis. Append a `reported` ledger line. Commit those paths. Open a pull request. Merge it only when the diff stays inside the paths in Start step 1. If the GitHub merge API returns 403, merge with `git merge --no-ff` and `git push origin main`. That 403 is not a blocked merge. Do not force-push. Do not merge a branch whose diff leaves those paths.
 
-If the session cannot finish, append one `summarizing` line whose `resume_from` is `summary`, `context`, `bundle`, or `timeline`, commit it, and stop.
+After that merge, delegate `berman-drive`. It uploads into the folder in `knowledge/ledger/matthew-berman/drive.json`. Then append a ledger line that keeps status `reported` and adds `drive_folder_id`. Commit and merge that receipt the same way.
+
+If the session cannot finish, append one `summarizing` line whose `resume_from` is `summary`, `context`, `bundle`, `timeline`, or `drive`, commit it, and stop.
 
 ## Automation prompt
 
@@ -77,11 +82,13 @@ Paste this as the Cursor cloud automation prompt. Point the automation at this r
 ```text
 Read AGENTS.md, then load and follow .agents/skills/matthew-berman-report/SKILL.md before any research. This is one Matthew Berman report session on track matthew-berman.
 
-Work oldest upload first. Run npm run storage:context -- berman-next and obey it. Resume a video whose latest ledger status is summarizing before starting a new one. Do one video only.
+Work oldest upload first. Run npm run storage:context -- berman-next and obey it. Read knowledge/ledger/matthew-berman/videos.jsonl only. Do not read knowledge/ledger/videos.jsonl. Resume a video whose latest status is summarizing before starting a new one. Do one video only.
 
-Lead the subagents named in the skill, in order: berman-summarizer, berman-context, then berman-timeline after the bundle is written. Do not delegate to intake-analyst, source-scout, source-extractor, docs-specialist, bundle-verifier, drive-transmitter, timeline-synthesizer, or any mission role.
+Before selecting, fetch origin and inspect open pull requests. Merge a branch only with git merge --no-ff and git push origin main, and only when its diff is limited to knowledge/reports/matthew-berman/, knowledge/reports/index.md, knowledge/reports/index.json, knowledge/ledger/matthew-berman/videos.jsonl, knowledge/timeline/matthew-berman.md, and knowledge/timeline/matthew-berman.jsonl. The GitHub merge API returns 403 with this token. That 403 is not a blocked merge. Do not force-push. Leave a branch open when it touches knowledge/reports/worlds-fair/, knowledge/ledger/videos.jsonl, knowledge/ledger/drive.json, or knowledge/ledger/handoffs/. If a previous Matthew Berman branch is unfinished, check it out and finish that video. Merge this session's own pull request the same way, then upload to Drive.
 
-Read the transcript from bucket matthew-berman-transcripts with npm run storage:context -- get. The object is matthew-berman/<video-id>.txt. AIENG_DB_URL and AIENG_DB_SECRET_KEY are the storage client. Do not require AIENG_DB_ADMIN_DSN. Do not write Supabase tables. Do not run storage:context queue, progress seed, progress claim, intent submit, intent execute, or --apply.
+Lead only these subagents, in order: berman-summarizer, berman-context, then synthesis. During synthesis write the bundle and delegate berman-timeline. After the merge, delegate berman-drive. Do not delegate to intake-analyst, source-scout, source-extractor, docs-specialist, bundle-verifier, drive-transmitter, timeline-synthesizer, or any mission role.
 
-The context pass is four Tavily searches at most, then Firecrawl on the YouTube watch page and at most two primary pages. Append one entry to knowledge/timeline/matthew-berman.md and knowledge/timeline/matthew-berman.jsonl. Write the draft bundle under knowledge/reports/matthew-berman/, append knowledge/ledger/matthew-berman/videos.jsonl, and open the pull request. If you cannot finish, append one summarizing ledger line, commit it, and stop. Do not start a second video. Do not print secrets, transcript text, or private object bytes. Do not mark the bundle accepted.
+Read the transcript from bucket matthew-berman-transcripts with npm run storage:context -- get. The object is matthew-berman/<video-id>.txt. The summary of what he says has equal weight with the research. berman-context may make at most five Tavily searches and five Firecrawl opens, chosen from research objectives in that summary. One Firecrawl open is the YouTube watch page. AIENG_DB_URL and AIENG_DB_SECRET_KEY are the storage client. Do not require AIENG_DB_ADMIN_DSN. Do not write Supabase tables. Do not run storage:context queue, progress seed, progress claim, intent submit, intent execute, or --apply.
+
+Write the draft bundle under knowledge/reports/matthew-berman/. Append the timeline at synthesis to knowledge/timeline/matthew-berman.md and knowledge/timeline/matthew-berman.jsonl. Append knowledge/ledger/matthew-berman/videos.jsonl. Upload only into the folder in knowledge/ledger/matthew-berman/drive.json, which is matthew-berman-bundles. Do not upload into agent-research-bundles. If you cannot finish, append one summarizing ledger line, commit it, and stop. Do not start a second video. Do not print secrets, transcript text, or private object bytes. Do not mark the bundle accepted.
 ```

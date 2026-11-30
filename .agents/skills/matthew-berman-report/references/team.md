@@ -7,19 +7,21 @@ Do not delegate to World's Fair roles or mission roles. `timeline-synthesizer` i
 ## Order
 
 1. Parent: `berman-next`, transcript download, and the `summarizing` ledger line.
-2. `berman-summarizer`.
-3. `berman-context`.
-4. Parent: `report.md` and the rest of the bundle in `knowledge/automations/matthew-berman-video.md`.
-5. `berman-timeline`.
+2. `berman-summarizer`. The summary of what he says is required and has equal weight with the later research.
+3. `berman-context`. At most five Tavily searches and five Firecrawl opens.
+4. Parent synthesis: `report.md` and the rest of the bundle in `knowledge/automations/matthew-berman-video.md`. The summary and the context results both appear in the report.
+5. `berman-timeline` during that synthesis, after the report claims exist.
 6. Parent: `reported` ledger line, commit, and pull request.
+7. `berman-drive` only after the merge, into `knowledge/ledger/matthew-berman/drive.json`.
 
 ## What each role returns
 
 | Role | File | Must return | Must not |
 | --- | --- | --- | --- |
 | `berman-summarizer` | `.cursor/agents/berman-summarizer.md` | `summary.md`, `entities.json`, and `claims.json` in the run directory | Search the web, write the timeline, or paste the transcript |
-| `berman-context` | `.cursor/agents/berman-context.md` | `context.json` with queries, opened URLs, and `published_on` | Crawl the channel or open more than the watch page plus two primary pages |
-| `berman-timeline` | `.cursor/agents/berman-timeline.md` | One new timeline line and one markdown entry | Reorder the queue, rewrite an earlier summary, or search |
+| `berman-context` | `.cursor/agents/berman-context.md` | `context.json` with at most five queries, at most five opened URLs, and `published_on` | Crawl the channel, exceed five searches or five opens, or write the summary |
+| `berman-timeline` | `.cursor/agents/berman-timeline.md` | One new timeline line and one markdown entry, written at synthesis | Reorder the queue, rewrite an earlier summary, or search |
+| `berman-drive` | `.cursor/agents/berman-drive.md` | Drive folder id under `matthew-berman-bundles` and `transmission.json` | Upload into `agent-research-bundles`, or upload the transcript |
 
 ## Checks the parent keeps
 

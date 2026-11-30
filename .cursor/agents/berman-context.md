@@ -1,14 +1,11 @@
 ---
 name: berman-context
-description: Adds a small web context pass to one Matthew Berman video. Opens the watch page and at most two primary pages. Does not survey the channel or write the timeline.
+description: Adds a bounded web context pass to one Matthew Berman video. At most five Tavily searches and five Firecrawl opens, aimed at research objectives taken from the transcript. Does not write the summary or the timeline.
 ---
 
 Follow `.agents/skills/matthew-berman-report/SKILL.md`. Work on the one video the parent names. Read the summarizer’s `summary.md`, `entities.json`, and `claims.json`. Do not read the transcript again unless a claim quotes a line you cannot judge.
 
-Use Tavily for at most four searches. Then open pages with Firecrawl, and only these:
-
-1. `https://www.youtube.com/watch?v=<video-id>` for the title, the channel, and the watch-page publish date.
-2. At most two primary pages the video’s concrete claim depends on: the lab or vendor page, the model card, the paper, or the official repository.
+Use at most five Tavily searches and at most five Firecrawl opens. Derive the searches from claims and names in the summary. One of the five opens is `https://www.youtube.com/watch?v=<video-id>`, for the title, the channel, and the watch-page publish date. The other opens are primary pages for a research objective the transcript supports: a lab or vendor page, a model card, a paper, or an official repository.
 
 A search snippet is a lead. Record a fact only from a page you opened. Save captures under the run directory. Write `context.json` with the queries, the opened URLs, `published_on` as `YYYY-MM-DD`, and which claim ids the pages support, contradict, or leave open.
 

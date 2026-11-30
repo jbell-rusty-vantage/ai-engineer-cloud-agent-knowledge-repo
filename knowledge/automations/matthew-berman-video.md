@@ -51,13 +51,22 @@ Append one JSON object per line to `knowledge/ledger/matthew-berman/videos.jsonl
 | `run_id` | UUID for the session |
 | `resume_from` | `summary`, `context`, `bundle`, or `timeline` while `summarizing` |
 | `pr_url` | Pull request for this attempt |
+| `drive_folder_id` | Per-video folder inside `matthew-berman-bundles`, after upload |
 | `recorded_at` | ISO-8601 time of this line |
 
 Write `summarizing` before the context pass. Write `reported` only after the timeline entry exists. `blocked` means this video cannot be summarized from the stored object or the watch page, and the session must stop rather than skip to the next index.
 
+## Context limit
+
+`berman-context` gets five Tavily searches and five Firecrawl opens. The searches come from the summary. One open is the watch page. The summary of what he says is a required part of `report.md` and has equal weight with those research objectives.
+
 ## Timeline
 
-`berman-timeline` appends to `knowledge/timeline/matthew-berman.jsonl` and `knowledge/timeline/matthew-berman.md`. One video, one entry, after the previous index. The entry cites the bundle and the claim ids. It records `published_on` separately from any event date the video talks about.
+`berman-timeline` runs at synthesis, after the report claims exist. It appends to `knowledge/timeline/matthew-berman.jsonl` and `knowledge/timeline/matthew-berman.md`. One video, one entry, after the previous index. The entry cites the bundle and the claim ids. It records `published_on` separately from any event date the video talks about.
+
+## Drive
+
+After the merge, `berman-drive` uploads the committed bundle into the folder named by `knowledge/ledger/matthew-berman/drive.json`. That folder is `matthew-berman-bundles`. It is not `agent-research-bundles`. Do not read `knowledge/ledger/drive.json` for this upload.
 
 ## Handoff
 

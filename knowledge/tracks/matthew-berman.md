@@ -38,7 +38,7 @@ The watch page for the video in the session is the source for `published_on`. Th
 
 ## Source preference
 
-Prefer the stored transcript for what the video says. Prefer the watch page for the title and publish date. Prefer the lab, vendor, paper, or official repository for a concrete claim about a model, product, or price. A search snippet does not settle a claim. One video gets four searches and at most two of those primary pages besides the watch page.
+Prefer the stored transcript for what the video says. That summary has equal weight with the research that follows it. Prefer the watch page for the title and publish date. Prefer the lab, vendor, paper, or official repository for a concrete claim about a model, product, or price. A search snippet does not settle a claim. One video gets five Tavily searches and five Firecrawl opens. One open is the watch page.
 
 ## Boundaries
 
