@@ -12,7 +12,7 @@ Do not delegate to `research-coordinator`, `entity-selector`, `source-intelligen
 4. For each direction, in order: `source-scout`, `source-extractor`, `docs-specialist`. Independent directions run together.
 5. Parent: `report.md`, `guide.md`, and the bundle files in `knowledge/automations/worlds-fair-video.md`.
 6. `bundle-verifier`. This deployment did not write the guide. The parent applies its rejections.
-7. Parent: commit, pull request, and merge by pushing to `main` when the diff stays on the allowed paths. The GitHub merge API returns 403. Use [merge](merge.md).
+7. Parent: confirm `gh api user` is `jbell-rusty-vantage`, then commit, open a pull request, and merge by pushing to `main` when the diff stays on the allowed paths. Use [merge](merge.md). A 401 or a 403 from GitHub means the branch has not landed.
 8. `drive-transmitter` only after that merge.
 9. Parent: append the `transmitted` ledger line and merge that receipt.
 
