@@ -1,0 +1,162 @@
+{
+  "video_id": "I3bpdgFJCUY",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The opening says Ben Holmes is developer relations lead at Warp, and the close says developer relations at Warp. That is name plus organization."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "catalog.md row I3bpdgFJCUY titles the talk LLM Knowledge Bases: a practical guide \u2014 Ben Holmes, Warp, in AI Platforms & Developer Tooling, organization Warp, Published 2026-08-12."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "queue.json selected.storage_created_at is 2026-08-14T02:59:15.565Z and selected.published_on is 2026-08-12."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The enrich-note walkthrough stamps a time, uses a tag reference list, says to be reluctant to add tags because Claude invents them, names Exa when a harness has no web search, and finds related notes by key-term file search."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The wiki section credits an Andre Carpathy gist, calls it an idea, and says to search that name plus wiki. That points at Andrej Karpathy's llm-wiki gist, not a surname-only match to someone else."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The automation section names oz.dev, schedules, and Slack or iMessage triggers, syncs markdown with the Obsidian headless CLI, treats Docker as needed only if you need it, and contrasts Codex automations that need the laptop open. The close pairs oz.dev with warp.dev/os."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "He says about 200 words per minute by his belief, names Handy as open source and on device, describes Voice Inc at about a $20 lifetime update fee with a hotkey and a mobile app, and asks the room about Whisper Flow subscriptions."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The Hubble README says it is a free, open-source notetaking app for you and your agents, backed by Markdown and HTML, and the Compile from source block is pnpm install plus the three pnpm bundle:desktop commands."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The skills README install line is npx skills add bholmesdev/llm-knowledge-base-skills, and the expected vault layout is raw/, wikis/, and tags.md with the stated roles."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "enrich-note skips a note whose frontmatter already has enrichedAt, then stamps enrichedAt, reads tags.md, says to reuse a fitting tag and be reluctant to add tags, and allows web research for a source URL."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The gist body dated April 4, 2026 calls itself an idea file to copy to an agent, defines immutable raw sources, an LLM-written wiki, and a schema, and says it describes the idea rather than one implementation. The only code repository in that idea text is tobi/qmd. The mechanism is in the gist, not an abstract."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The Handy README How It Works section says a shortcut records speech and local Whisper models or Parakeet V3 transcribe it on the computer, without sending audio to the cloud."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The post is dated Published Jul 6, 2026, calls oz.dev Warp's cloud hosting platform, says each scheduled run pulls the vault into a cloud sandbox, runs enrich or wiki refresh, and pushes the results back, and points live visualizations at Hubble."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The hubble.md headline is The best notepad for you and your agents, the download link is the desktop-v0.4.0 x86_64 AppImage, and the capture shows no commit SHA."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "visualizations/thought-constellation.html is titled Thought Constellation, its script calls hubble.files.list and hubble.files.safeRead, and the blob page shows latest commit 4aff8a137c6131c20ded84534fe7783c7e5ac2bb."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "setup-oz-automations sections 2 and 3 create a personal environment with warpdotdev/dev-base:latest-agents, install obsidian-headless, sync with ob sync-setup and ob sync, and schedule Enrich notes loop at 0 8 * * * and Refresh wikis at 0 8 * * 1, both on kimi-k26-fireworks."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "Obsidian Help says Headless is in open beta, requires Node.js 22 or later, shows npm install -g obsidian-headless and ob login, and says Headless runs with no desktop app while Obsidian CLI controls the desktop app."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The Headless Sync page says the headless client syncs vaults for CI pipelines, agents, and automated workflows, and Quick start says not to use desktop app Sync and Headless Sync on the same device."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The Oz blog says environments are Docker containers plus git repos plus startup commands, and that the agent then runs in a cloud environment powered by Docker. The captured article body does not print that post's publication date."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The newsroom note is datelined February 10, 2026, says Oz moves agents into sandboxed cloud environments powered by Docker, and says Warp is used by over 700,000 developers."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "Scheduled Agents says they run in the background on Warp's infrastructure, each run starts from a clean session, and oz schedule create requires a name, a cron schedule, and a prompt or skill."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The quickstart step 1 creates a schedule from the Oz web app Schedules page and selects github-bug-report-triage, which is not the vault enrich skill."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The environment configuration page lists a publicly accessible Docker image under Prerequisites, and the CLI section is oz environment create with --docker-image."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The oz-agent-worker README lists Docker, Direct, Kubernetes, and Command backends, and the Docker (Recommended) section is how the worker gets a Docker daemon for task containers."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The Oz product page heading is Building an AI teammate that wrote 54% of its own code, and the sentence says Rectangle Health used Warp to build Rex, a teammate who lives in Slack, connects to Jira, and writes 35,000 lines of code each week. That page is a coding teammate, not the notes vault."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "OpenAI's February 2, 2026 post says Codex app Automations combine instructions with optional skills and run on a schedule, and that OpenAI is building cloud-based triggers so Codex can run not just when the computer is open."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The obsidianmd/obsidian-headless README describes a headless client for Obsidian Sync and Obsidian Publish and requires Node.js 22 or later."
+    },
+    {
+      "snippet_id": "sn1",
+      "reason": "The pnpm install and bundle:desktop block is the Compile from source block in the Hubble README capture, and that page attributes README.md to commit d0368ce573582b1fbafff84c38a4c5dc70ac8bcb."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "npx skills add bholmesdev/llm-knowledge-base-skills is the Install block in the skills README capture at commit 8b36c37ada068d69d2292fbc55fd5532bdec0a73."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "The raw/, wikis/, and tags.md tree matches the Expected vault layout block in that same README capture and commit."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The Related wikilink example matches skills/enrich-note/SKILL.md in the capture at commit fd986639b599e7ebb70663d8d4d7a93400881831."
+    },
+    {
+      "snippet_id": "sn5",
+      "reason": "grep \"^## \\[\" log.md | tail -5 matches the indexing section of llm-wiki.md in the gist capture at commit ac46de1ad27f92b28ac95459c782c07f6b8c964a."
+    },
+    {
+      "snippet_id": "sn6",
+      "reason": "npm install -g obsidian-headless is the Install command in the Obsidian Headless help capture."
+    },
+    {
+      "snippet_id": "sn7",
+      "reason": "ob login is the Log in command in that same Headless help capture."
+    },
+    {
+      "snippet_id": "sn8",
+      "reason": "The oz environment create block matches section 2 of skills/setup-oz-automations/SKILL.md at commit 28ac652395adb0522899594b86ce86156ac08695."
+    },
+    {
+      "snippet_id": "sn9",
+      "reason": "Both oz schedule create blocks match section 3 of that same skill file and commit, including the crons, kimi-k26-fireworks, and the two skill names."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "Parent rewrote the sentence to the wording the verifier found in the recording. The recording says today's subject is LLM knowledge bases, after mentioning Warp's terminal and a cloud platform for building software, and it names Hubble then hub.md. It never says software-factory."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "Parent rewrote the sentence to the wording the verifier found in the recording. The recording says the graph is HTML and Tailwind inside the notes app and that an agent builds it. A later chart is about a habit and is inside the app, but that passage does not say the habit chart is HTML and Tailwind."
+    }
+  ],
+  "rejected": [],
+  "parent_corrections": [
+    "c4",
+    "c9"
+  ]
+}
