@@ -1,0 +1,64 @@
+{
+  "role": "bundle-verifier",
+  "video_id": "aeTb5BdmTTc",
+  "bundle_id": "2026-08-11-aeTb5BdmTTc",
+  "run_id": "269552dc-608b-46b1-b34d-2f919fac2972",
+  "checked_at": "2026-11-30T22:10:00Z",
+  "scope": "Every claim in claims.jsonl and every snippet in snippets.jsonl, checked against the direction captures. Live Firecrawl re-fetch of the talk page, the Claude Code skills page, and the Agent Skills specification. guide.md was not rewritten.",
+  "accepted_count": 27,
+  "rejected_count": 1,
+  "accepted": [
+    "tr-c1",
+    "ah-c1",
+    "ah-c2",
+    "ah-c3",
+    "ah-c4",
+    "ah-c5",
+    "ah-c6",
+    "ah-c7",
+    "ah-c8",
+    "ah-c9",
+    "ah-c10",
+    "ah-c11",
+    "ah-c12",
+    "ah-c13",
+    "ah-c14",
+    "ah-c15",
+    "mem-c1",
+    "mem-c2",
+    "mem-c3",
+    "mem-c4",
+    "mem-c5",
+    "mem-c6",
+    "mem-c8",
+    "mem-c9",
+    "mem-c10",
+    "mem-c11",
+    "mem-c12"
+  ],
+  "rejected": [
+    {
+      "claim_id": "mem-c7",
+      "reason": "The Q&A on the talk page says the 20\u201325K startup tokens and the 40\u201350K warning are diagnostic expectations, not universal thresholds; the sentence that those figures are illustrative and not a model's context limit or a measured benchmark applies only to the earlier 500K, 750K, and million-token example."
+    }
+  ],
+  "snippets_accepted": [
+    "mem-sn1",
+    "mem-sn2"
+  ],
+  "snippets_rejected": [],
+  "notes": {
+    "ah-c1": "The YouTube capture's visible upload line is Uploaded at 2026-08-11. The Published at line is empty. The claim uses the upload line, which matches the catalog Published date 2026-08-11.",
+    "ah-c5": "The talk essay says ShipIt's endpoint was review readiness, not automatic production deployment, and that it often ran for more than an hour.",
+    "ah-c8": "Contested statement is accurate: the YouTube description says roughly 4,500 open issues, the essay says roughly 400\u2013500, and the watch-page transcript says like 4 or 500 issues.",
+    "mem-c1": "The memory page says target under 200 lines per CLAUDE.md file because longer files consume more context and reduce adherence, and that Claude Code skips a file over 4 MiB and loads none of it.",
+    "mem-c2": "Live skills page contains the exact sentence Keep SKILL.md under 500 lines. Move detailed reference material to separate files.",
+    "mem-sn2": "Live specification directory tree matches the snippet body, including the SKILL.md, scripts, references, assets, and ellipsis lines.",
+    "mem-c4": "The specification says a skill directory contains at minimum a SKILL.md, name is max 64 characters, description is max 1024 characters, and the main SKILL.md stays under 500 lines.",
+    "mem-c6": "The talk essay Q&A says an approximately 100-line SKILL.md limit was a team convention, not a platform limit, with runbook pointers in comments and CLAUDE.md or AGENTS.md as a thin index.",
+    "mem-c8": "The GitHub capture shows branch main and commit e4bb5d960d87126ff3b3a8af1a104b7db67560ba dated Nov 16, 2026, and says each skill is a folder with a SKILL.md file.",
+    "mem-c9": "The abstract defines Progressive Disclosure as a concise root file that points agents to supporting resources on demand and links https://github.com/zhiyuchen-ai/skill-juror. The claim quotes that definition; it does not use the abstract as the method explanation. The guide attributes the mechanism to the docs.",
+    "division": "YouTube title says Amazon AGI Lab. The speaker page says Amazon AGI, member of technical staff and technical lead. Neither page writes AWS, and the guide does not treat Amazon the parent as the speaking division. The speaker match is the full name Aditya Khandelwal."
+  },
+  "parent_action": "Rewrote mem-c7 so the 500K example stays the illustrative passage and the 20-25K and 40-50K figures stay diagnostic expectations."
+}

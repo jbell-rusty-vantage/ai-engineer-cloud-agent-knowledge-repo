@@ -1,0 +1,144 @@
+{
+  "video_id": "aeTb5BdmTTc",
+  "category_code": "context_engineering_memory",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded for Claude Code, Agent Skills, and anthropics/skills. Search and context calls used the HTTPS API in knowledge/README.md and returned HTTP 200. No served-version header was present. MCP query-docs was not called after that quota error.",
+  "line_limit": {
+    "states_a_line_limit": true,
+    "stated_line_limit": "Keep SKILL.md under 500 lines. Returned by Claude Code skills (Add supporting files), the Claude platform skills best-practices page (Progressive disclosure patterns), the Agent Skills specification (Progressive disclosure), and anthropics/skills skill-creator (Progressive Disclosure, under 500 lines ideal).",
+    "states_100_line_limit": false,
+    "claude_md_load_section_states_a_line_limit": false,
+    "note": "The talk's 100-line figure is not a docs claim. The returned How CLAUDE.md files load section does not state a line limit. SKILL.md instruction token guidance in the same results is under 5,000 tokens recommended, which is a token budget, not a line count."
+  },
+  "libraries": [
+    {
+      "library_id": "/websites/code_claude",
+      "title": "Claude Code",
+      "queries": [
+        "How CLAUDE.md files load into a Claude Code session",
+        "SKILL.md progressive disclosure and line or token limits"
+      ],
+      "version": null,
+      "versions_array": [],
+      "index_last_update": "2026-11-21T02:23:43.578Z",
+      "sections": [
+        {
+          "section": "How CLAUDE.md files load",
+          "source": "https://code.claude.com/docs/en/memory",
+          "query": "How CLAUDE.md files load into a Claude Code session",
+          "states_line_limit": false,
+          "excerpt": "Claude Code loads `CLAUDE.md` and `CLAUDE.local.md` from your current working directory and every directory above it. Run Claude Code in `foo/bar/` and it loads instructions from `foo/bar/CLAUDE.md`, `foo/CLAUDE.md`, and any `CLAUDE.local.md` files alongside them.",
+          "excerpt_continued": "Claude also discovers `CLAUDE.md` and `CLAUDE.local.md` files in subdirectories under your current working directory. Instead of loading them at launch, Claude Code loads each one once Claude reads, writes, or edits another file in that subdirectory."
+        },
+        {
+          "section": "Add supporting files",
+          "source": "https://code.claude.com/docs/en/skills",
+          "query": "SKILL.md progressive disclosure and line or token limits",
+          "states_line_limit": true,
+          "excerpt": "Keep `SKILL.md` under 500 lines. Move detailed reference material to separate files."
+        },
+        {
+          "section": "Configure skills > Types of skill content",
+          "source": "https://code.claude.com/docs/en/skills",
+          "query": "SKILL.md progressive disclosure and line or token limits",
+          "states_line_limit": false,
+          "excerpt": "Keep the body itself concise. Once a skill loads, its content stays in context across turns, so every line is a recurring token cost."
+        }
+      ],
+      "locator_note": "Chosen id is the code.claude.com docs library. versions array empty. The Claude Code skills page result has no heading named progressive disclosure. The line limit it returned is the Add supporting files tip. Copy a snippet only from the named section."
+    },
+    {
+      "library_id": "/websites/platform_claude_en",
+      "title": "Claude",
+      "queries": [
+        "Agent Skills SKILL.md progressive disclosure and line or token limits"
+      ],
+      "version": null,
+      "versions_array": [],
+      "index_last_update": "2026-11-26T13:57:15.492Z",
+      "sections": [
+        {
+          "section": "How Skills work",
+          "source": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview",
+          "query": "Agent Skills SKILL.md progressive disclosure and line or token limits",
+          "states_line_limit": false,
+          "excerpt": "Level 1: Metadata. Always (at startup). ~100 tokens per Skill. name and description from YAML frontmatter. Level 2: Instructions. When Skill is triggered. Under 5k tokens. SKILL.md body with instructions and guidance. Level 3+: Resources. As needed. None until accessed."
+        },
+        {
+          "section": "Progressive disclosure patterns",
+          "source": "https://platform.claude.com/docs/en/agents-and-tools/agent-skills/best-practices",
+          "query": "Agent Skills SKILL.md progressive disclosure and line or token limits",
+          "states_line_limit": true,
+          "excerpt": "Keep the `SKILL.md` body under 500 lines for optimal performance. Split content into separate files when approaching this limit."
+        }
+      ],
+      "locator_note": "Chosen id matches platform.claude.com English docs. The captured overview is the How Skills work source. The 500-line sentence is on the best-practices page in the same library, not on the overview URL. The overview table states token budgets, not a line count. Context7 did not name a docs version."
+    },
+    {
+      "library_id": "/websites/agentskills_io",
+      "title": "Agent Skills",
+      "queries": [
+        "SKILL.md specification progressive disclosure and line or token limits"
+      ],
+      "version": null,
+      "versions_array": [],
+      "index_last_update": "2026-11-04T06:46:42.477Z",
+      "sections": [
+        {
+          "section": "Progressive disclosure",
+          "source": "https://agentskills.io/specification",
+          "query": "SKILL.md specification progressive disclosure and line or token limits",
+          "states_line_limit": true,
+          "excerpt": "1. Metadata (~100 tokens): The `name` and `description` fields are loaded at startup for all skills. 2. Instructions (< 5000 tokens recommended): The full `SKILL.md` body is loaded when the skill is activated. 3. Resources (as needed): Files (e.g. those in `scripts/`, `references/`, or `assets/`) are loaded only when required. Keep your main `SKILL.md` under 500 lines. Move detailed reference material to separate files."
+        }
+      ],
+      "locator_note": "A search for libraryName agentskills.io did not return this site. A search for libraryName agentskills returned /websites/agentskills_io, which matches the captured specification URL. versions array empty. No served-version header."
+    },
+    {
+      "library_id": "/anthropics/skills",
+      "title": "Anthropic Skills",
+      "queries": [
+        "SKILL.md progressive disclosure and line or token limits"
+      ],
+      "version": null,
+      "versions_array": [],
+      "index_last_update": "2026-11-21T14:34:13.297Z",
+      "sections": [
+        {
+          "section": "Skill Writing Guide > Progressive Disclosure",
+          "source": "https://github.com/anthropics/skills/blob/main/skills/skill-creator/SKILL.md",
+          "query": "SKILL.md progressive disclosure and line or token limits",
+          "states_line_limit": true,
+          "excerpt": "1. Metadata (name + description) - Always in context (~100 words). 2. SKILL.md body - In context whenever skill triggers (<500 lines ideal). 3. Bundled resources - As needed (unlimited, scripts can execute without loading). These word counts are approximate and you can feel free to go longer if needed. Keep SKILL.md under 500 lines; if you're approaching this limit, add an additional layer of hierarchy along with clear pointers about where the model using the skill should go next to follow up."
+        }
+      ],
+      "locator_note": "Repository the captures named. versions array empty. The progressive-disclosure section is skills/skill-creator/SKILL.md. It says ~100 words for metadata, not ~100 tokens. The same query also returned frontmatter checks in skills/skill-creator/scripts/quick_validate.py: name at most 64 characters and description at most 1024 characters. Those are field lengths, not a SKILL.md body line limit."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "Claude Code source repository",
+      "library_id": "/anthropics/claude-code",
+      "reason": "Resolve for Claude Code succeeded. /websites/code_claude matches the captured code.claude.com docs. Did not query /anthropics/claude-code. Its versions array was v2.1.39, v2.1.89, v2.1.278, v2.1.274, v2.1.250. Those tags are not a version of the docs sections above. Also did not query /llmstxt/code_claude_llms_txt, /pjbrito/claude-code-docs, or /isamu/claude."
+    },
+    {
+      "name": "Agent Skills name collision",
+      "library_id": "/addyosmani/agent-skills",
+      "reason": "libraryName Agent Skills returned community collections, including /addyosmani/agent-skills (versions 0.6.18), /ypares/agent-skills, /callstackincubator/agent-skills, /vercel-labs/agent-skills, and /oakoss/agent-skills. None is the captured agentskills.io specification or platform.claude.com overview. Did not query them."
+    },
+    {
+      "name": "agentskills.io first search",
+      "library_id": null,
+      "reason": "libraryName agentskills.io returned unrelated .io sites (pnpm.io, customer.io, healthchecks.io, fly.io, socket.io). No specification library was selected from that call."
+    },
+    {
+      "name": "Agent Skills spec repository and mirrors",
+      "library_id": "/agentskills/agentskills",
+      "reason": "The agentskills search also returned /agentskills/agentskills and /llmstxt/agentskills_io_llms-full_txt. Queried /websites/agentskills_io because the capture is https://agentskills.io/specification. Did not query the repo id or the llms.txt mirror. Also did not query /andrewgleave/skills."
+    },
+    {
+      "name": "Claude platform mirrors",
+      "library_id": "/llmstxt/platform_claude_llms_txt",
+      "reason": "platform.claude.com resolved to /websites/platform_claude_en, which matches the captured English overview. Did not query the llms.txt mirrors or /websites/platform_claude_pt-br. /websites/code_claude also appeared in that search and was queried from the Claude Code resolve."
+    }
+  ]
+}
