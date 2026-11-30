@@ -7,6 +7,7 @@ A run selects exactly one track from this table. The track id is the directory n
 | `worlds-fair` | What a World's Fair talk, speaker, tool, or transcript supports | [worlds-fair.md](worlds-fair.md) |
 | `frontier-models` | What is true about a frontier model, lab, release, price, or access change | [frontier-models.md](frontier-models.md) |
 | `developer-tooling` | What is true about a developer tool, SDK, framework, or workflow around those models | [developer-tooling.md](developer-tooling.md) |
+| `people` | What primary sources establish about one named person | [people.md](people.md) |
 
 ## Adding a track
 
