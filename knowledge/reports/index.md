@@ -11,3 +11,4 @@
 | [worlds-fair/2026-08-12-jHMiYtjoJfA](worlds-fair/2026-08-12-jHMiYtjoJfA/) | `worlds-fair` | draft | 2026-11-30 | What Raindrop, vitest-evals, the macro-evals notebook, and Code Mode establish about jHMiYtjoJfA |
 | [matthew-berman/2026-11-30-6N_Si6WnRhE](matthew-berman/2026-11-30-6N_Si6WnRhE/) | `matthew-berman` | draft | 2026-11-30 | What 6N_Si6WnRhE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [matthew-berman/2026-11-30-SlSRMSjyDnQ](matthew-berman/2026-11-30-SlSRMSjyDnQ/) | `matthew-berman` | draft | 2026-11-30 | What SlSRMSjyDnQ adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [matthew-berman/2026-11-30-UZKnI7cug2Y](matthew-berman/2026-11-30-UZKnI7cug2Y/) | `matthew-berman` | draft | 2026-11-30 | What UZKnI7cug2Y adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
