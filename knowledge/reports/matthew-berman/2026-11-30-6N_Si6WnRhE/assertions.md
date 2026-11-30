@@ -1,0 +1,44 @@
+# Assertions
+
+`published_on` is 2023-02-11 because the opened watch page shows Uploaded at 2023-02-11 and both `datePublished` and `uploadDate` are 2023-02-11T07:27:03-08:00. The Published at field in that capture is empty. Claims about what the speaker says use the stored caption object. Claims about ChatGPT use the OpenAI post dated November 30, 2022. Claims about Uberduck use the voice-cloning page retrieved on 2026-11-30. `c36` keeps the 2022 model description distinct from the product after that post. `c39` keeps the Uberduck similarity sentence and the research-preview price sentence off the February 2023 upload date.
+
+- `c1` is `asserted` from `s1` at the opening caption lines.
+- `c2` is `asserted` from `s1` at the opening caption lines.
+- `c3` is `asserted` from `s1` at the topic-introduction lines.
+- `c4` is `asserted` from `s1` at the self-introduction lines.
+- `c5` is `asserted` from `s1` at the tweet-setup lines. The caption spelling is David Ghetta.
+- `c6` is `asserted` from `s1` at the sung passage between the setup and the spoken explanation.
+- `c7` is `asserted` from `s1` at the joke remarks in the played explanation.
+- `c8` is `asserted` from `s1` at the websites remark in the played explanation.
+- `c9` is `asserted` from `s1` at the future-rave request in the played explanation.
+- `c10` is `asserted` from `s1` at the second-website remark in the played explanation.
+- `c11` is `asserted` from `s1` at the lines immediately after the played explanation.
+- `c12` is `asserted` from `s1` at the two-technologies lines. The caption spelling of the first tool is ChatgPT.
+- `c13` is `asserted` from `s1` at the crowd and consent questions.
+- `c14` is `asserted` from `s1` at the sampling lines.
+- `c15` is `asserted` from `s1` at the comment prompt.
+- `c16` is `asserted` from `s1` at the album-speculation lines.
+- `c17` is `asserted` from `s1` at the genre-blending lines.
+- `c18` is `asserted` from `s1` at the litigation sentence.
+- `c19` is `asserted` from `s1` at the law-and-technology sentence.
+- `c20` is `asserted` from `s1` at the legislation sentence.
+- `c21` is `asserted` from `s1` at the future-walkthrough lines.
+- `c22` is `asserted` from `s1` at the final lines.
+- `c23` is `insufficient` because the captions spell David Ghetta and David geta, the watch page spells David Guetta, and no artist page was opened.
+- `c24` is `insufficient` because the played explanation names websites and does not say ChatGPT or uberduck.ai. Those names are the speaker's later attribution (`c12`) and the description (`c29`).
+- `c25` is `insufficient` because the speaker predicts litigation if the approach is commercialized, the title asks the question, and the opened Uberduck text has an unanswered FAQ heading.
+- `c26` is `insufficient` because the sung caption stretch is not treated as reliable lyric text.
+- `c27` is `insufficient` because five searches returned no project, lab, or official repository page for Nothing Forever, and none of those other results was opened.
+- `c28` is `asserted` from `s2` at the heading, channel, Uploaded at, Published at, Length, datePublished, and uploadDate lines.
+- `c29` is `asserted` from `s2` at the description opening paragraph.
+- `c30` is `asserted` from `s2` at the AI Seinfeld Video line.
+- `c31` is `asserted` from `s2` at the contents timestamps.
+- `c32` is `asserted` from `s3` at the voice-cloning heading and the similarity paragraph. The sentence is the page on 2026-11-30.
+- `c33` is `provisional` because the page states over 95 percent similarity and does not define the measurement.
+- `c34` is `asserted` from `s3` at the FAQ list. The capture includes the heading and no answer body.
+- `c35` is `asserted` from `s4` at the November 30, 2022 dateline, the opening paragraphs, and the GPT-3.5 sentence.
+- `c36` is `asserted` from `s4` at the banner under the title.
+- `c37` is `asserted` from `s4` at the research-preview sentence. It is a sentence in the 2022 post.
+- `c38` is `insufficient` because the opened ChatGPT page does not describe writing lyrics in an artist's style.
+- `c39` is `insufficient` because the Uberduck page has no as-of date for the similarity sentence and the ChatGPT free-preview sentence belongs to the November 30, 2022 post, beside the banner that the product has evolved.
+- `c40` is `insufficient` because `https://youtu.be/SlSRMSjyDnQ` was not opened.
