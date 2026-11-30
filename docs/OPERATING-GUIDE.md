@@ -2,7 +2,7 @@
 
 This guide has two layers.
 
-1. **Knowledge work and report bundles.** Start at [../knowledge/README.md](../knowledge/README.md). This is the default for a recurring Cursor automation: one registered track, one question, and one source-attributed bundle under `knowledge/reports/`. The bundle is markdown plus structured files. Leave database tables unchanged. The schema is in development, and Mission Control ingestion is not connected yet. Expected cadence is once a day, or three to four times a week.
+1. **Knowledge work and report bundles.** Start at [../knowledge/README.md](../knowledge/README.md). This is the default for a recurring Cursor automation: one registered track, one question, and one source-attributed bundle under `knowledge/reports/`. The World's Fair instance of that automation is [World's Fair report automation](#worlds-fair-report-automation). The bundle is markdown plus structured files. Leave database tables unchanged. The schema is in development, and Mission Control ingestion is not connected yet. Expected cadence is once a day, or three to four times a week.
 2. **World's Fair video missions.** The rest of this guide. Use it when the assignment is the `worlds-fair` track and it explicitly includes video selection, mission seed, leases, or intent work. That path remains. Transcript and research object locations are in [../knowledge/tracks/worlds-fair.md](../knowledge/tracks/worlds-fair.md).
 
 Variables and how to set them for each provider: [ENVIRONMENT.md](ENVIRONMENT.md). This guide replaces the earlier root files `CLOUD_AGENT_HANDOFF.md`, `CLOUD_AGENT_LAUNCH_KIT.md`, and `FIRST_CLOUD_RUN_PROMPT.md`.
@@ -59,7 +59,9 @@ npm run verify:environment
 
 The agent should read `AGENTS.md`, then load `.agents/skills/ai-engineer-cloud-research/SKILL.md` for research work. The skill routes additional detail through focused references rather than loading the whole database contract.
 
-The eight `.cursor/agents/*.md` definitions are role descriptions, not autonomous background processes. Cursor loads them as subagents; on other providers read the relevant file as the role brief. The `research-coordinator` may delegate bounded tasks when the provider supports subagent delegation, or perform the same roles sequentially in a single run. Claim extraction and verification for the same claim must use different agent deployments.
+The eight `.cursor/agents/*.md` definitions are role descriptions, not autonomous background processes. Cursor loads them as subagents on the same machine by default, so they share the container, workspace, and branch and inherit Tavily, Firecrawl, and Supabase MCP. A `new_cloud_vm` placement is a different machine. On other providers read the relevant file as the role brief. The contract is [SUBAGENT-CONTRACT.md](SUBAGENT-CONTRACT.md). The `research-coordinator` may delegate bounded tasks when the provider supports subagent delegation, or perform the same roles sequentially in a single run. Claim extraction and verification for the same claim must use different agent deployments.
+
+This Cursor environment is config-as-code and does not inject `AIENG_DB_*`, `TAVILY_API_KEY`, or `FIRECRAWL_API_KEY`. A World's Fair report run uses the MCP servers and the prompt in [World's Fair report automation](#worlds-fair-report-automation). It does not wait for `npm run verify:secrets`.
 
 ### 4. Authenticated readiness
 
@@ -333,7 +335,9 @@ The `popular-media` strategy uses readiness as a hard gate, then weights log-sca
 
 ## Reading the AI Engineer database directly
 
-Query the AI Engineer Postgres tables, not Google Drive; a Drive MCP attached through user settings is not the catalog surface. Prefer the research CLI. When raw access is needed, use PostgREST or `psql` without printing the URL, DSN, or keys:
+Query the AI Engineer Postgres tables, not Google Drive; a Drive MCP attached through user settings is not the catalog surface. In this environment use Supabase `execute_sql` on project `wkythqbofmckbuoothhn`. The transcript list is [../knowledge/tracks/worlds-fair-transcripts.sql](../knowledge/tracks/worlds-fair-transcripts.sql). That query returns names and sizes, not the file text.
+
+On 2026-11-30 `public.research_starter_videos` did not exist, and `catalog.work` and `catalog.entity` had no rows. The research CLI queries below need that starter table plus `AIENG_DB_URL`, `AIENG_DB_SECRET_KEY`, and `AIENG_DB_ADMIN_DSN`. They are the path when those exist. They are not the path in this environment. When raw CLI access is available, use PostgREST or `psql` without printing the URL, DSN, or keys:
 
 ```bash
 curl -sS "$AIENG_DB_URL/rest/v1/research_starter_videos?video_id=eq.<youtube-id>&select=video_id,title,pre_research_complete" \
@@ -362,6 +366,24 @@ Starter and pre-research relations live in the `public` schema (`research_starte
 | Offline site copy | `firecrawl-download` |
 
 MCP servers (Supabase, Tavily, Firecrawl, Context7, GitHub) are configured in the provider, not in this repository. Use them for report runs when the matching CLI secret is absent; tool reach notes are in [../knowledge/README.md](../knowledge/README.md). Use `gh` for read-only GitHub inspection when no GitHub MCP is loaded. The research DAG names in pre-research packets (`entities.extract`, `research.plan`, `research.people_orgs`, `research.docs_web`, `research.libs_repos_products`, `research.papers_news`, `research.synthesize`, `summary.*`, `course.outline`) are pipeline nodes, not editor task or subagent types.
+
+## World's Fair report automation
+
+Use this prompt for the recurring World's Fair research run in this environment. It produces one source-attributed bundle. It does not seed a mission, claim a lease, or execute an intent. The supervised mission prompts later in this guide are a different assignment and need the starter table and `AIENG_DB_*`.
+
+Paste this as the automation instruction:
+
+> Read `AGENTS.md`, `docs/SUBAGENT-CONTRACT.md`, `docs/OPERATING-GUIDE.md`, `knowledge/README.md`, `knowledge/AGENTS.md`, `knowledge/provenance/README.md`, `knowledge/reports/README.md`, `knowledge/tracks/README.md`, and `knowledge/tracks/worlds-fair.md` before any search. Run `npm run verify:environment`. Do not treat a failed `npm run verify:secrets` as a blocker. This environment does not inject `AIENG_DB_*`, `TAVILY_API_KEY`, or `FIRECRAWL_API_KEY`. Use the Supabase, Tavily, and Firecrawl MCP servers. Same-machine subagents inherit those servers. Load the `.cursor/agents/` role briefs. The extractor and the verifier of the same claims must be different deployments.
+>
+> Track: `worlds-fair`. Audiences: `course-platform` and `market-research`. Leave database tables unchanged. Do not run `videos list`, `videos prioritize`, `video get`, `transcript get`, `mission preflight`, or `progress seed`. On 2026-11-30 `public.research_starter_videos` was absent and `catalog.work` had no rows.
+>
+> Select one talk. Call Supabase `execute_sql` on project `wkythqbofmckbuoothhn` with `knowledge/tracks/worlds-fair-transcripts.sql`. That returns video id, object path, upload time, and size. Upload time is not the publication time. Skip any video id that already has a bundle under `knowledge/reports/worlds-fair/`. Resolve publication time from the public YouTube watch page or the AI Engineer conference page, and confirm the channel page before citing it (search results have pointed at `https://www.youtube.com/@aidotengineer` and `https://ai.engineer/worldsfair/2026`). Choose the newest publication time whose video id is in the bucket and which has no bundle. Cite the page that states that time. Research that one talk only.
+>
+> The connector cannot return the private transcript bytes. Policy `ai_engineer_transcripts_select_authenticated` allows the `authenticated` role only. Do not add an `anon` policy. Do not paste transcript text into git. Research the public talk page, the speaker's primary materials, and the vendor pages the talk depends on. A claim that needs the unread transcript is `insufficient` and names the object path.
+>
+> Delegate through the role briefs: `research-coordinator`; `entity-selector`; `source-intelligence` (Tavily to discover, Firecrawl to read); `claim-evidence-specialist` as extractor; a different deployment as verifier; `metric-prober` only for a resolved entity, with missing metrics null; `timeline-synthesizer` for this talk, keeping event time, publication time, and retrieval time separate. Do not run `intent-builder`.
+>
+> Write one bundle at `knowledge/reports/worlds-fair/<YYYY-MM-DD-slug>/` from `knowledge/reports/_template/`. The prompt names the track, so omit `selection_note`. Validate against `knowledge/reports/bundle.schema.json`. Append `knowledge/reports/index.json` and `knowledge/reports/index.md`. Commit and open a pull request. Do not commit `artifacts/runs/` or any transcript text.
 
 ## Supervised run prompts
 

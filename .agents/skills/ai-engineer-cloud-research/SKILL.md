@@ -5,7 +5,7 @@ description: "World's Fair video-mission path only. Inspect pre-research, coordi
 
 # AI Engineer cloud research
 
-This skill is the World's Fair video-mission path. For a report-bundle assignment, follow `knowledge/README.md` and leave database tables unchanged. Use the commands below when the assignment explicitly includes video selection, mission seed, leases, or intent work.
+This skill is the World's Fair video-mission path. For a report-bundle assignment, follow `knowledge/README.md` and leave database tables unchanged. Use the commands below when the assignment explicitly includes video selection, mission seed, leases, or intent work. Those commands need `AIENG_DB_*` and `public.research_starter_videos`. This Cursor environment injects neither the secrets nor that table: on 2026-11-30 the table was absent. For that environment, follow `docs/OPERATING-GUIDE.md` section "World's Fair report automation" and `docs/SUBAGENT-CONTRACT.md`. Use Supabase, Tavily, and Firecrawl MCP. Do not call `videos list`, `transcript get`, or `progress seed`.
 
 Use Postgres as the shared progress ledger and `ai-engineer-cloud-bucket` as the private content-addressed artifact store. Run commands from the repository root with `npm run research:cloud -- ...`.
 

@@ -62,7 +62,8 @@ Use the narrowest tool that can answer the step.
 | Web discovery | Tavily MCP `tavily_search`, or the `tvly` CLI when `TAVILY_API_KEY` is in the environment |
 | Page extraction | Firecrawl MCP `firecrawl_scrape`, or the `firecrawl` CLI when `FIRECRAWL_API_KEY` is set |
 | Library and API documentation | Context7 MCP `resolve-library-id`, then `query-docs` |
-| World's Fair transcripts and stored research | Supabase project `supabase-blue-ocean`, read only. Locations: [tracks/worlds-fair.md](tracks/worlds-fair.md) |
+| World's Fair transcript list | Supabase MCP `execute_sql` on `wkythqbofmckbuoothhn`, using [tracks/worlds-fair-transcripts.sql](tracks/worlds-fair-transcripts.sql). Names and sizes only |
+| Talk page, speaker page, vendor page | Tavily MCP, then Firecrawl MCP. Subagents inherit these servers: [../docs/SUBAGENT-CONTRACT.md](../docs/SUBAGENT-CONTRACT.md) |
 | Rendered pages and interaction | Firecrawl interact or Agent Browser |
 
 Context7 MCP returned `Monthly quota exceeded` on 2026-11-30. The HTTPS API with `CONTEXT7_API_KEY` succeeded on the same day. When the MCP reports that quota error and the key is present, call these endpoints and do not print the key:
@@ -74,8 +75,8 @@ curl -sS -H "Authorization: Bearer $CONTEXT7_API_KEY" \
   "https://context7.com/api/v2/context?libraryId=/supabase/supabase&query=list%20storage%20buckets&type=txt&tokens=800"
 ```
 
-On 2026-11-30 the shell environment had `CONTEXT7_API_KEY` and did not have `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, or `AIENG_DB_*`. Tavily and Firecrawl MCP searches succeeded. Prefer the MCP servers for those two tools until `npm run verify:secrets` passes for the CLI.
+On 2026-11-30 the shell environment had `CONTEXT7_API_KEY` and did not have `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, or `AIENG_DB_*`. Tavily and Firecrawl MCP searches succeeded. This Cursor environment is config-as-code and does not receive those secrets. Prefer the MCP servers. A failed `npm run verify:secrets` does not block a report run. The World's Fair report prompt is in [../docs/OPERATING-GUIDE.md](../docs/OPERATING-GUIDE.md#worlds-fair-report-automation).
 
 ## Assignment check
 
-Before research, the prompt needs a track id and a question. When either is missing, stop and report that the assignment is incomplete. Leave the World's Fair video commands unused unless the assignment is the `worlds-fair` track and it explicitly asks for mission work.
+Before research, the prompt needs a track id and a question. When either is missing, stop and report that the assignment is incomplete. The World's Fair report prompt supplies both and is in [`../docs/OPERATING-GUIDE.md`](../docs/OPERATING-GUIDE.md#worlds-fair-report-automation). Leave the World's Fair video commands unused unless the assignment explicitly asks for mission work.

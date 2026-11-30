@@ -1,3 +1,5 @@
+The research CLI reads `AIENG_DB_*` and `public.research_starter_videos`. This Cursor environment has neither. World's Fair report runs use the Supabase connector and `docs/SUBAGENT-CONTRACT.md` instead of these commands.
+
 <!-- BEGIN GENERATED: semantic-map -->
 ## Code navigation: scripts
 
