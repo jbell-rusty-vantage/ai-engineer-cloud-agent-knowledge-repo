@@ -18,7 +18,7 @@ Do not delegate to `research-coordinator`, `entity-selector`, `source-intelligen
 
 ## Session order
 
-1. Fetch `origin/main`. List open pull requests. Merge one only when the diff is limited to `knowledge/reports/worlds-fair/`, `knowledge/reports/index.md`, `knowledge/reports/index.json`, and `knowledge/ledger/`, and the bundle matches this procedure. Leave schema, contract, workflow, and procedure diffs open. If merge is blocked, and the pull request is for the video you would otherwise select, check out that branch and finish it. Do not force-push.
+1. Fetch `origin/main`. List open pull requests and remote branches that are not in `main`. A previous session may have stopped after a commit because the GitHub merge API returned 403. That 403 is expected. Merge by `git merge --no-ff` and `git push origin main`, as [`.agents/skills/worlds-fair-report/references/merge.md`](../../.agents/skills/worlds-fair-report/references/merge.md) specifies. Merge every finished branch whose diff is limited to `knowledge/reports/worlds-fair/`, `knowledge/reports/index.md`, `knowledge/reports/index.json`, and `knowledge/ledger/`, and whose bundle matches this procedure. Leave schema, contract, workflow, and procedure diffs open. If a branch is an unfinished video, check it out and finish it. Do not start a newer video. Do not force-push.
 2. Read `knowledge/ledger/videos.jsonl`. The latest line for a `video_id` wins. Resume a video whose status is `researching`, `bundle-ready`, or `merged` before selecting a new one. Finish open direction codes only. A `merged` video with no Drive receipt is a transmit-only resume.
 3. Select the next video only when nothing is open. Re-query. Do not trust a count written in an older document. Work newest published first.
    - Create `artifacts/runs/<uuid>/`. Download Drive `catalog.md` (`catalog_markdown_file_id` in `knowledge/ledger/drive.json`) to that run. Do not commit it. Its row order is oldest published first.
@@ -145,7 +145,7 @@ Follow `knowledge/provenance/README.md`. A private transcript uses `storage.proj
 
 ## Ledger, pull request, Drive
 
-Append one `videos.jsonl` line. Commit the bundle, the index, and the ledger line. Open a pull request. Merge it when the diff stays inside the paths in step 1 and the bundle still validates.
+Append one `videos.jsonl` line. Commit the bundle, the index, and the ledger line. Open a pull request. Merge it with `git merge --no-ff` and `git push origin main` when the diff stays inside the paths in step 1 and the bundle still validates. Do not call the GitHub merge API.
 
 After the merge, delegate `drive-transmitter`. It creates `agent-research-bundles/<video-id>/` using `bundle_folder_id` and uploads the guide, report, manifest, findings, snippets, demos, continuity, and directions files. It does not upload the transcript or the run directory. It writes `transmission.json` in that Drive folder with the file ids and the manifest sha256.
 
