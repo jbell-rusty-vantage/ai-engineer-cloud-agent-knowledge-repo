@@ -1,0 +1,23 @@
+{
+  "video_id": "jHMiYtjoJfA",
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do Raindrop's own site, docs, and Workshop repository establish about the hosted issue-detection product, the open-source Workshop tracing tool, and howtoeval.com, including which named customers those pages confirm?",
+      "entity_ids": ["e1", "o1", "p1", "p2", "p3", "r1", "c1", "c2", "c3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do Sentry's vitest-evals repository and OpenAI's macro-evals cookbook establish about running agent evals as local tests, and what does howtoeval.com say about offline evals versus a large labeled benchmark set?",
+      "entity_ids": ["o2", "l1", "r2", "p9", "p11", "p3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do Raindrop's docs or blog establish about detecting production issues, treating clusters as distinct from issues, running classifiers over traces in a sandbox, and investigating anomalies that a deterministic signal already surfaced?",
+      "entity_ids": ["o1", "p1", "p2", "p10", "pr1", "r1"],
+      "depends_on": []
+    }
+  ]
+}
