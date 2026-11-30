@@ -1,0 +1,48 @@
+# Assertions
+
+`published_on` is 2023-02-27 because the opened watch page shows Uploaded at 2023-02-27, and page metadata `uploadDate` and `datePublished` are both 2023-02-27T07:08:50-08:00. The Published at field is empty. The display length is 12:17 and the metadata duration is PT12M18S. Claims about what the speaker says use the stored caption object. Claims about the guide and about GitHub Copilot use pages retrieved on 2026-11-30. The learnprompting.org article's last-updated line is March 25, 2025. The self-consistency page's last-updated line is Sun Feb 01 2026. The README's Hacker News date is 21 Feb 2023. None of those page dates is this video's `published_on`. `c34` keeps the title, the description, and the captions as three texts. `c41` keeps his reported wrong answer of 73 and the guide page's wrong output of 35 as two texts.
+
+- `c1` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Host intro.
+- `c2` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Opening.
+- `c3` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Basics.
+- `c4` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Basics.
+- `c5` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Prompt engineer.
+- `c6` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Ocean example.
+- `c7` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Prompt components.
+- `c8` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Text summarization.
+- `c9` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Information extraction.
+- `c10` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Information extraction.
+- `c11` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Question answering.
+- `c12` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Text classification.
+- `c13` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Conversation.
+- `c14` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Code generation.
+- `c15` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Logical reasoning.
+- `c16` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Shot prompting.
+- `c17` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Chain of Thought.
+- `c18` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Self-consistency.
+- `c19` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Self-consistency.
+- `c20` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Generated knowledge.
+- `c21` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Prompt injection.
+- `c22` is asserted from s1. matthew-berman/23rEezTU3-A.txt; T leaking.
+- `c23` is asserted from s1. matthew-berman/23rEezTU3-A.txt; T leaking and prompt injection.
+- `c24` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Goal hijacking and jailbreaking.
+- `c25` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Close.
+- `c26` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Full caption file.
+- `c27` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Full caption file.
+- `c28` is asserted from s1. matthew-berman/23rEezTU3-A.txt; Full caption file.
+- `c29` is asserted from s2. title; Uploaded by; Uploaded at; Published at; Length; page metadata uploadDate, datePublished, and duration.
+- `c30` is asserted from s2. Views; Likes.
+- `c31` is asserted from s2. description block.
+- `c32` is asserted from s2. description block, Links mentioned in the video.
+- `c33` is asserted from s2. description contents; keyword list.
+- `c34` is contested from s1, s2. watch-page title and description; caption spellings and the absence of re-edit in the caption file.
+- `c35` is asserted from s3. Prompt leaking definition; goal hijacking sentence; last updated line.
+- `c36` is insufficient from s3. Opened leaking article dated by its last-updated line; no 2023 snapshot was opened.
+- `c37` is asserted from s4. title; og:url; DAIR.AI Academy sentence; Prompt Engineering Guide (Web Version).
+- `c38` is asserted from s4. citation block; announcements; Guides list.
+- `c39` is asserted from s5. Self-Consistency opening paragraph.
+- `c40` is asserted from s5. Prompt, Output 35, Output 1, Output 2, Output 3, and the majority-answer sentence.
+- `c41` is contested from s1, s5. caption self-consistency section; guide single-path output and sampled outputs.
+- `c42` is asserted from s6. FAQ What is GitHub Copilot; Pricing plans Free, Pro, Pro+, and Max.
+- `c43` is insufficient from s2, s4, s6. Copilot FAQ and pricing; dair-ai README Guides list; watch-page keywords. The Prompt Elements page, an OpenAI policy page, and a Microsoft ownership page were not opened.
+- `c44` is insufficient from s2. description block.

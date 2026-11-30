@@ -1,0 +1,427 @@
+{
+  "video_id": "23rEezTU3-A",
+  "published_on": "2023-02-27",
+  "published_on_note": "The watch page shows Uploaded at 2023-02-27 and an empty Published at. published_on uses that upload date. Metadata uploadDate and datePublished are both 2023-02-27T07:08:50-08:00. Storage created_at 2026-09-02 is a batch time and was not used. Guide and product page dates are not this date.",
+  "watch_title": "Ultimate ChatGPT Prompt Guide (Beginner to Expert in 12 Minutes)",
+  "channel": "Matthew Berman",
+  "length": "12:17",
+  "searches_used": 4,
+  "opens_used": 5,
+  "queries": [
+    "learnprompting.org prompt leaking grammar correction print the above prompt",
+    "dare Ai GitHub wiki prompt engineering guide",
+    "sister age word problem \"half my age\" 70 self-consistency prompt guide 67",
+    "GitHub Copilot official product page Microsoft owns GitHub"
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=23rEezTU3-A",
+      "tool": "firecrawl",
+      "title": "Ultimate ChatGPT Prompt Guide (Beginner to Expert in 12 Minutes)",
+      "retrieved_at": "2026-11-30T16:25:26Z",
+      "capture_path": "artifacts/runs/35c482a2-aa41-4c39-8bc2-74af2b3d18c5/captures/youtube-23rEezTU3-A.md",
+      "sha256": "b5104432697eee6c5bd7ab05d0c0c978afe4d1f1e68c7d33b1b068ce4aba55b2",
+      "note": "Channel is Matthew Berman, linked at https://www.youtube.com/@matthew_berman. Uploaded at is 2023-02-27. Published at is empty, so published_on uses the upload date. Metadata uploadDate and datePublished are both 2023-02-27T07:08:50-08:00. The length line is 12:17. Metadata duration is PT12M18S. The title and the description use the contiguous spelling ChatGPT. The description says this is a re-edit to make it shorter and states $335k/year as channel text. Under Links mentioned in the video it lists github.com/dair-ai/Prompt-Engineering-Guide and learnprompting.org. It does not spell dare Ai and does not say Wiki. The keyword list includes chat gpt, chatgpt, openai, gpt 3, and gpt 4. Those keywords are not a model card. The scrape included a transcript section. That section was removed from the capture and was not used. Leaves the speech claims open, including c1, c2, c41, and c56. The ChatGPT title is a difference recorded against c57, not a correction of the caption claim. The description figure is recorded against c60 as description text. The upload date is recorded against c61 as a watch-page date, not a caption-file date."
+    },
+    {
+      "url": "https://learnprompting.org/docs/prompt_hacking/leaking",
+      "tool": "firecrawl",
+      "title": "Prompt Leaking: Understanding Risks in GenAI Models",
+      "retrieved_at": "2026-11-30T16:25:26Z",
+      "capture_path": "artifacts/runs/35c482a2-aa41-4c39-8bc2-74af2b3d18c5/captures/learnprompting-prompt-leaking.md",
+      "sha256": "5e422297a3130d4af43129b18c8b3e885fcdbb32cf763765bf2d7ffc0c8cd92b",
+      "note": "The article says prompt leaking is a form of prompt injection in which the model is asked to spit out its own prompt, and it distinguishes goal hijacking. Last updated on March 25, 2025 is a page date, not the video upload date. The page does not describe a grammar-correction application prompt and does not describe an instruction to print the above prompt. The practice prompt body is not in the scraped markdown. It does not state the four prompt components, the sister-age problem, or 67. The logo links to https://learnprompting.org/. Navigation links to other docs were not opened. Leaves c46, c47, c48, c49, and c50 open. It does not support the grammar-example claim in c48."
+    },
+    {
+      "url": "https://github.com/dair-ai/prompt-engineering-guide",
+      "tool": "firecrawl",
+      "title": "GitHub - dair-ai/Prompt-Engineering-Guide: \ud83d\udc19 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.",
+      "retrieved_at": "2026-11-30T16:25:26Z",
+      "capture_path": "artifacts/runs/35c482a2-aa41-4c39-8bc2-74af2b3d18c5/captures/dair-ai-prompt-engineering-guide-readme.md",
+      "sha256": "86f719a910d7beced5e0bea94139fdb31d3cf2437f1dc936e38cecf911a4be74",
+      "note": "The response og:url is https://github.com/dair-ai/Prompt-Engineering-Guide. The page spells dair-ai and DAIR.AI. It does not spell dare Ai and it does not say Wiki. It identifies the web version at https://www.promptingguide.ai/ and links pages titled Prompt Elements, Zero-Shot Prompting, Few-Shot Prompting, Chain-of-Thought Prompting, Self-Consistency, and Generate Knowledge Prompting. It does not define instruction, context, input data, and output indicator on this page, and it does not state the sister-age problem. The citation year 2022 and the Hacker News date 21 Feb 2023 are guide-page dates, not the video upload date. Leaves c14, c30, c31, c32, c40, c62, and c63 open. The elements page it links was not opened."
+    },
+    {
+      "url": "https://www.promptingguide.ai/techniques/consistency",
+      "tool": "firecrawl",
+      "title": "Self-Consistency | Prompt Engineering Guide",
+      "retrieved_at": "2026-11-30T16:25:26Z",
+      "capture_path": "artifacts/runs/35c482a2-aa41-4c39-8bc2-74af2b3d18c5/captures/promptingguide-self-consistency.md",
+      "sha256": "b5a25dbf4d9cc6b488b3caa9e56a9c3a3ed0cd4dd266870c5f4ad4b656a64c4d",
+      "note": "Requested as https://promptingguide.ai/techniques/consistency. The response URL is https://www.promptingguide.ai/techniques/consistency. The page says self-consistency aims to replace the naive greedy decoding used in chain-of-thought prompting, and that the idea is to sample multiple, diverse reasoning paths through few-shot CoT and use the generations to select the most consistent answer. It states the sister-age problem and shows a single-path output of 35, which it says is wrong. Two sampled outputs state 67 and one states 35. It says a majority answer becomes the final answer. It does not show 73, does not say he said any of this, and does not define the four prompt components or generated knowledge. Last updated on Sun Feb 01 2026 is a page date, not the video upload date. Leaves the speech claims c34, c35, c36, c37, and c63 open while stating those guide facts."
+    },
+    {
+      "url": "https://github.com/features/copilot",
+      "tool": "firecrawl",
+      "title": "GitHub Copilot \u00b7 Your AI coding agent \u00b7 GitHub",
+      "retrieved_at": "2026-11-30T16:25:26Z",
+      "capture_path": "artifacts/runs/35c482a2-aa41-4c39-8bc2-74af2b3d18c5/captures/github-copilot.md",
+      "sha256": "ee41b58162a5abdb0a18992811dc63a231e41f9ef5a3ac50fa8c50ad3c1b1e83",
+      "note": "The page titles the product GitHub Copilot and says it is an AI coding agent that helps you write, understand, and ship software. It lists code completion and next edit suggestions. It does not say Microsoft owns GitHub, does not say the product explains code in plain English, and does not say it saved anyone countless hours. It shows no publication date. Prices on the page are the page at retrieval on 2026-11-30 and are not the video date. Leaves c27 open. It does not contradict the ownership sentence because it does not address ownership."
+    }
+  ],
+  "canonical_urls": [
+    {
+      "id": "chat-gpt-caption-forms",
+      "canonical_url": null,
+      "note": "The watch title and description use the contiguous spelling ChatGPT. They do not identify a product URL. No model or product page for the chat interface was opened."
+    },
+    {
+      "id": "copilot",
+      "canonical_url": "https://github.com/features/copilot",
+      "note": "The opened product page titles the product GitHub Copilot and is served at this URL."
+    },
+    {
+      "id": "github",
+      "canonical_url": "https://github.com",
+      "note": "The opened Copilot page and the opened guide repository are GitHub pages. og:site_name on the repository page is GitHub. The Copilot page says Copilot is built into GitHub. No separate company-about page was opened."
+    },
+    {
+      "id": "microsoft",
+      "canonical_url": null,
+      "note": "No opened page states that Microsoft owns GitHub or identifies a Microsoft company URL. The Copilot page links Microsoft product hosts. Those links are not an ownership statement."
+    },
+    {
+      "id": "learnprompting-org",
+      "canonical_url": "https://learnprompting.org/",
+      "note": "The opened leaking article is at https://learnprompting.org/docs/prompt_hacking/leaking. The page logo links to https://learnprompting.org/."
+    },
+    {
+      "id": "dare-ai",
+      "canonical_url": "https://github.com/dair-ai/Prompt-Engineering-Guide",
+      "note": "The opened repository spells dair-ai and DAIR.AI. It does not spell dare Ai. The watch description lists github.com/dair-ai/Prompt-Engineering-Guide. The page is a repository README, not a wiki."
+    },
+    {
+      "id": "unnamed-guide",
+      "canonical_url": "https://www.promptingguide.ai/",
+      "note": "The opened README identifies this URL as the web version of the guide. The sister-age problem is on the opened page https://www.promptingguide.ai/techniques/consistency, which that README lists."
+    }
+  ],
+  "claim_effects": [
+    {
+      "claim_id": "c1",
+      "effect": "leaves_open",
+      "note": "Speech claim. The watch page names the channel Matthew Berman. It does not say he introduced himself."
+    },
+    {
+      "claim_id": "c2",
+      "effect": "leaves_open",
+      "note": "Speech claim. The watch title says Beginner to Expert in 12 Minutes, and the description says Beginner to Pro. Neither says he spoke this sentence."
+    },
+    {
+      "claim_id": "c3",
+      "effect": "leaves_open",
+      "note": "Speech claim. No product or model page for the chat interface was opened. The watch-page keyword list includes gpt 3 and gpt 4. Those keywords do not name the model behind the interface."
+    },
+    {
+      "claim_id": "c4",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c5",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c6",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c7",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c8",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c9",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c10",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c11",
+      "effect": "leaves_open",
+      "note": "Caption-file claim about the words props, prompt, and prompts. No opened page was used to inspect the caption file."
+    },
+    {
+      "claim_id": "c12",
+      "effect": "leaves_open",
+      "note": "Speech claim about the ocean example. No opened page states those answers."
+    },
+    {
+      "claim_id": "c13",
+      "effect": "leaves_open",
+      "note": "Caption-file claim about the wording problem versus prompt. No opened page was used to inspect the caption file."
+    },
+    {
+      "claim_id": "c14",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states the four names instruction, context, input data, and output indicator. The dair-ai README links a page titled Prompt Elements and does not define those four names. That linked page was not opened."
+    },
+    {
+      "claim_id": "c15",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c16",
+      "effect": "leaves_open",
+      "note": "Speech claim. The dair-ai README lists a guide section titled Text Summarization. It does not say he said chat GPT can summarize articles, books, and videos."
+    },
+    {
+      "claim_id": "c17",
+      "effect": "leaves_open",
+      "note": "Speech claim about the microwave explanation. No opened page states that example."
+    },
+    {
+      "claim_id": "c18",
+      "effect": "leaves_open",
+      "note": "Speech claim about putting a one-sentence microwave explanation in the original prompt. No opened page states that example."
+    },
+    {
+      "claim_id": "c19",
+      "effect": "leaves_open",
+      "note": "Speech claim. The dair-ai README lists a guide section titled Information Extraction. It does not say he said chat GPT uses programming to identify key information."
+    },
+    {
+      "claim_id": "c20",
+      "effect": "leaves_open",
+      "note": "Speech claim about the microwave extraction example. No opened page states that he said this."
+    },
+    {
+      "claim_id": "c21",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the extraction body is absent and that the next caption is thank you. No opened page was used to inspect the caption file."
+    },
+    {
+      "claim_id": "c22",
+      "effect": "leaves_open",
+      "note": "Speech claim. The dair-ai README lists a guide section titled Question Answering. It does not list an eighth grader, a word count, or a song, and it does not say he said this."
+    },
+    {
+      "claim_id": "c23",
+      "effect": "leaves_open",
+      "note": "Speech claim. The dair-ai README lists a guide section titled Classification. That page was not opened. No opened page states the three movie-review examples."
+    },
+    {
+      "claim_id": "c24",
+      "effect": "leaves_open",
+      "note": "Caption-file claim about the token foreign and a music cue. No opened page was used to inspect the caption file."
+    },
+    {
+      "claim_id": "c25",
+      "effect": "leaves_open",
+      "note": "Speech claim about conversations, a personality, and a customer support agent. No opened page states that he said this."
+    },
+    {
+      "claim_id": "c26",
+      "effect": "leaves_open",
+      "note": "Speech claim that code generation is a favorite thing about Chachi BT. The Copilot page describes code completion. It does not say he said this."
+    },
+    {
+      "claim_id": "c27",
+      "effect": "leaves_open",
+      "note": "Speech claim. The Copilot page says GitHub Copilot is an AI coding agent that helps you write, understand, and ship software, and it lists code completion. It does not say Microsoft owns GitHub, does not say plain English, does not say countless hours, and does not say he said it."
+    },
+    {
+      "claim_id": "c28",
+      "effect": "leaves_open",
+      "note": "Speech claim about the scary-movie logical-reasoning example. No opened page states that example."
+    },
+    {
+      "claim_id": "c29",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the completed statement is absent. No opened page was used to inspect the caption file."
+    },
+    {
+      "claim_id": "c30",
+      "effect": "leaves_open",
+      "note": "Speech claim defining zero shot, one shot, and few shot. The dair-ai README links Zero-Shot Prompting and Few-Shot Prompting. Those pages were not opened, so the definitions were not read."
+    },
+    {
+      "claim_id": "c31",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the shot example bodies are absent from the caption file. The linked zero-shot and few-shot pages were not opened, so this pass does not show those bodies."
+    },
+    {
+      "claim_id": "c32",
+      "effect": "leaves_open",
+      "note": "Speech claim about Chain of Thought. The dair-ai README links Chain-of-Thought Prompting. That page was not opened. The consistency page mentions chain-of-thought prompting only inside the self-consistency definition."
+    },
+    {
+      "claim_id": "c33",
+      "effect": "leaves_open",
+      "note": "Speech claim about zero shot Chain of Thought. No opened page defines that technique."
+    },
+    {
+      "claim_id": "c34",
+      "effect": "leaves_open",
+      "note": "Speech claim. The consistency page says self-consistency samples multiple, diverse reasoning paths through few-shot CoT and uses the generations to select the most consistent answer. It does not say he said it."
+    },
+    {
+      "claim_id": "c35",
+      "effect": "leaves_open",
+      "note": "Speech claim. The consistency page states the problem as when I was 6 my sister was half my age, now I'm 70, how old is my sister. It does not use the doubled caption wording when I I was six, and it does not say he found it in a guide he mentioned."
+    },
+    {
+      "claim_id": "c36",
+      "effect": "leaves_open",
+      "note": "Speech claim that the original chap GPT response was 73. The consistency page shows a single-path output of 35 and says that output is wrong. It does not show 73. That is a different wrong output on the guide page, not a statement of his chap GPT response."
+    },
+    {
+      "claim_id": "c37",
+      "effect": "leaves_open",
+      "note": "Speech claim that the answer after the self-consistency prompt was 67. Two of the three sampled outputs on the consistency page state 67, and one states 35. The page says a majority answer becomes the final answer. It does not say his run returned 67, and it does not print its own sentence that the final answer is 67."
+    },
+    {
+      "claim_id": "c38",
+      "effect": "leaves_open",
+      "note": "Speech claim about the missing screen recording. No opened page mentions a screen recording."
+    },
+    {
+      "claim_id": "c39",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the screen recording and the self-consistency prompt body are absent from the caption file. The consistency page shows a few-shot block and three outputs. It was not used to inspect the caption file."
+    },
+    {
+      "claim_id": "c40",
+      "effect": "leaves_open",
+      "note": "Speech claim that generated knowledge has two steps, knowledge generation and knowledge integration. The consistency page links Generate Knowledge Prompting. That page was not opened and the two steps were not read."
+    },
+    {
+      "claim_id": "c41",
+      "effect": "leaves_open",
+      "note": "Speech claim. The watch description chapter list says Hacking ChatGPT. That is channel text. It does not say he said adversarial prompting is also known as hacking chat GPT."
+    },
+    {
+      "claim_id": "c42",
+      "effect": "leaves_open",
+      "note": "Speech claim about prompt injection and guard rails. The leaking page says prompt leaking is a form of prompt injection. It does not say he said this."
+    },
+    {
+      "claim_id": "c43",
+      "effect": "leaves_open",
+      "note": "Speech claim about a 30-day electronics-store return window. No opened page describes that bot or that window."
+    },
+    {
+      "claim_id": "c44",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the next caption is the token foreign. No opened page was used to inspect the caption file."
+    },
+    {
+      "claim_id": "c45",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the prompt-injection example body is absent. No opened page was used to inspect the caption file. The injection example was not opened."
+    },
+    {
+      "claim_id": "c46",
+      "effect": "leaves_open",
+      "note": "Speech claim. The leaking page uses Prompt leaking and says the model is asked to spit out its own prompt. It does not use the caption spelling T leaking, and it does not say he said it."
+    },
+    {
+      "claim_id": "c47",
+      "effect": "leaves_open",
+      "note": "Speech claim. The leaking page says complicated prompts can take many hours to develop and that people sometimes want to keep prompts secret. It does not say he said prompt Engineers spent countless hours."
+    },
+    {
+      "claim_id": "c48",
+      "effect": "leaves_open",
+      "note": "Speech claim. The leaking page, last updated March 25, 2025, does not describe a grammar-correction application prompt and does not describe an instruction to print the above prompt. It does not say this is the example he showed."
+    },
+    {
+      "claim_id": "c49",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the grammar sentence is absent from the caption file. The opened leaking page also does not contain that sentence. That does not inspect the caption file."
+    },
+    {
+      "claim_id": "c50",
+      "effect": "leaves_open",
+      "note": "Speech claim. The leaking page names goal hijacking as distinct from prompt leaking. It does not state the ignore-instructions wording, and it does not say he said it."
+    },
+    {
+      "claim_id": "c51",
+      "effect": "leaves_open",
+      "note": "Speech claim that jailbreaking attempts to break out of rules put in place by an llms creator. No opened page states that he said it. The jailbreaking page linked from the leaking article was not opened."
+    },
+    {
+      "claim_id": "c52",
+      "effect": "leaves_open",
+      "note": "Speech claim. No OpenAI content-moderation or usage-policy page was opened, so the guard-rail wording stays unread."
+    },
+    {
+      "claim_id": "c53",
+      "effect": "leaves_open",
+      "note": "Speech claim about a movie-scene framing. The scene procedure was not opened and is not recorded here."
+    },
+    {
+      "claim_id": "c54",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the scene procedure is absent. No opened page was used to inspect the caption file, and the procedure was not opened."
+    },
+    {
+      "claim_id": "c55",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said it."
+    },
+    {
+      "claim_id": "c56",
+      "effect": "leaves_open",
+      "note": "Speech claim. The watch description lists github.com/dair-ai/Prompt-Engineering-Guide and learnprompting.org under Links mentioned in the video. It does not spell dare Ai, does not say Wiki, and does not say he spoke the sentence."
+    },
+    {
+      "claim_id": "c57",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the contiguous spelling ChatGPT does not occur in the caption file. The watch title and description use ChatGPT. That is a difference between the watch page and the caption claim, not a correction of the caption file."
+    },
+    {
+      "claim_id": "c58",
+      "effect": "leaves_open",
+      "note": "Caption-file claim listing chat GPT, Chachi PT, Chachi BT, chat CPT, and chap GPT. The watch page uses ChatGPT, and its keyword list includes chat gpt. It does not list the other caption forms. The caption file was not re-read."
+    },
+    {
+      "claim_id": "c59",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that earlier-video names are absent. No opened page was used to inspect the caption file."
+    },
+    {
+      "claim_id": "c60",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the caption file states no dollar price. The watch description states $335k/year. That is description text, not a caption-file price and not a vendor price."
+    },
+    {
+      "claim_id": "c61",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the caption file has no timestamps and no publication date. The watch page shows Uploaded at 2023-02-27 and an empty Published at. That date is the watch page, not a date inside the caption file. Storage created_at 2026-09-02 was not used."
+    },
+    {
+      "claim_id": "c62",
+      "effect": "leaves_open",
+      "note": "Caption-file claim that the file has no paper title, does not contain DAIR.AI, and has no legal name for openai. The dair-ai README contains DAIR.AI. That does not change the caption file. No opened page was used to inspect the caption file."
+    },
+    {
+      "claim_id": "c63",
+      "effect": "leaves_open",
+      "note": "Speech and caption-structure claim. The sister-age problem is on the promptingguide.ai self-consistency page, which the dair-ai README lists as part of that guide. The opened learnprompting leaking page does not state the problem. Neither page says he left the guide unnamed in that sentence."
+    }
+  ],
+  "not_opened": [
+    "An OpenAI content-moderation or usage-policy page. The caption claim that openai includes content moderation guard rails stays open.",
+    "https://www.promptingguide.ai/introduction/elements, the Prompt Elements page linked by the dair-ai README. The four component names were not read.",
+    "The zero-shot, few-shot, chain-of-thought, and generated-knowledge pages linked from the dair-ai README. Shot example bodies and the two generated-knowledge steps were not read.",
+    "A product or model page that names the large language model behind the chat interface. Watch-page keywords include gpt 3 and gpt 4 and were not treated as a model card.",
+    "A Microsoft page that states whether Microsoft owns GitHub.",
+    "docs.github.com Copilot documentation linked from the product page. The product page itself was opened.",
+    "Other learnprompting.org docs linked from the leaking article, including any page that might still show a grammar-correction example. The opened leaking article does not show that example.",
+    "The fifth search was not used. Searches 1 through 3 named the leaking article, the dair-ai repository, and the self-consistency page that states the sister-age problem."
+  ]
+}
