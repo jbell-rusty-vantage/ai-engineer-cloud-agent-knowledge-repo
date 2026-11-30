@@ -1,0 +1,48 @@
+{
+  "video_id": "R3-anFK1YM8",
+  "directions": [
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What primary page, repository, paper, or demonstration establishes the write-manage-read memory harness and the recall ladder (no recall, vector RAG, a ranked decisions ledger, and an oracle) that Stefania Druga describes for long-running research agents?",
+      "entity_ids": [
+        "e1",
+        "o1",
+        "r1",
+        "paper1"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What repository, paper, or demonstration is the core-traces, recall-block, and archival-block harness she describes, and what do Sakana AI's own pages establish about the strategy, framework, and tools used to run agents, keeping any lab distinct from the company?",
+      "entity_ids": [
+        "e1",
+        "o1",
+        "lib1"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "Which public benchmark or paper matches the X-Bench she describes (answer at step 124, question at step 500, 68 questions), and which public benchmark matches the spoken Spider V2?",
+      "entity_ids": [
+        "b1",
+        "b2",
+        "paper1"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "inference_model_systems",
+      "question": "Which published model cards and hardware pages match the spoken Qwen 27B at 4-bit and DeepSeek V4 Flash on an M3 Ultra with 96 GB and 28 CPU cores, and do those cards document batch inference?",
+      "entity_ids": [
+        "m1",
+        "m2",
+        "p1",
+        "o3",
+        "c1"
+      ],
+      "depends_on": []
+    }
+  ]
+}
