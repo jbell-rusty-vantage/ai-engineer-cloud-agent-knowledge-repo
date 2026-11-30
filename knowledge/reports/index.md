@@ -21,3 +21,4 @@
 | [worlds-fair/2026-08-12-I6aiEf3aEFQ](worlds-fair/2026-08-12-I6aiEf3aEFQ/) | `worlds-fair` | draft | 2026-11-30 | What the talk, NeoCognition's site, and the adjacent lab pages establish about I6aiEf3aEFQ |
 | [matthew-berman/2026-11-30-23rEezTU3-A](matthew-berman/2026-11-30-23rEezTU3-A/) | `matthew-berman` | draft | 2026-11-30 | What 23rEezTU3-A adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-12-WiqDvX6isc4](worlds-fair/2026-08-12-WiqDvX6isc4/) | `worlds-fair` | draft | 2026-11-30 | What Engram's pages, the talk essay, and the named papers establish about WiqDvX6isc4 |
+| [matthew-berman/2026-11-30-RxC6nS1vzuE](matthew-berman/2026-11-30-RxC6nS1vzuE/) | `matthew-berman` | draft | 2026-11-30 | What RxC6nS1vzuE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
