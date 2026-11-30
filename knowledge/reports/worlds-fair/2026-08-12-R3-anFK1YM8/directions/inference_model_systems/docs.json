@@ -1,0 +1,25 @@
+{
+  "category_code": "inference_model_systems",
+  "video_id": "R3-anFK1YM8",
+  "note": "Documentation locators for packages named by a capture in this direction.",
+  "packages": [
+    {
+      "name": "vLLM",
+      "library_id": "/vllm-project/vllm",
+      "version": "v0.32.0",
+      "section": "Chunked Prefill",
+      "source": "https://github.com/vllm-project/vllm/blob/v0.32.0/docs/configuration/optimization.md",
+      "claim_id": "c44"
+    },
+    {
+      "name": "transformers",
+      "library_id": "/huggingface/transformers",
+      "version": "v5.19.0",
+      "section": "Server optimizations > Continuous batching",
+      "source": "https://github.com/huggingface/transformers/blob/v5.19.0/docs/source/en/serve-cli/serving_optims.md",
+      "excerpt": "Add `--continuous-batching` to enable it.",
+      "runnable": true,
+      "claim_id": "c45"
+    }
+  ]
+}
