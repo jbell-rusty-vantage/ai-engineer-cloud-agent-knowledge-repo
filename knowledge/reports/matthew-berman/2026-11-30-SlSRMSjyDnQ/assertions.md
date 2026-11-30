@@ -1,0 +1,57 @@
+# Assertions
+
+`published_on` is 2023-02-13 because the opened watch page shows Uploaded at 2023-02-13 and both `datePublished` and `uploadDate` are 2023-02-13T07:07:11-08:00. The Published at field in that capture is empty. Claims about what the speaker says use the stored caption object. Claims about ChatGPT use the OpenAI post dated November 30, 2022. Claims about the image model use the OpenAI post dated January 5, 2021, which names DALL·E and not Dolly. Claims about the comic registration use the Copyright Office letter dated February 21, 2023. That letter date is after the upload. The October 28, 2022 notice and the September 15, 2022 effective date are events the letter recites. `c42` keeps the research-preview sentence inside the 2022 post. `c50` keeps the unnamed comic in the transcript distinct from the named work in the later letter.
+
+- `c1` is `asserted` from `s1` at the opening joke.
+- `c2` is `asserted` from `s1` at the AI-already-in-life examples. No system is named.
+- `c3` is `asserted` from `s1` at the open AI setup. The caption spellings are open AI and openai.
+- `c4` is `asserted` from `s1` at the comedy thesis.
+- `c5` is `asserted` from `s1` at the channel intro.
+- `c6` is `insufficient` because the caption fragment is the word foreign beside a music cue, and the file does not make it a topic, place, or speaker.
+- `c7` is `asserted` from `s1` at the Dolly introduction. The caption spelling is Dolly.
+- `c8` is `asserted` from `s1` at the artist-backlash lines. The contest is unnamed. The caption string is air winning.
+- `c9` is `asserted` from `s1` at the children's-book mention. The book is unnamed.
+- `c10` is `asserted` from `s1` at the copyright-office mention. The comic is unnamed.
+- `c11` is `asserted` from `s1` at the lines after the copyright mention.
+- `c12` is `asserted` from `s1` at the chat GPT release lines.
+- `c13` is `asserted` from `s1` at the chat TPT versatility lines.
+- `c14` is `insufficient` because the transcript spells the chatbot chat GPT and chat TPT, and the joined spelling ChatGPT is not in the file.
+- `c15` is `asserted` from `s1` at the Nothing Forever description.
+- `c16` is `asserted` from `s1` at the mismatch media line. The caption spelling is mismatch media.
+- `c17` is `asserted` from `s1` at the homage and 24/7 lines.
+- `c18` is `asserted` from `s1` at the voices and pixelated-style lines.
+- `c19` is `asserted` from `s1` at the show clip. The file does not identify Yvonne or Larry.
+- `c20` is `asserted` from `s1` at the production-stack lines. The caption names are gpt3, stable diffusion, and Dolly.
+- `c21` is `asserted` from `s1` at the host's reaction to the jokes and the laugh track.
+- `c22` is `asserted` from `s1` at the host's reaction that computers made the show.
+- `c23` is `asserted` from `s1` at the timing lines. The caption string is start comedy.
+- `c24` is `insufficient` because the transcript does not define start comedy as a product, a studio, or AI comedy.
+- `c25` is `asserted` from `s1` at the committed-timing lines.
+- `c26` is `asserted` from `s1` at the generative-AI progress lines.
+- `c27` is `asserted` from `s1` at the ownership question. No legal rule is stated.
+- `c28` is `asserted` from `s1` at the moderation-difficulty line.
+- `c29` is `asserted` from `s1` at the Twitch-ban lines.
+- `c30` is `asserted` from `s1` at the creators' response.
+- `c31` is `asserted` from `s1` at the movie-forecast lines.
+- `c32` is `asserted` from `s1` at the actor-forecast lines.
+- `c33` is `asserted` from `s1` at the audience-forecast lines.
+- `c34` is `asserted` from `s1` at the 5, 10, or 20 years lines.
+- `c35` is `insufficient` because the transcript has no publication date and does not mention the earlier uploads, so the file cannot decide upload order.
+- `c36` is `asserted` from `s2` at the heading, channel, Uploaded at, Published at, Length, datePublished, and uploadDate lines.
+- `c37` is `asserted` from `s2` at the description opening paragraph.
+- `c38` is `asserted` from `s2` at the contents timestamps.
+- `c39` is `asserted` from `s2` at the article list. The claim is that the labels and links are on the page.
+- `c40` is `insufficient` because those five article pages were not opened.
+- `c41` is `asserted` from `s3` at the November 30, 2022 dateline, the opening paragraphs, and the GPT-3.5 sentence.
+- `c42` is `asserted` from `s3` at the banner under the title.
+- `c43` is `asserted` from `s3` at the research-preview sentence. It is a sentence in the 2022 post.
+- `c44` is `insufficient` because the opened ChatGPT page does not say the model writes in almost any field, does not use the caption spellings, and does not mention the show.
+- `c45` is `asserted` from `s4` at the January 5, 2021 dateline, the opening paragraph, and the 12-billion parameter sentence.
+- `c46` is `insufficient` because the opened page names DALL·E and the captions say Dolly, and the page does not call the model a first big splash.
+- `c47` is `asserted` from `s5` at the February 21, 2023 conclusion and the description of the work. The effective date September 15, 2022 is the original registration date the letter states.
+- `c48` is `asserted` from `s5` at the October 28, 2022 notice recited in the administrative record. The source publication date remains February 21, 2023.
+- `c49` is `asserted` from `s5` at the November 21, 2022 response recited in the administrative record.
+- `c50` is `provisional` because the letter is about an AI-generated comic and records an earlier cancellation notice, while the transcript leaves the comic unnamed, the decision is dated after the upload, and the description's copyright article was not opened.
+- `c51` is `insufficient` because the show search and the ban search did not yield a studio, project, Twitch, or creator page, and the watch page is not one of those pages.
+- `c52` is `insufficient` because the title, the description, the captions, and the two OpenAI posts use different names and no opened page states that they are one stack.
+- `c53` is `asserted` from `s2` at the description opening paragraph. The absent strings were checked against that paragraph.

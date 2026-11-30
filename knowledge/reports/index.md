@@ -9,3 +9,4 @@
 | [worlds-fair/2026-08-12-CvRngaQZQ3Y](worlds-fair/2026-08-12-CvRngaQZQ3Y/) | `worlds-fair` | draft | 2026-11-30 | What the trace-mining loop, harness order, and benchmarks in CvRngaQZQ3Y establish |
 | [worlds-fair/2026-08-12-5ZGyKWjQDr0](worlds-fair/2026-08-12-5ZGyKWjQDr0/) | `worlds-fair` | draft | 2026-11-30 | What vendor docs and papers establish about the memory systems in 5ZGyKWjQDr0 |
 | [matthew-berman/2026-11-30-6N_Si6WnRhE](matthew-berman/2026-11-30-6N_Si6WnRhE/) | `matthew-berman` | draft | 2026-11-30 | What 6N_Si6WnRhE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [matthew-berman/2026-11-30-SlSRMSjyDnQ](matthew-berman/2026-11-30-SlSRMSjyDnQ/) | `matthew-berman` | draft | 2026-11-30 | What SlSRMSjyDnQ adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
