@@ -7,6 +7,9 @@ const ROOT = resolve(import.meta.dirname, "..");
 const ARTIFACTS = resolve(ROOT, "artifacts");
 const TRANSCRIPT_BUCKET = "ai-engineer-transcripts";
 const TRANSCRIPT_PREFIX = "ai-dot-engineer";
+const BERMAN_BUCKET = "matthew-berman-transcripts";
+const BERMAN_PREFIX = "matthew-berman";
+const BERMAN_OBJECT = /^matthew-berman\/[A-Za-z0-9_-]{6,20}\.txt$/;
 const PAGE_SIZE = 1000;
 const MAX_OBJECTS = 50000;
 const OPEN_STATUSES = new Set(["researching", "bundle-ready", "merged"]);
@@ -99,9 +102,10 @@ function writeJson(outputPath, value) {
   return { output: resolved, bytes: bytes.length, sha256: sha256(bytes) };
 }
 
-function assertBucket(bucket, { allowIntentArchive = false } = {}) {
-  if (bucket === "matthew-berman-transcripts") {
-    throw new Error("matthew-berman-transcripts is a different corpus");
+function assertBucket(bucket, { allowIntentArchive = false, berman = false } = {}) {
+  if (bucket === BERMAN_BUCKET) {
+    if (!berman) throw new Error("matthew-berman-transcripts is a different corpus; use berman-next, or list/get with the matthew-berman prefix");
+    return;
   }
   if (PREFIX_REQUIRED.has(bucket)) {
     if (!allowIntentArchive) throw new Error(`${bucket} requires --prefix`);
@@ -213,7 +217,8 @@ async function buckets() {
       id: bucket.id,
       public: bucket.public,
       created_at: bucket.created_at ?? null,
-      worlds_fair_read: READ_BUCKETS.has(bucket.id) || PREFIX_REQUIRED.has(bucket.id)
+      worlds_fair_read: READ_BUCKETS.has(bucket.id) || PREFIX_REQUIRED.has(bucket.id),
+      matthew_berman_read: bucket.id === BERMAN_BUCKET
     }))
   });
 }
@@ -221,7 +226,9 @@ async function buckets() {
 async function list() {
   const bucket = required("--bucket");
   const prefix = folderPrefix(flag("--prefix", ""));
-  assertBucket(bucket, { allowIntentArchive: Boolean(prefix) });
+  const berman = bucket === BERMAN_BUCKET;
+  if (berman && prefix !== BERMAN_PREFIX) throw new Error("Matthew Berman list requires --prefix=matthew-berman");
+  assertBucket(bucket, { allowIntentArchive: Boolean(prefix), berman });
   const order = flag("--order", "created_at");
   const direction = flag("--direction", "desc");
   if (!["created_at", "updated_at", "name"].includes(order)) throw new Error("--order must be created_at, updated_at, or name");
@@ -255,7 +262,11 @@ async function list() {
 async function get() {
   const bucket = required("--bucket");
   const objectPath = required("--object").replace(/^\/+/, "");
-  assertBucket(bucket, { allowIntentArchive: objectPath.includes("/") });
+  const berman = bucket === BERMAN_BUCKET;
+  if (berman && !BERMAN_OBJECT.test(objectPath)) {
+    throw new Error("Matthew Berman get requires --object=matthew-berman/<video-id>.txt");
+  }
+  assertBucket(bucket, { allowIntentArchive: objectPath.includes("/"), berman });
   if (objectPath.includes("..") || objectPath.startsWith("/")) throw new Error("Unsafe object path");
   const destination = assertArtifacts(required("--output"));
   if (existsSync(destination) && !has("--overwrite")) {
@@ -264,6 +275,14 @@ async function get() {
   const result = await storageClient().storage.from(bucket).download(objectPath);
   if (result.error) throw new Error(scrub(result.error));
   const bytes = Buffer.from(await result.data.arrayBuffer());
+  if (berman) {
+    if (bytes.length === 0) throw new Error("Transcript is empty");
+    try {
+      new TextDecoder("utf-8", { fatal: true }).decode(bytes);
+    } catch {
+      throw new Error("Transcript is not valid UTF-8");
+    }
+  }
   mkdirSync(dirname(destination), { recursive: true });
   writeFileSync(destination, bytes);
   output({
@@ -397,19 +416,135 @@ async function queue() {
   });
 }
 
+function readOrder(path) {
+  if (!existsSync(path)) throw new Error(`Publication order not found: ${path}`);
+  const rows = [];
+  readFileSync(path, "utf8").split(/\r?\n/).forEach((line, index) => {
+    if (!line.trim()) return;
+    let row;
+    try {
+      row = JSON.parse(line);
+    } catch {
+      throw new Error(`Invalid publication-order JSON at ${path}:${index + 1}`);
+    }
+    if (!/^[A-Za-z0-9_-]{6,20}$/.test(row.video_id ?? "")) {
+      throw new Error(`Publication order line ${index + 1} has no video_id`);
+    }
+    if (!Number.isInteger(row.oldest_first_index) || row.oldest_first_index < 1) {
+      throw new Error(`Publication order line ${index + 1} has no oldest_first_index`);
+    }
+    rows.push(row);
+  });
+  if (rows.length === 0) throw new Error("Publication order has no videos");
+  return rows.sort((left, right) => left.oldest_first_index - right.oldest_first_index || compareText(left.video_id, right.video_id));
+}
+
+async function bermanNext() {
+  const orderPath = resolve(ROOT, flag("--order", "knowledge/ledger/matthew-berman/publication-order.jsonl"));
+  const ledgerPath = resolve(ROOT, flag("--ledger", "knowledge/ledger/matthew-berman/videos.jsonl"));
+  const order = readOrder(orderPath);
+  const ledger = existsSync(ledgerPath) ? readLedger(ledgerPath) : new Map();
+  const files = await listFiles(storageClient(), BERMAN_BUCKET, BERMAN_PREFIX);
+  const transcripts = new Map();
+  for (const file of files) {
+    const videoId = transcriptId(file.name);
+    if (videoId) transcripts.set(videoId, file);
+  }
+  const open = [...ledger.values()]
+    .filter((row) => row.status === "summarizing")
+    .sort((left, right) => compareText(left.recorded_at, right.recorded_at));
+  const blocked = [...ledger.values()].filter((row) => row.status === "blocked").map((row) => row.video_id);
+  const reported = new Set(
+    [...ledger.values()].filter((row) => row.status === "reported").map((row) => row.video_id)
+  );
+  const orderedIds = new Set(order.map((row) => row.video_id));
+  const unordered = [...transcripts.keys()].filter((videoId) => !orderedIds.has(videoId)).sort(compareText);
+
+  let action = "select";
+  let selected = null;
+  if (open.length > 0) {
+    action = "resume";
+    const row = open[0];
+    const file = transcripts.get(row.video_id) ?? null;
+    const queued = order.find((item) => item.video_id === row.video_id) ?? null;
+    selected = {
+      video_id: row.video_id,
+      title: row.title ?? queued?.title ?? null,
+      published_on: row.published_on ?? null,
+      oldest_first_index: queued?.oldest_first_index ?? null,
+      status: row.status,
+      resume_from: row.resume_from ?? null,
+      bundle_id: row.bundle_id ?? null,
+      bucket: file ? BERMAN_BUCKET : null,
+      object: file?.object ?? null,
+      bytes: file?.bytes ?? null,
+      storage_created_at: file?.created_at ?? null
+    };
+  } else {
+    const winner = order.find((row) => transcripts.has(row.video_id) && !reported.has(row.video_id) && !blocked.includes(row.video_id));
+    if (winner) {
+      const file = transcripts.get(winner.video_id);
+      selected = {
+        video_id: winner.video_id,
+        title: winner.title ?? null,
+        published_on: null,
+        oldest_first_index: winner.oldest_first_index,
+        bucket: BERMAN_BUCKET,
+        object: file.object,
+        bytes: file.bytes,
+        storage_created_at: file.created_at
+      };
+    }
+  }
+
+  const document = {
+    schema_version: "matthew-berman-video-queue/1",
+    retrieved_at: new Date().toISOString(),
+    action,
+    date_basis: "uploads_playlist_oldest_first",
+    selected,
+    open: open.map((row) => ({
+      video_id: row.video_id,
+      status: row.status,
+      resume_from: row.resume_from ?? null,
+      recorded_at: row.recorded_at ?? null
+    })),
+    blocked,
+    order_rows: order.length,
+    transcripts: transcripts.size,
+    reported: reported.size,
+    unordered_transcripts: unordered,
+    rule: "Resume a summarizing video before selecting. Otherwise take the smallest oldest_first_index that still has a transcript and is not reported or blocked. The index is the YouTube uploads playlist reversed. Storage created_at is not a publication date. published_on comes from the watch page during the session. Do not select an unordered transcript."
+  };
+  const outputPath = flag("--output");
+  if (!outputPath) {
+    output({ ok: selected !== null, ...document });
+    return;
+  }
+  output({
+    ok: selected !== null,
+    action,
+    video_id: selected?.video_id ?? null,
+    oldest_first_index: selected?.oldest_first_index ?? null,
+    ...writeJson(outputPath, document)
+  });
+}
+
 function help() {
   output({
-    commands: ["buckets", "list", "get", "queue"],
+    commands: ["buckets", "list", "get", "queue", "berman-next"],
     read_buckets: [...READ_BUCKETS],
+    matthew_berman_bucket: BERMAN_BUCKET,
     notes: [
       "Read-only. Uses AIENG_DB_URL and AIENG_DB_SECRET_KEY. Does not open Postgres.",
       "get and list --output write only inside artifacts/.",
-      "queue reads the Drive catalog file and knowledge/ledger/videos.jsonl."
+      "queue reads the Drive catalog file and knowledge/ledger/videos.jsonl. It does not read matthew-berman-transcripts.",
+      "berman-next reads knowledge/ledger/matthew-berman/publication-order.jsonl and videos.jsonl."
     ]
   });
 }
 
-const commands = { buckets, list, get, queue, help };
+const commands = { buckets, list, get, queue, "berman-next": bermanNext, help };
 
 try {
   loadEnvironment();

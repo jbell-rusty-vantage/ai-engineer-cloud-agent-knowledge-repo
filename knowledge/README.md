@@ -35,6 +35,8 @@ Disposable scratch stays in gitignored `artifacts/runs/<run-id>/`. The committed
 | `worlds-fair` | [AI Engineer World's Fair talks, transcripts, and conference research](tracks/worlds-fair.md) |
 | `frontier-models` | [Frontier model ecosystem, including access and pricing](tracks/frontier-models.md) |
 | `developer-tooling` | [Developer tooling around those models](tracks/developer-tooling.md) |
+| `people` | [One named person: affiliations, publications, patents, and public claims](tracks/people.md) |
+| `matthew-berman` | [One Matthew Berman video, oldest upload first, added to a running timeline](tracks/matthew-berman.md) |
 
 An automation selects a track only from [`tracks/README.md`](tracks/README.md). Adding a direction means adding a brief and a row there.
 
@@ -63,6 +65,7 @@ Use the narrowest tool that can answer the step.
 | Page extraction | Firecrawl MCP `firecrawl_scrape`, or the `firecrawl` CLI when `FIRECRAWL_API_KEY` is set |
 | Library and API documentation | Context7 MCP `resolve-library-id`, then `query-docs` |
 | World's Fair transcripts and stored research | `npm run storage:context` with `AIENG_DB_URL` and `AIENG_DB_SECRET_KEY`. Locations: [tracks/worlds-fair.md](tracks/worlds-fair.md) |
+| Matthew Berman transcripts | `npm run storage:context -- berman-next` and `get` of `matthew-berman/<video-id>.txt`. Locations: [tracks/matthew-berman.md](tracks/matthew-berman.md) |
 | Rendered pages and interaction | Firecrawl interact or Agent Browser |
 
 Context7 MCP returned `Monthly quota exceeded` on 2026-11-30. The HTTPS API with `CONTEXT7_API_KEY` succeeded on the same day. When the MCP reports that quota error and the key is present, call these endpoints and do not print the key:
@@ -81,3 +84,5 @@ curl -sS -H "Authorization: Bearer $CONTEXT7_API_KEY" \
 Before research, the prompt needs a track id and a question. When either is missing, stop and report that the assignment is incomplete. Leave the World's Fair video commands unused unless the assignment is the `worlds-fair` track and it explicitly asks for mission work.
 
 A session that completes one World's Fair video loads [`.agents/skills/worlds-fair-report/SKILL.md`](../.agents/skills/worlds-fair-report/SKILL.md) and follows [automations/worlds-fair-video.md](automations/worlds-fair-video.md). The queue is newest published first. That assignment is the `worlds-fair` track. It does not include mission seed, claim, or intent execution.
+
+A session that completes one Matthew Berman video loads [`.agents/skills/matthew-berman-report/SKILL.md`](../.agents/skills/matthew-berman-report/SKILL.md) and follows [automations/matthew-berman-video.md](automations/matthew-berman-video.md). The queue is oldest upload first. That assignment is the `matthew-berman` track. It does not use the World's Fair queue.
