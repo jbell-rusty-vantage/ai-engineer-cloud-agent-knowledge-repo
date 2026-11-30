@@ -1,0 +1,81 @@
+# Assertions
+
+`published_on` is 2023-02-28 because the opened watch page shows Uploaded at 2023-02-28, and page metadata `uploadDate` and `datePublished` are both 2023-02-28T07:45:58-08:00. The Published at field is empty. The display length is 04:56 and the metadata duration is PT4M57S. Claims about what the speaker says use the stored caption object. The Microsoft partnership post is dated 2023-01-23. The supercomputer page shows no publication year; the 2020 year is a sentence on the partnership post. The NVIDIA post is dated 2021-10-11. The Verge article is dated Jan 18, 2023 and is a news report of a StrictlyVC interview, so quotations taken from it stay provisional. None of those page dates is this video's `published_on`. `c59` keeps the title, the description, and the captions as three texts about whether the model is already here. `c61` keeps the post's multibillion wording and the caption figure of 10 billion dollars as two texts.
+
+- `c1` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Opening.
+- `c2` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c3` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c4` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c5` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c6` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c7` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c8` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c9` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c10` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Parameter size.
+- `c11` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Search economics.
+- `c12` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Search economics.
+- `c13` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Search economics.
+- `c14` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Modality.
+- `c15` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Modality.
+- `c16` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Modality.
+- `c17` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Modality.
+- `c18` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Modality.
+- `c19` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Microsoft investment.
+- `c20` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Microsoft investment.
+- `c21` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Microsoft investment.
+- `c22` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Microsoft investment.
+- `c23` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; 2020 supercomputer.
+- `c24` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; 2020 supercomputer.
+- `c25` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Code generation.
+- `c26` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Code generation.
+- `c27` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Code generation.
+- `c28` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Code generation.
+- `c29` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Release timing.
+- `c30` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Release timing.
+- `c31` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Release timing.
+- `c32` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Release timing.
+- `c33` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Release timing.
+- `c34` is insufficient from s1. matthew-berman/RxC6nS1vzuE.txt; Release timing.
+- `c35` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Expectations.
+- `c36` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Expectations.
+- `c37` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Expectations.
+- `c38` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Expectations.
+- `c39` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Expectations.
+- `c40` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Closing.
+- `c41` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c42` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c43` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c44` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c45` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c46` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c47` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c48` is insufficient from s1. matthew-berman/RxC6nS1vzuE.txt; Microsoft investment.
+- `c49` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c50` is insufficient from s1. matthew-berman/RxC6nS1vzuE.txt; Release timing.
+- `c51` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c52` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c53` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Release timing.
+- `c54` is insufficient from s1. matthew-berman/RxC6nS1vzuE.txt; Expectations.
+- `c55` is asserted from s1. matthew-berman/RxC6nS1vzuE.txt; Caption absences.
+- `c56` is asserted from s2. title; Uploaded by; Uploaded at; Published at; Length; page metadata uploadDate, datePublished, and duration.
+- `c57` is asserted from s2. Views; Likes.
+- `c58` is asserted from s2. description block; chapter list.
+- `c59` is contested from s1, s2. watch-page title and description; caption file opening and release-timing lines.
+- `c60` is contested from s1, s2. watch-page title and description; caption spellings.
+- `c61` is asserted from s3. Opening announcement; previous investments sentence.
+- `c62` is asserted from s3. Sam Altman quotation attribution; Exclusive cloud provider bullet; product sentence naming GitHub Copilot, DALL·E 2, and ChatGPT.
+- `c63` is asserted from s3. Supercomputing paragraph; first top-5 supercomputer link.
+- `c64` is asserted from s4. Opening paragraphs; TOP500 comparison; specifications; Altman quotation; platform sentence.
+- `c65` is asserted from s5. Introduction; 530 billion parameters sentence; 3x comparison.
+- `c66` is asserted from s5. Summary bullet; Table 2 caption.
+- `c67` is provisional from s6. Chart paragraph; StrictlyVC links.
+- `c68` is provisional from s6. Rumor-mill quotation.
+- `c69` is provisional from s6. Video-generating AI models section.
+- `c70` is provisional from s6. Dek; StrictlyVC timing paragraph.
+- `c71` is provisional from s6. Predictions that ChatGPT will kill Google bullet.
+- `c72` is insufficient from s5, s6. NVIDIA introduction; Verge chart paragraph. GPT-3 paper not opened.
+- `c73` is insufficient from s3. Opening announcement; Exclusive cloud provider bullet. No 10 billion, 49, or credits sentence.
+- `c74` is insufficient from s6. Verge article body. Same-size sentence absent.
+- `c75` is insufficient from s6. Verge rumor-mill quotation. Six months and fun absent.
+- `c76` is insufficient from s2. description block. Bing absent. No Bing page opened.
+- `c77` is insufficient from s5, s6. NVIDIA post; Verge article. Those sentences are absent.
