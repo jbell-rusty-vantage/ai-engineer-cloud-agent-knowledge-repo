@@ -1,0 +1,132 @@
+{
+  "video_id": "iqloyWCGYQQ",
+  "bundle_id": "2026-08-12-iqloyWCGYQQ",
+  "run_id": "7f0e59fd-44c1-4667-b288-651ec9ecb7b3",
+  "status": "draft",
+  "accepted_count": 26,
+  "rejected_count": 0,
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The local transcript opening renders the name as Partasawa and states a PhD student role at UC Berkeley."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The catalog row for iqloyWCGYQQ is titled Beyond Static Intelligence: Evaluating Continual Learning — Parth Asawa, UC Berkeley, with organization UC Berkeley and Published 2026-08-12."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "queue.json selected.storage_created_at for ai-dot-engineer/iqloyWCGYQQ.txt is 2026-08-14T02:59:38.020Z, and the queue rule keeps that distinct from the catalog publication date."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The live speaker page says Parth Asawa is a computer science PhD researcher at UC Berkeley and the project lead behind Continual Learning Bench, and the World's Fair 2026 card links youtube.com/watch?v=iqloyWCGYQQ."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The live speaker page names advisors Matei Zaharia and Joey Gonzalez and employers Rox, Databricks, Robust Intelligence, and Amazon, and the recording's contributor thanks do not say those names."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The arXiv 2606.05661 abstract, submitted 4 Jun 2026 by Parth Asawa and nine co-authors, names the six domains and says naive ICL outperforms systems dedicated to memory management, and the page does not name a code repository."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "Section 3.1 of the v1 HTML names headroom, shared latent structure, and a learning mechanism, and says those criteria jointly preclude constructing tasks by chaining instances from existing benchmarks."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The metrics page sets gain_t to stateful reward minus the paired stateless reward, sets gain_norm to (r_stateful − r_stateless) / (r_max − r_stateless) after per-task aggregation, and uses a fixed GPT-5.4 in-context-learning baseline for reward normalization."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "Table 1 rank 1 is full-context ICL with Claude Sonnet 4.6 at 22.3 ± 4.1 normalized reward, 25.4 ± 3.6 normalized gain, and $30.4 mean cost, and section 7 says naive ICL outperforms dedicated memory architectures on most tasks with a best-system gain of 25.4%."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "Section 6 limits the initial evaluation to in-context retention or compaction, retrieval-augmented memory, and structured notepads, and says parametric approaches such as test-time training were not evaluated."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "Stays insufficient. The abstract, section 6, the repository README, and the Sky project page do not name a production customer deployment; GitHub chrome links to Customer Stories are not one."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The v1 HTML bibliography cites arXiv 2601.19897 from the introduction, and that abstract, last revised 7 Aug 2026, introduces Self-Distillation Fine-Tuning as on-policy learning from demonstrations with a demonstration-conditioned model as its own teacher and names no code repository."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "Stays insufficient. The opened SDFT page is the abstract, which does not give the loss, a code-level teacher-student split, or a training configuration, and the guide does not explain that loss."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The v1 HTML bibliography cites arXiv 2512.23675 from the introduction, and that abstract, revised 31 Dec 2025, describes test-time learning by next-token prediction on the given context, with Comments linking https://github.com/test-time-training/e2e."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "Stays insufficient. The TTT-E2E training and test-time update procedure was not captured beyond the abstract, and the guide does not explain that loss."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "Section 5 evaluates full-context ICL, ICL Notepad, Mem0 with k=10, ACE, and headless Claude Code and Codex, and the Mem0 abstract submitted 28 Apr 2025 describes extracting, consolidating, and retrieving information from a conversation."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "Appendix D's plasticity example is Cohort Studies Study 15, where the agent treats unobservable cohorts as definitions from a different study schema that do not apply, and the page says the notepad has the relevant content."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "Appendix D's stability example is Sales Prediction: composite score 0.945 is followed by a flattened New York king-bed-frame forecast, and the next composite score is 0.936."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The ICL Notepad README capture at commit a7ddacbfa0b3bac821e7988d927e13e1e6d7c258 says a turn may fully override the notepad, the notepad stays in context, history is kept inside an instance, and interaction history is wiped across instances."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The README capture at commit 5f8c50eb1e84b2eda2ef4faff757dfc812a0ea26 requires Python 3.13 or later, uv, and Docker, shows Apache-2.0, and includes uv sync --all-extras, clbench setup --all, and clbench run exploitable_poker --schedule quick_test --system icl."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "exploitable_poker_icl.json at that commit sets system icl, model gpt-5-mini, max_tokens 32768, reserve_tokens 500, task exploitable_poker, and schedule quick_test, and Table 1 does not list gpt-5-mini."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The Task Suite (1.0) page lists Database Exploration 40, Codebase Adaptation 19, Sales Prediction 12, Cohort Studies 20, Blind Spectrum Monitoring 90, and Exploitable Poker 120."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The recording's closing stack is pre-training, supervised fine-tuning, and a step rendered as RHF, then mid-training, RL for teacher models, and a step rendered as multi-teer on-policy distillation, and it calls post-hoc methods on a frozen checkpoint a sunk-cost fallacy without naming a paper or repository."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The Sky Computing Lab project page calls the release Continual Learning Bench 1.0, says vanilla in-context learning systems are among the best the lab has looked at, and lists the ten named contributors."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "Section 5 defines stability as gain at the first instance of a new variant and plasticity as gain within a variant, which is more specific than the recording's gloss that stability retains information and plasticity learns from new information."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The captured leaderboard exposes reward-versus-cost, reward-versus-gain, and gain-versus-cost views and plots ICL with Claude Sonnet 4.6, and it does not print the Table 1 percentages 22.3 or 25.4."
+    }
+  ],
+  "rejected": [],
+  "snippets": [
+    {
+      "snippet_id": "sn1",
+      "verdict": "accepted",
+      "reason": "The four-line shell body is verbatim in the README capture s3-github-pgasawa-continual-learning-bench.md at commit 5f8c50eb1e84b2eda2ef4faff757dfc812a0ea26, so runnable stays true."
+    },
+    {
+      "snippet_id": "sn2",
+      "verdict": "accepted",
+      "reason": "The clbench list and clbench run lines are verbatim in that same README capture, so runnable stays true."
+    },
+    {
+      "snippet_id": "sn3",
+      "verdict": "accepted",
+      "reason": "The JSON body matches configs/exploitable_poker/exploitable_poker_icl.json aside from the file's trailing newline, including gpt-5-mini, so runnable stays true."
+    }
+  ]
+}

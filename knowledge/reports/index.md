@@ -25,4 +25,5 @@
 | [worlds-fair/2026-08-12-R3-anFK1YM8](worlds-fair/2026-08-12-R3-anFK1YM8/) | `worlds-fair` | draft | 2026-11-30 | What the talk essay and the pages it links establish about the memory harness in R3-anFK1YM8 |
 | [matthew-berman/2026-11-30-x6OuQF3a5PM](matthew-berman/2026-11-30-x6OuQF3a5PM/) | `matthew-berman` | draft | 2026-11-30 | What x6OuQF3a5PM adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-12-zL1kLftVTlo](worlds-fair/2026-08-12-zL1kLftVTlo/) | `worlds-fair` | draft | 2026-11-30 | What the recording and public pages establish about on-policy self-distillation in zL1kLftVTlo |
+| [worlds-fair/2026-08-12-iqloyWCGYQQ](worlds-fair/2026-08-12-iqloyWCGYQQ/) | `worlds-fair` | draft | 2026-11-30 | What the Continual Learning Bench paper, site, and repository establish about measuring continual learning in iqloyWCGYQQ |
 | [matthew-berman/2026-11-30-Kj2RIWuGiKk](matthew-berman/2026-11-30-Kj2RIWuGiKk/) | `matthew-berman` | draft | 2026-11-30 | What Kj2RIWuGiKk adds to the Matthew Berman timeline, and which concrete claim a primary page supports |

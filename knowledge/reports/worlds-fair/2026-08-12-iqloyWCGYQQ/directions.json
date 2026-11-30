@@ -1,0 +1,23 @@
+{
+  "video_id": "iqloyWCGYQQ",
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do the Continual Learning Bench paper, project site, and pgasawa/continual-learning-bench repository establish about the benchmark design criteria, the gain metric, the six task domains, and the published results?",
+      "entity_ids": ["e1", "b1", "paper1", "r1", "o1", "o2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do the Continual Learning Bench paper and the pages it cites establish about continual-learning mechanisms—in-context learning, external memory, and parametric updates—and does the paper specify a training recipe or only an evaluation?",
+      "entity_ids": ["e1", "paper1", "o2", "o5"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What do the paper, site, and repository show about vanilla in-context learning versus memory-management or notepad systems, including any runnable setup and the plasticity failure the talk describes?",
+      "entity_ids": ["b1", "paper1", "r1"],
+      "depends_on": []
+    }
+  ]
+}
