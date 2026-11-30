@@ -1,0 +1,78 @@
+{
+  "video_id": "zL1kLftVTlo",
+  "category_code": "agent_architecture_harnesses",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. These pages do not establish a paper, a case study, revenue, or what the speaker said.",
+  "package": "trajectory-sdk",
+  "library_id": null,
+  "query": "pip install trajectory-sdk and from trajectory import Client",
+  "version": null,
+  "version_note": "The quickstart install section does not state a package version. No version was recorded.",
+  "section": "1. Install",
+  "source": "https://docs.trajectory.ai/quickstart",
+  "source_id": "s-ag-12",
+  "capture": "captures/docs-quickstart.md",
+  "excerpt": "pip install --upgrade trajectory-sdk",
+  "runnable": true,
+  "docs_source": "Context7 resolve-library-id returned Monthly quota exceeded and no library id. The HTTPS context endpoint was not called. The excerpt is copied from the quickstart capture, heading 1. Install.",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "trajectory-sdk",
+      "query": "pip install trajectory-sdk and from trajectory import Client",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "called": false,
+      "reason": "No library id was resolved. The HTTPS API is used only when a library id exists and the MCP reports quota exceeded."
+    },
+    "query_docs_called": false,
+    "query_docs_reason": "resolve-library-id returned Monthly quota exceeded and no library id. query-docs was not called."
+  },
+  "snippets": [
+    {
+      "language": "shell",
+      "body": "pip install --upgrade trajectory-sdk",
+      "kind": "setup",
+      "source_id": "s-ag-12",
+      "package": "trajectory-sdk",
+      "version": null,
+      "path": "https://docs.trajectory.ai/quickstart",
+      "section": "1. Install",
+      "runnable": true
+    },
+    {
+      "language": "shell",
+      "body": "uv add trajectory-sdk",
+      "kind": "setup",
+      "source_id": "s-ag-12",
+      "package": "trajectory-sdk",
+      "version": null,
+      "path": "https://docs.trajectory.ai/quickstart",
+      "section": "1. Install",
+      "runnable": true
+    },
+    {
+      "language": "shell",
+      "body": "tj login\ntj whoami",
+      "kind": "setup",
+      "source_id": "s-ag-12",
+      "package": "trajectory-sdk",
+      "version": null,
+      "path": "https://docs.trajectory.ai/quickstart",
+      "section": "1. Install",
+      "runnable": true
+    },
+    {
+      "language": "python",
+      "body": "from trajectory import Client",
+      "kind": "code",
+      "source_id": "s-ag-12",
+      "package": "trajectory-sdk",
+      "version": null,
+      "path": "https://docs.trajectory.ai/quickstart",
+      "section": "1. Install",
+      "runnable": true
+    }
+  ]
+}

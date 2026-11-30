@@ -1,0 +1,23 @@
+{
+  "category_code": "post_training_continual_learning",
+  "package": "trl",
+  "library_id": "/huggingface/trl",
+  "query": "SDPOConfig loss modes",
+  "version": "v1.19.0",
+  "section": "Loss modes and the teacher",
+  "source": "https://huggingface.co/docs/trl/en/sdpo_trainer",
+  "excerpt": "`distillation_weight` controls how the two signals combine as a convex combination: the loss is `(1 - distillation_weight) * policy_loss + distillation_weight * distillation_loss`. `1.0` (the default) trains purely on the self-distillation loss, `0.0` falls back to the standard GRPO-style policy gradient, and intermediate values blend both. The distillation objective itself is set by `distillation_mode` — `\"sampled_token\"` (the default) uses a token-level reverse KL and requires `distillation_alpha=1.0`, while `\"full_logits\"` and `\"topk_logits\"` distill over the full or top-`distillation_topk` vocabulary.",
+  "verbatim": true,
+  "tool": "context7-https",
+  "source_id": "s-pt-12",
+  "context7": {
+    "mcp": "Monthly quota exceeded",
+    "resolved_library_id": "/huggingface/trl",
+    "requested_version": "v1.19.0",
+    "served_version": null,
+    "version_status": "unverified",
+    "indexed_versions": ["v0.25.0", "v0.29.0", "v1.0.0", "v1.16.0", "v0.23.1", "v0.27.2", "v0.24.0"],
+    "section_source": "https://github.com/huggingface/trl/blob/main/docs/source/sdpo_trainer.md"
+  },
+  "note": "Context7 MCP returned Monthly quota exceeded. The HTTPS API resolved library id /huggingface/trl. Requesting v1.19.0 returned served null and status unverified, and the snippet URLs point at blob/main. Indexed versions do not include v1.19.0. The capture of https://huggingface.co/docs/trl/en/sdpo_trainer states docs version v1.19.0; its SDPOConfig source anchor is https://github.com/huggingface/trl/blob/v1.19.0/trl/experimental/sdpo/sdpo_config.py. The version recorded here is the capture's v1.19.0. The Loss modes and the teacher paragraph matches that capture verbatim. A separate Context7 snippet from docs/source/paper_index.md on main assigns distillation_alpha=0.5 with a Jensen-Shannon comment. That assignment does not appear in the v1.19.0 capture, so it was not copied."
+}
