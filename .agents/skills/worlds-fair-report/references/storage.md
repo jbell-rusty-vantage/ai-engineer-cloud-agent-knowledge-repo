@@ -50,7 +50,7 @@ npm run storage:context -- list \
 | `ai-engineer-cloud-bucket` | Mission scratch. Cite `project`, `bucket`, and `object`. Do not treat it as the transcript corpus. |
 | `research-ingestion-intents` | Intent archive. A list requires `--prefix`. Do not download the archive into the run. |
 
-`matthew-berman-transcripts` is a different corpus. The command rejects it.
+`matthew-berman-transcripts` is a different corpus. World's Fair `queue` rejects it. `list` and `get` accept it only for `matthew-berman/<video-id>.txt`, and `berman-next` is the other session's selector. Do not call those from a World's Fair session.
 
 `public.research_starter_videos` was not in the schema cache on the last read. Do not block the session on that table. If a later read shows `published_at`, keep it distinct from storage `created_at`, and still do not write the table.
 

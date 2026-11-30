@@ -11,9 +11,11 @@ A branch may merge only when every changed file is under one of these:
 - `knowledge/reports/worlds-fair/`
 - `knowledge/reports/index.md`
 - `knowledge/reports/index.json`
-- `knowledge/ledger/`
+- `knowledge/ledger/videos.jsonl`
+- `knowledge/ledger/handoffs/`
+- `knowledge/ledger/drive.json`
 
-Schema, contract, workflow, skill, and procedure diffs stay open.
+Leave a branch open when it touches `knowledge/ledger/matthew-berman/`, `knowledge/reports/matthew-berman/`, or `knowledge/timeline/`. Those paths belong to the Matthew Berman automation. Schema, contract, workflow, skill, and procedure diffs stay open.
 
 ## Before a new video
 

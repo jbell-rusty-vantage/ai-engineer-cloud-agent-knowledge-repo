@@ -2,6 +2,8 @@
 
 Append-only progress for the World's Fair video automation. The procedure is [`../automations/worlds-fair-video.md`](../automations/worlds-fair-video.md).
 
+Matthew Berman progress is a separate ledger at [`matthew-berman/README.md`](matthew-berman/README.md). Do not append those videos here.
+
 `videos.jsonl` has one JSON object per line. The latest line for a `video_id` wins. Do not rewrite earlier lines. `drive.json` is the upload target. `handoffs/` holds a formal handoff when a session stops before `transmitted`.
 
 ## Line

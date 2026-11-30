@@ -22,6 +22,8 @@ GitHub: [`jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo`](https://g
 | [`worlds-fair`](knowledge/tracks/worlds-fair.md) | World's Fair talks, transcripts, and conference research |
 | [`frontier-models`](knowledge/tracks/frontier-models.md) | Frontier models, labs, releases, access, and published prices |
 | [`developer-tooling`](knowledge/tracks/developer-tooling.md) | SDKs, frameworks, evals, gateways, editors, and protocols |
+| [`people`](knowledge/tracks/people.md) | One named person: affiliations, publications, patents, and public claims |
+| [`matthew-berman`](knowledge/tracks/matthew-berman.md) | One Matthew Berman video, oldest upload first, on a running timeline |
 
 An automation names one track and one question, then commits one bundle under `knowledge/reports/<track>/<YYYY-MM-DD-slug>/`. The bundle contract, template, and empty catalog are in [`knowledge/reports/`](knowledge/reports/README.md). Expected cadence is once a day, or three to four times a week. Each run uses its own bundle id.
 
@@ -40,7 +42,7 @@ Course-platform and market-research are audiences on the manifest. A report leav
 | `contracts/` | Ingestion-intent shape for later, when execution is authorized |
 | `scripts/` | Research CLI, environment checks, schema projection |
 | `.agents/skills/` | Pinned Tavily, Firecrawl, browser, and World's Fair research skills |
-| `.cursor/agents/` | Role briefs for the World's Fair research DAG |
+| `.cursor/agents/` | Role briefs for the World's Fair research DAG and the Matthew Berman video roles |
 
 Private bucket bytes stay in Supabase. Scratch that an agent may delete stays under `artifacts/`. The report bundle is the file that remains in git.
 
