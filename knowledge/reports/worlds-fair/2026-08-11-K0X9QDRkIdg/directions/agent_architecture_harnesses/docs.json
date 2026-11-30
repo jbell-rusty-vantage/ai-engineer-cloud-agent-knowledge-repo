@@ -1,0 +1,57 @@
+{
+  "video_id": "K0X9QDRkIdg",
+  "category_code": "agent_architecture_harnesses",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. These pages do not establish a paper, a case study, revenue, or what the speaker said.",
+  "package": "claude-agent-sdk",
+  "repository": "anthropics/claude-agent-sdk-python",
+  "library_id": "/anthropics/claude-agent-sdk-python",
+  "query": "pip install claude-agent-sdk setup",
+  "version": "v0.2.159",
+  "version_requested": "0.2.189",
+  "version_note": "The capture names package version 0.2.189. Context7 has no indexed documentation for 0.2.189. The context response says v0.2.159, the closest indexed release of that line, is served instead. Sections cite blob/v0.2.159.",
+  "section": "Install claude-agent-sdk with pip",
+  "source": "https://github.com/anthropics/claude-agent-sdk-python/blob/v0.2.159/README.md",
+  "excerpt": "Install the Claude Agent Python SDK via pip. Requires Python 3.10+ and automatically bundles the Claude Code CLI.\n\npip install claude-agent-sdk",
+  "configuration_query": "ClaudeAgentOptions configuration for system prompt, working directory, allowed tools, and cli_path",
+  "configuration_section": "Configure tool permissions with allowed_tools and permission_mode",
+  "configuration_source": "https://github.com/anthropics/claude-agent-sdk-python/blob/v0.2.159/README.md",
+  "configuration_excerpt": "Auto-approve specific tools using allowed_tools and set permission_mode to automatically accept file edits.\n\noptions = ClaudeAgentOptions(\n    allowed_tools=[\"Read\", \"Write\", \"Bash\"],\n    permission_mode='acceptEdits'\n)",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "claude-agent-sdk",
+      "query": "pip install claude-agent-sdk Python setup and configuration for query from claude_agent_sdk in anthropics/claude-agent-sdk-python",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "type": "txt",
+      "query_docs_called": true,
+      "version_parameter": "0.2.189"
+    }
+  },
+  "not_selected": [
+    {
+      "id": "/websites/code_claude_en_agent-sdk",
+      "title": "Claude Agent SDK",
+      "reason": "Docs site for the same SDK. The capture names the Python repository anthropics/claude-agent-sdk-python, which resolved and was queried."
+    },
+    {
+      "id": "/websites/deepwiki_anthropics_claude-agent-sdk-python",
+      "title": "Claude Agent SDK (DeepWiki)",
+      "reason": "Third-party DeepWiki mirror. Not the repository docs."
+    },
+    {
+      "id": "/anthropics/claude-agent-sdk-demos",
+      "title": "Claude Agent SDK Demos",
+      "reason": "Demonstration repository named in captures. Not the Python package docs."
+    },
+    {
+      "id": "/nothflare/claude-agent-sdk-docs",
+      "title": "Claude Agent SDK",
+      "reason": "Third-party docs. Not the Anthropic repository."
+    }
+  ]
+}

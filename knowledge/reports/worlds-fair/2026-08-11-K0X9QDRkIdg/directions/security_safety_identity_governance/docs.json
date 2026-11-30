@@ -1,0 +1,107 @@
+{
+  "video_id": "K0X9QDRkIdg",
+  "category_code": "security_safety_identity_governance",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators for installable packages named on a captured page. These pages do not establish a paper, a case study, revenue, or what the speaker said.",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded. Search and context calls used the HTTPS API in knowledge/README.md and returned HTTP 200. No served-version header was present.",
+  "libraries": [
+    {
+      "package": "anthropic",
+      "named_on": "captures/daytona-claude-managed-agents.md",
+      "named_as": "pip install --user anthropic",
+      "library_id": "/anthropics/anthropic-sdk-python",
+      "title": "Anthropic SDK for Python",
+      "query": "pip install anthropic and configure the client with an API key",
+      "version": null,
+      "version_described": "Context calls omitted a version parameter. Returned sections cite https://github.com/anthropics/anthropic-sdk-python/blob/main/README.md and do not name a release. Search listed versions v2.3.0, v2.0.0, v1.17.0, v1.13.0, v1.0.0, v0.102.0, and v0.75.0. Index lastUpdateDate 2026-11-17T10:11:54.676Z. The install section says upgrading from a 0.x release requires the v1 migration guide.",
+      "section": "Install the Anthropic Python SDK with pip",
+      "source": "https://github.com/anthropics/anthropic-sdk-python/blob/main/README.md",
+      "setup_text": "pip install anthropic",
+      "configuration_section": "Getting started: client configuration and messages API",
+      "configuration_source": "https://github.com/anthropics/anthropic-sdk-python/blob/main/README.md",
+      "configuration_text": "import os\nfrom anthropic import Anthropic\n\nclient = Anthropic(\n    api_key=os.environ.get(\"ANTHROPIC_API_KEY\"),  # This is the default and can be omitted\n)",
+      "snippet_may_copy": {
+        "setup": "Install the Anthropic Python SDK with pip",
+        "configuration": "Getting started: client configuration and messages API"
+      },
+      "also_returned": [
+        {
+          "query": "beta vaults create credential client configuration",
+          "section": "POST /v1/vaults/{vault_id}/credentials",
+          "source": "https://github.com/anthropics/anthropic-sdk-python/blob/main/api.md",
+          "kind": "configuration",
+          "snippet_may_copy": false,
+          "text": "Creates a new credential within a specified vault. This endpoint allows you to add credentials for managed agents. Method POST. Path parameter vault_id (string, required). Request body params (object, required). Success response 200 BetaManagedAgentsCredential."
+        }
+      ]
+    },
+    {
+      "package": "@anthropic-ai/sdk",
+      "named_on": "captures/github-buddy-claude-managed-agents.md",
+      "named_as": "Move @anthropic-ai/sdk to 1.10.0",
+      "library_id": "/anthropics/anthropic-sdk-typescript",
+      "title": "Anthropic SDK TypeScript",
+      "query": "npm install @anthropic-ai/sdk and configure the client with an API key",
+      "version": null,
+      "version_described": "The capture names 1.10.0. Context calls omitted a version parameter. Returned sections cite https://github.com/anthropics/anthropic-sdk-typescript/blob/main/README.md and do not name 1.10.0. Search listed sdk-v0.110.0, sdk-v0.125.0, sdk-v0.131.0, sdk-v0.132.1, sdk-v1.2.0, sdk-v1.8.0, and sdk-v1.14.0. Index lastUpdateDate 2026-11-17T12:30:21.537Z.",
+      "section": "Install the Anthropic SDK for TypeScript with npm",
+      "source": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/README.md",
+      "setup_text": "npm install @anthropic-ai/sdk",
+      "configuration_section": "Getting started: supply the API key and call the Messages API",
+      "configuration_source": "https://github.com/anthropics/anthropic-sdk-typescript/blob/main/README.md",
+      "configuration_text": "import Anthropic from '@anthropic-ai/sdk';\n\nconst client = new Anthropic({\n  apiKey: process.env['ANTHROPIC_API_KEY'], // This is the default and can be omitted\n});",
+      "snippet_may_copy": {
+        "setup": "Install the Anthropic SDK for TypeScript with npm",
+        "configuration": "Getting started: supply the API key and call the Messages API"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "name": "@buddy-works/sandbox-sdk",
+      "named_on": "captures/github-buddy-claude-managed-agents.md",
+      "library_id": null,
+      "query": "npm package setup and sandbox client configuration",
+      "version": null,
+      "section": null,
+      "query_docs_called": false,
+      "reason": "HTTPS search for libraryName @buddy-works/sandbox-sdk returned Cloudflare Sandbox SDK ids only. A second search for libraryName buddy-works returned Buddy CI/CD docs. Neither is @buddy-works/sandbox-sdk, so query-docs was not called."
+    },
+    {
+      "name": "MCP SDK",
+      "library_id": null,
+      "query": null,
+      "version": null,
+      "section": null,
+      "query_docs_called": false,
+      "reason": "captures/github-modelcontextprotocol-modelcontextprotocol.md is the modelcontextprotocol/modelcontextprotocol spec repository file list. It does not name an installable MCP SDK package. resolve-library-id was not called for an SDK."
+    }
+  ],
+  "rejected_candidates": [
+    {
+      "id": "/cloudflare/sandbox-sdk",
+      "title": "Sandbox SDK",
+      "reason": "Cloudflare package returned for the @buddy-works/sandbox-sdk search. Not the package the Buddy capture names."
+    },
+    {
+      "id": "/websites/buddy_works",
+      "title": "Buddy",
+      "reason": "Buddy CI/CD docs. Not @buddy-works/sandbox-sdk."
+    },
+    {
+      "id": "/anthropics/courses",
+      "title": "Anthropic Courses",
+      "reason": "Courses repository returned beside the Python SDK. Not queried."
+    },
+    {
+      "id": "/simonw/llm-anthropic",
+      "title": "LLM Anthropic",
+      "reason": "Third-party LLM plugin. Not the anthropic package."
+    },
+    {
+      "id": "/websites/deepwiki_anthropics_anthropic-sdk-typescript",
+      "title": "Anthropic TypeScript SDK (DeepWiki)",
+      "reason": "DeepWiki mirror. The SDK repository id was queried instead."
+    }
+  ]
+}
