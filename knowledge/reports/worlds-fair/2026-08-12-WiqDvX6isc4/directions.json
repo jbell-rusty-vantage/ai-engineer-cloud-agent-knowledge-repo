@@ -1,0 +1,23 @@
+{
+  "video_id": "WiqDvX6isc4",
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do Engram's own pages establish about the company Jack Morris describes in this talk, including any product, API, or jobs page, and which repository, case study, or demonstration actually exists?",
+      "entity_ids": ["e1", "o1", "o2", "p5"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "Which papers, repositories, and demonstrations correspond to the post-training methods Jack Morris walks through for teaching a fixed corpus into a pretrained model: naive next-token training, on-policy distillation, cartridges self-study, synthetic continued pretraining, unsupervised RL, and recursive self-improvement?",
+      "entity_ids": ["e1", "e3", "o1", "o11", "r1", "paper2", "paper5", "paper6", "paper7", "c1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "Which paper and repository implement the KV-compaction alternative he contrasts with gradient training, including any greedy attention-matching method, and what do the Claude Code, Codex, and OpenCode docs say about the compaction behavior he names?",
+      "entity_ids": ["paper1", "p2", "p3", "p4"],
+      "depends_on": []
+    }
+  ]
+}

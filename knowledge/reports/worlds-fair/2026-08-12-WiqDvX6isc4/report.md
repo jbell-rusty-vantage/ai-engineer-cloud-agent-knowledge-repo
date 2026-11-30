@@ -1,0 +1,19 @@
+# Scaling compute on context
+
+Video `WiqDvX6isc4`, catalog title Scaling Compute on Context — Jack Morris, Engram. Catalog Published date 2026-08-12 (`c2`). Storage `created_at` 2026-08-14T02:59:26.916Z is the transcript object's storage time (`c3`). Jack Morris is cofounder of Engram (`c1`). The talk is a problem frame. It does not demonstrate an API, and the transcript does not state the financing or the partners on the launch essay (`c6`).
+
+## Findings
+
+The problem he names is depth on one fixed private corpus. The talk essay's scaling slide lists compute, data, and model size beside Wikipedia, Reddit, GitHub, and Mercor (`c9`). The local transcript names Scale AI, Surge AI, and Mercor as post-training data a model could repeat to a user (`c35`). The METR abstract measures a 50% time horizon in human minutes and reports its own drivers (`c26`, `c28`). The talk essay says he attributes the plotted trend to scaling, and that the trend alone does not establish that cause (`c27`).
+
+Naive next-token training on a finite corpus is his illustration of a fit that does not generalize. The essay reports a loss around 0.0001 and collapsed generation, and says that figure is not a benchmark (`c29`). Cartridges states the same shape for a KV cartridge: next-token training is not competitive with in-context learning, and self-study uses synthetic conversations plus context distillation (`c17`). The Hazy Research post shows near-zero loss and memorization on one long financial document, with weak answers on diverse queries until self-study (`c19`). That post is a related public result, not the talk's 10k-report sketch.
+
+Compaction in Claude Code, the OpenAI compaction guide, and OpenCode is conversation summarization or an encrypted conversation checkpoint (`c11`, `c12`, `c13`). The essay says his proposed representation is keys and values, and that the coding-agent analogy does not establish how those tools compact (`c10`). The slide the essay reads points to Fast KV Compaction via Attention Matching, which selects keys with greedy orthogonal matching pursuit and avoids iterative gradient training (`c14`, `c16`).
+
+On-policy distillation, as the October 27, 2025 Thinking Machines post defines it, grades each token of a student rollout with reverse KL (`c20`). The essay separates that sampling choice from training the model to answer as if the corpus were still in context (`c21`). GRPO, in DeepSeekMath, drops the value model and uses the average reward of a group of samples (`c23`). The essay says he names GRPO without an environment, a reward, or a result (`c22`). AlphaGo's accessible abstract supports supervised learning plus self-play (`c24`). The essay uses it as an analogy and says it does not establish indefinite improvement on private documents (`c25`).
+
+Engram's June 2026 launch, on the speaker page and the launch essay, is an agent API aimed at large shared workspaces, with Notion, Harvey, and a Microsoft 365 pilot named, and a stated $98M raise (`c4`, `c5`). The GitHub organization `engram-lab` has no public repositories (`c8`). The spoken jobs host `ngr.am.com` was not found (`c36`). The careers page that did open links seven Ashby roles, and the Ashby wordmark links to `engram.ai` (`c7`). The November 4, 2026 notes post is later than the catalog date and evaluates synthetic workspaces plus an October 2026 internal snapshot (`c34`). EntiGraph and Active Reading match a method family the search looked for, and the talk essay does not name them (`c31`).
+
+## Open questions
+
+The three synthetic continued-pretraining slides are unnamed (`c31`). Engram's rising compute-versus-depth curve is a schematic, not a measured result (`c30`). No public Engram repository or SDK section was found (`c8`, `c33`). The jobs host spoken in the local transcript was not opened (`c36`).

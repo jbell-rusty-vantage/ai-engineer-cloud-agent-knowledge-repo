@@ -1,0 +1,78 @@
+{
+  "video_id": "WiqDvX6isc4",
+  "category_code": "post_training_continual_learning",
+  "context7": "MCP resolve-library-id returned Monthly quota exceeded. HTTPS API search and context were used. The key was not written.",
+  "libraries": [
+    {
+      "package": "tinker-cookbook",
+      "repository": "thinking-machines-lab/tinker-cookbook",
+      "path": "tinker_cookbook/recipes/distillation/on_policy_distillation.py",
+      "library_id": "/thinking-machines-lab/tinker-cookbook",
+      "query": "How to install tinker-cookbook and configure the on-policy distillation recipe CLIConfig in tinker_cookbook/recipes/distillation/on_policy_distillation.py",
+      "resolve_query": {
+        "libraryName": "tinker-cookbook",
+        "query": "on-policy distillation setup configuration tinker_cookbook recipes distillation on_policy_distillation"
+      },
+      "version": null,
+      "versions": [],
+      "branch": "main",
+      "indexed_at": "2026-10-06T02:15:48.690Z",
+      "version_note": "Context7 returned an empty versions list. The sections cite branch main and do not name a release number. Install text says latest stable PyPI release, or the nightly git ref.",
+      "section": "Tinker Cookbook > Installation",
+      "source": "https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/README.md",
+      "setup": "uv pip install tinker-cookbook",
+      "configuration": {
+        "section": "Tinker Cookbook > Installation",
+        "source": "https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/README.md",
+        "text": "Create an API key from the Tinker console and export it as TINKER_API_KEY. The same section says tinker-cookbook includes the tinker SDK as a dependency."
+      },
+      "also_returned": [
+        {
+          "section": "Install tinker-cookbook with uv",
+          "source": "https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/README.md",
+          "text": "uv pip install tinker-cookbook"
+        },
+        {
+          "section": "On-policy distillation training with train_on_policy.Config",
+          "source": "https://github.com/thinking-machines-lab/tinker-cookbook/blob/main/skills/research/references/distillation.md",
+          "note": "This section is distillation.md on branch main. It is not the captured file tinker_cookbook/recipes/distillation/on_policy_distillation.py. A snippet may be copied only from distillation.md."
+        }
+      ],
+      "not_queried": [
+        {
+          "library_id": "/thinking-machines-lab/tinker",
+          "reason": "Returned beside tinker-cookbook. The named repository for this lookup was thinking-machines-lab/tinker-cookbook."
+        },
+        {
+          "library_id": "/websites/tinker-docs_thinkingmachines_ai",
+          "reason": "Returned beside tinker-cookbook. Not queried. The captured recipe links https://tinker-docs.thinkingmachines.ai/losses; that page was not opened."
+        }
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "name": "HazyResearch/cartridges",
+      "repository": "HazyResearch/cartridges",
+      "url": "https://github.com/HazyResearch/cartridges",
+      "library_id": null,
+      "queries": [
+        {
+          "libraryName": "cartridges",
+          "query": "HazyResearch cartridges self-study setup configuration context distillation"
+        },
+        {
+          "libraryName": "HazyResearch/cartridges",
+          "query": "github.com/HazyResearch/cartridges self-study context distillation setup"
+        }
+      ],
+      "reason": "Context7 has no library for github.com/HazyResearch/cartridges. Both searches returned unrelated cartridge products. No setup steps were taken from those results."
+    },
+    {
+      "name": "GRPO",
+      "library_id": null,
+      "query": null,
+      "reason": "GRPO is defined in the DeepSeekMath paper capture (arxiv 2402.03300, section 4.1 Group Relative Policy Optimization). The captures do not name the TRL package. TRL was not queried."
+    }
+  ]
+}
