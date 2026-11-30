@@ -1,0 +1,444 @@
+{
+  "video_id": "InvNozrydNk",
+  "published_on": "2023-02-20",
+  "watch_title": "Midjourney Can't Keep Up! Create CUSTOM AI Art Models in Under 10 Minutes",
+  "channel": "Matthew Berman",
+  "searches_used": 5,
+  "opens_used": 5,
+  "queries": [
+    "Leonardo.Ai official pricing credits daily limit paid plans",
+    "Leonardo.Ai FAQ training dataset images maximum duplicates sprites",
+    "Leonardo.Ai docs train custom model dataset images duplicates resolution stable diffusion instance prompt",
+    "Leonardo.Ai sprites OR 8 to 15 OR duplicate images dataset training FAQ",
+    "runwayml stable-diffusion-v1-5 model card huggingface stabilityai stable-diffusion-2-1"
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=InvNozrydNk",
+      "tool": "firecrawl",
+      "title": "Midjourney Can't Keep Up! Create CUSTOM AI Art Models in Under 10 Minutes",
+      "retrieved_at": "2026-11-30T14:21:04Z",
+      "capture_path": "artifacts/runs/0c19bed0-f3aa-4470-a96e-222e3176f7b6/captures/youtube-InvNozrydNk.md",
+      "sha256": "433e93a12f7170335152d720291a76581c33ef22fb71d9c1e16f21f723a2bb40",
+      "note": "Channel is Matthew Berman, linked at https://www.youtube.com/@matthew_berman. Uploaded at is 2023-02-20. The Published at line is empty. The strings datePublished and uploadDate do not appear in the saved capture. The description spells Leonardo.ai, Stable Diffusion, and Midjourney, and a chapter line reads Moving Sprites (Coming soon). It also spells FAQs and Fine turned models. It does not spell leonardo.ai, Leonardo dot AI, Chachi PT, chat GPT, or mid-journey. That description is channel text. It does not prove a spoken sentence. The scrape also returned a transcript section; that section was removed from the capture and was not used."
+    },
+    {
+      "url": "https://leonardo.ai/pricing",
+      "tool": "firecrawl",
+      "title": "Create across image, video, design, and motion",
+      "retrieved_at": "2026-11-30T14:21:11Z",
+      "capture_path": "artifacts/runs/0c19bed0-f3aa-4470-a96e-222e3176f7b6/captures/leonardo-pricing.md",
+      "sha256": "2e6c4ee679eb4ed76d951f2bfb4daa6d8b0b0d8f4242794a1fb5e22474f3cbda",
+      "note": "Retrieved 2026-11-30. The footer is © 2026 All Rights Reserved, Leonardo Interactive Pty Ltd. The page has no date that ties these prices to the upload date 2023-02-20. It lists FREE at $0/month with Fast Tokens 150 / day, Essential at $12/month with 8,500 fast tokens / month, Premium at $30/month with 25,000 / month, Ultimate at $60/month with 60,000 / month, team Starter at $72/month ($24/seat), and team Growth at $144/month ($48/seat), plus Pay as you go API credit. It says a free user is allocated a certain number of tokens each day that reset daily, and a paid subscriber receives a monthly token allowance. It uses tokens for those allowances. It does not say the product is completely free, does not say 200 credits per day, and does not say the host said this."
+    },
+    {
+      "url": "https://intercom.help/leonardo-ai/en/articles/10501488-how-to-train-and-use-elements-loras-and-datasets-on-leonardo-ai",
+      "tool": "firecrawl",
+      "title": "How to train and use Elements (LoRAs) and Datasets on Leonardo.Ai",
+      "retrieved_at": "2026-11-30T14:21:13Z",
+      "capture_path": "artifacts/runs/0c19bed0-f3aa-4470-a96e-222e3176f7b6/captures/leonardo-dataset-help.md",
+      "sha256": "4cb11071392da9c9434180a1333d51f031932189fe45da7812e272fdcae46f8e",
+      "note": "The article is dated February 18, 2026. That is the article date, not the upload date. It says stick to a consistent style, format, and image size, ideally 1024 x 1024px; minimum images 10, with more recommended; maximum 50 for Flux Dev and 40 for SDXL; character likeness ideally 8-12 images; images should feature a variety of subjects; avoid repetitive subjects and backgrounds; diversity of source images is key. It says training may take anywhere from 30 mins to a few hours and that you will receive an email once it is ready, and it names a Job Status tab. The default base model is Flux Dev. An advanced option is written SDXL (Notably Stable Diffusion 1.0). It does not state a sweet spot of 8 to 15, a max of 30, a duplicate-image warning in those words, moving Sprites, 512 by 512, 768 by 768, stable diffusion 1.5, or stable diffusion 2.1. It does not say the host said this."
+    },
+    {
+      "url": "https://docs.leonardo.ai/docs/train-custom-element-and-generate-images",
+      "tool": "firecrawl",
+      "title": "Train Custom Elements and Generate Images",
+      "retrieved_at": "2026-11-30T14:21:14Z",
+      "capture_path": "artifacts/runs/0c19bed0-f3aa-4470-a96e-222e3176f7b6/captures/leonardo-train-element.md",
+      "sha256": "cad7a8a17adc968627026cc2cd599990c95bc07fe30ec31acdf57bd737567ab1",
+      "note": "The page has no publication date. It says users can train Elements on various SDXL models at 1024×1024. It defines instance_prompt as a word included by default when the Element is active, and it says generation must include the instance_prompt trigger words. The prose says sd_version defaults to SD_1_0. The example payload sets resolution 1024 and sd_version SDXL_1_0. It says training may take from several minutes to a few hours. It does not mention an email, 512 by 512 and 768 by 768 as the only options, stable diffusion 1.5, stable diffusion 2.1, or about 30 minutes as a single figure. It does not say the host said this."
+    },
+    {
+      "url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "tool": "firecrawl",
+      "title": "Stable Diffusion v1-5 Model Card",
+      "retrieved_at": "2026-11-30T14:21:13Z",
+      "capture_path": "artifacts/runs/0c19bed0-f3aa-4470-a96e-222e3176f7b6/captures/sd-v1-5-model-card.md",
+      "sha256": "43354b1032b05572dae3b3c0e748784ad7fa41a9188d353f109c745987f60503",
+      "note": "The page says this repository is a mirror of the now deprecated ruwnayml/stable-diffusion-v1-5 and that this repository or organization are not affiliated with RunwayML. It also links https://github.com/runwayml/stable-diffusion and marks that repository deprecated. Developed by Robin Rombach, Patrick Esser. It says the v1-5 checkpoint was fine-tuned on 595k steps at resolution 512x512. The license is the CreativeML OpenRAIL M license. It does not mention Leonardo, stable diffusion 2.1, or a recommendation that 512 by 512 training use this checkpoint. The Stable Diffusion 2.1 model card was not opened. It does not say the host said this."
+    }
+  ],
+  "canonical_urls": [
+    {
+      "id": "leonardo",
+      "canonical_url": "https://leonardo.ai/pricing",
+      "note": "The opened pricing page spells Leonardo.Ai and the footer names Leonardo Interactive Pty Ltd. The logo links to https://leonardo.ai/. The watch description spells Leonardo.ai. The captions say leonardo.ai, Leonardo, and Leonardo dot AI."
+    },
+    {
+      "id": "stable-diffusion-1-5",
+      "canonical_url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "note": "The opened model card titles Stable Diffusion v1-5. It says the repository is a mirror of the deprecated ruwnayml/stable-diffusion-v1-5 and is not affiliated with RunwayML. It also links the deprecated https://github.com/runwayml/stable-diffusion. The captions say stable diffusion 1.5."
+    },
+    {
+      "id": "stable-diffusion-2-1",
+      "canonical_url": null,
+      "note": "No Stable Diffusion 2.1 model card was opened. The fifth search did not return a publisher card for 2.1 in its results. The opened Leonardo pages do not name stable diffusion 2.1."
+    },
+    {
+      "id": "flux-dev",
+      "canonical_url": null,
+      "note": "The help article names Flux Dev as the default Element training base. No Flux model card was opened."
+    },
+    {
+      "id": "sdxl",
+      "canonical_url": null,
+      "note": "The help article and the API training page name SDXL. The help article writes SDXL (Notably Stable Diffusion 1.0). No SDXL model card was opened."
+    },
+    {
+      "id": "deliberate-1-1",
+      "canonical_url": null,
+      "note": "No Deliberate page was opened."
+    },
+    {
+      "id": "rpg",
+      "canonical_url": null,
+      "note": "No RPG model page was opened."
+    },
+    {
+      "id": "master-chief",
+      "canonical_url": null,
+      "note": "No Master Chief model page was opened."
+    },
+    {
+      "id": "paper-art-style",
+      "canonical_url": null,
+      "note": "No paper art style page was opened."
+    },
+    {
+      "id": "chatgpt",
+      "canonical_url": null,
+      "note": "No ChatGPT page was opened. The watch description does not name Chachi PT or chat GPT."
+    },
+    {
+      "id": "moving-sprites",
+      "canonical_url": null,
+      "note": "No product page for moving Sprites was opened. The watch description has a chapter line, Moving Sprites (Coming soon). The opened Leonardo pages do not contain those words."
+    }
+  ],
+  "claim_effects": [
+    {
+      "claim_id": "c1",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said the last video got incredibly positive feedback or that this one is a deeper dive. The watch description says the last video about the Free tool, Leonardo.ai, garnered such a great response and that he wanted to provide more detail. That is channel text."
+    },
+    {
+      "claim_id": "c2",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said Leonardo has blown up."
+    },
+    {
+      "claim_id": "c3",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he suspects a paid version very soon. World-fact: the pricing page retrieved 2026-11-30 lists paid plans. The footer is © 2026, and the page does not date those plans to 2023-02-20."
+    },
+    {
+      "claim_id": "c4",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said the product is completely free and limited to 200 credits per day. World-fact: the same 2026 pricing page lists FREE at $0/month with Fast Tokens 150 / day, and it also lists paid plans. It does not say 200 credits. A current token allowance is not the allowance on the upload date."
+    },
+    {
+      "claim_id": "c5",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said the video is about model options and training. The description says he gives a tutorial on Leonardo.ai's models, including building and training your own. That is channel text."
+    },
+    {
+      "claim_id": "c6",
+      "effect": "leaves_open",
+      "note": "Speech claim. The help article is a training guide with a Frequently Asked Questions section. It does not contain the words the health, and it does not say he pointed at that page."
+    },
+    {
+      "claim_id": "c7",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened product page states that Leonardo is going to offer moving Sprites. The watch description has a chapter line, Moving Sprites (Coming soon). That is channel text."
+    },
+    {
+      "claim_id": "c8",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he read a sweet spot of 8 to 15 or a max of 30. World-fact: the help article dated February 18, 2026 states a minimum of 10, a character-likeness range of ideally 8-12, and maximums of 50 for Flux Dev and 40 for SDXL. It does not state 8 to 15 or 30. Those current bounds are not the bounds on 2023-02-20."
+    },
+    {
+      "claim_id": "c9",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he looked at community models with more images than the sweet spot."
+    },
+    {
+      "claim_id": "c10",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he described one style and one camera angle. World-fact: the help article says to stick to a consistent style, format, and image size, and it describes a good style dataset that shares one style across varied subjects and settings."
+    },
+    {
+      "claim_id": "c11",
+      "effect": "leaves_open",
+      "note": "Speech claim. The help article says diversity of source images is key and that variety prevents overfitting. It does not say variation is more loosely learned while consistency sticks hard, and it does not say he said that."
+    },
+    {
+      "claim_id": "c12",
+      "effect": "leaves_open",
+      "note": "Speech claim. The help article says avoid repetitive subjects and backgrounds, and that too many similar images can lead to overfitting. It does not use the word duplicates, it does not describe mixed animal images, and it does not say he made that mistake on a Pokemon set."
+    },
+    {
+      "claim_id": "c13",
+      "effect": "leaves_open",
+      "note": "Speech claim. The help article's character example recommends close crops plus some medium and full-body images, and different angles. It does not say a good set must share a similar camera distance and similar framing."
+    },
+    {
+      "claim_id": "c14",
+      "effect": "leaves_open",
+      "note": "Speech claim. The help article uses the words Platform Element once. It does not say platform models are built by the Leonardo team, and it does not name an RPG model."
+    },
+    {
+      "claim_id": "c15",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page contains an RPG image count of 186 and 000."
+    },
+    {
+      "claim_id": "c16",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page names deliberate 1.1."
+    },
+    {
+      "claim_id": "c17",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page lists resolution, creation time, guidance scale, and step count on an image detail view."
+    },
+    {
+      "claim_id": "c18",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said almost all models are based on stable diffusion 1.5 with a newer version 2. World-fact: the help article says the default training base is Flux Dev and lists SDXL (Notably Stable Diffusion 1.0). The API page says training is on SDXL models at 1024×1024. The v1-5 model card identifies that checkpoint and does not say it is the base of almost all Leonardo models."
+    },
+    {
+      "claim_id": "c19",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said community models are custom and that some are great and some are not."
+    },
+    {
+      "claim_id": "c20",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page names master chief, 148 images, stable diffusion 2.1, or a strength of medium. The help article does describe an adjustable Element strength. The Stable Diffusion 2.1 model card was not opened."
+    },
+    {
+      "claim_id": "c21",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page names Gordon Ramsay or master chief."
+    },
+    {
+      "claim_id": "c22",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said training is the main point or that he has trained four models."
+    },
+    {
+      "claim_id": "c23",
+      "effect": "leaves_open",
+      "note": "Speech claim. The help article describes creating a dataset, entering a name, uploading images, and filling in a model name and description. It does not say he uploaded Marvel characters or clicked those controls."
+    },
+    {
+      "claim_id": "c24",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that the only resolution options are 512 by 512 and 768 by 768. World-fact: the help article says ideally 1024 x 1024px, and the API page says Elements are trained at 1024×1024, with an example resolution of 1024. Neither page dates that to 2023-02-20."
+    },
+    {
+      "claim_id": "c25",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states the mapping of 512 by 512 to stable diffusion 1.5 as the recommendation and 768 by 768 to stable diffusion 2.1. World-fact: the help article's default base is Flux Dev, and it writes SDXL (Notably Stable Diffusion 1.0). The API prose says sd_version defaults to SD_1_0, and the example uses SDXL_1_0 at resolution 1024. The v1-5 card says that checkpoint was fine-tuned at 512x512. It does not mention Leonardo. The Stable Diffusion 2.1 model card was not opened."
+    },
+    {
+      "claim_id": "c26",
+      "effect": "leaves_open",
+      "note": "Speech claim. The help article lists training types Style, Object, and Character. The API example sets lora_focus to General. Neither page contains cat category or an sfw switch."
+    },
+    {
+      "claim_id": "c27",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he entered a Marvel character as the instance prompt. World-fact: the API page says instance_prompt is included by default when the Element is active and that generation must include those trigger words."
+    },
+    {
+      "claim_id": "c28",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said training takes about 30 minutes and that they email you. World-fact: the help article dated February 18, 2026 says training may take anywhere from 30 mins to a few hours and that you will receive an email once it is ready. The API page says several minutes to a few hours and does not mention an email. Neither page says about 30 minutes as a single duration, and neither dates that range to 2023-02-20."
+    },
+    {
+      "claim_id": "c29",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he left a Marvel characters test untrained."
+    },
+    {
+      "claim_id": "c30",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that the FAQs say not to include duplicate images, or that his Pokemon set was made about a week ago. The help article says avoid repetitive subjects. It does not use the word duplicates."
+    },
+    {
+      "claim_id": "c31",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that his self-portrait model does not work super well. The help article's character guidance recommends different angles and some full-body images."
+    },
+    {
+      "claim_id": "c32",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page names murakami or a commercial-rights limit on a model he trained."
+    },
+    {
+      "claim_id": "c33",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that the jobs on his screen were done or that an unfinished job would say training. World-fact: the help article says you may check the Job Status tab."
+    },
+    {
+      "claim_id": "c34",
+      "effect": "leaves_open",
+      "note": "Speech claim. The help article describes the AI Image Creation tool, a Models menu, and a Your Elements tab. It does not describe a recent-models dropdown or the words select custom model."
+    },
+    {
+      "claim_id": "c35",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he created a prompt with Chachi PT or showed Marvel characters results."
+    },
+    {
+      "claim_id": "c36",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he typed James Bond Goldeneye."
+    },
+    {
+      "claim_id": "c37",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he used chat GPT for a Pokemon prompt. The help article says dataset images should be free of pixellation. It does not say pixelated training images produce pixelated outputs of a creature he trained."
+    },
+    {
+      "claim_id": "c38",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page names a paper art style model."
+    },
+    {
+      "claim_id": "c39",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he typed Kobe Bryant or that a community-model page shows the instance prompt. World-fact: the API page says the generation request must include the instance_prompt trigger words."
+    },
+    {
+      "claim_id": "c40",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he said all of the model sources will continue to get better."
+    },
+    {
+      "claim_id": "c41",
+      "effect": "leaves_open",
+      "note": "Caption claim. The opened product pages spell Leonardo.Ai, and the watch description spells Leonardo.ai. They do not contain the caption spelling Leonardo dot AI. No opened page states what the captions write."
+    },
+    {
+      "claim_id": "c42",
+      "effect": "leaves_open",
+      "note": "Caption claim. No opened page contains Chachi PT, chat GPT, or the joined spelling ChatGPT."
+    },
+    {
+      "claim_id": "c43",
+      "effect": "leaves_open",
+      "note": "Speech claim. The v1-5 model card identifies Stable Diffusion v1-5 and a 512x512 fine-tune. It does not say Leonardo recommends that checkpoint for 512 by 512 training. No opened page names stable diffusion 2.1. The 2.1 model card was not opened."
+    },
+    {
+      "claim_id": "c44",
+      "effect": "leaves_open",
+      "note": "Transcript-absence claim. No opened page can establish which names are absent from the captions. The watch description does spell Midjourney. That is channel text, not a caption line."
+    },
+    {
+      "claim_id": "c45",
+      "effect": "leaves_open",
+      "note": "Speech claim. No opened page states that he named no dollar price. World-fact: the 2026 pricing page prints dollar prices, including $0/month, $12/month, $30/month, and $60/month. Those amounts are not dated to 2023-02-20."
+    },
+    {
+      "claim_id": "c46",
+      "effect": "leaves_open",
+      "note": "Caption claim. The watch-page title is Midjourney Can't Keep Up! Create CUSTOM AI Art Models in Under 10 Minutes. The description compares Leonardo to Midjourney. Neither is a caption. The help article says training may take from 30 mins to a few hours. No opened page states what the captions support."
+    },
+    {
+      "claim_id": "c47",
+      "effect": "leaves_open",
+      "note": "Caption claim. No opened page states what the captions say about a paid plan. World-fact: the 2026 pricing page lists paid plans. It does not date them to 2023-02-20."
+    },
+    {
+      "claim_id": "c48",
+      "effect": "leaves_open",
+      "note": "Caption-interpretation claim. No opened page contains the words cat category. The help article's training types are Style, Object, and Character. That does not establish the caption phrase."
+    },
+    {
+      "claim_id": "c49",
+      "effect": "leaves_open",
+      "note": "Caption-interpretation claim. No opened page equates the phrase the newer version 2 with stable diffusion 2.0. The v1-5 card does not name version 2.0 or 2.1. The 2.1 card was not opened."
+    },
+    {
+      "claim_id": "c50",
+      "effect": "leaves_open",
+      "note": "Caption-interpretation claim. No opened page names Azure."
+    },
+    {
+      "claim_id": "c51",
+      "effect": "leaves_open",
+      "note": "Caption-interpretation claim. No opened page lists the models he says he has trained."
+    }
+  ],
+  "world_facts": [
+    {
+      "source_url": "https://www.youtube.com/watch?v=InvNozrydNk",
+      "statement": "The watch page titles the video Midjourney Can't Keep Up! Create CUSTOM AI Art Models in Under 10 Minutes, names the channel Matthew Berman, shows Uploaded at 2023-02-20, and leaves the Published at line empty. The saved capture does not contain datePublished or uploadDate.",
+      "claim_ids": [
+        "c1",
+        "c46"
+      ]
+    },
+    {
+      "source_url": "https://www.youtube.com/watch?v=InvNozrydNk",
+      "statement": "On the page uploaded 2023-02-20, the description spells Leonardo.ai, Stable Diffusion, and Midjourney, and a chapter line reads Moving Sprites (Coming soon). It does not spell leonardo.ai, Leonardo dot AI, Chachi PT, chat GPT, or mid-journey. That description is channel text.",
+      "claim_ids": [
+        "c5",
+        "c7",
+        "c41",
+        "c44",
+        "c46"
+      ]
+    },
+    {
+      "source_url": "https://leonardo.ai/pricing",
+      "statement": "Retrieved 2026-11-30, the undated pricing page, under a © 2026 footer for Leonardo Interactive Pty Ltd, lists FREE at $0/month with Fast Tokens 150 / day, Essential at $12/month, Premium at $30/month, Ultimate at $60/month, team Starter at $72/month, and team Growth at $144/month, and it says free tokens reset daily while paid subscribers receive a monthly allowance. It does not say 200 credits per day or that the product is completely free. These figures are not dated to 2023-02-20.",
+      "claim_ids": [
+        "c3",
+        "c4",
+        "c45",
+        "c47"
+      ]
+    },
+    {
+      "source_url": "https://intercom.help/leonardo-ai/en/articles/10501488-how-to-train-and-use-elements-loras-and-datasets-on-leonardo-ai",
+      "statement": "The help article dated February 18, 2026 says a dataset should keep a consistent style and ideally be 1024 x 1024px, with a minimum of 10 images, a maximum of 50 for Flux Dev and 40 for SDXL, and ideally 8-12 images for character likeness. It says to vary subjects, avoid repetitive subjects, and treat diversity as key. It says training may take from 30 mins to a few hours, that an email arrives when it is ready, and that a Job Status tab exists. The default base is Flux Dev, and one option is written SDXL (Notably Stable Diffusion 1.0). It does not state 8 to 15, a max of 30, moving Sprites, duplicates in those words, or a 512/1.5 and 768/2.1 mapping.",
+      "claim_ids": [
+        "c8",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c18",
+        "c24",
+        "c25",
+        "c28",
+        "c33"
+      ]
+    },
+    {
+      "source_url": "https://docs.leonardo.ai/docs/train-custom-element-and-generate-images",
+      "statement": "The undated API page says Elements train on SDXL models at 1024×1024, that instance_prompt is included when the Element is active and must be included when generating, that the prose default sd_version is SD_1_0 while the example payload uses SDXL_1_0 at resolution 1024, and that training may take from several minutes to a few hours. It does not mention an email or stable diffusion 1.5 or 2.1.",
+      "claim_ids": [
+        "c24",
+        "c25",
+        "c27",
+        "c28",
+        "c39",
+        "c43"
+      ]
+    },
+    {
+      "source_url": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "statement": "The Stable Diffusion v1-5 model card says the checkpoint was fine-tuned for 595k steps at 512x512, names developers Robin Rombach and Patrick Esser, and uses the CreativeML OpenRAIL M license. It says the repository is a mirror of the deprecated ruwnayml/stable-diffusion-v1-5 and is not affiliated with RunwayML. It does not mention Leonardo or stable diffusion 2.1.",
+      "claim_ids": [
+        "c25",
+        "c43",
+        "c49"
+      ]
+    }
+  ]
+}
