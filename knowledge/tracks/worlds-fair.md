@@ -48,7 +48,7 @@ These are attempt archives and intents. Cite them by bucket and object path when
 
 | Bucket | Objects on this read | Note |
 | --- | ---: | --- |
-| `matthew-berman-transcripts` | 1,095 | Different transcript corpus |
+| `matthew-berman-transcripts` | 1,095 | Different transcript corpus. Inventory and download command: [`../corpora/matthew-berman/README.md`](../corpora/matthew-berman/README.md) |
 | `capability-bundles` | 106 | Capability bundles |
 | `content-derivatives` | 3 | Tenant `00000000-0000-7000-8000-000000000001` |
 | `source-captures` | 1 | Same tenant, one HTML capture |
