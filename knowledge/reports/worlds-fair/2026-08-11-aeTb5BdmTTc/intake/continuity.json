@@ -1,0 +1,103 @@
+{
+  "video_id": "aeTb5BdmTTc",
+  "speaker": {
+    "name": "Aditya Khandelwal",
+    "organization": "Amazon AGI Labs",
+    "division": "Amazon AGI Lab",
+    "parent": "Amazon"
+  },
+  "searched": [
+    "knowledge/ledger/videos.jsonl",
+    "knowledge/reports/worlds-fair/",
+    "artifacts/runs/269552dc-608b-46b1-b34d-2f919fac2972/catalog.md",
+    "artifacts/runs/269552dc-608b-46b1-b34d-2f919fac2972/inputs/drive/03-organizations.json",
+    "agent-research-bundles folder 1EFuPLZd8eokrfXQDczJVDgcMV6BEIzxE"
+  ],
+  "agent_research_bundle_folders": [
+    "5ZGyKWjQDr0",
+    "CvRngaQZQ3Y",
+    "I3bpdgFJCUY",
+    "I6aiEf3aEFQ",
+    "iqloyWCGYQQ",
+    "jHMiYtjoJfA",
+    "K0X9QDRkIdg",
+    "R3-anFK1YM8",
+    "WiqDvX6isc4",
+    "XEd_SRVHBgU",
+    "zL1kLftVTlo",
+    "ZTA0GwpAUak",
+    "README.md"
+  ],
+  "matches": [
+    {
+      "kind": "organization",
+      "name": "Amazon AGI Labs",
+      "division": "Amazon AGI SF Lab",
+      "earlier_video_id": "Dj0b_cEBHBI",
+      "earlier_title": "Useful General Intelligence — Danielle Perszyk, Amazon AGI",
+      "published_on": "2025-08-02",
+      "bundle_or_drive_path": "catalog.md row Dj0b_cEBHBI; ./17-ai_platforms_developer_tooling/Dj0b_cEBHBI__useful-general-intelligence-danielle-perszyk-amazon-agi/README.md",
+      "match_basis": "Same lab, different person. Catalog title says Amazon AGI. Catalog organization column is Amazon, the parent, not AWS. A Tavily result for that video's YouTube page says the goal is at the Amazon AGI SF Lab. labs.amazon.science, titled Amazon AGI Labs, lists a Danielle Perszyk post. No committed worlds-fair bundle. agent-research-bundles has no Dj0b_cEBHBI folder. Not Aditya Khandelwal."
+    },
+    {
+      "kind": "organization",
+      "name": "Amazon AGI Labs",
+      "division": "Amazon AGI Lab",
+      "earlier_video_id": "2JX6JYyQG4Y",
+      "earlier_title": "Perception Agents — Antje Barth, Amazon AGI Lab",
+      "published_on": "2026-07-23",
+      "bundle_or_drive_path": "catalog.md row 2JX6JYyQG4Y; ./17-ai_platforms_developer_tooling/2JX6JYyQG4Y__perception-agents-antje-barth-amazon-agi-lab/README.md",
+      "match_basis": "Same lab, different person. Catalog title says Amazon AGI Lab. Catalog organization column is Amazon, the parent, not AWS. No committed worlds-fair bundle. agent-research-bundles has no 2JX6JYyQG4Y folder. Not Aditya Khandelwal. Her other catalog rows are a different division and are non-matches."
+    }
+  ],
+  "non_matches": [
+    {
+      "name": "Aditya Khandelwal",
+      "reason": "No earlier catalog row, ledger speakers entry, committed worlds-fair bundle, or agent-research-bundles folder uses this name. aeTb5BdmTTc is this video, not an earlier match of itself. 03-organizations.json names him only as the speaker of this video."
+    },
+    {
+      "name": "Amazon the parent",
+      "reason": "The division is Amazon AGI Lab / Amazon AGI Labs. Catalog rows whose organization column is Amazon, without AGI Lab or Amazon AGI in the title, are not this lab."
+    },
+    {
+      "name": "AWS",
+      "reason": "AWS is not Amazon AGI Lab. Catalog rows for AWS or Amazon Web Services are a different division: 1B9i7FBsRVQ (AWS), wHhlvcQgi9M Justin Muller (Amazon Web Services), ROfHHJmumcc Mani Khanuja (AWS), Q3NreEAdKMc Suman Debnath (Amazon Web Services), HT4l0DeP69I Mike Chambers (AWS), knH3fmGAteQ Rohit Talluri (AWS), WJjInLeaJjo Antje Barth (AWS), XZ0boOjtbNo Olivier Leplus (AWS), IddXPepIAS4 Erik Hanchett (AWS), uiP88SpCi1Q Erik Hanchett (AWS), vJukHCIv7Ck Elizabeth Fuentes (AWS), hMlLw1LeIK8 Chintan Agrawal and Daniel Wirjo (AWS). HT4l0DeP69I is titled Ship it! and is Mike Chambers at AWS, not this talk's ship it skill and not this lab."
+    },
+    {
+      "name": "Antje Barth at Amazon, 2024",
+      "reason": "Catalog row 90Ir4TMMbS0, From Software Developer to AI Engineer, organization column Amazon, published 2024-07-24. The title does not say Amazon AGI Lab. Same person as the 2026 Perception Agents row, not the same division and not Aditya Khandelwal."
+    },
+    {
+      "name": "Antje Barth at AWS",
+      "reason": "Catalog row WJjInLeaJjo, Building Agents at Cloud Scale, title says AWS, organization column Strands Agents, published 2025-08-02. AWS is not Amazon AGI Lab."
+    },
+    {
+      "name": "Amazon Q Developer",
+      "reason": "Catalog row utxVvGJ4bcg, Vikash Agrawal, organization column Amazon, published 2025-06-10. Title is Amazon Q Developer, not Amazon AGI Lab."
+    },
+    {
+      "name": "Eugene Yan, Amazon",
+      "reason": "Catalog row 2vlCqD6igVA, recommendation systems and search, organization column Amazon, published 2025-07-16. Title says Amazon, not Amazon AGI Lab."
+    },
+    {
+      "name": "Amazon Lens",
+      "reason": "Catalog row maTp79FD9gI, Bala Ramdoss, Amazon Lens, organization column Amazon, published 2026-07-20. Amazon Lens is not Amazon AGI Lab."
+    },
+    {
+      "name": "Bee (acq. Amazon)",
+      "reason": "Catalog row IvE8n-ylFYY, Steve Korshakov, organization column Bee, published 2026-07-20. An acquired company is not Amazon AGI Lab."
+    },
+    {
+      "name": "Ledger speakers and organizations",
+      "reason": "Latest lines are Vivek Trivedy (LangChain, Harvey), Shlok Khemani, Ben Hylak (Raindrop), Samuel Denton (Applied Compute), Ben Holmes (Warp), Sara Hooker (Adaption Labs), Yu Su (NeoCognition, The Ohio State University), Jack Morris (Engram), Stefania Druga (Sakana AI), Ronak Malde (Trajectory), Parth Asawa (UC Berkeley, Sky Computing Lab), and Gagan Bhat and Isabella Kai He (Anthropic, Applied AI). None is Aditya Khandelwal or Amazon AGI Lab."
+    },
+    {
+      "name": "Committed worlds-fair bundles",
+      "reason": "No bundle under knowledge/reports/worlds-fair/ is this speaker or Amazon AGI Lab. A 2026-08-12 bundle mentions Amazon AGI only as an August-packet addition on a different recording."
+    },
+    {
+      "name": "AI Engineer",
+      "reason": "03-organizations.json lists AI Engineer as the conference host for this video. That is the venue he names, not an earlier talk by this speaker or this lab."
+    }
+  ]
+}

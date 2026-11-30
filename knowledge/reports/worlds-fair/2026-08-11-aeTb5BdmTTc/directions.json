@@ -1,0 +1,23 @@
+{
+  "video_id": "aeTb5BdmTTc",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, framework, and tools does Amazon AGI Lab, not Amazon and not AWS, use so a team of about ten ships with coding-agent harnesses, and which repository, paper, case study, or demonstration exists?",
+      "entity_ids": ["e1", "o1", "c1", "p3", "p4"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What does the ship-it skill and the nightly code gardener do from code-done through pull-request review and CI, and is there a public repository, paper, case study, or demonstration?",
+      "entity_ids": ["e1", "o1", "p3", "p4", "c1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What progressive-disclosure limits does the talk set for skill.md and the top-level agent MD file, and which official docs or repositories define the CLAUDE.md and SKILL.md setup those spoken names refer to?",
+      "entity_ids": ["p1", "p2", "e1"],
+      "depends_on": []
+    }
+  ]
+}
