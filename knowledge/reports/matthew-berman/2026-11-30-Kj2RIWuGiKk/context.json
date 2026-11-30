@@ -1,0 +1,521 @@
+{
+  "video_id": "Kj2RIWuGiKk",
+  "published_on": "2023-03-02",
+  "published_on_note": "On the watch page, Published at was empty. The field used is Uploaded at, which was 2023-03-02. The capture did not include separate uploadDate or datePublished fields. Storage created_at was not used. The paper date February 2023, the ChatGPT bibliography access date 2023-02-08, and the PromptCraft file commit date Feb 21, 2023 are not this video date.",
+  "watch_title": "Mind Blown! Microsoft uses ChatGPT to Control Robots and Drones.",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "04:57",
+  "searches_used": 1,
+  "opens_used": 5,
+  "queries": [
+    "Microsoft research ChatGPT robotics drone high-level APIs robot arm Microsoft logo blocks"
+  ],
+  "searches": [
+    {
+      "query": "Microsoft research ChatGPT robotics drone high-level APIs robot arm Microsoft logo blocks",
+      "tool": "tavily",
+      "include_domains": ["microsoft.com", "arxiv.org"],
+      "capture_path": "artifacts/runs/ed093bdc-822a-44a3-bb50-9bfd43e31be6/captures/search-01.json",
+      "note": "One search. The first result was the Microsoft research article, which was opened before any further search. An arXiv HTML result in that search was not opened, so no arXiv identifier is recorded."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "tool": "firecrawl",
+      "title": "Mind Blown! Microsoft uses ChatGPT to Control Robots and Drones.",
+      "retrieved_at": "2026-11-30T19:22:31Z",
+      "capture_path": "artifacts/runs/ed093bdc-822a-44a3-bb50-9bfd43e31be6/captures/youtube-Kj2RIWuGiKk.md",
+      "sha256": "4bc6cc7c4a2c93daa7a005fb01b65cb8029ce95d6cf6c8d0c9fa88156cadc77c",
+      "note": "Channel Matthew Berman, https://www.youtube.com/@matthew_berman. Length 04:57. Published at empty; Uploaded at 2023-03-02, which is published_on. The title uses the contiguous spelling ChatGPT and the plural Drones, and it includes Mind Blown. The description says the video shows Microsoft Research controlling drones and robot arms with ChatGPT by plain English, and it imagines Boston Dynamics robots controlled by voice. The description links the Microsoft article opened below. The transcript section was deleted before this capture was written and was not used."
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+      "tool": "firecrawl",
+      "title": "ChatGPT for Robotics: Design Principles and Model Abilities",
+      "retrieved_at": "2026-11-30T19:22:31Z",
+      "capture_path": "artifacts/runs/ed093bdc-822a-44a3-bb50-9bfd43e31be6/captures/microsoft-chatgpt-for-robotics.md",
+      "sha256": "04b70696398145375dfbadeff3ba2f24a747f8785c98854c94b839f1e33c62f7",
+      "note": "Microsoft Autonomous Systems and Robotics Research Group article. Names OpenAI's ChatGPT. BibTeX on the page: Sai Vemprala, Rogerio Bonatti, Arthur Bucker, Ashish Kapoor; title ChatGPT for Robotics: Design Principles and Model Abilities; institution Microsoft; year 2023; month February; number MSR-TR-2023-8. Says an engineer sits in the loop and a potentially non-technical user sits on the loop. The user evaluates code for quality and safety, then approved code can be deployed. Real-drone paragraph covers a selfie and a zig-zag shelf inspection. AirSim paragraph is a simulated industrial inspection and does not say turbine. Robot-arm paragraph says the model recalled the Microsoft logo from its knowledge base and built it from wooden blocks. Goal-in-space paragraph names a forward-facing distance sensor and human language feedback, without the word orientation. Home-assistant example is warm up my lunch, not a bed. Does not mention Boston Dynamics or speech. No calendar day on this page. February 2023 is the report month, not published_on."
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "tool": "firecrawl",
+      "title": "ChatGPT for Robotics: Design Principles and Model Abilities",
+      "retrieved_at": "2026-11-30T19:22:31Z",
+      "capture_path": "artifacts/runs/ed093bdc-822a-44a3-bb50-9bfd43e31be6/captures/chatgpt-for-robotics.pdf.md",
+      "sha256": "7e1158828f3c0b574807321e5c3e822e244034cd7f20ad002393cdbd82c400d5",
+      "note": "Technical report PDF. Authors Sai Vemprala, Rogerio Bonatti, Arthur Bucker, and Ashish Kapoor, with equal contribution and random order marked on Vemprala and Bonatti. Microsoft Autonomous Systems and Robotics Research. Copyright 2023 Microsoft. Model is OpenAI's ChatGPT; the bibliography access date for the ChatGPT URL is 2023-02-08, which is not the report month and not published_on. Pipeline: high-level function library, a prompt that names the allowed functions, user on the loop evaluating quality and safety by direct analysis or simulation, then deployment. Section 3.1.2 is titled real-world drone flight and uses a Tello API, while the pasted prompt says AirSim simulator. That section contains the thirsty drink prompts, the orchid half-circle, and lawnmower inspection. Section 3.1.3 is AirSim turbine inspection. Section 3.2.2 is AirSim obstacle avoidance with a forward-facing distance sensor and orientation feedback. Section 3.2.1 is the robot arm and the Microsoft logo. PromptCraft index labels Tello deployment and the logo task as real robot, and labels turbine inspection and obstacle avoidance as AirSim. Does not mention Boston Dynamics, a bed, or the word speech. Does not give the review triad accuracy, quality, and safety; it says quality and safety, and later human supervision before execution because models can generate incorrect responses."
+    },
+    {
+      "url": "https://github.com/microsoft/PromptCraft-Robotics/blob/main/examples/aerial_robotics/tello_example.md",
+      "tool": "firecrawl",
+      "title": "tello_example.md",
+      "retrieved_at": "2026-11-30T19:22:31Z",
+      "capture_path": "artifacts/runs/ed093bdc-822a-44a3-bb50-9bfd43e31be6/captures/promptcraft-tello-example.md",
+      "sha256": "8b54bc3fd5ceb461a093fff8deff539a7fd885960c1bae9b06486b70114826eb",
+      "note": "Official PromptCraft conversation cited by the PDF for the real-world drone section. The file page shows a latest commit of Feb 21, 2023, which is a git commit date, not the report month and not published_on. The prompt text says the user is interacting with the AirSim simulator and calls self.tello methods. Scene dictionary includes mirror, chair, orchid, shelf, coconut water, diet coke can, and regular coke can. User lines include the thirsty drink prompt, the sugar and red-logo prompt, Take a selfie using a reflective surface, a shelf inspection that asks for a lawnmower pattern, and the orchid half-circle with the chair. The model reply for the selfie uses the mirror object. This page does not include the turbine, the obstacle-avoidance algorithm, or the logo task."
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/research/publication/chatgpt-for-robotics-design-principles-and-model-abilities/",
+      "tool": "firecrawl",
+      "title": "ChatGPT for Robotics: Design Principles and Model Abilities",
+      "retrieved_at": "2026-11-30T19:22:31Z",
+      "capture_path": "artifacts/runs/ed093bdc-822a-44a3-bb50-9bfd43e31be6/captures/microsoft-publication-chatgpt-for-robotics.md",
+      "sha256": "215776d6d14e61a836412938cb110c2e31b2eb6f1862dd52ec849209a41361e0",
+      "note": "Microsoft Research publication page. Authors Sai Vemprala, Rogerio Bonatti, Arthur Bucker, and Ashish Kapoor. Line on the page: MSR-TR-2023-8 | February 2023. Published by Microsoft. Abstract names OpenAI's ChatGPT and natural language instructions. Links the PromptCraft repository. No calendar day. February 2023 is the report date, not published_on. Does not list the demonstrations, Boston Dynamics, a bed, or speech."
+    }
+  ],
+  "paper": {
+    "title": "ChatGPT for Robotics: Design Principles and Model Abilities",
+    "authors": ["Sai Vemprala", "Rogerio Bonatti", "Arthur Bucker", "Ashish Kapoor"],
+    "author_note": "The PDF marks equal contribution and random order on Sai Vemprala and Rogerio Bonatti.",
+    "institution": "Microsoft Autonomous Systems and Robotics Research",
+    "publisher": "Microsoft",
+    "report_number": "MSR-TR-2023-8",
+    "report_date": "February 2023",
+    "report_date_precision": "month",
+    "report_date_note": "The publication page prints MSR-TR-2023-8 | February 2023. The article bibtex has year 2023 and month February. No day is printed on either page. This is not published_on.",
+    "model": "ChatGPT",
+    "model_note": "The PDF, the article, and the publication page call the model OpenAI's ChatGPT, using the contiguous spelling. The PDF bibliography lists https://openai.com/blog/chatgpt/ with access date 2023-02-08. That OpenAI page was not opened, so the model has no opened vendor URL.",
+    "primary_pages_opened": [
+      "https://www.microsoft.com/en-us/research/publication/chatgpt-for-robotics-design-principles-and-model-abilities/",
+      "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+      "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf"
+    ],
+    "promptcraft_repository": "https://github.com/microsoft/PromptCraft-Robotics"
+  },
+  "method_on_pages": {
+    "in_the_loop": "The article and the PDF say the current engineer sits in the loop and writes code.",
+    "on_the_loop": "The article and the PDF say the goal is a potentially non-technical user on the loop.",
+    "review_before_deployment": "The PDF step 3 says the user evaluates code for quality and safety, by direct analysis or simulation, and step 4 says the final code can then be deployed. The conclusion says the code should be tested, verified, and validated by a user on the loop, and that quality and safety need human supervision before execution because models can generate incorrect responses. The pages do not use the review triad accuracy, quality, and safety.",
+    "non_technical": "Both the article and the PDF say a potentially non-technical user."
+  },
+  "demonstrations": [
+    {
+      "id": "drink",
+      "claim_ids": ["c17"],
+      "on_page": "PDF section 3.1.2 and tello_example.md. User: I am thirsty. Find me a drink. The model asks which drink and names coconut water and diet coke can. After a healthy-option reply, it flies to coconut water. User: I am still thirsty. Can you find something with sugar and a red logo? The model maps that to regular coke can.",
+      "hardware_or_simulation": "PDF section title is real-world drone flight, and the PromptCraft index says Real robot: Tello deployment. The prompt text in the PDF and on GitHub says AirSim simulator while calling self.tello methods."
+    },
+    {
+      "id": "selfie",
+      "claim_ids": ["c32", "c33", "c34"],
+      "on_page": "The article says the model figured out how to take a selfie in the real-drone paragraph and does not mention a mirror. tello_example.md user line is Take a selfie using a reflective surface. The model reply uses the mirror object already listed in the scene dictionary.",
+      "hardware_or_simulation": "Same Tello section as the drink prompts: labeled real-world Tello deployment, with prompt text that says AirSim simulator."
+    },
+    {
+      "id": "shelf",
+      "claim_ids": ["c35"],
+      "on_page": "tello_example.md asks the model to inspect a shelf in a lawnmower pattern in height increments of 0.4 m. The PDF says the model wrote lawnmower inspection for the real-drone API, and Figure 1 lists Inspect the shelves in a lawnmower pattern. The article says a zig-zag pattern to visually inspect shelves.",
+      "hardware_or_simulation": "Same Tello section: labeled real-world Tello deployment, with prompt text that says AirSim simulator."
+    },
+    {
+      "id": "orchid",
+      "claim_ids": ["c36"],
+      "on_page": "PDF section 3.1.2 and tello_example.md. User asks to look at the orchid, says the chair might block the view, and asks for 3 points on a half-circle from -60 deg to -120, 1 m away, with the heading toward the orchid.",
+      "hardware_or_simulation": "Same Tello section: labeled real-world Tello deployment, with prompt text that says AirSim simulator."
+    },
+    {
+      "id": "goal_obstacle",
+      "claim_ids": ["c37", "c38", "c39", "c40"],
+      "on_page": "PDF section 3.2.2, AirSim obstacle avoidance. The article says reach a goal in space. The PDF says a goal-reaching algorithm with a forward facing distance sensor, that the model built most of the key building blocks, and that human feedback in high-level text was required for steps it missed on the drone's orientation. Appendix prompt uses XYZ goal coordinates in AirSim.",
+      "hardware_or_simulation": "Simulation. PromptCraft index: AirSim obstacle avoidance. The full correction conversation file was not opened."
+    },
+    {
+      "id": "turbine",
+      "claim_ids": ["c41", "c42"],
+      "on_page": "PDF section 3.1.3, AirSim industrial inspection. User says Fly to the turbine. The model asks which of two turbines, then code flies to Turbine 2 and inspects a blade. The article calls this a simulated industrial inspection and does not use the word turbine.",
+      "hardware_or_simulation": "Simulation. Microsoft AirSim. PromptCraft index: AirSim turbine Inspection."
+    },
+    {
+      "id": "logo_blocks",
+      "claim_ids": ["c44", "c45", "c46", "c47"],
+      "on_page": "PDF section 3.2.1 and the article. A robot arm builds the Microsoft logo. Body text says wooden blocks and that the task requires memory of the logo. Figure 1 says colored blocks. The printed conversation has the user ask What does the Microsoft logo look like, the model describe four colored squares, the model emit SVG, and then code place blue, yellow, red, and green blocks. The article says the model recalled the logo from its knowledge base. The pages do not show the model asking the team to describe the logo. The tokens and the arc are not on these pages. Appendix B.7 describes a 6-degree-of-freedom arm with a suction pump and names no arm vendor.",
+      "hardware_or_simulation": "PromptCraft index in the PDF: Real robot: Picking, stacking, and building the MSFT logo. The manipulation conversation file was not opened."
+    }
+  ],
+  "not_on_opened_pages": {
+    "boston_dynamics": "The article, the PDF, the publication page, and the Tello example do not mention Boston Dynamics. The watch-page description imagines Boston Dynamics robots controlled by voice.",
+    "bed_making": "No opened page describes making a bed. The article's home-assistant example is Please warm up my lunch. PDF Figure 1 says Go to the kitchen, and find where I can warm up my lunch. A PDF prompt example is a home assistant robot preparing an omelette.",
+    "any_robot_by_speech": "The PDF Figure 1 goal label says Any task, any robot, and the paper says users interact primarily via natural language instructions. The pages do not say speech or voice, and they do not state a completed result of controlling any robot. The watch-page description says speak plain English and imagines voice control of Boston Dynamics robots.",
+    "github_copilot": "No opened page mentions GitHub Copilot. The PDF says PromptCraft is a Github-based platform, which is a different GitHub mention."
+  },
+  "canonical_urls": {
+    "e1": "https://www.youtube.com/@matthew_berman",
+    "e2": "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+    "e3": "https://www.microsoft.com/en-us/research/publication/chatgpt-for-robotics-design-principles-and-model-abilities/",
+    "e4": null,
+    "e5": null,
+    "e6": null,
+    "e7": null,
+    "e8": "https://www.microsoft.com/en-us/research/publication/chatgpt-for-robotics-design-principles-and-model-abilities/",
+    "e9": null,
+    "e10": null,
+    "e11": null
+  },
+  "canonical_url_notes": {
+    "e1": "Watch page names the channel Matthew Berman and links https://www.youtube.com/@matthew_berman.",
+    "e2": "Article opened for Microsoft Autonomous Systems and Robotics Research Group.",
+    "e3": "Publication page opened. Institution on the PDF is Microsoft.",
+    "e4": "No GitHub company page and no Copilot page was opened. The PromptCraft repository page that was opened is https://github.com/microsoft/PromptCraft-Robotics/blob/main/examples/aerial_robotics/tello_example.md.",
+    "e5": "Boston Dynamics was not on the research pages. No company page was opened.",
+    "e6": "Name resolved as ChatGPT from the paper, the article, the publication page, and the watch title. The cited OpenAI URL was not opened, so the canonical URL is null.",
+    "e7": "GitHub Copilot was not on an opened page.",
+    "e8": "Publication page is the canonical report page. The PDF and the group article were also opened.",
+    "e9": "The PDF and the Tello example name Tello for the drone API. No drone vendor page was opened.",
+    "e10": "The PDF describes a 6-degree-of-freedom arm with a suction pump and names no vendor.",
+    "e11": "Home assistant robot appears as a lunch and omelette example. No product page was opened."
+  },
+  "claim_effects": [
+    {
+      "claim_id": "c1",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Spoken opening was not re-checked. The transcript was removed from the watch capture. The description says a person can speak plain English to ChatGPT. The PDF Figure 1 goal label says Any task, any robot, with high-level language commands, and does not say speech."
+    },
+    {
+      "claim_id": "c2",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The opened pages do not state a completed result that controls any robot by speech. They describe natural-language code generation for specific drone, arm, and simulator tasks. Figure 1's Any task, any robot line is a goal label."
+    },
+    {
+      "claim_id": "c3",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/publication/chatgpt-for-robotics-design-principles-and-model-abilities/",
+      "note": "Microsoft Research published ChatGPT for Robotics: Design Principles and Model Abilities, MSR-TR-2023-8, February 2023, on using ChatGPT for robotics with natural language. The pages do not say just released or incredible. February 2023 is not published_on."
+    },
+    {
+      "claim_id": "c4",
+      "effect": "contradicts",
+      "source_url": "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+      "note": "No opened page connects the work to making a bed. The article's home-assistant line is Please warm up my lunch. The PDF uses an omelette prompt and Figure 1's warm-up-my-lunch line. Whether he said the bed sentence was not re-checked."
+    },
+    {
+      "claim_id": "c5",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The paper and the article do not narrate a bed-making run. A completed home-robot bed-making result is not on the opened pages."
+    },
+    {
+      "claim_id": "c6",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Spoken wording was not re-checked. The watch description says the video shows Microsoft Research controlling drones and robot arms with ChatGPT. It does not say groundbreaking or real-world examples."
+    },
+    {
+      "claim_id": "c7",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "The watch page names the channel Matthew Berman. The spoken introduction was not re-checked because the transcript section was removed."
+    },
+    {
+      "claim_id": "c8",
+      "effect": "leaves_open",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF says current pipelines require a specialized engineer in the loop to write code. It does not name a factory arm or Boston Dynamics. The spoken comparison was not re-checked."
+    },
+    {
+      "claim_id": "c9",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+      "note": "The article describes today's pipeline as slow, expensive, and inefficient, and says it requires highly skilled users with deep knowledge of robotics. It does not say very few people have that skill."
+    },
+    {
+      "claim_id": "c10",
+      "effect": "leaves_open",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The software-learning comparison is not on the opened pages."
+    },
+    {
+      "claim_id": "c11",
+      "effect": "leaves_open",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The opened pages do not mention GitHub Copilot or the caption token co-generating. The PDF discusses GPT-3 and Codex as earlier models."
+    },
+    {
+      "claim_id": "c12",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption-token claim. The transcript was not used."
+    },
+    {
+      "claim_id": "c13",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "No opened page rates GitHub Copilot or chat at writing software from plain English."
+    },
+    {
+      "claim_id": "c14",
+      "effect": "leaves_open",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF investigates ChatGPT for robotics. It does not call that the natural evolution of plain-English software generation."
+    },
+    {
+      "claim_id": "c15",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF is a Microsoft research report on methods for connecting ChatGPT to robotics tasks, including real-world drone and manipulation experiments and stated limitations. It does not say just released."
+    },
+    {
+      "claim_id": "c16",
+      "effect": "leaves_open",
+      "source_url": "https://www.microsoft.com/en-us/research/publication/chatgpt-for-robotics-design-principles-and-model-abilities/",
+      "note": "This claim is about the caption file, which was not re-read. The opened publication page, article, and PDF identify the paper as ChatGPT for Robotics: Design Principles and Model Abilities, MSR-TR-2023-8, February 2023, by Sai Vemprala, Rogerio Bonatti, Arthur Bucker, and Ashish Kapoor."
+    },
+    {
+      "claim_id": "c17",
+      "effect": "supports",
+      "source_url": "https://github.com/microsoft/PromptCraft-Robotics/blob/main/examples/aerial_robotics/tello_example.md",
+      "note": "The Tello example and PDF section 3.1.2 contain the thirsty drink prompt and the later sugar and red-logo prompt, which the model maps to a regular coke can. An intervening healthy-option turn selects coconut water. The section is labeled real-world Tello deployment, and the prompt text says AirSim simulator."
+    },
+    {
+      "claim_id": "c18",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+      "note": "The article and the PDF use both phrases: the engineer sits in the loop, and the user sits on the loop. They describe that shift as the change in the pipeline. The caption token in this claim was not re-checked."
+    },
+    {
+      "claim_id": "c19",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption-token claim. The transcript was not used. The article and the PDF print the phrase in the loop."
+    },
+    {
+      "claim_id": "c20",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF says the user stays on the loop and gives language feedback, and that ChatGPT maps that feedback to code changes. It does not say other language models perform that iteration."
+    },
+    {
+      "claim_id": "c21",
+      "effect": "leaves_open",
+      "source_url": "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+      "note": "The article calls the old pipeline slow, expensive, and inefficient. It does not measure the new pipeline as much faster or more efficient, and it states no duration and no dollar cost."
+    },
+    {
+      "claim_id": "c22",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption-file claim. The transcript was not used. The opened research pages also state no duration and no dollar price for this comparison."
+    },
+    {
+      "claim_id": "c23",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+      "note": "The article says ChatGPT allows a potentially non-technical user to sit on the loop. The PDF uses the same potentially non-technical wording."
+    },
+    {
+      "claim_id": "c24",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "A Microsoft page does state it. The article and the PDF say a potentially non-technical user can sit on the loop and give high-level feedback. The caption-only insufficiency is what the pages settle."
+    },
+    {
+      "claim_id": "c25",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "PDF step 1 is to define a high-level robot function library that maps to implementations on the robot. The article uses the same first step."
+    },
+    {
+      "claim_id": "c26",
+      "effect": "leaves_open",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The opened pages do not list moved forward, move backward, move up, and move down. The Tello prompt lists get_position, fly_to, fly_path, and look_at. The spoken might-be example was not re-checked."
+    },
+    {
+      "claim_id": "c27",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "That four-item list is not the paper's API. The Tello and AirSim prompts name other functions."
+    },
+    {
+      "claim_id": "c28",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "PDF step 2 is a text prompt that describes the objective and identifies the allowed high-level functions. The article says the same."
+    },
+    {
+      "claim_id": "c29",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF says the user on the loop evaluates ChatGPT's code for quality and safety before deployment. It does not name accuracy as a third review criterion. A later sentence says human supervision is needed because models can generate incorrect responses."
+    },
+    {
+      "claim_id": "c30",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "PDF step 4 says that after iteration, the final code can be deployed onto the robot. The article says the final code can be deployed when the user is happy with the solution."
+    },
+    {
+      "claim_id": "c31",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF says a human on the loop is necessary, that the process is not fully automated, and that code needs human supervision before it is executed on the robot."
+    },
+    {
+      "claim_id": "c32",
+      "effect": "contradicts",
+      "source_url": "https://github.com/microsoft/PromptCraft-Robotics/blob/main/examples/aerial_robotics/tello_example.md",
+      "note": "The released user line is Take a selfie using a reflective surface, not a line whose entire instruction is take a selfie. The article only says the model figured out how to take a selfie. Whether he said the shorter line was not re-checked."
+    },
+    {
+      "claim_id": "c33",
+      "effect": "supports",
+      "source_url": "https://github.com/microsoft/PromptCraft-Robotics/blob/main/examples/aerial_robotics/tello_example.md",
+      "note": "The model reply says to use the mirror object, flies to that position, and tells the user to capture the drone's reflection. The user line already says reflective surface. The caption token before to use was not re-checked."
+    },
+    {
+      "claim_id": "c34",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption-token claim. The transcript was not used."
+    },
+    {
+      "claim_id": "c35",
+      "effect": "supports",
+      "source_url": "https://github.com/microsoft/PromptCraft-Robotics/blob/main/examples/aerial_robotics/tello_example.md",
+      "note": "The user asks for a shelf inspection in a lawnmower pattern, flying back and forth while increasing height in 0.4 m steps. The PDF places lawnmower inspection in the real-world drone section. The prompt text still says AirSim simulator."
+    },
+    {
+      "claim_id": "c36",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "PDF section 3.1.2 and the Tello example tell the drone to inspect the orchid from three points on a half-circle from -60 to -120 degrees, 1 m away, while avoiding the view blocked by the chair and pointing the heading at the orchid."
+    },
+    {
+      "claim_id": "c37",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The article says write an algorithm for a drone to reach a goal in space while not crashing into obstacles. The PDF section is AirSim obstacle avoidance with an XYZ goal. In space on the article is a spatial goal, and the task is simulation."
+    },
+    {
+      "claim_id": "c38",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF treats the goal as XYZ coordinates in AirSim, not outer space. The article's phrase is a goal in space in that same obstacle-avoidance example."
+    },
+    {
+      "claim_id": "c39",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF says the drone is equipped with a forward facing distance sensor and that ChatGPT built most of the key building blocks. The section is AirSim, not the real Tello flight."
+    },
+    {
+      "claim_id": "c40",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF says the task required human feedback on steps missed for the drone's orientation, and that the feedback was high-level text. The separate full conversation file was not opened. The excerpt already includes orientation instructions in the user prompt."
+    },
+    {
+      "claim_id": "c41",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "PDF section 3.1.3 is a Microsoft AirSim simulation in which the user directs the drone to a turbine and then along an inspection path. The article describes that scenario as simulated industrial inspection and does not use the word turbine."
+    },
+    {
+      "claim_id": "c42",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF says the study includes both simulation and real-world experiments, and it labels the turbine flight as AirSim. The watch-page description does not use the word simulation."
+    },
+    {
+      "claim_id": "c43",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF classifies the pages: Tello deployment and the logo task are indexed as real robot; turbine inspection and obstacle avoidance are AirSim. For the drink, selfie, shelf, and orchid prompts, the section title says real-world while the prompt text says AirSim simulator. That conflict stays on the page."
+    },
+    {
+      "claim_id": "c44",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF and the article say ChatGPT controls a robot arm to build the Microsoft logo from blocks. The body says wooden blocks. Figure 1 and the code note say colored blocks."
+    },
+    {
+      "claim_id": "c45",
+      "effect": "contradicts",
+      "source_url": "https://www.microsoft.com/en-us/research/group/autonomous-systems-group-robotics/articles/chatgpt-for-robotics",
+      "note": "The article says the model recalled the logo from its knowledge base. In the PDF excerpt the user asks what the logo looks like and the model describes the four colors, then draws SVG. The pages do not show the model asking the team to describe the logo."
+    },
+    {
+      "claim_id": "c46",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption-token claim. The transcript was not used. The opened pages do not use the tokens and the arc as a product, place, or method name."
+    },
+    {
+      "claim_id": "c47",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF presents code that picks up the colored blocks and places them as the logo, with snapshots from a manipulator video, and the PromptCraft index calls it a real robot. The video file was not opened."
+    },
+    {
+      "claim_id": "c48",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Spoken congratulations were not re-checked. The research pages do not contain that remark."
+    },
+    {
+      "claim_id": "c49",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "The watch-page description imagines Boston Dynamics robots controlled by voice. The paper, the article, and the publication page do not. The spoken close was not re-checked."
+    },
+    {
+      "claim_id": "c50",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "Boston Dynamics is not in the paper, the article, the publication page, or the Tello example. The watch description imagines it and does not put it inside the research demonstrations."
+    },
+    {
+      "claim_id": "c51",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption spellings were not re-checked because the transcript was removed. The watch title, the paper, the article, and the publication page use the contiguous spelling ChatGPT."
+    },
+    {
+      "claim_id": "c52",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption-file claim. The transcript was not used. The watch page does show a length, Uploaded at 2023-03-02, and description timestamps. No dollar price is on the watch page or the research pages."
+    },
+    {
+      "claim_id": "c53",
+      "effect": "contradicts",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "The watch page was opened. Its title is Mind Blown! Microsoft uses ChatGPT to Control Robots and Drones. including the trailing period. That string is the watch-page title. published_on is 2023-03-02 from Uploaded at."
+    },
+    {
+      "claim_id": "c54",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption-file claim. The transcript was not used. The watch title contains Mind Blown and the plural Drones."
+    },
+    {
+      "claim_id": "c55",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/publication/chatgpt-for-robotics-design-principles-and-model-abilities/",
+      "note": "The watch title and the paper use the contiguous spelling ChatGPT. The caption spellings were not re-checked. The model name on the opened research pages is ChatGPT."
+    },
+    {
+      "claim_id": "c56",
+      "effect": "leaves_open",
+      "source_url": "https://www.youtube.com/watch?v=Kj2RIWuGiKk",
+      "note": "Caption-file claim. The transcript was not used. The watch description that remains does not mention those earlier topics."
+    },
+    {
+      "claim_id": "c57",
+      "effect": "leaves_open",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "No opened page mentions Copilot, a price, or a plan. The PDF says PromptCraft is hosted as a Github-based platform, which does not identify a corporate parent for Copilot."
+    },
+    {
+      "claim_id": "c58",
+      "effect": "supports",
+      "source_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2023/02/ChatGPT___Robotics.pdf",
+      "note": "The PDF and the Tello example contain the drink search, the selfie, the shelf inspection, the orchid path, the AirSim obstacle-avoidance algorithm, the AirSim turbine inspection, and the Microsoft-logo block task. Hardware versus simulation is recorded on each demonstration."
+    }
+  ]
+}
