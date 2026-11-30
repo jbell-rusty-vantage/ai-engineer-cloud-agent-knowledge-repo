@@ -1,0 +1,334 @@
+{
+  "video_id": "IFh2Lcai6II",
+  "published_on": "2023-03-05",
+  "published_on_note": "Published at is empty. published_on uses the Uploaded at field, 2023-03-05. Metadata datePublished and uploadDate are both 2023-03-05T14:06:22-08:00. Storage created_at 2026-09-02 was not used. Midjourney's Version 4 release month (November 2022) and default window (2022-12-20 to 2023-03-30) are model dates on the docs page, not this video date. Leonardo prices are the pricing page as opened on 2026-11-30 and have no page date. The gallery and foundation pages show no publication date.",
+  "watch_title": "MidJourney Prompts to achieve HYPER REALISM",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "12:39",
+  "length_note": "The watch-page length field is 12:39. Metadata duration is PT12M40S.",
+  "searches_used": 5,
+  "opens_used": 5,
+  "queries": [
+    "Midjourney version 4 model /imagine command official documentation",
+    "Leonardo.Ai official fine-tuned model versus platform model pricing",
+    "Annie Leibovitz official photographer site",
+    "Richard Avedon Foundation official photographer",
+    "Midjourney V4 version model --v 4 /imagine"
+  ],
+  "searches": [
+    {
+      "query": "Midjourney version 4 model /imagine command official documentation",
+      "tool": "tavily",
+      "include_domains": [
+        "docs.midjourney.com",
+        "midjourney.com"
+      ],
+      "exclude_domains": [
+        "discord.com",
+        "discord.gg"
+      ],
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/search-01.json",
+      "note": "Official docs leads. The Discord Command List article was not opened. Snippets were not used as facts."
+    },
+    {
+      "query": "Leonardo.Ai official fine-tuned model versus platform model pricing",
+      "tool": "tavily",
+      "include_domains": [
+        "leonardo.ai",
+        "docs.leonardo.ai",
+        "app.leonardo.ai"
+      ],
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/search-02.json",
+      "note": "Pricing page was the open. News comparison pages and the API FAQ were not opened. Snippets were not used as facts."
+    },
+    {
+      "query": "Annie Leibovitz official photographer site",
+      "tool": "tavily",
+      "exclude_domains": [
+        "wikipedia.org",
+        "en.wikipedia.org",
+        "simple.wikipedia.org"
+      ],
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/search-03.json",
+      "note": "Hauser & Wirth gallery page was the open. Facebook was not opened. Snippets were not used as facts."
+    },
+    {
+      "query": "Richard Avedon Foundation official photographer",
+      "tool": "tavily",
+      "exclude_domains": [
+        "wikipedia.org",
+        "en.wikipedia.org",
+        "simple.wikipedia.org"
+      ],
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/search-04.json",
+      "note": "Foundation homepage was the open. Snippets were not used as facts."
+    },
+    {
+      "query": "Midjourney V4 version model --v 4 /imagine",
+      "tool": "tavily",
+      "include_domains": [
+        "docs.midjourney.com"
+      ],
+      "exclude_domains": [
+        "discord.com",
+        "discord.gg"
+      ],
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/search-05.json",
+      "note": "Used to find a docs page that names Version 4. Legacy Features was opened. Snippets were not used as facts."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=IFh2Lcai6II",
+      "tool": "firecrawl",
+      "title": "MidJourney Prompts to achieve HYPER REALISM",
+      "retrieved_at": "2026-11-30T21:23:05Z",
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/youtube-IFh2Lcai6II.md",
+      "sha256": "77338673cab188f25faad395183f23f02a512f84da4e921deddfd8fb0afde8d2",
+      "note": "Channel Matthew Berman, https://www.youtube.com/@matthew_berman. Length field 12:39; metadata duration PT12M40S. Published at empty; Uploaded at 2023-03-05; datePublished and uploadDate 2023-03-05T14:06:22-08:00. Description says the tutorial shows how to get hyper-realistic images using MidJourney prompts or the Leonardo.ai platform. Description Links lists prompthero.com. Chapters are Intro, Portraits, Food, Nature, Architecture, Outro. The description does not name version 4. A Discord invite in My Links is the channel link and was not opened. The transcript section was removed before the capture was saved and was not used. Supports c1, c3, and c79. The title spelling MidJourney and the phrase HYPER REALISM are the watch title; they do not contradict c93, which is about the caption file."
+    },
+    {
+      "url": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features",
+      "tool": "firecrawl",
+      "title": "Legacy Features – Midjourney",
+      "retrieved_at": "2026-11-30T21:23:05Z",
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/midjourney-legacy-features.md",
+      "sha256": "a39782c5c10af126cdd08436d3af3e99fd8e371414df9de0d0062685ecd96cb6",
+      "note": "Official Midjourney docs. The page name is Midjourney. Version 4 is a model: released in November 2022, and the default model from December 20, 2022 to March 30, 2023. That default window includes the upload date 2023-03-05. Those are model dates, not published_on. The page also describes V4 style flavors --style 4a, 4b, and 4c, and a Versions 4 and earlier upscaler table. It does not define the slash imagine command. The only Imagine string is Imagine bar, in a later character-reference section, not a slash command. A docs article titled Discord Command List was a search lead and was not opened. The legacy page mentions Discord for some older controls; that was not used to identify the caption phrase public channels. Supports c22 and c51. Leaves c18, c44, and c45 open."
+    },
+    {
+      "url": "https://leonardo.ai/pricing",
+      "tool": "firecrawl",
+      "title": "Leonardo.Ai Pricing: Individual, Team & API Plans | Leonardo.Ai",
+      "retrieved_at": "2026-11-30T21:23:05Z",
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/leonardo-pricing.md",
+      "sha256": "60aae45e12c06fdef1f1c072c2de65501699c5c437eae77fc8634a8655383114",
+      "note": "Official Leonardo.Ai pricing page. No publication date on the page. Prices below are the page opened on 2026-11-30, not published_on, and not a price from the captions. Monthly figures shown, ex. tax: Free $0/month, Essential $12/month, Premium $30/month, Ultimate $60/month. Pay Yearly is labeled up to 20% off; the captured text does not print separate yearly dollar amounts. Team Starter is $72/month ($24/seat) and Growth is $144/month ($48/seat). FAQ How do models work: the platform is not a single generalized model; it has general and finely-tuned models; users can train or fine-tune their own models from a small image set. Plan rows list Platform Models (Auto only on Free; included on Essential, Premium, and Ultimate) and Personal AI Model Training Limit (none on Free; 10, 20, and 50 per month). The page does not use the phrase out of the box. A current free plan does not mean the captions called Leonardo free. Supports c46. Leaves c47, c87, and c88 open as caption-file claims."
+    },
+    {
+      "url": "https://www.hauserwirth.com/artists/24984-annie-leibovitz",
+      "tool": "firecrawl",
+      "title": "Annie Leibovitz - Hauser & Wirth",
+      "retrieved_at": "2026-11-30T21:23:05Z",
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/hauser-wirth-annie-leibovitz.md",
+      "sha256": "c9a64dd099a84a7a193038e47f1254f7dc4ac76354d833bdf9410c12b950b793",
+      "note": "Gallery artist page. The page heading and title spell the artist Annie Leibovitz. The gallery text identifies her as a photographer and describes portrait work. That settles the spelling hypothesis for the caption forms Annie leibofits and Annie Leibowitz. It does not prove he spoke that spelling. No biography is recorded here. The page shows no publication date. That date is not published_on. Supports c13. Leaves c12 and c14 open."
+    },
+    {
+      "url": "https://www.avedonfoundation.org/",
+      "tool": "firecrawl",
+      "title": "The Richard Avedon Foundation",
+      "retrieved_at": "2026-11-30T21:23:05Z",
+      "capture_path": "artifacts/runs/55963cd7-d37d-461b-b258-33882d9b4261/captures/avedon-foundation.md",
+      "sha256": "58aae546131edd1a9ac72a3f5e76ed9dd449c3ead2857fa49a24563fc7ff9490",
+      "note": "Official foundation site. The history heading is RICHARD AVEDON, and the page identifies Richard Avedon as a professional photographer who made portraits. That settles the spelling hypothesis for the caption form Richard Ave on. It does not prove he spoke that spelling. No biography is recorded here. The page shows no publication date. That date is not published_on. The opened URL is https://www.avedonfoundation.org/, which is the homepage the scrape returned for https://www.avedonfoundation.org. Supports c15. Leaves c16 open."
+    }
+  ],
+  "canonical_urls": {
+    "p1": "https://www.hauserwirth.com/artists/24984-annie-leibovitz",
+    "p2": "https://www.avedonfoundation.org/",
+    "p3": "",
+    "o1": "",
+    "o2": "",
+    "o3": "",
+    "o4": "",
+    "m1": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features",
+    "m2": "https://leonardo.ai/pricing",
+    "r1": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features",
+    "r2": "https://leonardo.ai/pricing",
+    "r3": "",
+    "r4": "",
+    "r5": "",
+    "r6": "",
+    "r7": "",
+    "r8": "",
+    "r9": "",
+    "r10": ""
+  },
+  "canonical_url_notes": {
+    "p1": "Hauser & Wirth gallery page identifies the artist as Annie Leibovitz.",
+    "p2": "The Richard Avedon Foundation homepage identifies Richard Avedon.",
+    "p3": "No page was opened for the caption name maximize.",
+    "m1": "Legacy Features identifies Version 4 as a Midjourney model.",
+    "m2": "The pricing page identifies general and finely-tuned models, platform models, and user fine-tuning. It does not name one model and does not say out of the box.",
+    "r1": "Legacy Features is an official Midjourney documentation page. The product name on the page is Midjourney.",
+    "r2": "The pricing page title is Leonardo.Ai.",
+    "r7": "The watch-page description lists the hostname prompthero.com. That site was not opened, so no canonical product page was filled."
+  },
+  "claim_effects": [
+    {
+      "claim_id": "c1",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=IFh2Lcai6II",
+      "note": "The description says the tutorial shows how to get hyper-realistic images using MidJourney prompts or the Leonardo.ai platform. That matches the substance of the spoken claim. The description spellings are MidJourney and Leonardo.ai."
+    },
+    {
+      "claim_id": "c3",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=IFh2Lcai6II",
+      "note": "Description chapters are Portraits, Food, Nature, and Architecture, plus Intro and Outro. That supports the four-category outline. The chapter labels are not the caption wording models slash portraits or architectural."
+    },
+    {
+      "claim_id": "c13",
+      "effect": "supports",
+      "source_url": "https://www.hauserwirth.com/artists/24984-annie-leibovitz",
+      "note": "Supports the name hypothesis only. The gallery page spells the photographer Annie Leibovitz and identifies portrait work. It does not verify the spoken sentence or the generated images. The captions do not contain this spelling."
+    },
+    {
+      "claim_id": "c15",
+      "effect": "supports",
+      "source_url": "https://www.avedonfoundation.org/",
+      "note": "Supports the name hypothesis only. The foundation page spells the photographer Richard Avedon and identifies him as a professional photographer who made portraits. It does not verify the spoken sentence, the pronunciation, or the generated images."
+    },
+    {
+      "claim_id": "c22",
+      "effect": "supports",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features",
+      "note": "Version 4 of mid Journey refers to Midjourney Version 4, a model that was the default from December 20, 2022 to March 30, 2023. That window includes the upload date. The page does not show his settings panel. The model dates are not published_on."
+    },
+    {
+      "claim_id": "c46",
+      "effect": "supports",
+      "source_url": "https://leonardo.ai/pricing",
+      "note": "The current pricing page says Leonardo.Ai has general and finely-tuned models and that users can train or fine-tune their own models. It also lists Platform Models apart from Personal AI Model Training. It does not use out of the box, and it does not show a photo-scrolling screen. Prices and model rows are the 2026-11-30 page, not the video date."
+    },
+    {
+      "claim_id": "c51",
+      "effect": "supports",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/33329788681101-Legacy-Features",
+      "note": "The docs use Version 4 as a model name. That is the model side of the caption contrast with the food-grid choice called version four. The page does not discuss a food grid."
+    },
+    {
+      "claim_id": "c79",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=IFh2Lcai6II",
+      "note": "The description Links line lists prompthero.com. The site itself was not opened, so the page title and the sunken-living-room prompt stay unchecked."
+    }
+  ],
+  "contradicts": [],
+  "leaves_open": [
+    "c2",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c14",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c23",
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29",
+    "c30",
+    "c31",
+    "c32",
+    "c33",
+    "c34",
+    "c35",
+    "c36",
+    "c37",
+    "c38",
+    "c39",
+    "c40",
+    "c41",
+    "c42",
+    "c43",
+    "c44",
+    "c45",
+    "c47",
+    "c48",
+    "c49",
+    "c50",
+    "c52",
+    "c53",
+    "c54",
+    "c55",
+    "c56",
+    "c57",
+    "c58",
+    "c59",
+    "c60",
+    "c61",
+    "c62",
+    "c63",
+    "c64",
+    "c65",
+    "c66",
+    "c67",
+    "c68",
+    "c69",
+    "c70",
+    "c71",
+    "c72",
+    "c73",
+    "c74",
+    "c75",
+    "c76",
+    "c77",
+    "c78",
+    "c80",
+    "c81",
+    "c82",
+    "c83",
+    "c84",
+    "c85",
+    "c86",
+    "c87",
+    "c88",
+    "c89",
+    "c90",
+    "c91",
+    "c92",
+    "c93",
+    "c94",
+    "c95"
+  ],
+  "leaves_open_notes": [
+    "No opened page contradicts a caption claim. Speech about what he saw on screen stays open because the pages are not the transcript.",
+    "c18 stays open. The opened Midjourney page does not define the slash imagine command. The docs article titled Discord Command List was a search lead and was not opened, and its snippet was not recorded as a fact.",
+    "c44 and c45 stay open. The legacy page mentions Discord for some older controls. That was not used to identify the caption phrase public channels. Discord was not opened.",
+    "c12 and c14 stay open as caption claims. The gallery supplies the spelling Annie Leibovitz without changing what the caption file contains.",
+    "c16 stays open as a caption claim. The foundation supplies the spelling Richard Avedon without changing what the caption file contains.",
+    "c47, c87, and c88 stay open as caption-file claims. The pricing page states current dollar prices and a free plan, and names current models. Those page facts are not caption sentences and are not the 2023-03-05 price.",
+    "c93 stays open. The watch title is MidJourney Prompts to achieve HYPER REALISM. That title uses spellings the claim says the captions do not contain. It does not contradict the caption-file claim.",
+    "c94 stays open as a caption-file claim. The watch page supplies the upload date and the channel name, which the captions omit.",
+    "Upscale claims c17, c29, c38, c41, c50, and c63 stay open as his results. The legacy page documents Version 4 upscalers, which is product context for the word upscale and is not a record of those frames.",
+    "prompthero.com was not opened, so whether that site hosts the sunken-living-room prompt stays open. Unreal Engine, Hasselblad, Kodak, National Geographic, maximize, bokeh, Polaroid, Facebook, and Google were not opened."
+  ],
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "prompthero.com",
+    "https://amzn.to/3GQFexg",
+    "https://amzn.to/3XsnBuC",
+    "https://amzn.to/3HkP1wX",
+    "https://amzn.to/3Xv0TlU",
+    "https://amzn.to/3kyghiH",
+    "https://amzn.to/3QSsHhx",
+    "https://amzn.to/3XMFFQc",
+    "https://amzn.to/3XICOaP",
+    "https://amzn.to/3XMFYKQ",
+    "https://amzn.to/3XOwYF1",
+    "https://amzn.to/3YdNChz",
+    "https://www.youtube.com/@matthew_berman?sub_confirmation=1"
+  ],
+  "description_link_note": "The Discord URL is a channel link in the description's My Links list. It was not opened. It does not identify the caption phrase public channels.",
+  "parent_correction": "The caption file spells bokeh once, in the food upscale, and also spells that effect book and Boca. A summary sentence that the file never spells bokeh is not kept. The saved watch-page capture does not include uploadDate, datePublished, or a metadata duration. published_on is the Uploaded at field, 2023-03-05."
+}
