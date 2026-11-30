@@ -1,9 +1,10 @@
 # Operating guide
 
-This guide has two layers.
+This guide has three layers.
 
 1. **Knowledge work and report bundles.** Start at [../knowledge/README.md](../knowledge/README.md). This is the default for a recurring Cursor automation: one registered track, one question, and one source-attributed bundle under `knowledge/reports/`. The bundle is markdown plus structured files. Leave database tables unchanged. The schema is in development, and Mission Control ingestion is not connected yet. Expected cadence is once a day, or three to four times a week.
-2. **World's Fair video missions.** The rest of this guide. Use it when the assignment is the `worlds-fair` track and it explicitly includes video selection, mission seed, leases, or intent work. That path remains. Transcript and research object locations are in [../knowledge/tracks/worlds-fair.md](../knowledge/tracks/worlds-fair.md).
+2. **World's Fair video completion without table writes.** One video per automation session. Follow [../knowledge/automations/worlds-fair-video.md](../knowledge/automations/worlds-fair-video.md). Read the transcript and the Drive catalog, write the bundle and the git ledger, and upload to Drive. Do not seed a mission, claim a work item, or execute an intent on this path.
+3. **World's Fair video missions.** The rest of this guide. Use it when the assignment is the `worlds-fair` track and it explicitly includes video selection, mission seed, leases, or intent work. That path remains. Transcript and research object locations are in [../knowledge/tracks/worlds-fair.md](../knowledge/tracks/worlds-fair.md).
 
 Variables and how to set them for each provider: [ENVIRONMENT.md](ENVIRONMENT.md). This guide replaces the earlier root files `CLOUD_AGENT_HANDOFF.md`, `CLOUD_AGENT_LAUNCH_KIT.md`, and `FIRST_CLOUD_RUN_PROMPT.md`.
 

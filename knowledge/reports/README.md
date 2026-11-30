@@ -53,7 +53,7 @@ Both gain one entry when a bundle is committed. `index.json` uses `schema_versio
 6. Downstream notes for the declared audiences
 7. Sources, with source ids
 
-Additional structured files are allowed when the question needs them (a price table in CSV, a timeline in JSON). List them in `files`. They follow the same attribution rules.
+Additional structured files are allowed when the question needs them (a price table in CSV, a timeline in JSON, a developer guide). List them in `files`. They follow the same attribution rules. A World's Fair video bundle follows [../automations/worlds-fair-video.md](../automations/worlds-fair-video.md) and adds `guide.md`, `findings.jsonl`, `snippets.jsonl`, and `demos.jsonl`.
 
 ## Checks before commit
 

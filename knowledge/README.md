@@ -79,3 +79,5 @@ On 2026-11-30 the shell environment had `CONTEXT7_API_KEY` and did not have `TAV
 ## Assignment check
 
 Before research, the prompt needs a track id and a question. When either is missing, stop and report that the assignment is incomplete. Leave the World's Fair video commands unused unless the assignment is the `worlds-fair` track and it explicitly asks for mission work.
+
+A session that completes one World's Fair video follows [automations/worlds-fair-video.md](automations/worlds-fair-video.md). That assignment is the `worlds-fair` track. It does not include mission seed, claim, or intent execution.

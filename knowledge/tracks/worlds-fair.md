@@ -60,4 +60,8 @@ All of these buckets are private. A report may cite `project`, `bucket`, and `ob
 
 ## Source preference
 
-Prefer the stored transcript, the speaker's primary materials, and the vendor pages a talk depends on. Conference listings and recap posts can date an event; they do not settle a technical claim on their own.
+Prefer the stored transcript, the speaker's primary materials, the paper and its code repository, and the vendor pages a talk depends on. Conference listings and recap posts can date an event; they do not settle a technical claim on their own.
+
+## Video completion
+
+One automation session, one video, no table writes: [../automations/worlds-fair-video.md](../automations/worlds-fair-video.md). Progress is `knowledge/ledger/videos.jsonl`. The Drive catalog and taxonomy in `knowledge/ledger/drive.json` are the pre-research corpus. Transcripts stored after that catalog still need a bundle. Re-query the bucket before treating any count in this file as current.
