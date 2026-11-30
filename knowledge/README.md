@@ -1,0 +1,81 @@
+# Knowledge work
+
+This directory is the durable home for research that cloud agents commit to the repository. Recurring Cursor automations (about once a day, or three to four times a week) start here.
+
+The subject is the frontier AI model ecosystem and the developer tooling around it, including economic facts such as pricing, access, packaging, and adoption. Two products consume the results:
+
+- an advanced course-creation platform
+- an industry market-research platform
+
+Those products are audiences on a report. They are not separate research tracks.
+
+The AI Engineer World's Fair remains one registered track. Its video-mission procedure stays in [`docs/OPERATING-GUIDE.md`](../docs/OPERATING-GUIDE.md) and [`video-workspace/README.md`](../video-workspace/README.md). A report assignment follows this directory and leaves database tables unchanged. The schema is in development, and Mission Control ingestion is not connected yet.
+
+## What a run produces
+
+One assignment names one registered track and one question. The agent commits one report bundle:
+
+```text
+knowledge/reports/<track>/<bundle-id>/
+  manifest.json
+  report.md
+  sources.jsonl
+  claims.jsonl
+  assertions.md
+```
+
+`<bundle-id>` is `YYYY-MM-DD-<short-slug>`. Copy [`reports/_template/`](reports/_template/) and replace the example records. Append the bundle to [`reports/index.json`](reports/index.json) and [`reports/index.md`](reports/index.md).
+
+Disposable scratch stays in gitignored `artifacts/runs/<run-id>/`. The committed bundle is the professional record until ingestion services exist. Markdown plus structured files are the accepted form.
+
+## Registered tracks
+
+| Track | Brief |
+| --- | --- |
+| `worlds-fair` | [AI Engineer World's Fair talks, transcripts, and conference research](tracks/worlds-fair.md) |
+| `frontier-models` | [Frontier model ecosystem, including access and pricing](tracks/frontier-models.md) |
+| `developer-tooling` | [Developer tooling around those models](tracks/developer-tooling.md) |
+
+An automation selects a track only from [`tracks/README.md`](tracks/README.md). Adding a direction means adding a brief and a row there.
+
+## Audiences
+
+Every manifest lists one or both:
+
+- `course-platform` — leave learning objectives, prerequisites, misconceptions, and lab or discussion prompts that the findings support
+- `market-research` — leave actors, offers, prices or packaging, dates, and adoption evidence that the findings support
+
+Downstream notes stay inside the report. They cite claim ids. A note without an asserted or provisional claim does not belong in the bundle.
+
+## Evidence
+
+Follow [`provenance/README.md`](provenance/README.md). A search snippet is a discovery lead. A factual sentence in `report.md` has a claim record, an assertion, and at least one source record with a locator. Publication dates stay distinct from event dates.
+
+Private Supabase objects stay in the bucket. Cite the project, bucket, and object path. Do not copy object bytes into this public repository.
+
+## Tools
+
+Use the narrowest tool that can answer the step.
+
+| Need | Reach |
+| --- | --- |
+| Web discovery | Tavily MCP `tavily_search`, or the `tvly` CLI when `TAVILY_API_KEY` is in the environment |
+| Page extraction | Firecrawl MCP `firecrawl_scrape`, or the `firecrawl` CLI when `FIRECRAWL_API_KEY` is set |
+| Library and API documentation | Context7 MCP `resolve-library-id`, then `query-docs` |
+| World's Fair transcripts and stored research | Supabase project `supabase-blue-ocean`, read only. Locations: [tracks/worlds-fair.md](tracks/worlds-fair.md) |
+| Rendered pages and interaction | Firecrawl interact or Agent Browser |
+
+Context7 MCP returned `Monthly quota exceeded` on 2026-11-30. The HTTPS API with `CONTEXT7_API_KEY` succeeded on the same day. When the MCP reports that quota error and the key is present, call these endpoints and do not print the key:
+
+```bash
+curl -sS -H "Authorization: Bearer $CONTEXT7_API_KEY" \
+  "https://context7.com/api/v2/libs/search?libraryName=Supabase&query=storage%20buckets"
+curl -sS -H "Authorization: Bearer $CONTEXT7_API_KEY" \
+  "https://context7.com/api/v2/context?libraryId=/supabase/supabase&query=list%20storage%20buckets&type=txt&tokens=800"
+```
+
+On 2026-11-30 the shell environment had `CONTEXT7_API_KEY` and did not have `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, or `AIENG_DB_*`. Tavily and Firecrawl MCP searches succeeded. Prefer the MCP servers for those two tools until `npm run verify:secrets` passes for the CLI.
+
+## Assignment check
+
+Before research, the prompt needs a track id and a question. When either is missing, stop and report that the assignment is incomplete. Leave the World's Fair video commands unused unless the assignment is the `worlds-fair` track and it explicitly asks for mission work.

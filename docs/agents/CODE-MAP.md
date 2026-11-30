@@ -10,6 +10,7 @@ Paths below are repository-relative. Use the task routes, then search the module
 - Change research commands or intents: [research-cli](#research-cli) → [intent-contract](#intent-contract)
 - Refresh a schema projection: [schema-projection](#schema-projection)
 - Choose a research video: [video-selection](#video-selection)
+- Write a research report bundle: [knowledge-reports](#knowledge-reports)
 
 ## Modules
 
@@ -20,6 +21,7 @@ Paths below are repository-relative. Use the task routes, then search the module
 | [environment](#environment) | scripts | Checks pinned environment tooling and optional secret presence. | implemented |
 | [intent-contract](#intent-contract) | contracts | JSON schema for research ingestion intents. | implemented |
 | [video-selection](#video-selection) | video-workspace | Video qualification and prioritization operating guide. | implemented |
+| [knowledge-reports](#knowledge-reports) | knowledge | File-based research tracks and source-attributed report bundles until ingestion is connected. | implemented |
 
 ## research-cli
 
@@ -39,7 +41,7 @@ Mission-scoped research, claim/status, intent, and artifact lifecycle command im
 
 **Architecture and detailed docs:**
 
-- [reference] [`README.md`](../../README.md) — Purpose, tooling and research CLI
+- [reference] [`README.md`](../../README.md) — Purpose, tracks, tooling, and report bundles
 - [reference] [`docs/OPERATING-GUIDE.md`](../../docs/OPERATING-GUIDE.md) — Operating guide: procedures, supervised run prompts, invariants
 
 ## schema-projection
@@ -60,7 +62,7 @@ Builds search-first schema snapshots and synchronizes a pinned database contract
 
 **Architecture and detailed docs:**
 
-- [reference] [`README.md`](../../README.md) — Purpose, tooling and research CLI
+No module-specific architecture document registered. Do not infer a design decision from the folder name.
 
 ## environment
 
@@ -79,7 +81,7 @@ Checks pinned environment tooling and optional secret presence.
 
 **Architecture and detailed docs:**
 
-- [reference] [`README.md`](../../README.md) — Purpose, tooling and research CLI
+- [reference] [`README.md`](../../README.md) — Purpose, tracks, tooling, and report bundles
 - [reference] [`docs/OPERATING-GUIDE.md`](../../docs/OPERATING-GUIDE.md) — Operating guide: procedures, supervised run prompts, invariants
 - [reference] [`docs/ENVIRONMENT.md`](../../docs/ENVIRONMENT.md) — Variables, readers and cloud-provider secret setup
 
@@ -120,4 +122,25 @@ Video qualification and prioritization operating guide.
 **Architecture and detailed docs:**
 
 - [reference] [`docs/OPERATING-GUIDE.md`](../../docs/OPERATING-GUIDE.md) — Operating guide: procedures, supervised run prompts, invariants
+
+## knowledge-reports
+
+**knowledge** · procedure · implemented
+
+File-based research tracks and source-attributed report bundles until ingestion is connected.
+
+**Enter:** [`knowledge/README.md`](../../knowledge/README.md)
+**Interface:** Track briefs and the report bundle contract.
+**Package:** not a standalone package
+**Export subpaths:** none declared. Declared metadata; build outputs are not read.
+**Declared internal package dependencies:** none declared
+**Other runtime dependencies:** none declared
+**Reviewed runtime/data relationships:** none declared
+**Checks:** No specific test anchor registered.
+- Leave database tables unchanged while the schema is in development. Do not commit private bucket bytes.
+
+**Architecture and detailed docs:**
+
+- [reference] [`README.md`](../../README.md) — Purpose, tracks, tooling, and report bundles
+- [accepted] [`knowledge/README.md`](../../knowledge/README.md) — Research tracks, report bundles, and attribution rules
 <!-- END GENERATED: semantic-map -->

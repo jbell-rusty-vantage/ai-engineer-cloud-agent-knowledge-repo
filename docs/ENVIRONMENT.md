@@ -21,6 +21,8 @@ Names only; never commit or print values. `.env.example` lists the same names. T
 
 `npm run verify:environment` needs no secrets; `npm run verify:secrets` fails when any required name is missing and reports present names without values. The DSN is the schema-owner credential; least-privilege researcher/verifier/executor credentials are an open item (see [OPERATING-GUIDE.md](OPERATING-GUIDE.md#what-is-not-yet-ready-for-unattended-automation)).
 
+Report runs can reach Tavily, Firecrawl, Context7, and Supabase through the provider's MCP servers when those servers are connected. The research CLI still reads the `AIENG_DB_*` names above, and the `tvly` / `firecrawl` binaries still read their API keys. On 2026-11-30 a Cursor cloud agent had `CONTEXT7_API_KEY` in the shell and reached Tavily and Firecrawl only through MCP. Context7 MCP reported a monthly quota error; the HTTPS API documented in [../knowledge/README.md](../knowledge/README.md) succeeded with the key. Do not print any of these values.
+
 Local runs: copy `.env.example` to the git-ignored `.env`. Scripts load it with `process.loadEnvFile`; values already in the process environment win.
 
 ## Setting the variables in a cloud agent

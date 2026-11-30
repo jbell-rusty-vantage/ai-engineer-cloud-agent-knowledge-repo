@@ -1,37 +1,98 @@
 # AI Engineer cloud agent knowledge repository
 
-The repository a cloud agent opens to do AI Engineer knowledge work: current research on AI organizations, engineers, technologies, developer tools, repositories, libraries, and papers, with source provenance and staged ingestion into the AI Engineer database. It supports Cursor Cloud Agents, Codex cloud, and Claude Code on the web; each provider reaches the repository through its own GitHub app installation.
+Cloud agents open this repository to research the frontier AI model ecosystem and the developer tooling around it, including published prices, access, packaging, and adoption. The work seeds two products still being built:
 
-GitHub: [`jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo`](https://github.com/jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo) (public). The schema authority is [`ai-engineer-db-contract`](https://github.com/jbell-rusty-vantage/agent-engineer-db-contract); durable mission orchestration belongs to Mission Control, not this repository.
+- an advanced course-creation and education platform
+- an industry market-research platform
 
-- [Operating guide](docs/OPERATING-GUIDE.md): what a session does, mission procedures, supervised run prompts, invariants.
-- [Environment](docs/ENVIRONMENT.md): every variable, which script reads it, and how to set it in each provider.
-- [Entity taxonomy](ENTITY_TAXONOMY.md): primary/secondary entity divisions and organization-product ingestion rules.
-- [Video selection](video-workspace/README.md): ranking modes and the pre-mission query playbook.
+The AI Engineer World's Fair remains one research path. It is no longer the only one.
+
+GitHub: [`jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo`](https://github.com/jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo) (public). Durable mission orchestration belongs to Mission Control, which is not connected yet. The schema authority remains [`ai-engineer-db-contract`](https://github.com/jbell-rusty-vantage/agent-engineer-db-contract). While that schema is in development, agents leave database tables unchanged and commit markdown reports plus structured files.
+
+- [Knowledge work](knowledge/README.md): tracks, report bundles, attribution, and tool reach. This is the default for a recurring automation.
+- [Operating guide](docs/OPERATING-GUIDE.md): World's Fair video-mission procedure, used when an assignment explicitly includes that mission work.
+- [Environment](docs/ENVIRONMENT.md): variable names, which script reads them, and how to set them.
+- [Entity taxonomy](ENTITY_TAXONOMY.md): entity divisions to preserve inside reports. Table writes wait for ingestion.
+- [Video selection](video-workspace/README.md): World's Fair ranking modes and the pre-mission query playbook.
+
+## Research tracks
+
+| Track | Use |
+| --- | --- |
+| [`worlds-fair`](knowledge/tracks/worlds-fair.md) | World's Fair talks, transcripts, and conference research |
+| [`frontier-models`](knowledge/tracks/frontier-models.md) | Frontier models, labs, releases, access, and published prices |
+| [`developer-tooling`](knowledge/tracks/developer-tooling.md) | SDKs, frameworks, evals, gateways, editors, and protocols |
+
+An automation names one track and one question, then commits one bundle under `knowledge/reports/<track>/<YYYY-MM-DD-slug>/`. The bundle contract, template, and empty catalog are in [`knowledge/reports/`](knowledge/reports/README.md). Expected cadence is once a day, or three to four times a week. Each run uses its own bundle id.
+
+Course-platform and market-research are audiences on the manifest. A report leaves learning notes, market notes, or both, and every note cites a claim.
+
+## Filesystem
+
+| Path | Role |
+| --- | --- |
+| `knowledge/` | Tracks, provenance rules, and committed report bundles |
+| `knowledge/reports/_template/` | Copy source for a new bundle |
+| `video-workspace/` | World's Fair video-selection policy |
+| `artifacts/runs/<run-id>/` | Gitignored scratch for a single attempt |
+| `docs/` | Operating procedure and environment variables |
+| `schema-workspace/` | Read-only projection of the database contract |
+| `contracts/` | Ingestion-intent shape for later, when execution is authorized |
+| `scripts/` | Research CLI, environment checks, schema projection |
+| `.agents/skills/` | Pinned Tavily, Firecrawl, browser, and World's Fair research skills |
+| `.cursor/agents/` | Role briefs for the World's Fair research DAG |
+
+Private bucket bytes stay in Supabase. Scratch that an agent may delete stays under `artifacts/`. The report bundle is the file that remains in git.
+
+## World's Fair storage
+
+Project **supabase-blue-ocean** (`wkythqbofmckbuoothhn`) holds the private World's Fair material. Located 2026-11-30 by a read-only storage query; details and the rest of the bucket list are in [`knowledge/tracks/worlds-fair.md`](knowledge/tracks/worlds-fair.md).
+
+| Bucket | What is there |
+| --- | --- |
+| `ai-engineer-transcripts` | 1,125 private transcripts at `ai-dot-engineer/<video-id>.txt` (about 20 MB) |
+| `research-reports` | 5 small private research objects (4,767 bytes) under one tenant prefix, created 2026-09-13 |
+| `ai-engineer-cloud-bucket` | Private mission scratch and intents, including `missions/ai-engineer-video-u3nofyystay/` |
+
+No object bytes were copied into this repository.
 
 ## Included tooling
 
 - Node.js 24
-- Tavily CLI 0.1.6 and the complete official Tavily skill suite
-- Firecrawl CLI 1.23.3 and the complete official Firecrawl CLI skill suite
+- Tavily CLI 0.1.6 and the official Tavily skill suite
+- Firecrawl CLI 1.23.3 and the official Firecrawl CLI skill suite
+- Context7 for current library documentation (MCP, or the HTTPS API when the MCP quota is exhausted and `CONTEXT7_API_KEY` is set)
 - Vercel Labs Agent Browser 0.35.1 and its project skill
 - `jq`, `ripgrep`, Git, curl, Python 3, `ffmpeg`, `poppler-utils`, `postgresql-client` (`psql`), and `unzip`
 
-All skill sources are copied into `.agents/skills` and pinned by `skills-lock.json`. Cursor's cloud environment is defined in `.cursor/environment.json` and `.cursor/Dockerfile`; Codex cloud and Claude Code on the web use the equivalent setup script in [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md#setup-script-for-codex-cloud-and-claude-code-on-the-web).
+Skill sources are copied into `.agents/skills` and pinned by `skills-lock.json`. Cursor's cloud environment is defined in `.cursor/environment.json` and `.cursor/Dockerfile`. Codex cloud and Claude Code on the web use the setup script in [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md#setup-script-for-codex-cloud-and-claude-code-on-the-web).
 
-`install` runs `npm ci` from the committed lockfile, then verifies binaries and skill files. `start` creates the gitignored `artifacts/` and `.firecrawl/` directories. Port `4848` is reserved for the Agent Browser dashboard.
+On 2026-11-30, Tavily MCP search and Firecrawl MCP search succeeded. Context7 MCP reported a monthly quota error; `GET https://context7.com/api/v2/libs/search` and `GET https://context7.com/api/v2/context` with `CONTEXT7_API_KEY` returned 200. The shell did not have `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, or `AIENG_DB_*`. Use the MCP servers for Tavily and Firecrawl until `npm run verify:secrets` passes. Commands and the Context7 fallback are in [knowledge/README.md](knowledge/README.md#tools).
 
 ## Cloud agent setup
 
 1. Install the provider's GitHub app for this repository.
-2. Create an environment for it: Cursor uses the committed `.cursor/environment.json`; Codex cloud and Claude Code on the web use the setup script in `docs/ENVIRONMENT.md`.
-3. Set `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, `AIENG_DB_ADMIN_DSN`, `AIENG_DB_URL`, and `AIENG_DB_SECRET_KEY` in the provider's environment settings (see [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md) for the per-provider rules and network allowlists).
-4. Configure GitHub and Context7 MCP servers in the provider if wanted; add the variables their definitions reference. A Google Drive MCP is **not** the catalog surface; query the AI Engineer database instead.
-5. Start an agent and ask it to run `npm run verify:environment` and `npm run verify:secrets`.
+2. Create an environment for it. Cursor uses `.cursor/environment.json`. Codex cloud and Claude Code on the web use the setup script in `docs/ENVIRONMENT.md`.
+3. Set `TAVILY_API_KEY`, `FIRECRAWL_API_KEY`, `AIENG_DB_ADMIN_DSN`, `AIENG_DB_URL`, and `AIENG_DB_SECRET_KEY` in the provider's environment settings when the research CLI or the CLIs need them. See [docs/ENVIRONMENT.md](docs/ENVIRONMENT.md).
+4. Configure Supabase, Tavily, Firecrawl, Context7, and GitHub MCP servers in the provider when those are the access path.
+5. Start an agent and ask it to run `npm run verify:environment`. Run `npm run verify:secrets` when the CLI needs authenticated access.
 
-## One-video research automation
+## Report assignment
 
-The project skill `.agents/skills/ai-engineer-cloud-research` routes the workflow. Its CLI provides live schema snapshots, eligible video loading, authenticated private transcript retrieval, mission-scoped parallel leases, operational source intelligence, attempt-workspace archival/cleanup, private-bucket intent storage, validation, and approved deterministic execution.
+Default recurring run:
+
+1. Read [knowledge/README.md](knowledge/README.md), the named track brief, and [knowledge/provenance/README.md](knowledge/provenance/README.md).
+2. Retrieve sources with Tavily, Firecrawl, and Context7 as that page describes.
+3. Copy `knowledge/reports/_template/` to `knowledge/reports/<track>/<bundle-id>/`.
+4. Write the report, sources, claims, and assertions. Remove example JSONL rows.
+5. Append the bundle to `knowledge/reports/index.md` and `knowledge/reports/index.json`.
+6. Leave database tables unchanged. Leave private object bytes in the bucket.
+
+When the prompt omits the track or the question, stop and report the missing piece.
+
+## World's Fair video missions
+
+The project skill `.agents/skills/ai-engineer-cloud-research` is this path. Use it when the assignment is a World's Fair video mission. Its CLI provides schema snapshots, video loading, private transcript retrieval, mission-scoped leases, source capture, attempt archival, intent validation, and approved execution.
 
 ```bash
 npm run verify:research
@@ -41,24 +102,21 @@ npm run research:cloud -- videos prioritize --strategy=popular-media --limit=20 
 npm run research:cloud -- video get --video-id=<youtube-id>
 npm run research:cloud -- mission preflight --video-id=<youtube-id> --output=artifacts/runs/<run-id>/inputs/pre-mission-context.json
 npm run research:cloud -- progress seed --video-id=<youtube-id>
-# Review, then repeat the seed command with --apply.
 ```
 
-When no video is assigned, use `balanced` for general research or `popular-media` when audience reach should be a stronger starter-packet signal. Both hard-gate transcript and pre-research readiness, and neither treats popularity as identity proof or evidence. Every `progress seed` performs and returns a fresh pre-mission entity query before any mutation, so cross-video candidates, canonical matches, and prior mission state ground the run. Mutating commands require `--apply`; intent execution also requires database approval state `approved` or `budgeted`.
+Review a seed, then repeat it with `--apply` only when the assignment authorizes mission creation. Mutating commands require `--apply`. Intent execution also requires database approval state `approved` or `budgeted`. Those writes stay off while the schema is in development unless a prompt explicitly authorizes them.
 
-Claim work loads `.agents/skills/claim-evidence-workflow/SKILL.md` and uses `.cursor/agents/claim-evidence-specialist.md`; extraction and verification of the same claim require different agent deployments.
+Claim work loads `.agents/skills/claim-evidence-workflow/SKILL.md` and uses `.cursor/agents/claim-evidence-specialist.md`. Extraction and verification of the same claim require different agent deployments. Report bundles use the same attribution standard in file form; see [knowledge/provenance/README.md](knowledge/provenance/README.md).
 
 ## Database contract and schema workspace
 
-`npm ci` installs a vendored, pinned snapshot of `@aiengineer/database-contract` (`vendor/aiengineer-database-contract-<version>.tgz`). The package remains the canonical owner of migrations and Supabase-generated types; `database.types.ts` is an exact synchronized copy for tools that expect the conventional filename at the application root.
+`npm ci` installs a vendored, pinned snapshot of `@aiengineer/database-contract` (`vendor/aiengineer-database-contract-<version>.tgz`). That package owns migrations and Supabase-generated types. `database.types.ts` is a synchronized copy for tools that expect the filename at the repository root. `schema-workspace/` is a projection agents read. It is not a write target.
 
 ```bash
 npm run db:types
 npm run db:types:check
 npm run schema:workspace
 ```
-
-`schema:workspace` introspects live Postgres and creates a search-first hierarchy under `schema-workspace/schemas/<schema>/`. Each table or view has its own Markdown file with columns, constraints, relationships, indexes, and RLS policies. Each schema also has a structured `schema.json`, function and enum inventories, while `schema-workspace/search-index.json` provides a compact global lookup index.
 
 When the canonical DB contract changes, rebuild the cloud package and projections from a local checkout:
 
@@ -67,27 +125,25 @@ npm run db:contract:vendor
 npm run schema:refresh
 ```
 
-The vendor command defaults to the sibling `ai-engineer-db-contract` checkout. Use `AI_ENGINEER_DB_CONTRACT_PATH` or `--source=/absolute/path` when it lives elsewhere. It writes `vendor/aiengineer-database-contract-<version>.tgz`, pins it exactly, removes the previously vendored tarballs, and refreshes the lockfile/install. Cloud agents never need the sibling checkout.
+The vendor command defaults to the sibling `ai-engineer-db-contract` checkout. Use `AI_ENGINEER_DB_CONTRACT_PATH` or `--source=/absolute/path` when it lives elsewhere.
 
-The build verification intentionally checks binaries and skill files without requiring API keys. Runtime API access is checked separately with `npm run verify:secrets`.
+`npm run verify:environment` checks binaries and skill files and does not require API keys. `npm run verify:secrets` checks runtime secret names and does not print values.
 
-## First authenticated proof
+## First authenticated CLI proof
 
-After the two API keys are available to the cloud agent, run:
+After `TAVILY_API_KEY` and `FIRECRAWL_API_KEY` are available to the process, run:
 
 ```bash
 npm run test:smoke
 ```
 
-This performs one small Tavily search, one small Firecrawl search, and one headless browser navigation/screenshot. Outputs are written only to gitignored directories.
+This performs one small Tavily search, one small Firecrawl search, and one headless browser navigation. Outputs stay in gitignored directories.
 
 ## Local skill maintenance
-
-Discover or update project skills with the Skills CLI:
 
 ```bash
 npx skills find "research tool"
 npx skills check
 ```
 
-Review skill changes before committing them because skills execute with the agent's permissions.
+Review skill changes before committing them. Skills execute with the agent's permissions.

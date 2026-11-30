@@ -1,8 +1,13 @@
 # Operating guide
 
-This is the operating guide for a cloud agent (Cursor Cloud Agents, Codex cloud, or Claude Code on the web) that opens this repository to do AI Engineer knowledge work: research one starter video at a time, record source provenance, and stage deterministic ingestion intents for the AI Engineer database. It replaces the earlier root files `CLOUD_AGENT_HANDOFF.md`, `CLOUD_AGENT_LAUNCH_KIT.md`, and `FIRST_CLOUD_RUN_PROMPT.md`. Variables and how to set them for each provider: [ENVIRONMENT.md](ENVIRONMENT.md).
+This guide has two layers.
 
-Database state is the progress truth. This guide describes procedures; it is not evidence of current rows, deployments, or completed runs. Inspect live state before choosing work.
+1. **Knowledge work and report bundles.** Start at [../knowledge/README.md](../knowledge/README.md). This is the default for a recurring Cursor automation: one registered track, one question, and one source-attributed bundle under `knowledge/reports/`. The bundle is markdown plus structured files. Leave database tables unchanged. The schema is in development, and Mission Control ingestion is not connected yet. Expected cadence is once a day, or three to four times a week.
+2. **World's Fair video missions.** The rest of this guide. Use it when the assignment is the `worlds-fair` track and it explicitly includes video selection, mission seed, leases, or intent work. That path remains. Transcript and research object locations are in [../knowledge/tracks/worlds-fair.md](../knowledge/tracks/worlds-fair.md).
+
+Variables and how to set them for each provider: [ENVIRONMENT.md](ENVIRONMENT.md). This guide replaces the earlier root files `CLOUD_AGENT_HANDOFF.md`, `CLOUD_AGENT_LAUNCH_KIT.md`, and `FIRST_CLOUD_RUN_PROMPT.md`.
+
+For a video mission, database state is the progress truth. This guide describes procedures; it is not evidence of current rows, deployments, or completed runs. Inspect live state before choosing work.
 
 ## Goals
 
@@ -356,7 +361,7 @@ Starter and pre-research relations live in the `public` schema (`research_starte
 | Recurring change watch | `firecrawl-monitor` |
 | Offline site copy | `firecrawl-download` |
 
-MCP servers (GitHub, Context7) are configured in the provider, not in this repository; use `gh` for read-only GitHub inspection when no GitHub MCP is loaded. The research DAG names in pre-research packets (`entities.extract`, `research.plan`, `research.people_orgs`, `research.docs_web`, `research.libs_repos_products`, `research.papers_news`, `research.synthesize`, `summary.*`, `course.outline`) are pipeline nodes, not editor task or subagent types.
+MCP servers (Supabase, Tavily, Firecrawl, Context7, GitHub) are configured in the provider, not in this repository. Use them for report runs when the matching CLI secret is absent; tool reach notes are in [../knowledge/README.md](../knowledge/README.md). Use `gh` for read-only GitHub inspection when no GitHub MCP is loaded. The research DAG names in pre-research packets (`entities.extract`, `research.plan`, `research.people_orgs`, `research.docs_web`, `research.libs_repos_products`, `research.papers_news`, `research.synthesize`, `summary.*`, `course.outline`) are pipeline nodes, not editor task or subagent types.
 
 ## Supervised run prompts
 
@@ -593,7 +598,9 @@ Commit migrations and regenerated contract types together. Then refresh the clou
 | `.cursor/Dockerfile` | Reproducible global research tools |
 | `.cursor/environment.json` | Cursor build/install hook |
 | `docs/ENVIRONMENT.md` | Variables, readers, and per-provider secret setup |
-| `.agents/skills/ai-engineer-cloud-research/SKILL.md` | Research workflow router and invariants |
+| `knowledge/README.md` | Tracks, report bundles, attribution, and tool reach |
+| `knowledge/tracks/worlds-fair.md` | Private World's Fair transcript and research bucket locator |
+| `.agents/skills/ai-engineer-cloud-research/SKILL.md` | World's Fair video-mission workflow |
 | `.agents/skills/claim-evidence-workflow/SKILL.md` | Atomic claim extraction and independent verification contract |
 | `ENTITY_TAXONOMY.md` | Human-readable primary/secondary divisions and product-ingestion rules |
 | `video-workspace/README.md` | Autonomous selection policy, ranking modes, and pre-mission retrieval playbook |

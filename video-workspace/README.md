@@ -1,5 +1,7 @@
 # Video selection workspace
 
+This file is the World's Fair video track. Other research directions, report bundles, and the private transcript bucket locator live in [`knowledge/`](../knowledge/README.md). Use the commands below when the assignment is a World's Fair video mission.
+
 This workspace is the durable policy and query entry point for choosing one research video. Candidate data stays in Postgres and is queried at run time; do not commit a soon-stale queue snapshot as operational truth.
 
 ## Default outcome
