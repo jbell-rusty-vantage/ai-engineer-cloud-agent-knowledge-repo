@@ -1,0 +1,358 @@
+{
+  "video_id": "I6aiEf3aEFQ",
+  "category_code": "agent_architecture_harnesses",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. These pages do not establish a paper, a case study, revenue, or what the speaker said.",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "calls": [
+        {
+          "libraryName": "Codex",
+          "query": "Codex CLI agent harness setup and configuration for OpenAI models, including installation and config file",
+          "result": "Monthly quota exceeded"
+        },
+        {
+          "libraryName": "Claude Code",
+          "query": "Claude Code CLI setup and configuration for agent harness, built-in tools, long-horizon execution, and context management",
+          "result": "Monthly quota exceeded"
+        }
+      ]
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "type": "txt",
+      "query_docs_called": true
+    }
+  },
+  "libraries": [
+    {
+      "package": "codex",
+      "npm_package": "@openai/codex",
+      "library_id": "/openai/codex",
+      "title": "Codex CLI",
+      "description": "OpenAI Codex CLI is a lightweight, local coding agent that runs in your terminal, enabling users to interact with AI models for coding tasks.",
+      "branch": "main",
+      "lastUpdateDate": "2026-11-30T15:34:09.856Z",
+      "version": null,
+      "version_described": "Search listed rust-v* release tags. Context calls omitted a version parameter. Returned sections cite blob/main and do not name a release.",
+      "setup_section_found": true,
+      "query": "How to install the Codex CLI and configure config.toml for authentication and model settings",
+      "section": "Install Codex CLI via npm",
+      "source": "https://github.com/openai/codex/blob/main/README.md",
+      "section_text": "Installs Codex CLI globally using the npm package manager.\n\n# Install using npm\nnpm install -g @openai/codex",
+      "configuration_query": "config.toml file location and configuration options for model and sandbox",
+      "configuration_section": "Enable Network Access in ~/.codex/config.toml",
+      "configuration_source": "https://github.com/openai/codex/blob/main/codex-rs/skills/src/assets/samples/imagegen/references/codex-network.md",
+      "configuration_text": "Sets the approval policy and enables outbound network access for the workspace-write sandbox mode. Use this configuration to reduce repeated approval prompts when running trusted networked commands.\n\napproval_policy = \"on-request\"\nsandbox_mode = \"workspace-write\"\n\n[sandbox_workspace_write]\nnetwork_access = true",
+      "also_returned": [
+        {
+          "section": "Install Codex CLI on macOS or Linux",
+          "source": "https://github.com/openai/codex/blob/main/README.md",
+          "kind": "setup",
+          "text": "Downloads and runs the standalone install script for macOS or Linux environments.\n\ncurl -fsSL https://chatgpt.com/codex/install.sh | sh"
+        },
+        {
+          "section": "Install Codex CLI via Homebrew",
+          "source": "https://github.com/openai/codex/blob/main/README.md",
+          "kind": "setup",
+          "text": "Installs the Codex desktop cask on macOS using Homebrew.\n\n# Install using Homebrew\nbrew install --cask codex"
+        },
+        {
+          "section": "Install Codex CLI on Windows via PowerShell",
+          "source": "https://github.com/openai/codex/blob/main/README.md",
+          "kind": "setup",
+          "text": "Runs the Windows installation script directly in PowerShell with execution policy bypassed.\n\npowershell -ExecutionPolicy ByPass -c \"irm https://chatgpt.com/codex/install.ps1 | iex\""
+        },
+        {
+          "section": "Quickstart > Installing and running Codex CLI",
+          "source": "https://github.com/openai/codex/blob/main/README.md",
+          "kind": "setup",
+          "snippet_copied": false,
+          "text": "Run the following on Mac or Linux to install Codex CLI:\n\nRun the following on Windows to install Codex CLI:\n\nThe standalone installers download from `https://releases.openai.com/codex` by default and fall back to GitHub Releases if a metadata or asset download is unavailable. To force GitHub Releases, set `CODEX_INSTALLER_USE_RELEASES_OPENAI_COM` to `false` (`0` and `no` are also accepted):\n\nCodex CLI can also be installed via the following package managers:\n\nThen simply run `codex` to get started."
+        },
+        {
+          "section": "User config file name is `config.toml` in the Codex home directory",
+          "source": "https://github.com/openai/codex/blob/main/codex-rs/config/src/lib.rs",
+          "kind": "configuration",
+          "snippet_copied": false,
+          "text": "The constant naming the user configuration file: it is `config.toml`, located in the Codex home directory (e.g. `~/.codex/config.toml`)."
+        },
+        {
+          "section": "config.toml `model` field",
+          "source": "https://github.com/openai/codex/blob/main/codex-rs/config/src/config_toml.rs",
+          "kind": "configuration",
+          "snippet_copied": false,
+          "text": "The `ConfigToml` struct deserialized from a `.codex/config.toml` file declares a top-level `model` option (plus provider/context-window settings) used to override model selection."
+        }
+      ]
+    },
+    {
+      "package": "claude-code",
+      "npm_package": "@anthropic-ai/claude-code",
+      "library_id": "/websites/code_claude",
+      "title": "Claude Code",
+      "description": "Claude Code is Anthropic’s agentic coding tool that operates in your terminal, helping developers build features, debug issues, navigate codebases, and automate tasks to turn ideas into code faster.",
+      "branch": "_contextdev_",
+      "lastUpdateDate": "2026-11-21T02:23:43.578Z",
+      "versions": [],
+      "version": null,
+      "version_described": "The docs-site library lists no versions. Install sections cite https://code.claude.com/docs/en/overview and https://code.claude.com/docs/en/setup and do not name a release. A separate cli-reference example says `claude install` accepts a version like 2.1.118, or stable or latest. That example is not a pin for these pages.",
+      "setup_section_found": true,
+      "query": "Install Claude Code CLI getting started native installer or npm",
+      "section": "Install Claude Code on macOS, Linux, or WSL using the native install script",
+      "source": "https://code.claude.com/docs/en/overview",
+      "section_text": "Run this command in a terminal to install Claude Code natively on macOS, Linux, or WSL. The installer shows no progress while downloading; after it finishes, open a new terminal and run `claude --version` to verify. Native installations auto-update in the background.\n\ncurl -fsSL https://claude.ai/install.sh | bash",
+      "configuration_query": "How to install Claude Code CLI and configure settings for the agent",
+      "configuration_section": "Set the default agent in .claude/settings.json",
+      "configuration_source": "https://code.claude.com/docs/en/sub-agents",
+      "configuration_text": "Set agent in .claude/settings.json to make a subagent the default for every session in a project. The CLI flag overrides the setting if both are present.\n\n{\n  \"agent\": \"code-reviewer\"\n}",
+      "also_returned": [
+        {
+          "section": "Install Claude Code globally with npm",
+          "source": "https://code.claude.com/docs/en/setup",
+          "kind": "setup",
+          "text": "Installs the latest Claude Code as a global npm package. Requires Node.js 22 or later; on older versions npm prints an EBADENGINE warning but the install completes and the claude binary still runs. Do not use sudo.\n\nnpm install -g @anthropic-ai/claude-code@latest"
+        },
+        {
+          "section": "Install Claude Code on Windows PowerShell using the native install script",
+          "source": "https://code.claude.com/docs/en/overview",
+          "kind": "setup",
+          "text": "Run this in Windows PowerShell to install Claude Code natively. If you see `'irm' is not recognized as an internal or external command`, you are in CMD, not PowerShell. Native installations auto-update in the background.\n\nirm https://claude.ai/install.ps1 | iex"
+        },
+        {
+          "section": "Install Claude Code on Windows CMD using the native install script",
+          "source": "https://code.claude.com/docs/en/overview",
+          "kind": "setup",
+          "text": "Run this in Windows CMD to install Claude Code natively. If you see `The token '&&' is not a valid statement separator`, you are in PowerShell, not CMD. Native installations auto-update in the background.\n\ncurl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del install.cmd"
+        },
+        {
+          "section": "Install native binary with claude install",
+          "source": "https://code.claude.com/docs/en/cli-reference",
+          "kind": "setup",
+          "text": "Installs or reinstalls the native binary. Accepts a version like 2.1.118, or stable or latest.\n\nclaude install stable"
+        },
+        {
+          "section": "Specify an agent for the session with --agent",
+          "source": "https://code.claude.com/docs/en/cli-reference",
+          "kind": "configuration",
+          "text": "Selects an agent for the current session, overriding the agent setting.\n\nclaude --agent my-custom-agent"
+        },
+        {
+          "section": "Set instructionFiles to claude-md-and-agents-md in settings.json",
+          "source": "https://code.claude.com/docs/en/memory",
+          "kind": "configuration",
+          "text": "Add this to a settings file to make Claude read both CLAUDE.md and AGENTS.md. Claude Code reads the entry from ~/.claude/settings.json, a --settings file, or managed settings, and ignores it in project and local settings files. Before v2.1.285, use the plugin ID agents-md@builtin instead.\n\n{\n  \"pluginConfigs\": {\n    \"cc-plugin-agents-md@builtin\": {\n      \"options\": { \"instructionFiles\": \"claude-md-and-agents-md\" }\n    }\n  }\n}"
+        }
+      ],
+      "not_copied": [
+        {
+          "section": "Install the TypeScript Agent SDK with npm",
+          "source": "https://code.claude.com/docs/en/agent-sdk/typescript",
+          "reason": "That section installs @anthropic-ai/claude-agent-sdk. The capture names Claude Code, the CLI harness, and not that SDK."
+        }
+      ]
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "/llmstxt/learn_chatgpt_llms-full_txt",
+      "title": "Codex",
+      "reason": "Described as Codex Security, a different product from the Codex CLI harness."
+    },
+    {
+      "id": "/openai/codex-universal",
+      "title": "Codex Universal",
+      "reason": "Reference Docker image for Codex environments. The capture names the Codex harness."
+    },
+    {
+      "id": "/duolahypercho/codex-router",
+      "title": "Codex Router",
+      "reason": "Third-party router. Not the OpenAI Codex CLI."
+    },
+    {
+      "id": "/zed-industries/codex-acp",
+      "title": "Codex ACP",
+      "reason": "ACP adapter. Not the OpenAI Codex CLI."
+    },
+    {
+      "id": "/anthropics/claude-code",
+      "title": "Claude Code",
+      "reason": "Same product repository. Not queried. The docs site /websites/code_claude returned the install and settings sections."
+    },
+    {
+      "id": "/llmstxt/code_claude_llms_txt",
+      "title": "Claude Code",
+      "reason": "llms.txt mirror of the same docs. The docs site was queried instead."
+    },
+    {
+      "id": "/pjbrito/claude-code-docs",
+      "title": "Claude Code Docs",
+      "reason": "Third-party archive of Claude docs. Not the docs site."
+    },
+    {
+      "id": "/isamu/claude",
+      "title": "Claude Code",
+      "reason": "Third-party operations guide. Not the Claude Code docs."
+    }
+  ],
+  "snippets": [
+    {
+      "language": "shell",
+      "body": "# Install using npm\nnpm install -g @openai/codex",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "@openai/codex",
+      "version": null,
+      "path": "https://github.com/openai/codex/blob/main/README.md",
+      "section": "Install Codex CLI via npm",
+      "runnable": true
+    },
+    {
+      "language": "shell",
+      "body": "curl -fsSL https://chatgpt.com/codex/install.sh | sh",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "codex",
+      "version": null,
+      "path": "https://github.com/openai/codex/blob/main/README.md",
+      "section": "Install Codex CLI on macOS or Linux",
+      "runnable": true
+    },
+    {
+      "language": "shell",
+      "body": "# Install using Homebrew\nbrew install --cask codex",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "codex",
+      "version": null,
+      "path": "https://github.com/openai/codex/blob/main/README.md",
+      "section": "Install Codex CLI via Homebrew",
+      "runnable": true
+    },
+    {
+      "language": "powershell",
+      "body": "powershell -ExecutionPolicy ByPass -c \"irm https://chatgpt.com/codex/install.ps1 | iex\"",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "codex",
+      "version": null,
+      "path": "https://github.com/openai/codex/blob/main/README.md",
+      "section": "Install Codex CLI on Windows via PowerShell",
+      "runnable": true
+    },
+    {
+      "language": "toml",
+      "body": "approval_policy = \"on-request\"\nsandbox_mode = \"workspace-write\"\n\n[sandbox_workspace_write]\nnetwork_access = true",
+      "kind": "configuration",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "codex",
+      "version": null,
+      "path": "https://github.com/openai/codex/blob/main/codex-rs/skills/src/assets/samples/imagegen/references/codex-network.md",
+      "section": "Enable Network Access in ~/.codex/config.toml",
+      "runnable": true
+    },
+    {
+      "language": "bash",
+      "body": "curl -fsSL https://claude.ai/install.sh | bash",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "claude-code",
+      "version": null,
+      "path": "https://code.claude.com/docs/en/overview",
+      "section": "Install Claude Code on macOS, Linux, or WSL using the native install script",
+      "runnable": true
+    },
+    {
+      "language": "bash",
+      "body": "npm install -g @anthropic-ai/claude-code@latest",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "@anthropic-ai/claude-code",
+      "version": null,
+      "path": "https://code.claude.com/docs/en/setup",
+      "section": "Install Claude Code globally with npm",
+      "runnable": true
+    },
+    {
+      "language": "powershell",
+      "body": "irm https://claude.ai/install.ps1 | iex",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "claude-code",
+      "version": null,
+      "path": "https://code.claude.com/docs/en/overview",
+      "section": "Install Claude Code on Windows PowerShell using the native install script",
+      "runnable": true
+    },
+    {
+      "language": "batch",
+      "body": "curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del install.cmd",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "claude-code",
+      "version": null,
+      "path": "https://code.claude.com/docs/en/overview",
+      "section": "Install Claude Code on Windows CMD using the native install script",
+      "runnable": true
+    },
+    {
+      "language": "bash",
+      "body": "claude install stable",
+      "kind": "setup",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "claude-code",
+      "version": null,
+      "path": "https://code.claude.com/docs/en/cli-reference",
+      "section": "Install native binary with claude install",
+      "runnable": true
+    },
+    {
+      "language": "json",
+      "body": "{\n  \"agent\": \"code-reviewer\"\n}",
+      "kind": "configuration",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "claude-code",
+      "version": null,
+      "path": "https://code.claude.com/docs/en/sub-agents",
+      "section": "Set the default agent in .claude/settings.json",
+      "runnable": true
+    },
+    {
+      "language": "bash",
+      "body": "claude --agent my-custom-agent",
+      "kind": "configuration",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "claude-code",
+      "version": null,
+      "path": "https://code.claude.com/docs/en/cli-reference",
+      "section": "Specify an agent for the session with --agent",
+      "runnable": true
+    },
+    {
+      "language": "json",
+      "body": "{\n  \"pluginConfigs\": {\n    \"cc-plugin-agents-md@builtin\": {\n      \"options\": { \"instructionFiles\": \"claude-md-and-agents-md\" }\n    }\n  }\n}",
+      "kind": "configuration",
+      "source_id": "docs-s1",
+      "claim_id": "docs-c1",
+      "package": "claude-code",
+      "version": null,
+      "path": "https://code.claude.com/docs/en/memory",
+      "section": "Set instructionFiles to claude-md-and-agents-md in settings.json",
+      "runnable": true
+    }
+  ]
+}
