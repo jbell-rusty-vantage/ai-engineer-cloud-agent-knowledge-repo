@@ -1,0 +1,157 @@
+{
+  "role": "bundle-verifier",
+  "video_id": "ZTA0GwpAUak",
+  "bundle_id": "2026-08-12-ZTA0GwpAUak",
+  "run_id": "475a6d9b-f384-48d2-a520-7490b4e60dcf",
+  "checked_at": "2026-11-30T13:10:00Z",
+  "scope": "Every asserted claim in claims.jsonl and every snippet in snippets.jsonl. guide.md and report.md were not edited.",
+  "accepted_count": 26,
+  "rejected_count": 0,
+  "accepted_claims": [
+    {
+      "id": "c1",
+      "reason": "Transcript opening: the speaker gives his name as Sam Denton and says he leads the platform research team at Applied Compute. Name plus organization, not a surname-only match."
+    },
+    {
+      "id": "c2",
+      "reason": "catalog.md row ZTA0GwpAUak titles the talk Bringing Continual Learning into Enterprises — Samuel Denton, Applied Compute, and the Published column is 2026-08-12."
+    },
+    {
+      "id": "c3",
+      "reason": "queue.json selected.storage_created_at is 2026-08-14T02:59:11.970Z and selected.published_on is 2026-08-12."
+    },
+    {
+      "id": "c4",
+      "reason": "The research-post capture's prose citation names Raymond Feng and Pranav Vaid, Applied Compute Research, May 2026. A live re-fetch of the same URL shows article:published_time 2026-05-22T17:00:00.000Z."
+    },
+    {
+      "id": "c5",
+      "reason": "Under On Policy Self-distillation, the post says the teacher shares the student's weights, the student sees x, the teacher sees hinted x', and the reverse-KL loss is approximated on the top K=500 student tokens."
+    },
+    {
+      "id": "c6",
+      "reason": "The post selects T positions with the highest-magnitude student/teacher logprob differences, then an LLM judge selects up to S of those positions for the masked reverse-KL loss."
+    },
+    {
+      "id": "c7",
+      "reason": "Methodology: 1000 tropical-food prompts, 8 hint phrasings, Qwen3-4B, RMSD T=20 and S=5. Results table: continuation-phase PinappleExists is 1.000 for OPSD and 1.000 for RMSD, and the SFT column is 0.700."
+    },
+    {
+      "id": "c8",
+      "reason": "Results table GSM8K row: Base 0.933, SFT 0.895, RMSD continuation 0.940. The analysis sentence says SFT has the highest degradation on GSM8K, DAPO, and SuperGPQA."
+    },
+    {
+      "id": "c10",
+      "reason": "The platform article lists three AC2 entry points: offline replay of production traces, one step that re-samples a single turn, and online runs in a replayable environment. Live re-fetch shows article:published_time 2026-08-03T13:30:42.292Z."
+    },
+    {
+      "id": "c11",
+      "reason": "Under What makes a good hint?, the article says student/teacher disagreement is highest immediately after the hint and decays farther from the hint."
+    },
+    {
+      "id": "c12",
+      "reason": "The OPSD docs page, site name AC2, shows the offline ac2 train run for Qwen/Qwen3-4B and a TokenJudgeConfig example with candidates_per_sequence 40 and max_selected_per_sequence 8. The research post's RMSD setting is T=20 and S=5."
+    },
+    {
+      "id": "c15",
+      "reason": "The SWE-bench capture's latest commit on main is 02e7a74ffd0b707aab73d203fe87bdc7c76afc8e, Add some shorthands, Sep 2, 2026. That README shows load_dataset('princeton-nlp/SWE-bench', split='test') and pip install -e . after cloning SWE-bench/SWE-bench."
+    },
+    {
+      "id": "c16",
+      "reason": "The arXiv abs page abstract states 2,294 GitHub issues across 12 Python repositories and Claude 2 at 1.96%. Comments point to swebench.com. Submitted 10 Oct 2023, last revised 11 Nov 2024. The guide uses this claim for those existence facts, which the abstract itself states. It does not use the abstract to explain a method the abstract does not contain."
+    },
+    {
+      "id": "c17",
+      "reason": "The Qwen post byline is 2026/02/15 and Qwen Team. It announces Qwen3.5, describes auto, thinking, and fast as three modes, and the SWE-bench Verified row shows 76.4 in the Qwen3.5-397B-A17B column. The page's model group is Qwen. Alibaba Cloud is named as Model Studio hosting and a footer credit, and the claim does not call Qwen Alibaba."
+    },
+    {
+      "id": "c18",
+      "reason": "The recording names a Qwen 3.5 thinking model, with no parameter count in the file, and reports the task-complete call rate, defined as calls of the tool that finishes a submission, moving from about 22% to 60% while the test pass rate stays relatively constant and rises a little."
+    },
+    {
+      "id": "c22",
+      "reason": "The recording says a reward for hyperlink formatting and SFT on already-correct hyperlink traces degraded an unnamed customer's coding agent, and a hint written for each rollout moved correct hyperlink formatting from about 15% to around 80%."
+    },
+    {
+      "id": "c24",
+      "reason": "README news item Aug. 13, 2024 describes SWE-bench Verified as a subset of 500 problems that software engineers confirmed are solvable."
+    },
+    {
+      "id": "c25",
+      "reason": "The recording describes four quadrants. The first is an offline hint with an offline production trace. The fourth is an online hint with an online production trace. He says Applied Compute focuses on quadrant one and quadrant four."
+    },
+    {
+      "id": "c26",
+      "reason": "The transcript file does not contain AC2 or ac2. The product name AC2 is on the company pages, not in the recording."
+    },
+    {
+      "id": "c27",
+      "reason": "coding_agents_software_engineering/docs.json records library id /swe-bench/swe-bench, section Set Up, source README.md, and version null."
+    },
+    {
+      "id": "c28",
+      "reason": "On the Qwen post, SWE-bench Verified 76.4 is the Qwen3.5-397B-A17B column. Other 22 and 60 figures on that page are different rows. The page does not report a 22% to 60% submission-tool result."
+    }
+  ],
+  "rejected_claims": [],
+  "accepted_snippets": [
+    {
+      "id": "sn1",
+      "reason": "The teacher-prompt body is in the RMSD capture under On Policy Self-distillation, which is the cited #on-policy-self-distillation-opsd section."
+    },
+    {
+      "id": "sn2",
+      "reason": "The offline ac2 train run body matches the Launch a run block in the OPSD docs capture, at #launch-a-run."
+    },
+    {
+      "id": "sn3",
+      "reason": "The TokenJudgeConfig body matches the Select tokens with RMSD block in the OPSD docs capture, at #select-tokens-with-rmsd, including candidates_per_sequence 40 and max_selected_per_sequence 8."
+    },
+    {
+      "id": "sn4",
+      "reason": "The load_dataset lines match the README Overview code block on SWE-bench/SWE-bench at commit 02e7a74ffd0b707aab73d203fe87bdc7c76afc8e."
+    },
+    {
+      "id": "sn5",
+      "reason": "The clone, pip install -e ., and swe-bench-tasks lines match the README Set Up code block at the same commit."
+    }
+  ],
+  "rejected_snippets": [],
+  "not_adjudicated": [
+    {
+      "id": "c9",
+      "assertion": "insufficient",
+      "reason": "Not an asserted claim. Left for the parent."
+    },
+    {
+      "id": "c13",
+      "assertion": "insufficient",
+      "reason": "Not an asserted claim. Left for the parent."
+    },
+    {
+      "id": "c14",
+      "assertion": "insufficient",
+      "reason": "Not an asserted claim. Left for the parent."
+    },
+    {
+      "id": "c19",
+      "assertion": "provisional",
+      "reason": "Not an asserted claim. Left for the parent."
+    },
+    {
+      "id": "c20",
+      "assertion": "contested",
+      "reason": "Not an asserted claim. Left for the parent."
+    },
+    {
+      "id": "c21",
+      "assertion": "insufficient",
+      "reason": "Not an asserted claim. Left for the parent."
+    },
+    {
+      "id": "c23",
+      "assertion": "provisional",
+      "reason": "Not an asserted claim. Left for the parent."
+    }
+  ]
+}
