@@ -1,0 +1,60 @@
+{
+  "video_id": "iqloyWCGYQQ",
+  "category_code": "context_engineering_memory",
+  "package": "clbench",
+  "library_id": null,
+  "query": "clbench setup --all and clbench run exploitable_poker --schedule quick_test --system icl",
+  "version": null,
+  "section": null,
+  "snippet_allowed": false,
+  "tool": "context7-https",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, revenue, or what the speaker said.",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "clbench",
+      "query": "clbench setup --all and clbench run exploitable_poker --schedule quick_test --system icl",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "called": true,
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "clbench",
+      "query": "clbench setup --all and clbench run exploitable_poker --schedule quick_test --system icl",
+      "clbench_library_id": null,
+      "results_not_selected": [
+        {
+          "id": "/breuner/elbencho",
+          "title": "elbencho",
+          "reason": "Distributed storage benchmark. Not the continual-learning-bench clbench CLI."
+        },
+        {
+          "id": "/clibench/clibench",
+          "title": "CliBench",
+          "reason": "Clinical decision-making benchmark. Not the continual-learning-bench clbench CLI."
+        },
+        {
+          "id": "/websites/deepwiki_breuner_elbencho",
+          "title": "Elbencho (DeepWiki)",
+          "reason": "DeepWiki page for elbencho. Not the continual-learning-bench clbench CLI."
+        }
+      ]
+    },
+    "query_docs_called": false,
+    "query_docs_reason": "The HTTPS search returned no clbench library id. query-docs was not called."
+  },
+  "captured_setup_page": {
+    "source_id": "s8",
+    "url": "https://continual-learning-bench.com/docs/quickstart",
+    "title": "Quick Start — Continual Learning Bench Docs",
+    "capture": "captures/s8-docs-quickstart.md",
+    "also_named": {
+      "source_id": "s3",
+      "url": "https://github.com/pgasawa/continual-learning-bench",
+      "locator": "README heading Quickstart"
+    },
+    "copied": false
+  },
+  "note": "Context7 has no clbench library. MCP resolve-library-id returned Monthly quota exceeded. The HTTPS search for libraryName clbench returned elbencho and CliBench, which are different projects, so no library id was selected and no section was recorded. The runnable setup stays on the captured quickstart (s8, https://continual-learning-bench.com/docs/quickstart, already a firecrawl source; the README Quickstart is s3). That page was not copied into a snippet."
+}
