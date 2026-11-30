@@ -1,0 +1,19 @@
+{
+  "video_id": "K0X9QDRkIdg",
+  "category_code": "observability_reliability_llmops",
+  "libraries": [],
+  "note": "anthropics/claude-cookbooks managed_agents is an example repository, not a Context7 library. sources.jsonl names owner/repo anthropics/claude-cookbooks and the managed_agents directory. It does not name an installable pip or npm package. Context7 was not queried, and no Anthropic SDK was resolved.",
+  "skipped": [
+    {
+      "name": "anthropics/claude-cookbooks managed_agents",
+      "package": null,
+      "library_id": null,
+      "query": null,
+      "version": null,
+      "section": null,
+      "snippet_may_copy": null,
+      "query_docs_called": false,
+      "reason": "The cookbook is an example repo, not a Context7 library. sources.jsonl names the GitHub directory anthropics/claude-cookbooks/managed_agents (s7, s8) and does not name an installable pip or npm package. resolve-library-id and query-docs were not called."
+    }
+  ]
+}

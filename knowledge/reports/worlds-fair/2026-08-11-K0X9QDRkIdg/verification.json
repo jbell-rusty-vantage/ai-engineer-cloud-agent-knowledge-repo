@@ -108,5 +108,15 @@
       "claim_id": "sec-c7",
       "reason": "The Applied AI article capture says vault tokens are fetched by a proxy that decrypts them only on demand and that vault credentials are protected with envelope encryption, so the claim that no captured page states decryption is not supported."
     }
+  ],
+  "parent_corrections": [
+    {
+      "claim_id": "mem-c25",
+      "action": "Narrowed to this direction's pages. The getEvents slice sentence stays on ah-c16."
+    },
+    {
+      "claim_id": "sec-c7",
+      "action": "Narrowed to the vaults page, which does not say decrypted. The article's decrypt-on-demand sentence is art-c1."
+    }
   ]
 }
