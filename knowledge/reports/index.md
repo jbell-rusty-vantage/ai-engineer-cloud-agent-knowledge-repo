@@ -38,3 +38,4 @@
 | [matthew-berman/2026-12-04-tl9GFExFW4w](matthew-berman/2026-12-04-tl9GFExFW4w/) | `matthew-berman` | draft | 2026-12-04 | What tl9GFExFW4w adds to the Matthew Berman timeline, and which concrete claim a primary page support |
 | [worlds-fair/2026-08-09-OL7kfezynJM](worlds-fair/2026-08-09-OL7kfezynJM/) | `worlds-fair` | draft | 2026-12-04 | What Superconductor's docs, benchmark pages, and harness repositories establish about OL7kfezynJM |
 | [matthew-berman/2026-12-04-fztmr6WtsOU](matthew-berman/2026-12-04-fztmr6WtsOU/) | `matthew-berman` | draft | 2026-12-04 | What fztmr6WtsOU adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-09-03l29gJXpCE](worlds-fair/2026-08-09-03l29gJXpCE/) | `worlds-fair` | draft | 2026-12-04 | What Sonar's AC/DC pages, the Cursor paper, the Wharton paper, and the quality-gate docs establish about 03l29gJXpCE |

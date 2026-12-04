@@ -1,0 +1,307 @@
+{
+  "video_id": "03l29gJXpCE",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Anirban Chatterjee",
+      "role": "other",
+      "organization": "Sonar",
+      "division": "",
+      "canonical_url": "https://ai.engineer/speakers/anirban-chatterjee",
+      "resolution": "resolved",
+      "tavily_query": "Anirban Chatterjee Sonar product marketing AI Engineer",
+      "note": "Transcript says product marketing at Sonar. Speaker page and Sonar press say Director, Product and Solutions Marketing. LinkedIn https://www.linkedin.com/in/anirbanc says Senior Director of Product Marketing. Not an executive title."
+    },
+    {
+      "id": "e2",
+      "name": "Tariq Shaukat",
+      "role": "executive",
+      "organization": "Sonar",
+      "division": "",
+      "canonical_url": "https://www.linkedin.com/in/tariq-shaukat",
+      "resolution": "resolved",
+      "tavily_query": "Tariq Shaukat Sonar CEO",
+      "note": "Transcript says Tarik and Tarek, the keynote the day before. Different person from the speaker. Sonar press release names him CEO and dates that keynote July 1, 2026."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Sonar",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.sonar.com",
+      "resolution": "resolved",
+      "tavily_query": "Sonar SonarSource official website code quality",
+      "note": "Press pages say visit www.sonar.com. sonarsource.com still serves product and documentation pages. No mega-company parent."
+    },
+    {
+      "id": "o2",
+      "name": "Gitar",
+      "division": null,
+      "parent": "Sonar",
+      "canonical_url": "https://www.sonarsource.com/products/gitar",
+      "resolution": "resolved",
+      "tavily_query": "gitar.ai Sonar products Gitar code review official",
+      "note": "Transcript says Gitarr, and once Guitar, based in San Mateo, acquired a few weeks before the July 2, 2026 talk. Community post dates the acquisition 2026-05-21. Same product as p4."
+    },
+    {
+      "id": "o3",
+      "name": "Carnegie Mellon University",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.cmu.edu",
+      "resolution": "resolved",
+      "tavily_query": "Carnegie Mellon University official site GitHub official site Wharton School official Anthropic official OpenAI official",
+      "note": "Institution behind the Cursor and GitHub study the talk cites. The paper is pa1. The transcript does not name authors."
+    },
+    {
+      "id": "o4",
+      "name": "GitHub",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com",
+      "resolution": "resolved",
+      "tavily_query": "GitHub official website github.com",
+      "note": "The CMU study compared projects posted on GitHub. Parent company was not settled by that search."
+    },
+    {
+      "id": "o5",
+      "name": "Wharton School",
+      "division": null,
+      "parent": "University of Pennsylvania",
+      "canonical_url": "https://www.wharton.upenn.edu",
+      "resolution": "resolved",
+      "tavily_query": "Wharton School University of Pennsylvania official site",
+      "note": "The talk says Wharton. Penn's catalog points at www.wharton.upenn.edu. The paper is pa2."
+    },
+    {
+      "id": "o6",
+      "name": "Cursor",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://cursor.com",
+      "resolution": "resolved",
+      "tavily_query": "Cursor AI code editor official site",
+      "note": "The CMU study's AI tool, and the tool on screen in the Sonar Vortex demo. Same product as p5."
+    },
+    {
+      "id": "o7",
+      "name": "Anthropic",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.anthropic.com",
+      "resolution": "resolved",
+      "tavily_query": "Carnegie Mellon University official site GitHub official site Wharton School official Anthropic official OpenAI official",
+      "note": "Parent of Claude Code, Claude Opus 4.6, Claude Sonnet 4.6, and Claude Fable 5. The talk is about those products, not Anthropic as a whole."
+    },
+    {
+      "id": "o8",
+      "name": "OpenAI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.openai.com",
+      "resolution": "resolved",
+      "tavily_query": "Carnegie Mellon University official site GitHub official site Wharton School official Anthropic official OpenAI official",
+      "note": "Parent of Codex. The talk names Codex as an integration, not OpenAI as a whole. He also says newer OpenAI models are coming to the leaderboard."
+    },
+    {
+      "id": "o9",
+      "name": "Claude Code",
+      "division": "Claude Code",
+      "parent": "Anthropic",
+      "canonical_url": "https://www.anthropic.com/claude-code",
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic official documentation",
+      "note": "Named with Codex and Any Gravity as a Sonar Vortex integration. Docs also at https://code.claude.com/docs/en/overview. Same product as p6."
+    },
+    {
+      "id": "o10",
+      "name": "Codex",
+      "division": "Codex",
+      "parent": "OpenAI",
+      "canonical_url": "https://openai.com/codex",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Codex coding agent official",
+      "note": "The current OpenAI coding agent, not the 2021 code model. Repository r2. Same product as p7."
+    },
+    {
+      "id": "o11",
+      "name": "Google Antigravity",
+      "division": "Antigravity",
+      "parent": "Google",
+      "canonical_url": "https://antigravity.google",
+      "resolution": "resolved",
+      "tavily_query": "Google Antigravity official site antigravity.google",
+      "note": "Transcript says Any Gravity. Sonar Vortex docs list Antigravity beside Claude Code, Codex, and Cursor. Wikipedia and the Google Developers blog give antigravity.google. Same product as p8."
+    },
+    {
+      "id": "o12",
+      "name": "Gartner",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.gartner.com",
+      "resolution": "resolved",
+      "tavily_query": "Gartner Inc official website",
+      "note": "The talk says Sonar is a Magic Quadrant leader. The claim source is pa3. The transcript does not name the category or the date."
+    }
+  ],
+  "libraries": [],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "SonarSource/sonarqube",
+      "canonical_url": "https://github.com/SonarSource/sonarqube",
+      "resolution": "resolved",
+      "tavily_query": "SonarQube official product page site:sonarsource.com OR site:sonar.com",
+      "note": "Official community engine for SonarQube. The talk names the product, which the transcript spells SonarCube and Sonar Cube. Commercial Cloud and Server editions are the product page p1."
+    },
+    {
+      "id": "r2",
+      "name": "openai/codex",
+      "canonical_url": "https://github.com/openai/codex",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Codex coding agent official",
+      "note": "Terminal coding agent in the Codex product family the talk names as an integration. Product page is o10."
+    }
+  ],
+  "papers": [
+    {
+      "id": "pa1",
+      "name": "Speed at the Cost of Quality: How Cursor AI Increases Short-Term Velocity and Long-Term Complexity in Open-Source Projects",
+      "canonical_url": "https://arxiv.org/abs/2511.04427",
+      "resolution": "resolved",
+      "tavily_query": "arxiv 2511.04427 Speed at the Cost of Quality Cursor AI Hao He",
+      "note": "arXiv:2511.04427. Hao He, Courtney Miller, Shyam Agarwal, Christian Kästner, Bogdan Vasilescu. MSR '26. Matches the talk's Carnegie Mellon, GitHub, Cursor, transient productivity, persistent warnings and complexity study. The transcript does not name the paper. No code repository came back with the abstract."
+    },
+    {
+      "id": "pa2",
+      "name": "Thinking—Fast, Slow, and Artificial: How AI is Reshaping Human Reasoning and the Rise of Cognitive Surrender",
+      "canonical_url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6097646",
+      "resolution": "resolved",
+      "tavily_query": "Thinking Fast Slow and Artificial Shaw Nave Wharton SSRN paper",
+      "note": "Steven D. Shaw and Gideon Nave. SSRN 6097646. Wharton. Cognitive surrender, N=1,372, 9,593 trials. The transcript gives 92.7 percent and nearly 80 percent and does not use the paper's term."
+    },
+    {
+      "id": "pa3",
+      "name": "Gartner Magic Quadrant for Technical Debt Management (2026)",
+      "canonical_url": "https://www.sonar.com/resources/gartner-magic-quadrant-2026",
+      "resolution": "resolved",
+      "tavily_query": "Gartner Magic Quadrant Technical Debt Management Sonar Leader",
+      "note": "Public citation, not the Gartner PDF. Sonar quotes: Gartner, Magic Quadrant for Technical Debt Management, Tigran Egiazarov, Howard Dodd, Aaron Harrison, 20 May 2026, and says Sonar is a Leader. That is the source of the talk's Magic Quadrant line."
+    }
+  ],
+  "models": [
+    {
+      "id": "m1",
+      "name": "Claude Opus 4.6",
+      "canonical_url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "resolution": "resolved",
+      "tavily_query": "anthropic.com news Claude Opus 4.6 Claude Sonnet 4.6",
+      "note": "On the leaderboard slide. The talk says higher maintainability, security, or lower complexity is a reason to use Opus rather than Sonnet."
+    },
+    {
+      "id": "m2",
+      "name": "Claude Sonnet 4.6",
+      "canonical_url": "https://www.anthropic.com/news/claude-sonnet-4-6",
+      "resolution": "resolved",
+      "tavily_query": "anthropic.com news Claude Opus 4.6 Claude Sonnet 4.6",
+      "note": "On the same slide. The talk says Claude Sonnet is quite good on correctness and on solving tasks."
+    },
+    {
+      "id": "m3",
+      "name": "Claude Fable 5",
+      "canonical_url": "https://www.anthropic.com/news/redeploying-fable-5",
+      "resolution": "resolved",
+      "tavily_query": "Claude Fable 5 Anthropic official announcement",
+      "note": "Transcript says Fable, now out. Anthropic's redeploying page says Claude Fable 5 is available starting July 1, 2026, the day before this session."
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "SonarQube",
+      "canonical_url": "https://www.sonarsource.com/products/sonarqube",
+      "resolution": "resolved",
+      "tavily_query": "SonarQube official product page site:sonarsource.com OR site:sonar.com",
+      "note": "Transcript spellings SonarCube and Sonar Cube. Zero-trust multi-layered analysis, and the metric source for the leaderboard and the CMU measurements."
+    },
+    {
+      "id": "p2",
+      "name": "Sonar Vortex",
+      "canonical_url": "https://docs.sonarsource.com/agent-centric-development-cycle/inside-your-agent-the-agentic-loop/sonar-vortex",
+      "resolution": "resolved",
+      "tavily_query": "Sonar Vortex official product page sonarsource",
+      "note": "In-loop guide and verify. Launch post https://www.sonarsource.com/blog/introducing-sonar-vortex. PR Newswire dateline June 30, 2026. Transcript says GA as of this week. Docs name Claude Code, Codex, GitHub Copilot CLI, Cursor, and Antigravity. The talk does not name GitHub Copilot."
+    },
+    {
+      "id": "p3",
+      "name": "SonarQube Remediation Agent",
+      "canonical_url": "https://docs.sonarsource.com/agent-centric-development-cycle/in-your-long-living-branches-the-code-maintenance-loop/remediation-agent",
+      "resolution": "resolved",
+      "tavily_query": "SonarQube Remediation Agent official product",
+      "note": "The remediation agent for backlog and legacy tech debt. The outer-loop narration also says a fix agent can repair quality-gate findings. Treated as this product, not a second named product."
+    },
+    {
+      "id": "p4",
+      "name": "Gitar",
+      "canonical_url": "https://www.sonarsource.com/products/gitar",
+      "resolution": "resolved",
+      "tavily_query": "gitar.ai Sonar products Gitar code review official",
+      "note": "Same identity as o2. AI code review and CI automation in the pull-request loop. Transcript says Gitarr and Guitar."
+    },
+    {
+      "id": "p5",
+      "name": "Cursor",
+      "canonical_url": "https://cursor.com",
+      "resolution": "resolved",
+      "tavily_query": "Cursor AI code editor official site",
+      "note": "Same identity as o6. The demo on screen."
+    },
+    {
+      "id": "p6",
+      "name": "Claude Code",
+      "canonical_url": "https://www.anthropic.com/claude-code",
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic official documentation",
+      "note": "Same identity as o9."
+    },
+    {
+      "id": "p7",
+      "name": "Codex",
+      "canonical_url": "https://openai.com/codex",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Codex coding agent official",
+      "note": "Same identity as o10."
+    },
+    {
+      "id": "p8",
+      "name": "Google Antigravity",
+      "canonical_url": "https://antigravity.google",
+      "resolution": "resolved",
+      "tavily_query": "Google Antigravity official site antigravity.google",
+      "note": "Same identity as o11. Transcript says Any Gravity."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "proto1",
+      "name": "Agent Centric Development Cycle (ACDC)",
+      "canonical_url": "https://www.sonar.com/acdc",
+      "resolution": "resolved",
+      "tavily_query": "Sonar Agent Centric Development Cycle ACDC official",
+      "note": "Transcript says ACDC, agent-centric development cycle, and once agentic agent-centric. Three spoken phases: Guide, Verify, Solve. The March 3, 2026 press release also lists Generate."
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "b1",
+      "name": "Sonar LLM Leaderboard",
+      "canonical_url": "https://sonar.com/leaderboard",
+      "resolution": "resolved",
+      "tavily_query": "Sonar LLM leaderboard site:sonarsource.com OR site:sonar.com",
+      "note": "Also https://www.sonarsource.com/the-coding-personalities-of-leading-llms/leaderboard. Transcript says about 4,000 coding tasks scored with SonarQube metrics. The on-screen comparison is Claude Opus 4.6 and Claude Sonnet 4.6."
+    }
+  ],
+  "case_studies": []
+}
