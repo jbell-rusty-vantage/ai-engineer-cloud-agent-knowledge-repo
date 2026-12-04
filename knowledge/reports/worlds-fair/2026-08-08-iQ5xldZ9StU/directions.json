@@ -1,0 +1,50 @@
+{
+  "video_id": "iQ5xldZ9StU",
+  "title": "Realtime multiplayer, automation, and you! — Idan Gazit, GitHub",
+  "division": "GitHub Next",
+  "published_on": "2026-08-08",
+  "continuity": [
+    {
+      "video_id": "ClWD8OEYgp8",
+      "person": "Maggie Appleton",
+      "division": "GitHub Next",
+      "note": "Earlier catalog talk on Ace. Name it. Do not re-research that talk as this video."
+    },
+    {
+      "video_id": "1oySeF37SZc",
+      "person": "Rahul Pandita",
+      "division": "GitHub Next",
+      "note": "Earlier catalog talk, GitHub Next Explorations. Name it. He is not in this recording."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do GitHub Next's own pages establish about the strategy, the Agentic Workflows framework, and the tools Idan Gazit uses to run agents, and how do those pages describe Ace's session model?",
+      "entity_ids": ["e1", "o1", "p1", "p2", "repo1", "repo2"],
+      "depends_on": [],
+      "must_cover": ["strategy", "framework", "tools", "repository", "paper", "case_study", "demonstration"]
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do the gh-aw docs and repository establish about deterministic front-matter guardrails, safe outputs, network allowlists, and the warden pattern for secrets?",
+      "entity_ids": ["p1", "repo1", "p8"],
+      "depends_on": [],
+      "must_cover": ["repository", "paper", "case_study", "demonstration"]
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What public repository, workflow file, or writeup shows the Astro upgrade demonstration, the Home Assistant issue workflow, and any public note of the GitHub-internal triager or N+1 hunt?",
+      "entity_ids": ["p1", "p2", "p3", "p4", "o4", "o5", "c1", "c2", "c3", "repo2"],
+      "depends_on": [],
+      "must_cover": ["repository", "paper", "case_study", "demonstration"]
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "question": "How does GitHub Agentic Workflows compile markdown into a GitHub Actions workflow, and which install, compile, and runtime settings do the official docs show?",
+      "entity_ids": ["p1", "p5", "repo1"],
+      "depends_on": [],
+      "must_cover": ["repository", "paper", "case_study", "demonstration"]
+    }
+  ]
+}

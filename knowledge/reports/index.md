@@ -44,3 +44,4 @@
 | [matthew-berman/2026-12-04-yxKCY9kH6N8](matthew-berman/2026-12-04-yxKCY9kH6N8/) | `matthew-berman` | draft | 2026-12-04 | What yxKCY9kH6N8 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-09-vSx5IULvBns](worlds-fair/2026-08-09-vSx5IULvBns/) | `worlds-fair` | draft | 2026-12-04 | What Resolve AI's pages, the SRE-1 report, and the plugin repository establish about vSx5IULvBns |
 | [matthew-berman/2026-12-04-PyZPyqQqkLE](matthew-berman/2026-12-04-PyZPyqQqkLE/) | `matthew-berman` | draft | 2026-12-04 | What PyZPyqQqkLE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-08-iQ5xldZ9StU](worlds-fair/2026-08-08-iQ5xldZ9StU/) | `worlds-fair` | draft | 2026-12-04 | What GitHub Next's pages, the gh-aw docs, and the Ace repository establish about iQ5xldZ9StU |
