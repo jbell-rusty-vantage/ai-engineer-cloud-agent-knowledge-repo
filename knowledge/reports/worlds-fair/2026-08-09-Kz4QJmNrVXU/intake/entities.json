@@ -1,0 +1,96 @@
+{
+  "video_id": "Kz4QJmNrVXU",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Matt Dailey",
+      "role": "executive",
+      "organization": "Ref",
+      "division": "",
+      "canonical_url": "https://ai.engineer/speakers/matt-dailey",
+      "resolution": "resolved",
+      "tavily_query": "Matt Dailey CEO founder Ref ref.tools AI Engineer World's Fair",
+      "note": "Transcript says CEO and founder of Ref, and later CEO of Ref. Speaker page says founder and chief executive of Ref. LinkedIn https://www.linkedin.com/in/matthewjdailey lists Founder at Ref. since January 2025. Schedule line says Founder. No parent company. Biography on those pages (Figma, Palantir, Carnegie Mellon, Suvir Copparam) is not in the transcript."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Ref",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://ref.tools",
+      "resolution": "resolved",
+      "tavily_query": "ref.tools official homepage Ref decision layer",
+      "note": "Independent company. Pages style it Ref. Transcript and catalog say Ref. Docs at https://docs.ref.tools and the app URL plan.ref.tools. GitHub org https://github.com/ref-tools. Danfoss Ref Tools is a different refrigeration product and was rejected. No mega-company parent."
+    },
+    {
+      "id": "o2",
+      "name": "Slack",
+      "division": null,
+      "parent": "Salesforce",
+      "canonical_url": "https://slack.com",
+      "resolution": "resolved",
+      "tavily_query": "Slack official website slack.com",
+      "note": "Transcript uses Slack DMs as the pre-AI example of the wrong place to align. Not the speaker's company. A company record and a Wikipedia snippet name Salesforce as the parent since 2021. Ref docs describe a Slack-to-plan integration the transcript does not mention."
+    }
+  ],
+  "libraries": [],
+  "repositories": [],
+  "papers": [],
+  "models": [],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Ref",
+      "canonical_url": "https://ref.tools",
+      "resolution": "resolved",
+      "tavily_query": "ref.tools official homepage Ref decision layer",
+      "note": "Same company as o1. Transcript: a tool built for the decision layer that works with existing implementation tools. Does not name a sub-product."
+    },
+    {
+      "id": "p2",
+      "name": "Ref Plans",
+      "canonical_url": "https://docs.ref.tools/plans",
+      "resolution": "resolved",
+      "tavily_query": "Chats disappear Decisions shouldn't Review the Plan",
+      "note": "Docs name for the plan workspace: shared source of truth, review the plan before code, doc is the state and chat is the action, send tasks to agents. App URL plan.ref.tools. The transcript does not say Ref Plans. Docs also name Claude Code, Cursor Background Agents, Codex, and Devin. The talk does not."
+    },
+    {
+      "id": "p3",
+      "name": "Slack",
+      "canonical_url": "https://slack.com",
+      "resolution": "resolved",
+      "tavily_query": "Slack official website slack.com",
+      "note": "Same identity as o2. Named only as the DM anti-pattern for alignment."
+    },
+    {
+      "id": "p4",
+      "name": "plan mode",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "\"factory spectrum\" OR \"spec-driven development\" OR \"plan mode\" Matt Dailey velocity sickness",
+      "note": "Transcript calls plan mode a great tool that is still a rich chat message, isolated and ephemeral. Search did not settle a vendor. A recap treats it as a feature common to AI coding tools."
+    },
+    {
+      "id": "p5",
+      "name": "factory spectrum and development",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "\"factory spectrum\" OR \"spec-driven development\" OR \"plan mode\" Matt Dailey velocity sickness",
+      "note": "Spoken phrase. He also says the spectrum and development: define behaviors and operate at the product level, a great tool, and a step further than what he means. Search did not settle Factory the company or a spec-driven protocol."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Unnamed newsletter writer",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Matt Dailey newsletter writer book every week velocity sickness name",
+      "note": "Transcript: a non-engineer whose agents do research, exploration, and voice, who is basically writing a book every week that the audience is probably not reading. Search results only retell this talk. No name."
+    }
+  ]
+}
