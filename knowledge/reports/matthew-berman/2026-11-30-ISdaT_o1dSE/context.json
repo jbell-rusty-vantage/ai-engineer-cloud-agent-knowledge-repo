@@ -1,0 +1,267 @@
+{
+  "video_id": "ISdaT_o1dSE",
+  "published_on": "2023-03-07",
+  "published_on_note": "Published at is empty. published_on uses the Uploaded at field, 2023-03-07. The saved capture does not include uploadDate, datePublished, or a metadata duration. Storage created_at 2026-09-02 was not used. The linked post date Mar 06, 2023 and the Midjourney docs pages are not published_on.",
+  "watch_title": "MidJourney Hacks to Turn Anyone into a Kid (Tutorial)",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "03:58",
+  "length_note": "The watch-page length field is 03:58. The saved capture does not include a metadata duration.",
+  "searches_used": 4,
+  "opens_used": 5,
+  "queries": [
+    "Linus Ekenstam newsletter official site",
+    "Midjourney image prompts paste image URL documentation",
+    "Midjourney aspect ratio parameter --ar official documentation",
+    "Dwayne Johnson The Rock official WWE profile"
+  ],
+  "searches": [
+    {
+      "query": "Linus Ekenstam newsletter official site",
+      "tool": "tavily",
+      "exclude_domains": [
+        "wikipedia.org",
+        "en.wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com"
+      ],
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/search-01.json",
+      "sha256": "970e11afc44307ccf4738ed8420835cd8eec1983588be2ce642601c4280c42fe",
+      "note": "Live result list used only to choose an open. The watch-page Links URL was opened instead of the homepage lead. Snippets were not used as facts."
+    },
+    {
+      "query": "Midjourney image prompts paste image URL documentation",
+      "tool": "tavily",
+      "include_domains": [
+        "docs.midjourney.com"
+      ],
+      "exclude_domains": [
+        "discord.com",
+        "discord.gg"
+      ],
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/search-02.json",
+      "sha256": "08534677db1a071edbfb0569a9ab0ff02190fbb5caa40ed8020dfdb79b195953",
+      "note": "Official docs leads. The Image Prompts article was opened. Describe, Omni Reference, Editor, and the Discord host article were not opened. Snippets were not used as facts."
+    },
+    {
+      "query": "Midjourney aspect ratio parameter --ar official documentation",
+      "tool": "tavily",
+      "include_domains": [
+        "docs.midjourney.com"
+      ],
+      "exclude_domains": [
+        "discord.com",
+        "discord.gg"
+      ],
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/search-03.json",
+      "sha256": "c9c4d1012db7457fd752a9cb77aa73f511d7ca2b665aa2c251fc9565a47baeb5",
+      "note": "Official docs leads. The Aspect Ratio article was opened. The Parameter List was not opened. Snippets were not used as facts."
+    },
+    {
+      "query": "Dwayne Johnson The Rock official WWE profile",
+      "tool": "tavily",
+      "include_domains": [
+        "wwe.com"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "en.wikipedia.org",
+        "imdb.com"
+      ],
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/search-04.json",
+      "sha256": "6baf4c22e60f1ae45f48a039b62447b427b3e22939b40bc5d7c9a0dcdaca7bdf",
+      "note": "WWE profile leads. https://www.wwe.com/superstars/the-rock was opened. Snippets were not used as facts."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=ISdaT_o1dSE",
+      "tool": "firecrawl",
+      "title": "MidJourney Hacks to Turn Anyone into a Kid (Tutorial)",
+      "retrieved_at": "2026-12-04T14:25:09Z",
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/youtube-ISdaT_o1dSE.md",
+      "sha256": "bf425b9dfe6e39fc605f6b48e5c528caf42a528009912a04e1798ac516a8ce07",
+      "note": "Channel Matthew Berman, https://www.youtube.com/@matthew_berman. Length field 03:58. Published at empty. Uploaded at 2023-03-07. The saved capture does not include uploadDate, datePublished, or a metadata duration. Description says the video shows how to turn any celebrity, political figure, or you and your friends into kids using MidJourney prompts, and that the technique de-ages you to any age you want. Join My Newsletter points at https://forwardfuture.ai/, which is not the Linus link. The Links line is https://open.substack.com/pub/linusekenstam/p/mini-ai-tutorial-learn-how-to-turn. The description does not print a newsletter title or the name Linus Ekenstam. Chapters include the spelling De-aging Youserlf. The transcript section was removed before the capture was saved and was not used. Image markdown was removed. Supports c1 and c3. Leaves c4, c40, c41, and c42 open."
+    },
+    {
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts",
+      "tool": "firecrawl",
+      "title": "Image Prompts – Midjourney",
+      "retrieved_at": "2026-12-04T14:25:09Z",
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/midjourney-image-prompts.md",
+      "sha256": "b998e78698ff7ab41c2edcaf3c17016e6a1498f80a278a36e3da2954e66ef991",
+      "note": "Official Midjourney docs. The page name is Midjourney. Image Prompts include an image with a text prompt and use the image as inspiration for a new image, not to copy it exactly. In Discord, paste the image URL at the beginning of the text prompt. A file on a device can be hosted on Discord to generate an image URL. The web control is the Imagine bar. The page does not describe pasting a link as training a model, and the saved text does not contain the word train. It does not describe a right-click or copy-link step. The linked host-on-Discord article was not opened. Docs text is not published_on. Image markdown was removed. Supports c7 and c30. Leaves c36 open."
+    },
+    {
+      "url": "https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio",
+      "tool": "firecrawl",
+      "title": "Aspect Ratio – Midjourney",
+      "retrieved_at": "2026-12-04T14:25:09Z",
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/midjourney-aspect-ratio.md",
+      "sha256": "58f9abfddab66a05f6a74d5fa11addbca25d73c096ce6056edeb8f70e77e13b2",
+      "note": "Official Midjourney docs. The parameter is --ar or --aspect, added at the end of a prompt in the Imagine bar or in Discord. A larger second number makes a tall image, which the page calls portrait, as against a wide landscape image. 2:3 is listed as common in printed photography and picture frame sizes. The default is 1:1. The page does not say 2:3 is required because a picture is a portrait. It does not describe training. Docs text is not published_on. Image markdown was removed. Supports c10. Leaves the spoken reason open."
+    },
+    {
+      "url": "https://open.substack.com/pub/linusekenstam/p/mini-ai-tutorial-learn-how-to-turn",
+      "tool": "firecrawl",
+      "title": "Mini AI Tutorial: Learn how to turn anyone into a kid using Midjourney",
+      "retrieved_at": "2026-12-04T14:25:09Z",
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/linus-ekenstam-inside-my-head.md",
+      "sha256": "2e12b353c09b085c1613583026c2b8f8fc6fca4c07cc47736bb71c6a4f1c5b32",
+      "note": "The watch-page Links URL redirected to https://insidemyhead.ai/p/mini-ai-tutorial-learn-how-to-turn. Metadata author is Linus Ekenstam. The publication heading is Inside My Head, and the page calls Inside My Head a reader-supported publication. The post title is Mini AI Tutorial: Learn how to turn anyone into a kid using Midjourney, dated Mar 06, 2023. That post date is not published_on. The page spelling Linus Ekenstam is the spelling hypothesis for the opening caption Linus eckenstam. It does not prove he spoke that spelling. The page does not contain the closing caption and does not say that caption names this author. The post text includes the parameter --ar 2:3. Image markdown was removed and no image files were stored. Supports c2 and c10. Leaves c4, c40, and c41 open as caption-file claims."
+    },
+    {
+      "url": "https://www.wwe.com/superstars/the-rock",
+      "tool": "firecrawl",
+      "title": "Dwayne \"The Rock\" Johnson",
+      "retrieved_at": "2026-12-04T14:25:09Z",
+      "capture_path": "artifacts/runs/d5172eda-e411-49e1-8b57-20587679147c/captures/wwe-dwayne-the-rock-johnson.md",
+      "sha256": "5d2153e6f4795d5695c354a1d5904ce167817b504eeef1f579609286e1bcc9c1",
+      "note": "Official WWE profile. The page title and heading are Dwayne \"The Rock\" Johnson. The bio refers to the man born Dwayne Johnson in the profile of The Rock. That settles the public identity only. No biography and no filmography are recorded here. The page does not show what he said in the video. Image markdown was removed. Leaves c15 and c16 open as caption-file claims."
+    }
+  ],
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://open.substack.com/pub/linusekenstam/p/mini-ai-tutorial-learn-how-to-turn",
+    "https://amzn.to/3GQFexg",
+    "https://amzn.to/3XsnBuC",
+    "https://amzn.to/3HkP1wX",
+    "https://amzn.to/3Xv0TlU",
+    "https://amzn.to/3kyghiH",
+    "https://amzn.to/3QSsHhx",
+    "https://amzn.to/3XMFFQc",
+    "https://amzn.to/3XICOaP",
+    "https://amzn.to/3XMFYKQ",
+    "https://amzn.to/3XOwYF1",
+    "https://amzn.to/3YdNChz",
+    "https://www.youtube.com/@matthew_berman?sub_confirmation=1"
+  ],
+  "claim_effects": [
+    {
+      "claim_id": "c1",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=ISdaT_o1dSE",
+      "note": "The description says the video shows how to turn any celebrity, political figure, or you and your friends into kids using MidJourney prompts. That matches the substance of the spoken claim. The description says political figure and kids; the caption claim says political leaders and children."
+    },
+    {
+      "claim_id": "c2",
+      "effect": "supports",
+      "source_url": "https://open.substack.com/pub/linusekenstam/p/mini-ai-tutorial-learn-how-to-turn",
+      "note": "Supports the name hypothesis only. The watch description links this post, and the page author field spells Linus Ekenstam. The publication name on the page is Inside My Head. It does not prove he spoke the caption spelling Linus eckenstam."
+    },
+    {
+      "claim_id": "c3",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=ISdaT_o1dSE",
+      "note": "The description Links line is the Linus post URL, which is the link-below part of the claim. Join My Newsletter points at https://forwardfuture.ai/, not at that post. The description does not contain a sentence recommending a subscription to him."
+    },
+    {
+      "claim_id": "c4",
+      "effect": "leaves_open",
+      "source_url": "https://open.substack.com/pub/linusekenstam/p/mini-ai-tutorial-learn-how-to-turn",
+      "note": "The caption-file claim stays open. The opened post names the publication Inside My Head and the post title Mini AI Tutorial: Learn how to turn anyone into a kid using Midjourney. The watch description links the post and does not print either title."
+    },
+    {
+      "claim_id": "c7",
+      "effect": "supports",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts",
+      "note": "The docs product name is Midjourney. Image prompts are added from the Imagine bar on the web, and in Discord by pasting an image URL at the beginning of the text prompt. The page does not spell mid-journey and does not define a slash command."
+    },
+    {
+      "claim_id": "c10",
+      "effect": "supports",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/31894244298125-Aspect-Ratio",
+      "note": "The docs parameter is --ar or --aspect. 2:3 is a listed ratio. A larger second number is a tall image, which the page calls portrait. The page does not give his reason that they are portraits. The linked post also includes --ar 2:3. That post date is not published_on."
+    },
+    {
+      "claim_id": "c15",
+      "effect": "leaves_open",
+      "source_url": "https://www.wwe.com/superstars/the-rock",
+      "note": "The WWE page identifies Dwayne \"The Rock\" Johnson and the man born Dwayne Johnson. It does not show that he said they might have to use that name. The spoken sentence stays open."
+    },
+    {
+      "claim_id": "c16",
+      "effect": "leaves_open",
+      "source_url": "https://www.wwe.com/superstars/the-rock",
+      "note": "The page settles the public identity: title and heading Dwayne \"The Rock\" Johnson, and the bio's phrase the man born Dwayne Johnson. It does not change the caption-file claim that the file does not state the two names are one person. No biography or filmography is recorded."
+    },
+    {
+      "claim_id": "c30",
+      "effect": "supports",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts",
+      "note": "The Discord section says to paste an image URL at the beginning of the text prompt, and that a file on a device can be hosted on Discord to generate that URL. The page does not describe right-click or copy link. The host-on-Discord article was not opened."
+    },
+    {
+      "claim_id": "c36",
+      "effect": "leaves_open",
+      "source_url": "https://docs.midjourney.com/hc/en-us/articles/32040250122381-Image-Prompts",
+      "note": "The caption-file claim stays open. The Image Prompts page does not describe pasting an image URL as training a model. It describes the image as inspiration for a new image. The saved page text does not contain the word train."
+    },
+    {
+      "claim_id": "c40",
+      "effect": "leaves_open",
+      "source_url": "https://open.substack.com/pub/linusekenstam/p/mini-ai-tutorial-learn-how-to-turn",
+      "note": "The page spells the author Linus Ekenstam. It does not contain the closing caption, so it does not show that the thanks line names this author."
+    },
+    {
+      "claim_id": "c41",
+      "effect": "leaves_open",
+      "source_url": "https://open.substack.com/pub/linusekenstam/p/mini-ai-tutorial-learn-how-to-turn",
+      "note": "Page spelling is Linus Ekenstam. That is a spelling hypothesis for the opening caption only. The page does not contain the closing caption and does not say the two caption strings are one person. A spelling match is not proof he spoke that spelling."
+    }
+  ],
+  "contradicts": [],
+  "leaves_open": [
+    "c4",
+    "c5",
+    "c6",
+    "c8",
+    "c9",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23",
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29",
+    "c31",
+    "c32",
+    "c33",
+    "c34",
+    "c35",
+    "c36",
+    "c37",
+    "c38",
+    "c39",
+    "c40",
+    "c41",
+    "c42",
+    "c43",
+    "c44",
+    "c45",
+    "c46",
+    "c47",
+    "c48",
+    "c49",
+    "c50",
+    "c51"
+  ]
+}
