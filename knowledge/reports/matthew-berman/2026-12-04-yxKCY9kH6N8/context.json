@@ -1,0 +1,1087 @@
+{
+  "video_id": "yxKCY9kH6N8",
+  "published_on": "2023-03-16",
+  "published_on_note": "Published at is empty. datePublished and uploadDate are 2023-03-16T17:15:50-07:00, so the calendar date is 2023-03-16. The watch-page header Uploaded at is 2023-03-17. published_on uses the datePublished and uploadDate calendar date. Storage created_at was not used. The GPT-4 announcement date line is March 14, 2023, and that date was not used as published_on.",
+  "watch_title": "9 of the Most Interesting Ways ChatGPT is Making People Money",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "11:52",
+  "length_note": "Watch-page Length is 11:52. Metadata duration is PT11M52S.",
+  "searches_used": 5,
+  "opens_used": 5,
+  "queries": [
+    "GPT-4 multimodal image input bar exam LSAT SAT AP courses",
+    "DoNotPay one-click lawsuit robocallers",
+    "Impromptu Reid Hoffman GPT-4 book",
+    "DoNotPay robocall lawsuit",
+    "Greg Brockman GPT-4 hand-drawn joke website HTML demo"
+  ],
+  "searches": [
+    {
+      "query": "GPT-4 multimodal image input bar exam LSAT SAT AP courses",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-01.json",
+      "sha256": "8781394b475fb0127a55dd26f5621f25b44859eda389d85bb43204b63afb2204",
+      "chosen_url": "https://openai.com/index/gpt-4-research",
+      "not_opened_reason": null,
+      "include_domains": [
+        "openai.com"
+      ],
+      "note": "Opened the announcement titled GPT-4. Did not open the PDF or community threads."
+    },
+    {
+      "query": "DoNotPay one-click lawsuit robocallers",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-02.json",
+      "sha256": "60a4b32e2068b13b762f1aada5d75832a8f09453f147de350f1e4b51b1940ad6",
+      "chosen_url": null,
+      "not_opened_reason": "Results were Yahoo Finance, The Deep Dive, LinkedIn, Fox Business, and TechSpot. No company site was named, so none was opened.",
+      "note": "A later search was limited to donotpay.com."
+    },
+    {
+      "query": "Impromptu Reid Hoffman GPT-4 book",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-03.json",
+      "sha256": "c998192ddec72869aa4bcb2df9d5bab90087c8d973f48f3c923284d4bace812d",
+      "chosen_url": "https://www.reidhoffman.org/books",
+      "not_opened_reason": null,
+      "note": "Opened Hoffman's books page. Did not open aibookdb, Google Books, Goodreads, or businessabc.net."
+    },
+    {
+      "query": "DoNotPay robocall lawsuit",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-04.json",
+      "sha256": "df5df55bf39ad84f5c365aaf3673340cbb478f3026914fbb361e4c9e9c38a1fe",
+      "chosen_url": "https://donotpay.com/learn/robocall-lawsuit",
+      "not_opened_reason": null,
+      "include_domains": [
+        "donotpay.com"
+      ],
+      "note": "Opened the robocall lawsuit guide. Did not open the other four donotpay.com/learn URLs."
+    },
+    {
+      "query": "Greg Brockman GPT-4 hand-drawn joke website HTML demo",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-05.json",
+      "sha256": "0735acead14987f29509acde717349808a3f2324f9d3d6484d4a8d3b5704c49f",
+      "chosen_url": "https://www.youtube.com/watch?v=outcGtbnMuQ",
+      "not_opened_reason": null,
+      "note": "Did not open LinkedIn, the CodePen blog, easierpart.com, Semafor, or Firstpost. The announcement already linked the livestream, and that video was opened."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=yxKCY9kH6N8",
+      "tool": "firecrawl_scrape",
+      "title": "9 of the Most Interesting Ways ChatGPT is Making People Money",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T19:29:29Z",
+      "capture_path": "captures/open-01-youtube.json",
+      "sha256": "39bde842e1f630790ddc542755d2cc92e1f039848b2ae4a8265edc20ecbb682b",
+      "facts": [
+        {
+          "locator": "Watch-page header",
+          "sentence": "The page title is 9 of the Most Interesting Ways ChatGPT is Making People Money."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded by Matthew Berman at https://www.youtube.com/@matthew_berman."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded at is 2023-03-17 and Published at is empty."
+        },
+        {
+          "locator": "Watch-page metadata",
+          "sentence": "datePublished and uploadDate are 2023-03-16T17:15:50-07:00. Duration is PT11M52S."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Length is 11:52. At retrieval the view count is 2880 and the like count is 135. The category is Science & Technology."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description begins: In this video, I review 9 incredible business ideas that are only possible with the new GPT-4 and ChatGPT."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description says everything from 1-click law suits to game creation and app building, and it says Join My Newsletter for Regular AI Updates above https://forwardfuture.ai/."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The description Links list prints a GPT-4 Blog Announcement at https://openai.com/product/gpt-4, a Snake Twitter URL, a Snake Replit URL, a Flappy Bird Twitter URL, a Movie Rec App Twitter URL, a Movie Rec Code line that reads MovieTodayApp.swift · GitHub with no https URL, a Reid Hoffman Book Twitter URL, and Twitter URLs labeled Bug Bounties, Chrome Extension, Exam Partner, Children's Book, One Click Lawsuit, and Recipe App."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The description also prints https://www.youtube.com/@matthew_berman, https://twitter.com/matthewberman, https://discord.gg/xxysSXBxFW, https://patreon.com/MatthewBerman, https://bit.ly/44TC45V, and eleven amzn.to workstation links."
+        }
+      ],
+      "supports_claim_ids": [
+        "c1",
+        "c4",
+        "c16",
+        "c36",
+        "c48",
+        "c69"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c2"
+      ],
+      "claim_note": "c2 stays open because Uploaded at is 2023-03-17 and datePublished is 2023-03-16. The saved capture omits the transcript block the scraper attached."
+    },
+    {
+      "url": "https://openai.com/index/gpt-4-research",
+      "tool": "firecrawl_scrape",
+      "title": "GPT-4",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T19:29:29Z",
+      "capture_path": "captures/open-02-gpt4-research.json",
+      "sha256": "fc83446e8849b53363f007328338de9bddf3e265bb807fe6ad27ced3d180482c",
+      "facts": [
+        {
+          "locator": "Page header",
+          "sentence": "The page is titled GPT-4 and the date line is March 14, 2023."
+        },
+        {
+          "locator": "Opening",
+          "sentence": "The page says GPT-4 is a large multimodal model (accepting image and text inputs, emitting text outputs)."
+        },
+        {
+          "locator": "Opening",
+          "sentence": "The page says it passes a simulated bar exam with a score around the top 10% of test takers, and GPT-3.5's score was around the bottom 10%."
+        },
+        {
+          "locator": "Visual inputs",
+          "sentence": "The page says GPT-4 can accept a prompt of text and images and generates text outputs given inputs of interspersed text and images. Image inputs are still a research preview and not publicly available."
+        },
+        {
+          "locator": "Exam chart",
+          "sentence": "The chart text says estimated percentile lower bounds on 26 exams and that the GPT-4 bars extend well above GPT-3.5 on several exams, including the Uniform Bar Exam."
+        },
+        {
+          "locator": "Exam table",
+          "sentence": "Uniform Bar Exam (MBE+MEE+MPT) is GPT-4 298/400 ~90th, GPT-4 (no vision) 298/400 ~90th, and GPT-3.5 213/400 ~10th."
+        },
+        {
+          "locator": "Exam table",
+          "sentence": "LSAT is GPT-4 163 ~88th, GPT-4 (no vision) 161 ~83rd, and GPT-3.5 149 ~40th."
+        },
+        {
+          "locator": "Exam table",
+          "sentence": "SAT Evidence-Based Reading & Writing is GPT-4 710/800 ~93rd. SAT Math is GPT-4 700/800 ~89th."
+        },
+        {
+          "locator": "Exam chart labels",
+          "sentence": "The chart label list includes AP Calculus BC, AP English Literature, AP English Language, AP Chemistry, AP Physics 2, AP Macroeconomics, AP Statistics, AP Microeconomics, AP Biology, AP World History, AP US History, AP US Government, AP Psychology, AP Art History, and AP Environmental Science."
+        },
+        {
+          "locator": "Exam table",
+          "sentence": "Visible table cells read AP Art History 586th–100th, AP Biology 585th–100th, and AP Calculus BC 443rd–59th for GPT-4. A Show more exams control follows those rows."
+        },
+        {
+          "locator": "More Resources",
+          "sentence": "The page links Rewatch demo livestream to https://youtube.com/live/outcGtbnMuQ?feature=share."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The page does not contain joke, Brockman, hand-drawn, Discord, or HTML."
+        }
+      ],
+      "supports_claim_ids": [
+        "c38",
+        "c56",
+        "c57"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c2",
+        "c37",
+        "c39",
+        "c40"
+      ],
+      "claim_note": "March 14, 2023 is the announcement date, not published_on. The joke-website demo is not on this page. c2 is compared in claim_effects and stays open because the watch page shows two calendar dates."
+    },
+    {
+      "url": "https://www.reidhoffman.org/books",
+      "tool": "firecrawl_scrape",
+      "title": "Books - Reid Hoffman",
+      "publisher": "Reid Hoffman",
+      "retrieved_at": "2026-12-04T19:29:29Z",
+      "capture_path": "captures/open-03-reid-hoffman-books.json",
+      "sha256": "88b9e653e92c49678f23922c16acdc84fcfc2a22078e89dc5dc27707f936c053",
+      "facts": [
+        {
+          "locator": "Impromptu heading",
+          "sentence": "The heading is Impromptu: Amplifying Our Humanity Through AI and it links to https://www.impromptubook.com/."
+        },
+        {
+          "locator": "Impromptu section",
+          "sentence": "The page says written by Reid Hoffman with GPT-4, and that he interacts and writes with GPT-4."
+        },
+        {
+          "locator": "Impromptu section",
+          "sentence": "The page says the book explores how AI, and especially large language models like GPT-4, can elevate humanity across education, business, and creativity."
+        },
+        {
+          "locator": "Impromptu section",
+          "sentence": "The section states no page count and no date line. It does not say 230, last summer, original investor, OpenAI, PayPal, or Justice."
+        },
+        {
+          "locator": "Superagency section",
+          "sentence": "A different book blurb says that as an investor, entrepreneur, and influential board member he has played a key role in AI over the last decade. It does not say original OpenAI investor."
+        },
+        {
+          "locator": "Page metadata",
+          "sentence": "article:modified_time is 2025-04-22T21:42:30+00:00. The Impromptu cover image path contains /2023/03/. Neither date is published_on."
+        }
+      ],
+      "supports_claim_ids": [
+        "c46"
+      ],
+      "contradicts_claim_ids": [
+        "c47"
+      ],
+      "leaves_open_claim_ids": [
+        "c43",
+        "c44",
+        "c45",
+        "c48"
+      ],
+      "claim_note": "c46 is the title Impromptu and writing with GPT-4. The subtitle is Amplifying Our Humanity Through AI, not the phrase AI human engagement. c47: the named areas are education, business, and creativity, not Justice. c48: no page count on this page. https://www.impromptubook.com/ was not opened."
+    },
+    {
+      "url": "https://donotpay.com/learn/robocall-lawsuit",
+      "tool": "firecrawl_scrape",
+      "title": "Robocall Lawsuit Guide — Robocall Blocker For Robo Revenge!",
+      "publisher": "DoNotPay",
+      "retrieved_at": "2026-12-04T19:29:29Z",
+      "capture_path": "captures/open-04-donotpay-robocall-lawsuit.json",
+      "sha256": "53b41f7b1151284fa5b47ac13e0a1f53ce42135084f6aa493161aed2e347b758",
+      "facts": [
+        {
+          "locator": "Byline",
+          "sentence": "The page says written by Andrew Kim, reviewed by the DoNotPay team, and last updated December 13, 2023."
+        },
+        {
+          "locator": "Opening",
+          "sentence": "The page says you can get up to $3,000 in settlements by suing robocall scammers with DoNotPay."
+        },
+        {
+          "locator": "Opening",
+          "sentence": "The page says the Telephone Robocall Abuse Criminal Enforcement and Deterrence Act in 2019 allows robocall victims to claim up to $10,000 in settlements for each spam call."
+        },
+        {
+          "locator": "How to get a settlement",
+          "sentence": "The page says under the TCPA individuals may be entitled to seek $500 for each robocall without consent, and this amount can potentially be tripled to $1,500 if the court finds the violation willful or knowing."
+        },
+        {
+          "locator": "Robo Revenge",
+          "sentence": "The page says Robo Revenge is for suing telemarketers and getting up to $3,000 in compensation."
+        },
+        {
+          "locator": "How robocall lawsuits work",
+          "sentence": "The page lists seven numbered steps, from receiving a call through a demand letter and a filed claim. It does not say one-click."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The page does not contain GPT, ChatGPT, plaintiff, defendant, jurisdiction, venue, or allegations. Click appears for the FTC Do Not Call site: click on Report Unwanted calls, and click submit."
+        },
+        {
+          "locator": "Byline",
+          "sentence": "December 13, 2023 is the page update line, not published_on."
+        }
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [
+        "c63"
+      ],
+      "leaves_open_claim_ids": [
+        "c62",
+        "c64"
+      ],
+      "claim_note": "c63 is contradicted because the page states up to $3,000 and up to $10,000, and states $1,500 only as the tripled TCPA amount on a $500 base. c62 stays open: the page does not say one-click. c64 stays open: the pleading fields and GPT are not on the page."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=outcGtbnMuQ",
+      "tool": "firecrawl_scrape",
+      "title": "GPT-4 Developer Livestream",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T19:29:29Z",
+      "capture_path": "captures/open-05-gpt4-livestream.json",
+      "sha256": "e042c3d49b96209fd3287bd8084ba5c939502bfb9d87e2c40977c89131b3db21",
+      "facts": [
+        {
+          "locator": "Watch-page header",
+          "sentence": "The title is GPT-4 Developer Livestream. Uploaded by OpenAI. Uploaded at and Published at are 2023-03-14. Length is 24:28."
+        },
+        {
+          "locator": "Watch-page metadata",
+          "sentence": "datePublished and uploadDate are 2023-03-14T13:32:41-07:00. Duration is PT24M28S."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description says join Greg Brockman, president and co-founder of OpenAI, for a developer demo showcasing GPT-4, and it points to Discord at discord.gg/openai."
+        },
+        {
+          "locator": "Transcript",
+          "sentence": "The speaker says he has a nice hand-drawn mock-up of a joke website, takes a photo with his phone, and sends it to our Discord."
+        },
+        {
+          "locator": "Transcript",
+          "sentence": "The speaker says they said to output the HTML from that picture, and describes actual working JavaScript with the jokes filled in, from hand-drawn art to a working website, compared with the original mock-up."
+        },
+        {
+          "locator": "Page date",
+          "sentence": "2023-03-14 is the livestream date, not published_on for yxKCY9kH6N8."
+        }
+      ],
+      "supports_claim_ids": [
+        "c37",
+        "c39",
+        "c40"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [],
+      "claim_note": "The saved capture omits the transcript block. The facts were taken from the page before omission. c37: the photo is sent to Discord. The description names Greg Brockman as the presenter."
+    }
+  ],
+  "claim_effects": [
+    {
+      "claim_id": "c1",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=yxKCY9kH6N8",
+      "note": "The watch-page header says uploaded by Matthew Berman. The description does not contain the sentence he is Matt Berman."
+    },
+    {
+      "claim_id": "c2",
+      "effect": "open",
+      "source_url": "https://openai.com/index/gpt-4-research",
+      "note": "The announcement date line is March 14, 2023. Watch-page datePublished and uploadDate are 2023-03-16T17:15:50-07:00, calendar date 2023-03-16, which is two days after March 14. The watch-page header Uploaded at is 2023-03-17, which is three days after March 14. Published at is empty. The watch page shows two calendar dates, so the two-day relation is not a single date relation."
+    },
+    {
+      "claim_id": "c3",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c4",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=yxKCY9kH6N8",
+      "note": "The watch-page title is 9 of the Most Interesting Ways ChatGPT is Making People Money. The description says 9 incredible business ideas."
+    },
+    {
+      "claim_id": "c5",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c6",
+      "effect": "open",
+      "source_url": null,
+      "note": "The Replit product page was not opened. The fifth open was the GPT-4 livestream."
+    },
+    {
+      "claim_id": "c7",
+      "effect": "open",
+      "source_url": null,
+      "note": "The Replit product page was not opened. The description does link https://replit.com/@asrsubs/Snake-GPT-4?v=1 and that URL was not opened."
+    },
+    {
+      "claim_id": "c8",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c9",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c10",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c11",
+      "effect": "open",
+      "source_url": null,
+      "note": "The Replit snake page linked in the description was not opened."
+    },
+    {
+      "claim_id": "c12",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c13",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c14",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c15",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c16",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=yxKCY9kH6N8",
+      "note": "The description Links list prints a Snake URL, https://twitter.com/ammaar/status/1635754631228952576, and a Snake Replit URL, https://replit.com/@asrsubs/Snake-GPT-4?v=1."
+    },
+    {
+      "claim_id": "c17",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c18",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c19",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c20",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c21",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c22",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c23",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c24",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c25",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c26",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c27",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c28",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c29",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c30",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c31",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c32",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c33",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c34",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c35",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c36",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=yxKCY9kH6N8",
+      "note": "The description has a Movie Rec Code line that reads MovieTodayApp.swift · GitHub. That line does not print an https URL. A Movie Rec App Twitter URL is printed."
+    },
+    {
+      "claim_id": "c37",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=outcGtbnMuQ",
+      "note": "The livestream description names Greg Brockman. The transcript says he has a hand-drawn mock-up, takes a phone photo, and the result is working JavaScript. He sends the photo to Discord, not to a destination named ChatGPT."
+    },
+    {
+      "claim_id": "c38",
+      "effect": "supports",
+      "source_url": "https://openai.com/index/gpt-4-research",
+      "note": "The announcement says GPT-4 is a large multimodal model accepting image and text inputs, and the Visual inputs section says it can accept a prompt of text and images."
+    },
+    {
+      "claim_id": "c39",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=outcGtbnMuQ",
+      "note": "The transcript says a hand-drawn mock-up of a joke website, a phone photo, send it to our Discord, and output the HTML from that picture."
+    },
+    {
+      "claim_id": "c40",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=outcGtbnMuQ",
+      "note": "The transcript says actual working JavaScript, filled in the jokes, and going from hand-drawn art to a working website, shown against the original mock-up."
+    },
+    {
+      "claim_id": "c41",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c42",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c43",
+      "effect": "open",
+      "source_url": "https://www.reidhoffman.org/books",
+      "note": "The books page does not say PayPal founding member or creator of LinkedIn. LinkedIn appears only in the URL slug linkedin-pitch-to-greylock."
+    },
+    {
+      "claim_id": "c44",
+      "effect": "open",
+      "source_url": "https://www.reidhoffman.org/books",
+      "note": "The Impromptu section says the book was written with GPT-4. It does not say he had access a while ago."
+    },
+    {
+      "claim_id": "c45",
+      "effect": "open",
+      "source_url": "https://www.reidhoffman.org/books",
+      "note": "The page does not say last summer or original OpenAI investor. A Superagency blurb says he has been an investor over the last decade and does not name OpenAI."
+    },
+    {
+      "claim_id": "c46",
+      "effect": "supports",
+      "source_url": "https://www.reidhoffman.org/books",
+      "note": "The page titles the book Impromptu: Amplifying Our Humanity Through AI and says it was written by Reid Hoffman with GPT-4. It does not use the phrase AI human engagement."
+    },
+    {
+      "claim_id": "c47",
+      "effect": "contradicts",
+      "source_url": "https://www.reidhoffman.org/books",
+      "note": "The Impromptu section names education, business, and creativity. It does not name Justice."
+    },
+    {
+      "claim_id": "c48",
+      "effect": "open",
+      "source_url": "https://www.reidhoffman.org/books",
+      "note": "The books page states no page count. It does not say 230 pages. The linked book site https://www.impromptubook.com/ was not opened."
+    },
+    {
+      "claim_id": "c48",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=yxKCY9kH6N8",
+      "note": "The description prints Reid Hoffman Book - https://twitter.com/reidhoffman/status/1636006090927390720. That Twitter URL was not opened."
+    },
+    {
+      "claim_id": "c49",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c50",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c51",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c52",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c53",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c54",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c55",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c56",
+      "effect": "supports",
+      "source_url": "https://openai.com/index/gpt-4-research",
+      "note": "The page says GPT-4 passes a simulated bar exam around the top 10% and GPT-3.5 around the bottom 10%, and the chart text says the GPT-4 bars extend well above GPT-3.5. It does not use the phrase blew it out of the water."
+    },
+    {
+      "claim_id": "c57",
+      "effect": "supports",
+      "source_url": "https://openai.com/index/gpt-4-research",
+      "note": "The page reports a simulated bar exam, the Uniform Bar Exam, the LSAT, SAT Evidence-Based Reading & Writing, SAT Math, and several AP exams. It states scores and percentiles. The caption sentence's lack of a score is a caption-file claim."
+    },
+    {
+      "claim_id": "c58",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c59",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c60",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c61",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c62",
+      "effect": "open",
+      "source_url": "https://donotpay.com/learn/robocall-lawsuit",
+      "note": "The page describes DoNotPay Robo Revenge for suing robocallers and lists seven steps. It does not say one-click. The only click wording is for the FTC Do Not Call website."
+    },
+    {
+      "claim_id": "c63",
+      "effect": "contradicts",
+      "source_url": "https://donotpay.com/learn/robocall-lawsuit",
+      "note": "The page says up to $3,000 in settlements and up to $3,000 in compensation, and up to $10,000 under the 2019 statute. It also says the TCPA amount is $500, potentially tripled to $1,500 if willful or knowing. Those are different amounts from a single ceiling of fifteen hundred dollars. $1,500 appears only as the tripled TCPA figure."
+    },
+    {
+      "claim_id": "c64",
+      "effect": "open",
+      "source_url": "https://donotpay.com/learn/robocall-lawsuit",
+      "note": "The page does not mention GPT, ChatGPT, plaintiff, defendant, jurisdiction, venue, or allegations."
+    },
+    {
+      "claim_id": "c65",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c66",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c67",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c68",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c69",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=yxKCY9kH6N8",
+      "note": "The description says Join My Newsletter for Regular AI Updates and prints https://forwardfuture.ai/. The caption file was not re-read."
+    },
+    {
+      "claim_id": "c70",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c71",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c72",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c73",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c74",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c75",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c76",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c77",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c78",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c79",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c80",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c81",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c82",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c83",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c84",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c85",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c86",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c87",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c88",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c89",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c90",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c91",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c92",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c93",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c94",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c95",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c96",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    },
+    {
+      "claim_id": "c97",
+      "effect": "open",
+      "source_url": null,
+      "note": "No opened page states this. It stays a caption-file claim."
+    }
+  ],
+  "description_links": [
+    {
+      "url": "https://forwardfuture.ai/",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/@matthew_berman",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/matthewberman",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://discord.gg/xxysSXBxFW",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://patreon.com/MatthewBerman",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://bit.ly/44TC45V",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://openai.com/product/gpt-4",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/ammaar/status/1635754631228952576",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://replit.com/@asrsubs/Snake-GPT-4?v=1",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/DotCSV/status/1635951614388326402",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/mortenjust/status/1636001311417319426?s=46",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/reidhoffman/status/1636006090927390720",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/mayowaoshin/status/1635757442859671553",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/jakebrowatzke/status/1635882037319008258",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/emollick/status/1635700173946105856",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/LinusEkenstam/status/1635754587775967233",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/jbrowder1/status/1635720431091974157",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://twitter.com/sudu_cb/status/1636080774834257920?s=46",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3GQFexg",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3XsnBuC",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3HkP1wX",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3Xv0TlU",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3kyghiH",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3QSsHhx",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3XMFFQc",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3XICOaP",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3XMFYKQ",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3XOwYF1",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    },
+    {
+      "url": "https://amzn.to/3YdNChz",
+      "opened": false,
+      "note": "Listed in the watch-page description. Not opened."
+    }
+  ],
+  "description_unlinked_line": "The description Movie Rec Code line reads MovieTodayApp.swift · GitHub and does not print an https URL."
+}
