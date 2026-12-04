@@ -1,0 +1,29 @@
+{
+  "video_id": "OL7kfezynJM",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "How does Superconductor keep one coding-agent session shared across Slack, its own app, and GitHub, and what strategy, framework, and tools does that company use to run those agents?",
+      "entity_ids": ["e1", "e2", "o1", "prod1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "Which coding-agent harnesses does Superconductor run on its Ruby on Rails codebase, and what does the talk report for Claude Code, Codex, Cursor, GLM-5.2, and the harness it calls Fiable?",
+      "entity_ids": ["o5", "o7", "o8", "model1", "model3", "prod3", "prod4", "prod5", "repo1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "How does Superconductor isolate coding agents in a cloud environment with a configurable network sandbox so they cannot use a laptop credential or exfiltrate code and secrets?",
+      "entity_ids": ["o1", "prod1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "How does Superconductor benchmark coding agents on pull requests from its own codebase, and how does that method differ from SWE-bench and Terminal-Bench?",
+      "entity_ids": ["bench1", "bench2", "repo2", "repo3", "o1"],
+      "depends_on": []
+    }
+  ]
+}
