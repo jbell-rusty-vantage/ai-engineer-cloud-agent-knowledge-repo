@@ -1,0 +1,23 @@
+{
+  "video_id": "vSx5IULvBns",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do Resolve AI's public pages and any official repository establish about the background-agent architecture Justin Smith describes: when it runs, how it runs, how it knows what to do, and the learning system?",
+      "entity_ids": ["e1", "o1", "p1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do public sources establish about the deployment-monitoring, on-call triage, and health-check workloads in this talk, including the fake demo's causal-chain checks and any named customer deployment?",
+      "entity_ids": ["o1", "p1", "c3", "o2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What do the Model Context Protocol specification and Resolve AI's public materials establish about exposing these production-agent capabilities through MCP servers?",
+      "entity_ids": ["r1", "o1", "p1"],
+      "depends_on": []
+    }
+  ]
+}

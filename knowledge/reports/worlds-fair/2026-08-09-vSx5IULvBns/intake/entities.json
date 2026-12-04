@@ -1,0 +1,179 @@
+{
+  "video_id": "vSx5IULvBns",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Justin Smith",
+      "role": "engineer",
+      "organization": "Resolve AI",
+      "division": "",
+      "canonical_url": "https://ai.engineer/speakers/justin-smith",
+      "resolution": "resolved",
+      "tavily_query": "Justin Smith founding product engineer Resolve AI",
+      "note": "Transcript: one of the founding product engineers at Resolve AI; about 15-plus years in monitoring and observability; architect on the Splunk observability suite; a good 10 years at VMware. Speaker page says Founding Product Engineer, Resolve AI, 2026. LinkedIn https://www.linkedin.com/in/justin-smith-7b1534a8 lists Founding Product Engineer at Resolve AI since February 2024, Splunk September 2019–January 2024, Omnition May 2018–September 2019, and VMware December 2006–May 2018. Omnition, Auburn, San Francisco, and those dates are not in the transcript. A news recap calls him a co-founder. The speaker page and LinkedIn do not. No phone or email is recorded."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Resolve AI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://resolve.ai/",
+      "resolution": "resolved",
+      "tavily_query": "Resolve AI resolve.ai production agents official site",
+      "note": "Independent company. Transcript and catalog say Resolve AI; he also says Resolve. Site is resolve.ai. AI Engineer org page https://ai.engineer/organizations/resolve-ai. Not Resolve Systems (resolve.io), not ResolveAI (resolveai.co, Tel Aviv chatbots), and not Rezolve AI (rezolve.ai, Dublin, California service desk). Founding year, headcount, offices, funding, and named customers appear only in packet or search leads, and those leads disagree. They are not in the transcript."
+    },
+    {
+      "id": "o2",
+      "name": "Splunk",
+      "division": "Observability",
+      "parent": "Cisco",
+      "canonical_url": "https://www.splunk.com",
+      "resolution": "resolved",
+      "tavily_query": "www.splunk.com Splunk official site",
+      "note": "Prior employer. Transcript: at Splunk for a while, one of the architects on the observability suite. Speaker page says Splunk Observability Suite. Canonical site from splunk.com pages and a Wikipedia line that names splunk.com. Parent Cisco is from a separate query, Splunk official website observability Cisco, whose Cisco Live PDF snippet says Splunk, a Cisco company. The talk is about that observability role, not about Cisco. An older Wikipedia snapshot's 2015 headcount and NASDAQ listing are not current status and are not in the transcript."
+    },
+    {
+      "id": "o3",
+      "name": "VMware",
+      "division": null,
+      "parent": "Broadcom",
+      "canonical_url": "https://www.vmware.com",
+      "resolution": "resolved",
+      "tavily_query": "VMware official website Broadcom",
+      "note": "Prior employer. Transcript: a good 10 years at VMware, and an interest in product design and front-end architecture. No VMware product line is named. Wikipedia snippet: parent Broadcom, website vmware.com. The talk is not about Broadcom."
+    },
+    {
+      "id": "o4",
+      "name": "Slack",
+      "division": null,
+      "parent": "Salesforce",
+      "canonical_url": "https://slack.com",
+      "resolution": "resolved",
+      "tavily_query": "Slack official site slack.com Microsoft Teams official GitHub official Apache Kafka official Splunk official VMware official",
+      "note": "Interaction surface and demo environment. Not the speaker's company. Wikipedia snippet lists website slack.com and developer Slack Technologies (Salesforce). A company record names Salesforce.com, Inc. as the parent. The transcript does not mention Salesforce."
+    },
+    {
+      "id": "o5",
+      "name": "Microsoft Teams",
+      "division": "Microsoft Teams",
+      "parent": "Microsoft",
+      "canonical_url": "https://www.microsoft.com/en-us/microsoft-teams/free",
+      "resolution": "resolved",
+      "tavily_query": "Microsoft Teams official product page",
+      "note": "Transcript: Slack, or MS Teams if the team is on MS Teams, as the place the agent should show up. The talk is about Teams as a surface, not about Microsoft. Search returned Microsoft Teams product pages on microsoft.com. The free-plan page is the product URL those results gave. The transcript names no Teams SKU."
+    },
+    {
+      "id": "o6",
+      "name": "Granola",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.granola.ai",
+      "resolution": "resolved",
+      "tavily_query": "granola.ai official homepage AI notepad",
+      "note": "Named on stage. He thanks Granola beside the survey line, and later says his Granola showed up when the audience mentioned meeting reviews. Homepage is the AI notepad at granola.ai. Not the speaker's company. Not the author of the 70% survey."
+    },
+    {
+      "id": "o7",
+      "name": "GitHub",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com",
+      "resolution": "resolved",
+      "tavily_query": "GitHub Let's build from here",
+      "note": "Demo trigger: a GitHub tag posted in the fake Slack is treated as a release. Search results on github.com use the title GitHub: Let's build from here. That search did not settle a parent company. The talk is about GitHub tags, not about a Microsoft division."
+    }
+  ],
+  "libraries": [],
+  "repositories": [],
+  "papers": [],
+  "models": [],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Resolve AI",
+      "canonical_url": "https://resolve.ai/",
+      "resolution": "resolved",
+      "tavily_query": "Resolve AI resolve.ai production agents official site",
+      "note": "Same company as o1. Transcript names an on-call agent, agents for a larger incident, and background agents: deployment monitoring, scheduled health and anomaly checks, operational reports and handoffs, and a first responder to engineering questions. A product-overview host website-prod.resolve.ai/product is not used as the canonical URL. The blog https://resolve.ai/blog/agents-to-run-and-fix-your-software describes a ship announcement. The transcript does not cite it and does not say Workbench, API, or Skills as product names."
+    },
+    {
+      "id": "p2",
+      "name": "Slack",
+      "canonical_url": "https://slack.com",
+      "resolution": "resolved",
+      "tavily_query": "Slack official site slack.com Microsoft Teams official GitHub official Apache Kafka official Splunk official VMware official",
+      "note": "Same identity as o4. Demo Slack, channel watching, threads, and DMs."
+    },
+    {
+      "id": "p3",
+      "name": "Microsoft Teams",
+      "canonical_url": "https://www.microsoft.com/en-us/microsoft-teams/free",
+      "resolution": "resolved",
+      "tavily_query": "Microsoft Teams official product page",
+      "note": "Same identity as o5. Named only as the other place the agent should meet the engineer."
+    },
+    {
+      "id": "p4",
+      "name": "GitHub",
+      "canonical_url": "https://github.com",
+      "resolution": "resolved",
+      "tavily_query": "GitHub Let's build from here",
+      "note": "Same identity as o7. Release tags in the demo."
+    },
+    {
+      "id": "p5",
+      "name": "Granola",
+      "canonical_url": "https://www.granola.ai",
+      "resolution": "resolved",
+      "tavily_query": "granola.ai official homepage AI notepad",
+      "note": "Same identity as o6."
+    },
+    {
+      "id": "p6",
+      "name": "Apache Kafka",
+      "canonical_url": "https://kafka.apache.org",
+      "resolution": "resolved",
+      "tavily_query": "Apache Kafka official website kafka.apache.org",
+      "note": "Named inside the fake demo: the Kafka pipeline is part of the causal chain for a checkout and currency-service change. Wikipedia snippet: Apache Software Foundation, website kafka.apache.org. Not a Resolve dependency beyond that example."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "r1",
+      "name": "Model Context Protocol",
+      "canonical_url": "https://modelcontextprotocol.io",
+      "resolution": "resolved",
+      "tavily_query": "Model Context Protocol official specification site modelcontextprotocol.io",
+      "note": "Transcript says MCP servers, so a team can graft what he showed into its own harness, and bring skills it already has. He does not name Anthropic, a download count, or a revision. Specification pages in search include https://modelcontextprotocol.io/specification/2025-11-25 and https://modelcontextprotocol.io/specification/2026-07-28. The 2026-07-28 page describes stateless requests. The talk does not cite that date. Canonical URL is the protocol site, not a dated spec."
+    }
+  ],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Unnamed survey on engineer time",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "\"70%\" engineer time running production code survey Resolve AI Justin Smith",
+      "note": "Transcript: a survey study found that 70% of an engineer's time is spent running shipped code rather than writing it. He does not name the study. A snippet of https://ai.engineer/talks/always-on-agents-run-production-without-the-on-call-tax shows slide text citing IDC 2025 Survey Spotlight, How Do Software Developers Spend Their Time?, doc US5320475. That page was not opened, and no IDC document URL was settled. The survey stays unresolved."
+    },
+    {
+      "id": "c2",
+      "name": "Unnamed customer engineering teams",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Resolve AI resolve.ai production agents official site",
+      "note": "Transcript: world-class engineering teams at large scale, and workloads that have worked for a number of customers. No customer is named. Packet and org-page names are leads, not this case study."
+    },
+    {
+      "id": "c3",
+      "name": "Resolve demo application",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "ai.engineer/talks vSx5IULvBns Always-on agents Justin Smith",
+      "note": "Transcript: a fake application in a demo Slack. GitHub release tag, checkout replacing a currency service, Kafka pipeline, on-call handoff thread, and a passively watched channel. No public demo URL was settled."
+    }
+  ]
+}
