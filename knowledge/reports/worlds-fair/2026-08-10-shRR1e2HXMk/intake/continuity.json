@@ -1,0 +1,113 @@
+{
+  "video_id": "shRR1e2HXMk",
+  "speaker": {
+    "name": "Dominik Kundel",
+    "organization": "OpenAI",
+    "division": "Codex"
+  },
+  "searched": [
+    "knowledge/ledger/videos.jsonl",
+    "knowledge/reports/worlds-fair/",
+    "artifacts/runs/78889a82-5b59-4d30-8a95-29e10e25b77b/catalog.md",
+    "artifacts/runs/78889a82-5b59-4d30-8a95-29e10e25b77b/packet/03-organizations.md",
+    "agent-research-bundles folder 1EFuPLZd8eokrfXQDczJVDgcMV6BEIzxE"
+  ],
+  "drive_agent_research_bundles_folder_names": [
+    "5ZGyKWjQDr0",
+    "aeTb5BdmTTc",
+    "CvRngaQZQ3Y",
+    "I3bpdgFJCUY",
+    "I6aiEf3aEFQ",
+    "iqloyWCGYQQ",
+    "jHMiYtjoJfA",
+    "K0X9QDRkIdg",
+    "maRzp4kImJ4",
+    "R3-anFK1YM8",
+    "WiqDvX6isc4",
+    "XEd_SRVHBgU",
+    "zL1kLftVTlo",
+    "ZTA0GwpAUak",
+    "README.md"
+  ],
+  "matches": [
+    {
+      "kind": "organization",
+      "name": "Codex",
+      "division": "Codex",
+      "organization": "OpenAI",
+      "earlier_video_id": "il1c1a2FufU",
+      "earlier_title": "Full Workshop: Setting Yourself Up for Success \u2014Jason Liu, OpenAI Codex",
+      "published_on": "2026-07-24",
+      "bundle_or_drive_path": "catalog.md row il1c1a2FufU; ./08-agent_architecture_harnesses/il1c1a2FufU__full-workshop-setting-yourself-up-for-success-jason-liu-openai-codex/README.md",
+      "match_basis": "Catalog title names OpenAI Codex. Organization column is OpenAI. Speaker is Jason Liu, not Dominik Kundel. Same Codex division, different person. No committed bundle. agent-research-bundles has no il1c1a2FufU folder."
+    },
+    {
+      "kind": "organization",
+      "name": "Codex",
+      "division": "Codex",
+      "organization": "OpenAI",
+      "earlier_video_id": "w7IMuYsBNr8",
+      "earlier_title": "OpenAI on Securing Code-Executing AI Agents \u2014 Fouad Matin (Codex, Agent Robustness)",
+      "published_on": "2025-07-30",
+      "bundle_or_drive_path": "catalog.md row w7IMuYsBNr8; ./17-ai_platforms_developer_tooling/w7IMuYsBNr8__openai-on-securing-code-executing-ai-agents-fouad-matin-codex-agent-robu/README.md",
+      "match_basis": "Catalog title names Codex and agent robustness. Organization column is Openai. Speaker is Fouad Matin, not Dominik Kundel. Same Codex division, different person. No committed bundle. agent-research-bundles has no w7IMuYsBNr8 folder."
+    },
+    {
+      "kind": "topic",
+      "name": "Codex CLI",
+      "division": "Codex",
+      "organization": "BetterUp",
+      "earlier_video_id": "5eJqXtevlXg",
+      "earlier_title": "Hacking Subagents Into Codex CLI \u2014 Brian John, Betterup",
+      "published_on": "2025-11-24",
+      "bundle_or_drive_path": "catalog.md row 5eJqXtevlXg; ./17-ai_platforms_developer_tooling/5eJqXtevlXg__hacking-subagents-into-codex-cli-brian-john-betterup/README.md",
+      "match_basis": "Catalog title is about the Codex CLI. Speaker is Brian John. Organization column is BetterUp. Same product, different company. Not an OpenAI talk and not Dominik Kundel. No committed bundle. agent-research-bundles has no 5eJqXtevlXg folder."
+    }
+  ],
+  "non_matches": [
+    {
+      "name": "Dominik Kundel at Twilio",
+      "reason": "Catalog row AVjrkXGnF2M, Cooking with fire without burning down the kitchen, Dominik Kundel, organization column Twilio, published 2024-12-31. Same full name. The earlier organization is Twilio, not OpenAI Codex. Tavily links this name to a later OpenAI Developer Experience role and to the Twilio talk, so it is the same person at a prior employer. Name plus organization does not match. No committed bundle. agent-research-bundles has no AVjrkXGnF2M folder. No other catalog row contains Kundel."
+    },
+    {
+      "name": "Vinoth Govindarajan",
+      "reason": "Catalog row BInpv7lGp1o, Your Agent Didn't Fail. Your Harness Did., Vinoth Govindarajan, organization column OpenAI, category Agent Architecture & Harnesses, published 2026-07-29, folder 08-agent_architecture_harnesses. Confirmed from the catalog. Different speaker. The title does not name Codex. Parent OpenAI is not the Codex division. No committed bundle. agent-research-bundles has no BInpv7lGp1o folder."
+    },
+    {
+      "name": "Jason Liu before OpenAI Codex",
+      "reason": "Catalog rows yj-wSRJwrrc, Pydantic is all you need, Jason Liu, organization column 567 Labs, published 2023-11-01, and pZ4DIH2BVqg, Pydantic is STILL all you need, Jason Liu, organization column Ai, published 2024-09-06. Same full name as the Codex workshop speaker on il1c1a2FufU, different organization. Not Dominik Kundel. Those rows were not merged with the OpenAI Codex workshop."
+    },
+    {
+      "name": "ChatGPT",
+      "reason": "Latest ledger line for 5ZGyKWjQDr0 records organization ChatGPT, division ChatGPT, parent OpenAI. Speaker Shlok Khemani. ChatGPT is not Codex. The committed bundle knowledge/reports/worlds-fair/2026-08-12-5ZGyKWjQDr0 and agent-research-bundles folder 5ZGyKWjQDr0 are that memory talk. Not the same division."
+    },
+    {
+      "name": "OpenAI catalog talks outside Codex",
+      "reason": "Same parent, division not named Codex, different speakers. Catalog rows: bNZV9s3_u44 Logan Kilpatrick and Sim\u00f3n Fishman, multimodal, 2023-10-24; yJHw33cVeHo Romain Huet, multimodality, 2024-07-10; joHR2pmxDQE OpenAI for VPs of AI, 2025-03-05; 1XvN5EBDnDw Karina Nguyen, 2025-04-30; UcW_s4BmuD0 Brook Riggio, Agents SDK, organization column Openai, 2025-06-03; wsFd22SL1s8 Abhishek Bhardwaj, Arrakis sandbox, organization column blank, title says OpenAI, 2025-06-03; hSdP5EiroQI and hSXIAP3rBWI Sean Grove, 2025-07-16; -OXiljTJxQU Toki Sherbakov and Anoop Kotha, voice agents, 2025-07-20; E71YtNbCFXY Sean DuBois and Kwindla Kramer, realtime, 2025-07-31; avWhreBUYF0 Greg Brockman, 2025-08-10; wVl6ZjELpBk Bill Chen and Brian Fioca, coding agents, 2025-12-05; p1CmPZ2j6Lk Will Hang and Cathy Zhou, agent reinforcement fine tuning, 2025-12-09; am_oeAoUhew Ryan Lopopolo, harness engineering, 2026-04-17; zgNvts_2TUE Peter Steinberger, State of the Claw, organization column Openai, 2026-04-17; pMggiOb18tc Alexander Embiricos, Romain Huet, and Peter Steinberger, 2026-07-09; OqM67QG_Ikk Abhishek Bhardwaj, agent sandbox cloud, 2026-07-13. Agents SDK, voice, realtime, and the sandbox-cloud talks were not folded into Codex. No committed bundle is one of these videos. agent-research-bundles has none of these ids."
+    },
+    {
+      "name": "OpenAI Evals workshop",
+      "reason": "Catalog row 89NuzmKokIk, Strategies for LLM Evals, Taylor Jordan Smith, organization column GitHub, published 2025-07-27. The title names an OpenAI Evals workshop. The speaker organization is GitHub. It is not Codex and not Dominik Kundel."
+    },
+    {
+      "name": "Ledger speakers and organizations",
+      "reason": "Latest line per video_id names Vivek Trivedy at LangChain, Shlok Khemani, Ben Hylak at Raindrop, Samuel Denton at Applied Compute, Ben Holmes at Warp, Sara Hooker at Adaption Labs, Yu Su at NeoCognition, Jack Morris at Engram, Stefania Druga at Sakana AI, Ronak Malde at Trajectory, Parth Asawa at UC Berkeley Sky Computing Lab, Gagan Bhat and Isabella Kai He at Anthropic Applied AI, Aditya Khandelwal at Amazon AGI Labs, and Nan Jiang at Modal. None is Dominik Kundel. The only OpenAI parent on a latest line is ChatGPT on 5ZGyKWjQDr0, recorded separately as a division split."
+    },
+    {
+      "name": "Codex mentions inside other committed bundles",
+      "reason": "Committed worlds-fair bundles that name Codex or OpenAI as a product inside a different company's talk: 2026-08-12-I3bpdgFJCUY Ben Holmes, Warp; 2026-08-12-CvRngaQZQ3Y Vivek Trivedy, LangChain; 2026-08-12-jHMiYtjoJfA Ben Hylak, Raindrop; 2026-08-12-WiqDvX6isc4 Jack Morris, Engram; 2026-08-12-5ZGyKWjQDr0 ChatGPT parent OpenAI; 2026-08-12-zL1kLftVTlo OpenAI as a model parent. Those speakers and companies are not OpenAI Codex. Their agent-research-bundles folders exist and are not this video."
+    },
+    {
+      "name": "David Wiesen",
+      "reason": "Catalog search for Wiesen returns no row. He is the Windows sandbox author this talk points to. He is not the speaker. He was not merged with any other David."
+    },
+    {
+      "name": "Theo Browne employer",
+      "reason": "Search snippets name Ping Labs and T3 Tools Inc. for the person behind T3 Code. Those names disagree. Neither is OpenAI. His employer was left unset. He is not Dominik Kundel."
+    },
+    {
+      "name": "shRR1e2HXMk",
+      "reason": "This video is not an earlier match of itself. Catalog row published 2026-08-10, organization column OpenAI, category Agent Architecture & Harnesses. The packet 03-organizations file names OpenAI and Cerebras and no earlier video."
+    }
+  ]
+}

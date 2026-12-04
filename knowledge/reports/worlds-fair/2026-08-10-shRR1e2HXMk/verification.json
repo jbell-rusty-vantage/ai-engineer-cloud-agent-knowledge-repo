@@ -1,0 +1,30 @@
+{
+  "video_id": "shRR1e2HXMk",
+  "verified_at": "2026-12-04T16:40:00Z",
+  "verifier": "bundle-verifier",
+  "accepted_claims": 163,
+  "accepted_snippets": 9,
+  "rejected": [
+    {
+      "claim_id": "ah-f1",
+      "reason": "The Codex platform page says the harness was built to manage state, streaming, tools, sandbox policy, and cross-turn work. It names Codex. It does not name OpenAI as the builder.",
+      "resolution": "Statement corrected to follow the page. Corrected statement remains asserted."
+    },
+    {
+      "claim_id": "ah-f2",
+      "reason": "The page says the open-source Codex harness powers the App, CLI, and IDE. It does not say OpenAI says that.",
+      "resolution": "Statement corrected to follow the page. Corrected statement remains asserted."
+    },
+    {
+      "claim_id": "ah-f4",
+      "reason": "The page says to use the Codex app server when the agent is part of the product. It does not attribute that instruction to OpenAI.",
+      "resolution": "Statement corrected to follow the page. Corrected statement remains asserted."
+    }
+  ],
+  "snippets_dropped": [
+    {
+      "snippet_id": "ah-sn1",
+      "reason": "The captured goal-spec text was markdown-escaped, so the body was not the file text. Dropped before verification."
+    }
+  ]
+}

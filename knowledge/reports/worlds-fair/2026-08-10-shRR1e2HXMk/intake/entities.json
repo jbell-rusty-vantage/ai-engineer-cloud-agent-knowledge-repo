@@ -1,0 +1,359 @@
+{
+  "video_id": "shRR1e2HXMk",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Dominik Kundel",
+      "role": "engineer",
+      "organization": "OpenAI",
+      "division": "Codex",
+      "canonical_url": "https://ai.engineer/speakers/dominik-kundel",
+      "resolution": "resolved",
+      "tavily_query": "Dominik Kundel OpenAI Codex"
+    },
+    {
+      "id": "e2",
+      "name": "David Wiesen",
+      "role": "engineer",
+      "organization": "OpenAI",
+      "division": "Codex",
+      "canonical_url": "https://www.linkedin.com/posts/davidwiesen_building-a-safe-effective-sandbox-to-enable-activity-7460395839564193792-8Hn4",
+      "resolution": "resolved",
+      "tavily_query": "David Wiesen Codex Windows sandbox OpenAI"
+    },
+    {
+      "id": "e3",
+      "name": "Theo Browne",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "https://x.com/theo",
+      "resolution": "resolved",
+      "tavily_query": "Theo T3 Code Codex app server"
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "OpenAI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://openai.com",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI official website openai.com"
+    },
+    {
+      "id": "o2",
+      "name": "Codex",
+      "division": "Codex",
+      "parent": "OpenAI",
+      "canonical_url": "https://github.com/openai/codex",
+      "resolution": "resolved",
+      "tavily_query": "openai/codex GitHub coding agent harness"
+    },
+    {
+      "id": "o3",
+      "name": "Cerebras",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.cerebras.ai",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.3-Codex-Spark Cerebras OpenAI"
+    },
+    {
+      "id": "o4",
+      "name": "Ollama",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://ollama.com",
+      "resolution": "resolved",
+      "tavily_query": "Ollama official website"
+    },
+    {
+      "id": "o5",
+      "name": "LM Studio",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://lmstudio.ai",
+      "resolution": "resolved",
+      "tavily_query": "open responses API schema Ollama LM Studio Nvidia"
+    },
+    {
+      "id": "o6",
+      "name": "NVIDIA",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.nvidia.com",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA official website"
+    },
+    {
+      "id": "o7",
+      "name": "Claude Code",
+      "division": "Claude Code",
+      "parent": "Anthropic",
+      "canonical_url": "https://docs.anthropic.com/ja/docs/claude-code/team",
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic official docs"
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib1",
+      "name": "Playwright",
+      "canonical_url": "https://github.com/microsoft/playwright",
+      "resolution": "resolved",
+      "tavily_query": "playwright.dev Microsoft playwright github"
+    },
+    {
+      "id": "lib2",
+      "name": "ripgrep",
+      "canonical_url": "https://github.com/BurntSushi/ripgrep",
+      "resolution": "resolved",
+      "tavily_query": "ripgrep BurntSushi GitHub"
+    },
+    {
+      "id": "lib3",
+      "name": "bubblewrap",
+      "canonical_url": "https://github.com/containers/bubblewrap",
+      "resolution": "resolved",
+      "tavily_query": "bubblewrap Linux sandbox containers GitHub"
+    },
+    {
+      "id": "lib4",
+      "name": "Seatbelt",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Apple sandbox-exec Seatbelt manual"
+    }
+  ],
+  "repositories": [
+    {
+      "id": "repo1",
+      "name": "openai/codex",
+      "canonical_url": "https://github.com/openai/codex",
+      "resolution": "resolved",
+      "tavily_query": "openai/codex GitHub coding agent harness"
+    },
+    {
+      "id": "repo2",
+      "name": "microsoft/playwright",
+      "canonical_url": "https://github.com/microsoft/playwright",
+      "resolution": "resolved",
+      "tavily_query": "playwright.dev Microsoft playwright github"
+    },
+    {
+      "id": "repo3",
+      "name": "BurntSushi/ripgrep",
+      "canonical_url": "https://github.com/BurntSushi/ripgrep",
+      "resolution": "resolved",
+      "tavily_query": "ripgrep BurntSushi GitHub"
+    },
+    {
+      "id": "repo4",
+      "name": "containers/bubblewrap",
+      "canonical_url": "https://github.com/containers/bubblewrap",
+      "resolution": "resolved",
+      "tavily_query": "bubblewrap Linux sandbox containers GitHub"
+    },
+    {
+      "id": "repo5",
+      "name": "pingdotgg/t3code",
+      "canonical_url": "https://github.com/pingdotgg/t3code",
+      "resolution": "resolved",
+      "tavily_query": "T3 Code github Theo Browne t3code"
+    },
+    {
+      "id": "repo6",
+      "name": "openai/codex-plugin-cc",
+      "canonical_url": "https://github.com/openai/codex-plugin-cc",
+      "resolution": "resolved",
+      "tavily_query": "Codex Claude Code plugin OpenAI"
+    }
+  ],
+  "papers": [],
+  "models": [
+    {
+      "id": "model1",
+      "name": "GPT-5",
+      "canonical_url": "https://developers.openai.com/api/docs/models/gpt-5",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5 OpenAI official model"
+    },
+    {
+      "id": "model2",
+      "name": "GPT-5.4",
+      "canonical_url": "https://developers.openai.com/api/docs/models/gpt-5.4",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.4 site:developers.openai.com"
+    },
+    {
+      "id": "model3",
+      "name": "GPT-5.3-Codex-Spark",
+      "canonical_url": "https://openai.com/index/introducing-gpt-5-3-codex-spark",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.3-Codex-Spark Cerebras OpenAI"
+    }
+  ],
+  "products": [
+    {
+      "id": "prod1",
+      "name": "Codex",
+      "canonical_url": "https://github.com/openai/codex",
+      "resolution": "resolved",
+      "tavily_query": "openai/codex GitHub coding agent harness"
+    },
+    {
+      "id": "prod2",
+      "name": "apply patch",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/tools-apply-patch",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI apply patch tool Responses API"
+    },
+    {
+      "id": "prod3",
+      "name": "tool search",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/tools",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.4 tool search deferred tools OpenAI"
+    },
+    {
+      "id": "prod4",
+      "name": "shell tool",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/tools-shell",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI shell tool Responses API"
+    },
+    {
+      "id": "prod5",
+      "name": "T3 Code",
+      "canonical_url": "https://github.com/pingdotgg/t3code",
+      "resolution": "resolved",
+      "tavily_query": "T3 Code github Theo Browne t3code"
+    },
+    {
+      "id": "prod6",
+      "name": "PowerShell",
+      "canonical_url": "https://learn.microsoft.com/ar-sa/powershell",
+      "resolution": "resolved",
+      "tavily_query": "PowerShell Microsoft official"
+    },
+    {
+      "id": "prod7",
+      "name": "Chromium",
+      "canonical_url": "https://new.chromium.org/Home",
+      "resolution": "resolved",
+      "tavily_query": "Chromium browser official site"
+    },
+    {
+      "id": "prod8",
+      "name": "Nano Codex",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "nano Codex TypeScript OpenAI harness demo"
+    },
+    {
+      "id": "prod9",
+      "name": "auto review",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "OpenAI Codex \"auto review\" blog engineering"
+    },
+    {
+      "id": "prod10",
+      "name": "Remote X",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "\"Remote X\" Codex app server client"
+    }
+  ],
+  "protocols": [
+    {
+      "id": "proto1",
+      "name": "Codex app server",
+      "canonical_url": "https://openai.com/index/unlocking-the-codex-harness",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Codex app server protocol"
+    },
+    {
+      "id": "proto2",
+      "name": "Responses API",
+      "canonical_url": "https://developers.openai.com/api/reference/responses/overview",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Responses API official documentation"
+    },
+    {
+      "id": "proto3",
+      "name": "Open Responses",
+      "canonical_url": "https://www.openresponses.org",
+      "resolution": "resolved",
+      "tavily_query": "open responses API schema Ollama LM Studio Nvidia"
+    },
+    {
+      "id": "proto4",
+      "name": "Model Context Protocol",
+      "canonical_url": "https://modelcontextprotocol.io/specification/2025-06-18",
+      "resolution": "resolved",
+      "tavily_query": "Model Context Protocol specification"
+    },
+    {
+      "id": "proto5",
+      "name": "Chat Completions API",
+      "canonical_url": "https://developers.openai.com/api/reference/chat-completions/overview.md",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Chat Completions API documentation"
+    },
+    {
+      "id": "proto6",
+      "name": "Responses API WebSocket mode",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/websocket-mode",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Responses API WebSocket mode"
+    },
+    {
+      "id": "proto7",
+      "name": "Responses API compaction",
+      "canonical_url": "https://developers.openai.com/api/docs/guides/compaction",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Responses API compaction official documentation"
+    }
+  ],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "case1",
+      "name": "Codex inside Doom",
+      "canonical_url": "https://x.com/dkundel/status/2040130396747407437",
+      "resolution": "resolved",
+      "tavily_query": "Codex Doom app server Dominik Kundel"
+    },
+    {
+      "id": "case2",
+      "name": "T3 Code on the Codex app server",
+      "canonical_url": "https://github.com/pingdotgg/t3code",
+      "resolution": "resolved",
+      "tavily_query": "T3 Code github Theo Browne t3code"
+    },
+    {
+      "id": "case3",
+      "name": "Codex plugin inside Claude Code",
+      "canonical_url": "https://github.com/openai/codex-plugin-cc",
+      "resolution": "resolved",
+      "tavily_query": "Codex Claude Code plugin OpenAI"
+    },
+    {
+      "id": "case4",
+      "name": "Remote X on the Codex app server",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "\"Remote X\" Codex app server client"
+    },
+    {
+      "id": "case5",
+      "name": "GPT-5.3-Codex-Spark on Cerebras",
+      "canonical_url": "https://openai.com/index/introducing-gpt-5-3-codex-spark",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.3-Codex-Spark Cerebras OpenAI"
+    }
+  ]
+}
