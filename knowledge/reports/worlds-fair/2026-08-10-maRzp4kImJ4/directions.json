@@ -1,0 +1,23 @@
+{
+  "video_id": "maRzp4kImJ4",
+  "directions": [
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "How does Adam absorption make a lossless served-weight patch small enough for cross-datacenter RL post-training, and what does the paper he shows actually measure?",
+      "entity_ids": ["e1", "o1", "o2", "o3", "paper1", "paper2", "paper3", "paper4", "r2", "m1", "m2", "c1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "inference_model_systems",
+      "question": "How do serving precision, a rollout island, and a version-aware sidecar let an engine reconstruct the same served checkpoint, and which formats and engines does the talk name?",
+      "entity_ids": ["lib1", "lib2", "p2", "p3", "p4", "m3", "o6"],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What does Modal's Stitch repository implement for cross-datacenter RL weight sync, including setup, configuration, and the trainer, engine, and transport boundaries?",
+      "entity_ids": ["e1", "o1", "p1", "r1"],
+      "depends_on": []
+    }
+  ]
+}
