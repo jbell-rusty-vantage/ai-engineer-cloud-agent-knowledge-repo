@@ -47,3 +47,4 @@
 | [worlds-fair/2026-08-08-iQ5xldZ9StU](worlds-fair/2026-08-08-iQ5xldZ9StU/) | `worlds-fair` | draft | 2026-12-04 | What GitHub Next's pages, the gh-aw docs, and the Ace repository establish about iQ5xldZ9StU |
 | [worlds-fair/2026-08-08-7vn4WpqNpck](worlds-fair/2026-08-08-7vn4WpqNpck/) | `worlds-fair` | draft | 2026-12-04 | What the stored talk, the METR paper, and Temporal's examples establish about 7vn4WpqNpck |
 | [matthew-berman/2026-12-04-P_IjbKZO0WI](matthew-berman/2026-12-04-P_IjbKZO0WI/) | `matthew-berman` | draft | 2026-12-04 | What P_IjbKZO0WI adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [matthew-berman/2026-12-04-t2RyE0AeQ8s](matthew-berman/2026-12-04-t2RyE0AeQ8s/) | `matthew-berman` | draft | 2026-12-04 | What t2RyE0AeQ8s adds to the Matthew Berman timeline, and which concrete claim a primary page supports |

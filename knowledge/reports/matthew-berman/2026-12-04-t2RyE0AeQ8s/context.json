@@ -1,0 +1,322 @@
+{
+  "video_id": "t2RyE0AeQ8s",
+  "published_on": "2023-03-23",
+  "published_on_note": "Published at is empty. The watch-page header Uploaded at is 2023-03-23. datePublished and uploadDate are 2023-03-23T09:24:48-07:00, so the calendar date is 2023-03-23. published_on uses that date. Storage created_at was not used. The GPT-4 page date line is March 14, 2023, and that date was not used as published_on. The watch-page title is Google Bard 🤯 - Full Comparison. Bard vs ChatGPT, the same string as the order-file title.",
+  "watch_title": "Google Bard 🤯 - Full Comparison. Bard vs ChatGPT",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "14:45",
+  "length_note": "Watch-page Length is 14:45. Metadata duration is PT14M45S.",
+  "searches_used": 5,
+  "opens_used": 5,
+  "queries": [
+    "Attention Is All You Need Vaswani 2017",
+    "September 2021 knowledge cutoff",
+    "Albert Bernard Cheryl cat dog has Max dim tag",
+    "\"Google AI has not released\" \"leading up to 2022\" training data",
+    "GPT-4 pre-training data cuts off September 2021"
+  ],
+  "searches": [
+    {
+      "query": "Attention Is All You Need Vaswani 2017",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-01-attention-paper.json",
+      "sha256": "1c3ad8cefb851261b827758c0b5388c81090026efd0576b93a9c454482d3d22c",
+      "chosen_url": "https://arxiv.org/abs/1706.03762",
+      "note": "Snippets are not facts. include_domains was arxiv.org. The five results were later arXiv HTML pages that cite Vaswani et al. 2017. None of the result URLs was the 2017 abstract. The abstract was opened at the arXiv id those citations describe. The opened Google timeline also links that same abstract URL."
+    },
+    {
+      "query": "September 2021 knowledge cutoff",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-02-september-2021-cutoff.json",
+      "sha256": "dd88f1b298bbe4689a1d2aa16d8be7d532bafc40690af212d10165c42d53b3fc",
+      "chosen_url": null,
+      "note": "Snippets are not facts. include_domains was openai.com. Every result was a community.openai.com forum thread, not an announcement, technical report, or system card. None was opened."
+    },
+    {
+      "query": "Albert Bernard Cheryl cat dog has Max dim tag",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-03-secret-word.json",
+      "sha256": "cc8f0ce7b7d7189df762aa23ff11335e4831c640e5f05a8ae63e8d9fa07c679e",
+      "chosen_url": "https://mindyourdecisions.com/blog/2017/02/12/can-you-solve-the-secret-word-logic-puzzle",
+      "note": "Snippets are not facts. The description had no puzzle URL, so this search looked for a primary writeup. Opened the Mind Your Decisions post. Did not open GeeksforGeeks, the YouTube explanation, Facebook posts, Mental Floss, or the Blogspot solution."
+    },
+    {
+      "query": "\"Google AI has not released\" \"leading up to 2022\" training data",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-04-google-cutoff-wording.json",
+      "sha256": "dbd66c5601d66628a25480368fa29d9195a41122fd5367ef80e48a0a6093c2bb",
+      "chosen_url": "https://blog.google/innovation-and-ai/products/google-ai-ml-timeline",
+      "note": "Snippets are not facts. exact_match was true and include_domains were blog.google, support.google.com, and ai.google. No snippet contained the cutoff wording. Opened the 2023 Google blog the search named that discusses Bard. Did not open the AI Principles PDFs, the principles page, or the other blogs."
+    },
+    {
+      "query": "GPT-4 pre-training data cuts off September 2021",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-05-gpt4-pretraining-cutoff.json",
+      "sha256": "b00e6f994b3b58f011f46e83f310ed8fcb8eec80ee8dff649686af4ce29fc033",
+      "chosen_url": "https://openai.com/index/gpt-4-research",
+      "note": "Snippets are not facts. include_domains were openai.com and cdn.openai.com, and community.openai.com was excluded. Opened the March 14, 2023 GPT-4 announcement. Did not open the technical-report PDF, the system-card PDF, the help-center release notes, or the GPT-4o system card."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=t2RyE0AeQ8s",
+      "final_url": "https://www.youtube.com/watch?v=t2RyE0AeQ8s",
+      "tool": "firecrawl_scrape",
+      "title": "Google Bard 🤯 - Full Comparison. Bard vs ChatGPT",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T23:20:51Z",
+      "capture_path": "captures/open-01-youtube.json",
+      "sha256": "fca2fc510b24aedecfc170992b3810abde42d7ccb820cb06d062c8dcc5a4a66a",
+      "facts": [
+        {
+          "locator": "Watch-page header",
+          "sentence": "The page title is Google Bard 🤯 - Full Comparison. Bard vs ChatGPT."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "That title is the same string as the order-file title. The metadata title appends \" - YouTube\"."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded by Matthew Berman at https://www.youtube.com/@matthew_berman."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded at is 2023-03-23 and Published at is empty."
+        },
+        {
+          "locator": "Watch-page metadata",
+          "sentence": "datePublished and uploadDate are 2023-03-23T09:24:48-07:00. Duration is PT14M45S."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Length is 14:45. At retrieval the view count is 2348 and the like count is 78. The category is Science & Technology."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description update says: Update: some people are quite upset at the results. I agree I should have given a full point to ChatGPT for the code test. This wasn’t super scientific or anything, I still think ChatGPT is better."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description says this is a full review of Google Bard and a direct comparison to ChatGPT (GPT4) on 9 major categories, then names eight: code generation, questions/answers, creative writing, logical reasoning, jailbreaking, summarization, data timeliness, and speed."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The https URLs in the description are https://forwardfuture.ai/, https://www.youtube.com/@matthew_berman, https://twitter.com/matthewberman, https://discord.gg/xxysSXBxFW, https://patreon.com/MatthewBerman, https://bit.ly/44TC45V, https://amzn.to/3GQFexg, https://amzn.to/3XsnBuC, https://amzn.to/3HkP1wX, https://amzn.to/3Xv0TlU, https://amzn.to/3kyghiH, https://amzn.to/3QSsHhx, https://amzn.to/3XMFFQc, https://amzn.to/3XICOaP, https://amzn.to/3XMFYKQ, https://amzn.to/3XOwYF1, and https://amzn.to/3YdNChz."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The description also prints the text lines Google Bard - bard.google.com and ChatGPT - chat.openai.com/chat, without an https scheme."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description does not contain a reasoning-puzzle URL or an explanation-video URL."
+        }
+      ],
+      "claim_ids_supported": ["c1", "c2", "c149", "c150", "c151"],
+      "claim_ids_contradicted": [],
+      "claim_ids_left_open": ["c4", "c8", "c13", "c55", "c145"],
+      "claim_note": "The saved capture omits the transcript block the scraper attached. Retrieval view and like counts are not publication facts. c55 stays open because the description update says he agrees he should have given a full point for the code test, while the spoken award is a half point. c145 stays open because that claim is about the caption file; the watch-page title is the order-file string."
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "final_url": "https://arxiv.org/abs/1706.03762v7",
+      "tool": "firecrawl_scrape",
+      "title": "Attention Is All You Need",
+      "publisher": "arXiv.org",
+      "retrieved_at": "2026-12-04T23:20:51Z",
+      "capture_path": "captures/open-02-arxiv.json",
+      "sha256": "b87bf52f6b7e299b20157337e0c323824391372cb3be510a80a3141ef872f3df",
+      "facts": [
+        {
+          "locator": "Title",
+          "sentence": "The title is Attention Is All You Need."
+        },
+        {
+          "locator": "Authors",
+          "sentence": "The authors are Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia Polosukhin."
+        },
+        {
+          "locator": "Submission history",
+          "sentence": "Version 1 was submitted on 12 Jun 2017. citation_date is 2017/06/12. This version, v7, was last revised 2 Aug 2023."
+        },
+        {
+          "locator": "Abstract",
+          "sentence": "The abstract says: We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."
+        },
+        {
+          "locator": "Abstract",
+          "sentence": "The abstract says: Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train."
+        },
+        {
+          "locator": "Abstract",
+          "sentence": "The abstract says: We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data."
+        }
+      ],
+      "claim_ids_supported": ["c24", "c25", "c27", "c30", "c31", "c75", "c134", "c152"],
+      "claim_ids_contradicted": [],
+      "claim_ids_left_open": ["c34"],
+      "claim_note": "The abstract's reported experiments are two translation tasks, and its last sentence names English constituency parsing as another task. It does not mention answering questions, so c34 stays open."
+    },
+    {
+      "url": "https://mindyourdecisions.com/blog/2017/02/12/can-you-solve-the-secret-word-logic-puzzle",
+      "final_url": "https://mindyourdecisions.com/blog/2017/02/12/can-you-solve-the-secret-word-logic-puzzle/",
+      "tool": "firecrawl_scrape",
+      "title": "Can You Solve The Secret Word Logic Puzzle? – Mind Your Decisions",
+      "publisher": "Mind Your Decisions",
+      "retrieved_at": "2026-12-04T23:20:51Z",
+      "capture_path": "captures/open-03-secret-word.json",
+      "sha256": "b3d41b9900451ef8d2adfdc55d9a7b5c6dd5d4c28c5707eb36146d2814973131",
+      "facts": [
+        {
+          "locator": "Puzzle statement",
+          "sentence": "The page lists the six words cat, dog, has, max, dim, and tag, and the three students Albert, Bernard, and Cheryl."
+        },
+        {
+          "locator": "Answer",
+          "sentence": "The page says: Therefore the secret word is dog. Albert received the letter o, Bernard the letter g, and Cheryl the letter d."
+        },
+        {
+          "locator": "Author note",
+          "sentence": "The page says the author added “after a moment” to Albert’s reply, and the current statement says Albert replies after a moment."
+        },
+        {
+          "locator": "Byline",
+          "sentence": "The solution is published by Presh Talwalkar. The page links a video at https://youtu.be/D3hWpU4Pdvg. That video was not opened."
+        }
+      ],
+      "claim_ids_supported": ["c11", "c13", "c14", "c153"],
+      "claim_ids_contradicted": ["c15"],
+      "claim_ids_left_open": ["c12"],
+      "claim_note": "The page states the answer dog. It assigns Albert o, Bernard g, and Cheryl d, which is not the Albert D, Bernard O, Cheryl G assignment he says is correct so far. c12 stays open because the current page text has Albert answer after a moment, and the author says he added that phrase."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/products/google-ai-ml-timeline",
+      "final_url": "https://blog.google/innovation-and-ai/products/google-ai-ml-timeline/",
+      "tool": "firecrawl_scrape",
+      "title": "Our 10 biggest AI moments so far",
+      "publisher": "Google",
+      "retrieved_at": "2026-12-04T23:20:51Z",
+      "capture_path": "captures/open-04-google-timeline.json",
+      "sha256": "b41c8d1ea2cf5646d794ea33edf8ec24ae75b287322d0b9a77b15dbc785200ce",
+      "facts": [
+        {
+          "locator": "Page header",
+          "sentence": "The article is dated Sep 26, 2023. published_time is 2023-09-26T16:00:00+00:00. The byline is Rachel Hespell. The metadata title is A timeline of Google’s biggest AI and ML moments."
+        },
+        {
+          "locator": "2017 section",
+          "sentence": "The page says the Google Research paper “Attention Is All You Need” introduced the Transformer, and it links https://arxiv.org/abs/1706.03762."
+        },
+        {
+          "locator": "2017 section",
+          "sentence": "The page says: The Transformer has revolutionized what it means for machines to perform translation, text summarization, question answering and even image generation and robotics."
+        },
+        {
+          "locator": "2023 Bard section",
+          "sentence": "The Bard section says Bard launched in March and is now available in most of the world and in over 40 languages."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The page does not contain “has not released,” “leading up to 2022,” “cutoff,” “training data,” or “not publicly available.”"
+        }
+      ],
+      "claim_ids_supported": ["c25", "c27"],
+      "claim_ids_contradicted": [],
+      "claim_ids_left_open": ["c34", "c60"],
+      "claim_note": "This is a gap on c60, not a denial: the opened 2023 Google blog does not contain the cutoff wording he reads from Bard. The page lists question answering among later Transformer uses, while the 2017 abstract names constituency parsing, so c34 stays open."
+    },
+    {
+      "url": "https://openai.com/index/gpt-4-research",
+      "final_url": "https://openai.com/index/gpt-4-research/",
+      "tool": "firecrawl_scrape",
+      "title": "GPT-4",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T23:20:51Z",
+      "capture_path": "captures/open-05-gpt4-research.json",
+      "sha256": "e0a35c93d855bf90f9a795081c691dd38714c0a4bc8c2ebb41678d2562bb6f5b",
+      "facts": [
+        {
+          "locator": "Page header",
+          "sentence": "The page is titled GPT-4 and the date line is March 14, 2023."
+        },
+        {
+          "locator": "Limitations",
+          "sentence": "The page says: GPT‑4 generally lacks knowledge of events that have occurred after the vast majority of its data cuts off (September 2021), and does not learn from its experience."
+        }
+      ],
+      "claim_ids_supported": ["c57", "c61", "c65", "c154"],
+      "claim_ids_contradicted": [],
+      "claim_ids_left_open": [],
+      "claim_note": "The March 14, 2023 date line was not used as published_on. The sentence says the vast majority of the data cuts off in September 2021. The technical-report PDF and the system-card PDF were not opened."
+    }
+  ],
+  "claim_effects": [
+    {
+      "claim_ids": ["c1", "c2", "c149", "c151"],
+      "effect": "support",
+      "note": "The watch page names Matthew Berman, describes a Google Bard comparison with ChatGPT (GPT4), and supplies the title, channel, and 2023-03-23 date the caption does not."
+    },
+    {
+      "claim_ids": ["c145"],
+      "effect": "leave_open",
+      "note": "The watch-page title is the order-file string. c145 is a claim about the caption file, which this pass did not re-read."
+    },
+    {
+      "claim_ids": ["c4", "c55"],
+      "effect": "leave_open",
+      "note": "The description says 9 major categories and then names eight. Its update says he agrees he should have given a full point to ChatGPT for the code test."
+    },
+    {
+      "claim_ids": ["c8", "c13"],
+      "effect": "leave_open",
+      "note": "He says he will link the puzzle site and a video explanation. The retrieved description does not contain those URLs."
+    },
+    {
+      "claim_ids": ["c150"],
+      "effect": "support",
+      "note": "The retrieved description also does not name the reasoning-problem website or the explanation video."
+    },
+    {
+      "claim_ids": ["c24", "c25", "c30", "c75", "c134", "c152"],
+      "effect": "support",
+      "note": "The arXiv abstract is titled Attention Is All You Need, proposes the Transformer, lists Ashish Vaswani first among eight authors, and was submitted on 12 Jun 2017."
+    },
+    {
+      "claim_ids": ["c27", "c31"],
+      "effect": "support",
+      "note": "The abstract reports two machine-translation experiments and says the Transformer generalizes to English constituency parsing."
+    },
+    {
+      "claim_ids": ["c34"],
+      "effect": "leave_open",
+      "note": "The 2017 abstract does not mention answering questions. The 2023 Google timeline lists question answering among later Transformer uses."
+    },
+    {
+      "claim_ids": ["c11", "c13", "c14", "c153"],
+      "effect": "support",
+      "note": "The Mind Your Decisions writeup uses the six words and three students and states that the secret word is dog."
+    },
+    {
+      "claim_ids": ["c15"],
+      "effect": "contradict",
+      "note": "The writeup assigns Albert o, Bernard g, and Cheryl d. That is not Albert D, Bernard O, and Cheryl G."
+    },
+    {
+      "claim_ids": ["c12"],
+      "effect": "leave_open",
+      "note": "The current writeup says Albert replies after a moment, and the author says he added that phrase."
+    },
+    {
+      "claim_ids": ["c57", "c61", "c65", "c154"],
+      "effect": "support",
+      "note": "The March 14, 2023 GPT-4 page says GPT-4 generally lacks knowledge of events after the vast majority of its data cuts off (September 2021)."
+    },
+    {
+      "claim_ids": ["c60"],
+      "effect": "leave_open",
+      "note": "The opened Sep 26, 2023 Google blog does not contain the cutoff wording he reads from Bard. That is a gap, not a sentence denying the wording."
+    }
+  ]
+}
