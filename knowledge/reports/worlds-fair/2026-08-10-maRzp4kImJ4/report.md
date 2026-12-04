@@ -1,0 +1,31 @@
+# Taking Reinforcement Learning Cross Datacenter
+
+Draft report for World's Fair video `maRzp4kImJ4`. Catalog published date 2026-08-10. Storage `created_at` 2026-08-14T02:59:49.566Z is not a publication date (`tr-c1`). Status stays draft.
+
+Nan Jiang is the catalog speaker and Modal is the catalog organization (`tr-c1`). Earlier Modal catalog rows are other speakers: `qeDPKbWjsuk`, Charles Frye in `DeFF3J8T5Pk` and `y-UGrYbJsJk`, and Benjamin Cowen in `HvZXAOZ3iv8`. None of those has a committed bundle. This report does not restate them. The recording's ASR opening is not a clean self-introduction, so the name and company used here are the catalog row.
+
+## What the recording argues
+
+The scale problem is physical. The speaker sets aside algorithms, environments, and kernels and asks where the GPUs are, whether they share a region and a fast fabric, and whether they are available now (`tr-c2`). A Kimi-scale NVFP4 checkpoint is about 500 GB and can take minutes to hours to move, while async weight updates should land within seconds, so the full checkpoint is the wrong sync unit (`tr-c3`). The bet is that under 1% of rollout-visible weights change. Those weights are the served checkpoint, not FP32 optimizer state and not Adam moments, and the engine should reconstruct that served version bitwise (`tr-c4`).
+
+He calls the mechanism Adam absorption. The BF16 floor is roughly theta over 256. The ASR renders the boundary near magnitude 1 as "about 039" and a typical Adam step as "around 3 millions," and the served value does not change when the floor sits above the step (`tr-c5`). A full-parameter patch is small because of that absorption. A LoRA patch is small because the base is frozen (`tr-c6`). LoRA's abstract says the method freezes the pre-trained weights and injects low-rank matrices (`pt-c7`).
+
+The 99% figure is the paper he shows, not a Modal measurement in the recording (`tr-c7`). One internal FP8 run of GLM 4.7 Air changes about 0.15% of weights on the first step and about 0.05% once Adam is stable (`tr-c11`). No captured page is a model card or public write-up of that run (`pt-c13`).
+
+Group-scaled INT4 is a different case from hierarchical NVFP4, and training stays at ordinary BF16 (`tr-c12`). The trainer publishes an immutable version to a bulletin board. Engines outside the cluster pull it. A request names the version it sends and the version it will accept (`tr-c10`). The version-aware component, which the ASR renders as scikar, psychar, and scar, proxies, applies missing transitions, or returns not ready (`tr-c9`). The recording says the layout is a Hugging Face saved-tensor format accepted by engines the ASR records as "sjet" and "VLM." It does not contain the spellings SGLang or vLLM (`tr-c14`).
+
+Stitch is Modal's implementation: framework-agnostic about trainer, engine, and transport, and async-first and agentic-first (`tr-c8`). The recording does not name slime, Miles, Volume v2, or a production deployment (`plat-c6`). The open question is whether the sparsity still holds for Muon. The recording names Moonshot and an ASR token "deepc4" (`tr-c13`). That token is not resolved to a model version here.
+
+## What the paper measures
+
+Erfan Miahi and Eugene Belilovsky, arXiv 2602.03839, revised 19 May 2026, is the paper whose abstract matches the recording's 99% account. Approximately 99% of per-step updates are invisible after the BF16 cast because Adam steps fall under the rounding threshold. PULSESync sends a lossless sparse BF16 patch and reconstructs the trainer weights bit-identically, cutting weight-sync communication by over 100x (`pt-c1`). Section 3.2 says gradients are nearly fully dense, about 99% of parameters get a non-zero gradient, and updates smaller than roughly |w|/256 are rounded away. The example learning rate is about 3e-6 (`pt-c2`). Section 4.2 stores an index and a replacement value, not an arithmetic delta, so reconstruction is a copy (`pt-c3`). The HTML capture doubles some math digits, so byte sizes in that rendering are not used here. The abstract's prose is the measurement claim.
+
+The abstract page does not name a code repository (`pt-c5`). No captured page is a PULSESync notebook (`pt-c12`). The Adam abstract introduces Adam and does not state this rounding bound (`pt-c6`). The paper says the sparsity guarantees may not transfer to Muon (`pt-c4`). KellerJordan/Muon at commit `f98f1cacc0263b04290753e32be8d498c1efc806` is an optimizer for hidden weights, with other parameters left on AdamW (`pt-c9`). The Muon scaling paper exists as arXiv 2502.16982, submitted 24 Feb 2025 (`pt-c8`). Its method is not what this talk uses.
+
+Section 4.1 of Cursor's Composer 2 report says the RL stage uses Adam, updates the full parameter set, and keeps training and rollout workers independent (`pt-c10`). That supports the recording's Composer 2 example. It does not identify a second lab in the following syllable (`pt-c11`).
+
+## Formats and the later repository
+
+Transformer Engine 2.18 defines NVFP4 as E2M1 with a block of 16, an FP8 E4M3 block scale, and one FP32 tensor scale (`inf-c1`). That page does not say Modal uses Transformer Engine. OCP MX v1.0 lists MXFP4 as E2M1 with block size 32 and an E8M0 scale (`inf-c2`). The recording does not state those block sizes. Safetensors documents `safe_open` (`inf-c3`). SGLang's `--load-format auto` tries safetensors (`inf-c4`). vLLM's default load does the same (`inf-c5`). The vLLM README on 4 Dec 2026 lists NVFP4 and MXFP4 as quantization formats (`inf-c6`). That commit is later than the talk.
+
+The Stitch README at commit `68276276d9be8198afa625cd5c3e95d092f73f3f`, dated 3 Dec 2026 on the page, is also later than the talk. It describes Volume v2, no cross-datacenter RDMA, and an FFT mode of lossless XOR and Zstd delta chains, pinned at `v0.1.0` with `modal-projects/sglang@stitch` and `modal-projects/miles@stitch` (`plat-c1`). Modal's volume guide says to pass `--version=2` (`plat-c2`). The README does not cite an arXiv id (`plat-c4`). Cookbook paths on `main` were not present at that commit (`plat-c5`). Datacurve's 3 Dec 2026 article says they disaggregate rollouts with Stitch on top of Z.ai's slime (`plat-c3`). That is a later deployment, not a sentence from the recording (`plat-c6`).

@@ -1,0 +1,161 @@
+{
+  "accepted": [
+    {
+      "claim_id": "tr-c1",
+      "reason": "The catalog row for maRzp4kImJ4 titles the talk Taking Reinforcement Learning Cross Datacenter — Nan Jiang, Modal, lists organization Modal and category Post-Training & Continual Learning, and gives Published 2026-08-10."
+    },
+    {
+      "claim_id": "tr-c2",
+      "reason": "The opening sets algorithms, environments, and kernels aside and states the physical problem as where the GPUs are, whether they share a region and a fast fabric, and whether they are available now."
+    },
+    {
+      "claim_id": "tr-c3",
+      "reason": "The checkpoint passage describes a Kimi-scale NVFP4 checkpoint of about 500 GB that can take minutes to hours to move, and says async weight-update latency should stay within seconds."
+    },
+    {
+      "claim_id": "tr-c4",
+      "reason": "The recording bets that under 1% of rollout-visible weights change, identifies those weights as the served checkpoint rather than FP32 optimizer state or Adam moments, and requires bitwise reconstruction."
+    },
+    {
+      "claim_id": "tr-c5",
+      "reason": "The recording names the effect Adam absorption, puts the BF16 floor at roughly theta over 256, and the ASR renders the magnitude-1 boundary as about 039 and a typical Adam step as around 3 millions, with no served change when the floor sits above the step."
+    },
+    {
+      "claim_id": "tr-c6",
+      "reason": "The recording says a full-parameter patch is small because of absorption, while the lower-rank patch is small because the base is frozen and the adapter is small by construction."
+    },
+    {
+      "claim_id": "tr-c7",
+      "reason": "The speaker says he is showing the paper's measurements: BF16 cast, bitwise comparison, about 99% bit-identical per step, and explicitly says the result is not gradient sparsity."
+    },
+    {
+      "claim_id": "tr-c8",
+      "reason": "The close describes Stitch as Modal's implementation of the protocol, framework-agnostic about trainer, engine, and transport, and async-first and agentic-first."
+    },
+    {
+      "claim_id": "tr-c9",
+      "reason": "The version-aware component, rendered as scikar, psychar, and scar, proxies when current, applies missing transitions when it can catch up, and otherwise returns not ready."
+    },
+    {
+      "claim_id": "tr-c10",
+      "reason": "The trainer publishes an immutable rollout version to a shared bulletin board, engines outside the cluster pull it without an RDMA link, and a request names the version it sends and the version it will accept."
+    },
+    {
+      "claim_id": "tr-c11",
+      "reason": "The internal-run passage serves GLM 4.7 Air in FP8, with about 0.15% of weights changing on the first higher-learning-rate step and about 0.05% once Adam is stable."
+    },
+    {
+      "claim_id": "tr-c12",
+      "reason": "The lower-precision passage treats group-scaled INT4 as a different case from hierarchical NVFP4, gives MXFP4 its own encoding, and says training itself stays at ordinary BF16."
+    },
+    {
+      "claim_id": "tr-c13",
+      "reason": "The ongoing-explorations passage asks whether the sparsity still holds for Muon, names Moonshot and the ASR token deepc4 as adopters, and says the earlier argument was for Adam."
+    },
+    {
+      "claim_id": "tr-c14",
+      "reason": "The checkpoint-layout passage says a Hugging Face saved-tensor format accepted by engines the ASR records as sjet and VLM, and the transcript does not contain the spellings SGLang or vLLM; the guide and report keep that provisional."
+    },
+    {
+      "claim_id": "pt-c1",
+      "reason": "The 19 May 2026 abstract of arXiv 2602.03839 states that about 99% of per-step updates are invisible after the BF16 cast and that PULSESync cuts weight-synchronization communication by over 100x with bit-identical reconstruction; those figures are the paper, not a Modal measurement."
+    },
+    {
+      "claim_id": "pt-c2",
+      "reason": "Captured section 3.2 says gradients are nearly fully dense, about 99% of parameters receive a non-zero gradient, updates smaller than roughly |w|/256 are rounded away, and a typical RL learning rate is about 3e-6; the report does not use doubled HTML byte sizes."
+    },
+    {
+      "claim_id": "pt-c3",
+      "reason": "Captured section 4.2 says PULSESync stores each changed position's index and new value rather than an arithmetic difference, so reconstruction is a memory copy and stays bit-identical to the trainer's BF16 view."
+    },
+    {
+      "claim_id": "pt-c4",
+      "reason": "The captured optimizer-dependence note says the sparsity analysis assumes Adam-style optimizers and that the sparsity guarantees may not transfer to Muon."
+    },
+    {
+      "claim_id": "pt-c5",
+      "reason": "The abstract page's code section does not name an official repository; the only code link in that capture is the CatalyzeX finder."
+    },
+    {
+      "claim_id": "pt-c6",
+      "reason": "The Adam abstract by Kingma and Ba, submitted 22 Dec 2014 and revised 30 Jan 2017, introduces Adam and does not state the BF16 rounding threshold or the RL learning-rate bound."
+    },
+    {
+      "claim_id": "pt-c7",
+      "reason": "The LoRA abstract, revised 16 Oct 2021, says LoRA freezes the pre-trained model weights and injects trainable rank-decomposition matrices."
+    },
+    {
+      "claim_id": "pt-c8",
+      "reason": "The abstract page for arXiv 2502.16982, submitted 24 Feb 2025, is titled Muon is Scalable for LLM Training, and the guide uses it only as an existence claim."
+    },
+    {
+      "claim_id": "pt-c9",
+      "reason": "The KellerJordan/Muon page at commit f98f1cacc0263b04290753e32be8d498c1efc806, dated May 24, 2026, says Muon optimizes hidden weights and that embeddings, classifier heads, and hidden gains or biases should use AdamW."
+    },
+    {
+      "claim_id": "pt-c10",
+      "reason": "Section 4.1 of the captured Composer 2 report says the RL pipeline uses Adam, updates the full parameter set, and runs training and rollout generation on independent workers."
+    },
+    {
+      "claim_id": "pt-c11",
+      "reason": "No captured page identifies a second model lab in the syllable after Composer 2."
+    },
+    {
+      "claim_id": "pt-c12",
+      "reason": "No captured page is a notebook or runnable PULSESync example from the paper authors."
+    },
+    {
+      "claim_id": "pt-c13",
+      "reason": "No captured page is a public measurement write-up or model card for the recording's GLM 4.7 Air FP8 run."
+    },
+    {
+      "claim_id": "inf-c1",
+      "reason": "The Transformer Engine 2.18 NVFP4 page says the datatype is E2M1 and that an element is x_e2m1 times a block scale times a global scale, with an FP8 E4M3 scale shared by 16 elements and one FP32 scale per tensor."
+    },
+    {
+      "claim_id": "inf-c2",
+      "reason": "Table 1 of the captured OCP Microscaling Formats v1.0 specification lists MXFP4 as FP4 E2M1 with scaling block size 32 and an E8M0 scale, distinct from NVFP4's block of 16."
+    },
+    {
+      "claim_id": "inf-c3",
+      "reason": "The captured Hugging Face safetensors page shows loading a file with safe_open from the safetensors package."
+    },
+    {
+      "claim_id": "inf-c4",
+      "reason": "The captured SGLang server-arguments page says --load-format auto tries safetensors and falls back to the PyTorch bin format, and that the value safetensors loads that format."
+    },
+    {
+      "claim_id": "inf-c5",
+      "reason": "The captured vLLM Hugging Face integration page says the default --load-format tries safetensors and falls back to the PyTorch bin format."
+    },
+    {
+      "claim_id": "inf-c6",
+      "reason": "The captured vLLM README at commit ddf4a047a06c103206e9e3f9f515c0803abe5fb3, dated 4 Dec 2026 on the page, lists NVFP4 and MXFP4 among quantization formats, later than the 10 Aug 2026 talk."
+    },
+    {
+      "claim_id": "plat-c1",
+      "reason": "The Stitch README at commit 68276276d9be8198afa625cd5c3e95d092f73f3f, dated 3 Dec 2026 on the page, describes Volume v2 pools with no cross-datacenter RDMA, an FFT gpu-delta mode of fused XOR and Zstd, and a v0.1.0 pin of modal-projects/sglang@stitch and modal-projects/miles@stitch; the guide treats that README as later than the August talk."
+    },
+    {
+      "claim_id": "plat-c2",
+      "reason": "The Context7 volumes excerpt says a v2 volume is created by passing --version=2 to modal volume create."
+    },
+    {
+      "claim_id": "plat-c3",
+      "reason": "Datacurve's 3 Dec 2026 article by Arnav Shah says the stack is built on Z.ai's slime and disaggregates rollouts from the trainer with Stitch so Modal can schedule the trainer and inference workers independently, and the guide does not treat that page as the August recording."
+    },
+    {
+      "claim_id": "plat-c4",
+      "reason": "The captured Stitch README does not cite an arXiv id for the weight-sync protocol."
+    },
+    {
+      "claim_id": "plat-c5",
+      "reason": "The cookbook README, SGLang fork note, and GLM config URLs on main were 404 at extraction, so those paths are not a demonstration at commit 68276276d9be8198afa625cd5c3e95d092f73f3f; the README quickstart is the captured demonstration."
+    },
+    {
+      "claim_id": "plat-c6",
+      "reason": "The recording does not name slime, Miles, Volume v2, or a production deployment of Stitch."
+    }
+  ],
+  "rejected": []
+}
