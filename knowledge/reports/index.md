@@ -31,3 +31,4 @@
 | [worlds-fair/2026-08-11-K0X9QDRkIdg](worlds-fair/2026-08-11-K0X9QDRkIdg/) | `worlds-fair` | draft | 2026-11-30 | What the Applied AI article, the engineering essay, and the Managed Agents docs establish about K0X9QDRkIdg |
 | [matthew-berman/2026-11-30-IFh2Lcai6II](matthew-berman/2026-11-30-IFh2Lcai6II/) | `matthew-berman` | draft | 2026-11-30 | What IFh2Lcai6II adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-11-aeTb5BdmTTc](worlds-fair/2026-08-11-aeTb5BdmTTc/) | `worlds-fair` | draft | 2026-11-30 | What Amazon AGI Lab's shared coding-agent harness, ShipIt, and the Claude Code docs establish about aeTb5BdmTTc |
+| [matthew-berman/2026-11-30-ISdaT_o1dSE](matthew-berman/2026-11-30-ISdaT_o1dSE/) | `matthew-berman` | draft | 2026-12-04 | What ISdaT_o1dSE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
