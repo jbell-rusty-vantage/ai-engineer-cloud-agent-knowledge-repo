@@ -1,0 +1,35 @@
+{
+  "video_id": "shRR1e2HXMk",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "How does the Codex division structure the harness loop, including spawn-agent, goal continuation, and the strategy, framework, and tools it uses to run agents?",
+      "entity_ids": ["e1", "o2", "repo1", "prod1", "proto1", "case1", "case3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What do the Codex app server, the Responses API, and the Open Responses schema specify for clients and compatible inference providers?",
+      "entity_ids": ["proto1", "proto2", "proto3", "proto4", "proto5", "proto6", "o4", "o5", "o6", "repo5", "repo6"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "How do apply_patch, the shell tool, and the shipped ripgrep binary implement file edits in the Codex coding harness?",
+      "entity_ids": ["prod2", "prod4", "lib2", "repo1", "repo3", "model1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "How do Seatbelt, Bubblewrap, the Windows sandbox, and the auto-review subagent constrain Codex tool execution?",
+      "entity_ids": ["e2", "lib3", "lib4", "repo1", "repo4", "prod9"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "How do deferred tool loading, the 2% skills-list cap, and server-side compaction control the Codex context window?",
+      "entity_ids": ["prod3", "proto7", "model2", "proto2"],
+      "depends_on": []
+    }
+  ]
+}

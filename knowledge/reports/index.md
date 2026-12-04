@@ -34,3 +34,4 @@
 | [worlds-fair/2026-08-10-maRzp4kImJ4](worlds-fair/2026-08-10-maRzp4kImJ4/) | `worlds-fair` | draft | 2026-12-04 | What the weight-update sparsity paper, the serving-format specs, and the later Stitch README establish about maRzp4kImJ4 |
 | [matthew-berman/2026-11-30-ISdaT_o1dSE](matthew-berman/2026-11-30-ISdaT_o1dSE/) | `matthew-berman` | draft | 2026-12-04 | What ISdaT_o1dSE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [matthew-berman/2026-12-04-0SVgGlFSwCg](matthew-berman/2026-12-04-0SVgGlFSwCg/) | `matthew-berman` | draft | 2026-12-04 | What 0SVgGlFSwCg adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-10-shRR1e2HXMk](worlds-fair/2026-08-10-shRR1e2HXMk/) | `worlds-fair` | draft | 2026-12-04 | What the app-server pages, Responses guides, and later openai/codex snapshots establish about shRR1e2HXMk |
