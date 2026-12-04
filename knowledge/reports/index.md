@@ -41,3 +41,4 @@
 | [worlds-fair/2026-08-09-03l29gJXpCE](worlds-fair/2026-08-09-03l29gJXpCE/) | `worlds-fair` | draft | 2026-12-04 | What Sonar's AC/DC pages, the Cursor paper, the Wharton paper, and the quality-gate docs establish about 03l29gJXpCE |
 | [matthew-berman/2026-12-04-XMMDPNQFt14](matthew-berman/2026-12-04-XMMDPNQFt14/) | `matthew-berman` | draft | 2026-12-04 | What XMMDPNQFt14 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-09-Kz4QJmNrVXU](worlds-fair/2026-08-09-Kz4QJmNrVXU/) | `worlds-fair` | draft | 2026-12-04 | What the stored talk, Ref plan pages, and public repositories establish about Kz4QJmNrVXU |
+| [worlds-fair/2026-08-09-vSx5IULvBns](worlds-fair/2026-08-09-vSx5IULvBns/) | `worlds-fair` | draft | 2026-12-04 | What Resolve AI's pages, the SRE-1 report, and the plugin repository establish about vSx5IULvBns |
