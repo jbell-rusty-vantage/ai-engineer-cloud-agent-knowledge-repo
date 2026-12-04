@@ -1,0 +1,365 @@
+{
+  "video_id": "XMMDPNQFt14",
+  "published_on": "2023-03-14",
+  "published_on_note": "Published at is empty on the watch page. Uploaded at is 2023-03-14. datePublished and uploadDate are both 2023-03-14T15:20:29-07:00. published_on is that calendar date. Storage created_at was not used. The GPT-4 announcement page shows March 14, 2023. That page date was not used as published_on.",
+  "watch_title": "GPT-4 just released! ChatGPT4 full tests. Is this AGI?",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "11:53",
+  "length_note": "Watch-page Length is 11:53. Metadata duration is PT11M53S.",
+  "searches_used": 4,
+  "opens_used": 5,
+  "queries": [
+    "OpenAI GPT-4 announcement page greater accuracy creativity collaboration",
+    "GPT-4 technical report system card exam percentiles vision knowledge cutoff September 2021",
+    "Duolingo Max role play AI conversation partner explain my answer",
+    "Be My Eyes virtual volunteer GPT-4 visual assistance"
+  ],
+  "searches": [
+    {
+      "query": "OpenAI GPT-4 announcement page greater accuracy creativity collaboration",
+      "tool": "tavily_search",
+      "include_domains": ["openai.com"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-01.json",
+      "sha256": "d853ce78294393b65a2e688bbced21d35dc920188cefdd9ae51240132514d94d",
+      "note": "Snippets were not used as facts. The open was https://openai.com/index/gpt-4-research. Community and help-center URLs were not opened."
+    },
+    {
+      "query": "GPT-4 technical report system card exam percentiles vision knowledge cutoff September 2021",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org", "openai.com"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-02.json",
+      "sha256": "3e1546ff39129401fe68153eb536c0028ac9098608a1bd13fa5b97dbd114a4f8",
+      "note": "Snippets were not used as facts. The open was https://arxiv.org/html/2303.08774v6. The v4 HTML, the announcement URL, and community threads were not opened. Community result bodies in the saved capture are shortened from the live response."
+    },
+    {
+      "query": "Duolingo Max role play AI conversation partner explain my answer",
+      "tool": "tavily_search",
+      "include_domains": ["duolingo.com"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-03.json",
+      "sha256": "9dcaf810e1adbd5db2574dbbe9c16d34d07030438ad9e0f90696334c3f09442b",
+      "note": "Snippets were not used as facts. The open was https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education. The strategy overview and the Spanish help page were not opened."
+    },
+    {
+      "query": "Be My Eyes virtual volunteer GPT-4 visual assistance",
+      "tool": "tavily_search",
+      "include_domains": ["bemyeyes.com"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-04.json",
+      "sha256": "f51fe880b454953f6f4c6dbb2a41ce04de9b1a44da2936ba86e4565fda1ff9f6",
+      "note": "Snippets were not used as facts. The open was https://www.bemyeyes.com/news/introducing-be-my-ai-formerly-virtual-volunteer-for-people-who-are-blind-or-have-low-vision-powered-by-openais-gpt-4. Later Be My AI and Meta posts were not opened."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=XMMDPNQFt14",
+      "tool": "firecrawl_scrape",
+      "title": "GPT-4 just released! ChatGPT4 full tests. Is this AGI?",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T18:21:40Z",
+      "capture_path": "captures/open-01-youtube.json",
+      "sha256": "a84f0163a47fa5159493f86f5737a434a24b84fee9f5c3138c9fcfdb0310ef5a",
+      "facts": [
+        {
+          "locator": "Watch-page header",
+          "sentence": "The page title is GPT-4 just released! ChatGPT4 full tests. Is this AGI?"
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded by Matthew Berman at https://www.youtube.com/@matthew_berman."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded at is 2023-03-14 and Published at is empty."
+        },
+        {
+          "locator": "Watch-page metadata",
+          "sentence": "datePublished and uploadDate are 2023-03-14T15:20:29-07:00. Duration is PT11M53S."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Length is 11:53. At retrieval the view count is 4612 and the like count is 96. The category is Science & Technology."
+        },
+        {
+          "locator": "Title",
+          "sentence": "The title contains AGI, ChatGPT4, and full tests."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description says GPT-4 was just released today, names GPT4, ChatGPT 4.0, and a ChatGPT Plus account, and states no price."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description body does not contain AGI, the contiguous string ChatGPT4, or the phrase full tests."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The description Links list prints https://openai.com/product/gpt-4 and https://openai.com/research/gpt-4."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The description also prints https://forwardfuture.ai/, https://www.youtube.com/@matthew_berman, https://twitter.com/matthewberman, https://discord.gg/xxysSXBxFW, https://patreon.com/MatthewBerman, https://bit.ly/44TC45V, and eleven amzn.to workstation links."
+        }
+      ],
+      "supports_claim_ids": ["c5"],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c6", "c43", "c47"],
+      "claim_note": "c5: the watch-page title contains AGI, ChatGPT4, and full tests, and the description body does not. The caption file was not re-read. c6 remains a caption-file claim; these dates are watch-page dates. c43 remains a caption-file claim; the description prints the two OpenAI URLs. c47: the description names ChatGPT Plus and states no monthly price. The saved capture omits the transcript block that the scraper attached."
+    },
+    {
+      "url": "https://openai.com/index/gpt-4-research",
+      "tool": "firecrawl_scrape",
+      "title": "GPT-4",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T18:21:40Z",
+      "capture_path": "captures/open-02-gpt4-research.json",
+      "sha256": "08f2f26ddf94216319c8cf2f1e0ea64d2a10f3012f187301281ec2922fe6aee5",
+      "facts": [
+        {
+          "locator": "Page header",
+          "sentence": "The page is titled GPT-4 and shows March 14, 2023."
+        },
+        {
+          "locator": "Capabilities",
+          "sentence": "The page says GPT-4 is more reliable, creative, and able to handle much more nuanced instructions than GPT-3.5."
+        },
+        {
+          "locator": "Capabilities",
+          "sentence": "The page does not contain collaborative, greater accuracy, or broader general knowledge and problem solving abilities."
+        },
+        {
+          "locator": "Opening",
+          "sentence": "The page says GPT-4 passes a simulated bar exam with a score around the top 10% of test takers, and GPT-3.5's score was around the bottom 10%."
+        },
+        {
+          "locator": "Exam table",
+          "sentence": "Uniform Bar Exam (MBE+MEE+MPT) is GPT-4 298/400 ~90th, GPT-4 (no vision) 298/400 ~90th, and GPT-3.5 213/400 ~10th."
+        },
+        {
+          "locator": "Exam table",
+          "sentence": "USABO Semifinal Exam 2020 is GPT-4 87/150 99th–100th, GPT-4 (no vision) 87/150 99th–100th, and GPT-3.5 43/150 31st–33rd."
+        },
+        {
+          "locator": "Exam table",
+          "sentence": "GPT-4 and GPT-4 (no vision) are separate columns. The page does not contain the words Biology Olympiad."
+        },
+        {
+          "locator": "Opening",
+          "sentence": "The page says OpenAI spent 6 months iteratively aligning GPT-4 using lessons from its adversarial testing program as well as ChatGPT."
+        },
+        {
+          "locator": "Risks & mitigations",
+          "sentence": "A separate sentence says OpenAI has been iterating on GPT-4 to make it safer and more aligned from the beginning of training."
+        },
+        {
+          "locator": "Risks & mitigations",
+          "sentence": "The page says it decreased the model's tendency to respond to requests for disallowed content by 82% compared to GPT-3.5."
+        },
+        {
+          "locator": "Risks & mitigations",
+          "sentence": "That 82% sentence does not contain the word less or the word likely."
+        },
+        {
+          "locator": "Limitations",
+          "sentence": "The page says GPT-4 scores 40% higher than its latest GPT-3.5 on internal adversarial factuality evaluations."
+        },
+        {
+          "locator": "Limitations",
+          "sentence": "The page does not say 40% more likely to produce factual responses."
+        },
+        {
+          "locator": "Risks & mitigations",
+          "sentence": "The page says it engaged over 50 experts from domains such as AI alignment risks, cybersecurity, biorisk, trust and safety, and international security."
+        },
+        {
+          "locator": "Training process",
+          "sentence": "The page says the model is fine-tuned using reinforcement learning with human feedback (RLHF)."
+        },
+        {
+          "locator": "Limitations",
+          "sentence": "The page says GPT-4 generally lacks knowledge of events after the vast majority of its data cuts off (September 2021)."
+        },
+        {
+          "locator": "OpenAI Evals",
+          "sentence": "The page says model versions will now be coming out regularly, and it does not contain the word cadence."
+        },
+        {
+          "locator": "OpenAI Evals",
+          "sentence": "The page says Stripe has used Evals to complement human evaluations to measure the accuracy of its GPT-powered documentation tool."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The page does not name Morgan Stanley, Khan Academy, Duolingo, or the government of Iceland. Icelandic 76.5% is a language row."
+        },
+        {
+          "locator": "ChatGPT Plus",
+          "sentence": "The page says ChatGPT Plus subscribers will get GPT-4 access with a usage cap, and that section states no monthly price."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The page does not contain a three-person meeting example, the names Andrew, Joanne, or Hannah, or the times 4 and 4:30 or 12 and 12:30."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The page does not contain 100 million users."
+        },
+        {
+          "locator": "Training process",
+          "sentence": "The page says the base model was trained on publicly available data and licensed data, and that a loss prediction used models trained with 10,000x less compute. It does not say more data and more computation."
+        },
+        {
+          "locator": "Opening",
+          "sentence": "The image-input sentence links to https://www.bemyeyes.com/ under the visible words single partner."
+        },
+        {
+          "locator": "Page header",
+          "sentence": "The page links to https://arxiv.org/abs/2303.08774 and https://cdn.openai.com/papers/gpt-4-system-card.pdf. The system card was not opened."
+        }
+      ],
+      "supports_claim_ids": ["c11", "c19", "c21", "c22", "c24", "c27", "c29", "c31", "c48"],
+      "contradicts_claim_ids": ["c20", "c25"],
+      "leaves_open_claim_ids": ["c10", "c16", "c17", "c23", "c30", "c44", "c47", "c49"],
+      "claim_note": "c11 is supported for creative; collaborative is absent. c19 and c22: the ~10th and ~90th percentiles are on the Uniform Bar Exam, for GPT-3.5 and GPT-4. c20 is contradicted because that ~90th result is the bar exam, and USABO Semifinal Exam 2020 is 99th–100th for both GPT-4 and GPT-4 (no vision) and 31st–33rd for GPT-3.5. c21: those 31st–33rd and 99th–100th bands are the USABO row, and the 31st–33rd figure is the GPT-3.5 column. c24: the 6 months sentence is about aligning; safer and more aligned is a separate sentence about the beginning of training. c25 is contradicted: the page says the tendency to respond to disallowed content decreased by 82% compared with GPT-3.5, and that sentence does not say less or likely. c27: the page says scores 40% higher on internal adversarial factuality evaluations. c29: over 50 experts, and the domain list is AI alignment risks, cybersecurity, biorisk, trust and safety, and international security; RLHF is named. c31: coming out regularly; cadence is absent. c48: September 2021 is the stated data cutoff for GPT-4. c10, c16, c17, c23, c30, and c49 are absent. c44: only Stripe is named, for an Evals documentation tool. c47: ChatGPT Plus is named with a usage cap and no monthly price. This page date is not published_on."
+    },
+    {
+      "url": "https://arxiv.org/html/2303.08774v6",
+      "tool": "firecrawl_scrape",
+      "title": "GPT-4 Technical Report",
+      "publisher": "arXiv",
+      "retrieved_at": "2026-12-04T18:21:40Z",
+      "capture_path": "captures/open-03-technical-report.json",
+      "sha256": "7b2997541a3b4686f296664e852f093d55d131e3713914c65ca2a2cbfb4fb60e",
+      "facts": [
+        {
+          "locator": "Title block",
+          "sentence": "The page is the GPT-4 Technical Report by OpenAI, labeled arXiv:2303.08774v6 [cs.CL] 04 Mar 2024."
+        },
+        {
+          "locator": "Abstract",
+          "sentence": "The abstract says GPT-4 passes a simulated bar exam with a score around the top 10% of test takers."
+        },
+        {
+          "locator": "Figure 4",
+          "sentence": "The exam table columns are GPT-4, GPT-4 (no vision), and GPT-3.5, and the caption says the reported percentile is the lower end of the range."
+        },
+        {
+          "locator": "Figure 4",
+          "sentence": "Uniform Bar Exam (MBE+MEE+MPT) is 298/400 (~90th) for GPT-4, 298/400 (~90th) for GPT-4 (no vision), and 213/400 (~10th) for GPT-3.5."
+        },
+        {
+          "locator": "Figure 4",
+          "sentence": "USABO Semifinal Exam 2020 is 87/150 (99th–100th) for GPT-4, 87/150 (99th–100th) for GPT-4 (no vision), and 43/150 (31st–33rd) for GPT-3.5."
+        },
+        {
+          "locator": "Appendix",
+          "sentence": "The paper says the GPT-4 USABO runs were done with and without vision. It does not use the phrase gpt4 with vision as a column name."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The paper does not contain the words Biology Olympiad."
+        },
+        {
+          "locator": "Introduction",
+          "sentence": "The paper says GPT-4 generally lacks knowledge of events after the vast majority of its pre-training data cuts off in September 2021, and a footnote says the pre-training and post-training data contain a small amount of more recent data."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The paper does not state a GPT-3.5 knowledge cutoff of September 2021 or of 2021 alone."
+        }
+      ],
+      "supports_claim_ids": ["c19", "c21", "c22", "c48"],
+      "contradicts_claim_ids": ["c20"],
+      "leaves_open_claim_ids": ["c49"],
+      "claim_note": "This URL is different from the announcement. c19 and c22: the ~10th and ~90th figures belong to the Uniform Bar Exam. c21: the 31st–33rd percentile is GPT-3.5 on USABO Semifinal Exam 2020, and the 99th–100th percentile is GPT-4 on that exam. GPT-4 (no vision) is a separate condition and is also 99th–100th on that exam, so the 31st band is not the no-vision score. c20 is contradicted because the ~90th result is the bar exam, and the paper never uses the words Biology Olympiad. c48: the stated GPT-4 cutoff is September 2021 for the vast majority of pre-training data, with a footnote about a small amount of more recent data. c49 is left open: the paper does not state the GPT-3.5 cutoff line. The system-card PDF linked from the announcement was not opened. The 04 Mar 2024 line is this HTML version's arXiv date, not published_on."
+    },
+    {
+      "url": "https://investors.duolingo.com/news-releases/news-release-details/duolingo-max-shows-future-ai-education",
+      "tool": "firecrawl_scrape",
+      "title": "“Duolingo Max” Shows the Future of AI Education",
+      "publisher": "Duolingo, Inc.",
+      "retrieved_at": "2026-12-04T18:21:40Z",
+      "capture_path": "captures/open-04-duolingo.json",
+      "sha256": "fb38fc56b0d4e844b001b0c3aca29bc482d346a21953dac5fdbbb1d81a43d24b",
+      "facts": [
+        {
+          "locator": "Release header",
+          "sentence": "The page is dated Mar 14, 2023, and the subhead is Duolingo Launches New AI Language Features Built On OpenAI's GPT-4."
+        },
+        {
+          "locator": "Lead",
+          "sentence": "The page calls Duolingo a language learning app and says early access to GPT-4 produced two new AI features in a higher subscription tier called Duolingo Max."
+        },
+        {
+          "locator": "Feature list",
+          "sentence": "The two named features are Explain My Answer, for context-specific explanations of a mistake, and Roleplay, for practicing conversation skills with Duolingo's characters in an interactive AI chatbot."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The page does not contain the phrase AI conversation partner or conversation partner."
+        },
+        {
+          "locator": "Body",
+          "sentence": "The page says the app uses custom AI to find the right course level, tailor lessons, and give personalized feedback."
+        },
+        {
+          "locator": "Body",
+          "sentence": "The page says Duolingo puts AI to the test through its Duolingo English Test (DET), a high-stakes English proficiency exam."
+        }
+      ],
+      "supports_claim_ids": ["c33", "c34", "c35"],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [],
+      "claim_note": "c33: Duolingo is a language-learning app using GPT-4. c34: the page says tailored lessons and personalized feedback, and it names the Duolingo English Test. It does not use the phrase personalized lessons. c35: the page names two features, Roleplay and Explain My Answer, in the Duolingo Max tier. Roleplay is the conversation feature. AI conversation partner is not a separate feature name on the page."
+    },
+    {
+      "url": "https://www.bemyeyes.com/news/introducing-be-my-ai-formerly-virtual-volunteer-for-people-who-are-blind-or-have-low-vision-powered-by-openais-gpt-4",
+      "tool": "firecrawl_scrape",
+      "title": "Introducing Be My AI (formerly Virtual Volunteer) for People who are Blind or Have Low Vision, Powered by OpenAI’s GPT-4",
+      "publisher": "Be My Eyes",
+      "retrieved_at": "2026-12-04T18:21:40Z",
+      "capture_path": "captures/open-05-bemyeyes.json",
+      "sha256": "3d94d3ebe05657758c31cd77b12cead65972a186acfc434093964a5f78c6aa1a",
+      "facts": [
+        {
+          "locator": "Article header",
+          "sentence": "The page is dated March 14, 2023, and the publisher is Be My Eyes."
+        },
+        {
+          "locator": "Article title and body",
+          "sentence": "The product name on the page is Be My Eyes. The string beat my eyes does not appear."
+        },
+        {
+          "locator": "Lead",
+          "sentence": "The page announces Be My Eyes Virtual Volunteer, a digital visual assistant powered by OpenAI's GPT-4."
+        },
+        {
+          "locator": "Why Now",
+          "sentence": "The page says Be My Eyes, founded in 2015, connects volunteers with people who are blind or have low vision to assist with everyday tasks."
+        },
+        {
+          "locator": "How it Works",
+          "sentence": "The page says users send images in the app to a Virtual Volunteer that answers questions about the image and gives instantaneous visual assistance, and that if it cannot answer it offers a sighted volunteer."
+        },
+        {
+          "locator": "How it Works",
+          "sentence": "The page gives a refrigerator example in which the Virtual Volunteer identifies ingredients and suggests what can be prepared from them."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The article does not contain red stripe, striped, similar capacity, point a phone, or across the world."
+        },
+        {
+          "locator": "Cover image alt text",
+          "sentence": "The cover-image alt text says one phone displays shirts. It does not state a red-stripe question or an answer that the red stripe one is on the right."
+        }
+      ],
+      "supports_claim_ids": ["c38", "c39", "c40"],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c41", "c42"],
+      "claim_note": "c38: the page describes Be My Eyes as connecting blind and low-vision users with volunteers for everyday tasks, and the GPT-4 feature sends images through the app. It does not say point a phone or across the world. c39: the article includes an ingredients example. c40: the only product name is Be My Eyes, so beat my eyes is not a second product name on this page, and Virtual Volunteer is the GPT-4 visual feature. The page does not say similar capacity. c41 and c42 stay open: the page does not contain the red-stripe clothing question or the quoted answer."
+    }
+  ]
+}
