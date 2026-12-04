@@ -1,0 +1,185 @@
+{
+  "video_id": "0SVgGlFSwCg",
+  "published_on": "2023-03-08",
+  "published_on_note": "The watch-page extract shows both Uploaded at 2023-03-08 and Published at 2023-03-08. Published at is not empty, so published_on is that date. Page metadata datePublished is 2023-03-08T15:00:11-08:00. Storage created_at 2026-09-02 is not a publication date and was not used. The OpenAI announcement's own date is not published_on.",
+  "watch_title": "Build a Chatbot in 15 minutes (Python & Bubble.io no code)",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "14:55",
+  "length_note": "Watch-page Length is 14:55. The title says 15 minutes. The description contents list an outro at 14:50.",
+  "searches_used": 5,
+  "opens_used": 5,
+  "queries": [
+    "OpenAI gpt-3.5-turbo official announcement price versus Davinci",
+    "OpenAI chat completions API reference messages role choices",
+    "Bubble.io API connector plugin official documentation private key header",
+    "Gradio Interface text inputs outputs launch documentation",
+    "OpenAI introducing gpt-3.5-turbo 10x cheaper text-davinci-003 official announcement"
+  ],
+  "searches": [
+    {
+      "query": "OpenAI gpt-3.5-turbo official announcement price versus Davinci",
+      "tool": "tavily_search",
+      "include_domains": ["openai.com"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-01.json",
+      "sha256": "56122f05839f36d74fe655f0bb5b347faf7710a6165334a899b0aa9e96dae780",
+      "note": "Snippets were not used as facts. This search did not name the gpt-3.5-turbo price announcement, so the reserve search was used."
+    },
+    {
+      "query": "OpenAI chat completions API reference messages role choices",
+      "tool": "tavily_search",
+      "include_domains": ["platform.openai.com", "openai.com"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-02.json",
+      "sha256": "f88409185159c13de72eb65db8e1efa6a49237a2d6cf705b36a4e8c2c67bbaf7",
+      "note": "Snippets were not used as facts. The open was the create-chat-completion reference named in the results."
+    },
+    {
+      "query": "Bubble.io API connector plugin official documentation private key header",
+      "tool": "tavily_search",
+      "include_domains": ["bubble.io", "manual.bubble.io"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-03.json",
+      "sha256": "480a352197af7a2ea2d0030e030871fd51e13669a028ca657e160820203f3011",
+      "note": "Snippets were not used as facts. The open was the Bubble Docs authentication page named in the results."
+    },
+    {
+      "query": "Gradio Interface text inputs outputs launch documentation",
+      "tool": "tavily_search",
+      "include_domains": ["gradio.app"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-04.json",
+      "sha256": "b304f05174467b50bfec8632c8c4ec1709c3db84e644110a5e73e3ecf32238bd",
+      "note": "Snippets were not used as facts. The open was the Gradio Interface docs page named in the results."
+    },
+    {
+      "query": "OpenAI introducing gpt-3.5-turbo 10x cheaper text-davinci-003 official announcement",
+      "tool": "tavily_search",
+      "include_domains": ["openai.com"],
+      "exclude_domains": ["wikipedia.org", "pinterest.com", "instagram.com", "tiktok.com", "discord.com"],
+      "capture_path": "captures/search-05.json",
+      "sha256": "0540706bad6a315327b1c09b0fbaded3d425fff40a609b8be52fa9fbb4b36584",
+      "note": "Reserve search, used because search 01 did not name the announcement. Snippets were not used as facts. Tavily's published_date on the hit was not used as the page date."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=0SVgGlFSwCg",
+      "tool": "firecrawl_scrape",
+      "title": "Build a Chatbot in 15 minutes (Python & Bubble.io no code)",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T15:21:07Z",
+      "capture_path": "captures/open-01.md",
+      "sha256": "2bdc17905145e30025679ffbd17251bb4d15465a2cc7d3f1b4952104377adb22",
+      "facts": [
+        {"locator": "Watch-page header", "sentence": "The page title is Build a Chatbot in 15 minutes (Python & Bubble.io no code)."},
+        {"locator": "Watch-page header", "sentence": "Uploaded by Matthew Berman at https://www.youtube.com/@matthew_berman."},
+        {"locator": "Watch-page header", "sentence": "Uploaded at is 2023-03-08 and Published at is 2023-03-08."},
+        {"locator": "Watch-page metadata datePublished", "sentence": "datePublished and uploadDate are 2023-03-08T15:00:11-08:00."},
+        {"locator": "Watch-page header", "sentence": "Length is 14:55 and the category is Science & Technology."},
+        {"locator": "Description", "sentence": "The description says the video shows how to use the new ChatGPT API to build a ChatGPT bot with Python and the no-code solution called Bubble.io."},
+        {"locator": "Description links", "sentence": "The description lists https://platform.openai.com/docs/guides/chat, https://colab.research.google.com/, and https://www.bubble.io."},
+        {"locator": "Description Code", "sentence": "The description contains a JSON object with model gpt-3.5-turbo and messages containing role user and content Hello!."},
+        {"locator": "Description Contents of this video", "sentence": "The description lists 0:00 Intro, 0:30 Python Tutorial, 6:45 No Code Tutorial (Bubble.io), and 14:50 Outro."},
+        {"locator": "Description", "sentence": "The description text does not contain the word Gradio."}
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c49", "c50", "c67", "c68", "c69", "c70"],
+      "claim_note": "Caption claims stay transcript claims. The page states the title, date, length, and description. It does not assert what the caption file says. The description does contain 15 minutes in the title, ChatGPT, Bubble.io, gpt-3.5-turbo, chapters, and a JSON body. It does not contain Gradio."
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "tool": "firecrawl_scrape",
+      "title": "Introducing ChatGPT and Whisper APIs | OpenAI",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T15:21:07Z",
+      "capture_path": "captures/open-02.md",
+      "sha256": "5d76518ae586fc27d07d8c851fcae42eb5a27a70d97e18acf699118549435bb9",
+      "facts": [
+        {"locator": "Page banner", "sentence": "The captured page says Updated: April 24, 2024."},
+        {"locator": "Update on April 24, 2024", "sentence": "The ChatGPT API name has been discontinued, and mentions of the ChatGPT API in this blog refer to the GPT-3.5 Turbo API."},
+        {"locator": "Page tags", "sentence": "The page includes a 2024 tag. The captured text does not show an original publication date."},
+        {"locator": "GPT-3.5 API / Model", "sentence": "The model family released is gpt-3.5-turbo, described as the same model used in the ChatGPT product, priced at $0.002 per 1k tokens, which is 10x cheaper than existing GPT-3.5 models."},
+        {"locator": "GPT-3.5 API / Model", "sentence": "The page says early testers migrate from text-davinci-003 to gpt-3.5-turbo. It does not give a dollar price for text-davinci-003, and it does not call that model the last version."},
+        {"locator": "Opening paragraph", "sentence": "The page says system-wide optimizations achieved a 90% cost reduction for ChatGPT since December, and that those savings are being passed through to API users."},
+        {"locator": "GPT-3.5 API / Bash example", "sentence": "The example request is a curl to https://api.openai.com/v1/chat/completions with Authorization Bearer $OPENAI_API_KEY, Content-Type application/json, model gpt-3.5-turbo, and messages containing role user and content."},
+        {"locator": "ChatGPT upgrades", "sentence": "The page says developers who use gpt-3.5-turbo get the recommended stable model, and that gpt-3.5-turbo-0301 is being released and will be supported through at least June 1st, with gpt-3.5-turbo to be updated to a new stable release in April."},
+        {"locator": "Page text", "sentence": "The captured page does not describe API keys as starting with sk-."}
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c22", "c23", "c26", "c27"],
+      "claim_note": "The page states the model id gpt-3.5-turbo, a $0.002 per 1k token price, a 10x comparison with existing GPT-3.5 models, the name text-davinci-003, and a separate 90% cost reduction for ChatGPT since December. It does not state a 90 price reduction from a DaVinci model, and it does not state what the speaker said. This page date is not published_on."
+    },
+    {
+      "url": "https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create",
+      "tool": "firecrawl_scrape",
+      "title": "Create chat completion | OpenAI API Reference",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T15:21:07Z",
+      "capture_path": "captures/open-03.md",
+      "sha256": "79d157a8e9c0d7dd209bcf0ee9347b55f5ec0692abebb4af788a31411d25d0f7",
+      "facts": [
+        {"locator": "Create chat completion", "sentence": "The method is POST /chat/completions."},
+        {"locator": "Create chat completion example", "sentence": "The curl example posts to https://api.openai.com/v1/chat/completions with Content-Type application/json and Authorization Bearer $OPENAI_API_KEY."},
+        {"locator": "Body parameters messages", "sentence": "The request body has a messages array. Message objects use the key role, with documented values including system, user, assistant, tool, function, and developer. The page does not use a key spelled roll."},
+        {"locator": "ChatCompletionSystemMessageParam", "sentence": "A system message is developer-provided instructions that the model should follow, regardless of messages sent by the user, and its role value is system."},
+        {"locator": "ChatCompletionUserMessageParam", "sentence": "A user message is sent by an end user and contains prompts or additional context, and its role value is user."},
+        {"locator": "Response example", "sentence": "The example response includes id, object, created, and a choices array. Each choice has message, singular, and that message has content. The example path is choices, then message, then content. It does not use a response key named messages."},
+        {"locator": "Returns choices", "sentence": "The schema describes choices as an array of objects that include message, and message.content as the contents of the message."},
+        {"locator": "model parameter", "sentence": "gpt-3.5-turbo is listed as a model id, marked Deprecated, with announced shutdown date 2026-10-23."},
+        {"locator": "Page text", "sentence": "The captured reference does not describe API keys as starting with sk-, and it does not document a path platform.openai.com/docs/introduction. The captured page does not show a publication date."}
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c8", "c11", "c28", "c31", "c33", "c34", "c35", "c47", "c48"],
+      "claim_note": "The page states the current endpoint, the key role, Bearer authorization, and the response path choices.message.content. It does not assert the caption wording, does not say keys start with sk-, and does not document the introduction path the captions name. The example response uses message, singular, not messages."
+    },
+    {
+      "url": "https://manual.bubble.io/help-guides/integrations/api/the-api-connector/authentication",
+      "tool": "firecrawl_scrape",
+      "title": "Authentication | Bubble Docs",
+      "publisher": "Bubble",
+      "retrieved_at": "2026-12-04T15:21:07Z",
+      "capture_path": "captures/open-04.md",
+      "sha256": "c061a38e83435065867fa5c8192c95dfebe9461e29c1979a4081588f2a5dd164",
+      "facts": [
+        {"locator": "Page title and host", "sentence": "The page title is Authentication | Bubble Docs and the host is manual.bubble.io. The page text refers to Bubble and the API Connector. The captured page does not contain hubble."},
+        {"locator": "Private key in header", "sentence": "Private key in header authenticates by including a key in the request header. The key is typically sent in an Authorization header, and many APIs expect a Bearer prefix followed by the key."},
+        {"locator": "Private key in header example", "sentence": "The example header is Authorization: Bearer <token>."},
+        {"locator": "When you'll encounter it", "sentence": "The page says most services that issue an API key or bearer token expect it in the Authorization header, and it names OpenAI as an example."},
+        {"locator": "Setting it up in the API Connector", "sentence": "Selecting Private key in header shows Key name, Private key, and Development key value. Key name is the header name, and most providers use Authorization. If a prefix such as Bearer is expected, it is included before the key, separated by a space. Development key value is an optional key for the development environment."},
+        {"locator": "Page text", "sentence": "The captured page does not document a shared Content-Type application/json header, does not say an API Connector call is used as an action, and does not describe a free Bubble account. Workflow mentions are about not storing keys in on-page workflows and about an OAuth login workflow."}
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c40", "c41", "c44", "c45", "c46"],
+      "claim_note": "The page settles the vendor name Bubble on bubble.io, Private key in header, Authorization, Bearer, and a development key field. It does not state what the speaker said, and it does not state a free-to-test account, a content-type shared header, or use-as-action."
+    },
+    {
+      "url": "https://gradio.app/docs/gradio/interface",
+      "tool": "firecrawl_scrape",
+      "title": "Gradio Interface Docs",
+      "publisher": "Gradio",
+      "retrieved_at": "2026-12-04T15:21:07Z",
+      "capture_path": "captures/open-05.md",
+      "sha256": "9bf59a591445f659b8687f8aa29c2547415dc331106867e0a54d5fddf7e07205",
+      "facts": [
+        {"locator": "Interface", "sentence": "The class is gradio.Interface. The example imports gradio as gr."},
+        {"locator": "Interface description", "sentence": "Interface creates a web demo around a Python function. The three parameters are the function, the input components, and the output components."},
+        {"locator": "inputs and outputs", "sentence": "inputs and outputs accept a Gradio component or a string shortcut."},
+        {"locator": "launch example", "sentence": "The launch example is demo = gr.Interface(reverse, \"text\", \"text\") followed by demo.launch()."},
+        {"locator": "launch description", "sentence": "launch launches a simple web server that serves the demo."},
+        {"locator": "launch inline parameter", "sentence": "The inline display defaults to True in Python notebooks and False otherwise."},
+        {"locator": "Install Gradio from main", "sentence": "The install command on the page is pip install of a wheel URL whose filename is gradio-6.33.0-py3-none-any.whl. The page does not show pip install radio, and it does not show pip install gradio as that command."},
+        {"locator": "Page text", "sentence": "The captured page does not state a package version for the video, and it does not show a publication date."}
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c16", "c17", "c32", "c71"],
+      "claim_note": "The page names the package gradio and shows Interface with text inputs, text outputs, and launch. It does not assert the spoken install line pip install radio, and the wheel version on the current docs is not a version from the captions."
+    }
+  ]
+}
