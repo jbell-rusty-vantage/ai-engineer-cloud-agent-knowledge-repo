@@ -1,0 +1,23 @@
+{
+  "video_id": "Z-c11pV_uvU",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What agent-loop, stop-reason, and multi-agent patterns does Frank Coyle teach from Anthropic's Claude Certified Architect exam, and which of strategy, framework, and tools do the exam materials or Claude Code docs actually document?",
+      "entity_ids": ["p-frank-coyle", "o-anthropic", "prod-cca", "prod-claude-code", "p-boris-cherny", "p-peter-steinberger", "paper-bohm-jacopini-1966", "cs-cca-scenarios", "o-openclaw"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "How does the talk say to configure Claude Code — three levels of Claude markdown, non-interactive continuous integration, and batch — and what do the official docs specify?",
+      "entity_ids": ["prod-claude-code", "prod-message-batches", "o-anthropic", "p-boris-cherny"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What context-isolation, context-fork, and compaction practices does Coyle teach, including the 150,000-token example and Sam Bagwell's unresolved compression handout, and what do Claude Code docs say about compaction?",
+      "entity_ids": ["prod-claude-code", "p-sam-bagwell", "o-anthropic"],
+      "depends_on": []
+    }
+  ]
+}
