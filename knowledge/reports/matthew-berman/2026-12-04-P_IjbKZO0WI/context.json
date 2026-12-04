@@ -1,0 +1,498 @@
+{
+  "video_id": "P_IjbKZO0WI",
+  "published_on": "2023-03-22",
+  "published_on_note": "Taken from the watch page only. The rendered header says Uploaded at 2023-03-22 and leaves Published at blank. metadata datePublished and uploadDate are both 2023-03-22T07:47:06-07:00. That video date is distinct from the Gen-2 byline Feb 2023 and from the paper identifier 2303.10130, which the paper HTML does not print as a calendar day.",
+  "watch_title": "The Craziest Week in AI - The World is Changed Forever",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "15:37",
+  "searches_used": 4,
+  "opens_used": 5,
+  "queries": [
+    "OpenAI research paper economic impact of large language models on US jobs GPTs 80 percent workforce",
+    "Adobe Firefly generative AI official announcement context-aware image generation beta",
+    "Runway Gen-2 official announcement text to video modes",
+    "Google Bard official announcement lightweight LaMDA waitlist drafts"
+  ],
+  "searches": [
+    {
+      "query": "OpenAI research paper economic impact of large language models on US jobs GPTs 80 percent workforce",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-01-jobs.json",
+      "sha256": "09628b21d2b49b83991a544511209d63b95f8b50a1b5a88be4b6c954de3b704c",
+      "chosen_url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "note": "Snippets were not recorded as facts. The capture stores the Tavily result URLs, titles, scores, ids, and request id. The result list also included https://openai.com/index/gpts-are-gpts and https://openai.com/research/gpts-are-gpts. Those OpenAI URLs were not opened. The authors' paper HTML was opened because the rubric labels are in the paper body."
+    },
+    {
+      "query": "Adobe Firefly generative AI official announcement context-aware image generation beta",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-02-firefly.json",
+      "sha256": "21e0fc5c976d0ee112f84e0313c6a8c1bf63ba204b5cbe7b8b9f80bc5853a386",
+      "chosen_url": "https://www.adobe.com/sensei/generative-ai/firefly.html",
+      "note": "Snippets were not recorded as facts. The search identified an Adobe-hosted announcement at https://news.adobe.com/news/news-details/2023/adobe-unveils-firefly-a-family-of-new-creative-generative-ai. That announcement URL was not opened. The open used the adobe.com product URL named in the watch-page description."
+    },
+    {
+      "query": "Runway Gen-2 official announcement text to video modes",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-03-gen2.json",
+      "sha256": "b71d8e74a96bb5e1bd168082a5ce3aca4eb6964e0bd35937bfca7ba14a838caf",
+      "chosen_url": "https://runway.com/research/gen-2",
+      "note": "Snippets were not recorded as facts. No runwayml.com URL appeared in this result list. The Runway-hosted lead was https://runway.com/research/gen-2. The open requested https://research.runwayml.com/gen2, the URL in the watch-page description, and that request resolved to the runway.com research page."
+    },
+    {
+      "query": "Google Bard official announcement lightweight LaMDA waitlist drafts",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-04-bard.json",
+      "sha256": "fb1529b335c47eb5094e5a7a62f9b38fa16983e59cb277b375a9b122f02155e4",
+      "chosen_url": null,
+      "note": "Snippets were not recorded as facts. None of the ten result URLs is a Google-hosted page or bard.google.com, so no blog URL was selected and none of these results was opened. Open 5 remained https://bard.google.com/."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=P_IjbKZO0WI",
+      "final_url": "https://www.youtube.com/watch?v=P_IjbKZO0WI",
+      "tool": "firecrawl_scrape",
+      "title": "The Craziest Week in AI - The World is Changed Forever",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T21:22:43Z",
+      "capture_path": "captures/open-01-youtube.json",
+      "sha256": "1b701021821686c7b7038a4227b7ffa69c6b8f3cb1280951b8da6c8875c11709",
+      "facts": [
+        {
+          "locator": "markdown h1 and og:title",
+          "sentence": "The watch-page title is The Craziest Week in AI - The World is Changed Forever."
+        },
+        {
+          "locator": "metadata title",
+          "sentence": "The document title is The Craziest Week in AI - The World is Changed Forever - YouTube."
+        },
+        {
+          "locator": "markdown Uploaded by",
+          "sentence": "The page says the video was uploaded by Matthew Berman and links the channel https://www.youtube.com/@matthew_berman."
+        },
+        {
+          "locator": "markdown header",
+          "sentence": "The rendered header says Uploaded at 2023-03-22, and the Published at field is blank."
+        },
+        {
+          "locator": "metadata datePublished",
+          "sentence": "datePublished is 2023-03-22T07:47:06-07:00."
+        },
+        {
+          "locator": "metadata uploadDate",
+          "sentence": "uploadDate is 2023-03-22T07:47:06-07:00."
+        },
+        {
+          "locator": "markdown Length and metadata duration",
+          "sentence": "The length is 15:37 and duration is PT15M37S."
+        },
+        {
+          "locator": "description paragraph",
+          "sentence": "The description says the video reviews Google's answer to ChatGPT called Google Bard AI, Apple building GPT tech into Siri, Runway releasing Gen2 text to video, Adobe Firefly as an answer to Midjourney, and research from OpenAI about AI's threat to jobs, plus two tools for text-to-video and 2D to 3D images."
+        },
+        {
+          "locator": "description Links",
+          "sentence": "The description links Adobe Firefly at https://www.adobe.com/sensei/generative-ai/firefly.html, Runway Gen2 at https://research.runwayml.com/gen2, Sam Altman's Full Interview at https://www.youtube.com/watch?v=mL5wI3tkXkw, OpenAI Job Impact Report at https://openai.com/research/gpts-are-gpts, Text-to-Video Tool at https://huggingface.co/spaces/damo-vilab/modelscope-text-to-video-synthesis, and 2D to 3D Tool at https://zero123.cs.columbia.edu/."
+        },
+        {
+          "locator": "description Links",
+          "sentence": "The description link list does not include bard.google.com."
+        }
+      ]
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "final_url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "tool": "firecrawl_scrape",
+      "title": "GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models",
+      "publisher": "arXiv HTML via ar5iv",
+      "retrieved_at": "2026-12-04T21:23:45Z",
+      "capture_path": "captures/open-02-jobs.json",
+      "sha256": "776cf8123490e95ddae84da72103ff2ea3febad8d38120e18ce2ea32afa3d216",
+      "facts": [
+        {
+          "locator": "title",
+          "sentence": "The paper title is GPTs are GPTs: An Early Look at the Labor Market Impact Potential of Large Language Models, and the page title includes the identifier 2303.10130."
+        },
+        {
+          "locator": "author block",
+          "sentence": "The authors are Tyna Eloundou (OpenAI), Sam Manning (OpenAI and OpenResearch), Pamela Mishkin (OpenAI), and Daniel Rock (University of Pennsylvania)."
+        },
+        {
+          "locator": "abstract",
+          "sentence": "Our findings reveal that around 80% of the U.S. workforce could have at least 10% of their work tasks affected by the introduction of LLMs, while approximately 19% of workers may see at least 50% of their tasks impacted."
+        },
+        {
+          "locator": "abstract",
+          "sentence": "The projected effects span all wage levels, with higher-income jobs potentially facing greater exposure to LLM capabilities and LLM-powered software."
+        },
+        {
+          "locator": "section 1",
+          "sentence": "At their limit, these trends suggest a world where LLMs may be capable of executing any task typically performed at a computer."
+        },
+        {
+          "locator": "results",
+          "sentence": "Based on the beta values, the page estimates that 80% of workers belong to an occupation with at least 10% of its tasks exposed to LLMs, while 19% of workers are in an occupation where over half of its tasks are labeled as exposed."
+        },
+        {
+          "locator": "wage figure text",
+          "sentence": "Both human and GPT-4 assessments indicate that higher wage occupations tend to be more exposed to LLMs."
+        },
+        {
+          "locator": "exposure summary",
+          "sentence": "No exposure (E0) is defined as no or minimal reduction in time, or a decrease in quality. Direct exposure (E1) means using the LLM via ChatGPT or the OpenAI playground can decrease the time required by at least half. LLM+ Exposed (E2) means the LLM alone would not cut the time by at least half, but additional software on top of the LLM could. The page says image capabilities are categorized separately as E3, and that E2 and E3 are combined for the analyses."
+        },
+        {
+          "locator": "appendix A.1 headings",
+          "sentence": "The appendix headings are E0 – No exposure, E1 – Direct exposure, E2 – Exposure by LLM-powered applications, and E3 – Exposure given image capabilities."
+        },
+        {
+          "locator": "appendix E0",
+          "sentence": "If a task requires a high degree of human interaction (for example, in person demonstrations) then it should be classified as E0."
+        },
+        {
+          "locator": "appendix E1",
+          "sentence": "Label tasks E1 if direct access to the LLM through an interface like ChatGPT or the OpenAI playground alone can reduce the time it takes to complete the task with equivalent quality by at least half."
+        },
+        {
+          "locator": "appendix E2",
+          "sentence": "Label tasks E2 if access to the LLM alone may not reduce the time by at least half, but additional software developed on top of the LLM could."
+        },
+        {
+          "locator": "appendix annotation example",
+          "sentence": "An E0 example says more than half of the task requires hands or other embodiment."
+        },
+        {
+          "locator": "page text search",
+          "sentence": "The opened HTML does not contain the words livelihood, walking, or should not, and it does not print a calendar publication date."
+        }
+      ]
+    },
+    {
+      "url": "https://www.adobe.com/sensei/generative-ai/firefly.html",
+      "final_url": "https://www.adobe.com/products/firefly.html",
+      "tool": "firecrawl_scrape",
+      "title": "Adobe Firefly - Free Generative AI for Creatives",
+      "publisher": "Adobe",
+      "retrieved_at": "2026-12-04T21:23:50Z",
+      "capture_path": "captures/open-03-firefly.json",
+      "sha256": "db40026cecc23de4c39c77fb513437f8d3fb81a82faa564ea06f6236a4b91463",
+      "facts": [
+        {
+          "locator": "metadata sourceURL and url",
+          "sentence": "The request to https://www.adobe.com/sensei/generative-ai/firefly.html returned the page whose metadata url is https://www.adobe.com/products/firefly.html."
+        },
+        {
+          "locator": "FAQ What is Adobe Firefly?",
+          "sentence": "Adobe Firefly is an AI-powered creative studio that helps you create and edit images, videos, audio, and vector graphics from simple text prompts."
+        },
+        {
+          "locator": "FAQ What can you create with Adobe Firefly?",
+          "sentence": "The page says you can create high-resolution images and vector graphics, video clips from text or still images, sound effects, music, and speech, and audio and video translations in over 20 languages, and that you can use Generative Fill, Generative Expand, and Prompt to Edit."
+        },
+        {
+          "locator": "Generate and refine images",
+          "sentence": "The page says to describe what you are picturing and create it from scratch, and it offers remove distractions, crop and expand, and upscale."
+        },
+        {
+          "locator": "quick action label",
+          "sentence": "The page includes an Expand image action."
+        },
+        {
+          "locator": "Adjust any part of your pic",
+          "sentence": "The page says the image editor identifies an object and gives precise control over edits, with the example of swapping an outfit while keeping the model, lighting, and setting the same."
+        },
+        {
+          "locator": "Firefly Design",
+          "sentence": "Firefly Design is described as creating vector, print, raster, 3D and motion on one canvas."
+        },
+        {
+          "locator": "plan features",
+          "sentence": "A plan feature line says Firefly Graph (beta) to build AI-integrated workflows."
+        },
+        {
+          "locator": "FAQ Is Adobe Firefly free to use?",
+          "sentence": "The page says Adobe has a free plan with free daily generations, and that paid subscriptions add access and generative credits."
+        },
+        {
+          "locator": "page text search",
+          "sentence": "The opened page does not contain Midjourney, context-aware, texture, font, poster, banner, or photoreal, and it does not describe a product-wide beta waitlist."
+        }
+      ]
+    },
+    {
+      "url": "https://research.runwayml.com/gen2",
+      "final_url": "https://runway.com/research/gen-2",
+      "tool": "firecrawl_scrape",
+      "title": "Gen-2 | Runway Research",
+      "publisher": "Runway",
+      "retrieved_at": "2026-12-04T21:23:52Z",
+      "capture_path": "captures/open-04-gen2.json",
+      "sha256": "561a699944a9a55015b2eb6023d9aa080f9a89966a7fd82d8da686db9e629c8a",
+      "facts": [
+        {
+          "locator": "metadata sourceURL and url",
+          "sentence": "The request to https://research.runwayml.com/gen2 returned the page whose metadata url is https://runway.com/research/gen-2."
+        },
+        {
+          "locator": "title and byline",
+          "sentence": "The heading is Gen-2: Generate novel videos with text, images or video clips, and the byline reads Anastasis Germanidis Feb 2023."
+        },
+        {
+          "locator": "intro",
+          "sentence": "Gen-2 is a multimodal AI system that can generate novel videos with text, images or video clips."
+        },
+        {
+          "locator": "Mode 01",
+          "sentence": "Mode 01 Text to Video says to synthesize videos using nothing but a text prompt, and one driving prompt is The late afternoon sun peeking through the window of a New York City loft."
+        },
+        {
+          "locator": "other driving prompt",
+          "sentence": "Another driving prompt on the page is Top-down-drone-shot of icebergs with muted colors."
+        },
+        {
+          "locator": "Mode 02",
+          "sentence": "Mode 02 Text + Image to Video says to generate a video using a driving image and a text prompt, and the driving prompt is A low angle shot of a man walking down a street, illuminated by the neon signs of the bars around him."
+        },
+        {
+          "locator": "Mode 03",
+          "sentence": "Mode 03 Image to Video says to generate video using just a driving image (Variations Mode)."
+        },
+        {
+          "locator": "Mode 04",
+          "sentence": "Mode 04 Stylization says to transfer the style of any image or prompt to every frame of your video."
+        },
+        {
+          "locator": "Mode 05",
+          "sentence": "Mode 05 Storyboard says to turn mockups into fully stylized and animated renders."
+        },
+        {
+          "locator": "Mode 06",
+          "sentence": "Mode 06 Mask says to apply stylization selectively to specific regions of your video while leaving the rest unchanged."
+        },
+        {
+          "locator": "Mode 07",
+          "sentence": "Mode 07 Render says to turn untextured renders into realistic outputs by applying an input image or prompt."
+        },
+        {
+          "locator": "Mode 08",
+          "sentence": "Mode 08 Customization says to unleash the full power of Gen-2 by customizing the model for even higher fidelity results."
+        },
+        {
+          "locator": "call to action",
+          "sentence": "The page links Try Gen-2 in Runway at https://app.runwayml.com/ai-tools/gen-2 and also shows Login."
+        },
+        {
+          "locator": "footer",
+          "sentence": "Discord appears only as a footer social link to http://discord.gg/invite/runwayml. The page does not say to apply, join Discord, and wait for Gen-2 access."
+        }
+      ]
+    },
+    {
+      "url": "https://bard.google.com/",
+      "final_url": "https://gemini.google.com/app",
+      "tool": "firecrawl_scrape",
+      "title": "Google Gemini",
+      "publisher": "Google",
+      "retrieved_at": "2026-12-04T21:23:54Z",
+      "capture_path": "captures/open-05-bard.json",
+      "sha256": "e0a428e17055cf2eb4f0727b8089ddfa06bfbac04e93b5384719722c31da2d8c",
+      "facts": [
+        {
+          "locator": "metadata sourceURL and url",
+          "sentence": "The request to https://bard.google.com/ returned a page whose metadata url is https://gemini.google.com/app and whose og:url is https://gemini.google.com."
+        },
+        {
+          "locator": "title and heading",
+          "sentence": "The page title is Google Gemini and the heading is Hi, I'm Gemini. Where should we start?"
+        },
+        {
+          "locator": "footer line",
+          "sentence": "The page says Gemini is AI and can make mistakes."
+        },
+        {
+          "locator": "page text",
+          "sentence": "The page that loaded does not use the names Bard, Bart, or googlebard, does not call the model a lightweight or optimized LaMDA or Lambda, does not state a draft count, and does not describe a waitlist."
+        },
+        {
+          "locator": "sign-in controls",
+          "sentence": "The page offers Sign in and does not show a join-waitlist control."
+        }
+      ]
+    }
+  ],
+  "claim_effects": [
+    {
+      "topic": "Watch-page title versus the order-file title",
+      "claim_ids": [
+        "c156"
+      ],
+      "effect": "supports",
+      "url": "https://www.youtube.com/watch?v=P_IjbKZO0WI",
+      "detail": "The watch-page title matches the order-file title The Craziest Week in AI - The World is Changed Forever. The metadata title adds - YouTube. c156 is about the caption file, which this comparison does not reopen."
+    },
+    {
+      "topic": "Uploaded at, Published at, datePublished, and uploadDate",
+      "claim_ids": [
+        "c146"
+      ],
+      "effect": "supports",
+      "url": "https://www.youtube.com/watch?v=P_IjbKZO0WI",
+      "detail": "The watch page dates the video 2023-03-22. Uploaded at is 2023-03-22, Published at is blank, and datePublished and uploadDate are both 2023-03-22T07:47:06-07:00. c146 remains a statement about the transcript. These video dates are not the paper identifier and not the Gen-2 byline."
+    },
+    {
+      "topic": "Description links for Firefly, Gen-2, the jobs page, Hugging Face, and Columbia",
+      "claim_ids": [
+        "c94",
+        "c118",
+        "c143"
+      ],
+      "effect": "supports",
+      "url": "https://www.youtube.com/watch?v=P_IjbKZO0WI",
+      "detail": "The description links the Adobe Firefly product URL, research.runwayml.com/gen2, openai.com/research/gpts-are-gpts, the Hugging Face modelscope text-to-video space, and zero123.cs.columbia.edu. It names Google Bard in the prose and does not link bard.google.com. Those Hugging Face and Columbia URLs were not opened."
+    },
+    {
+      "topic": "80 percent / at least 10 percent workforce sentence",
+      "claim_ids": [
+        "c103"
+      ],
+      "effect": "supports",
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "detail": "The abstract says around 80% of the U.S. workforce could have at least 10% of their work tasks affected by the introduction of LLMs. A later results sentence says 80% of workers belong to an occupation with at least 10% of its tasks exposed to LLMs. The opened page does not use the caption's exact pairing approximately 80 percent with introduction of GPTs. The OpenAI-hosted page that the description links was not opened."
+    },
+    {
+      "topic": "around 19 percent / at least 50 percent sentence",
+      "claim_ids": [
+        "c104"
+      ],
+      "effect": "supports",
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "detail": "The abstract says approximately 19% of workers may see at least 50% of their tasks impacted. The results section also says 19% of workers are in an occupation where over half of its tasks are labeled as exposed."
+    },
+    {
+      "topic": "computer-task sentence",
+      "claim_ids": [
+        "c105"
+      ],
+      "effect": "supports",
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "detail": "The page says: At their limit, these trends suggest a world where LLMs may be capable of executing any task typically performed at a computer. The caption sentence omits At their limit and a world where."
+    },
+    {
+      "topic": "labels E1, E2, E3, and e0",
+      "claim_ids": [
+        "c108",
+        "c109",
+        "c110",
+        "c111",
+        "c112"
+      ],
+      "effect": "supports",
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "detail": "The page uses E0, E1, E2, and E3. E0 is no exposure. E1 is direct exposure. E2 is exposure by LLM-powered applications, meaning software on top of the LLM. E3 is exposure given image capabilities. The caption writes the zero label as e0; the page writes E0."
+    },
+    {
+      "topic": "no-exposure examples and should-not decisions",
+      "claim_ids": [
+        "c113",
+        "c114",
+        "c115"
+      ],
+      "effect": "open",
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "detail": "The page supports a high degree of human interaction as an E0 case and gives a hands-or-embodiment example. It does not say walking, reviewing visuals in detail, livelihood, or that the paper says models should not do those tasks."
+    },
+    {
+      "topic": "highest-paying jobs",
+      "claim_ids": [
+        "c9",
+        "c116"
+      ],
+      "effect": "open",
+      "url": "https://ar5iv.labs.arxiv.org/html/2303.10130",
+      "detail": "The page says higher-income jobs may face greater exposure and that higher wage occupations tend to be more exposed. It does not say the highest paying jobs are all at risk."
+    },
+    {
+      "topic": "whether Adobe calls Firefly a Midjourney competitor",
+      "claim_ids": [
+        "c4",
+        "c13",
+        "c16"
+      ],
+      "effect": "open",
+      "url": "https://www.adobe.com/products/firefly.html",
+      "detail": "The Adobe page that loaded does not call Firefly a Midjourney competitor and does not mention Midjourney. The watch-page description, which is the creator's text, does call Adobe Firefly an answer to Midjourney."
+    },
+    {
+      "topic": "Firefly demo features the Adobe page actually shows",
+      "claim_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c22",
+        "c25",
+        "c26",
+        "c27",
+        "c29",
+        "c30",
+        "c31",
+        "c33"
+      ],
+      "effect": "open",
+      "url": "https://www.adobe.com/products/firefly.html",
+      "detail": "Supports an expand feature and vector graphics: the page names Generative Expand, an Expand image action, crop and expand, and vector graphics from text prompts, and it lists 3D as one medium on the Firefly Design canvas. It does not show the narrated context-aware highlight-and-replace demo, custom brushes and textures, a theme change or snowy cabin, posters and banners, readable in-image text, or letter-N 3D-to-photoreal examples. Beta appears only as Firefly Graph (beta). The page also offers a free plan rather than a waitlist. Those missing demo lines stay open."
+    },
+    {
+      "topic": "Gen-2 modes versus the modes in the summary",
+      "claim_ids": [
+        "c42",
+        "c43",
+        "c44",
+        "c45",
+        "c48",
+        "c49",
+        "c51",
+        "c53",
+        "c54",
+        "c56",
+        "c57"
+      ],
+      "effect": "supports",
+      "url": "https://runway.com/research/gen-2",
+      "detail": "The page names Text to Video, Text + Image to Video, Image to Video, Stylization, Storyboard, Mask, Render, and Customization. The loft prompt and the neon-street prompt match the summary. The aerial-mountain prompt, the beach skyline, the volcanic-superhero stylization, the notebook storyboard, the spotted-dog mask, and the diving-man render are not in the page text. Mask is described as selective stylization, not as the dog prompt. Customization is described as customizing the model for higher fidelity, which the captions do not describe."
+    },
+    {
+      "topic": "Gen-2 access steps",
+      "claim_ids": [
+        "c39",
+        "c40",
+        "c58"
+      ],
+      "effect": "open",
+      "url": "https://runway.com/research/gen-2",
+      "detail": "The page does not say sign up, apply, join Discord, and wait. It links Try Gen-2 in Runway and Login. Discord is a footer social link. The Feb 2023 byline is not a statement that Gen-2 was announced in the week of 2023-03-22."
+    },
+    {
+      "topic": "whether the opened Bard page calls the model a lightweight optimized LaMDA, states a draft count, or describes a waitlist",
+      "claim_ids": [
+        "c73",
+        "c75",
+        "c82",
+        "c83",
+        "c84",
+        "c85",
+        "c87",
+        "c88",
+        "c89",
+        "c94",
+        "c95",
+        "c151",
+        "c152"
+      ],
+      "effect": "open",
+      "url": "https://gemini.google.com/app",
+      "detail": "bard.google.com resolved to Gemini. The page received does not call the model a lightweight optimized LaMDA or Lambda, does not state three or more drafts, and does not describe a waitlist. It says Gemini is AI and can make mistakes, which is not the Bard homepage sentence about large language models and feedback helping Bart improve."
+    }
+  ]
+}
