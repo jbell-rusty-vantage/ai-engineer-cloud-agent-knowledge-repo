@@ -1,0 +1,23 @@
+{
+  "video_id": "7vn4WpqNpck",
+  "directions": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What do primary pages establish about the coding-agent refactor Denys Linkov describes: Cursor with o3, Claude Sonnet 4.6, Claude Opus 4.8, GPT-5.5, plan mode, and the Wisedocs monorepo outcome?",
+      "entity_ids": ["e1", "o1", "o2", "o3", "o4", "o5", "o10", "p1", "p2", "p3", "m1", "m2", "m3", "m4", "c1", "c2", "c3", "b2", "lib1", "repo1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do the METR long-task paper and the time-horizons page measure at the 50, 80, and 99 percent horizons, and which of those figures does talk 7vn4WpqNpck actually state?",
+      "entity_ids": ["o7", "paper1", "b1", "m5"],
+      "depends_on": []
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "question": "What strategy, framework, and tools does the talk give for Wisedocs' orchestrator evaluation, and what do Temporal's own docs establish about activities and workflows?",
+      "entity_ids": ["o1", "o8", "o9", "p4", "p5", "b3", "lib1"],
+      "depends_on": []
+    }
+  ]
+}
