@@ -1,0 +1,453 @@
+{
+  "video_id": "fztmr6WtsOU",
+  "published_on": "2023-03-11",
+  "published_on_note": "Published at is empty on the watch page. Uploaded at is 2023-03-11. datePublished and uploadDate are both 2023-03-11T15:38:36-08:00. published_on is that calendar date. Storage created_at was not used. The announcement page shows Updated April 24, 2024 and does not show an original publication date. That page date is not published_on.",
+  "watch_title": "New ChatGPT API 4.0 TURBO is LIVE 🤩 🚨 Setup and Walkthrough",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "17:06",
+  "length_note": "Watch-page Length is 17:06. Metadata duration is PT17M6S. The description outro chapter is 16:44.",
+  "searches_used": 5,
+  "opens_used": 5,
+  "queries": [
+    "Introducing ChatGPT and Whisper APIs gpt-3.5-turbo",
+    "OpenAI usage policies economic harm dating political campaigning historical public figures",
+    "tokens roughly four characters three-fourths of an English word hamburger 2048",
+    "openai quickstart python flask suggest three names for an animal that is a superhero",
+    "github.com/openai/openai-quickstart-python flask app.py"
+  ],
+  "searches": [
+    {
+      "query": "Introducing ChatGPT and Whisper APIs gpt-3.5-turbo",
+      "tool": "tavily_search",
+      "include_domains": [
+        "openai.com"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-01.json",
+      "sha256": "96089b2a927bcfbe3b524e3476683e0d105662969917a3911ee41f2996fabf07",
+      "note": "Snippets were not used as facts. The open was https://openai.com/index/introducing-chatgpt-and-whisper-apis."
+    },
+    {
+      "query": "OpenAI usage policies economic harm dating political campaigning historical public figures",
+      "tool": "tavily_search",
+      "include_domains": [
+        "openai.com",
+        "platform.openai.com"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-02.json",
+      "sha256": "a5440df222f2edb8c063cb647434f25a7495d48285a95d26f4258955aa7b9171",
+      "note": "Snippets were not used as facts. The open was https://openai.com/policies/usage-policies. The help-center, elections, and model-spec URLs were not opened."
+    },
+    {
+      "query": "tokens roughly four characters three-fourths of an English word hamburger 2048",
+      "tool": "tavily_search",
+      "include_domains": [
+        "platform.openai.com",
+        "openai.com"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-03.json",
+      "sha256": "5c6958e66c2f80aecb9fbc7b1985bd02fad6cd09c023b93e13f60722ce39f901",
+      "note": "Snippets were not used as facts. Every result was the tokenizer page. The open was https://platform.openai.com/tokenizer. No separate hamburger or 2048 URL was in the results."
+    },
+    {
+      "query": "openai quickstart python flask suggest three names for an animal that is a superhero",
+      "tool": "tavily_search",
+      "include_domains": [
+        "github.com"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-04.json",
+      "sha256": "d2f3453e8c32cee0bad36db669d385582b48fbe80392db32e832f58de05704cf",
+      "note": "Snippets were not used as facts. This search did not name github.com/openai/openai-quickstart-python. Third-party repositories were not opened. The reserve search was used."
+    },
+    {
+      "query": "github.com/openai/openai-quickstart-python flask app.py",
+      "tool": "tavily_search",
+      "include_domains": [],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-05.json",
+      "sha256": "e66a86570cfd8c4f37235e46cb797fb7cf3624f705c8d7b2488ee24f1ad3ee41",
+      "note": "Reserve search with no include_domains, used because search 4 did not name the official repository. Snippets were not used as facts. The open was https://github.com/openai/openai-quickstart-python."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=fztmr6WtsOU",
+      "tool": "firecrawl_scrape",
+      "title": "New ChatGPT API 4.0 TURBO is LIVE 🤩 🚨 Setup and Walkthrough",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T17:25:44Z",
+      "capture_path": "captures/open-01.md",
+      "sha256": "94da5052d6480eb4e78cf51a4886d52b2eb789fae8a3b514ad09eaba941cf704",
+      "facts": [
+        {
+          "locator": "Watch-page header",
+          "sentence": "The page title is New ChatGPT API 4.0 TURBO is LIVE 🤩 🚨 Setup and Walkthrough."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "The title contains 4.0. The title does not contain the contiguous strings GPT-4, gpt4, gpt-4, or GPT4."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded by Matthew Berman at https://www.youtube.com/@matthew_berman."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded at is 2023-03-11 and Published at is empty."
+        },
+        {
+          "locator": "Watch-page metadata",
+          "sentence": "datePublished and uploadDate are 2023-03-11T15:38:36-08:00. Duration is PT17M6S."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Length is 17:06. At retrieval the view count is 2833 and the like count is 66. The category is Science & Technology."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description reviews the ChatGPT API by OpenAI, names tokens, endpoints, a Python tutorial application, and the Whisper API. The description body does not contain 4.0, GPT-4, or gpt4, and it states no price."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The description Links list prints https://openai.com/blog/introducing-chatgpt-and-whisper-apis, https://platform.openai.com/docs/guides/chat, and https://platform.openai.com/playground."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The description does not print a tokenizer URL."
+        },
+        {
+          "locator": "Description",
+          "sentence": "Other description URLs include https://forwardfuture.ai/, the channel, Twitter, Discord, Patreon, a sponsorship short link, and Amazon affiliate links for the workstation list."
+        }
+      ],
+      "supports_claim_ids": [
+        "c116"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c176",
+        "c177",
+        "c178",
+        "c179",
+        "c180",
+        "c57"
+      ],
+      "claim_note": "c116 matches the playground URL in the description. c57 says he will link the tokenizer. The description does not print a tokenizer URL, which is c195, and that absence does not contradict the sentence that he said he would link it. c176 through c180 are claims about the caption file. The watch title contains 4.0. The description body does not contain 4.0, GPT-4, or gpt4. The description was not treated as the caption file. The saved capture's keyword annotation was not kept as a fact because the raw tag list is not in the capture."
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis",
+      "tool": "firecrawl_scrape",
+      "title": "Introducing ChatGPT and Whisper APIs | OpenAI",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T17:25:44Z",
+      "capture_path": "captures/open-02.md",
+      "sha256": "389382aea40cae53eb2c6df0d93e3bd5c7e8bada5c70af574ddbfb217acb3a03",
+      "facts": [
+        {
+          "locator": "Page banner",
+          "sentence": "The page says Updated: April 24, 2024. The captured text does not show an original publication date."
+        },
+        {
+          "locator": "Update on April 24, 2024",
+          "sentence": "The ChatGPT API name has been discontinued, and mentions of the ChatGPT API in this blog refer to the GPT-3.5 Turbo API."
+        },
+        {
+          "locator": "Title",
+          "sentence": "The page title is Introducing ChatGPT and Whisper APIs. The heading is Introducing APIs for GPT-3.5 Turbo and Whisper."
+        },
+        {
+          "locator": "Opening paragraph",
+          "sentence": "The page says system-wide optimizations achieved a 90% cost reduction for ChatGPT since December, and that those savings are being passed through to API users."
+        },
+        {
+          "locator": "Opening paragraph",
+          "sentence": "The page describes Whisper as speech-to-text and names the open-source Whisper large-v2 model."
+        },
+        {
+          "locator": "GPT-3.5 API / Model",
+          "sentence": "The model family released is gpt-3.5-turbo, described as the same model used in the ChatGPT product, priced at $0.002 per 1k tokens, which is 10x cheaper than existing GPT-3.5 models."
+        },
+        {
+          "locator": "GPT-3.5 API / Model",
+          "sentence": "The price sentence includes a dollar sign and writes 1k. The page says early testers migrate from text-davinci-003 to gpt-3.5-turbo. It does not say turbo is the same as DaVinci at 90 percent less cost."
+        },
+        {
+          "locator": "Early users / Snap",
+          "sentence": "Snap Inc., the creator of Snapchat, introduced My AI for Snapchat+. My AI is a friendly, customizable chatbot that offers recommendations and can write a haiku for friends."
+        },
+        {
+          "locator": "Early users / Quizlet",
+          "sentence": "Quizlet is introducing Q-Chat, a fully-adaptive AI tutor that engages students with adaptive questions based on relevant study materials. The page does not say Q-Chat is a tutor for languages."
+        },
+        {
+          "locator": "Early users / Instacart",
+          "sentence": "Instacart is augmenting the Instacart app so customers can ask about food and get shoppable answers. The examples are How do I make great fish tacos? and What's a healthy lunch for my kids? The product name is Ask Instacart. The page does not say affordable lunch options."
+        },
+        {
+          "locator": "Early users / Shop",
+          "sentence": "Shop is Shopify's consumer app. GPT-3.5 API powers Shop's new shopping assistant. When shoppers search for products, the shopping assistant makes personalized recommendations based on their requests. Shop's new AI-powered shopping assistant will streamline in-app shopping by scanning millions of products to quickly find what buyers are looking for or help them discover something new."
+        },
+        {
+          "locator": "Early users / Speak",
+          "sentence": "The page also names Speak, an English language-learning app already using the Whisper API. The captions do not mention Speak."
+        },
+        {
+          "locator": "Whisper API",
+          "sentence": "The Whisper API large-v2 model is priced at $0.006 per minute. The example model id is whisper-1."
+        },
+        {
+          "locator": "ChatGPT upgrades",
+          "sentence": "The page says gpt-3.5-turbo-0301 is being released and will be supported through at least June 1st."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The captured page does not contain an ice-cream tagline, a 2048-token limit, or a hamburger token split."
+        }
+      ],
+      "supports_claim_ids": [
+        "c10",
+        "c13",
+        "c15",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c24",
+        "c25",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c33",
+        "c34"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c4",
+        "c5",
+        "c23",
+        "c26",
+        "c39",
+        "c40",
+        "c47",
+        "c51",
+        "c60"
+      ],
+      "claim_note": "The 90% sentence is a cost reduction for ChatGPT since December, passed through to API users. The $0.002 price is 10x cheaper than existing GPT-3.5 models. The page gives the new chat model the name gpt-3.5-turbo and says it is the same model used in the ChatGPT product. It does not say that model is DaVinci at 90 percent less cost. Q-Chat is a fully-adaptive AI tutor, not described as a language tutor. Instacart's lunch example is a healthy lunch for kids, not affordable lunch options. This page date is not published_on."
+    },
+    {
+      "url": "https://openai.com/policies/usage-policies",
+      "tool": "firecrawl_scrape",
+      "title": "Usage policies | OpenAI",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T17:25:44Z",
+      "capture_path": "captures/open-03.md",
+      "sha256": "3b7549acf512235a5743e27b418034dad29bb184889c3c5f1787e86e4428e733",
+      "facts": [
+        {
+          "locator": "Page header",
+          "sentence": "The page is effective November 20, 2026. It links a previous version at https://openai.com/policies/usage-policies/revisions/2025-10-29/. That revision was not opened."
+        },
+        {
+          "locator": "Protect people",
+          "sentence": "The page disallows threats, intimidation, harassment, or defamation; sexual violence or non-consensual intimate content; illicit activities; malicious or abusive cyber activity; and real money gambling."
+        },
+        {
+          "locator": "Empower people",
+          "sentence": "The page disallows political campaigning, lobbying, foreign or domestic election interference, or demobilization activities."
+        },
+        {
+          "locator": "Empower people",
+          "sentence": "The page disallows automation of high-stakes actions without human review in areas including education, employment, financial activities and credit, and essential government services."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The captured page does not contain the phrases economic harm, multi-level marketing, payday lending, dating, adult content, high volumes of campaign materials, historical public figures, simulated, or parody."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The captured page does not say automated systems or chatbots must disclose that the user is interacting with an AI system or a chatbot."
+        },
+        {
+          "locator": "Changelog",
+          "sentence": "The changelog says that on 2023-02-15 OpenAI combined use-case and content policies into one usage policy. It does not reproduce the March 2023 clause text."
+        }
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c98",
+        "c99",
+        "c100",
+        "c101",
+        "c103",
+        "c104",
+        "c105",
+        "c106",
+        "c107",
+        "c108",
+        "c109",
+        "c110",
+        "c111",
+        "c112",
+        "c113",
+        "c114",
+        "c115"
+      ],
+      "claim_note": "This is the current usage policy, effective 2026-11-20. It overlaps some topics he names, including harassment, gambling, political campaigning and lobbying, and high-stakes decisions in credit, employment, education, and government services. It does not contain the economic-harm heading, multi-level marketing, payday lending, dating, the high-volumes campaign sentence, or the disclosure rule and its historical-public-figure or simulated-or-parody exception. Absence on this later page does not establish what the policy said in March 2023. The previous-version URL was not opened."
+    },
+    {
+      "url": "https://platform.openai.com/tokenizer",
+      "tool": "firecrawl_scrape",
+      "title": "Tokenizer - OpenAI API",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T17:25:44Z",
+      "capture_path": "captures/open-04.md",
+      "sha256": "73886133e150c883145103d52c2a4efc6886ea057490ba40cb19942bbc7b414d",
+      "facts": [
+        {
+          "locator": "Tokenizer introduction",
+          "sentence": "The page says tokens are common sequences of characters, and that models excel at producing the next token in a sequence."
+        },
+        {
+          "locator": "Rule of thumb",
+          "sentence": "One token generally corresponds to about 4 characters of text for common English text. This translates to roughly three-quarters of a word, so 100 tokens is about 75 words."
+        },
+        {
+          "locator": "Tokenizer tool",
+          "sentence": "The tool on the page shows Tokens 0 and Characters 0 before any text is entered. It does not show a five-token or 23-character count."
+        },
+        {
+          "locator": "Page text",
+          "sentence": "The captured page does not mention hamburger, ham, bur, ger, the word pair, a 2048-token limit, or about 1500 words."
+        },
+        {
+          "locator": "Learn more",
+          "sentence": "The page links to https://platform.openai.com/docs/concepts#tokens. That URL was not opened."
+        }
+      ],
+      "supports_claim_ids": [
+        "c46"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c43",
+        "c47",
+        "c48",
+        "c50",
+        "c51",
+        "c52",
+        "c54",
+        "c56"
+      ],
+      "claim_note": "The page supports the roughly-four-characters and three-quarters-of-a-word definition. It does not state the 2048 prompt-plus-response limit, the about-1500-words gloss, or the hamburger split. Those claims stay open."
+    },
+    {
+      "url": "https://github.com/openai/openai-quickstart-python",
+      "tool": "firecrawl_scrape",
+      "title": "GitHub - openai/openai-quickstart-python: Python example app from the OpenAI API quickstart tutorial",
+      "publisher": "GitHub",
+      "retrieved_at": "2026-12-04T17:25:44Z",
+      "capture_path": "captures/open-05.md",
+      "sha256": "04a4355c41413ccf88b3a59db9a058459612ccbc152b98e12dff8871c4663f2c",
+      "facts": [
+        {
+          "locator": "Repository about",
+          "sentence": "The repository openai/openai-quickstart-python is described as the Python example app from the OpenAI API quickstart tutorial. It links to https://platform.openai.com/docs/quickstart?context=python."
+        },
+        {
+          "locator": "File table",
+          "sentence": "The root file table lists examples, .env.example, .gitignore, LICENSE, README.md, and requirements.txt. It does not list app.py or a committed file named .env."
+        },
+        {
+          "locator": "README basic request",
+          "sentence": "The basic request sets model to gpt-3.5-turbo. The page does not name DaVinci or text-davinci."
+        },
+        {
+          "locator": "README",
+          "sentence": "The README does not contain the prompt Suggest three names for an animal that is a superhero, and it does not name a page called name my pet."
+        },
+        {
+          "locator": "README setup",
+          "sentence": "The setup says to clone the repository, cd openai-quickstart-python, pip install -r requirements.txt, and cp .env.example .env, then add the API key to the newly created .env file."
+        },
+        {
+          "locator": "README run",
+          "sentence": "For code that uses Flask, the example named in the README is chat-basic. The command is flask run, and the URL is http://localhost:5000."
+        },
+        {
+          "locator": "Commit dates",
+          "sentence": "The latest commit shown is February 29, 2024. The LICENSE file date shown is February 15, 2023. The page does not show the file tree as it was on 2023-03-11."
+        }
+      ],
+      "supports_claim_ids": [
+        "c133",
+        "c134",
+        "c135",
+        "c162",
+        "c163"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c139",
+        "c141",
+        "c150",
+        "c155",
+        "c164",
+        "c165"
+      ],
+      "claim_note": "The current README names gpt-3.5-turbo in a basic chat request, copies .env.example to .env, and runs Flask at http://localhost:5000. It does not show a root app.py, a DaVinci model, or the superhero pet-name prompt. The examples directory was not opened. c155 stays open because this page does not show the pet-name example he ran."
+    }
+  ],
+  "unresolved": [
+    "The temperature graphic values 49.65 for animal and 42.58 for animals after horses are my favorite are not on any opened page. c87 through c94 stay open.",
+    "The 2048 prompt-plus-response limit and the about-1500-words gloss are not on the announcement or the tokenizer page. The tokenizer links to https://platform.openai.com/docs/concepts#tokens, which was not opened. c47 and c48 stay open.",
+    "The hamburger split into ham, bur, and ger, and the claim that pair is one token, are not on the tokenizer page. c51 and c52 stay open.",
+    "The tokenizer demo counts of five tokens and 23 characters are not on the opened tokenizer page. c54 and c56 stay open.",
+    "The opened usage policy is the November 20, 2026 revision. It does not contain the economic-harm heading, multi-level marketing, payday lending, dating, high volumes of campaign materials, or the chatbot disclosure rule and its historical-public-figure or simulated-or-parody exception. The previous-version URL was not opened, so the March 2023 wording stays open.",
+    "The quickstart repository README does not show the Flask pet-name prompt or a root app.py. The examples directory was not opened, so whether that example calls a DaVinci model stays open. The code the README does show uses gpt-3.5-turbo.",
+    "No model-list page was opened. Dolly, embeddings, Codex, moderation, and gpt3 were not checked. The announcement names gpt-3.5-turbo and whisper-1 only.",
+    "The ice-cream tagline and the completions-endpoint introduction are not on the announcement page. c39 and c40 stay open.",
+    "The playground page was not opened. The watch description links https://platform.openai.com/playground. System role, temperature, and max length were not checked on a playground or chat guide page.",
+    "The announcement page does not show an original publication date. Updated April 24, 2024 is not the video date.",
+    "The saved watch-page capture annotates keyword metadata, including a phrase chat gpt 4, without including the raw tag list. That phrase was not recorded as a fact.",
+    "c57 stays a caption claim. The description's missing tokenizer URL is c195. It does not contradict the claim that he said he would link the tokenizer."
+  ]
+}
