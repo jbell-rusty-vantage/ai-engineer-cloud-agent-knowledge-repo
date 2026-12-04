@@ -1,0 +1,278 @@
+{
+  "video_id": "tl9GFExFW4w",
+  "published_on": "2023-03-10",
+  "published_on_note": "Watch-page field Uploaded at is 2023-03-10. The Published at field was blank. The saved capture does not include datePublished, uploadDate, or a metadata duration. Storage created_at was not used. published_on is the Uploaded at date.",
+  "watch_title": "Never Read Another Legal Doc with this AI Tool",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "05:32",
+  "searches_used": 5,
+  "opens_used": 5,
+  "queries": [
+    "ghostextension.com ghost extension product operator page limit deletion price",
+    "Attention Is All You Need paper official abstract authors",
+    "official OpenAI page ChatGPT based on Attention Is All You Need",
+    "Meta Platforms 2022 Form 10-K total revenue",
+    "ghostextension.com ghost extension PDF"
+  ],
+  "searches": [
+    {
+      "query": "ghostextension.com ghost extension product operator page limit deletion price",
+      "tool": "tavily_search",
+      "include_domains": [
+        "ghostextension.com"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-01.json",
+      "sha256": "740982ca3f9528013f2fffd16cbe8d67f7a36f5c2f96720318140524c348691e",
+      "note": "The domain filter returned no results, so it named no primary URL. Snippets were not used as facts."
+    },
+    {
+      "query": "Attention Is All You Need paper official abstract authors",
+      "tool": "tavily_search",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-02.json",
+      "sha256": "5b758b121478f5b9126bd2f5c07c505686deb75f2e97c02363b2a7c87ec468e8",
+      "note": "The abstract page https://arxiv.org/abs/1706.03762 was opened. The PDF snippet was a lead only. Snippets were not used as facts."
+    },
+    {
+      "query": "official OpenAI page ChatGPT based on Attention Is All You Need",
+      "tool": "tavily_search",
+      "include_domains": [
+        "openai.com"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-03.json",
+      "sha256": "c0c05a3f18e416e42345b65d891ab54d2d8e541b04586a7a0687b727e0661fdb",
+      "note": "The opened page is the OpenAI PDF whose snippet cited Vaswani et al. 2017. The community forum thread was not opened. Some long HTML and navigation in this capture were shortened. Snippets were not used as facts."
+    },
+    {
+      "query": "Meta Platforms 2022 Form 10-K total revenue",
+      "tool": "tavily_search",
+      "include_domains": [
+        "sec.gov"
+      ],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-04.json",
+      "sha256": "1dde8bed3e478f02bf2dceaf3a8014c988971ea8ea5124d19d780c861425ac7d",
+      "note": "The 2022 Form 10-K HTML was opened. Later filings were not. Result 1 is the returned snippet; later result bodies in this capture were shortened. Snippets were not used as facts."
+    },
+    {
+      "query": "ghostextension.com ghost extension PDF",
+      "tool": "tavily_search",
+      "include_domains": [],
+      "exclude_domains": [
+        "wikipedia.org",
+        "pinterest.com",
+        "instagram.com",
+        "tiktok.com",
+        "discord.com"
+      ],
+      "capture_path": "captures/search-05.json",
+      "sha256": "f8528992992bd9560ffcdeee411daa81da713693dca744e6daab9d085459942f",
+      "note": "Reserve search after the domain filter returned no URL. No live ghostextension.com page was named. Unrelated Ghost products were not opened. Spoken lines in the YouTube snippet were not copied into the capture. Snippets were not used as facts."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=tl9GFExFW4w",
+      "tool": "firecrawl_scrape",
+      "title": "Never Read Another Legal Doc with this AI Tool",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T16:22:38Z",
+      "capture_path": "captures/open-01.md",
+      "sha256": "e6c37368cf82dfaf59c1b54c5c891baef22e6049acb3a989cff1339fa3db8bcb",
+      "facts": [
+        {
+          "locator": "Uploaded by / Uploaded at / Length",
+          "sentence": "The watch page titles the video Never Read Another Legal Doc with this AI Tool, says it was uploaded by Matthew Berman (https://www.youtube.com/@matthew_berman) on 2023-03-10, and lists Length 05:32."
+        },
+        {
+          "locator": "Published at",
+          "sentence": "The Published at field is blank. The saved capture does not include datePublished, uploadDate, or a metadata duration."
+        },
+        {
+          "locator": "Views, Likes, and Category",
+          "sentence": "The page lists 4605 views, 97 likes, and the category Science & Technology."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description says the author has taken ghostextension.com down, lists that hostname under Links, names https://berri.ai/ as a similar alternative, and says the tool uses the ChatGPT API, is absolutely free, and is based on ChatGPT."
+        },
+        {
+          "locator": "Contents of this video",
+          "sentence": "The description chapters are 0:00 Intro, 0:21 Walkthrough & Tutorial, and 5:25 Outro."
+        }
+      ],
+      "supports_claim_ids": [
+        "c5"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c4",
+        "c51",
+        "c52",
+        "c60",
+        "c61",
+        "c63",
+        "c68"
+      ],
+      "claim_note": "The description states that the tool is based on ChatGPT and uses the ChatGPT API, which is the relationship in c5, spelled ChatGPT rather than chat gbt, and it adds absolutely free, which the captions do not say. It does not state a five-page limit or 24-hour deletion. The title matches the order file. The saved capture does not include an ISO datePublished. The description date of the takedown note is not published_on."
+    },
+    {
+      "url": "https://ghostextension.com",
+      "tool": "firecrawl_scrape",
+      "title": "",
+      "publisher": "",
+      "retrieved_at": "2026-12-04T16:22:38Z",
+      "capture_path": "captures/open-02.md",
+      "sha256": "ddaa1a6d6f77ce61a103b37d03ae47b892ecd30f5520e7e7f10d4dca1c3d3429",
+      "facts": [
+        {
+          "locator": "scrape error",
+          "sentence": "Firecrawl returned no page because DNS resolution failed for the hostname ghostextension.com."
+        },
+        {
+          "locator": "scrape error",
+          "sentence": "No retrieved page states what ghost extension is, who operates it, a five-page upload limit, deletion after 24 hours, or a price."
+        }
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c4",
+        "c10",
+        "c51",
+        "c52",
+        "c61"
+      ],
+      "claim_note": "No operator is named because no page was retrieved. The separate watch-page description says the author took the site down; that sentence is not a statement on ghostextension.com."
+    },
+    {
+      "url": "https://arxiv.org/abs/1706.03762",
+      "tool": "firecrawl_scrape",
+      "title": "Attention Is All You Need",
+      "publisher": "arXiv",
+      "retrieved_at": "2026-12-04T16:22:38Z",
+      "capture_path": "captures/open-03.md",
+      "sha256": "b60a6dea4a82e4b2a30b9a7790209b2a78b966605d6d2d00211fb941c819df41",
+      "facts": [
+        {
+          "locator": "Title and Authors",
+          "sentence": "The page titles the paper Attention Is All You Need and lists the authors Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia Polosukhin."
+        },
+        {
+          "locator": "Abstract",
+          "sentence": "The abstract states: We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely."
+        },
+        {
+          "locator": "Submission history",
+          "sentence": "The page says the paper was submitted on 12 Jun 2017 (v1) and last revised 2 Aug 2023 (v7)."
+        }
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c30",
+        "c31",
+        "c32",
+        "c37",
+        "c62"
+      ],
+      "claim_note": "The page identifies the paper he names and lists authors the captions do not name, but it does not say he said those things, so c30 and c62 stay open. It does not say the paper started this generation of AI, and it does not mention ChatGPT. The 12 Jun 2017 submission date and the 2 Aug 2023 revision date are paper dates, not published_on."
+    },
+    {
+      "url": "https://cdn.openai.com/pdf/a253471f-8260-40c6-a2cc-aa93fe9f142e/economic-research-chatgpt-usage-paper.pdf",
+      "tool": "firecrawl_scrape",
+      "title": "How People Use ChatGPT",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-04T16:22:38Z",
+      "capture_path": "captures/open-04.md",
+      "sha256": "e619f2c6ad0e1ef152e47b93eddf16132f271d1b89565865ddbc8b9a1d3511a7",
+      "facts": [
+        {
+          "locator": "Introduction",
+          "sentence": "The paper, dated September 15, 2025, states that ChatGPT is based on a large language model, a type of artificial intelligence developed over the last decade."
+        },
+        {
+          "locator": "LLM overview",
+          "sentence": "It states that the functions are implemented with deep neural nets, typically with a transformer architecture (Vaswani et al., 2017), parameterized with billions of model weights."
+        },
+        {
+          "locator": "References",
+          "sentence": "The references entry names Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Lukasz Kaiser, and Illia Polosukhin, Attention Is All You Need, 2017, and the document does not state that ChatGPT is based on the research in that paper."
+        }
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c32"
+      ],
+      "claim_note": "The opened official page cites Attention Is All You Need for a transformer architecture it calls typical of language models. It does not say ChatGPT is based on the research in that paper, and it does not deny that relationship, so c32 stays open. September 15, 2025 is the document date, not published_on."
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680123000013/meta-20221231.htm",
+      "tool": "firecrawl_scrape",
+      "title": "meta-20221231",
+      "publisher": "U.S. Securities and Exchange Commission",
+      "retrieved_at": "2026-12-04T16:22:38Z",
+      "capture_path": "captures/open-05.md",
+      "sha256": "2cab13e6f86444297662a9213b18bb7e2aef97ad73871e2f1f2579350f92359e",
+      "facts": [
+        {
+          "locator": "Form 10-K cover",
+          "sentence": "The page is Meta Platforms, Inc.'s Form 10-K annual report for the fiscal year ended December 31, 2022."
+        },
+        {
+          "locator": "Year 2022 Results",
+          "sentence": "The filing states: Our total revenue for 2022 was $116.61 billion, a decrease of 1% compared to 2021, which reflects a $5.96 billion negative impact from the appreciation of the U.S. dollar relative to other foreign currencies."
+        },
+        {
+          "locator": "Consolidated statements of income",
+          "sentence": "Under the heading Consolidated statements of income, with the unit line In millions, except per share amounts, Revenue for the year ended December 31, 2022 is $116,609 and Revenue for 2021 is $117,929."
+        },
+        {
+          "locator": "Signature",
+          "sentence": "The signature block says the registrant caused the report to be signed on this 1st day of February 2023, and the date line reads February 1, 2023."
+        }
+      ],
+      "supports_claim_ids": [
+        "c41"
+      ],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": [
+        "c39",
+        "c42",
+        "c43"
+      ],
+      "claim_note": "The MD&A sentence includes the dollar sign and the word billion that c42 says the captions omit, so c42 stays a caption claim and is left open. The $116,609 line is the same total in millions. February 1, 2023 is the signature date on the filing, and the fiscal year ended December 31, 2022 is the reporting period, neither of which is published_on. The page was not checked for a sentence that Meta owns Facebook."
+    }
+  ]
+}

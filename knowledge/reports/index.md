@@ -35,3 +35,4 @@
 | [matthew-berman/2026-11-30-ISdaT_o1dSE](matthew-berman/2026-11-30-ISdaT_o1dSE/) | `matthew-berman` | draft | 2026-12-04 | What ISdaT_o1dSE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [matthew-berman/2026-12-04-0SVgGlFSwCg](matthew-berman/2026-12-04-0SVgGlFSwCg/) | `matthew-berman` | draft | 2026-12-04 | What 0SVgGlFSwCg adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-10-shRR1e2HXMk](worlds-fair/2026-08-10-shRR1e2HXMk/) | `worlds-fair` | draft | 2026-12-04 | What the app-server pages, Responses guides, and later openai/codex snapshots establish about shRR1e2HXMk |
+| [matthew-berman/2026-12-04-tl9GFExFW4w](matthew-berman/2026-12-04-tl9GFExFW4w/) | `matthew-berman` | draft | 2026-12-04 | What tl9GFExFW4w adds to the Matthew Berman timeline, and which concrete claim a primary page support |
