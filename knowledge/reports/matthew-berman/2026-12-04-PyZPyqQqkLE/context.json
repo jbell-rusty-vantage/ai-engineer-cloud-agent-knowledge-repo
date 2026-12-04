@@ -1,0 +1,599 @@
+{
+  "video_id": "PyZPyqQqkLE",
+  "published_on": "2023-03-19",
+  "published_on_note": "datePublished and uploadDate are 2023-03-19T10:30:09-07:00, so the calendar date is 2023-03-19. The watch-page header Uploaded at is 2023-03-19 and Published at is 2023-03-19. The header dates and the datePublished and uploadDate calendar date agree. startDate is 2023-03-19T17:30:09+00:00, the same instant as datePublished. Storage created_at was not used. The Stanford URL path and the Summerlin post timestamp were not used as published_on.",
+  "watch_title": "LLaMA & Alpaca: Install 'ChatGPT' Locally. 🤯 Better than ChatGPT? (Tutorial)",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "06:50",
+  "length_note": "Watch-page Length is 06:50. Metadata duration is PT6M51S. The header and the duration metadata differ by one second. length uses the header Length.",
+  "searches_used": 3,
+  "opens_used": 5,
+  "queries": [
+    "Meta AI LLaMA 7B 13B release model card",
+    "cocktailpeanut dalai GitHub README npm install node",
+    "Will Summerlin ARK Invest AI training costs declining 2022 GPT-3"
+  ],
+  "searches": [
+    {
+      "query": "Meta AI LLaMA 7B 13B release model card",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-01-meta.json",
+      "sha256": "a56116a9e6e19542a909c2c2b599e5a606e5222e5d3cc22fe9dac9359c327027",
+      "chosen_url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+      "not_opened_reason": null,
+      "note": "Result 4 is Meta's release page and was opened. Did not open aiwiki.ai, llmreference.com, systems-analysis.ru, openlaboratory.com, articsledge.com, the Code Llama model card, Medium, Wikipedia, or aireleasetracker.com. The release page links a model card; that model-card URL was not opened. Snippets were not recorded as facts."
+    },
+    {
+      "query": "cocktailpeanut dalai GitHub README npm install node",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-02-dalai.json",
+      "sha256": "a67690b15a98c246b8af729eb80c7e3900b6b94d56b19f30998981e325fd176d",
+      "chosen_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "not_opened_reason": null,
+      "note": "The first result URL was the repository root https://github.com/cocktailpeanut/dalai. The open used the blob README path on main. That page returned 404. The repository root was not opened. Snippets that showed install commands were not recorded as facts. Did not open mygit.top, gitmemories.com, arca.live, titanaiexplore.com, the vladimir-siedykh fork, the GitHub issue, LinkedIn, package.json, or sourcepulse.org."
+    },
+    {
+      "query": "Will Summerlin ARK Invest AI training costs declining 2022 GPT-3",
+      "tool": "tavily_search",
+      "capture_path": "captures/search-03-summerlin.json",
+      "sha256": "8d969f7cbd759c9cbb3e145666f24f13ebe79aabddd7c4715b4ad1d10a448902",
+      "chosen_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "not_opened_reason": null,
+      "note": "Result 3 names this status, and the watch-page description also prints it. That post was opened. Did not open the other author post at https://x.com/WSummerlinAI/status/1486104625552007175. Did not open Unite.AI, the Substack recap, LifeArchitect, Benzinga, the ARK Invest video page, ZDNet, VentureBeat, or CryptoBriefing. Those hits were not recorded as facts."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=PyZPyqQqkLE",
+      "tool": "firecrawl_scrape",
+      "title": "LLaMA & Alpaca: Install 'ChatGPT' Locally. 🤯 Better than ChatGPT? (Tutorial)",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-04T20:22:45Z",
+      "capture_path": "captures/open-01-youtube.json",
+      "sha256": "31dc85a18a92d4144c8994bfaaa645045cae13a5337a0af8afb86be277b803bf",
+      "facts": [
+        {
+          "locator": "Watch-page header",
+          "sentence": "The page title is LLaMA & Alpaca: Install 'ChatGPT' Locally. 🤯 Better than ChatGPT? (Tutorial)."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded by Matthew Berman at https://www.youtube.com/@matthew_berman."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Uploaded at is 2023-03-19 and Published at is 2023-03-19."
+        },
+        {
+          "locator": "Watch-page metadata",
+          "sentence": "datePublished and uploadDate are 2023-03-19T10:30:09-07:00. Duration is PT6M51S. startDate is 2023-03-19T17:30:09+00:00."
+        },
+        {
+          "locator": "Watch-page header",
+          "sentence": "Length is 06:50. Category is Science & Technology."
+        },
+        {
+          "locator": "Description",
+          "sentence": "In this video, I walk you through installing the newly released LLaMA & Alpaca large language models on your local computer. These lightweight models come from Stanford and Meta (Facebook) and have similar performance to OpenAI's davinci model."
+        },
+        {
+          "locator": "Description",
+          "sentence": "Test all three different models, LLamA 7b, 13B, and Alpaca 7B."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description prints a companion post at https://matthewberman.substack.com/p/install-alpaca-llama-locally-video and a newsletter line Join My Newsletter for Regular AI Updates above https://forwardfuture.ai/."
+        },
+        {
+          "locator": "Description links",
+          "sentence": "The description Links list prints Self instruct research paper - https://arxiv.org/pdf/2212.10560.pdf, Alpaca announcement - https://crfm.stanford.edu/2023/03/13/alpaca.html, Dalai GitHub repo - https://github.com/cocktailpeanut/dalai, Dalai discord - https://discord.gg/XahBUrbVwz, Tweet mentioned in video - https://twitter.com/summerlinARK/status/1599196885675544576, and Node download link - https://nodejs.org/en/download."
+        },
+        {
+          "locator": "Description",
+          "sentence": "The description spells LLaMA, Alpaca, ChatGPT, OpenAI's davinci, LLamA 7b, Dalai, and cocktailpeanut inside the GitHub URL. It does not spell llama, alpaca, Chachi PT, DaVinci, Da Vinci 3, cocktail peanut, or dolly dolly Lama, and it does not say those strings are the same."
+        }
+      ],
+      "supports_claim_ids": ["c24", "c44", "c120"],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c8", "c121", "c135"],
+      "claim_note": "The header names the channel Matthew Berman and does not print Matt Berman. The description prints the announcement URL, the node download URL, a substack.com post URL, and https://forwardfuture.ai/. The description uses ChatGPT. It does not say that string is Chachi PT. Description URLs are leads until the linked page is opened."
+    },
+    {
+      "url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "tool": "firecrawl_scrape",
+      "title": "Alpaca: A Strong, Replicable Instruction-Following Model",
+      "publisher": "Stanford CRFM",
+      "retrieved_at": "2026-12-04T20:24:16Z",
+      "capture_path": "captures/open-02-stanford.json",
+      "sha256": "5b32cf593d853492de7ded9eeee1d04bd83d03254fb24ffb3ffb2ab2c7ea1f0c",
+      "facts": [
+        {
+          "locator": "Article title and byline",
+          "sentence": "The page heading is Alpaca: A Strong, Replicable Instruction-Following Model. Metadata title is Stanford CRFM. The acknowledgments say this work was done at the Center for Research on Foundation Models (CRFM)."
+        },
+        {
+          "locator": "Opening paragraph",
+          "sentence": "We introduce Alpaca 7B, a model fine-tuned from the LLaMA 7B model on 52K instruction-following demonstrations. On our preliminary evaluation of single-turn instruction following, Alpaca behaves qualitatively similarly to OpenAI’s text-davinci-003, while being surprisingly small and easy/cheap to reproduce (<600$)."
+        },
+        {
+          "locator": "Update",
+          "sentence": "Update: The public demo is now disabled. The original goal of releasing a demo was to disseminate our research in an accessible way. We feel that we have mostly achieved this goal, and given the hosting costs and the inadequacies of our content filters, we decided to bring down the demo."
+        },
+        {
+          "locator": "Overview",
+          "sentence": "We are releasing our findings about an instruction-following language model, dubbed Alpaca, which is fine-tuned from Meta’s LLaMA 7B model. We train the Alpaca model on 52K instruction-following demonstrations generated in the style of self-instruct using text-davinci-003."
+        },
+        {
+          "locator": "Training recipe",
+          "sentence": "In particular, Alpaca is a language model fine-tuned using supervised learning from a LLaMA 7B model on 52K instruction-following demonstrations generated from OpenAI’s text-davinci-003."
+        },
+        {
+          "locator": "Training recipe",
+          "sentence": "We started with the 175 human-written instruction-output pairs from the self-instruct seed set. We then prompted text-davinci-003 to generate more instructions using the seed set as in-context examples."
+        },
+        {
+          "locator": "Training recipe",
+          "sentence": "Our data generation process results in 52K unique instructions and the corresponding outputs, which costed less than $500 using the OpenAI API."
+        },
+        {
+          "locator": "Training recipe",
+          "sentence": "For our initial run, fine-tuning a 7B LLaMA model took 3 hours on 8 80GB A100s, which costs less than $100 on most cloud compute providers."
+        },
+        {
+          "locator": "Preliminary evaluation",
+          "sentence": "We performed a blind pairwise comparison between text-davinci-003 and Alpaca 7B, and we found that these two models have very similar performance: Alpaca wins 90 versus 89 comparisons against text-davinci-003."
+        },
+        {
+          "locator": "Release decision",
+          "sentence": "First, Alpaca is based on LLaMA, which has a non-commercial license, so we necessarily inherit this decision."
+        },
+        {
+          "locator": "Spellings",
+          "sentence": "The page spells Alpaca, LLaMA, Meta, OpenAI, text-davinci-003, self-instruct, 52K, 175, <600$, $500, and $100. It does not spell alpaca, llama, meta, open ai, DaVinci, Da Vinci 3, or gpt3, and it does not say those strings are the same. It writes 52K and does not write 52 000 or 52,000. The article markdown does not contain a publication-date sentence. The opened URL path is /2023/03/13/."
+        }
+      ],
+      "supports_claim_ids": ["c3", "c4", "c11", "c13", "c22", "c23", "c28", "c29", "c33"],
+      "contradicts_claim_ids": ["c26"],
+      "leaves_open_claim_ids": ["c1", "c2", "c12", "c14", "c27", "c30", "c31", "c109", "c111", "c137"],
+      "claim_note": "The page says Alpaca is fine-tuned from Meta’s LLaMA 7B on 52K instruction-following demonstrations, behaves qualitatively similarly to OpenAI’s text-davinci-003, and is easy/cheap to reproduce (<600$). The 175 items are human-written pairs from the self-instruct seed set, and text-davinci-003 is prompted after that. The public demo update says the demo is now disabled and that they decided to bring down the demo. <600$, $500, and $100 are separate sentences. The page does not use the caption strings alpaca, llama, DaVinci, or 600 with no dollar sign."
+    },
+    {
+      "url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "tool": "firecrawl_scrape",
+      "title": "File not found · GitHub",
+      "publisher": "GitHub",
+      "retrieved_at": "2026-12-04T20:24:18Z",
+      "capture_path": "captures/open-03-dalai-readme.json",
+      "sha256": "d6e9f087a56e37ab627a744304a43573d3adbdcd5c092e70acbc85708b9a1972",
+      "facts": [
+        {
+          "locator": "HTTP status and title",
+          "sentence": "statusCode is 404. The page title is File not found · GitHub. og:title is File not found · cocktailpeanut/dalai."
+        },
+        {
+          "locator": "404 body",
+          "sentence": "404 - page not found. The main branch of dalai does not contain the path README.md."
+        },
+        {
+          "locator": "Repository metadata",
+          "sentence": "The metadata description is The simplest way to run LLaMA on your local machine - File not found · cocktailpeanut/dalai. octolytics-dimension-user_login is cocktailpeanut. The page links Return to the repository overview at https://github.com/cocktailpeanut/dalai."
+        },
+        {
+          "locator": "Spellings",
+          "sentence": "The page spells cocktailpeanut, dalai, and LLaMA. It does not spell cocktail peanut, cocktail peanuts, Dolly, Dali, Dolly Lama, or dolly dolly Lama, and it does not say those strings are the same."
+        },
+        {
+          "locator": "Missing README body",
+          "sentence": "The opened page does not contain npm install, npx, node 18, n predict, threads, temperature, seed, skip end, or the prompt how is the llama and alpaca related."
+        }
+      ],
+      "supports_claim_ids": [],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c36", "c37", "c42", "c50", "c53", "c62", "c65", "c66", "c71", "c76", "c82", "c89", "c93", "c100", "c140"],
+      "claim_note": "The opened README blob says the main branch of dalai does not contain the path README.md. The repository overview was not opened. Install commands, node 18, settings, and the example prompt were not on this page, so those caption sentences stay open. Search snippets were not used as facts."
+    },
+    {
+      "url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+      "tool": "firecrawl_scrape",
+      "title": "Introducing LLaMA: A foundational, 65-billion-parameter language model",
+      "publisher": "Meta",
+      "retrieved_at": "2026-12-04T20:24:21Z",
+      "capture_path": "captures/open-04-meta.json",
+      "sha256": "e99e6d6b4700eb4ea3976ec8a578bf5a70e3ec2d78cd22d953c75e39c994d36e",
+      "facts": [
+        {
+          "locator": "Article heading",
+          "sentence": "Introducing LLaMA: A foundational, 65-billion-parameter large language model. The date line under the heading is February 24, 2023."
+        },
+        {
+          "locator": "Opening paragraph",
+          "sentence": "As part of Meta’s commitment to open science, today we are publicly releasing LLaMA (Large Language Model Meta AI), a state-of-the-art foundational large language model designed to help researchers advance their work in this subfield of AI."
+        },
+        {
+          "locator": "Sizes",
+          "sentence": "We are making LLaMA available at several sizes (7B, 13B, 33B, and 65B parameters) and also sharing a LLaMA model card that details how we built the model in keeping with our approach to Responsible AI practices."
+        },
+        {
+          "locator": "Training tokens",
+          "sentence": "We trained LLaMA 65B and LLaMA 33B on 1.4 trillion tokens. Our smallest model, LLaMA 7B, is trained on one trillion tokens."
+        },
+        {
+          "locator": "License and access",
+          "sentence": "To maintain integrity and prevent misuse, we are releasing our model under a noncommercial license focused on research use cases. Access to the model will be granted on a case-by-case basis to academic researchers; those affiliated with organizations in government, civil society, and academia; and industry research laboratories around the world."
+        },
+        {
+          "locator": "Linked model card",
+          "sentence": "The page prints a link labeled Read the model card to https://github.com/facebookresearch/llama/blob/main/MODEL_CARD.md. That URL was not opened."
+        },
+        {
+          "locator": "Spellings",
+          "sentence": "The page spells LLaMA, Meta, 7B, and 13B. It also spells Llama 2 in an update line. It does not spell llama, and it does not say LLaMA and llama are the same string. It does not mention alpaca or Alpaca."
+        }
+      ],
+      "supports_claim_ids": ["c54"],
+      "contradicts_claim_ids": [],
+      "leaves_open_claim_ids": ["c14", "c136"],
+      "claim_note": "The release page lists LLaMA sizes 7B, 13B, 33B, and 65B and names LLaMA 7B as the smallest model. It says Meta is publicly releasing LLaMA and that access is granted on a case-by-case basis under a noncommercial license. It does not say the weights are publicly available with no gate, and it does not use the caption spelling llama."
+    },
+    {
+      "url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "tool": "firecrawl_scrape",
+      "title": "Will Summerlin",
+      "publisher": "X",
+      "retrieved_at": "2026-12-04T20:24:32Z",
+      "capture_path": "captures/open-05-summerlin.json",
+      "sha256": "87fa5297611dc7ee92b4b507581e304c1b93f35c5c671fb8b3054eae2011fbb8",
+      "facts": [
+        {
+          "locator": "Post text",
+          "sentence": "AI training costs are declining at 60% YoY. It cost ~$5mm GPT-3 in 2020. By 2030, it will likely cost ~$500 to train a model to the same level of performance. AI training is Moore’s law on steroids."
+        },
+        {
+          "locator": "Post fields",
+          "sentence": "The name field is Will Summerlin. The username field is WSummerlinAI. The post url field is https://x.com/WSummerlinAI/status/1599196885675544576. The id is 1599196885675544576. created_at is 2022-12-04T00:20:23.000Z."
+        },
+        {
+          "locator": "Profile description",
+          "sentence": "The description field includes the words Prev: @ARKInvest. The page does not spell Arc invest, and it does not say @ARKInvest and Arc invest are the same string."
+        },
+        {
+          "locator": "Requested URL",
+          "sentence": "The scrape sourceURL is https://twitter.com/summerlinARK/status/1599196885675544576. Metadata url is https://x.com/i/web/status/1599196885675544576. The page does not say summerlinARK and WSummerlinAI are the same string. Both URLs in the response use status id 1599196885675544576."
+        },
+        {
+          "locator": "Symbols and years",
+          "sentence": "The post writes 60% YoY, ~$5mm, GPT-3, 2020, 2030, and ~$500. It does not write 60 with no percent sign, 5 million dollars, GPT 3, 2022, 2023, or 500 with no dollar sign. It does not say end of 2022."
+        }
+      ],
+      "supports_claim_ids": ["c101", "c102"],
+      "contradicts_claim_ids": ["c104", "c106"],
+      "leaves_open_claim_ids": ["c103", "c105", "c107", "c108", "c117"],
+      "claim_note": "The opened post is by Will Summerlin, timestamped 2022-12-04T00:20:23.000Z, and the profile description includes Prev: @ARKInvest. The cost sentences are 60% YoY, ~$5mm GPT-3 in 2020, and ~$500 by 2030. Those are not the caption sentences 60 with no percent sign, 5 million dollars in 2022, or 500 in 2023 with no dollar sign. The post says Moore’s law on steroids and does not say way ahead of Moore's Law."
+    }
+  ],
+  "claim_effects": [
+    {
+      "claim_id": "c1",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says We introduce Alpaca 7B. It does not say last week, and the article markdown does not contain a publication-date sentence. The opened URL path is /2023/03/13/. That path was not used as the video published_on."
+    },
+    {
+      "claim_id": "c2",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says Alpaca behaves qualitatively similarly to OpenAI’s text-davinci-003. It also says Alpaca’s answers are typically shorter than ChatGPT. It does not say nearly as good as Chachi PT, and it does not use the string Chachi PT."
+    },
+    {
+      "claim_id": "c3",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says which is fine-tuned from Meta’s LLaMA 7B model. The page spells Alpaca, Meta, and LLaMA. The caption spells alpaca, meta, and llama. The page does not say those strings are the same."
+    },
+    {
+      "claim_id": "c4",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says The public demo is now disabled and we decided to bring down the demo."
+    },
+    {
+      "claim_id": "c8",
+      "effect": "open",
+      "source_url": "https://www.youtube.com/watch?v=PyZPyqQqkLE",
+      "note": "The watch-page header says Uploaded by Matthew Berman. It does not print the string Matt Berman."
+    },
+    {
+      "claim_id": "c11",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says easy/cheap to reproduce (<600$). That sentence includes a dollar sign and a less-than sign. The caption sentence only costs 600 has no dollar sign. They do not state one price sentence. The same page also says which costed less than $500 using the OpenAI API and which costs less than $100 on most cloud compute providers. Those are separate amounts."
+    },
+    {
+      "claim_id": "c12",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page cost sentence is (<600$) and includes a dollar sign. It does not confirm a 600 sentence with no dollar sign and no currency word."
+    },
+    {
+      "claim_id": "c13",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says Alpaca behaves qualitatively similarly to OpenAI’s text-davinci-003. It spells OpenAI and text-davinci-003. It does not spell open ai or DaVinci, and it does not say those strings are the same. The same section also says Alpaca wins 90 versus 89 comparisons against text-davinci-003."
+    },
+    {
+      "claim_id": "c14",
+      "effect": "open",
+      "source_url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+      "note": "The Meta page says today we are publicly releasing LLaMA and Access to the model will be granted on a case-by-case basis under a noncommercial license. It does not say publicly available with no gate, and it does not say gpt3. The Stanford page, also opened, says demonstrations generated from OpenAI’s text-davinci-003 and Alpaca is based on LLaMA, which has a non-commercial license. It does not use the string gpt3."
+    },
+    {
+      "claim_id": "c22",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The opened page is a Stanford CRFM article headed Alpaca: A Strong, Replicable Instruction-Following Model. The watch-page description, opened separately, labels https://crfm.stanford.edu/2023/03/13/alpaca.html as Alpaca announcement."
+    },
+    {
+      "claim_id": "c23",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page explains the academic reason for the release, the training recipe, and the sentence fine-tuning a 7B LLaMA model took 3 hours on 8 80GB A100s. It does not use the phrase how fast it is."
+    },
+    {
+      "claim_id": "c24",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=PyZPyqQqkLE",
+      "note": "The description prints Alpaca announcement - https://crfm.stanford.edu/2023/03/13/alpaca.html."
+    },
+    {
+      "claim_id": "c26",
+      "effect": "contradicts",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says We started with the 175 human-written instruction-output pairs from the self-instruct seed set. We then prompted text-davinci-003 to generate more instructions using the seed set as in-context examples. The 175 are human-written pairs from the self-instruct seed set. The page does not say those 175 come from DaVinci or from text-davinci-003. It does not use the string DaVinci."
+    },
+    {
+      "claim_id": "c27",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says OpenAI’s text-davinci-003. It does not say DaVinci is open ai's model. An OpenAI page was not opened. The page does not say text-davinci-003 and DaVinci are the same string."
+    },
+    {
+      "claim_id": "c28",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says Alpaca is a language model fine-tuned using supervised learning from a LLaMA 7B model. It says fine-tuned from a LLaMA 7B model. It does not say loads it into. It spells LLaMA, not llama."
+    },
+    {
+      "claim_id": "c29",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says on 52K instruction-following demonstrations and 52K unique instructions and the corresponding outputs. It writes 52K. It does not write 52 000 or 52,000."
+    },
+    {
+      "claim_id": "c30",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says fine-tuned using supervised learning from a LLaMA 7B model on 52K instruction-following demonstrations generated from OpenAI’s text-davinci-003. It does not say the model trains itself."
+    },
+    {
+      "claim_id": "c31",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The assets list includes Demo: an interactive demo for everyone to try out Alpaca. The update says The public demo is now disabled. The page does not say the demo is available at the time of the update."
+    },
+    {
+      "claim_id": "c33",
+      "effect": "supports",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says we decided to bring down the demo and The public demo is now disabled."
+    },
+    {
+      "claim_id": "c36",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The 404 page title is File not found · cocktailpeanut/dalai. It spells cocktailpeanut with no space. It does not spell cocktail peanut, and it does not say those strings are the same. The README body was not on the page."
+    },
+    {
+      "claim_id": "c37",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The page says The main branch of dalai does not contain the path README.md. It spells dalai. It does not spell dolly dolly Lama, and it does not say those strings are the same. The watch-page description, opened separately, labels the repository root Dalai GitHub repo. That root was not opened."
+    },
+    {
+      "claim_id": "c42",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not mention node 18."
+    },
+    {
+      "claim_id": "c44",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=PyZPyqQqkLE",
+      "note": "The description prints Node download link - https://nodejs.org/en/download."
+    },
+    {
+      "claim_id": "c50",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not contain npm install Dolly. A search snippet that showed an install command was not used as a fact."
+    },
+    {
+      "claim_id": "c53",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not contain npx Dolly Lama install 7B and 13B."
+    },
+    {
+      "claim_id": "c54",
+      "effect": "supports",
+      "source_url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+      "note": "The page says We are making LLaMA available at several sizes (7B, 13B, 33B, and 65B parameters). It names 7B and 13B as LLaMA sizes and spells LLaMA. It does not say an npx command installs those two models."
+    },
+    {
+      "claim_id": "c62",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not contain llama npx Dali alpaca install 7B."
+    },
+    {
+      "claim_id": "c65",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The page spells dalai. It does not use Dolly, Dolly Lama, dolly dolly Lama, or Dali, and it does not state one spelling for those caption strings."
+    },
+    {
+      "claim_id": "c66",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not contain npx Dolly serve."
+    },
+    {
+      "claim_id": "c71",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not contain the prompt how is the llama and alpaca related."
+    },
+    {
+      "claim_id": "c76",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not mention n predict."
+    },
+    {
+      "claim_id": "c82",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not explain settings."
+    },
+    {
+      "claim_id": "c89",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not mention threads."
+    },
+    {
+      "claim_id": "c93",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not mention seed or temperature."
+    },
+    {
+      "claim_id": "c100",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The opened page says The main branch of dalai does not contain the path README.md. It does not mention skip end."
+    },
+    {
+      "claim_id": "c101",
+      "effect": "supports",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "The name field is Will Summerlin and created_at is 2022-12-04T00:20:23.000Z. The profile description includes Prev: @ARKInvest. The page does not spell Arc invest, and it does not say @ARKInvest and Arc invest are the same string."
+    },
+    {
+      "claim_id": "c102",
+      "effect": "supports",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "The post says AI training costs are declining at 60% YoY. The page includes a percent sign and the abbreviation YoY. The caption sentence has 60 and year over year and no percent sign. They do not state one rate sentence."
+    },
+    {
+      "claim_id": "c103",
+      "effect": "open",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "The post says declining at 60% YoY and includes a percent sign. It does not confirm a 60 sentence with no percent sign."
+    },
+    {
+      "claim_id": "c104",
+      "effect": "contradicts",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "The post says It cost ~$5mm GPT-3 in 2020. The year on the page is 2020, not 2022. The page writes ~$5mm and GPT-3. The caption sentence says 5 million dollars for GPT 3 in 2022 and uses the word dollars with no dollar sign. They do not state one price sentence."
+    },
+    {
+      "claim_id": "c105",
+      "effect": "open",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "The post says It cost ~$5mm GPT-3 in 2020. It uses a dollar sign and mm. It does not use the word dollars with no dollar sign."
+    },
+    {
+      "claim_id": "c106",
+      "effect": "contradicts",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "The post says By 2030, it will likely cost ~$500 to train a model to the same level of performance. The year on the page is 2030, not 2023. The page writes ~$500. The caption sentence says by 2023 it will cost 500 and has no dollar sign. They do not state one price sentence."
+    },
+    {
+      "claim_id": "c107",
+      "effect": "open",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "The post says it will likely cost ~$500. It includes a tilde and a dollar sign. It does not confirm a 500 sentence with no dollar sign and no currency word."
+    },
+    {
+      "claim_id": "c108",
+      "effect": "open",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "created_at is 2022-12-04T00:20:23.000Z. The page does not say end of 2022."
+    },
+    {
+      "claim_id": "c109",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page says easy/cheap to reproduce (<600$) and qualitatively similarly to OpenAI’s text-davinci-003. It does not say Da Vinci 3, and it does not say 600 or less with no dollar sign. They do not state one price sentence. The Summerlin post does not mention 600 or Da Vinci 3."
+    },
+    {
+      "claim_id": "c111",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page uses text-davinci-003. It does not use DaVinci or Da Vinci 3, and it does not say those strings are the same model. An OpenAI page was not opened."
+    },
+    {
+      "claim_id": "c117",
+      "effect": "open",
+      "source_url": "https://twitter.com/summerlinARK/status/1599196885675544576",
+      "note": "The post says AI training is Moore’s law on steroids. It does not say we are way ahead of Moore's Law."
+    },
+    {
+      "claim_id": "c120",
+      "effect": "supports",
+      "source_url": "https://www.youtube.com/watch?v=PyZPyqQqkLE",
+      "note": "The description prints https://matthewberman.substack.com/p/install-alpaca-llama-locally-video and https://forwardfuture.ai/. The URL host is substack.com. The caption spells sub stack. The page does not say those strings are the same."
+    },
+    {
+      "claim_id": "c121",
+      "effect": "open",
+      "source_url": "https://www.youtube.com/watch?v=PyZPyqQqkLE",
+      "note": "The description prints a substack.com URL. That is the watch-page description, not a statement that the caption file contains the URL."
+    },
+    {
+      "claim_id": "c135",
+      "effect": "open",
+      "source_url": "https://www.youtube.com/watch?v=PyZPyqQqkLE",
+      "note": "The description uses ChatGPT. It does not say ChatGPT and Chachi PT are the same string."
+    },
+    {
+      "claim_id": "c136",
+      "effect": "open",
+      "source_url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+      "note": "The page spells LLaMA. It does not spell llama, and it does not say LLaMA and llama are the same string."
+    },
+    {
+      "claim_id": "c137",
+      "effect": "open",
+      "source_url": "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+      "note": "The page spells Alpaca. It does not spell alpaca, and it does not say Alpaca and alpaca are the same string."
+    },
+    {
+      "claim_id": "c140",
+      "effect": "open",
+      "source_url": "https://github.com/cocktailpeanut/dalai/blob/main/README.md",
+      "note": "The page spells dalai and does not state one product spelling for Dolly, Dali, Dolly Lama, and dolly dolly Lama."
+    }
+  ],
+  "objectives_not_opened": [
+    {
+      "objective": "DaVinci, Da Vinci 3, and gpt4 on an OpenAI model or release page",
+      "reason": "Not opened. The five opens were the watch page, the Stanford CRFM announcement, the dalai README blob, the Meta LLaMA release page, and Will Summerlin's post. No OpenAI page was opened, and the GPT-4 exam table was not recapped."
+    },
+    {
+      "objective": "dalai repository README body",
+      "reason": "The open spent on this objective was https://github.com/cocktailpeanut/dalai/blob/main/README.md. That page returned status 404 and says The main branch of dalai does not contain the path README.md. The repository overview at https://github.com/cocktailpeanut/dalai, which the search named first and the watch-page description prints, was not opened because the five-open limit was reached. npm install, npx serve, node 18, n predict, and the example prompt were not on the opened page. Search snippets were not recorded as facts."
+    }
+  ]
+}
