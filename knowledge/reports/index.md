@@ -37,3 +37,4 @@
 | [worlds-fair/2026-08-10-shRR1e2HXMk](worlds-fair/2026-08-10-shRR1e2HXMk/) | `worlds-fair` | draft | 2026-12-04 | What the app-server pages, Responses guides, and later openai/codex snapshots establish about shRR1e2HXMk |
 | [matthew-berman/2026-12-04-tl9GFExFW4w](matthew-berman/2026-12-04-tl9GFExFW4w/) | `matthew-berman` | draft | 2026-12-04 | What tl9GFExFW4w adds to the Matthew Berman timeline, and which concrete claim a primary page support |
 | [worlds-fair/2026-08-09-OL7kfezynJM](worlds-fair/2026-08-09-OL7kfezynJM/) | `worlds-fair` | draft | 2026-12-04 | What Superconductor's docs, benchmark pages, and harness repositories establish about OL7kfezynJM |
+| [worlds-fair/2026-08-09-03l29gJXpCE](worlds-fair/2026-08-09-03l29gJXpCE/) | `worlds-fair` | draft | 2026-12-04 | What Sonar's AC/DC pages, the Cursor paper, the Wharton paper, and the quality-gate docs establish about 03l29gJXpCE |
