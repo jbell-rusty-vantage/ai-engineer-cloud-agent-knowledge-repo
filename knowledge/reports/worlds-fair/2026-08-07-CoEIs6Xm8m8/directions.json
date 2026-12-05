@@ -1,0 +1,67 @@
+{
+  "video_id": "CoEIs6Xm8m8",
+  "directions": [
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What primary sources document the maintainer policies and the LiteLLM supply-chain incident Saoud Rizwan cites: Zig's no-LLM code of conduct, curl's AI bug reports and bounty discussion, tldraw closing external pull requests, GitHub's pull-request controls, and the LiteLLM PyPI compromise that crashed Cursor?",
+      "entity_ids": [
+        "org-zig",
+        "org-curl",
+        "org-tldraw",
+        "org-github",
+        "lib-litellm",
+        "repo-litellm",
+        "org-pypi",
+        "org-cursor",
+        "cs-zig-ai-ban",
+        "cs-curl-bug-bounty",
+        "cs-tldraw-prs",
+        "cs-github-pr-controls",
+        "cs-litellm-compromise",
+        "p-daniel-stenberg"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What does the Cline repository document for an open-source coding agent with custom rules, plan mode, and a bring-your-own API key, and what primary write-up supports the GLM versus Claude Opus bug comparison Rizwan describes?",
+      "entity_ids": [
+        "org-cline",
+        "repo-cline",
+        "prod-cline",
+        "p-saoud-rizwan",
+        "model-glm",
+        "model-opus",
+        "model-claude",
+        "cs-glm-vs-opus",
+        "bench-glm-vs-opus-unnamed"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What primary sources document Cline's open-weights subscription, Coinbase's internal gateway defaulting to GLM and Kimi, the SemiAnalysis $200-plan comparison, and the Open Compute and 2014 cloud price-cut precedents Rizwan uses?",
+      "entity_ids": [
+        "prod-clinepass",
+        "org-cline",
+        "org-coinbase",
+        "p-brian-armstrong",
+        "org-semianalysis",
+        "cs-semianalysis-plans",
+        "cs-coinbase-gateway",
+        "cs-cline-open-weights-plan",
+        "cs-open-compute",
+        "cs-2014-price-cuts",
+        "org-open-compute-project",
+        "org-baseten",
+        "org-fireworks",
+        "org-aws",
+        "org-google-cloud",
+        "model-glm",
+        "model-kimi",
+        "model-deepseek"
+      ],
+      "depends_on": []
+    }
+  ]
+}

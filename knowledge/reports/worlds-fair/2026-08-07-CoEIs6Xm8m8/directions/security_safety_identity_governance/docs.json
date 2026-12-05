@@ -1,0 +1,26 @@
+{
+  "category_code": "security_safety_identity_governance",
+  "library_id": "/websites/litellm_ai",
+  "library_name": "LiteLLM",
+  "version": null,
+  "queries": [
+    {
+      "query": "install section pip or docker setup a snippet could copy",
+      "section": "Install LiteLLM Python SDK with pip",
+      "locator": "https://docs.litellm.ai/",
+      "excerpt": "pip install litellm",
+      "supports_snippet": true,
+      "kind": "setup"
+    },
+    {
+      "query": "proxy config.yaml model_list configuration section a snippet could copy",
+      "section": "Define a deployment in proxy config.yaml model_list",
+      "locator": "https://docs.litellm.ai/docs/router/learn/deployments_and_model_groups",
+      "excerpt": "model_list:\n  - model_name: gpt-4o            # the model group callers ask for\n    litellm_params:               # the provider call's arguments\n      model: azure/gpt-4o-eastus\n      api_base: https://eastus.example.openai.azure.com\n      api_key: os.environ/AZURE_EASTUS_KEY\n      rpm: 600\n      order: 1\n    model_info:                   # metadata about the deployment\n      id: gpt-4o-eastus",
+      "supports_snippet": true,
+      "kind": "configuration"
+    }
+  ],
+  "quota_fallback": true,
+  "notes": "Context7 MCP resolve-library-id for LiteLLM returned Monthly quota exceeded. HTTPS search and context calls in knowledge/README.md returned HTTP 200. No served-version header was present. Search ranked /websites/litellm_ai first among docs.litellm.ai results (title LiteLLM, branch _contextdev_, versions empty, lastUpdateDate 2026-11-24T17:08:41.130Z). That id was queried. The install call returned a copyable section, Install LiteLLM Python SDK with pip, sourced at https://docs.litellm.ai/, body pip install litellm. The same call also returned Install LiteLLM with pip at https://docs.litellm.ai/docs/autorouter_sdk (python -m pip install --upgrade litellm), Migrate Docker and PyPI installs from main-stable to latest or pinned versions at https://docs.litellm.ai/blog/tags/packaging (example pins ghcr.io/berriai/litellm:1.84.0 and pip install litellm==1.84.0), Install LiteLLM SAML extra with pip at https://docs.litellm.ai/docs/proxy/saml_sso, and Start LiteLLM Proxy with Docker at https://docs.litellm.ai/blog/gpt-6-2-astra-sol (example image ghcr.io/berriai/litellm:v1.109.1). Those pins are examples inside snippets, not one documentation release, so version is null. The configuration call returned a copyable section, Define a deployment in proxy config.yaml model_list, sourced at https://docs.litellm.ai/docs/router/learn/deployments_and_model_groups. The same call also returned Configure model_list in LiteLLM Proxy YAML at https://docs.litellm.ai/docs/count_tokens, Configure LiteLLM Proxy model_list in config.yaml at https://docs.litellm.ai/docs/projects/openai-agents, Configure router_settings in proxy config.yaml at https://docs.litellm.ai/docs/router/api_reference/configuration, and OpenAI Proxy Configuration for LiteLLM config.yaml at https://docs.litellm.ai/docs/response_api. The same search also listed /berriai/litellm (versions v1.80.7-nightly, v1.81.13, v1.83.3-stable, v1.97.0, v1.103.0, v1.104.2, v1.106.3), /llmstxt/litellm_ai_llms_txt, /berriai/litellm-proxy, and /websites/deepwiki_berriai_litellm. Those ids were not queried. This lookup does not establish the March 2026 compromise, a paper, or revenue."
+}

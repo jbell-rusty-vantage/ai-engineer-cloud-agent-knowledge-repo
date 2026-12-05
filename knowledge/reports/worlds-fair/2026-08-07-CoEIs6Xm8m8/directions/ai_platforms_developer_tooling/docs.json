@@ -1,0 +1,30 @@
+{
+  "category_code": "ai_platforms_developer_tooling",
+  "library_id": "/websites/baseten_co",
+  "library_name": "Baseten",
+  "version": null,
+  "queries": [
+    {
+      "library_id": "/websites/baseten_co",
+      "library_name": "Baseten",
+      "version": null,
+      "query": "setup or configuration for deploying inference",
+      "section": "Runtime configuration for v2 inference stack",
+      "locator": "https://docs.baseten.co/reference/truss-configuration",
+      "excerpt": "Configures the v2 inference stack runtime with batch size, token limits, and tensor parallelism. The `max_batch_size` default is 256, `max_num_tokens` default is 8192, and `tensor_parallel_size` default is 1.\n\ntrt_llm:\n  inference_stack: v2\n  runtime:\n    max_batch_size: 256\n    max_num_tokens: 8192\n    tensor_parallel_size: 1\n  # ...",
+      "supports_snippet": true
+    },
+    {
+      "library_id": "/websites/fireworks_ai",
+      "library_name": "Fireworks AI",
+      "version": null,
+      "query": "setup or configuration for serverless inference",
+      "section": "Serverless Inference Overview > What is Serverless Inference",
+      "locator": "https://docs.fireworks.ai/serverless/overview",
+      "excerpt": "Serverless Inference is multi-tenant inference for popular open models running on Fireworks-managed infrastructure. You point your client at `api.fireworks.ai`, send tokens, and pay only for what you use — no GPUs to size, no autoscaler to tune, no cold starts to wait through. Models eligible for Serverless carry the Serverless tag in the model library. To make your first call, see the Serverless quickstart (https://docs.fireworks.ai/getting-started/quickstart.md).",
+      "supports_snippet": false
+    }
+  ],
+  "quota_fallback": true,
+  "notes": "Context7 MCP resolve-library-id for Baseten and for Fireworks AI returned Monthly quota exceeded. The HTTPS search and context endpoints were used. Cline was not queried. Google Cloud and AWS blog posts were not queried. The captures are product and blog pages and do not name an install snippet. Top-level library_id is the Baseten docs library, the first named match. Fireworks AI is the second query, library id /websites/fireworks_ai. Neither docs index lists a release in versions, and neither chosen section names a package version, so version is null. Baseten search selected /websites/baseten_co (title Baseten, branch _contextdev_, versions empty, lastUpdateDate 2026-10-21T19:27:08.271Z). Not queried: /llmstxt/baseten_co_llms_txt, /websites/deepwiki_basetenlabs_truss, and /basetenlabs/truss. Truss was not named by the captures. The Baseten section is Runtime configuration for v2 inference stack at https://docs.baseten.co/reference/truss-configuration. The returned YAML ends with a # ... comment, so it is not a complete config file. Fireworks search selected /websites/fireworks_ai (title Fireworks AI, branch _contextdev_, versions empty, lastUpdateDate 2026-11-01T07:57:49.929Z). Not queried: /llmstxt/fireworks_ai_llms_txt and /llmstxt/fireworks_ai_llms-full_txt. The Fireworks section is Serverless Inference Overview > What is Serverless Inference at https://docs.fireworks.ai/serverless/overview. That section names the quickstart at https://docs.fireworks.ai/getting-started/quickstart.md and does not include an install command. The quickstart was not queried. The same Fireworks response also contained firectl policy allowlist, Using models for inference > Serverless inference, and a zero-data-retention PATCH example; those sections were not selected. These docs do not establish a paper, a case study, revenue, or what the speaker said."
+}

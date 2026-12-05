@@ -51,3 +51,4 @@
 | [worlds-fair/2026-08-08-Z-c11pV_uvU](worlds-fair/2026-08-08-Z-c11pV_uvU/) | `worlds-fair` | draft | 2026-12-04 | What the stored talk, the CCAR-F exam guide, and the Claude docs establish about Z-c11pV_uvU |
 | [matthew-berman/2026-12-05-vtTR8FFvTcM](matthew-berman/2026-12-05-vtTR8FFvTcM/) | `matthew-berman` | draft | 2026-12-05 | What vtTR8FFvTcM adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-07-LZuWZRze3MU](worlds-fair/2026-08-07-LZuWZRze3MU/) | `worlds-fair` | draft | 2026-12-05 | What the stored talk, Daily's Gradient Bang pages, and the Pipecat docs establish about LZuWZRze3MU |
+| [worlds-fair/2026-08-07-CoEIs6Xm8m8](worlds-fair/2026-08-07-CoEIs6Xm8m8/) | `worlds-fair` | draft | 2026-12-05 | What the stored talk and the captured maintainer, LiteLLM, Cline, and price-cut pages establish about CoEIs6Xm8m8 |

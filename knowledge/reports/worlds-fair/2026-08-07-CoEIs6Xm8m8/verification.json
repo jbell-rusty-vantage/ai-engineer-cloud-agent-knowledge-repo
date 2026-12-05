@@ -1,0 +1,60 @@
+{
+  "accepted": [
+    "c1",
+    "c2",
+    "c3",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23",
+    "c24",
+    "c25",
+    "c27",
+    "c28",
+    "c29",
+    "c30",
+    "c31",
+    "c32",
+    "c33",
+    "c34"
+  ],
+  "rejected": [
+    {
+      "claim_id": "c4",
+      "reason": "The stored transcript does say CEO: once for the author of the curl post, and once for the Coinbase speaker. A license name, a star count, an install count, and an SDK are absent. The claim says the recording does not say CEO, so that absence is not supported."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The 2026-06-27 post says Armstrong's company is experimenting with defaulting to GLM 5.2 and Kimi 2.7 through our LLM gateway, and that putting the listed practices into practice cut AI spend nearly in half while token usage continued to grow. It does not say Coinbase is defaulting, and it does not call the gateway internal. The profile identifies the author as CEO of Coinbase. The date, model names, and spend sentence are on the post; the claim's stronger wording is not."
+    }
+  ],
+  "snippets": [
+    {
+      "snippet_id": "sn1",
+      "status": "accepted",
+      "locator": "https://docs.cline.bot/customization/cline-rules#where-rules-live",
+      "reason": "The configuration tree is present verbatim under Where Rules Live on the live page and in the capture."
+    },
+    {
+      "snippet_id": "sn2",
+      "status": "accepted",
+      "locator": "https://docs.cline.bot/getting-started/authorizing-with-cline#cli-setup",
+      "reason": "The cline auth and cline a lines are present verbatim under CLI Setup on the live page and in the capture."
+    }
+  ]
+}
