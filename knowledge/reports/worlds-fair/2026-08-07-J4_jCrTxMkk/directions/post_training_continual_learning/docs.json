@@ -1,0 +1,61 @@
+{
+  "video_id": "J4_jCrTxMkk",
+  "category_code": "post_training_continual_learning",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded. Search and context used the HTTPS API in knowledge/README.md. The key was not written. No served-version header was present. The version is the git tag in the snippet source URL when a version was requested, or null when the search versions list was empty and the source is blob/main.",
+  "libraries": [
+    {
+      "library_id": "/unslothai/unsloth",
+      "query": "pip install unsloth setup installation",
+      "version": null,
+      "section": "Unsloth Core (code-based) > Linux, WSL",
+      "locator": "https://github.com/unslothai/unsloth/blob/main/README.md",
+      "setup_excerpt": "uv venv unsloth_env --python 3.13\nsource unsloth_env/bin/activate\nuv pip install unsloth --torch-backend=auto",
+      "note": "Search for Unsloth selected /unslothai/unsloth. Its versions list was empty, so no release was requested and this section is blob/main. The same section says Windows installs torchao first, then uv pip install unsloth --torch-backend=auto. /websites/unsloth_ai, /unslothai/notebooks, /unslothai/unsloth-zoo, and /llmstxt/unsloth_ai_llms_txt were also returned and were not queried. The captured Alpaca notebook and dynamic-quant blog are not this section."
+    },
+    {
+      "library_id": "/unslothai/unsloth",
+      "query": "QLoRA fine-tuning setup: install Unsloth, FastLanguageModel.from_pretrained load_in_4bit, and LoRA adapter configuration",
+      "version": null,
+      "section": "Load unsloth/tinyllama model",
+      "locator": "https://github.com/unslothai/unsloth/wiki/Home",
+      "setup_excerpt": "load_in_4bit = True\nmodel, tokenizer = FastLanguageModel.from_pretrained(\n    model_name = \"unsloth/tinyllama\", # \"unsloth/tinyllama\" for 16bit loading\n    max_seq_length = max_seq_length,\n    dtype = dtype,\n    load_in_4bit = load_in_4bit,\n)",
+      "note": "Context7 describes this wiki section as loading unsloth/tinyllama with 4-bit quantization. No release tag is in the source URL. Copy a 4-bit load snippet only from this section."
+    },
+    {
+      "library_id": "/unslothai/unsloth",
+      "query": "QLoRA fine-tuning setup: install Unsloth, FastLanguageModel.from_pretrained load_in_4bit, and LoRA adapter configuration",
+      "version": null,
+      "section": "Canonical Unsloth fine-tuning pipeline: from_pretrained (load_in_4bit) → get_peft_model (target_modules) → SFTTrainer",
+      "locator": "https://github.com/unslothai/unsloth/blob/main/unsloth-cli.py",
+      "setup_excerpt": "model = FastLanguageModel.get_peft_model(\n    model,\n    r = args.r,\n    target_modules = [\n        \"q_proj\",\n        \"k_proj\",\n        \"v_proj\",\n        \"o_proj\",\n        \"gate_proj\",\n        \"up_proj\",\n        \"down_proj\",\n    ],\n    lora_alpha = args.lora_alpha,\n    lora_dropout = args.lora_dropout,\n    bias = args.bias,\n)",
+      "note": "Same unversioned query, different section, blob/main. The section also passes use_gradient_checkpointing, random_state, use_rslora, loftq_config, and use_dora into get_peft_model, then builds SFTTrainer. Copy a LoRA adapter snippet only from this section."
+    },
+    {
+      "library_id": "/huggingface/trl",
+      "query": "QLoRA SFTTrainer BitsAndBytesConfig peft_config",
+      "version": "v1.16.0",
+      "section": "QLoRA Training with SFTTrainer (Python)",
+      "locator": "https://github.com/huggingface/trl/blob/v1.16.0/docs/source/peft_integration.md",
+      "setup_excerpt": "bnb_config = BitsAndBytesConfig(\n    load_in_4bit=True,\n    bnb_4bit_quant_type=\"nf4\",\n    bnb_4bit_compute_dtype=torch.bfloat16,\n    bnb_4bit_use_double_quant=True,\n)\npeft_config = LoraConfig(\n    r=32,\n    lora_alpha=16,\n    lora_dropout=0.05,\n    bias=\"none\",\n    task_type=\"CAUSAL_LM\",\n)\ntrainer = SFTTrainer(\n    model=\"meta-llama/Llama-2-7b-hf\",\n    args=training_args,\n    train_dataset=dataset,\n    quantization_config=bnb_config,\n    peft_config=peft_config,\n)",
+      "note": "Search versions were v0.25.0, v0.29.0, v1.0.0, v1.16.0, v0.23.1, v0.27.2, and v0.24.0. v1.16.0 is the newest indexed tag. Requesting it served this section from blob/v1.16.0. Context7 also titles the same file QLoRA: Quantized Low-Rank Adaptation > Using QLoRA with TRL > Python Example. SFTConfig in that snippet sets learning_rate=2.0e-4 and leaves the rest as an ellipsis. The same page section PEFT Integration > Quick Start is SFT LoRA without the 4-bit config: trl/scripts/sft.py --use_peft --lora_r 32 --lora_alpha 16. An unversioned query returned the same QLoRA block from blob/main and did not name a release. examples/notebooks/sft_trl_lora_qlora.ipynb was not found on main. Context7 also cited examples/sft_qlora/sft_qlora.ipynb at tag v1.16.0. That path was not opened and is not a replacement for the missing notebook. /websites/deepwiki_huggingface_trl and /websites/huggingface_co_trl_index were not queried."
+    },
+    {
+      "library_id": "/bitsandbytes-foundation/bitsandbytes",
+      "query": "BitsAndBytesConfig nf4 load_in_4bit bnb_4bit_quant_type",
+      "version": "0.50.2",
+      "section": "4-bit quantization with BitsAndBytesConfig",
+      "locator": "https://github.com/bitsandbytes-foundation/bitsandbytes/blob/0.50.2/docs/source/quickstart.mdx",
+      "setup_excerpt": "bnb_config = BitsAndBytesConfig(\n    load_in_4bit=True,\n    bnb_4bit_compute_dtype=torch.bfloat16,\n    bnb_4bit_quant_type=\"nf4\",\n)\nmodel = AutoModelForCausalLM.from_pretrained(\n    \"meta-llama/Llama-2-7b-hf\",\n    quantization_config=bnb_config,\n    device_map=\"auto\",\n)",
+      "note": "Search selected /bitsandbytes-foundation/bitsandbytes. Indexed versions were 0.49.2, 0.46.1, 0.48.2, 0.45.5, and 0.50.2. Requesting 0.50.2 served this quickstart section. The snippet imports BitsAndBytesConfig from transformers. The section text says NF4 with bfloat16 compute dtype. A different section, Configure BitsAndBytesConfig for FSDP-QLoRA, adds bnb_4bit_quant_storage=torch.bfloat16. Copy the nf4 setup from the quickstart section."
+    },
+    {
+      "library_id": "/nvidia/model-optimizer",
+      "query": "QAD quantize distill export llm_qat README",
+      "version": "0.48.0",
+      "section": "Run End-to-End QAT/QAD Example > QAD",
+      "locator": "https://github.com/nvidia/model-optimizer/blob/0.48.0/examples/llm_qat/README.md",
+      "setup_excerpt": "python quantize.py \\\n  --model_name_or_path Qwen/Qwen3-8B \\\n  --dataset_config configs/dataset/blend.yaml \\\n  --recipe general/ptq/nvfp4_default-kv_fp8 \\\n  --output_dir qwen3-8b-quantized\naccelerate launch --config-file configs/accelerate/fsdp2.yaml train.py \\\n  --config configs/train/qad_nvfp4.yaml \\\n  --model_name_or_path qwen3-8b-quantized \\\n  --teacher_model Qwen/Qwen3-8B \\\n  --output_dir qwen3-8b-qad-nvfp4\npython export.py --pyt_ckpt_path qwen3-8b-qad-nvfp4 --export_path qwen3-8b-qad-deploy",
+      "note": "A library id exists. Search versions were 0.48.0 and 0.39.0. Requesting 0.48.0 served this QAD section at tag 0.48.0. The section text says quantize, recover accuracy using the original model as teacher, and export. The same README section Use QADTrainer for Quantization-Aware Distillation shows DistillArguments(distill=True, teacher_model=\"Qwen/Qwen3-8B\", criterion=\"logits_loss\") passed to QADTrainer. /websites/nvidia_github_io_model-optimizer was returned with an empty versions list and was not queried. The captured guide's dev version string was not copied."
+    }
+  ]
+}

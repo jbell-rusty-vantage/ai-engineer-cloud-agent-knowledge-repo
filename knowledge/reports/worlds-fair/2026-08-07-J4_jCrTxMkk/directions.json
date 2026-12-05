@@ -1,0 +1,74 @@
+{
+  "video_id": "J4_jCrTxMkk",
+  "directions": [
+    {
+      "category_code": "inference_model_systems",
+      "question": "What do NVIDIA Model Optimizer, the NVFP4 format, Ollama's quant defaults, and bitsandbytes establish about serving compressed models, including microscaling, KV-cache precision, and post-training quantization as the deployment path?",
+      "entity_ids": [
+        "org-nvidia-model-optimizer",
+        "prod-nvfp4",
+        "prod-blackwell",
+        "prod-rubin",
+        "prod-mxfp4",
+        "repo-model-optimizer",
+        "repo-ollama",
+        "repo-bitsandbytes",
+        "lib-bitsandbytes",
+        "p-asma-beevi",
+        "p-parth-sareen",
+        "p-tim-dettmers",
+        "model-glm-52",
+        "model-gpt-oss",
+        "cs-glm-52-dynamic",
+        "cs-reap-station",
+        "paper-reap"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "question": "What does the Super Weight paper, together with claims about unequal layers and linear attention, establish about which weights and attention variants fail under aggressive quantization?",
+      "entity_ids": [
+        "paper-super-weight",
+        "paper-35b-vs-120b",
+        "p-daniel-han",
+        "org-unsloth",
+        "model-glm-52"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do Accuracy is Not All You Need and The Leaderboard Illusion establish about measuring quantized-model damage with KL divergence instead of accuracy scores or arena ranks?",
+      "entity_ids": [
+        "paper-accuracy-kld",
+        "paper-leaderboard-illusion",
+        "p-daniel-han",
+        "p-merve-noyan",
+        "org-cohere"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do the QLoRA paper, the Unsloth repository, TRL, and NVIDIA Model Optimizer's quantization-aware distillation path establish about adapting models when post-training quantization is not enough below about 20 billion parameters?",
+      "entity_ids": [
+        "paper-qlora",
+        "repo-unsloth",
+        "lib-unsloth",
+        "lib-trl",
+        "repo-trl",
+        "lib-llama-cpp",
+        "repo-llama-cpp",
+        "p-merve-noyan",
+        "p-daniel-han",
+        "p-asma-beevi",
+        "org-huggingface",
+        "org-unsloth",
+        "cs-deepseek-r1-158",
+        "cs-hf-small-vlm"
+      ],
+      "depends_on": []
+    }
+  ]
+}

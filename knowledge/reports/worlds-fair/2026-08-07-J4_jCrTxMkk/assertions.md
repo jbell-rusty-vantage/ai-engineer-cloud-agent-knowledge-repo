@@ -1,0 +1,28 @@
+# Assertions
+
+- `c1` asserted. s2. catalog row J4_jCrTxMkk.
+- `c2` asserted. s1. storage object metadata created_at.
+- `c3` asserted. s3. page header and venue heading.
+- `c4` asserted. s4. How much intelligence fits on your computer?; From open reasoning to local agents.
+- `c5` asserted. s25. latest videos.jsonl line for FWMJQDH3iK0.
+- `c6` asserted. s2. catalog rows TKmfBnW0mQA and OV56RddyFuU.
+- `c7` asserted. s5. Table 1 and the memory-footprint paragraph.
+- `c8` asserted. s6. The shipped recipes; Model-body schemes; KV-cache schemes.
+- `c9` asserted. s7. Recipe-based Quantization; KV Cache Quantization.
+- `c10` asserted. s9. opening paragraph assigns about 18 percent less accurate to dynamic 2-bit; Quantization analysis assigns 24 percent less capable to dynamic 1-bit.
+- `c11` asserted. s4. How much intelligence fits on your computer?.
+- `c12` asserted. s10. Table 1; Table 2; abstract.
+- `c13` asserted. s12, s13. Highlights on the model card; Quantization - MXFP4 format on the Ollama post.
+- `c14` asserted. s14. Custom Quantization.
+- `c15` asserted. s15. Section 2; Section 4.1; introduction.
+- `c16` asserted. s17, s8, s18. QLoRA subsection; bitsandbytes README; Quantization.
+- `c17` asserted. s19. notebook cell source containing load_in_4bit = True.
+- `c18` asserted. s20. opening paragraphs.
+- `c19` asserted. s21. QAD.
+- `c20` asserted. s27. docs.json notes in the inference and post-training directions.
+- `c21` insufficient. s26. 404 - page not found.
+- `c22` insufficient. s4. A large quantized model or a small native model?; Local demand changes what gets built; A benchmark score does not describe the whole deployment.
+- `c23` asserted. s16, s4. Section 3; Section 3.2; author block; talk-page business section.
+- `c24` asserted. s22. Abstract and code links.
+- `c26` asserted. s23. Section 4 and the HTML header.
+- `c27` asserted. s24. Addressing key challenges in long-context processing for agentic AI.

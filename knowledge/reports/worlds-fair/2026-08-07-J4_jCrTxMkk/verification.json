@@ -1,0 +1,15 @@
+{
+  "video_id": "J4_jCrTxMkk",
+  "bundle_id": "2026-08-07-J4_jCrTxMkk",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "run_verification": "artifacts/runs/548ad30a-f254-4ea3-b3b1-bdc3caf68458/verification.json",
+  "accepted_count_before_correction": 31,
+  "rejected": [
+    {
+      "claim_id": "c10",
+      "reason": "The opening 18 percent figure is the dynamic 2-bit quant, not the dynamic 1-bit quant."
+    }
+  ],
+  "applied": "c10 was rewritten so 76.2 percent top-1 and 24 percent less capable belong to dynamic 1-bit, and about 18 percent less accurate belongs to dynamic 2-bit. Assertion is asserted. The bundle stays draft."
+}
