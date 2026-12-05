@@ -1,0 +1,312 @@
+{
+  "video_id": "gRssSc5kJhQ",
+  "published_on": "2023-03-27",
+  "published_on_note": "The watch-page metadata datePublished and uploadDate are both 2023-03-27T16:20:48-07:00. The visible Uploaded at line is 2023-03-27. The visible Published at line is blank. That timestamp is 2023-03-27T23:20:48Z, so the UTC calendar date is also 2023-03-27. published_on uses the datePublished calendar date. Storage created_at was not used.",
+  "watch_title": "How Elon Musk Tried to Take Over OpenAI 😲 (The Full Story)",
+  "channel": "Matthew Berman",
+  "channel_url": "https://www.youtube.com/@matthew_berman",
+  "length": "06:01",
+  "length_note": "The watch page shows Length 06:01. Schema duration is PT6M2S. Those two fields differ by one second.",
+  "searches_used": 5,
+  "opens_used": 5,
+  "queries": [
+    "OpenAI Elon Musk departure February 20 2018 announcement donation 100 million planned 1 billion",
+    "OpenAI capped-profit company Microsoft investment exclusive license codebase announcement",
+    "Introducing OpenAI 2015 nonprofit mission benefit humanity Elon Musk Reed Hoffman Sam Altman",
+    "OpenAI Introducing ChatGPT launch announcement late 2022",
+    "openai.com blog Introducing OpenAI December 2015 OpenAI LP capped-profit Introducing ChatGPT November 30 2022"
+  ],
+  "searches": [
+    {
+      "query": "OpenAI Elon Musk departure February 20 2018 announcement donation 100 million planned 1 billion",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-01-musk-departure.json",
+      "sha256": "1f272f0dca7eb2a5486f074d13a8c18eeb8f946fd6b11407f229f4d945e63b34",
+      "chosen_url": "https://openai.com/index/openai-elon-musk",
+      "note": "Snippets are not facts. Chose the OpenAI page. A Semafor recap and a TechCrunch recap were also returned and were not opened. The duplicate https://openai.com/blog/openai-elon-musk was not opened separately."
+    },
+    {
+      "query": "OpenAI capped-profit company Microsoft investment exclusive license codebase announcement",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-02-capped-profit-microsoft.json",
+      "sha256": "c2eefe4ae01b1d957ff7310e6ecae0615393d710810a6720c161e16f3cbd99f6",
+      "chosen_url": null,
+      "note": "Snippets are not facts. No OpenAI or Microsoft announcement URL was in this result list. News and forum pages were not opened. The later OpenAI-domain search supplied the pages that were opened for the form and the investment sentence."
+    },
+    {
+      "query": "Introducing OpenAI 2015 nonprofit mission benefit humanity Elon Musk Reed Hoffman Sam Altman",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-03-founding.json",
+      "sha256": "bcf13609406e16fd5bdc1a38a8cf1c322f20968f21a22ede8277bd1a4e4faec2",
+      "chosen_url": null,
+      "note": "Snippets are not facts. This result list did not include an openai.com founding page. News, encyclopedia, and video pages were not opened. The founding page was opened from the fifth search."
+    },
+    {
+      "query": "OpenAI Introducing ChatGPT launch announcement late 2022",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-04-chatgpt-launch.json",
+      "sha256": "6bc1bb9ca27dd7c0aeae73f36741e46263627f3fd7384d0d1ce79c04204a31e7",
+      "chosen_url": null,
+      "note": "Snippets are not facts. This result list did not include an openai.com launch post. Secondary timeline and social pages were not opened."
+    },
+    {
+      "query": "openai.com blog Introducing OpenAI December 2015 OpenAI LP capped-profit Introducing ChatGPT November 30 2022",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-05-openai-primary-pages.json",
+      "sha256": "b2270bc56a351702779d3852f010b74f73d2f39447a0ddf27c442bdd0c6d7e9b",
+      "chosen_url": "https://openai.com/index/introducing-openai",
+      "note": "Snippets are not facts. This call also set include_domains to openai.com, blogs.microsoft.com, news.microsoft.com, and www.microsoft.com. No Microsoft-domain URL was returned. Opened from this result list: https://openai.com/index/introducing-openai, https://openai.com/index/openai-lp, and https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission. The news RSS item and the other OpenAI URLs in the list were not opened."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=gRssSc5kJhQ",
+      "final_url": "https://www.youtube.com/watch?v=gRssSc5kJhQ",
+      "tool": "firecrawl_scrape",
+      "title": "How Elon Musk Tried to Take Over OpenAI 😲 (The Full Story)",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-05T01:22:29Z",
+      "capture_path": "captures/firecrawl-01-youtube-watch.json",
+      "sha256": "24dfe87fef8582da8e50058a3367d7012fcb5e52fe7f8ebb4d318ebe5980b609",
+      "view_count": 3648,
+      "like_count": 117,
+      "category": "Science & Technology",
+      "date_published": "2023-03-27T16:20:48-07:00",
+      "upload_date": "2023-03-27T16:20:48-07:00",
+      "uploaded_at_line": "2023-03-27",
+      "published_at_line": "",
+      "description_contains_order_file_title": false,
+      "title_is_order_file_title": true,
+      "description_contains_urls": true,
+      "facts": [
+        "The page title is How Elon Musk Tried to Take Over OpenAI 😲 (The Full Story).",
+        "The visible line says Uploaded by Matthew Berman, linked to https://www.youtube.com/@matthew_berman.",
+        "The visible Uploaded at line is 2023-03-27. The visible Published at line is empty.",
+        "datePublished is 2023-03-27T16:20:48-07:00. uploadDate is 2023-03-27T16:20:48-07:00. Those two metadata values are the same string.",
+        "The page shows Length 06:01. Schema duration is PT6M2S.",
+        "The page shows 3648 views and 117 likes.",
+        "Schema genre is Science & Technology. The page category line is Science & Technology.",
+        "The description does not contain the order-file title How Elon Musk Tried to Take Over OpenAI 😲 (The Full Story). It does contain the sentence Going in a different direction in today's video, we're going to look at the secret history of how Elon Musk tried to take over OpenAI.",
+        "The description says The players: Elon Musk, Sam Altman, Reid Hoffman, and the fate of the future of AI hangs in the balance. That is description text, not an OpenAI page.",
+        "The description contains URLs, including https://forwardfuture.ai/, https://www.youtube.com/@matthew_berman, https://twitter.com/matthewberman, https://discord.gg/xxysSXBxFW, https://patreon.com/MatthewBerman, https://bit.ly/44TC45V, and several amzn.to workstation links.",
+        "The page keyword tags include both chatgpt and chat gpt. Those tags are not a sentence that equates the two spellings."
+      ]
+    },
+    {
+      "url": "https://openai.com/index/openai-elon-musk",
+      "final_url": "https://openai.com/index/openai-elon-musk/",
+      "tool": "firecrawl_scrape",
+      "title": "OpenAI and Elon Musk | OpenAI",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-05T01:24:53Z",
+      "capture_path": "captures/firecrawl-02-openai-elon-musk.json",
+      "sha256": "10a1c53e565002ebd2198d66add5f47290d894cacc70c06686f711ed51f28685",
+      "facts": [
+        "The page date line is March 5, 2024. The title is OpenAI and Elon Musk.",
+        "The page says: Elon said we should announce an initial $1B funding commitment to OpenAI. In total, the non-profit has raised less than $45M from Elon and more than $90M from other donors.",
+        "The page says: When starting OpenAI in late 2015, Greg and Sam had initially planned to raise $100M.",
+        "The quoted email says: I think we should say that we are starting with a $1B funding commitment. This is real. I will cover whatever anyone else doesn't provide.",
+        "The page says: In the middle of these discussions, he withheld funding.",
+        "The page says: Elon soon chose to leave OpenAI, saying that our probability of success was 0, and that he planned to build an AGI competitor within Tesla. When he left in late February 2018, he told our team he was supportive of us finding our own path to raising billions of dollars.",
+        "The page says: In late 2017, we and Elon decided the next step for the mission was to create a for-profit entity.",
+        "The page does not contain the date February 20, 2018, the word reneggged, or a sentence that he donated $100 million of his own money.",
+        "The authors line names Sam Altman. The page does not print Sam Alman."
+      ]
+    },
+    {
+      "url": "https://openai.com/index/openai-lp",
+      "final_url": "https://openai.com/index/openai-lp/",
+      "tool": "firecrawl_scrape",
+      "title": "OpenAI LP | OpenAI",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-05T01:24:55Z",
+      "capture_path": "captures/firecrawl-03-openai-lp.json",
+      "sha256": "706e877d9ea319ea629df6050b70e69143a4a03164fe5742ee20e2a2ca71ecb9",
+      "facts": [
+        "The page date line is March 11, 2019. The title is OpenAI LP.",
+        "The page says: Our solution is to create OpenAI LP as a hybrid of a for-profit and nonprofit—which we are calling a “capped-profit” company.",
+        "The page says: Our mission is to ensure that artificial general intelligence (AGI) benefits all of humanity, primarily by attempting to build safe AGI and share the benefits with the world.",
+        "The page says: Elon Musk left the board of OpenAI Nonprofit in February 2018 and is not formally involved with OpenAI LP.",
+        "The board list names Sam Altman (CEO) and Reid Hoffman. The page does not print Sam Alman, Reed Hoffman, or cappit company.",
+        "The page does not name Microsoft, a license, or exclusive access to a codebase.",
+        "The page does not say that Sam Altman took no equity. It says investors and employees can get a capped return and that returns for the first round of investors are capped at 100x their investment."
+      ]
+    },
+    {
+      "url": "https://openai.com/index/introducing-openai",
+      "final_url": "https://openai.com/index/introducing-openai/",
+      "tool": "firecrawl_scrape",
+      "title": "Introducing OpenAI | OpenAI",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-05T01:24:58Z",
+      "capture_path": "captures/firecrawl-04-introducing-openai.json",
+      "sha256": "3e271e71311313d5d4929e50c7b8f7c66ed92379b06b2bfa57d6f28f30d867b1",
+      "facts": [
+        "The page date line is December 11, 2015. The title is Introducing OpenAI.",
+        "The page says: OpenAI is a non-profit artificial intelligence research company.",
+        "The page says: Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole, unconstrained by a need to generate financial return.",
+        "The page says: As a non-profit, our aim is to build value for everyone rather than shareholders. Researchers will be strongly encouraged to publish their work, whether as papers, blog posts, or code, and our patents (if any) will be shared with the world.",
+        "The page says: OpenAI’s co-chairs are Sam Altman and Elon Musk.",
+        "The page says: Sam, Greg, Elon, Reid Hoffman, Jessica Livingston, Peter Thiel, Amazon Web Services (AWS), Infosys, and YC Research are donating to support OpenAI. In total, these funders have committed $1 billion, although we expect to only spend a tiny fraction of this in the next few years.",
+        "The page prints OpenAI, Sam Altman, Elon Musk, and Reid Hoffman. It does not print Open AAI, Open AI, Sam Alman, or Reed Hoffman.",
+        "The page does not use the word open-source, and it does not say hence the name Open AI."
+      ]
+    },
+    {
+      "url": "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission",
+      "final_url": "https://openai.com/index/why-our-structure-must-evolve-to-advance-our-mission/",
+      "tool": "firecrawl_scrape",
+      "title": "Why OpenAI’s structure must evolve to advance our mission | OpenAI",
+      "publisher": "OpenAI",
+      "retrieved_at": "2026-12-05T01:25:00Z",
+      "capture_path": "captures/firecrawl-05-structure-evolve.json",
+      "sha256": "e8acf4c1be99925b74206f26069bc55bb5494d58b2e5cf565adc840cfa7162b5",
+      "facts": [
+        "The page date line is December 27, 2024.",
+        "The page says: In 2022, we launched ChatGPT, a product which made AI accessible to regular people and everyday life.",
+        "The page does not say late 2022, does not give a month or day for that launch, and does not print Chat GPT.",
+        "The page says: We created a bespoke structure: a for-profit, controlled by the non-profit, with a capped profit share for investors and employees.",
+        "The page says: That year, the for-profit raised an initial round of over $100M, followed by $1 billion from Microsoft.",
+        "The Microsoft phrase links to https://openai.com/index/microsoft-invests-in-and-partners-with-openai/. That linked page was not opened.",
+        "The page says: we raised donations in various forms including cash ($137M, less than a third of which was from Elon).",
+        "The page does not say Microsoft received exclusive access to OpenAI's entire codebase.",
+        "The page does not say that Sam Altman or Sam Alman took no equity. It does not print Sam Alman."
+      ]
+    }
+  ],
+  "claim_effects": [
+    {
+      "claim_id": "c60",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the caption file does not name the speaker. The watch page says Uploaded by Matthew Berman. That is the uploader line, not a sentence in the caption file, and it is not the same sentence as the caption's first-person wording."
+    },
+    {
+      "claim_id": "c61",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the caption file does not contain the order-file title. The watch-page title is How Elon Musk Tried to Take Over OpenAI 😲 (The Full Story). The description does not contain that title. The title is a page title, not a caption-file sentence."
+    },
+    {
+      "claim_id": "c62",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the caption file does not contain a video publication date. The watch page shows datePublished 2023-03-27T16:20:48-07:00, uploadDate 2023-03-27T16:20:48-07:00, and Uploaded at 2023-03-27. The Published at line is blank. Those page fields are not a sentence in the caption file."
+    },
+    {
+      "claim_id": "c63",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the caption file does not contain a URL. The watch-page description contains several URLs, including https://forwardfuture.ai/ and https://www.youtube.com/@matthew_berman. Those description URLs are not caption-file text."
+    },
+    {
+      "claim_id": "c21",
+      "effect": "contradicts",
+      "note": "The caption sentence says Musk had already donated $100 million of his own money. The OpenAI Elon Musk page says: In total, the non-profit has raised less than $45M from Elon and more than $90M from other donors. The structure page says cash ($137M, less than a third of which was from Elon). Those page sentences are not the caption sentence. The same Musk page says Greg and Sam had initially planned to raise $100M, which is a planned raise, not a donation already made by Musk."
+    },
+    {
+      "claim_id": "c25",
+      "effect": "leaves_open",
+      "note": "The caption sentence says Musk reneggged on a massive planned donation of $1 billion. The Musk page does not use reneggged. It says Elon said we should announce an initial $1B funding commitment, quotes I will cover whatever anyone else doesn't provide, and says he withheld funding. Those sentences are not the caption sentence. The page does not say a planned $1 billion donation was not completed."
+    },
+    {
+      "claim_id": "c26",
+      "effect": "leaves_open",
+      "note": "The caption sentence says the announcement of Musk's departure was on February 20th, 2018. The Musk page, dated March 5, 2024, says When he left in late February 2018. The LP page says Elon Musk left the board of OpenAI Nonprofit in February 2018. Neither page sentence is February 20th, 2018, and neither page is an announcement dated February 20, 2018."
+    },
+    {
+      "claim_id": "c31",
+      "effect": "leaves_open",
+      "note": "The caption sentence says they transitioned into a cappit company. The LP page says which we are calling a “capped-profit” company. The structure page says a for-profit, controlled by the non-profit, with a capped profit share. The page texts do not print cappit company. Capped-profit and cappit company are not one form sentence."
+    },
+    {
+      "claim_id": "c32",
+      "effect": "leaves_open",
+      "note": "The caption sentence says Musk claimed his departure was due to OpenAI becoming closed source and for-profit and taking an enormous investment from Microsoft. No opened page says that claim or says closed source. The structure page says That year, the for-profit raised an initial round of over $100M, followed by $1 billion from Microsoft. That is not the caption sentence. The LP page does not name Microsoft."
+    },
+    {
+      "claim_id": "c41",
+      "effect": "leaves_open",
+      "note": "The caption sentence says Microsoft received exclusive access to OpenAI's entire codebase. No opened page says that. The structure page links https://openai.com/index/microsoft-invests-in-and-partners-with-openai/ and that linked page was not opened."
+    },
+    {
+      "claim_id": "c53",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the file does not establish what cappit company names. The LP page prints capped-profit and does not print cappit. The opened page does not establish that the caption spelling names the form on the page."
+    },
+    {
+      "claim_id": "c77",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the file gives those events no calendar date. The LP page date line is March 11, 2019, for the capped-profit company. The structure page says In 2019 for the for-profit and In 2022 for the ChatGPT launch, and it does not give a calendar day for the $1 billion from Microsoft. No opened page dates exclusive codebase access or a no-equity statement. The page dates are not caption sentences."
+    },
+    {
+      "claim_id": "c6",
+      "effect": "supports",
+      "note": "The caption sentence is The year is 2015. The introducing page date line is December 11, 2015. That date is in 2015. The page sentence is not the caption sentence."
+    },
+    {
+      "claim_id": "c11",
+      "effect": "leaves_open",
+      "note": "The caption sentence says Open AAI has launched with backers like Elon Musk and Reed Hoffman, with Sam Alman taking the lead. The introducing page says OpenAI’s co-chairs are Sam Altman and Elon Musk, and Sam, Greg, Elon, Reid Hoffman, Jessica Livingston, Peter Thiel, Amazon Web Services (AWS), Infosys, and YC Research are donating to support OpenAI. The page does not print Open AAI, Reed Hoffman, or Sam Alman. Those texts are not the same sentence."
+    },
+    {
+      "claim_id": "c12",
+      "effect": "leaves_open",
+      "note": "The caption sentence says the new venture began as an open-source nonprofit company, hence the name Open AI. The introducing page says OpenAI is a non-profit artificial intelligence research company. It also says researchers will be strongly encouraged to publish their work, whether as papers, blog posts, or code. It does not say open-source and does not say hence the name Open AI. Those texts are not the same sentence."
+    },
+    {
+      "claim_id": "c13",
+      "effect": "leaves_open",
+      "note": "The caption sentence says the mission was to create AI safely to benefit all of humanity. The introducing page says Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole. The LP page says the mission is to ensure that artificial general intelligence (AGI) benefits all of humanity, primarily by attempting to build safe AGI. Neither page sentence is the caption sentence."
+    },
+    {
+      "claim_id": "c55",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the file uses Sam Alman and Altman and does not equate them. The introducing page, the LP page, and the Musk page print Sam Altman and do not print Sam Alman. The watch-page description also prints Sam Altman and does not print Sam Alman. No opened page prints both spellings, so none equates them."
+    },
+    {
+      "claim_id": "c56",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the file does not equate open AI, Open AI, Open AAI, and OpenAI. The opened OpenAI pages print OpenAI. They do not print Open AAI or the two-word name Open AI. They do not print all four caption spellings in one sentence."
+    },
+    {
+      "claim_id": "c57",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the file does not establish a spelling other than Reed Hoffman. The introducing page prints Reid Hoffman and does not print Reed Hoffman. The watch-page description also prints Reid Hoffman and does not print Reed Hoffman. No opened page prints both spellings."
+    },
+    {
+      "claim_id": "c33",
+      "effect": "leaves_open",
+      "note": "The caption sentence says to fast forward again to late 2022. The structure page says In 2022, we launched ChatGPT. It does not say late 2022. Those texts are not the same sentence."
+    },
+    {
+      "claim_id": "c34",
+      "effect": "leaves_open",
+      "note": "The caption sentence says Open AI shocks the world and launches Chat GPT. The structure page says In 2022, we launched ChatGPT. The page prints ChatGPT and does not print Chat GPT. Those texts are not the same sentence."
+    },
+    {
+      "claim_id": "c43",
+      "effect": "leaves_open",
+      "note": "The caption sentence says Sam Alman took no equity in the for-profit entity of OpenAI. No opened page says that Sam Alman or Sam Altman took no equity. The LP page says investors and employees can get a capped return. That is not the caption sentence."
+    },
+    {
+      "claim_id": "c68",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the caption file does not contain the closed form ChatGPT. The structure page prints ChatGPT and does not print Chat GPT. The watch-page keyword list includes both chatgpt and chat gpt, which is not a caption-file sentence and is not a launch-page sentence."
+    },
+    {
+      "claim_id": "c69",
+      "effect": "leaves_open",
+      "note": "The caption claim is that the caption file does not contain GPT-4 and does not say Chat GPT is GPT-4. The Musk page mentions GPT-4 in a separate sentence about surgical consent forms. No opened page says the launched chat product is GPT-4."
+    }
+  ],
+  "gaps": [
+    "https://www.semafor.com/article/03/24/2023/the-secret-history-of-elon-musk-sam-altman-and-openai was returned by the first search and was not opened. The February 20, 2018 day and the $100 million / $1 billion donation wording in that result stay snippets.",
+    "https://techcrunch.com/2023/05/17/elon-musk-used-to-say-he-put-100m-in-openai-but-now-its-50m-here-are-the-receipts was returned by the first search and was not opened.",
+    "https://openai.com/blog/openai-elon-musk was a duplicate of the opened index URL and was not opened separately.",
+    "The second search returned news and forum pages about a Microsoft license and a capped-profit structure. None of those URLs was opened, and none was an OpenAI or Microsoft announcement page.",
+    "The third search returned news, encyclopedia, and video pages about a 2015 founding. None of those URLs was opened.",
+    "The fourth search returned secondary pages about a ChatGPT launch. None of those URLs was opened, and none was an openai.com launch post.",
+    "https://openai.com/news/rss.xml?story=unive was returned by the fifth search and was not opened. Its snippet named an Introducing ChatGPT item. That date was not recorded as a fact.",
+    "https://openai.com/index/microsoft-invests-in-and-partners-with-openai/ is linked from the opened structure page and was not opened, so the license and codebase sentences on that page were not read.",
+    "https://openai.com/index/chatgpt/ is linked from the opened structure page and was not opened.",
+    "https://openai.com/index/evolving-our-structure, https://openai.com/our-structure, and https://openai.com/index/introducing-chatgpt-pro were returned by the fifth search and were not opened.",
+    "No opened page states February 20, 2018, the caption verb reneggged, a completed $100 million donation, exclusive codebase access, or that Sam Alman took no equity."
+  ]
+}
