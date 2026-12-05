@@ -1,0 +1,499 @@
+{
+  "video_id": "J4_jCrTxMkk",
+  "people": [
+    {
+      "id": "p-chris-alexiuk",
+      "name": "Chris Alexiuk",
+      "role": "engineer",
+      "organization": "NVIDIA",
+      "division": "Nemotron",
+      "canonical_url": "https://ai.engineer/speakers/chris-alexiuk",
+      "resolution": "resolved",
+      "tavily_query": "Chris Alexiuk NVIDIA Compression at the Edge AI Engineer speaker",
+      "note": "Moderator. The audio says Chris Alex, product research engineer at NVIDIA, working on Neotron. The speaker page lists Compression at the Edge and calls him a senior product research engineer at NVIDIA on Nemotron. Senior is the page, not this recording. Nemotron is the division. It is not Model Optimizer and it is not all of NVIDIA. The same page lists his other World's Fair 2026 talk, which is FWMJQDH3iK0. His site https://alexi.uk was also in the results."
+    },
+    {
+      "id": "p-daniel-han",
+      "name": "Daniel Han",
+      "role": "executive",
+      "organization": "Unsloth",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/daniel-han",
+      "resolution": "resolved",
+      "tavily_query": "Daniel Han Unsloth AI Engineer speaker Compression at the Edge",
+      "note": "Panelist. The audio says Daniel, from Unsloth. It does not say the surname, co-founder, or CEO. The speaker page says co-founder of Unsloth and lists this talk. The Unsloth organization page says he is CEO. Unsloth is not an NVIDIA division. He gives the GLM-5.2 size example, the layer argument, the unnamed 35B-versus-120B comparison, and the KL-divergence close."
+    },
+    {
+      "id": "p-asma-beevi",
+      "name": "Asma Beevi",
+      "role": "engineer",
+      "organization": "NVIDIA",
+      "division": "Model Optimizer",
+      "canonical_url": "https://ai.engineer/speakers/asma-beevi",
+      "resolution": "resolved",
+      "tavily_query": "Asma Beevi NVIDIA Model Optimizer",
+      "note": "Panelist. The automatic transcript does not capture the name. The introduction is heard as building NVIDIA Model Optimizer. The talk page says Asma Beevi builds NVIDIA Model Optimizer. The speaker page says senior engineer at NVIDIA on TensorRT Model Optimizer and lists this talk. Also publishing as Asma Beevi K. T. and Asma Kuriparambil Thekkumpate, including the NVIDIA technical blog byline. Model Optimizer is the division. It is not Nemotron. She explains the FP4 target, NVFP4 microscaling, PTQ versus distillation, and the Rubin close."
+    },
+    {
+      "id": "p-merve-noyan",
+      "name": "Merve Noyan",
+      "role": "engineer",
+      "organization": "Hugging Face",
+      "division": "ML advocacy engineering",
+      "canonical_url": "https://ai.engineer/speakers/merve-noyan",
+      "resolution": "resolved",
+      "tavily_query": "Merve Noyan Hugging Face AI Engineer Compression at the Edge",
+      "note": "Panelist. The audio says Marv, machine learning engineer at Hugging Face. It does not say the surname. The speaker page says machine-learning engineer on Hugging Face's ML advocacy engineering team and lists this talk. The AIEWF page says MLE. Developer advocate, used in the August packet, is not what this recording says. Hugging Face is not an NVIDIA division. She covers QLoRA, TRL, bitsandbytes, llama.cpp, the small vision-language model, and the arena paper."
+    },
+    {
+      "id": "p-parth-sareen",
+      "name": "Parth Sareen",
+      "role": "engineer",
+      "organization": "Ollama",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/parth-sareen",
+      "resolution": "resolved",
+      "tavily_query": "Parth Sareen Ollama AI Engineer",
+      "note": "Panelist. The audio says Parth, at Ollama. It does not say the surname. The speaker page says software engineer at Ollama and lists this talk. Ollama is not an NVIDIA division. He talks about local defaults, harness checks, Q8-style quants, MXFP4 on gpt-oss, and keeping some small models at higher precision."
+    },
+    {
+      "id": "p-tim-dettmers",
+      "name": "Tim Dettmers",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+      "resolution": "resolved",
+      "tavily_query": "bitsandbytes GitHub Tim Dettmers QLoRA arxiv",
+      "note": "Not a panelist. The audio says bitsandbytes Tim, and later Tim Demers, in the QLoRA and bitsandbytes stack. The bitsandbytes repository cites Tim Dettmers as an author of QLoRA and the 8-bit work. No personal homepage was the result. Employer is not in the recording."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-nvidia",
+      "name": "NVIDIA",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://developer.nvidia.com/topics/ai/nemotron",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron official developer page",
+      "note": "Parent of the moderator's group and of Model Optimizer. The catalog organization column is NVIDIA. This URL is the Nemotron developer topic, not a company-wide about page. The talk's NVIDIA work is Nemotron for Chris and Model Optimizer / NVFP4 for Asma. Hugging Face, Unsloth, and Ollama are not divisions."
+    },
+    {
+      "id": "org-nvidia-nemotron",
+      "name": "NVIDIA Nemotron",
+      "division": "Nemotron",
+      "parent": "NVIDIA",
+      "canonical_url": "https://developer.nvidia.com/topics/ai/nemotron",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron official developer page",
+      "note": "Chris's group. He says he works on Nemotron. He names Nemotron 3 Nano as a small-model alternative to compressing GLM. Asma says Nemotron releases ship NVFP4 and that the original Nemotron dataset exists internally. Nemotron is not all of NVIDIA and not Model Optimizer."
+    },
+    {
+      "id": "org-nvidia-model-optimizer",
+      "name": "NVIDIA Model Optimizer",
+      "division": "Model Optimizer",
+      "parent": "NVIDIA",
+      "canonical_url": "https://github.com/NVIDIA/Model-Optimizer",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA TensorRT Model Optimizer GitHub NVFP4",
+      "note": "Asma's group. The recording says NVIDIA Model Optimizer and a Hugging Face space for its checkpoints. The speaker page still says TensorRT Model Optimizer. The repository readme in the search says the library was rebranded NVIDIA Model Optimizer and supports NVFP4 PTQ. Not Nemotron."
+    },
+    {
+      "id": "org-unsloth",
+      "name": "Unsloth",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com/unslothai/unsloth",
+      "resolution": "resolved",
+      "tavily_query": "unsloth.ai github.com/unslothai/unsloth official",
+      "note": "Daniel's company. The audio says Unsloth. Merve calls its quant pipelines the ones to check. The repository is the page the search returned. A company card in the same results names www.unsloth.ai. Not an NVIDIA division."
+    },
+    {
+      "id": "org-huggingface",
+      "name": "Hugging Face",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://huggingface.co/",
+      "resolution": "resolved",
+      "tavily_query": "huggingface trl github llama.cpp ggml official",
+      "note": "Merve's employer. The recording says machine learning engineer at Hugging Face, TRL, the Hub, and a move into llama.cpp. The search returned huggingface.co pages, including the TRL repository and a Hub blog, not a separate about page. Not an NVIDIA division."
+    },
+    {
+      "id": "org-ollama",
+      "name": "Ollama",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com/ollama/ollama",
+      "resolution": "resolved",
+      "tavily_query": "ollama.com github.com/ollama/ollama official",
+      "note": "Parth's employer. The repository result names ollama.com. Wikipedia in the same results says Ollama Inc. Not an NVIDIA division."
+    },
+    {
+      "id": "org-zai",
+      "name": "Z.AI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://z.ai/blog/glm-5.2",
+      "resolution": "resolved",
+      "tavily_query": "DeepSeek-R1 official GitHub GLM-5.2 model card",
+      "note": "Lab behind GLM-5.2, Daniel's size example. The Z.AI blog and github.com/zai-org/GLM-5 were returned. The NVIDIA NGC card also says GLM-5.2 is from Z.AI. The recording does not say the lab name."
+    },
+    {
+      "id": "org-cohere",
+      "name": "Cohere",
+      "division": "Cohere Labs",
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cohere paper chatbot arena leaderboard hacked Shivalika",
+      "note": "Named when Merve says a paper last year from Cohere showed arenas are gamed. The search settled the paper and the author Shivalika Singh at Cohere Labs. No cohere.com homepage was the result, so the company URL stays unresolved. Not a panelist's employer."
+    },
+    {
+      "id": "org-deepseek",
+      "name": "DeepSeek",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "DeepSeek-R1 official GitHub GLM-5.2 model card",
+      "note": "Named for DeepSeek-R1 and for starting MLA and the later attention variants. The combined query returned GLM-5.2 pages and did not return a DeepSeek homepage or R1 repository. Not merged with Z.AI."
+    },
+    {
+      "id": "org-nous",
+      "name": "Nous Research",
+      "division": "Hermes Agent",
+      "parent": null,
+      "canonical_url": "https://hermes-agent.nousresearch.com/compare/openclaw",
+      "resolution": "resolved",
+      "tavily_query": "OpenClaw agent official site Hermes Agent Nous Research",
+      "note": "Merve says she ran Hermes Agent on long tasks with Qwen quants. The search returned Nous Research's Hermes Agent comparison page. The recording does not say Nous Research. Not a panelist's employer."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib-unsloth",
+      "name": "Unsloth",
+      "canonical_url": "https://github.com/unslothai/unsloth",
+      "resolution": "resolved",
+      "tavily_query": "unsloth.ai github.com/unslothai/unsloth official",
+      "note": "The quant and training library Daniel's company is known for. The recording talks about dynamic quantization and published benchmarks, not a package name beyond Unsloth."
+    },
+    {
+      "id": "lib-model-optimizer",
+      "name": "NVIDIA Model Optimizer",
+      "canonical_url": "https://github.com/NVIDIA/Model-Optimizer",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA TensorRT Model Optimizer GitHub NVFP4",
+      "note": "The library Asma builds. The recording says it publishes quantized checkpoints and uses sensitivity analysis and a knapsack-style automatic quantizer."
+    },
+    {
+      "id": "lib-bitsandbytes",
+      "name": "bitsandbytes",
+      "canonical_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+      "resolution": "resolved",
+      "tavily_query": "bitsandbytes GitHub Tim Dettmers QLoRA arxiv",
+      "note": "Named by Merve with TRL, and by Asma as the source of the microscaling idea. Chris recalls the QLoRA / bitsandbytes stack."
+    },
+    {
+      "id": "lib-trl",
+      "name": "TRL",
+      "canonical_url": "https://github.com/huggingface/trl",
+      "resolution": "resolved",
+      "tavily_query": "huggingface trl github llama.cpp ggml official",
+      "note": "Merve names TRL with bitsandbytes as what made QLoRA and GRPO fine-tuning possible in small VRAM."
+    },
+    {
+      "id": "lib-llama-cpp",
+      "name": "llama.cpp",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp",
+      "resolution": "resolved",
+      "tavily_query": "huggingface trl github llama.cpp ggml official",
+      "note": "Merve says she moved into llama.cpp and that Hugging Face is building with it so models run everywhere. The audio is unclear on whether the team was hired or the project was acquired. The same search returned the ggml-org discussion that ggml.ai joined Hugging Face. That discussion is a lead for the garbled sentence, not a recording claim."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "repo-unsloth",
+      "name": "unslothai/unsloth",
+      "canonical_url": "https://github.com/unslothai/unsloth",
+      "resolution": "resolved",
+      "tavily_query": "unsloth.ai github.com/unslothai/unsloth official",
+      "note": "Unsloth source repository returned by search. The citation block names Daniel Han and Michael Han. Michael Han is not in the recording."
+    },
+    {
+      "id": "repo-model-optimizer",
+      "name": "NVIDIA/Model-Optimizer",
+      "canonical_url": "https://github.com/NVIDIA/Model-Optimizer",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA TensorRT Model Optimizer GitHub NVFP4",
+      "note": "Model Optimizer source. The readme in the results lists NVFP4 support and Nemotron NVFP4 checkpoints. Those release notes are not recording claims."
+    },
+    {
+      "id": "repo-ollama",
+      "name": "ollama/ollama",
+      "canonical_url": "https://github.com/ollama/ollama",
+      "resolution": "resolved",
+      "tavily_query": "ollama.com github.com/ollama/ollama official",
+      "note": "Ollama source. The readme names the local runner Parth works on."
+    },
+    {
+      "id": "repo-bitsandbytes",
+      "name": "bitsandbytes-foundation/bitsandbytes",
+      "canonical_url": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+      "resolution": "resolved",
+      "tavily_query": "bitsandbytes GitHub Tim Dettmers QLoRA arxiv",
+      "note": "bitsandbytes source. Cites QLoRA as arXiv:2305.14314."
+    },
+    {
+      "id": "repo-trl",
+      "name": "huggingface/trl",
+      "canonical_url": "https://github.com/huggingface/trl",
+      "resolution": "resolved",
+      "tavily_query": "huggingface trl github llama.cpp ggml official",
+      "note": "TRL source. The readme names GRPO among trainers. Merve names GRPO in the recording."
+    },
+    {
+      "id": "repo-llama-cpp",
+      "name": "ggml-org/llama.cpp",
+      "canonical_url": "https://github.com/ggml-org/llama.cpp",
+      "resolution": "resolved",
+      "tavily_query": "huggingface trl github llama.cpp ggml official",
+      "note": "llama.cpp source. The search returned the repository discussion saying ggml.ai joined Hugging Face."
+    },
+    {
+      "id": "repo-nemotron",
+      "name": "NVIDIA-NeMo/Nemotron",
+      "canonical_url": "https://github.com/NVIDIA-NeMo/Nemotron",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron official developer page",
+      "note": "Nemotron recipes repository named on the developer topic results. The recording does not name the repository path."
+    },
+    {
+      "id": "repo-glm-5",
+      "name": "zai-org/GLM-5",
+      "canonical_url": "https://github.com/zai-org/GLM-5",
+      "resolution": "resolved",
+      "tavily_query": "DeepSeek-R1 official GitHub GLM-5.2 model card",
+      "note": "Upstream GLM-5 repository. Lists GLM-5.2. The recording names the model, not the repository."
+    }
+  ],
+  "papers": [
+    {
+      "id": "paper-super-weight",
+      "name": "The Super Weight in Large Language Models",
+      "canonical_url": "https://arxiv.org/abs/2411.07191",
+      "resolution": "resolved",
+      "tavily_query": "The Super Weight in Large Language Models arxiv",
+      "note": "Daniel cites a super-weights paper: quantizing one number makes the model about 20 percent worse. The abs page is that paper. The abstract's perplexity and zero-shot claims are not what he says."
+    },
+    {
+      "id": "paper-accuracy-kld",
+      "name": "Accuracy is Not All You Need",
+      "canonical_url": "https://arxiv.org/html/2407.09141v1",
+      "resolution": "resolved",
+      "tavily_query": "Accuracy is Not All You Need quantization KL divergence arxiv",
+      "note": "Daniel names this paper for KL divergence between the full-precision and quantized model. The search returned the arXiv HTML for 2407.09141v1, not a separate abs snippet. NeurIPS and the flip statistics in the packet are not in the recording."
+    },
+    {
+      "id": "paper-qlora",
+      "name": "QLoRA: Efficient Finetuning of Quantized LLMs",
+      "canonical_url": "https://arxiv.org/abs/2305.14314",
+      "resolution": "resolved",
+      "tavily_query": "bitsandbytes GitHub Tim Dettmers QLoRA arxiv",
+      "note": "Merve's first quantization moment is QLoRA on a Colab T4. The bitsandbytes repository cites arXiv:2305.14314. The abs page itself was not a separate result. The id is the one that repository prints."
+    },
+    {
+      "id": "paper-leaderboard-illusion",
+      "name": "The Leaderboard Illusion",
+      "canonical_url": "https://arxiv.org/abs/2504.20879",
+      "resolution": "resolved",
+      "tavily_query": "The Leaderboard Illusion arxiv abs Shivalika Singh",
+      "note": "Merve says a paper last year by someone heard as Singal, from Cohere, showed arenas are gamed. The search settles Shivalika Singh and coauthors, Cohere Labs, arXiv:2504.20879. She does not say the title."
+    },
+    {
+      "id": "paper-reap",
+      "name": "REAP the Experts: Why Pruning Prevails for One-Shot MoE Compression",
+      "canonical_url": "https://arxiv.org/html/2510.13999v3",
+      "resolution": "resolved",
+      "tavily_query": "REAP the Experts arxiv Router-weighted Expert Activation Pruning",
+      "note": "Chris says the station is running a REAP quant of a compressed GLM. The talk page also says REAP. The search returned arXiv HTML for 2510.13999, Router-weighted Expert Activation Pruning. He does not explain the method."
+    },
+    {
+      "id": "paper-35b-vs-120b",
+      "name": "Unnamed paper comparing a 35B BF16 model with a 120B 4-bit model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "35 billion BF16 versus 120 billion 4-bit quantization paper",
+      "note": "Daniel says there is a paper where a 35 billion BF16 model and a 120 billion 4-bit model have the same disk size and the larger quantized model is better. The search did not return a paper with those two sizes. Nearby hits were a different 60B-versus-120B healing note and Dettmers and Zettlemoyer's k-bit scaling laws. Not merged with either."
+    }
+  ],
+  "models": [
+    {
+      "id": "model-glm-52",
+      "name": "GLM-5.2",
+      "canonical_url": "https://z.ai/blog/glm-5.2",
+      "resolution": "resolved",
+      "tavily_query": "DeepSeek-R1 official GitHub GLM-5.2 model card",
+      "note": "Daniel's anchor: about 1.5 TB quantized to about 250 GB, 86 percent smaller, 76 percent of accuracy recovered with dynamic quantization. Z.AI's blog is the page the search returned. The NGC card is a second page for the same model name. The 1.5 TB figure is the recording, not the blog."
+    },
+    {
+      "id": "model-deepseek-r1",
+      "name": "DeepSeek-R1",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "DeepSeek-R1 official GitHub GLM-5.2 model card",
+      "note": "Daniel's turning point: an open reasoning model whose 1.58-bit quant, with some layers at higher precision, worked. The query did not return an R1 model card or repository."
+    },
+    {
+      "id": "model-qwen-36",
+      "name": "Qwen 3.6",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Qwen3.6 official model Gemma 4 Google DeepMind",
+      "note": "Named as a current hot model, as the quant Merve used for OpenClaw and Hermes, and as a release where the lab shipped one mid-size checkpoint. Secondary pages call it an Alibaba model. No official model page was in the results."
+    },
+    {
+      "id": "model-qwen-35",
+      "name": "Qwen 3.5",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Qwen3.6 official model Gemma 4 Google DeepMind",
+      "note": "Merve says Qwen 3.5 could code and fix its own harness. The Qwen query did not return a 3.5 card. Not merged with Qwen 3.6."
+    },
+    {
+      "id": "model-gemma-4",
+      "name": "Gemma 4",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Qwen3.6 official model Gemma 4 Google DeepMind",
+      "note": "Named with Qwen 3.6 as a model people are running locally, and by Chris as a small Gemma alternative to compressing GLM. Secondary pages call Gemma 4 a Google DeepMind family. No official model page was in the results."
+    },
+    {
+      "id": "model-nemotron-3-nano",
+      "name": "Nemotron 3 Nano",
+      "canonical_url": "https://developer.nvidia.com/topics/ai/nemotron",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron official developer page",
+      "note": "Chris names Nemotron 3 Nano as a small model you might run instead of a compressed GLM. The result is the Nemotron family page. A Nano checkpoint URL was not the result. Same division as Chris, not a separate company."
+    },
+    {
+      "id": "model-gpt-oss",
+      "name": "gpt-oss",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "OpenAI gpt-oss MXFP4 model card",
+      "note": "Parth says gpt-oss used MXFP4, a different format from Q8-style defaults. The search returned explainers, not an OpenAI model card. The MXFP4 detail in those explainers is not used as a recording fact beyond what he says."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-nvfp4",
+      "name": "NVFP4",
+      "canonical_url": "https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference",
+      "resolution": "resolved",
+      "tavily_query": "Introducing NVFP4 for Efficient and Accurate Low-Precision Inference NVIDIA blog",
+      "note": "NVIDIA 4-bit float Asma explains: 16 elements share one FP8 scale. She says Nemotron releases include it and that she worked on the format. The blog adds E2M1, a second FP32 scale, and about 3.5x memory versus FP16. Those blog figures are not in the recording."
+    },
+    {
+      "id": "prod-mxfp4",
+      "name": "MXFP4",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "OpenAI gpt-oss MXFP4 model card",
+      "note": "Parth names MXFP4 as the format used with gpt-oss. No format specification page was the result."
+    },
+    {
+      "id": "prod-ollama",
+      "name": "Ollama",
+      "canonical_url": "https://github.com/ollama/ollama",
+      "resolution": "resolved",
+      "tavily_query": "ollama.com github.com/ollama/ollama official",
+      "note": "The local runner. Parth describes default quants per model and early work with model labs on new architectures. Same entity as the Ollama organization."
+    },
+    {
+      "id": "prod-blackwell",
+      "name": "NVIDIA Blackwell",
+      "canonical_url": "https://developer.nvidia.com/blog/introducing-nvfp4-for-efficient-and-accurate-low-precision-inference",
+      "resolution": "resolved",
+      "tavily_query": "Introducing NVFP4 for Efficient and Accurate Low-Precision Inference NVIDIA blog",
+      "note": "Asma says large FP4 checkpoints are produced on Blackwell nodes in a couple of hours. The NVFP4 blog is the Blackwell page the search returned. Not a separate company."
+    },
+    {
+      "id": "prod-rubin",
+      "name": "NVIDIA Rubin",
+      "canonical_url": "https://developer.nvidia.com/ko-kr/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Rubin GPU dynamic activation sparsity official",
+      "note": "Asma says Rubin has dynamic activation sparsity for attention math, and that sparsity has been in NVIDIA hardware without broad adoption because it hurts accuracy more than quantization. The result returned is NVIDIA's Korean developer blog on Rubin activation sparsity. An English URL was not the result."
+    },
+    {
+      "id": "prod-openclaw",
+      "name": "OpenClaw",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "OpenClaw agent official site Hermes Agent Nous Research",
+      "note": "Merve says she ran OpenClaw on long-horizon tasks with Qwen 3.6 quants. The search returned comparison pages, not an OpenClaw Foundation homepage. Not merged with Hermes Agent."
+    },
+    {
+      "id": "prod-hermes",
+      "name": "Hermes Agent",
+      "canonical_url": "https://hermes-agent.nousresearch.com/compare/openclaw",
+      "resolution": "resolved",
+      "tavily_query": "OpenClaw agent official site Hermes Agent Nous Research",
+      "note": "Merve pairs Hermes Agent with OpenClaw as the long-horizon local run. The Nous Research comparison page is the result. Not an NVIDIA product."
+    },
+    {
+      "id": "prod-hf-hub",
+      "name": "Hugging Face Hub",
+      "canonical_url": "https://huggingface.co/",
+      "resolution": "resolved",
+      "tavily_query": "huggingface trl github llama.cpp ggml official",
+      "note": "Asma says Model Optimizer publishes FP4 checkpoints on the Hugging Face Hub and tells people to check the NVIDIA Model Optimizer space. A specific space URL was not in the results."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "cs-glm-52-dynamic",
+      "name": "GLM-5.2 dynamic quantization from about 1.5 TB to about 250 GB",
+      "canonical_url": "https://z.ai/blog/glm-5.2",
+      "resolution": "resolved",
+      "tavily_query": "DeepSeek-R1 official GitHub GLM-5.2 model card",
+      "note": "Daniel's example. 86 percent smaller, 76 percent of accuracy recovered by keeping some layers at higher precision, most at one or two bits, and important layers at 16-bit. The blog identifies the model. It is not the source of the 1.5 TB or 76 percent figures."
+    },
+    {
+      "id": "cs-hf-small-vlm",
+      "name": "Hugging Face small vision-language model on a phone",
+      "canonical_url": "https://ai.engineer/speakers/merve-noyan",
+      "resolution": "resolved",
+      "tavily_query": "Merve Noyan Hugging Face AI Engineer Compression at the Edge",
+      "note": "Merve says they trained about 1B, 500M, and 256M vision-language models when few small ones existed. 256M was not good. 500M was somewhat good and ran on an iPhone. The speaker page names SmolVLM for her small VLM work. The recording does not say SmolVLM."
+    },
+    {
+      "id": "cs-deepseek-r1-158",
+      "name": "Unsloth 1.58-bit DeepSeek-R1 quantization",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "DeepSeek-R1 official GitHub GLM-5.2 model card",
+      "note": "Daniel says a 1.58-bit quant of DeepSeek-R1, with some layers at higher precision, worked well enough that they posted it. No checkpoint URL was returned."
+    },
+    {
+      "id": "cs-reap-station",
+      "name": "In-room REAP-compressed GLM on the station",
+      "canonical_url": "https://arxiv.org/html/2510.13999v3",
+      "resolution": "resolved",
+      "tavily_query": "REAP the Experts arxiv Router-weighted Expert Activation Pruning",
+      "note": "Chris says a station at the event is running a REAP quant of a compressed GLM, and he mentions a DGX Station's memory. The paper URL identifies REAP. It does not identify the checkpoint on that station. No DGX Station product page was searched."
+    },
+    {
+      "id": "cs-rerank-distill",
+      "name": "Unnamed companies distilling mid-size models to small rerankers",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Merve Noyan Hugging Face AI Engineer Compression at the Edge",
+      "note": "Merve says Hugging Face users include companies that distill mid-size models to very small ones for reranking and cut millions of costs. No company name, currency, or GPU count is in the recording."
+    }
+  ]
+}
