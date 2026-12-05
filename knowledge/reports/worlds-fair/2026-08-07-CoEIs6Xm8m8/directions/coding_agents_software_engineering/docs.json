@@ -1,0 +1,31 @@
+{
+  "category_code": "coding_agents_software_engineering",
+  "library_id": "/cline/cline",
+  "library_name": "Cline",
+  "version": null,
+  "queries": [
+    {
+      "query": "Where are Cline workspace custom rules files located, including .clinerules/ and .cline/rules/",
+      "section": "Rules > Where Rules Live",
+      "locator": "https://github.com/cline/cline/blob/main/docs/customization/cline-rules.mdx",
+      "excerpt": "**Workspace rules** go in `.clinerules/` or `.cline/rules/` at your project root. Both layouts are supported by VS Code, Desktop, and the CLI. Use these for team standards, project-specific constraints, and anything you want to share with collaborators via version control.",
+      "supports_snippet": true
+    },
+    {
+      "query": "Plan mode versus Act mode in Cline: what each mode does and how to switch",
+      "section": "Step 4: Understand Plan Mode vs Act Mode > If Cline is in Plan Mode",
+      "locator": "https://github.com/cline/cline/blob/main/docs/usage/ide.mdx",
+      "excerpt": "In Plan mode, Cline **only talks**. It analyzes your request and discusses the approach, but it does **not** create or modify any files. You'll see Cline describe what it plans to build, but nothing will change in your project folder yet.\n\nThis is useful for complex tasks where you want to discuss the approach first. You can:\n- Ask Cline questions about its plan\n- Suggest changes to the approach\n- Clarify your requirements\n\n**When you're ready for Cline to start writing code**, click the toggle button at the bottom of the panel to switch from **\"Plan\"** to **\"Act\"**. Cline will then begin proposing actual file changes.",
+      "supports_snippet": true
+    },
+    {
+      "query": "How a user supplies their own provider API key with cline auth",
+      "section": "Use any provider",
+      "locator": "https://github.com/cline/cline/blob/main/apps/cli/README.md",
+      "excerpt": "```sh\ncline auth                              # interactive sign-in\ncline auth cline                        # OAuth sign-in\ncline auth --provider anthropic --apikey sk-... --modelid claude-sonnet-4-6\n```\n\n`cline auth` without a provider opens the interactive auth setup TUI with the same options as the old CLI flow (Sign in with Cline, Sign in with ChatGPT Subscription, Sign in with OCA, or use your own API key).",
+      "supports_snippet": true
+    }
+  ],
+  "quota_fallback": true,
+  "notes": "Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS API in knowledge/README.md returned HTTP 200. Search selected /cline/cline (title Cline, branch main, versions v3.0.0 and v4.1.28, lastUpdateDate 2026-11-05). Context queries did not pass a version. Returned sections cite blob/main and do not name v3.0.0 or v4.1.28, so version is null. The same search also listed /websites/cline_bot, /websites/deepwiki_cline_cline, /cline/prompts, and /cline/linear-mcp. These queries used /cline/cline only. Where Rules Live states workspace rules go in .clinerules/ or .cline/rules/ at the project root, both layouts are searched, and the VS Code Rules panel still creates new workspace rules in .clinerules/. Plan versus Act is in ide.mdx: Plan mode only talks and does not create or modify files; the panel toggle switches from Plan to Act so Cline proposes file changes. plan-and-act.mdx adds that Plan mode cannot modify files or execute commands and Act mode executes the plan. Supplying a provider API key is in apps/cli/README.md section Use any provider: cline auth with no provider opens a TUI that includes use your own API key, and cline auth --provider anthropic --apikey sk-... --modelid claude-sonnet-4-6 sets a key directly. The sk-... string is the placeholder in that section. This lookup does not establish a paper, a case study, or revenue."
+}

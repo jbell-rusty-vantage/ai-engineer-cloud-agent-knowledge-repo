@@ -1,0 +1,640 @@
+{
+  "video_id": "CoEIs6Xm8m8",
+  "people": [
+    {
+      "id": "p-saoud-rizwan",
+      "name": "Saoud Rizwan",
+      "role": "executive",
+      "organization": "Cline",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/saoud-rizwan",
+      "resolution": "resolved",
+      "tavily_query": "Saoud Rizwan founder Cline cline.bot",
+      "note": "Speaker. Speech-to-text renders the name as SA and the company as Klein and client. The recording says founder. The AI Engineer speaker page says Founder & CEO of Cline and lists this talk. CEO is outside the recording. Cline is not filed as a division of another company."
+    },
+    {
+      "id": "p-daniel-stenberg",
+      "name": "Daniel Stenberg",
+      "role": "executive",
+      "organization": "curl",
+      "division": null,
+      "canonical_url": "https://daniel.haxx.se",
+      "resolution": "resolved",
+      "tavily_query": "Daniel Stenberg curl.se founder maintainer",
+      "note": "The recording says the CEO of curl and does not say this name. Wikipedia lists his site as daniel.haxx.se. His projects page and GitHub profile https://github.com/bagder identify him as founder and lead developer of curl. A LinkedIn title in search styles him curl CEO. He is the person on the slide. The recording says the bounty is under consideration, not that it has ended."
+    },
+    {
+      "id": "p-brian-armstrong",
+      "name": "Brian Armstrong",
+      "role": "executive",
+      "organization": "Coinbase",
+      "division": null,
+      "canonical_url": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)",
+      "resolution": "resolved",
+      "tavily_query": "Brian Armstrong CEO Coinbase",
+      "note": "Named in the recording as CEO of Coinbase. Wikipedia identifies him as CEO of Coinbase, the cryptocurrency platform he co-founded. The recording says the company defaulted an internal gateway to GLM and Kimi and cut AI spend by nearly half while token usage grew. A version number and an agent count are not in the recording. A Coinbase homepage was not the page this search returned."
+    },
+    {
+      "id": "p-praveen-neppalli-naga",
+      "name": "Praveen Neppalli Naga",
+      "role": "executive",
+      "organization": "Uber",
+      "division": null,
+      "canonical_url": "https://www.uber.com/us/en/about/leadership/praveen-neppalli-naga",
+      "resolution": "resolved",
+      "tavily_query": "Praveen Neppalli Naga Uber CTO official",
+      "note": "The recording says Uber's CTO and does not say this name. Uber's leadership page identifies him as Chief Technology Officer. Secondary writeups attach the adoption and spend story to him and add Cursor, a spend range, and the words AI budget. Those additions are not in the recording. The recording's figures stay 95 percent, about 70 percent of committed code from Claude, about $2,000 per user per month, and the entire 2026 budget in four months."
+    },
+    {
+      "id": "p-mark-zuckerberg",
+      "name": "Mark Zuckerberg",
+      "role": "executive",
+      "organization": "Facebook",
+      "division": null,
+      "canonical_url": "https://www.facebook.com/zuck/posts/open-source-ai-is-the-path-forward-in-the-early-days-of-high-performance-computi/10115716861061241",
+      "resolution": "resolved",
+      "tavily_query": "Mark Zuckerberg Open Compute Project 2011 quote open source designs",
+      "note": "The recording says Mark, in the 2011 Facebook data-center story, and does not say a surname. This later post of his describes releasing server, network, and data-center designs through the Open Compute Project and saving billions. The 7 April 2011 Facebook launch post quotes Jonathan Heiliger. Heiliger is a different person and is not added. Not the speaker."
+    },
+    {
+      "id": "p-anonymous-cfo",
+      "name": "Anonymous CFO",
+      "role": "executive",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "anonymous CFO $500 million Claude one month usage limits",
+      "note": "The recording describes an anonymous report from a CFO at an unnamed company that spent $500 million on Claude in a month because usage limits were not set. Search returned Axios-attributed stories about an unnamed enterprise and an anonymous consultant. They do not name a CFO or a company. Not merged with any other person."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-cline",
+      "name": "Cline",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://cline.bot",
+      "resolution": "resolved",
+      "tavily_query": "Cline open source coding agent github.com/cline/cline",
+      "note": "Speaker's company. Homepage and https://github.com/cline/cline describe an open-source coding agent for the editor, terminal, and desktop. The recording says open source, bring your own API key, CLI, VS Code, and JetBrains. It does not say a license, an SDK, a star count, or an install count. Not a division of another company."
+    },
+    {
+      "id": "org-zig",
+      "name": "Zig",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://ziglang.org/code-of-conduct",
+      "resolution": "resolved",
+      "tavily_query": "Zig language code of conduct ban AI pull requests issues comments",
+      "note": "Speech-to-text says Zigg. The language he says powers Bun. The code of conduct states a strict no-LLM policy, including comments on the issue tracker. The recording's contributor-over-contribution rationale is his account of that page. The Zig community page names the Zig Software Foundation. A separate foundation homepage was not opened."
+    },
+    {
+      "id": "org-curl",
+      "name": "curl",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com/curl/curl",
+      "resolution": "resolved",
+      "tavily_query": "Daniel Stenberg curl.se founder maintainer",
+      "note": "Speech-to-text says Kurl. The project whose CEO, Daniel Stenberg, the recording cites on AI bug reports and a bug bounty under consideration. The repository is the page this search settled. curl.se was not in the results, so it is not attached."
+    },
+    {
+      "id": "org-tldraw",
+      "name": "tldraw",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.tldraw.dev",
+      "resolution": "resolved",
+      "tavily_query": "tldraw.dev official infinite canvas",
+      "note": "Speech-to-text says TL Draw. Infinite-canvas SDK. The recording says they automatically close pull requests. Issue https://github.com/tldraw/tldraw/issues/7695 says external pull requests will be closed. The author of that issue is not named in the recording and is not added as a person."
+    },
+    {
+      "id": "org-github",
+      "name": "GitHub",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com",
+      "resolution": "resolved",
+      "tavily_query": "GitHub disable pull requests from collaborators documentation",
+      "note": "The recording calls GitHub an archive of slop pull requests, issues, and security reports, and says GitHub added a way to disable third-party pull requests. The setting is documented at https://help.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-pull-requests. A Microsoft ownership page was not opened, so parent stays empty. This is not GitHub Next."
+    },
+    {
+      "id": "org-berriai",
+      "name": "BerriAI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com/BerriAI/litellm",
+      "resolution": "resolved",
+      "tavily_query": "LiteLLM BerriAI GitHub repository PyPI",
+      "note": "GitHub organization of LiteLLM, the package in the supply-chain story. Search returned trees and a fork under this name. The repository root is the canonical page. A separate company homepage was not returned. TeamPCP, Trivy, and a named maintainer are not in the recording and are not added."
+    },
+    {
+      "id": "org-pypi",
+      "name": "PyPI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://pypi.org",
+      "resolution": "resolved",
+      "tavily_query": "pypi.org Python Package Index official",
+      "note": "Speech-to-text says Pippi. The Python Package Index. The recording says publishing tokens for this index were stolen through a GitHub app. A handbook page identifies pypi.org as the official site and says the Python Software Foundation runs it. That foundation is not a subject of the talk, so parent stays empty."
+    },
+    {
+      "id": "org-cursor",
+      "name": "Cursor",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.cursor.com",
+      "resolution": "resolved",
+      "tavily_query": "Cursor IDE Anysphere official site cursor.com",
+      "note": "The editor the recording says crashed when the compromised LiteLLM MCP server ran. A company record lists legal name Anysphere, Inc. and website www.cursor.com. A secondary page's ownership claim tying Anysphere to another company was not used. Not the speaker's employer."
+    },
+    {
+      "id": "org-anthropic",
+      "name": "Anthropic",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.anthropic.com/transparency",
+      "resolution": "resolved",
+      "tavily_query": "Claude Opus Anthropic model official",
+      "note": "Maker of Claude and Claude Opus, and one of the two labs he says invest heavily in safety research. The transparency hub lists several Claude Opus releases and lists Claude Code as an access surface. The recording does not pick an Opus version. Not the speaker's employer. Not DeepMind and not Google."
+    },
+    {
+      "id": "org-uber",
+      "name": "Uber",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.uber.com/us/en/about/leadership/praveen-neppalli-naga",
+      "resolution": "resolved",
+      "tavily_query": "Praveen Neppalli Naga Uber CTO official",
+      "note": "The company in the CTO rollout story. This URL is the leadership page that identifies the CTO. The recording's figures are not on that page. Not the speaker's employer."
+    },
+    {
+      "id": "org-semianalysis",
+      "name": "SemiAnalysis",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://semianalysis.com",
+      "resolution": "resolved",
+      "tavily_query": "semianalysis.com SemiAnalysis research firm",
+      "note": "Speech-to-text says semi analysis. Independent semiconductor and AI research firm. The recording attributes the $200-plan experiment to them: about $8,000 of API usage for Claude and about $14,000 for Codex. A quoted post uses those figures for Claude Max 20x and ChatGPT Pro 20x. Later coverage uses different figures and is not substituted."
+    },
+    {
+      "id": "org-openai",
+      "name": "OpenAI",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Codex coding agent official",
+      "note": "Maker of Codex, GPT, and ChatGPT, and the other lab he names for safety research. Search identified Codex as OpenAI's coding agent and pointed at openai.com. That product path was not opened, so no homepage is attached. Not the speaker's employer."
+    },
+    {
+      "id": "org-coinbase",
+      "name": "Coinbase",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Brian Armstrong CEO Coinbase",
+      "note": "The company whose CEO the recording cites on an internal LLM gateway defaulting to GLM and Kimi. Wikipedia identifies Coinbase as Armstrong's company. A coinbase.com page was not the result returned, so no homepage is attached. An agent count is not in the recording."
+    },
+    {
+      "id": "org-facebook",
+      "name": "Facebook",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://about.fb.com/news/2011/04/facebook-launches-open-compute-project",
+      "resolution": "resolved",
+      "tavily_query": "Open Compute Project Facebook 2011 official site",
+      "note": "The 2011 company in the Open Compute retelling. This post announces the launch on 7 April 2011 and the release of server and data-center designs. The recording says Facebook. A later company name is not substituted. The Open Compute Project is its own organization, not a Facebook division."
+    },
+    {
+      "id": "org-open-compute-project",
+      "name": "Open Compute Project",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.opencompute.org",
+      "resolution": "resolved",
+      "tavily_query": "Open Compute Project Facebook 2011 official site",
+      "note": "The project he says Facebook started in 2011 by publishing data-center, server, network, and cooling designs. Wikipedia and a company record give opencompute.org and founding year 2011. Not a division of Facebook or Meta."
+    },
+    {
+      "id": "org-amazon",
+      "name": "Amazon",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Open Compute Project Facebook 2011 official site",
+      "note": "Named in the recording, with Google, as already ahead of Facebook on data centers in 2011. This is Amazon, not AWS. A homepage was not opened. Amazon AGI Labs is a different World's Fair subject and is not this mention."
+    },
+    {
+      "id": "org-google",
+      "name": "Google",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Open Compute Project Facebook 2011 official site",
+      "note": "Named with Amazon in the 2011 data-center sentence. The 2014 price announcement is recorded separately as Google Cloud. Not DeepMind. A homepage was not opened."
+    },
+    {
+      "id": "org-google-cloud",
+      "name": "Google Cloud",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Google Cloud 2014 GCP price cut compute 32 percent storage 68 percent AWS",
+      "note": "The recording says Google at their GCP live March announcement cut compute 32 percent and storage 68 percent. The Register, 25 March 2014, describes that Google Cloud Platform event and those two cuts. That is Google Cloud, not DeepMind and not the 2011 Google of the data-center sentence. A cloud.google.com homepage was not opened."
+    },
+    {
+      "id": "org-aws",
+      "name": "AWS",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Google Cloud 2014 GCP price cut compute 32 percent storage 68 percent AWS",
+      "note": "The recording says AWS answered the 2014 cuts within days and that this was AWS's 42nd price cut. InfoWorld describes AWS cutting S3, EC2, and other services after Google's announcement. The 42nd count is the recording's figure and was not in that snippet. Recorded as AWS, not as Amazon. A homepage was not opened."
+    },
+    {
+      "id": "org-baseten",
+      "name": "Baseten",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.baseten.co",
+      "resolution": "resolved",
+      "tavily_query": "Baseten AI inference hosting official site",
+      "note": "Speech-to-text says base 10. An inference platform. A company record gives www.baseten.co and legal name BaseTen Labs, Inc. He names it, with Fireworks, as a hosting provider whose job is to drive inference cost down. Not a company named Base10."
+    },
+    {
+      "id": "org-fireworks",
+      "name": "Fireworks AI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://fireworks.ai",
+      "resolution": "resolved",
+      "tavily_query": "Fireworks AI inference platform official site",
+      "note": "Speech-to-text says fireworks. Wikipedia identifies Fireworks AI as an inference and model-deployment company and gives the website fireworks.ai. He pairs it with Baseten as a hosting provider competing on cost."
+    },
+    {
+      "id": "org-deepseek",
+      "name": "DeepSeek",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.deepseek.com",
+      "resolution": "resolved",
+      "tavily_query": "DeepSeek official site",
+      "note": "Named with GLM as an open-weights model he says people can try. A company record and independent guides identify www.deepseek.com and legal name Hangzhou DeepSeek Artificial Intelligence Co., Ltd. The recording does not give a model version."
+    },
+    {
+      "id": "org-zhipu",
+      "name": "Z.ai",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "GLM Zhipu Z.ai open weights model official",
+      "note": "The lab behind GLM, also called Zhipu AI. The recording says GLM and does not name the lab or a version. Search results are versioned releases. No version-neutral homepage was the page returned, so no URL is attached and no version is selected."
+    },
+    {
+      "id": "org-moonshot",
+      "name": "Moonshot AI",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Kimi Moonshot AI official model",
+      "note": "The lab behind Kimi. Speech-to-text says Kimmy. The recording does not name the lab or a version. A version-neutral official model page was not the result returned, so no URL is attached and no version is selected."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib-litellm",
+      "name": "LiteLLM",
+      "canonical_url": "https://github.com/BerriAI/litellm",
+      "resolution": "resolved",
+      "tavily_query": "LiteLLM BerriAI GitHub repository PyPI",
+      "note": "Speech-to-text says light LLM. Python package and AI gateway. The recording says about 3.5 million downloads a day, three hours of compromise, a credential harvester, and a remote-command backdoor. Same work as repo-litellm."
+    },
+    {
+      "id": "lib-zig",
+      "name": "Zig",
+      "canonical_url": "https://ziglang.org",
+      "resolution": "resolved",
+      "tavily_query": "Zig language code of conduct ban AI pull requests issues comments",
+      "note": "The language. Same project as org-zig. He says it powers Bun."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "repo-cline",
+      "name": "cline/cline",
+      "canonical_url": "https://github.com/cline/cline",
+      "resolution": "resolved",
+      "tavily_query": "Cline open source coding agent github.com/cline/cline",
+      "note": "Official Cline repository. The recording says the GLM versus Opus test used a real bug from this repo. A separate writeup URL for that bug was not returned."
+    },
+    {
+      "id": "repo-litellm",
+      "name": "BerriAI/litellm",
+      "canonical_url": "https://github.com/BerriAI/litellm",
+      "resolution": "resolved",
+      "tavily_query": "LiteLLM BerriAI GitHub repository PyPI",
+      "note": "LiteLLM repository. Search results were commit trees and a fork under this path. The root is the repository."
+    },
+    {
+      "id": "repo-tldraw",
+      "name": "tldraw/tldraw",
+      "canonical_url": "https://github.com/tldraw/tldraw",
+      "resolution": "resolved",
+      "tavily_query": "tldraw GitHub repository automatically closing pull requests",
+      "note": "tldraw repository. The contributions-policy issue is https://github.com/tldraw/tldraw/issues/7695."
+    },
+    {
+      "id": "repo-curl",
+      "name": "curl/curl",
+      "canonical_url": "https://github.com/curl/curl",
+      "resolution": "resolved",
+      "tavily_query": "Daniel Stenberg curl.se founder maintainer",
+      "note": "curl repository, pinned on Daniel Stenberg's GitHub profile. The recording cites a post about bug reports and the bounty, not a file in this repo."
+    },
+    {
+      "id": "repo-bun",
+      "name": "oven-sh/bun",
+      "canonical_url": "https://github.com/oven-sh/bun",
+      "resolution": "resolved",
+      "tavily_query": "Bun runtime written in Zig oven-sh official",
+      "note": "Bun repository. The recording says Zig powers Bun. Pages quoting the README say the runtime is written in Zig. A later issue says a Rust rewrite left that README line in place. The Rust claim is not a recording claim."
+    }
+  ],
+  "papers": [],
+  "models": [
+    {
+      "id": "model-glm",
+      "name": "GLM",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "GLM Zhipu Z.ai open weights model official",
+      "note": "Open-weights family from Zhipu AI, also called Z.ai. The recording compares GLM with Opus on one Cline bug and does not give a version. Versioned pages in search were not selected. No version-neutral model card was attached."
+    },
+    {
+      "id": "model-opus",
+      "name": "Claude Opus",
+      "canonical_url": "https://www.anthropic.com/transparency",
+      "resolution": "resolved",
+      "tavily_query": "Claude Opus Anthropic model official",
+      "note": "The recording says Opus. Anthropic's transparency hub lists more than one Opus release. No version is selected. On the bug he describes, Opus finished faster, used half as many tool calls, left type errors, and broke the production build."
+    },
+    {
+      "id": "model-kimi",
+      "name": "Kimi",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Kimi Moonshot AI official model",
+      "note": "Speech-to-text says Kimmy. Moonshot AI's model family. The recording names it with GLM as Coinbase's gateway default and does not give a version. No version was selected."
+    },
+    {
+      "id": "model-deepseek",
+      "name": "DeepSeek",
+      "canonical_url": "https://www.deepseek.com",
+      "resolution": "resolved",
+      "tavily_query": "DeepSeek official site",
+      "note": "Named with GLM as an open-weights model he invites the room to try. No version in the recording. Same site as org-deepseek."
+    },
+    {
+      "id": "model-gpt",
+      "name": "GPT",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Codex coding agent official",
+      "note": "Named with Claude and Gemini as a model he says people might not switch back from, and as an outage that stops work. No version. An OpenAI model card was not opened."
+    },
+    {
+      "id": "model-gemini",
+      "name": "Gemini",
+      "canonical_url": "https://en.wikipedia.org/wiki/Gemini_(language_model)",
+      "resolution": "resolved",
+      "tavily_query": "Google Gemini model official site",
+      "note": "Named with GPT and Claude. Wikipedia lists Google AI and Google DeepMind as developers. This talk does not mention DeepMind. Gemini is not filed as a DeepMind organization. No version is selected."
+    },
+    {
+      "id": "model-claude",
+      "name": "Claude",
+      "canonical_url": "https://www.anthropic.com/transparency",
+      "resolution": "resolved",
+      "tavily_query": "Claude Opus Anthropic model official",
+      "note": "Speech-to-text says Cloud. The model and subscription in the CFO story, the Uber rollout, and the $200 plan. Same family as Claude Opus. No version is selected."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-cline",
+      "name": "Cline",
+      "canonical_url": "https://cline.bot",
+      "resolution": "resolved",
+      "tavily_query": "Cline open source coding agent github.com/cline/cline",
+      "note": "The open-source coding agent he founded. The recording says custom rules, plan mode, bring your own API key, CLI, VS Code, and JetBrains. The homepage describes Plan mode. Star counts and an SDK are not recording claims."
+    },
+    {
+      "id": "prod-clinepass",
+      "name": "ClinePass",
+      "canonical_url": "https://cline.bot/blog/clinepass-best-of-value-for-open-weight-models",
+      "resolution": "resolved",
+      "tavily_query": "ClinePass open weights subscription cline.bot/pass",
+      "note": "The open-weights subscription he says launched earlier that week. He does not say this product name. He speaks a signup path. Search did not return that path, so the path is not a URL here. This blog names ClinePass. Its price, rate-limit multiple, and versioned model list are not recording claims."
+    },
+    {
+      "id": "prod-claude-max",
+      "name": "Claude Max",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Claude Max Anthropic subscription plan official",
+      "note": "Speech-to-text says cloud Mac subscription. Coverage of Anthropic's announcement describes Max as the $100 and $200 individual tiers above Pro. The recording's later $200 Claude plan is the plan in the SemiAnalysis comparison. An anthropic.com pricing URL was not the result returned."
+    },
+    {
+      "id": "prod-claude-code",
+      "name": "Claude Code",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic coding agent official",
+      "note": "Speech-to-text says cloud code. Secondary pages identify it as Anthropic's coding agent. The transparency hub lists Claude Code as an access surface. He uses it as the example of a lab workflow people might skip if a cheaper route works. An anthropic.com product URL was not the result returned."
+    },
+    {
+      "id": "prod-codex",
+      "name": "Codex",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Codex coding agent official",
+      "note": "Speech-to-text says codec and codeex. OpenAI's coding agent. The recording's $200 Codex plan is the one he says returned about $14,000 of API usage. A quoted SemiAnalysis post assigns that figure to ChatGPT Pro 20x. The recording's label is Codex. An openai.com product path was not opened."
+    },
+    {
+      "id": "prod-chatgpt",
+      "name": "ChatGPT",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Codex coding agent official",
+      "note": "The recording says open weights cannot be reached through the Claude or ChatGPT subscriptions. No product homepage was opened."
+    },
+    {
+      "id": "prod-vscode",
+      "name": "Visual Studio Code",
+      "canonical_url": "https://code.visualstudio.com",
+      "resolution": "resolved",
+      "tavily_query": "Visual Studio Code official Microsoft code.visualstudio.com",
+      "note": "One of the three places he says Cline runs. Wikipedia identifies it as Microsoft's editor and gives this website. Microsoft is the maker of the editor. This talk is not a Microsoft talk, and Azure is not the division."
+    },
+    {
+      "id": "prod-jetbrains",
+      "name": "JetBrains",
+      "canonical_url": "https://www.jetbrains.com",
+      "resolution": "resolved",
+      "tavily_query": "JetBrains official site IDE",
+      "note": "Speech-to-text says Jet Brains. One of the three places he says Cline runs. Wikipedia gives jetbrains.com. The IDE family, not a separate employer."
+    },
+    {
+      "id": "prod-cursor",
+      "name": "Cursor",
+      "canonical_url": "https://www.cursor.com",
+      "resolution": "resolved",
+      "tavily_query": "Cursor IDE Anysphere official site cursor.com",
+      "note": "The editor in the LiteLLM detection story. Same product as org-cursor."
+    },
+    {
+      "id": "prod-bun",
+      "name": "Bun",
+      "canonical_url": "https://github.com/oven-sh/bun",
+      "resolution": "resolved",
+      "tavily_query": "Bun runtime written in Zig oven-sh official",
+      "note": "The JavaScript runtime he says Zig powers. Same repository as repo-bun."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "proto-mcp",
+      "name": "Model Context Protocol",
+      "canonical_url": "https://modelcontextprotocol.io",
+      "resolution": "resolved",
+      "tavily_query": "Model Context Protocol official specification",
+      "note": "The recording says the LiteLLM MCP server is what crashed Cursor. The specification pages say the protocol site is modelcontextprotocol.io. No protocol revision is named in the recording, so a dated spec URL is not attached."
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "bench-glm-vs-opus-unnamed",
+      "name": "Unnamed benchmark that said GLM was better than Opus",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "GLM Zhipu Z.ai open weights model official",
+      "note": "The recording says they were skeptical of a benchmark that said GLM was better than Opus, then ran their own bug test. The benchmark is not named. No leaderboard was selected."
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "cs-zig-ai-ban",
+      "name": "Zig no-LLM code of conduct",
+      "canonical_url": "https://ziglang.org/code-of-conduct",
+      "resolution": "resolved",
+      "tavily_query": "Zig language code of conduct ban AI pull requests issues comments",
+      "note": "He says Zig bans AI on pull requests, issues, and comments because contributors matter more than contributions. The page is a strict no-LLM policy. The rationale sentence is his."
+    },
+    {
+      "id": "cs-curl-bug-bounty",
+      "name": "curl AI bug reports and the bounty under consideration",
+      "canonical_url": "https://github.com/curl/curl",
+      "resolution": "resolved",
+      "tavily_query": "Daniel Stenberg curl CEO AI bug reports bug bounty",
+      "note": "He says the CEO's post describes AI bug reports effectively DDoSing the project and that they are considering shutting down the bug bounty for the first time in decades. Later reports that the bounty ended are not what the recording says."
+    },
+    {
+      "id": "cs-tldraw-prs",
+      "name": "tldraw closing external pull requests",
+      "canonical_url": "https://github.com/tldraw/tldraw/issues/7695",
+      "resolution": "resolved",
+      "tavily_query": "tldraw GitHub repository automatically closing pull requests",
+      "note": "He says tldraw automatically closes pull requests whether or not they are AI-generated. The issue says external pull requests will be closed."
+    },
+    {
+      "id": "cs-github-pr-controls",
+      "name": "GitHub pull-request restriction",
+      "canonical_url": "https://help.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/disabling-pull-requests",
+      "resolution": "resolved",
+      "tavily_query": "GitHub disable pull requests from collaborators documentation",
+      "note": "He says GitHub added a way to disable third-party pull requests. The docs describe disabling pull requests and restricting them to collaborators."
+    },
+    {
+      "id": "cs-litellm-compromise",
+      "name": "LiteLLM package compromise",
+      "canonical_url": "https://github.com/BerriAI/litellm",
+      "resolution": "resolved",
+      "tavily_query": "LiteLLM BerriAI GitHub repository PyPI",
+      "note": "About 3.5 million downloads a day, three hours, GitHub app, stolen PyPI publishing tokens, credential harvester for API keys, SSH keys, and crypto keys, remote-command backdoor, caught because Cursor crashed on the LiteLLM MCP server. Attack date, actor, Trivy, and version numbers are not in the recording."
+    },
+    {
+      "id": "cs-anonymous-cfo",
+      "name": "Anonymous CFO Claude spend",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "anonymous CFO $500 million Claude one month usage limits",
+      "note": "An unnamed company, an anonymous CFO, $500 million on Claude in a month, usage limits unset, thousands of employees. Axios-attributed writeups describe an unnamed enterprise and do not name a CFO. No company was settled."
+    },
+    {
+      "id": "cs-uber-claude-rollout",
+      "name": "Uber Claude rollout",
+      "canonical_url": "https://www.uber.com/us/en/about/leadership/praveen-neppalli-naga",
+      "resolution": "resolved",
+      "tavily_query": "Uber CTO Claude 95% engineers 70% committed code $2000",
+      "note": "95 percent of engineers, about 70 percent of committed code from Claude, about $2,000 per user per month, entire 2026 budget used in four months. The URL identifies the CTO. It is not the report. Secondary articles add details the recording does not say."
+    },
+    {
+      "id": "cs-semianalysis-plans",
+      "name": "SemiAnalysis $200 plan experiment",
+      "canonical_url": "https://x.com/VaibhavSisinty/status/2065048691791290691",
+      "resolution": "resolved",
+      "tavily_query": "SemiAnalysis Claude Codex subscription API usage experiment",
+      "note": "He says a $200 Claude plan yielded about $8,000 of API usage and a $200 Codex plan about $14,000, from long tasks run to the weekly limit. This post quotes a SemiAnalysis thread with those two figures, assigned there to Claude Max 20x and ChatGPT Pro 20x. The original thread URL was not the result. Later writeups with other figures were not used."
+    },
+    {
+      "id": "cs-glm-vs-opus",
+      "name": "GLM versus Opus on a Cline repository bug",
+      "canonical_url": "https://github.com/cline/cline",
+      "resolution": "resolved",
+      "tavily_query": "Cline open source coding agent github.com/cline/cline",
+      "note": "Both fixed the bug. GLM used twice the tokens and cost half as much, cleaned dead code, and verified the build. Opus was faster, used half as many tool calls, left type errors, and broke the production build. The repo is the one he names. A writeup URL was not returned. No model versions."
+    },
+    {
+      "id": "cs-coinbase-gateway",
+      "name": "Coinbase gateway default to GLM and Kimi",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Brian Armstrong CEO Coinbase",
+      "note": "Brian Armstrong, Coinbase, internal LLM gateway, GLM and Kimi, AI spend cut by nearly half, token usage still growing. A post with those figures was not in the search results, so no URL is attached. Version numbers and an agent count are not in the recording."
+    },
+    {
+      "id": "cs-open-compute",
+      "name": "Open Compute Project",
+      "canonical_url": "https://www.opencompute.org",
+      "resolution": "resolved",
+      "tavily_query": "Open Compute Project Facebook 2011 official site",
+      "note": "His 2011 Facebook history: designs for data centers, servers, networking, and cooling given away, supply chain standardized, Facebook's own costs fell by billions. The launch post is https://about.fb.com/news/2011/04/facebook-launches-open-compute-project."
+    },
+    {
+      "id": "cs-2014-price-cuts",
+      "name": "2014 GCP and AWS price cuts",
+      "canonical_url": "https://www.theregister.com/2014/03/25/google_price_slash",
+      "resolution": "resolved",
+      "tavily_query": "Google Cloud 2014 GCP price cut compute 32 percent storage 68 percent AWS",
+      "note": "He says that in 2014 Google at a GCP announcement cut compute 32 percent and storage 68 percent, and AWS answered within days with its 42nd price cut. The Register describes the 25 March 2014 Google Cloud Platform event and those two percentages. The 42nd count is the recording's figure and was not in that snippet. AWS is not Amazon. Google Cloud is not DeepMind."
+    },
+    {
+      "id": "cs-cline-open-weights-plan",
+      "name": "Cline open-weights subscription",
+      "canonical_url": "https://cline.bot/blog/clinepass-best-of-value-for-open-weight-models",
+      "resolution": "resolved",
+      "tavily_query": "ClinePass open weights subscription cline.bot/pass",
+      "note": "Launched earlier that week, volume discounts and hosting partnerships, priced under direct API cost, usage quota expected to rise as models get cheaper. The spoken signup path was not returned. The blog names the plan ClinePass. Price and model versions on that blog are not recording claims."
+    }
+  ]
+}

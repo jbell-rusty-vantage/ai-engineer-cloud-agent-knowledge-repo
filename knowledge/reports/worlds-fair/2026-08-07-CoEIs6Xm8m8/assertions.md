@@ -1,0 +1,36 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`, the catalog row. Publication date 2026-08-07.
+- `c2` is `asserted` from `s1` object metadata returned by `storage:context queue`. Storage time is not the publication date.
+- `c3` is `asserted` from `s1`, the opening. The catalog supplies the settled name.
+- `c4` is `asserted` from `s1`. Founder is the speaker's word. CEO is used for the curl author and for Brian Armstrong. A license, a star count, an install count, and an SDK are absent. The first wording, which said the recording does not say CEO, was rejected.
+- `c5` is `asserted` from `s3`, Strict No LLM / No AI Policy.
+- `c6` is `asserted` from `s3`. The page's space list does not say pull request, and it does not state the contributor rationale.
+- `c7` is `asserted` from `s1`. It is the recording's paraphrase, not a quotation of `s3`.
+- `c8` is `asserted` from `s4`. Publication date 2026-01-26. Event date 2026-01-31.
+- `c9` is `asserted` from `s1`. The recording does not state the stop date in `c8`.
+- `c10` is `asserted` from `s5`, the issue body. Publication date 2026-01-15.
+- `c11` is `asserted` from `s6`, Disabling pull requests.
+- `c12` is `asserted` from `s7`, the version list and the UTC window. Event date 2026-03-24.
+- `c13` is `asserted` from `s7`, the Trivy paragraph and the payload description.
+- `c14` is `asserted` from `s1` and from the absence of those three figures on `s7`.
+- `c15` is `asserted` from `s9`, the abstract. It supports existence and the 67-project scope. It does not support a method.
+- `c16` is `insufficient`. `s9` does not name Zig, tldraw, or curl.
+- `c17` is `asserted` from `s10`, the tagline, Plan and Act, and the rules paragraph. Commit `fa6a3452b84b64cf6b04c59aebdb42f1386c540a`.
+- `c18` is `asserted` from `s10` and from the absence of a license in `s1`.
+- `c19` is `asserted` from `s11`, Where Rules Live. Snippet `sn1`.
+- `c20` is `asserted` from `s12`, Plan Mode and Act Mode.
+- `c21` is `asserted` from `s13`, CLI Setup. Snippet `sn2`.
+- `c22` is `asserted` from `s14`, the post text. Publication date 2026-06-22.
+- `c23` is `asserted` from `s14` and from the absence of those version strings in `s1`.
+- `c24` is `asserted` from `s15`, What ClinePass offers.
+- `c25` is `asserted` from `s1`, the closing. The product name and price are absent.
+- `c26` is `asserted` from `s16`, the post text and the profile. Publication date 2026-06-27. The post says "our LLM gateway" and does not say Coinbase or internal. The first wording, which said Coinbase is defaulting through an internal gateway, was rejected.
+- `c27` is `asserted` from `s17` and from `s1`. Heiliger is the quoted speaker on the page. Mark is the recording.
+- `c28` is `asserted` from `s18`. Google Cloud, not DeepMind. Publication date 2014-03-25.
+- `c29` is `asserted` from `s19`. AWS, not Amazon. Publication date 2014-03-26. Effective date 2014-04-01.
+- `c30` is `asserted` from `s20` and `s21`. Hosting only.
+- `c31` is `insufficient`. The SemiAnalysis X post returned no body, and the institutional URL returned a marketing page.
+- `c32` is `provisional` from `s1`. The recording states the figures. No CFO or Uber page was captured.
+- `c33` is `insufficient` from `s1`. No captured page states those estimates.
+- `c34` is `asserted` from `s22`, the Context7 sections for `/cline/cline`. Version is null.
