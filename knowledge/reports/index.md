@@ -57,3 +57,4 @@
 | [worlds-fair/2026-08-07-FWMJQDH3iK0](worlds-fair/2026-08-07-FWMJQDH3iK0/) | `worlds-fair` | draft | 2026-12-05 | What the stored panel and the captured Prime Intellect, Arcee, NVIDIA, Ramp, vLLM, SGLang, and OpenMDW pages establish about FWMJQDH3iK0 |
 | [matthew-berman/2026-12-05-eNu2q-I7vrI](matthew-berman/2026-12-05-eNu2q-I7vrI/) | `matthew-berman` | draft | 2026-12-05 | What eNu2q-I7vrI adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-07-J4_jCrTxMkk](worlds-fair/2026-08-07-J4_jCrTxMkk/) | `worlds-fair` | draft | 2026-12-05 | What the stored panel and the captured NVIDIA, Unsloth, Hugging Face, Ollama, and paper pages establish about J4_jCrTxMkk |
+| [matthew-berman/2026-12-05-PmCJoMX6KSo](matthew-berman/2026-12-05-PmCJoMX6KSo/) | `matthew-berman` | draft | 2026-12-05 | What PmCJoMX6KSo adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
