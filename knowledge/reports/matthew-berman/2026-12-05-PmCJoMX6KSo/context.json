@@ -1,0 +1,436 @@
+{
+  "video_id": "PmCJoMX6KSo",
+  "published_on": "2023-04-01",
+  "published_on_note": "Taken from the watch-page metadata datePublished 2023-04-01T14:09:04-07:00. uploadDate is the same timestamp. published_on is the YYYY-MM-DD calendar date in the -07:00 offset attached to that timestamp. The visible Uploaded at line is 2023-04-01, the same calendar day, and was not used as the source of published_on. The visible Published at line is empty. Storage created_at 2026-09-02 is not a publication date. The GitHub blog date March 22, 2023 is not published_on.",
+  "watch_title": "ChatGPT in VSCode 🤯 - Your 10x Coding Partner (Tutorial)",
+  "channel": "Matthew Berman",
+  "searches_used": 4,
+  "opens_used": 5,
+  "search_unused": 1,
+  "queries": [
+    "GitHub Copilot X announcement site:github.blog",
+    "ChatGPT Genie AI Visual Studio Code marketplace extension",
+    "Ruby safe navigation operator 2.3 documentation site:docs.ruby-lang.org",
+    "aasm gem Ruby state machine"
+  ],
+  "searches": [
+    {
+      "query": "GitHub Copilot X announcement site:github.blog",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-01-github-copilot-x-announcement.json",
+      "sha256": "22f5f12ab71a8365ea4df3ed7b2db56c5a99d9c934016fa8af9dd85266730224",
+      "chosen_url": "https://github.blog/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience",
+      "request_id": "45aeb4c5-f1be-4685-8edf-0a0e3c2ae10f",
+      "note": "Snippets are not facts. The tool echoed the query as 'GitHub Copilot X announcement' without the site: operator. include_domains was github.blog. The watch-page description does not link this post, so the search was used. Result 0 is a later Copilot Chat beta post. The opened page is result 1, the Copilot X announcement. A news recap was not opened."
+    },
+    {
+      "query": "ChatGPT Genie AI Visual Studio Code marketplace extension",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-02-chatgpt-genie-ai-marketplace.json",
+      "sha256": "d52ce8024f70ba05c09138ea37a24c9a1b38f970ab9c4e2e79221baa71b93331",
+      "chosen_url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "request_id": "df6e4fdd-1b28-4a74-96d9-2869da5bf5b6",
+      "note": "Snippets are not facts. The watch-page description does not link an extension. Two marketplace URLs differ by publisher case, genieai.chatgpt-vscode and GenieAI.chatgpt-vscode, both titled ChatGPT - Genie AI. Opened the first. Did not open genieai.net, YouTube, the deprecated gencay listing, or an article. No result was an unambiguous separate listing named chat gpt4 that includes both 3.5 and gpt4, so that item was not opened."
+    },
+    {
+      "query": "Ruby safe navigation operator 2.3 documentation site:docs.ruby-lang.org",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-03-ruby-safe-navigation-2-3.json",
+      "sha256": "5b0c6a757ea97a888a49122ce58f3ebcc4525d1f6f2f42be8253a9c16b964419",
+      "chosen_url": "https://docs.ruby-lang.org/en/3.1/NEWS-2_3_0.html",
+      "request_id": "4ed7a660-7236-42c5-8dea-687200f259dc",
+      "note": "Snippets are not facts. The tool echoed the query as 'Ruby safe navigation operator 2.3 documentation' without the site: operator. include_domains was docs.ruby-lang.org. Opened the first result, the official NEWS for Ruby 2.3.0. Did not open a blog."
+    },
+    {
+      "query": "aasm gem Ruby state machine",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-04-aasm-gem.json",
+      "sha256": "5ba86c84bd532aefddf39d07e1886546b9abcada01548b4bcea8caaec557ee02",
+      "chosen_url": "https://github.com/aasm/aasm",
+      "request_id": "59dada02-f9dc-4da9-a3aa-c1e7dd848252",
+      "note": "Snippets are not facts. An open slot remained after the watch page, the announcement, the Marketplace listing, and the Ruby NEWS page. Opened the aasm/aasm GitHub README. Did not open the RubyGuides post, rubyist/aasm, or dev.to. A fifth search was not used."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=PmCJoMX6KSo",
+      "final_url": "https://www.youtube.com/watch?v=PmCJoMX6KSo",
+      "tool": "firecrawl_scrape",
+      "title": "ChatGPT in VSCode 🤯 - Your 10x Coding Partner (Tutorial)",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-05T04:23:10Z",
+      "capture_path": "captures/firecrawl-watch-PmCJoMX6KSo.json",
+      "sha256": "5026638b3761bfc438bfc7a2df52820e4a1cf9925cb7adbc2bac9885a9febf56",
+      "status_code": 200,
+      "extracted": {
+        "title": "ChatGPT in VSCode 🤯 - Your 10x Coding Partner (Tutorial)",
+        "metadata_title": "ChatGPT in VSCode 🤯 - Your 10x Coding Partner (Tutorial) - YouTube",
+        "og_title": "ChatGPT in VSCode 🤯 - Your 10x Coding Partner (Tutorial)",
+        "channel": "Matthew Berman",
+        "channel_url": "https://www.youtube.com/@matthew_berman",
+        "datePublished": "2023-04-01T14:09:04-07:00",
+        "uploadDate": "2023-04-01T14:09:04-07:00",
+        "uploaded_at_visible": "2023-04-01",
+        "published_at_visible": "",
+        "length": "07:48",
+        "duration": "PT7M48S",
+        "view_count": "73391",
+        "like_count": "782",
+        "counts_note": "Views and likes are counts on the page at retrieval.",
+        "category": "Science & Technology",
+        "description": "In this video, I review and give a tutorial for a ChatGPT extension in VSCode. This places ChatGPT 3.5 (and soon 4) in VSCode and the combination is magic. You can debug code, have it write code for you, DRY code, write tests, explain code, and so much more. If you want to be incredibly productive, you need to use this now. As someone who has been using Github Copilot for a while, this is a great addition and important to use before Github Copilot X comes out.\n\nJoin My Newsletter for Regular AI Updates 👇🏼\nhttps://forwardfuture.ai/\n\nMy Links 🔗\n👉🏻 Subscribe: https://www.youtube.com/@matthew_berman\n👉🏻 Twitter:  https://twitter.com/matthewberman\n👉🏻 Discord: https://discord.gg/xxysSXBxFW\n👉🏻 Patreon: https://patreon.com/MatthewBerman\n\nMedia/Sponsorship Inquiries 📈\nhttps://bit.ly/44TC45V\n\nMy Workstation Setup:\nApple MacBook Air M2 - https://amzn.to/3GQFexg\nLG Ultrawide 5k Monitor - https://amzn.to/3XsnBuC\nLogitech Litro Glow - https://amzn.to/3HkP1wX\nVivo Monitor Stand - https://amzn.to/3Xv0TlU\nLogitech MX Master S2 - https://amzn.to/3kyghiH\nLogitech Craft Wireless Keyboard - https://amzn.to/3QSsHhx\nLogitech HD Video Camera - https://amzn.to/3XMFFQc\nBlue Yeti Microphone - https://amzn.to/3XICOaP\nUplift Standing Desk - https://amzn.to/3XMFYKQ\nApple AirPods Max Headphones - https://amzn.to/3XOwYF1\nLarge Black Desk Pad - https://amzn.to/3YdNChz",
+        "description_links": {
+          "forwardfuture.ai": "https://forwardfuture.ai/",
+          "subscribe": "https://www.youtube.com/@matthew_berman",
+          "twitter": "https://twitter.com/matthewberman",
+          "discord": "https://discord.gg/xxysSXBxFW",
+          "patreon": "https://patreon.com/MatthewBerman",
+          "sponsorship": "https://bit.ly/44TC45V",
+          "gear": [
+            "https://amzn.to/3GQFexg",
+            "https://amzn.to/3XsnBuC",
+            "https://amzn.to/3HkP1wX",
+            "https://amzn.to/3Xv0TlU",
+            "https://amzn.to/3kyghiH",
+            "https://amzn.to/3QSsHhx",
+            "https://amzn.to/3XMFFQc",
+            "https://amzn.to/3XICOaP",
+            "https://amzn.to/3XMFYKQ",
+            "https://amzn.to/3XOwYF1",
+            "https://amzn.to/3YdNChz"
+          ]
+        },
+        "description_link_note": "The description does not link a GitHub Copilot X announcement or a Marketplace extension. forwardfuture.ai, social, sponsorship, and gear links were not opened."
+      }
+    },
+    {
+      "url": "https://github.blog/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience",
+      "final_url": "https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/",
+      "tool": "firecrawl_scrape",
+      "title": "GitHub Copilot X: The AI-powered developer experience",
+      "publisher": "The GitHub Blog",
+      "retrieved_at": "2026-12-05T04:24:49Z",
+      "capture_path": "captures/firecrawl-github-copilot-x-announcement.json",
+      "sha256": "539b717f7a96e6ca2713993d0c82a4dfe138efbd204d48746b6ab9718656a78b",
+      "status_code": 200,
+      "extracted": {
+        "heading": "GitHub Copilot X: The AI-powered developer experience",
+        "author": "Thomas Dohmke",
+        "author_url": "https://blog.github.com/author/ashtom/",
+        "date_line": "March 22, 2023|Updated May 21, 2024|6 minutes",
+        "article_published_time": "2023-03-22T13:58:21.000Z",
+        "article_modified_time": "2024-05-21T18:30:58.000Z",
+        "page_date_note": "The visible date line has no offset. The metadata timestamp is 2023-03-22 in the Z offset. This date is not published_on.",
+        "dek": "GitHub Copilot is evolving to bring chat and voice interfaces, support pull requests, answer questions on docs, and adopt OpenAI’s GPT-4 for a more personalized developer experience.",
+        "vision": "This is GitHub Copilot X—our vision for the future of AI-powered software development. We are not only adopting OpenAI’s new GPT-4 model, but are introducing chat and voice for Copilot, and bringing Copilot to pull requests, the command line, and docs to answer questions on your projects.",
+        "vision_link": "https://github.com/features/preview/copilot-x",
+        "chat_heading": "A ChatGPT-like experience in your editor with GitHub Copilot Chat: We are bringing a chat interface to the editor that’s focused on developer scenarios and natively integrates with VS Code and Visual Studio.",
+        "chat_builds_on": "GitHub Copilot Chat builds upon the work that OpenAI and Microsoft have done with ChatGPT and the new Bing.",
+        "chat_preview_link_text": "Sign up for the technical preview",
+        "chat_preview_url": "https://github.com/github-copilot/chat_waitlist_signup",
+        "pull_request_preview": "You can now sign up for a technical preview of the first AI-generated descriptions for pull requests on GitHub.",
+        "pull_request_enroll_url": "https://copilot4prs.githubnext.com/login",
+        "docs_waitlist_text": "Join the waitlist",
+        "docs_waitlist_url": "https://githubnext.com/projects/copilot-for-docs",
+        "cli_waitlist_url": "https://githubnext.com/projects/copilot-cli/",
+        "gpt4_scope": "Our work to rethink pull requests and documentation is powered by OpenAI’s newly released GPT-4 AI model.",
+        "spellings_on_page": [
+          "GitHub Copilot X",
+          "GitHub Copilot Chat",
+          "ChatGPT",
+          "ChatGPT-like",
+          "VS Code",
+          "GPT-4"
+        ],
+        "spellings_absent": [
+          "GitHub copilot X",
+          "chat GPT",
+          "copilot X as a lowercase-c token"
+        ]
+      }
+    },
+    {
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "final_url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "tool": "firecrawl_scrape",
+      "title": "ChatGPT - Genie AI",
+      "publisher": "Genie AI",
+      "retrieved_at": "2026-12-05T04:24:50Z",
+      "capture_path": "captures/firecrawl-marketplace-genieai-chatgpt-vscode.json",
+      "sha256": "1ea25654339aea944e6e1934132bae03f256d51e084740e2e85328c2246c99d5",
+      "status_code": 200,
+      "extracted": {
+        "listing_title": "ChatGPT - Genie AI",
+        "publisher": "Genie AI",
+        "publisher_url": "https://marketplace.visualstudio.com/publishers/genieai",
+        "unique_identifier": "genieai.chatgpt-vscode",
+        "version": "0.0.13",
+        "released_on": "3/20/2023, 5:12:36 AM",
+        "last_updated": "9/15/2024, 10:53:19 AM",
+        "price": "Free",
+        "installs": "1,101,679 installs",
+        "rating_mark": "(149) beside the star icons, linking to #review-details",
+        "counts_note": "Installs and the (149) mark are counts on the listing at retrieval, not counts from the video date.",
+        "header_models": "Supports, GPT-4o GPT-4 Turbo, GPT3.5 Turbo, GPT3 and Codex models.",
+        "readme_models": "Prompt OpenAI's GPT-4, GPT-3.5, GPT-3 and Codex models within Visual Studio Code",
+        "models_added_line": "GPT-4 & GPT-3.5 Turbo models added",
+        "api_key": "Get your API Key from here: OpenAI. Once asked, provide your API Key. Use GPT-4o and other improved models via your own OpenAI API Key.",
+        "api_key_url": "https://beta.openai.com/account/api-keys",
+        "commands": [
+          "Genie: Ad-hoc prompt",
+          "Genie: Add tests, default prefix Implement tests for the following code",
+          "Genie: Find bugs, default prefix Find problems with the following code",
+          "Genie: Optimize, default prefix Optimize the following code",
+          "Genie: Explain, default prefix Explain the following code",
+          "Genie: Add comments, default prefix Add comments for the following code",
+          "Genie: Custom prompt 1",
+          "Genie: Custom prompt 2",
+          "Genie: Generate code, shown for a Codex model code-*, and it will not feed ChatGPT with any context like the other text completion prompts"
+        ],
+        "genie_icon_line": "You can move Genie window to right sidebar or bottom bar by dragging the Genie icon.",
+        "temperature_presets_on_page": false,
+        "temperature_only_hit": "A troubleshooting curl example sets \"temperature\": 0.7. The page does not print precise, balanced, or creative.",
+        "star_button_on_page": false,
+        "six_buttons_on_page": false,
+        "spellings_on_page": [
+          "ChatGPT - Genie AI",
+          "Genie AI",
+          "GPT-4",
+          "GPT-3.5",
+          "GPT3.5 Turbo",
+          "GPT-4o"
+        ],
+        "spellings_absent": [
+          "chat GPT Genie AI",
+          "Chachi PT Genie Ai",
+          "Chachi PT API code",
+          "GPT 3.5",
+          "gpt4",
+          "ADD tests"
+        ]
+      }
+    },
+    {
+      "url": "https://docs.ruby-lang.org/en/3.1/NEWS-2_3_0.html",
+      "final_url": "https://docs.ruby-lang.org/en/3.1/NEWS-2_3_0.html",
+      "tool": "firecrawl_scrape",
+      "title": "NEWS-2.3.0 - RDoc Documentation",
+      "publisher": "docs.ruby-lang.org",
+      "retrieved_at": "2026-12-05T04:24:52Z",
+      "capture_path": "captures/firecrawl-ruby-news-2-3-0.json",
+      "sha256": "30107183b60315f295c1340be339dfda1ccd7d08a936901d77f6b4a154366894",
+      "status_code": 200,
+      "extracted": {
+        "heading": "NEWS for Ruby 2.3.0",
+        "intro": "This document is a list of user visible feature changes made between releases except for bug fixes.",
+        "section": "Changes since the 2.2.0 release, Language changes",
+        "safe_navigation": "safe navigation operator: new method call syntax, ‘object&.foo’, method foo is called on ‘object’ if it is not nil. [Feature #11537]. This is similar to ‘try!’ in Active Support, except: method name is syntactically required.",
+        "nil_question_mark_on_page": false,
+        "and_period_on_page": false,
+        "only_available_sentence_on_page": false,
+        "page_date": "The NEWS page does not print a calendar publication date. This page is not published_on."
+      }
+    },
+    {
+      "url": "https://github.com/aasm/aasm",
+      "final_url": "https://github.com/aasm/aasm",
+      "tool": "firecrawl_scrape",
+      "title": "AASM - Ruby state machines",
+      "publisher": "aasm/aasm",
+      "retrieved_at": "2026-12-05T04:26:14Z",
+      "capture_path": "captures/firecrawl-aasm-readme.json",
+      "sha256": "ce04c978afa122dfd4ef00c11cbe8ed57761ccb79021c6ed35e59a28655f8e7d",
+      "status_code": 200,
+      "extracted": {
+        "readme_heading": "AASM - Ruby state machines",
+        "about": "AASM - State machines for Ruby classes (plain Ruby, ActiveRecord, Mongoid, NoBrainer, Dynamoid)",
+        "install": "gem install aasm",
+        "gemfile": "gem 'aasm'",
+        "example_states_seen": [
+          "sleeping",
+          "running",
+          "cleaning"
+        ],
+        "webhook_states_on_page": false,
+        "four_states_of_a_private_file_on_page": false,
+        "page_note": "This is the gem repository. It is not a repository for the side project. No private repository was opened."
+      }
+    }
+  ],
+  "claim_relations": [
+    {
+      "claim_id": "c3",
+      "relation": "leaves_open",
+      "url": "https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/",
+      "note": "The page is the GitHub Copilot X announcement dated March 22, 2023. It does not say a couple weeks ago, and it prints GitHub Copilot X rather than GitHub copilot X."
+    },
+    {
+      "claim_id": "c4",
+      "relation": "leaves_open",
+      "url": "https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/",
+      "note": "The page says it is introducing chat and voice for Copilot and a ChatGPT-like editor experience called GitHub Copilot Chat. It does not print chat GPT or integrating chat GPT functionality."
+    },
+    {
+      "claim_id": "c5",
+      "relation": "leaves_open",
+      "url": "https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/",
+      "note": "Copilot Chat has Sign up for the technical preview pointing at a chat_waitlist_signup URL. The page does not say he signed up."
+    },
+    {
+      "claim_id": "c6",
+      "relation": "leaves_open",
+      "url": "https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/",
+      "note": "The page describes a technical preview and waitlists. It does not say he has yet to get access."
+    },
+    {
+      "claim_id": "c7",
+      "relation": "leaves_open",
+      "url": "https://blog.github.com/news-insights/product-news/github-copilot-x-the-ai-powered-developer-experience/",
+      "note": "The page offers a technical preview and Join the waitlist links for docs and CLI. It does not say they are not giving access to a lot of people."
+    },
+    {
+      "claim_id": "c9",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The opened listing is titled ChatGPT - Genie AI, publisher Genie AI, identifier genieai.chatgpt-vscode. It does not print chat GPT Genie AI or Chachi PT Genie Ai."
+    },
+    {
+      "claim_id": "c11",
+      "relation": "leaves_open",
+      "url": null,
+      "note": "No search result was an unambiguous Marketplace item named chat gpt4. That item was not opened."
+    },
+    {
+      "claim_id": "c12",
+      "relation": "leaves_open",
+      "url": null,
+      "note": "No opened page is the separate item he calls chat gpt4. The Genie listing was not treated as that item."
+    },
+    {
+      "claim_id": "c13",
+      "relation": "leaves_open",
+      "url": null,
+      "note": "No opened page says chat gpt4 failed on his Ruby on Rails code base."
+    },
+    {
+      "claim_id": "c14",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The listing does not say he tried Chachi PT Genie Ai or that it worked immediately."
+    },
+    {
+      "claim_id": "c16",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "At retrieval the listing shows 1,101,679 installs and (149) beside the stars, linked to review-details. It does not say quite a few reviews, and these counts are not from the video date."
+    },
+    {
+      "claim_id": "c18",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The page says get your API Key from OpenAI and, once asked, provide your API Key. It does not print Chachi PT API code."
+    },
+    {
+      "claim_id": "c19",
+      "relation": "contradicts",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The current listing says it prompts GPT-4, GPT-3.5, GPT-3, and Codex, and the header lists GPT-4o, GPT-4 Turbo, GPT3.5 Turbo, GPT3, and Codex. A what's-new line says GPT-4 and GPT-3.5 Turbo models were added. Last updated 9/15/2024. It does not say only GPT 3.5, and it does not describe the listing as it stood on 2023-04-01."
+    },
+    {
+      "claim_id": "c20",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The page lists GPT-4 and says GPT-4 and GPT-3.5 Turbo models were added. It does not say an update to include gpt4 would come soon, and it does not print gpt4."
+    },
+    {
+      "claim_id": "c29",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The page lists more than six named commands. It does not say the interface gives six buttons."
+    },
+    {
+      "claim_id": "c30",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "Genie: Add tests is a command, with default prefix Implement tests for the following code. Ad-hoc prompt is listed before it. The page does not say the first button is ADD tests."
+    },
+    {
+      "claim_id": "c39",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The page has Genie: Explain, default prefix Explain the following code. It does not print an explain code button."
+    },
+    {
+      "claim_id": "c42",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The page has Genie: Add comments, default prefix Add comments for the following code. The command spelling is not the caption's add comments."
+    },
+    {
+      "claim_id": "c45",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The page does not describe an unnamed sixth button akin to GitHub copilot. Genie: Generate code is a separate Codex command, and the page mentions dragging the Genie icon."
+    },
+    {
+      "claim_id": "c48",
+      "relation": "leaves_open",
+      "url": "https://github.com/aasm/aasm",
+      "note": "The README does not list active, pause, archived, or disabled as the states of his webhook file."
+    },
+    {
+      "claim_id": "c50",
+      "relation": "supports",
+      "url": "https://github.com/aasm/aasm",
+      "note": "The README heading is AASM - Ruby state machines. The About line says state machines for Ruby classes. Installation shows gem install aasm and gem 'aasm'. It does not say his webhook code uses the gem."
+    },
+    {
+      "claim_id": "c51",
+      "relation": "leaves_open",
+      "url": "https://github.com/aasm/aasm",
+      "note": "The README does not say his code defines four states. An example on the page uses sleeping, running, and cleaning."
+    },
+    {
+      "claim_id": "c52",
+      "relation": "leaves_open",
+      "url": "https://github.com/aasm/aasm",
+      "note": "The README does not say his file defines four events."
+    },
+    {
+      "claim_id": "c94",
+      "relation": "leaves_open",
+      "url": "https://docs.ruby-lang.org/en/3.1/NEWS-2_3_0.html",
+      "note": "The page calls it the safe navigation operator, syntax object&.foo, and says method foo is called on object if it is not nil. It does not print and period."
+    },
+    {
+      "claim_id": "c95",
+      "relation": "leaves_open",
+      "url": "https://docs.ruby-lang.org/en/3.1/NEWS-2_3_0.html",
+      "note": "The operator is a language change in NEWS for Ruby 2.3.0, under changes since the 2.2.0 release. The page does not print and period or only available in Ruby 2.3 or later."
+    },
+    {
+      "claim_id": "c96",
+      "relation": "leaves_open",
+      "url": "https://docs.ruby-lang.org/en/3.1/NEWS-2_3_0.html",
+      "note": "The page compares the operator to try! in Active Support. It does not mention the nil? method or earlier Ruby."
+    },
+    {
+      "claim_id": "c105",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The page does not print temperature presets precise, balanced, or creative. The only temperature value seen is 0.7 in a troubleshooting curl example."
+    },
+    {
+      "claim_id": "c112",
+      "relation": "leaves_open",
+      "url": "https://marketplace.visualstudio.com/items?itemName=genieai.chatgpt-vscode",
+      "note": "The page does not mention a star button. It does mention keyboard shortcuts and custom prompt prefixes."
+    },
+    {
+      "claim_id": "c140",
+      "relation": "leaves_open",
+      "url": "https://github.com/aasm/aasm",
+      "note": "No public repository for the side project was named or opened. The aasm repository is the gem, not his private file."
+    }
+  ]
+}

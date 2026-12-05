@@ -1,0 +1,25 @@
+# Assertions
+
+Speech claims `c1` through `c140`, and the absence claim `c141`, are `asserted` against `s1`, the stored caption object. They state what the captions say, including caption spellings. `c128` records that the file contains no URL. `c129` records that the file contains no video publication date. `c130` through `c137` record the absence of ChatGPT, the closed token Copilot, VSCode, VS Code, GPT-4, GPT-3.5, and the order-file title. `c138` records one lowercase chatgpt. `c139` records that no publisher is named for Genie. `c140` records that no public repository is named for the side project. `c141` records the absence of Firefly, GPT4All, Bard, LLaMA, Alpaca, futureoflife, OpenAI, Dolly, Bubble, Python, and the string continue.
+
+`c142` through `c154` are `asserted` against `s2`, the watch page opened on 2026-12-05. `published_on` is 2023-04-01 because datePublished and uploadDate are 2023-04-01T14:09:04-07:00. That timestamp is 2023-04-01T21:09:04Z. The visible Uploaded at line is 2023-04-01 and Published at is empty. The length field is 07:48 and the metadata duration is PT7M48S. The view and like counts in `c151` are retrieval counts. The title matches the order file. The description says ChatGPT 3.5 (and soon 4) and Github Copilot X, and it links https://forwardfuture.ai/ without linking the announcement or a Marketplace item.
+
+`c155` through `c163` are `asserted` against `s3`, the GitHub Copilot X post. The title is GitHub Copilot X: The AI-powered developer experience, by Thomas Dohmke. The date line is March 22, 2023, updated May 21, 2024. Those dates were not used as `published_on`. The dek and the vision paragraph name chat, voice, pull requests, docs, and GPT-4. Copilot Chat is a ChatGPT-like editor interface for VS Code and Visual Studio. The technical-preview and waitlist URLs were not opened.
+
+`c164` through `c178` are `asserted` against `s4`, the Marketplace listing retrieved on 2026-12-05. The title is ChatGPT - Genie AI, the publisher is Genie AI, and the identifier is genieai.chatgpt-vscode. Released on is 3/20/2023 and last updated is 9/15/2024. Neither date was used as `published_on`. The price line is Free. Installs and the (149) mark are retrieval counts. The current model lines name GPT-4o, GPT-4, GPT-3.5, GPT-3, and Codex. Commands include Add tests, Find bugs, Optimize, Explain, and Add comments. Ad-hoc prompt is listed before Add tests. The page does not print precise, balanced, or creative. A curl example sets temperature to 0.7. The linked GitHub repository was not opened.
+
+`c179` through `c182` are `asserted` against `s5`. NEWS for Ruby 2.3.0 lists the safe navigation operator, syntax `object&.foo`, as a language change since the 2.2.0 release, called when the object is not nil, and similar to `try!` except the method name is syntactically required. The page does not print and period or nil?. It has no calendar date and was not used as `published_on`.
+
+`c183` through `c187` are `asserted` against `s6`. The README heading is AASM - Ruby state machines. The About line says state machines for Ruby classes. Installation shows `gem 'aasm'`. The example states are sleeping, running, and cleaning. The repository is the gem, not the side project.
+
+`c188` through `c201` are `contested`. Each pairs a caption sentence, and where noted a description sentence, with an opened page that does not state that sentence. `c188` is a couple weeks ago against March 22, 2023 and datePublished 2023-04-01. `c189` is chat GPT functionality against a ChatGPT-like chat interface. `c190` is his signup and lack of access against a technical preview and waitlists. `c191` is chat GPT Genie AI against ChatGPT - Genie AI. `c192` is Chachi PT API code against an OpenAI API Key. `c193` is only GPT 3.5 against the current multi-model listing, whose last update is 9/15/2024. `c194` is a soon gpt4 update against a what's-new line that models were added. `c195` is six buttons against a longer command list. `c196` is ADD tests as the first button against Ad-hoc prompt listed first. `c197` is the unnamed copilot-like control against Genie: Generate code. `c198` is and period and nil question mark against the safe navigation operator. `c199` is precise, balanced, and creative against a temperature of 0.7 and no preset labels. `c200` is the description's ChatGPT 3.5 (and soon 4) against the caption's GPT 3.5 and gpt4. `c201` is the description's before Github Copilot X comes out against the caption's no-access account.
+
+`c202` is `insufficient`. No opened page is the Marketplace item he calls chat gpt4.
+
+`c203` is `insufficient`. https://forwardfuture.ai/ was named and was not opened.
+
+`c204` is `insufficient`. The Copilot Chat signup, the docs waitlist, the CLI waitlist, and https://github.com/features/preview/copilot-x were named and were not opened.
+
+`c205` is `insufficient`. https://github.com/ai-genie/chatgpt-vscode and the OpenAI key and model-doc URLs were named and were not opened.
+
+`c206` is `insufficient`. Index 20 says temperature refers to an unnamed previous video. This file does not name it, and no page opened here identifies it.
