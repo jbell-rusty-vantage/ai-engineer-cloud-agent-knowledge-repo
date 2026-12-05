@@ -1,0 +1,30 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`, the catalog row for LZuWZRze3MU.
+- `c2` is `asserted` from `s1`, object metadata, not the transcript bytes.
+- `c3` is `asserted` from `s1`, the opening.
+- `c4` is `asserted` from `s1`, the opening.
+- `c5` is `asserted` from `s1`, the full recording: no title is spoken.
+- `c6` is `asserted` from `s1`, the closing demo narration.
+- `c7` is `asserted` from `s1`: those three names are absent.
+- `c8` is `asserted` from `s3`, the page summary.
+- `c9` is `asserted` from `s13`, the archived banner. The event date is 2026-05-29.
+- `c10` is `asserted` from `s4`, the about line.
+- `c11` is `asserted` from `s5`, Setup. Snippet `sn1`.
+- `c12` is `asserted` from `s6`, the PipelineWorker example and the Running the agent paragraph. `add_workers` starts the agent. `runner.run()` blocks. Snippet `sn3` shows both calls. The first wording, which said `run()` started the agent, was rejected.
+- `c13` is `asserted` from `s7`, How it works and Enabling Context Summarization. Snippet `sn2`.
+- `c14` is `asserted` from `s11`, Context Compression.
+- `c15` is `insufficient`. The voice prompt names a background system and shows no compressor. The README lists `CONTEXT_SUMMARIZATION_MESSAGE_LIMIT` and does not name that system. The first wording, which said the README named a background compressor, was rejected.
+- `c16` is `asserted` from `s8`, the LLMContextWorker paragraph.
+- `c17` is `asserted` from `s9`, the page description of a shared message bus.
+- `c18` is `provisional`. Context7 summarized `multiple-llm-agents.mdx`. That page was not opened with Firecrawl in this run.
+- `c19` is `asserted` from `s10`, the architecture section and the bot environment table.
+- `c20` is `asserted` from `s12`, control_ui guidance. Snippet `sn5`.
+- `c21` is `asserted` from `s16`, the June 16, 2026 byline and Introducing Dom.
+- `c22` is `asserted` from `s1`, the Tavus clip. Tom is not merged with Dom.
+- `c23` is `insufficient` from `s4` and `s10`. Those READMEs are repositories, not a framework paper. The first wording said no Pipecat paper was returned. That wording was rejected because a search title named Pipecat, and that page was not opened and is not a source in this bundle.
+- `c24` is `insufficient`. No captured primary page names a customer deployment with an operator and an outcome.
+- `c25` is `asserted` from `s14`, A Multi-Agent System.
+- `c26` is `asserted` from `s15`, the getting-started command.
+- `c27` is `insufficient`. The captured Gradient Bang files do not show a shared conversation-context object.
+- `c28` is `asserted` from `s8`, Job group. Snippet `sn4`.

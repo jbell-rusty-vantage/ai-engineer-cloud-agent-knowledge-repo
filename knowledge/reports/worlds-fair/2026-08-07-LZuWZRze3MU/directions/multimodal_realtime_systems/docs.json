@@ -1,0 +1,31 @@
+{
+  "category_code": "multimodal_realtime_systems",
+  "library_id": "/pipecat-ai/docs",
+  "library_name": "Pipecat",
+  "version": null,
+  "queries": [
+    {
+      "query": "quickstart setup for a voice agent pipeline",
+      "section": "Pipecat Quickstart > Step 1: Local Development > Setup",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/pipecat/get-started/quickstart.mdx",
+      "excerpt": "1. Install the Pipecat CLI and scaffold the quickstart project\n\nuv tool install \"pipecat-ai[cli]\"\n\npipecat init quickstart\n\ncd pipecat-quickstart",
+      "supports_snippet": true
+    },
+    {
+      "query": "transport.input and transport.output configuration",
+      "section": "Pipeline with transport input and output",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/pipecat/learn/transports.mdx",
+      "excerpt": "transport.input() typically goes first to receive user audio/video, while transport.output() doesn't always go last; processors can be placed after it for synchronized actions like recording or subtitles.\n\npipeline = Pipeline([\n    transport.input(),              # Receives user audio/video\n    stt,\n    context_aggregator.user(),\n    llm,\n    tts,\n    transport.output(),             # Sends bot audio/video\n    context_aggregator.assistant(), # Processes after output\n])",
+      "supports_snippet": true
+    },
+    {
+      "query": "PipelineWorker or the first-agent setup",
+      "section": "Build a single PipelineWorker agent with WorkerRunner",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/pipecat/learn/your-first-agent.mdx",
+      "excerpt": "Complete single-agent example using WorkerRunner and PipelineWorker. It creates a WebRTC transport, Deepgram STT, OpenAI LLM, and Cartesia TTS, wires them into a Pipeline, and registers the agent with the runner. Requires DEEPGRAM_API_KEY, OPENAI_API_KEY, and CARTESIA_API_KEY environment variables. The runner automatically creates an AsyncQueueBus when no bus is provided.\n\nagent = PipelineWorker(\n    pipeline,\n    name=\"assistant\",\n    params=PipelineParams(enable_metrics=True, enable_usage_metrics=True),\n)\nawait runner.add_workers(agent)\nawait runner.run()",
+      "supports_snippet": true
+    }
+  ],
+  "quota_fallback": true,
+  "notes": "Context7 MCP returned Monthly quota exceeded. The HTTPS API search found Pipecat. Queried library id /pipecat-ai/docs (title Pipecat, branch main, versions empty, lastUpdateDate 2026-11-20). The returned sections do not name a Pipecat release, so version is null. The same search also listed /pipecat-ai/pipecat (versions v0.0.108, v1.2.0, v1.3.0, v1.10.0, v1.12.0, v1.13.0, v1.14.0) and /websites/pipecat_ai; those ids were not queried. Docs cover CLI quickstart (uv tool install \"pipecat-ai[cli]\" and pipecat init quickstart), placing transport.input() and transport.output() in a Pipeline, TransportParams audio_in_enabled and audio_out_enabled, and a first agent built as one PipelineWorker run by WorkerRunner. They do not name examples/getting-started/06-voice-agent.py, release tag v1.17.0, or commit a5905b69d15d6d5fe51f837bf8f29fb0ad1fd47d. They do not establish a paper, a case study, revenue, or what the speaker said."
+}

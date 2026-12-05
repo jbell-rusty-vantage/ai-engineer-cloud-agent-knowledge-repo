@@ -1,0 +1,34 @@
+{
+  "category_code": "context_engineering_memory",
+  "library_id": "/pipecat-ai/docs",
+  "library_name": "Pipecat",
+  "version": null,
+  "queries": [
+    {
+      "query": "context summarization asynchronous background configuration",
+      "section": "Enable automatic context summarization with LLMAssistantAggregatorParams",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/pipecat/fundamentals/context-summarization.mdx",
+      "excerpt": "Set `enable_auto_context_summarization=True` in `LLMAssistantAggregatorParams` to enable automatic summarization. It is disabled by default. With default configuration, summarization triggers at 8000 estimated tokens or after 20 new messages, whichever comes first.",
+      "supports_snippet": true,
+      "pattern": "context_compression"
+    },
+    {
+      "query": "LLMAutoContextSummarizationConfig or enable_auto_context_summarization",
+      "section": "Customize summarization triggers with LLMAutoContextSummarizationConfig",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/pipecat/fundamentals/context-summarization.mdx",
+      "excerpt": "Use `LLMAutoContextSummarizationConfig` and `LLMContextSummaryConfig` to tune when summarization triggers and how the summary is generated. The example sets `max_context_tokens=4000`, `max_unsummarized_messages=10`, `target_context_tokens=3000`, and `min_messages_after_summary=2`.",
+      "supports_snippet": true,
+      "pattern": "context_compression"
+    },
+    {
+      "query": "worker bus and job coordination, whether each worker has its own LLM context",
+      "section": "Share context between LLMContextWorker agents",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/pipecat/learn/multiple-llm-agents.mdx",
+      "excerpt": "Give multiple agents a shared conversation by passing the same LLMContext instance to each. Each agent otherwise gets its own context by default.",
+      "supports_snippet": true,
+      "pattern": "shared_subagents"
+    }
+  ],
+  "quota_fallback": true,
+  "notes": "Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS API in knowledge/README.md returned HTTP 200. Search selected /pipecat-ai/docs (title Pipecat, versions array empty, lastUpdateDate 2026-11-20). No served-version header. Did not query /pipecat-ai/pipecat, /websites/pipecat_ai, /websites/pipecat_ai_pipecat, or /websites/reference-server_pipecat_ai_en. Gradient Bang was not looked up. How It Works on context-summarization.mdx says context summarization is asynchronous and happens in the background without blocking the pipeline; that paragraph has no configuration block. Copyable configuration is enable_auto_context_summarization on LLMAssistantAggregatorParams (default False) and LLMAutoContextSummarizationConfig. A separate section says LLMContextSummarizationConfig is deprecated since v0.0.104; that is a deprecation marker, not a docs version. The worker query did not return the agent-bus page. Job-coordination sections describe LLMContextWorker as extending LLMWorker with a built-in LLMContext and aggregator pair, pipeline [user_aggregator, llm, assistant_aggregator], and BusJobRequestMessage job tracking. Those sections do not say workers share one conversation. Shared context is documented on multiple-llm-agents.mdx: each LLMContextWorker gets its own context by default, and a shared conversation is the same LLMContext instance passed as context= to each agent."
+}
