@@ -1,0 +1,49 @@
+{
+  "video_id": "FWMJQDH3iK0",
+  "category_code": "post_training_continual_learning",
+  "tool": "context7-https",
+  "mcp": "Monthly quota exceeded",
+  "packages": [
+    {
+      "name": "Verifiers",
+      "repository": "github.com/PrimeIntellect-ai/verifiers",
+      "library_id": "/primeintellect-ai/verifiers",
+      "query": "How to install Verifiers and configure an environment for training or evaluation",
+      "version": null,
+      "branch": "main",
+      "versions": [],
+      "indexed_at": "2026-10-16T01:04:14.522Z",
+      "section": "Install verifiers with uv",
+      "url": "https://github.com/primeintellect-ai/verifiers/blob/main/docs/getting_started.md",
+      "excerpt": "curl -LsSf https://astral.sh/uv/install.sh | sh\ngit clone https://github.com/PrimeIntellect-ai/verifiers.git\ncd verifiers\nuv sync"
+    },
+    {
+      "name": "NeMo RL",
+      "repository": "github.com/NVIDIA-NeMo/RL",
+      "library_id": "/nvidia-nemo/rl",
+      "query": "How to run GRPO training with examples/run_grpo.py and examples/configs/grpo_math_1B.yaml",
+      "version": null,
+      "branch": "main",
+      "versions": [],
+      "indexed_at": "2026-11-19T05:14:34.165Z",
+      "section": "An In-depth Walkthrough of GRPO in NeMo RL > Quickstart: Launch a GRPO Run",
+      "url": "https://github.com/nvidia-nemo/rl/blob/main/docs/guides/grpo.md",
+      "excerpt": "uv run examples/run_grpo.py --config <PATH TO YAML CONFIG> {overrides}\n\nIf not specified, `config` will default to [examples/configs/grpo_math_1B.yaml](../../examples/configs/grpo_math_1B.yaml)."
+    }
+  ],
+  "unresolved": [
+    {
+      "name": "Prime-RL",
+      "repository": "github.com/PrimeIntellect-ai/prime-rl",
+      "library_id": null,
+      "note": "Context7 search for Prime-RL and prime-rl did not return a Prime-RL library id. Nearby ids were /primeintellect-ai/prime, /primeintellect-ai/prime-agent, /ia03/prime-environments, and /pytorch/rl. Those were not queried."
+    },
+    {
+      "name": "NeMo Gym",
+      "repository": "github.com/NVIDIA-NeMo/Gym",
+      "library_id": null,
+      "note": "Context7 search for NeMo Gym and nemo-gym did not return a NeMo Gym library id. Nearby ids were /nvidia-nemo/rl, /websites/nvidia_nemo, /nvidia-nemo/speech, /nvidia-nemo/guardrails, and /openai/gym. Those were not queried."
+    }
+  ],
+  "note": "Context7 listed no release versions for the two resolved libraries. Returned section URLs are on branch main. Prime-RL and NeMo Gym did not resolve, so no setup excerpt was copied for them."
+}

@@ -1,0 +1,73 @@
+{
+  "video_id": "FWMJQDH3iK0",
+  "directions": [
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do the Prime-RL, Verifiers, NeMo RL, and NeMo Gym repositories, plus any post-training write-up they or Prime Intellect publish, establish about specializing an open model such as Trinity or Nemotron with an RL environment, including the Ramp finance example?",
+      "entity_ids": [
+        "p-vincent-weisser",
+        "org-prime-intellect",
+        "org-arcee",
+        "org-nvidia-nemotron",
+        "lib-prime-rl",
+        "lib-verifiers",
+        "lib-nemo-rl",
+        "lib-nemo-gym",
+        "repo-prime-rl",
+        "repo-verifiers",
+        "repo-nemo-rl",
+        "repo-nemo-gym",
+        "model-trinity",
+        "model-nemotron",
+        "cs-ramp-finance",
+        "paper-trinity-large-tech-report"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "inference_model_systems",
+      "question": "What do the vLLM and SGLang repositories and NVIDIA's Nemotron or local-inference pages establish about serving and running the open models this panel treats as the optimization layer?",
+      "entity_ids": [
+        "lib-vllm",
+        "lib-sglang",
+        "repo-vllm",
+        "repo-sglang",
+        "model-nemotron",
+        "org-nvidia-nemotron",
+        "prod-dgx-spark",
+        "org-huggingface"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "question": "What do the Trinity Large technical report and the Nemotron technical report or model card establish about the open models the panel names as starting points, including size, architecture, data release, and weights?",
+      "entity_ids": [
+        "p-lucas-atkins",
+        "p-chris-alexiuk",
+        "org-arcee",
+        "org-nvidia-nemotron",
+        "model-trinity",
+        "model-nemotron",
+        "paper-trinity-large-tech-report",
+        "paper-nemotron-technical-report"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What does the OpenMDW license text permit for using model outputs to train another model, and which Nemotron or Trinity artifact states that the model is under that license?",
+      "entity_ids": [
+        "proto-openmdw",
+        "repo-openmdw",
+        "org-linux-foundation",
+        "org-nvidia-nemotron",
+        "org-arcee",
+        "model-nemotron",
+        "model-trinity",
+        "cs-openmdw-adoption"
+      ],
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "video_id": "FWMJQDH3iK0",
+  "bundle_id": "2026-08-07-FWMJQDH3iK0",
+  "run_id": "933ea6a9-bbad-4f11-ad99-835980f9e3b7",
+  "status": "draft",
+  "accepted_count": 46,
+  "rejected_count": 0,
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The catalog row for FWMJQDH3iK0 is titled Local Models: Trust, Control, Optimization \u2014 Carter Abdallah, NVIDIA, category Post-Training & Continual Learning, organization Prime Intellect, form panel, Published 2026-08-07."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "queue.json records storage_created_at 2026-08-15T03:58:31.713Z for ai-dot-engineer/FWMJQDH3iK0.txt, and the queue rule keeps that distinct from the catalog publication date."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "Under Relive the World's Fair, the 2026 event page says the fair took place at Moscone West from June 29 through July 2."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The opening introductions name Vincent as CEO and founder of Prime Intellect, Lucas Atkins as CTO of RCAI, Chris as senior product research engineer on the Nvidia model family, and Carter Abdallah as moderator."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The talk page names Vincent Weisser as Prime Intellect's founder and CEO, Lucas Atkins as Arcee AI's CTO, and Chris Alexiuk as a product research engineer supporting NVIDIA's Nemotron family, on Carter Abdallah's panel."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The Carter Abdallah speaker page calls him an NVIDIA developer-technology engineer and a founding engineer of Brev.dev."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The Vincent Weisser speaker page calls him co-founder and chief executive of Prime Intellect and names Johannes Hagemann as the co-founder with him."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The Lucas Atkins speaker page calls him chief technology officer and head of research at Arcee AI."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The Chris Alexiuk speaker page calls him a senior product research engineer at NVIDIA working on the Nemotron model family."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "At commit c730e9889b2bfd172d5cabc58fb3c75fdf36d55b, the prime-rl Quick Setup validation steps include uv run sft @ dev/setup/sft.toml and uv run rl @ dev/examples/reverse-text/rl.toml."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The verifiers README says it is a library for creating environments to train and evaluate LLMs and credits Will Brown as the original creator."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The NeMo RL README news line of 12/15/2025 says NeMo-RL trained NVIDIA-Nemotron-3-Nano-30B-A3B-FP8, and the bare-metal Automodel cell is uv run python examples/run_grpo.py."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The NeMo Gym Used in Production line says NVIDIA evaluates the Nemotron model family with NeMo Gym and generates the rollouts it is trained on."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The Nemotron 3 Nano abstract says post-training was supervised fine tuning and large-scale RL on diverse environments, and that abstract does not name NeMo RL or NeMo Gym."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "PDF section 3.2.4 says the authors adopt NeMo Gym and NeMo RL, and that NeMo RL acts as the RL training loop controller while routing rollouts through NeMo Gym and vLLM."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The Ramp page says FastAsk was trained from Qwen3.5-35B-A3B, the results table prints 66.25% for FastAsk and 61.88% for Claude Opus 4.6, and the prose says the gain came within hours of reinforcement learning."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The Ramp page says Haiku-level speeds at even lower costs and times results against Haiku 4.5, and the capture does not say a week or two or name Trinity or Nemotron."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The recording's finance example is a company like Ramp or Saber, in a week or two, better than Opus at a fraction of Haiku's cost."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "Stays insufficient. The recording says Saber once beside Ramp, and the Ramp capture does not identify Saber as a separate company."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The Arcee post dated Jul 30, 2026 says Trinity-Mini training used prime-rl, GRPO, and LoRA, and that write-up is a science deployment rather than the Ramp spreadsheet case."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The stable vLLM quickstart NVIDIA CUDA block installs with uv pip install vllm --torch-backend=auto, and Online Serving starts vllm serve Qwen/Qwen2.5-1.5B-Instruct."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The vLLM README shows uv pip install vllm and cites arXiv:2309.06180 under the PagedAttention paper title."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The PagedAttention abstract describes paging for the KV cache and prints https://github.com/vllm-project/vllm."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The SGLang quickstart installs with uv pip install --prerelease=allow sglang after uv venv --python 3.12 --managed-python, and starts sglang serve MODEL_PATH --host 0.0.0.0 --port 30000."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The SGLang abstract names RadixAttention for KV cache reuse and prints https://github.com/sgl-project/sglang."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The NVIDIA Nemotron developer topic page names vLLM, SGLang, Ollama, and llama.cpp and does not include a serving command."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "Stays insufficient. The recording says a 4-billion-parameter model already runs on a phone and is more useful than GPT-4 at launch, and no captured page names that checkpoint."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The Trinity Large abstract describes a sparse mixture-of-experts model with 400B total and 13B activated, Nano 6B/1B, Mini 26B/3B, 17 trillion tokens for Large, Hugging Face checkpoints, and no code repository."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The Trinity-Large-Base card table prints ~398B total and ~13B active, the model-size line prints 399B params, the checkpoint is before instruction tuning or reinforcement learning, and the license line is OpenMDW-1.1."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The Trinity Large collection labels Base and TrueBase as 399B and does not name a license."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "Stays contested. The abstract prints 400B, the Base card table prints ~398B, and the card description and collection labels print 399B."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The Nano BF16 card, released December 15, 2025, says 3.5B active and 30B total in prose, lists 30B in the parameter field, and names the NVIDIA Nemotron Open Model License."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The Nemotron 3 Nano recipe section prints 31.6B total and 3.6B active, 25 trillion pretraining tokens, up to 1M context, and says open recipes use only the open-sourced subset while tech-report benchmarks used additional proprietary data."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "Stays contested. The Nano card prose prints 3.5B/30B, the parameter field prints 30B, and the recipe README prints 3.6B/31.6B."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "The Nemotron-CC-v2.1 card is a 2.5-trillion-token English web dataset under the NVIDIA Data Access Agreement, and the Nano card does not name that dataset as the training mix."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "Stays insufficient. Neither the Trinity Large abstract nor the Nemotron 3 Nano abstract names a customer deployment."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "Both OpenMDW-1.1 copies say the agreement does not impose restrictions or obligations on any use, modification, or sharing of outputs generated by using the Model Materials, and that paragraph does not use the word train."
+    },
+    {
+      "claim_id": "c39",
+      "reason": "The Linux Foundation Hugging Face post dated July 2, 2025 describes OpenMDW License Agreement v1.0 and says output is free from license obligations."
+    },
+    {
+      "claim_id": "c40",
+      "reason": "The Nemotron 3 Ultra card, release date June 4, 2026, says use of this model is governed by OpenMDW-1.1."
+    },
+    {
+      "claim_id": "c41",
+      "reason": "The Trinity-Large-Preview card says that checkpoint is released under OpenMDW-1.1, and the Thinking, TrueBase, and Base variant lines do not repeat that sentence."
+    },
+    {
+      "claim_id": "c42",
+      "reason": "Lucas Atkins's May 29, 2026 post says all Trinity models now use OpenMDW-1.1, including Trinity Nano and Mini, Trinity-Large, Trinity-Large-Thinking, and every quantized variant, and that NVIDIA has announced plans to adopt OpenMDW-1.1 for future Nemotron releases."
+    },
+    {
+      "claim_id": "c43",
+      "reason": "The recording says Nemotron and Trinity adopted the OpenMDW license so outputs may be used to produce or train a model."
+    },
+    {
+      "claim_id": "c44",
+      "reason": "Stays contested. The Nano BF16 card names the NVIDIA Nemotron Open Model License and the Ultra card names OpenMDW-1.1, so a family-wide Nemotron OpenMDW claim is not supported by the Nano card."
+    },
+    {
+      "claim_id": "c45",
+      "reason": "Stays insufficient. The opened OpenMDW-1.1 text and the July 2, 2025 Linux Foundation post do not cite an arXiv paper."
+    },
+    {
+      "claim_id": "c46",
+      "reason": "Stays insufficient. Context7 resolved Verifiers and NeMo RL and left Prime-RL and NeMo Gym with no library id."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "Corrected after verification. File commit d55fc217e4cd35e7d9ff6d0e7d40817468760e95 is dated April 10, 2026, before the catalog date. The guide serves Nemotron 3 Super on one DGX Spark, and the recording does not name the file."
+    }
+  ],
+  "rejected": [],
+  "snippets": [
+    {
+      "snippet_id": "sn1",
+      "claim_id": "c21",
+      "verdict": "accepted",
+      "verbatim": true,
+      "reason": "The uv venv, activate, uv pip install vllm --torch-backend=auto, and vllm download-kernels lines match the stable vLLM quickstart NVIDIA CUDA block."
+    },
+    {
+      "snippet_id": "sn2",
+      "claim_id": "c21",
+      "verdict": "accepted",
+      "verbatim": true,
+      "reason": "vllm serve Qwen/Qwen2.5-1.5B-Instruct matches the Online Serving command."
+    },
+    {
+      "snippet_id": "sn3",
+      "claim_id": "c24",
+      "verdict": "accepted",
+      "verbatim": true,
+      "reason": "The SGLang quickstart at commit c758e075906835bfaf4e422bb9a3365ce508280a includes uv venv --python 3.12 --managed-python, source .venv/bin/activate, and uv pip install --prerelease=allow sglang."
+    },
+    {
+      "snippet_id": "sn4",
+      "claim_id": "c24",
+      "verdict": "accepted",
+      "verbatim": true,
+      "reason": "sglang serve MODEL_PATH --host 0.0.0.0 --port 30000 matches the same quickstart start block."
+    },
+    {
+      "snippet_id": "sn5",
+      "claim_id": "c10",
+      "verdict": "accepted",
+      "verbatim": true,
+      "reason": "uv run rl @ dev/examples/reverse-text/rl.toml is the end-to-end RL check in the prime-rl README at commit c730e9889b2bfd172d5cabc58fb3c75fdf36d55b."
+    },
+    {
+      "snippet_id": "sn6",
+      "claim_id": "c12",
+      "verdict": "accepted",
+      "verbatim": true,
+      "reason": "uv run python examples/run_grpo.py is the bare-metal Automodel command in the NeMo RL README at commit 0ee7cc20e9af339d9592db90ac1e06d8e6c2ad8b."
+    },
+    {
+      "snippet_id": "sn7",
+      "claim_id": "c33",
+      "verdict": "accepted",
+      "verbatim": true,
+      "reason": "The vllm serve block for nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16 matches the Nano BF16 card quick-start serve fence, including the nano_v3 reasoning parser flags."
+    }
+  ],
+  "correction": {
+    "claim_id": "c27",
+    "verifier_rejection": "The draft dated file commit d55fc217e4cd35e7d9ff6d0e7d40817468760e95 after the 2026-08-07 catalog date.",
+    "applied": "The claim and guide now date that file commit April 10, 2026, before the catalog date. The serve fact and the statement that the recording does not name the file stay."
+  },
+  "rejected_before_correction": [
+    {
+      "claim_id": "c27",
+      "reason": "The Spark guide does document serving Nemotron 3 Super on one DGX Spark at commit d55fc217e4cd35e7d9ff6d0e7d40817468760e95, and the recording does not name that file, but the capture dates that commit April 10, 2026, which is before the catalog date 2026-08-07 rather than after it."
+    }
+  ]
+}

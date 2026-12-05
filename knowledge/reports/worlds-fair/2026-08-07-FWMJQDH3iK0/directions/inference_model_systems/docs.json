@@ -1,0 +1,112 @@
+{
+  "video_id": "FWMJQDH3iK0",
+  "category_code": "inference_model_systems",
+  "tool": "context7-https",
+  "mcp": "Monthly quota exceeded",
+  "packages": [
+    {
+      "name": "vLLM",
+      "repository": "github.com/vllm-project/vllm",
+      "library_id": "/websites/vllm_ai_en_stable",
+      "query": "quickstart installation NVIDIA CUDA and online serving vllm serve",
+      "follow_up_query": "Quickstart Online Serving section vllm serve Qwen2.5-1.5B-Instruct installation",
+      "version": "stable",
+      "version_note": "Returned sources are https://docs.vllm.ai/en/stable/getting_started/quickstart/. The section text does not name a numbered release. Context7 search listed no versions for this docs library.",
+      "branch": null,
+      "indexed_at": "2026-11-14T21:44:05.788Z",
+      "section": "Quickstart: Install vLLM with uv on NVIDIA CUDA; Online Serving / Start vLLM server with Qwen2.5-1.5B-Instruct",
+      "url": "https://docs.vllm.ai/en/stable/getting_started/quickstart/",
+      "excerpt": "uv venv --python 3.12 --seed\nsource .venv/bin/activate\nuv pip install vllm --torch-backend=auto\nvllm download-kernels\n\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+      "excerpt_notes": [
+        "The uv install block is from section 'Install vLLM with uv on NVIDIA CUDA' on the stable quickstart, returned by the first query.",
+        "The serve line is from section 'Start vLLM server with Qwen2.5-1.5B-Instruct' on the same quickstart URL, returned by the follow-up query. The first query's serving example on that page was 'vllm serve Qwen/Qwen2.5-1.5B-Instruct --attention-backend FLASH_ATTN', which is the attention-backend subsection, not the plain Online Serving command.",
+        "The same follow-up also returned 'Install vLLM with conda and uv on NVIDIA CUDA': conda create -n myenv python=3.12 -y; conda activate myenv; pip install --upgrade uv; uv pip install vllm --torch-backend=auto."
+      ],
+      "captured_setup": [
+        "uv pip install vllm",
+        "vllm serve Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "context7_commands": [
+        "uv venv --python 3.12 --seed",
+        "source .venv/bin/activate",
+        "uv pip install vllm --torch-backend=auto",
+        "vllm download-kernels",
+        "vllm serve Qwen/Qwen2.5-1.5B-Instruct"
+      ],
+      "command_comparison": {
+        "install": {
+          "captured": "uv pip install vllm",
+          "context7": "uv pip install vllm --torch-backend=auto",
+          "same_command": false
+        },
+        "serve": {
+          "captured": "vllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          "context7": "vllm serve Qwen/Qwen2.5-1.5B-Instruct",
+          "same_command": true
+        }
+      },
+      "also_resolved": {
+        "library_id": "/vllm-project/vllm",
+        "version": "main",
+        "indexed_at": "2026-11-28T07:38:01.234Z",
+        "section": "Install vLLM with conda and uv on NVIDIA CUDA; Online Serving",
+        "url": "https://github.com/vllm-project/vllm/blob/main/docs/getting_started/quickstart.md",
+        "excerpt": "conda create -n myenv python=3.14 -y\nconda activate myenv\npip install --upgrade uv\nuv pip install vllm --torch-backend=auto\n\nvllm serve Qwen/Qwen2.5-1.5B-Instruct",
+        "note": "Main-branch quickstart also uses uv pip install vllm --torch-backend=auto, with Python 3.14 in the conda block. That install line is not the captured command uv pip install vllm. The serve line matches the captured command. Context7's version list for this id included v0.32.0 and older tags; the returned quickstart URLs are branch main, not one of those tags."
+      }
+    },
+    {
+      "name": "SGLang",
+      "repository": "github.com/sgl-project/sglang",
+      "library_id": "/websites/sglang_io",
+      "query": "quickstart install and start sglang serve online serving",
+      "version": null,
+      "version_note": "The returned Quickstart section does not name a release. Source URL is https://docs.sglang.io/docs/get-started/quickstart. Context7 search listed no versions for this docs library.",
+      "branch": null,
+      "indexed_at": "2026-11-30T11:42:00.539Z",
+      "section": "Quickstart > Install and start",
+      "url": "https://docs.sglang.io/docs/get-started/quickstart",
+      "excerpt": "uv venv --python 3.12\nsource .venv/bin/activate\nuv pip install --prerelease=allow sglang\n\nsglang serve MODEL_PATH --host 0.0.0.0 --port 30000",
+      "excerpt_notes": [
+        "Excerpt is the uv tab of 'Quickstart > Install and start'. The same section's Docker tab runs sglang serve MODEL_PATH --host 0.0.0.0 --port 30000 inside docker run. That Docker wrapper is Context7 text, not the captured setup."
+      ],
+      "captured_setup": [
+        "uv pip install --prerelease=allow sglang",
+        "sglang serve MODEL_PATH --host 0.0.0.0 --port 30000"
+      ],
+      "context7_commands": [
+        "uv venv --python 3.12",
+        "source .venv/bin/activate",
+        "uv pip install --prerelease=allow sglang",
+        "sglang serve MODEL_PATH --host 0.0.0.0 --port 30000"
+      ],
+      "command_comparison": {
+        "install": {
+          "captured": "uv pip install --prerelease=allow sglang",
+          "context7": "uv pip install --prerelease=allow sglang",
+          "same_command": true
+        },
+        "serve": {
+          "captured": "sglang serve MODEL_PATH --host 0.0.0.0 --port 30000",
+          "context7": "sglang serve MODEL_PATH --host 0.0.0.0 --port 30000",
+          "same_command": true
+        },
+        "venv": {
+          "captured_quickstart_page": "uv venv --python 3.12 --managed-python",
+          "context7": "uv venv --python 3.12",
+          "same_command": false,
+          "note": "The captured quickstart page includes --managed-python. The Context7 line does not. Do not treat the Context7 venv line as the captured command."
+        }
+      },
+      "also_resolved": {
+        "library_id": "/sgl-project/sglang",
+        "version": "main",
+        "indexed_at": "2026-11-22T00:55:00.516Z",
+        "section": "Install SGLang with uv (README). No quickstart sglang serve section in the returned snippets.",
+        "url": "https://github.com/sgl-project/sglang/blob/main/README.md",
+        "excerpt": "uv pip install --prerelease=allow sglang",
+        "note": "This id resolved and the README install line matches the captured install command. Returned server commands were benchmark launchers such as python -m sglang.launch_server --model-path ... --port 30000. Those are not the captured quickstart command sglang serve MODEL_PATH --host 0.0.0.0 --port 30000. Context7's version list for this id included v1.0.0, v0.5.22, v0.5.16, v0.4.10, and v0.3.6; the returned README URL is branch main, not one of those tags."
+      }
+    }
+  ]
+}

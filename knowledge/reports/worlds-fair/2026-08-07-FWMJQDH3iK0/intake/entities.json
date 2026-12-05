@@ -1,0 +1,600 @@
+{
+  "video_id": "FWMJQDH3iK0",
+  "people": [
+    {
+      "id": "p-carter-abdallah",
+      "name": "Carter Abdallah",
+      "role": "engineer",
+      "organization": "NVIDIA",
+      "division": "Developer Technology",
+      "canonical_url": "https://ai.engineer/speakers/carter-abdallah",
+      "resolution": "resolved",
+      "tavily_query": "Carter Abdallah NVIDIA AI Engineer",
+      "note": "Moderator. He says his name and that he will moderate, and later refers to his time at Nvidia. The speaker page lists this talk and the affiliation Senior Developer Tech at NVIDIA. The model-routing talk page calls him a developer technology engineer at NVIDIA. Developer Technology is the division those pages name. The recording does not say it, and it does not put him on Nemotron. The same search describes Brev.dev. Brev is not in the recording."
+    },
+    {
+      "id": "p-vincent-weisser",
+      "name": "Vincent Weisser",
+      "role": "executive",
+      "organization": "Prime Intellect",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/vincent-weisser",
+      "resolution": "resolved",
+      "tavily_query": "Vincent Weisser CEO Prime Intellect",
+      "note": "Panelist. The recording says Vincent, CEO and founder of Prime Intellect, and does not say a surname. The speaker page lists this talk and says Co-founder and CEO. The org page also names Johannes Hagemann as co-founder. Hagemann is not in the recording. Prime Intellect is not NVIDIA."
+    },
+    {
+      "id": "p-lucas-atkins",
+      "name": "Lucas Atkins",
+      "role": "executive",
+      "organization": "Arcee AI",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/lucas-atkins",
+      "resolution": "resolved",
+      "tavily_query": "Lucas Atkins Arcee AI CTO",
+      "note": "Panelist. He says his name. The moderator says CTO of RCAI. RCAI is Arcee AI. The speaker page says CTO and head of research and lists this talk. Head of research is outside the recording. Arcee posts bylined Lucas Atkins include https://www.arcee.ai/blog/trinity-large-thinking and https://www.arcee.ai/blog/trinity-large-tech-report. Arcee is not Prime Intellect."
+    },
+    {
+      "id": "p-chris-alexiuk",
+      "name": "Chris Alexiuk",
+      "role": "engineer",
+      "organization": "NVIDIA",
+      "division": "Nemotron",
+      "canonical_url": "https://alexi.uk/about",
+      "resolution": "resolved",
+      "tavily_query": "Chris Alexiuk NVIDIA Nemotron product research engineer",
+      "note": "Panelist. The audio says Chris Alexa, product research engineer, supporting Nemotron. The moderator says senior product research engineer on that family at Nvidia. His about page says Sr. Product Research Engineer, Deep Learning, at NVIDIA, on the open Nemotron models. The speaker page is https://ai.engineer/speakers/chris-alexiuk. Nemotron is the division. It is not all of NVIDIA."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-nvidia",
+      "name": "NVIDIA",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron open models official",
+      "note": "Carter's employer in the recording, and the parent of the Nemotron group. This URL is the Nemotron product page, not a company-wide about page. NVIDIA as a whole is not the same entity as Nemotron. Prime Intellect and Arcee are partners in the recording, not divisions of NVIDIA."
+    },
+    {
+      "id": "org-nvidia-nemotron",
+      "name": "NVIDIA Nemotron",
+      "division": "Nemotron",
+      "parent": "NVIDIA",
+      "canonical_url": "https://developer.nvidia.com/topics/ai/nemotron",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron open models official",
+      "note": "The model group Chris supports. The developer page calls Nemotron a family of open models with open weights, training data, and recipes. The recording says weights, data, training methodology, and training frameworks, and that faster models are smarter models. A Nemotron version such as 3.5 Lightning is on this page and is not named in the recording."
+    },
+    {
+      "id": "org-prime-intellect",
+      "name": "Prime Intellect",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.primeintellect.ai/blog/series-a",
+      "resolution": "resolved",
+      "tavily_query": "Vincent Weisser Prime Intellect CEO founder",
+      "note": "Vincent's company. The recording calls it the open training stack, especially RL and post-training, and Carter uses the phrase open superintelligence stack. This post is the clean first-party page the search returned. Funding, revenue, and a customer count on the post are not recording claims. Not a NVIDIA division."
+    },
+    {
+      "id": "org-arcee",
+      "name": "Arcee AI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.arcee.ai/blog/trinity-large-tech-report",
+      "resolution": "resolved",
+      "tavily_query": "Lucas Atkins CTO Arcee AI",
+      "note": "Lucas's company. The audio says RC and RCAI. This post is on arcee.ai and is bylined by Lucas Atkins with other Arcee authors. The recording says an open model lab that pretrained a 400-billion-parameter model in six months after the West lost the open-model lead. Not Prime Intellect."
+    },
+    {
+      "id": "org-anthropic",
+      "name": "Anthropic",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Anthropic Fable model official",
+      "note": "Named when Fable is pulled back, and grouped with OpenAI as a closed lab Lucas says he still uses. Opus, Haiku, and Fable are its model names in the recording. No anthropic.com page was the result returned. Not the employer of anyone on this panel."
+    },
+    {
+      "id": "org-openai",
+      "name": "OpenAI",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "Named for Deep Research, o3, Atlas, GPT-4, GPT-5, GPT-5.5, GPT-5.6, and ChatGPT. The search did not return an openai.com product page. Not a panelist's employer."
+    },
+    {
+      "id": "org-ramp",
+      "name": "Ramp",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.primeintellect.ai/blog/series-a",
+      "resolution": "resolved",
+      "tavily_query": "Ramp OR Saber Prime Intellect open model finance Opus Haiku",
+      "note": "The company in Vincent's example, spoken as Ramp or Saber. Prime Intellect's post says Ramp trained a model that beat Opus at spreadsheet search, faster and cheaper than Haiku. The recording says a week or two, better than Opus, and a fraction of Haiku's cost. It does not say a base model, a size, or spreadsheets. Saber is not this company."
+    },
+    {
+      "id": "org-saber",
+      "name": "Saber",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Ramp OR Saber Prime Intellect open model finance Opus Haiku",
+      "note": "Spoken once, as Ramp or Saber. The search settled Ramp and did not settle a second company with this name. Not merged with Ramp."
+    },
+    {
+      "id": "org-z-ai",
+      "name": "Z.AI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://catalog.ngc.nvidia.com/orgs/nim/teams/zai-org/models/glm-52",
+      "resolution": "resolved",
+      "tavily_query": "GLM-5.2 Z.ai model card official",
+      "note": "The lab behind GLM-5.2, which the audio calls GM and GM 5.2. This NVIDIA NGC page says GLM-5.2 is from Z.AI. A z.ai homepage was not the result returned. Secondary pages also say Zhipu. That alias is not on the NGC page, so it is not added as a second organization."
+    },
+    {
+      "id": "org-baseten",
+      "name": "Baseten",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.baseten.co",
+      "resolution": "resolved",
+      "tavily_query": "Baseten Fireworks AI Together AI official sites",
+      "note": "The audio says Base 10, in a list with Fireworks and Together. Comparison pages give baseten.co. An inference host, not a company named Base 10."
+    },
+    {
+      "id": "org-fireworks",
+      "name": "Fireworks AI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://fireworks.ai",
+      "resolution": "resolved",
+      "tavily_query": "Baseten Fireworks AI Together AI official sites",
+      "note": "Named with Together and Baseten as a provider in the open-model hosting layer. Comparison pages give fireworks.ai."
+    },
+    {
+      "id": "org-together",
+      "name": "Together AI",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Baseten Fireworks AI Together AI official sites",
+      "note": "Named between Fireworks and Baseten. The search identified the company and did not return a together.ai homepage, so no homepage is attached."
+    },
+    {
+      "id": "org-huggingface",
+      "name": "Hugging Face",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://huggingface.co",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA DGX Spark official Hugging Face datasets",
+      "note": "Lucas says datasets from Nvidia, Prime Intellect, and RC can be inspected on Hugging Face. This host is the site those dataset URLs use. A separate company about page was not opened."
+    },
+    {
+      "id": "org-nous",
+      "name": "Nous Research",
+      "division": "Hermes Agent",
+      "parent": null,
+      "canonical_url": "https://blogs.nvidia.co.jp/blog/rtx-ai-garage-hermes-agent-dgx-spark",
+      "resolution": "resolved",
+      "tavily_query": "Nous Research Hermes agent Pi harness DGX Spark",
+      "note": "The audio says news research, and a public YouTube text layer says noose research, for a lab that post-trains a model for its harness. The same stretch names Hermes. This NVIDIA post describes Hermes Agent from Nous Research on DGX Spark. The division is the agent, not all of Nous Research."
+    },
+    {
+      "id": "org-earendil",
+      "name": "Earendil",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "pi coding agent harness vs Hermes Nous",
+      "note": "Secondary pages call Pi's maker Earendil Inc. or earendil-works and point at pi.dev. Those strings were not opened on a primary page, and they do not agree on the legal name. Not merged with Nous Research. Pi the harness is recorded as a product."
+    },
+    {
+      "id": "org-cursor",
+      "name": "Cursor",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Cursor IDE Perplexity AI official",
+      "note": "Named as a product a builder might want to follow, and as a company that took off when Opus was good enough to code. A cursor.com page was not the result returned. Perplexity's docs mention cursor.com/download. That is not used as Cursor's canonical page."
+    },
+    {
+      "id": "org-perplexity",
+      "name": "Perplexity",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://docs.perplexity.ai/docs/getting-started/integrations/cursor",
+      "resolution": "resolved",
+      "tavily_query": "Cursor IDE Perplexity AI official",
+      "note": "Named with Claude Code and Cursor as a product pattern for builders. This docs page is Perplexity's. The recording does not describe an integration."
+    },
+    {
+      "id": "org-google",
+      "name": "Google",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "Named with OpenAI and Anthropic as a lab that ships a custom model variant for a product, and later as part of the one-to-two-billion user count. This is Google, not DeepMind. A homepage was not opened."
+    },
+    {
+      "id": "org-linux-foundation",
+      "name": "Linux Foundation",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com/OpenMDW/openmdw",
+      "resolution": "resolved",
+      "tavily_query": "OpenMDW-1.1 license github.com/linuxfoundation OR openmdw.ai",
+      "note": "Steward of OpenMDW, named on the license repository and on https://huggingface.co/blog/linuxfoundation/openmdw. The recording does not say the Linux Foundation. It names the license. The Linux operating system in the optimization analogy is not this organization."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib-verifiers",
+      "name": "Verifiers",
+      "canonical_url": "https://github.com/PrimeIntellect-ai/verifiers",
+      "resolution": "resolved",
+      "tavily_query": "PrimeIntellect-ai verifiers prime-rl GitHub",
+      "note": "Named with NeMo RL and NeMo Gym as a way to build environments from saved traces. The repository says it creates RL environments and evals and was originally created by Will Brown. Will Brown is not a speaker on this panel."
+    },
+    {
+      "id": "lib-prime-rl",
+      "name": "Prime-RL",
+      "canonical_url": "https://github.com/PrimeIntellect-ai/prime-rl",
+      "resolution": "resolved",
+      "tavily_query": "PrimeIntellect-ai verifiers prime-rl GitHub",
+      "note": "The audio says Prime RL, grouped with vLLM and SGLang as code a person can read. The repository describes an agentic RL training framework integrated with Verifiers. The recording does not say a GPU count."
+    },
+    {
+      "id": "lib-nemo-rl",
+      "name": "NeMo RL",
+      "canonical_url": "https://github.com/NVIDIA-NeMo/RL",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA NeMo RL NeMo Gym GitHub",
+      "note": "Named with Verifiers and NeMo Gym. NVIDIA's Nemotron newsroom post describes NeMo RL as the post-training library released with NeMo Gym. The repository is the scalable RL toolkit. It is a Nemotron-side library, not all of NVIDIA."
+    },
+    {
+      "id": "lib-nemo-gym",
+      "name": "NeMo Gym",
+      "canonical_url": "https://github.com/NVIDIA-NeMo/Gym",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA NeMo RL NeMo Gym GitHub",
+      "note": "Named with Verifiers and NeMo RL for environments. The repository says it runs agents on tasks and can train with NeMo RL. Its harness list includes Hermes. That list is the page's, not the recording's."
+    },
+    {
+      "id": "lib-vllm",
+      "name": "vLLM",
+      "canonical_url": "https://github.com/vllm-project/vllm",
+      "resolution": "resolved",
+      "tavily_query": "vLLM SGLang official GitHub inference",
+      "note": "The audio says vLLM and later ViLM. Lucas lists it as readable inference code. Vincent says they work with the vLLM team to drive cost down. A docs site was named in the same search and was not opened."
+    },
+    {
+      "id": "lib-sglang",
+      "name": "SGLang",
+      "canonical_url": "https://github.com/sgl-project/sglang",
+      "resolution": "resolved",
+      "tavily_query": "vLLM SGLang official GitHub inference",
+      "note": "The audio says SG Lang, next to vLLM and Prime-RL, as an implementation whose code can be read. The search names this repository."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "repo-verifiers",
+      "name": "PrimeIntellect-ai/verifiers",
+      "canonical_url": "https://github.com/PrimeIntellect-ai/verifiers",
+      "resolution": "resolved",
+      "tavily_query": "PrimeIntellect-ai verifiers prime-rl GitHub",
+      "note": "Verifiers repository. Same work as lib-verifiers."
+    },
+    {
+      "id": "repo-prime-rl",
+      "name": "PrimeIntellect-ai/prime-rl",
+      "canonical_url": "https://github.com/PrimeIntellect-ai/prime-rl",
+      "resolution": "resolved",
+      "tavily_query": "PrimeIntellect-ai verifiers prime-rl GitHub",
+      "note": "Prime-RL repository. Same work as lib-prime-rl."
+    },
+    {
+      "id": "repo-nemo-rl",
+      "name": "NVIDIA-NeMo/RL",
+      "canonical_url": "https://github.com/NVIDIA-NeMo/RL",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA NeMo RL NeMo Gym GitHub",
+      "note": "NeMo RL repository. Same work as lib-nemo-rl."
+    },
+    {
+      "id": "repo-nemo-gym",
+      "name": "NVIDIA-NeMo/Gym",
+      "canonical_url": "https://github.com/NVIDIA-NeMo/Gym",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA NeMo RL NeMo Gym GitHub",
+      "note": "NeMo Gym repository. Same work as lib-nemo-gym."
+    },
+    {
+      "id": "repo-vllm",
+      "name": "vllm-project/vllm",
+      "canonical_url": "https://github.com/vllm-project/vllm",
+      "resolution": "resolved",
+      "tavily_query": "vLLM SGLang official GitHub inference",
+      "note": "vLLM repository. Same work as lib-vllm."
+    },
+    {
+      "id": "repo-sglang",
+      "name": "sgl-project/sglang",
+      "canonical_url": "https://github.com/sgl-project/sglang",
+      "resolution": "resolved",
+      "tavily_query": "vLLM SGLang official GitHub inference",
+      "note": "SGLang repository. Same work as lib-sglang."
+    },
+    {
+      "id": "repo-openmdw",
+      "name": "OpenMDW/openmdw",
+      "canonical_url": "https://github.com/OpenMDW/openmdw",
+      "resolution": "resolved",
+      "tavily_query": "OpenMDW-1.1 license github.com/linuxfoundation OR openmdw.ai",
+      "note": "License repository for OpenMDW. The recording does not name the repository or version 1.1. The current text in the repo is version 1.1. That version number is the page's, not the recording's."
+    }
+  ],
+  "papers": [
+    {
+      "id": "paper-nemotron-technical-report",
+      "name": "Nemotron technical report",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "NVIDIA Nemotron open models official",
+      "note": "The Nemotron speaker says the harness comparison is in the technical report and does not say a title. The developer page says technical reports exist and points at a Read Technical Report control. No single paper URL was opened, so none is attached."
+    },
+    {
+      "id": "paper-trinity-large-tech-report",
+      "name": "Trinity Large technical report",
+      "canonical_url": "https://www.arcee.ai/blog/trinity-large-tech-report",
+      "resolution": "resolved",
+      "tavily_query": "Lucas Atkins CTO Arcee AI",
+      "note": "Arcee's post says a technical report for Trinity Large was published and that Trinity Large has 400 billion parameters. The recording does not name this report. It says a 400-billion-parameter pretrain and, separately, Trinity. The post's mixture-of-experts detail and the Nano and Mini sizes are not recording claims."
+    },
+    {
+      "id": "paper-mismanaged-genius",
+      "name": "Mismanaged genius source",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "mismanaged genius open model harness quote",
+      "note": "The Nemotron speaker uses the phrase and says he cannot remember who wrote it. A page dated August 24, 2026 uses Mismanaged Geniuses Hypothesis. That date is after the catalog publication date, so it is not the source he could not name."
+    }
+  ],
+  "models": [
+    {
+      "id": "model-nemotron",
+      "name": "Nemotron",
+      "canonical_url": "https://developer.nvidia.com/topics/ai/nemotron",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron open models official",
+      "note": "NVIDIA's open model family, Chris's group. The audio also says Neumotron, Nematron, NeMo Triton, and Eleutheron. Eleutheron is not a separate model this search found. The AI Engineer talk page restates the best-two-open-models sentence as Nemotron and Trinity. No version is spoken."
+    },
+    {
+      "id": "model-trinity",
+      "name": "Trinity",
+      "canonical_url": "https://www.arcee.ai/blog/trinity-large-tech-report",
+      "resolution": "resolved",
+      "tavily_query": "Lucas Atkins CTO Arcee AI",
+      "note": "Arcee's model, named by Vincent as Trinity from RC. The recording's 400-billion-parameter, six-month pretrain is Lucas's account of what Arcee did. This post identifies Trinity Large as that 400-billion-parameter model. Active-parameter counts are not in the recording."
+    },
+    {
+      "id": "model-glm-5-2",
+      "name": "GLM-5.2",
+      "canonical_url": "https://catalog.ngc.nvidia.com/orgs/nim/teams/zai-org/models/glm-52",
+      "resolution": "resolved",
+      "tavily_query": "GLM-5.2 Z.ai model card official",
+      "note": "The audio says GM and GM 5.2. Vincent calls a release about a month earlier an inflection for open models. This page says Z.AI's GLM-5.2. Secondary pages disagree on a parameter count. No count is attached. The recording does not give one."
+    },
+    {
+      "id": "model-fable",
+      "name": "Fable",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Anthropic Fable model official",
+      "note": "Anthropic model named when access was pulled, as an output a user should not train on, and as the level Vincent hopes open models pass within 12 months. The audio says fable metals for Fable-level. No version is spoken. Later pages describe Fable 5 and newer Fable releases. None is selected. No anthropic.com card was returned."
+    },
+    {
+      "id": "model-opus",
+      "name": "Claude Opus",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic official Claude Opus Haiku",
+      "note": "The recording says Opus: the finance specialist beats it, companies burn through it, and Cursor took off when it was good enough to code. No version is spoken. The search returned later versioned pricing pages. No version is selected."
+    },
+    {
+      "id": "model-haiku",
+      "name": "Claude Haiku",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic official Claude Opus Haiku",
+      "note": "The recording says a fraction of the cost of Haiku. No version is spoken. Later Haiku version pages were not selected."
+    },
+    {
+      "id": "model-gpt-4",
+      "name": "GPT-4",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "Named as the launch price baseline against GPT-5.5, and as the comparison for a 4-billion-parameter phone model. No OpenAI model card was opened."
+    },
+    {
+      "id": "model-gpt-5",
+      "name": "GPT-5",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "Named as off-the-shelf GPT-5, not enough for Atlas, and as a GPT-5 output a user should not train on. No version beyond 5 is spoken in those sentences. No model card was opened."
+    },
+    {
+      "id": "model-gpt-5-5",
+      "name": "GPT-5.5",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "Named as much cheaper per token than GPT-4 at launch, while session token counts rose. No OpenAI card for this string was opened."
+    },
+    {
+      "id": "model-gpt-5-6",
+      "name": "GPT-5.6",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Anthropic Fable model official",
+      "note": "Named with Fable in an embargo. The search returned later comparisons that use GPT-5.6 Sol. That extra name is not in the recording, and no OpenAI card was opened."
+    },
+    {
+      "id": "model-o3",
+      "name": "o3",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "The recording says reinforcement learning on o3 with test-time compute for Deep Research. No OpenAI card was opened."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-claude-code",
+      "name": "Claude Code",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic official Claude Opus Haiku",
+      "note": "The audio says cloud code, in the sentence about building the next Claude Code, Cursor, or Perplexity. The search identified Claude Code as Anthropic's coding product and did not return an anthropic.com product URL."
+    },
+    {
+      "id": "prod-cursor",
+      "name": "Cursor",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Cursor IDE Perplexity AI official",
+      "note": "Named with Claude Code and Perplexity, and as the product that inflected when Opus could code. Same company as org-cursor. No homepage was opened."
+    },
+    {
+      "id": "prod-perplexity",
+      "name": "Perplexity",
+      "canonical_url": "https://docs.perplexity.ai/docs/getting-started/integrations/cursor",
+      "resolution": "resolved",
+      "tavily_query": "Cursor IDE Perplexity AI official",
+      "note": "Named in the builder sentence. Same organization as org-perplexity. The recording does not describe this integration."
+    },
+    {
+      "id": "prod-deep-research",
+      "name": "Deep Research",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "OpenAI product the speaker calls his first game-changing agentic experience, built with reinforcement learning on o3. No OpenAI product page was opened."
+    },
+    {
+      "id": "prod-atlas",
+      "name": "Atlas",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "Named as OpenAI's browser, with the claim that off-the-shelf GPT-5 was not enough for it. A site called Atlas Browser states it is not OpenAI. No OpenAI browser page was opened, so no URL is attached."
+    },
+    {
+      "id": "prod-chatgpt",
+      "name": "ChatGPT",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "Named as the easy consumer layer, compared with a Mac, on a $20 plan, and as part of the user-count aside. No product homepage was opened."
+    },
+    {
+      "id": "prod-dgx-spark",
+      "name": "DGX Spark",
+      "canonical_url": "https://www.nvidia.com/en-us/products/workstations/dgx-spark.md",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA DGX Spark product page official",
+      "note": "The recording says buying a Spark preloaded with Hermes. This page is NVIDIA DGX Spark, a desktop for local agents. Memory and throughput figures on the page are not recording claims."
+    },
+    {
+      "id": "prod-hermes",
+      "name": "Hermes Agent",
+      "canonical_url": "https://blogs.nvidia.co.jp/blog/rtx-ai-garage-hermes-agent-dgx-spark",
+      "resolution": "resolved",
+      "tavily_query": "Nous Research Hermes agent Pi harness DGX Spark",
+      "note": "Harness named against Pi, and the software in the Spark sentence. The NVIDIA post identifies Hermes Agent from Nous Research. Same division as org-nous."
+    },
+    {
+      "id": "prod-pi",
+      "name": "Pi",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "pi coding agent harness vs Hermes Nous",
+      "note": "Harness named against Hermes. Comparison pages describe Pi as a minimal coding harness and mention pi.dev. That site was not opened. The maker's legal name stays unresolved on org-earendil."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "proto-openmdw",
+      "name": "OpenMDW",
+      "canonical_url": "https://github.com/OpenMDW/openmdw",
+      "resolution": "resolved",
+      "tavily_query": "OpenMDW-1.1 license github.com/linuxfoundation OR openmdw.ai",
+      "note": "The audio says Open MDW, the model, data, and weights license. The recording says Nemotron and Trinity adopted it so outputs can be used to train. The repository's current text is version 1.1. The recording does not say 1.1 or a date. A Hugging Face post by the Linux Foundation is https://huggingface.co/blog/linuxfoundation/openmdw."
+    }
+  ],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "cs-ramp-finance",
+      "name": "Ramp or Saber finance specialization",
+      "canonical_url": "https://www.primeintellect.ai/blog/series-a",
+      "resolution": "resolved",
+      "tavily_query": "Ramp OR Saber Prime Intellect open model finance Opus Haiku",
+      "note": "Vincent's example: a company like Ramp or Saber, an open model, finance automation in a week or two, better than Opus, a fraction of Haiku's cost. The Prime Intellect post says Ramp beat Opus on spreadsheet search and was faster and cheaper than Haiku. Spreadsheet search, a 35-billion-parameter base, and a named subagent are not in the recording. Saber is unresolved."
+    },
+    {
+      "id": "cs-fable-access",
+      "name": "Anthropic pulled Fable access",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Anthropic Fable model official",
+      "note": "Lucas says that once Anthropic had to put Fable away, enterprises and developers moved to Chinese open models because access looked reliable. No anthropic.com post was opened, so no URL is attached. A version and a calendar date are not in the recording."
+    },
+    {
+      "id": "cs-glm-52-inflection",
+      "name": "GLM-5.2 open-model inflection",
+      "canonical_url": "https://catalog.ngc.nvidia.com/orgs/nim/teams/zai-org/models/glm-52",
+      "resolution": "resolved",
+      "tavily_query": "GLM-5.2 Z.ai model card official",
+      "note": "Vincent says that about a month earlier, GLM-5.2 felt like the kind of moment Opus was for Cursor. The URL identifies the model. It is not a writeup of that claim."
+    },
+    {
+      "id": "cs-deep-research",
+      "name": "OpenAI Deep Research on o3",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "OpenAI Deep Research o3 Atlas browser official",
+      "note": "The speaker says Deep Research was his first game-changing agentic experience because of reinforcement learning on o3 with test-time compute, unlike a loop over search. He also says off-the-shelf GPT-5 was not enough for Atlas. No OpenAI page was opened."
+    },
+    {
+      "id": "cs-cursor-opus",
+      "name": "Cursor inflection on Opus",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Cursor IDE Perplexity AI official",
+      "note": "Vincent says Cursor took off when Opus was good enough to code, and he uses that as the pattern for later open-model startups. No Cursor page was opened."
+    },
+    {
+      "id": "cs-openmdw-adoption",
+      "name": "Nemotron and Trinity adopt OpenMDW",
+      "canonical_url": "https://github.com/OpenMDW/openmdw",
+      "resolution": "resolved",
+      "tavily_query": "OpenMDW-1.1 license github.com/linuxfoundation OR openmdw.ai",
+      "note": "The recording says Nemotron and Trinity adopted OpenMDW so permission to train on outputs is explicit. The transcript does not label the speaker. The AI Engineer talk page attributes the sentence to Chris Alexiuk. The URL is the license, not an adoption announcement. A version and a date are not in the recording."
+    }
+  ]
+}
