@@ -1,0 +1,461 @@
+{
+  "video_id": "DDfUoQWnrfM",
+  "published_on": "2023-03-29",
+  "published_on_note": "The watch-page metadata datePublished is 2023-03-29T07:36:39-07:00 and uploadDate is the same timestamp. The visible scrape line is 'Uploaded at: 2023-03-29'. The visible 'Published at' line is empty. published_on uses 2023-03-29 because the metadata timestamp and the visible Uploaded at line are that calendar date. The -07:00 offset is still 2023-03-29 in UTC (14:36 UTC). Storage created_at 2026-09-02 was not used. No blog date was used.",
+  "watch_title": "GPT4ALL: Install 'ChatGPT' Locally (weights & fine-tuning!) - Tutorial",
+  "channel": "Matthew Berman",
+  "searches_used": 4,
+  "opens_used": 5,
+  "search_unused": 1,
+  "queries": [
+    "nomic-ai gpt4all official GitHub repository try it yourself",
+    "Nomic GPT4All blog announcement 800,000 GPT-3.5-Turbo generations LLaMA Alpaca",
+    "huggingface nomic-ai gpt4all-lora quantized weights 7B checkpoint not distributing",
+    "huggingface.co nomic-ai/gpt4all-lora model card"
+  ],
+  "searches": [
+    {
+      "query": "nomic-ai gpt4all official GitHub repository try it yourself",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-01-official-repository.json",
+      "sha256": "f64cf7c050c568dc980e20862bc1f8e5bbc11423b72d06d1ae17b908baf0e454",
+      "chosen_url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "request_id": "9a8727ba-25dd-4ea4-b178-a49f0fc52c5b",
+      "note": "Snippets are not facts. The saved capture records URLs, titles, scores, request_id, and shortened snippet text from the tool response. The chosen page is the official nomic-ai/gpt4all file whose snippet showed the try-it-yourself steps. The current repository root was also listed; it was not opened."
+    },
+    {
+      "query": "Nomic GPT4All blog announcement 800,000 GPT-3.5-Turbo generations LLaMA Alpaca",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-02-training-announcement.json",
+      "sha256": "b1686d03eb0e562dec7b15a0fc1736fe7e2f4746744a04bad56fb8e1a677216e",
+      "chosen_url": null,
+      "request_id": "5af0d90e-86d9-414d-bbb6-af212b309acf",
+      "note": "Snippets are not facts. This result set named secondary writeups, Hacker News, and the GitHub citation title. It did not return a complete Nomic blog or technical-report URL, so no page was chosen from it."
+    },
+    {
+      "query": "huggingface nomic-ai gpt4all-lora quantized weights 7B checkpoint not distributing",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-03-weights-page.json",
+      "sha256": "cdec6c50746f43279c2f34c3eb5293c76712949aa0e7bcaf2a9f41275ba29294",
+      "chosen_url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "request_id": "927f9434-ae06-4284-a293-6673ec968371",
+      "note": "Snippets are not facts. This search named the Nomic technical report PDF. It did not name the official Hugging Face card nomic-ai/gpt4all-lora. The GPT4All-J report, gpt4all-j card, and community cards were not opened."
+    },
+    {
+      "query": "huggingface.co nomic-ai/gpt4all-lora model card",
+      "tool": "tavily_search",
+      "capture_path": "captures/tavily-04-hf-gpt4all-lora.json",
+      "sha256": "2f60a912bdce0ca3467b9d6e9d90d6bd49018632ae006061321d178f26a4b171",
+      "chosen_url": "https://huggingface.co/nomic-ai/gpt4all-lora",
+      "request_id": "8a3b1a57-28c9-4d31-b7b2-6f6fd5804542",
+      "note": "Snippets are not facts. The chosen page is the official model card. Epoch-3, gpt4all-j-lora, the commit, and the discussion were not opened. A fifth search was not used."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=DDfUoQWnrfM",
+      "final_url": "https://www.youtube.com/watch?v=DDfUoQWnrfM",
+      "tool": "firecrawl_scrape",
+      "title": "GPT4ALL: Install 'ChatGPT' Locally (weights & fine-tuning!) - Tutorial",
+      "publisher": "YouTube",
+      "channel": "Matthew Berman",
+      "channel_url": "https://www.youtube.com/@matthew_berman",
+      "retrieved_at": "2026-12-05T02:23:19Z",
+      "capture_path": "captures/firecrawl-watch-DDfUoQWnrfM.json",
+      "sha256": "23269392f082b091d24b9f8cd3410ecf96371664a35a97ddde12604dbe9184ce",
+      "status_code": 200,
+      "extracted": {
+        "datePublished": "2023-03-29T07:36:39-07:00",
+        "uploadDate": "2023-03-29T07:36:39-07:00",
+        "visible_uploaded_at": "Uploaded at: 2023-03-29",
+        "visible_published_at": "Published at: (empty)",
+        "description_wording": [
+          "This model is brought to you by the fine people at Nomic AI",
+          "GPT4ALL is trained using the same technique as Alpaca, which is an assistant-style large language model with ~800k GPT-3.5-Turbo Generations based on LLaMa.",
+          "Nomic AI was also kind enough to include the weights in addition to the quantized model.",
+          "Github - https://github.com/nomic-ai/gpt4all"
+        ]
+      }
+    },
+    {
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "final_url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "tool": "firecrawl_scrape",
+      "title": "gpt4all/gpt4all-training/old-README.md at main · nomic-ai/gpt4all · GitHub",
+      "publisher": "GitHub",
+      "repository": "nomic-ai/gpt4all",
+      "retrieved_at": "2026-12-05T02:23:19Z",
+      "capture_path": "captures/firecrawl-github-old-readme.json",
+      "sha256": "fce09ce484ee5e5c096e2364106c8a59c6e0965e7ca47d97b5674f8ec8117a18",
+      "status_code": 200,
+      "extracted": {
+        "heading": "GPT4All",
+        "intro": "Demo, data, and code to train open-source assistant-style large language model based on GPT-J and LLaMa",
+        "technical_report_link": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+        "try_it_yourself": "Here's how to get started with the CPU quantized GPT4All model checkpoint:",
+        "quantized_filename": "gpt4all-lora-quantized.bin",
+        "file_size": null,
+        "chat_folder": "Clone this repository, navigate to `chat`, and place the downloaded file there.",
+        "commands": [
+          "M1 Mac/OSX: cd chat;./gpt4all-lora-quantized-OSX-m1",
+          "Linux: cd chat;./gpt4all-lora-quantized-linux-x86",
+          "Windows (PowerShell): cd chat;./gpt4all-lora-quantized-win64.exe",
+          "Intel Mac/OSX: cd chat;./gpt4all-lora-quantized-OSX-intel"
+        ],
+        "checkpoint_sentence": "We are not distributing a LLaMa 7B checkpoint.",
+        "gpu_distribution_sentence": "Nomic is unable to distribute this file at this time.",
+        "weights": "gpt4all-lora (four full epochs of training): https://huggingface.co/nomic-ai/gpt4all-lora",
+        "raw_data": [
+          "https://huggingface.co/datasets/nomic-ai/gpt4all_prompt_generations",
+          "https://huggingface.co/datasets/nomic-ai/gpt4all_prompt_generations_with_p3"
+        ],
+        "training_command": "accelerate launch --dynamo_backend=inductor --num_processes=8 --num_machines=1 --machine_rank=0 --deepspeed_multinode_launcher standard --mixed_precision=bf16  --use_deepspeed --deepspeed_config_file=configs/deepspeed/ds_config.json train.py --config configs/train/finetune-7b.yaml",
+        "clone_command": "git clone --recurse-submodules https://github.com/nomic-ai/gpt4all.git",
+        "gpu_ram_note": "Note: the full model on GPU (16GB of RAM required) performs much better in our qualitative evaluations.",
+        "citation_title": "GPT4All: Training an Assistant-style Chatbot with Large Scale Data Distillation from GPT-3.5-Turbo"
+      }
+    },
+    {
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "final_url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "tool": "firecrawl_scrape",
+      "title": "GPT4All: Training an Assistant-style Chatbot with Large Scale Data Distillation from GPT-3.5-Turbo",
+      "publisher": "Nomic",
+      "publisher_note": "Author emails on the report include yuvanesh@nomic.ai, brandon@nomic.ai, ben@nomic.ai, and andriy@nomic.ai. The file is hosted at static.nomic.ai on S3. The report does not print a separate publisher line.",
+      "retrieved_at": "2026-12-05T02:23:19Z",
+      "capture_path": "captures/firecrawl-nomic-technical-report.json",
+      "sha256": "b84368e901c42ad26dc28f00036d658bbba08acac8edc25a2487409abdcdd618",
+      "status_code": 200,
+      "extracted": {
+        "collection": "We collected roughly one million promptresponse pairs using the GPT-3.5-Turbo OpenAI API between March 20, 2023 and March 26th, 2023.",
+        "after_failed_responses": "This reduced our total number of examples to 806,199 high-quality prompt-generation pairs.",
+        "training_set": "This exclusion produces a final subset containing 437,605 prompt-generation pairs",
+        "alpaca_sentence": "We chose to dedicate substantial attention to data preparation and curation based on commentary in the Stanford Alpaca project (Taori et al., 2023).",
+        "training_sentence": "We train several models finetuned from an instance of LLaMA 7B (Touvron et al., 2023). The model associated with our initial public release is trained with LoRA (Hu et al., 2021) on the 437,605 post-processed examples for four epochs.",
+        "cpu_sentence": "Additionally, we release quantized 4-bit versions of the model allowing virtually anyone to run the model on CPU.",
+        "cpu_sentence_line_breaks": "The capture breaks the line after 'quantized' and after 'virtually'. The words are quantized / 4-bit versions of the model allowing virtually / anyone to run the model on CPU.",
+        "release_sentence": "We openly release the collected data, data curation procedure, training code, and final model weights to promote open research and reproducibility.",
+        "cost_sentence": "Our released model, gpt4all-lora, can be trained in about eight hours on a Lambda Labs DGX A100 8x 80GB for a total cost of $100.",
+        "other_costs": "We were able to produce these models with about four days work, $800 in GPU costs (rented from Lambda Labs and Paperspace) including several failed trains, and $500 in OpenAI API spend.",
+        "assistant_data": "The assistant data is gathered from OpenAI's GPT-3.5-Turbo",
+        "base_model": "GPT4All is based on LLaMA",
+        "perplexity_comparison": "Models finetuned on this collected dataset exhibit much lower perplexity in the Self-Instruct evaluation compared to Alpaca.",
+        "file_size": null,
+        "generation_count_800000": null
+      }
+    },
+    {
+      "url": "https://huggingface.co/nomic-ai/gpt4all-lora",
+      "final_url": "https://huggingface.co/nomic-ai/gpt4all-lora",
+      "tool": "firecrawl_scrape",
+      "title": "nomic-ai/gpt4all-lora · Hugging Face",
+      "publisher": "Hugging Face",
+      "developed_by": "Nomic AI",
+      "retrieved_at": "2026-12-05T02:23:19Z",
+      "capture_path": "captures/firecrawl-hf-gpt4all-lora.json",
+      "sha256": "05d39cde7011fbaeb174833e95257581ed144f2c24057867ddeb20cf08de7c69",
+      "status_code": 200,
+      "extracted": {
+        "model_id": "nomic-ai/gpt4all-lora",
+        "developed_by": "Nomic AI",
+        "finetuned_from": "LLaMA",
+        "epochs": "This model is trained with four full epochs of training, while the related gpt4all-lora-epoch-3 model is trained with three.",
+        "dataset_link": "https://huggingface.co/datasets/nomic-ai/gpt4all_prompt_generations",
+        "repository": "https://github.com/nomic-ai/gpt4all",
+        "technical_report_title": "GPT4All: Training an Assistant-style Chatbot with Large Scale Data Distillation from GPT-3.5-Turbo",
+        "license": "GPL-3.0",
+        "quantized_filename": null,
+        "checkpoint_nondistribution_sentence": null,
+        "file_size": null,
+        "note": "The scraped model card does not list weight filenames, a quantized bin name, a byte size, or the sentence about not distributing a 7B checkpoint. Those statements are on the repository README, not on this card."
+      }
+    },
+    {
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/configs/train/finetune-7b.yaml",
+      "final_url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/configs/train/finetune-7b.yaml",
+      "tool": "firecrawl_scrape",
+      "title": "File not found · GitHub",
+      "publisher": "GitHub",
+      "retrieved_at": "2026-12-05T02:23:19Z",
+      "capture_path": "captures/firecrawl-finetune-7b-yaml.json",
+      "sha256": "fee98731b87efd32f2ca490c78cb5572adb89a9d449923b068ca55246d029170",
+      "status_code": 404,
+      "extracted": {
+        "page_text": "The main branch of gpt4all does not contain the path gpt4all-training/configs/train/finetune-7b.yaml.",
+        "config_contents": null,
+        "note": "The README names configs/train/finetune-7b.yaml in the training command. This open used the path under gpt4all-training/ because that is where old-README.md lives. The file is not at that path on main. No further open was used to look for another path."
+      }
+    }
+  ],
+  "claim_effects": [
+    {
+      "claim_id": "c27",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The opened file is on github.com/nomic-ai/gpt4all and is titled GPT4All. Owner login in the page metadata is nomic-ai. The page does not print 'GPT for all', 'binomic AI', 'nomic AI', or 'nomic Ai'. Those caption strings and the page strings do not state one sentence."
+    },
+    {
+      "claim_id": "c32",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The page has the heading 'Try it yourself'."
+    },
+    {
+      "claim_id": "c33",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "Under Try it yourself the page says: \"Here's how to get started with the CPU quantized GPT4All model checkpoint:\" and \"Download the `gpt4all-lora-quantized.bin` file\". It does not print 'CPU quantized GPT for all'. The texts do not state one sentence."
+    },
+    {
+      "claim_id": "c34",
+      "effect": "leaves_open",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "No opened page states a file size in gigabytes or bytes for gpt4all-lora-quantized.bin. The technical report says 'quantized 4-bit versions', which is a bit width, not a four-gigabyte file size. The direct-download host was not opened."
+    },
+    {
+      "claim_id": "c35",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The page says: \"Clone this repository, navigate to `chat`, and place the downloaded file there.\" The downloaded file it names is `gpt4all-lora-quantized.bin`. It does not print 'GPT for all Laura quantize.bin'. The texts do not state one sentence."
+    },
+    {
+      "claim_id": "c36",
+      "effect": "contradicts",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The page does not give only two commands, and it does not give one combined Windows-or-Linux command. It lists four: M1 Mac/OSX `cd chat;./gpt4all-lora-quantized-OSX-m1`; Linux `cd chat;./gpt4all-lora-quantized-linux-x86`; Windows (PowerShell) `cd chat;./gpt4all-lora-quantized-win64.exe`; Intel Mac/OSX `cd chat;./gpt4all-lora-quantized-OSX-intel`."
+    },
+    {
+      "claim_id": "c39",
+      "effect": "leaves_open",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The page says to navigate to `chat` and the commands start with `cd chat`. It does not state an error if the model is loaded from the cloned root."
+    },
+    {
+      "claim_id": "c41",
+      "effect": "leaves_open",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The commands use `./` after `cd chat`. The page does not say that a person ran them, that the model loaded, or that a prompt was ready."
+    },
+    {
+      "claim_id": "c68",
+      "effect": "leaves_open",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "This claim is about the caption file. The opened pages contain URLs, including https://github.com/nomic-ai/gpt4all. They do not say whether the caption file contains a URL string."
+    },
+    {
+      "claim_id": "c85",
+      "effect": "leaves_open",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "This claim is about the caption file. The opened README does state the four shell commands quoted under c36. It does not say whether the caption file contains that command text."
+    },
+    {
+      "claim_id": "c47",
+      "effect": "contradicts",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "The report does not say the model was trained on 800,000 GPT-3.5-Turbo generations. The capture reads: \"We collected roughly one million promptresponse pairs using the GPT-3.5-Turbo OpenAI API between March 20, 2023 and March 26th, 2023.\" It then says \"This reduced our total number of examples to 806,199 high-quality prompt-generation pairs\" and \"This exclusion produces a final subset containing 437,605 prompt-generation pairs\". The training sentence is split across lines as \"trained with LoRA (Hu et al., 2021) on the 437,605 post-processed examples for four epochs.\" The watch-page description, which is the uploader's text, says \"~800k GPT-3.5-Turbo Generations based on LLaMa\". That description and the report do not state one sentence. Caption spellings '800 000', 'GPT 3.5 turbo', and 'llama' are not the report's spellings."
+    },
+    {
+      "claim_id": "c48",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "The report says data curation was \"based on commentary in the Stanford Alpaca project\" and that finetuned models have lower Self-Instruct perplexity \"compared to Alpaca\". It also prints 'alpaca-lora'. It does not say they reproduced what Alpaca did. The watch-page description says \"trained using the same technique as Alpaca\". Neither page states the caption sentence."
+    },
+    {
+      "claim_id": "c49",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "The report title is \"GPT4All: Training an Assistant-style Chatbot with Large Scale Data Distillation from GPT-3.5-Turbo\". It says the model is \"finetuned from an instance of LLaMA 7B\" and \"The assistant data is gathered from OpenAI's GPT-3.5-Turbo\". It does not say 'Llama core data set', 'GPT 3.5 turbo', or 'llama'. The watch-page description says \"an assistant-style large language model with ~800k GPT-3.5-Turbo Generations based on LLaMa\". The texts do not state one sentence."
+    },
+    {
+      "claim_id": "c3",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The README offers the CPU quantized `gpt4all-lora-quantized.bin`, a 'Trained Model Weights' list on Hugging Face, and a 'Raw Data' list. The report says: \"We openly release the collected data, data curation procedure, training code, and final model weights\" and \"we release quantized 4-bit versions of the model\". Neither page says 'fully quantized'."
+    },
+    {
+      "claim_id": "c54",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The README heading is 'Trained Model Weights', with https://huggingface.co/nomic-ai/gpt4all-lora, and a separate 'Raw Data' section. The Hugging Face card is titled gpt4all-lora and says 'Developed by: Nomic AI' and 'Finetuned from: LLaMA'. No opened page prints 'trained Laura Waits'. The texts do not state one sentence."
+    },
+    {
+      "claim_id": "c55",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The README says: \"We are not distributing a LLaMa 7B checkpoint.\" The GPU section also says: \"Nomic is unable to distribute this file at this time,\" about \"a Huggingface Automodel compliant LLAMA model.\" The caption spelling is '7B checkpoint' and 'Distributing'. The texts do not state one sentence. The Hugging Face card that was opened does not contain the non-distribution sentence."
+    },
+    {
+      "claim_id": "c56",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The README has 'Setup' (clone and environment) and 'Training' (an accelerate launch command). The report says training code is in the associated repository."
+    },
+    {
+      "claim_id": "c57",
+      "effect": "supports",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "The training command on the README includes `--config configs/train/finetune-7b.yaml`. The page does not say to update that file with your own custom data, and it does not spell the file 'fine tune7b.yaml'. The texts do not state one sentence. Opening https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/configs/train/finetune-7b.yaml returned 404: \"The main branch of gpt4all does not contain the path gpt4all-training/configs/train/finetune-7b.yaml.\" The config file contents were not read."
+    },
+    {
+      "claim_id": "c94",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "This claim is about the caption file. The report prints 'LLaMA 7B' and the README prints 'LLaMa 7B checkpoint'. Neither writes '7 billion parameters' or the caption's '7B checkpoint' as that caption sentence."
+    },
+    {
+      "claim_id": "c73",
+      "effect": "leaves_open",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "This claim is about the caption file. Opened pages print GPT4All and gpt4all. They do not print 'GPT for all'. The texts do not state one sentence."
+    },
+    {
+      "claim_id": "c74",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "This claim is about the caption file. The report prints 'LLaMA 7B' and the reference title 'Llama: Open and efficient foundation language models'. The README prints 'LLaMa' and 'LLAMA'. The Hugging Face card prints 'LLaMA'. None of those pages print the caption pair 'llama' and 'Llama' as the caption sentence."
+    },
+    {
+      "claim_id": "c75",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "This claim is about the caption file. The report prints 'Stanford Alpaca', 'Alpaca', and 'alpaca-lora'. It does not print the caption spelling 'alpaca' as the caption sentence."
+    },
+    {
+      "claim_id": "c76",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "This claim is about the caption file. The report prints 'LoRA'. The README and the Hugging Face card print gpt4all-lora. No opened page prints 'Laura' or 'trained Laura Waits', and none states those caption strings and 'LoRA' as one sentence."
+    },
+    {
+      "claim_id": "c77",
+      "effect": "leaves_open",
+      "url": "https://huggingface.co/nomic-ai/gpt4all-lora",
+      "note": "The Hugging Face card says 'Developed by: Nomic AI'. The repository owner is nomic-ai. Author emails on the report use nomic.ai. No opened page prints 'binomic AI', 'nomic AI', or 'nomic Ai', and none says those three caption strings are one legal organization."
+    },
+    {
+      "claim_id": "c78",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "No opened page establishes that the caption strings 'Laura', 'GPT for all Laura quantize', or 'trained Laura Waits' are LoRA, a quantized LoRA file, or LoRA weights. The pages print 'LoRA', `gpt4all-lora-quantized.bin`, and the model id gpt4all-lora. The texts do not state one sentence."
+    },
+    {
+      "claim_id": "c81",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "No opened page says that the caption spellings llama, Llama, alpaca, or GPT for all are the page spellings LLaMA, LLaMa, Llama, Alpaca, or GPT4All. The texts do not state one sentence."
+    },
+    {
+      "claim_id": "c89",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "This claim is about the caption file. The report prints 'OpenAI API' and 'OpenAI's GPT-3.5-Turbo'. It does not print 'open AI'."
+    },
+    {
+      "claim_id": "c22",
+      "effect": "leaves_open",
+      "url": "https://www.youtube.com/watch?v=DDfUoQWnrfM",
+      "note": "No opened page states a Discord reply that a cutoff date is the same as chat GPT 3.5 turbo. Discord links on the README were not opened."
+    },
+    {
+      "claim_id": "c45",
+      "effect": "leaves_open",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "No opened page states that temperature can be configured only on a GPU. The README's GPU section is a separate generation script and was not used as that reply."
+    },
+    {
+      "claim_id": "c62",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "No opened page mentions '40 90' or calls a GPU multi-thousand dollars. The report says the released model \"can be trained in about eight hours on a Lambda Labs DGX A100 8x 80GB for a total cost of $100\" and mentions \"$800 in GPU costs\" and \"$500 in OpenAI API spend\". Those sentences are not the caption sentence."
+    },
+    {
+      "claim_id": "c63",
+      "effect": "leaves_open",
+      "url": "https://www.youtube.com/watch?v=DDfUoQWnrfM",
+      "note": "No opened page names Martin Thiessen or a cloud-GPU video by him."
+    },
+    {
+      "claim_id": "c80",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "No opened page prints '40 90' or another product name for it."
+    },
+    {
+      "claim_id": "c84",
+      "effect": "leaves_open",
+      "url": "https://www.youtube.com/watch?v=DDfUoQWnrfM",
+      "note": "No opened page gives a channel URL or a video title for Martin Thiessen."
+    },
+    {
+      "claim_id": "c95",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "The report gives collection dates March 20, 2023 through March 26th, 2023 for the GPT-3.5-Turbo API calls. It does not say the data cutoff is the same as chat GPT 3.5 turbo."
+    },
+    {
+      "claim_id": "c96",
+      "effect": "leaves_open",
+      "url": "https://github.com/nomic-ai/gpt4all/blob/main/gpt4all-training/old-README.md",
+      "note": "No opened page states that temperature can be configured only when running on a GPU."
+    },
+    {
+      "claim_id": "c2",
+      "effect": "supports",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "The report says quantized 4-bit versions of the model allow virtually anyone to run the model on CPU, with the line break falling after 'quantized' and after 'virtually', and later says to run the model locally on CPU. The README says \"the CPU quantized GPT4All model checkpoint\". Neither page says 'no high-end Hardware is required, just your CPU'. The texts do not state one sentence. The README also says \"the full model on GPU (16GB of RAM required) performs much better in our qualitative evaluations.\""
+    },
+    {
+      "claim_id": "c6",
+      "effect": "leaves_open",
+      "url": "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All_Technical_Report.pdf",
+      "note": "No opened page says the CPU chat path is absolutely free. The report gives training and API costs of $800, $500, and $100, and says commercial use is prohibited. Those sentences do not price the CPU download."
+    }
+  ],
+  "caption_sentences_not_stated": [
+    "The install page is 'the GitHub for GPT for all binomic AI'. Opened pages print nomic-ai/gpt4all and GPT4All.",
+    "The quantized file is 'GPT for all Laura quantize.bin' and is 'only about four gigabytes'. The README names gpt4all-lora-quantized.bin and states no byte size.",
+    "The instructions give only two commands, one for the M1 and one for Windows or Linux. The README lists four separate commands.",
+    "Loading from the cloned root produces an error, and running dot slash from the chat folder loads a prompt. The README says to cd chat and run ./ but does not describe that error or a prompt.",
+    "The page shows 'trained Laura Waits'. The README heading is 'Trained Model Weights' and the model id is gpt4all-lora. The report prints LoRA.",
+    "The training file is 'fine tune7b.yaml', and the reader should update it with custom data. The README command names configs/train/finetune-7b.yaml. That path on main returned 404, so the file contents were not read.",
+    "The model is trained on '800 000 GPT 3.5 turbo generations to train llama'. The report's training count is 437,605 post-processed examples, after an intermediate 806,199 high-quality prompt-generation pairs from a collection of roughly one million GPT-3.5-Turbo prompt-response pairs. The watch description says '~800k GPT-3.5-Turbo Generations based on LLaMa'.",
+    "They reproduced what alpaca did, using 'GPT 3.5 turbo based on the Llama core data set'. The report cites commentary in the Stanford Alpaca project, compares perplexity with Alpaca, and finetunes LLaMA 7B on GPT-3.5-Turbo assistant data. It does not say 'Llama core data set'.",
+    "Discord said the cutoff is the same as chat GPT 3.5 turbo, and that temperature can be configured only on a GPU.",
+    "A minimum GPU is '40 90', others say the a100 is a multi-thousand dollar GPU, and Martin Thiessen used a cloud GPU. The report names a Lambda Labs DGX A100 8x 80GB training run for $100 and does not mention 40 90 or Martin Thiessen.",
+    "Today's CPU path is 'absolutely free' and 'no high-end Hardware is required, just your CPU'. The report says quantized 4-bit versions allow virtually anyone to run the model on CPU. It does not say free, and it does not use the caption hardware sentence."
+  ],
+  "unopened": [
+    "https://github.com/nomic-ai/gpt4all",
+    "https://github.com/nomic-ai/gpt4all/wiki",
+    "https://github.com/nomic-ai/gpt4all/wiki/Frequently-Asked-Questions",
+    "https://github.com/nomic-ai/gpt4all/discussions/3649",
+    "https://github.com/nomic-ai/gpt4all/compare",
+    "https://github.com/nomic-ai/gpt4all/issues/197",
+    "https://generativeai.pub/gpt4all-run-your-own-chatgpt-clone-locally-164e6ec85691",
+    "https://ashokpoudel.medium.com/gpt4all-stable-diffusion-moment-for-llms-like-chatgpt-345ccd3fbcdf",
+    "https://www.scitepress.org/Papers/2023/122040/122040.pdf",
+    "https://expertbeacon.com/open-source-language-models-a-comprehensive-guide-to-gpt4all-and-alpaca",
+    "https://news.ycombinator.com/item?id=35349608",
+    "https://gigazine.net/gsc_news/en/20230330-gpt4all",
+    "https://huggingface.co/nomic-ai/gpt4all-j",
+    "https://www.developersdigest.tech/tools/gpt4all",
+    "https://www.linkedin.com/posts/nomic-ai_we-are-excited-to-release-gpt4all-30-featuring-activity-7213942263679250434-JI9c",
+    "https://huggingface.co/maddes8cht/nomic-ai-gpt4all-falcon-gguf",
+    "https://docs.gpt4all.io/gpt4all_desktop/models.html",
+    "https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf",
+    "https://huggingface.co/aryan1107/gpt4all-llora/discussions/1",
+    "https://huggingface.co/nomic-ai/gpt4all-lora/commit/c572670c0d45318995923952a3c09e14e569cc34",
+    "https://huggingface.co/nomic-ai/gpt4all-lora-epoch-3",
+    "https://huggingface.co/nomic-ai/gpt4all-j-lora",
+    "https://huggingface.co/nomic-ai/gpt4all-lora/blob/main/README.md",
+    "https://huggingface.co/nomic-ai/gpt4all-lora/commits/main",
+    "https://huggingface.co/nomic-ai/gpt4all-lora/discussions/3",
+    "https://huggingface.co/datasets/nomic-ai/gpt4all_prompt_generations",
+    "https://huggingface.co/datasets/nomic-ai/gpt4all_prompt_generations_with_p3",
+    "https://huggingface.co/datasets/nomic-ai/gpt4all-j-prompt-generations",
+    "https://huggingface.co/nomic-ai/gpt4all-lora-epoch-2",
+    "https://the-eye.eu/public/AI/models/nomic-ai/gpt4all/gpt4all-lora-quantized.bin",
+    "https://discord.gg/mGZE39AS3e",
+    "https://discord.gg/E7q6fp9bmx"
+  ]
+}
