@@ -1,0 +1,29 @@
+{
+  "video_id": "LZuWZRze3MU",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, framework, and tools does Daily document for the real-time agent orchestration Gradient Bang demonstrates, and which of those three pieces is missing from primary sources?",
+      "entity_ids": ["p-kwindla-hultman-kramer", "org-daily", "org-pipecat", "lib-pipecat", "repo-pipecat", "repo-gradient-bang", "prod-gradient-bang", "cs-gradient-bang", "cs-long-running-subagents", "cs-progressive-skills-loading", "p-satya-nadella", "org-microsoft"],
+      "depends_on": []
+    },
+    {
+      "category_code": "multimodal_realtime_systems",
+      "question": "What do the Pipecat repository and official docs specify for a vendor-neutral realtime voice agent, including the conversational-voice pattern the keynote plays?",
+      "entity_ids": ["org-daily", "org-pipecat", "lib-pipecat", "repo-pipecat", "cs-conversational-voice", "prod-daily-infrastructure"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "Where do Gradient Bang or Pipecat document asynchronous non-blocking context compression and long-running subagents that share context?",
+      "entity_ids": ["repo-gradient-bang", "lib-pipecat", "cs-async-context-compression", "cs-long-running-subagents", "org-daily"],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "question": "What primary page documents Gradient Bang's dynamic interface generation, and what is the Tavus Knowledge Navigator remake the keynote plays?",
+      "entity_ids": ["cs-dynamic-ui-generation", "prod-knowledge-navigator", "org-tavus", "p-hassaan-raza", "p-john-underkoffler", "org-oblong", "paper-sketchpad", "repo-gradient-bang"],
+      "depends_on": []
+    }
+  ]
+}

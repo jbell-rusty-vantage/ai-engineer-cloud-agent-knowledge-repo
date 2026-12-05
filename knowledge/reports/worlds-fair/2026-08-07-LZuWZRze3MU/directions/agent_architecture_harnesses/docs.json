@@ -1,0 +1,34 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "library_id": "/pipecat-ai/docs",
+  "library_name": "Pipecat",
+  "version": null,
+  "queries": [
+    {
+      "query": "WorkerRunner and a pipeline as an agent",
+      "section": "Build a single PipelineWorker agent with WorkerRunner",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/pipecat/learn/your-first-agent.mdx",
+      "excerpt": "    agent = PipelineWorker(\n        pipeline,\n        name=\"assistant\",\n        params=PipelineParams(enable_metrics=True, enable_usage_metrics=True),\n    )\n\n    @transport.event_handler(\"on_client_disconnected\")\n    async def on_client_disconnected(transport, client):\n        await runner.cancel()\n\n    await runner.add_workers(agent)\n    await runner.run()",
+      "supports_snippet": true,
+      "piece": "framework"
+    },
+    {
+      "query": "shared worker bus, handoff, and parallel jobs",
+      "section": "Dispatch parallel jobs with self.job_group() and JobGroupParams",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/pipecat/learn/job-coordination.mdx",
+      "excerpt": "from pipecat.pipeline.job_context import JobGroupParams\n\nasync with self.job_group(\n    \"worker1\", \"worker2\", \"worker3\",\n    params=JobGroupParams(payload={\"topic\": \"AI safety\"}, timeout=30),\n) as jg:\n    pass\n\nfor worker_name, response in jg.responses.items():\n    print(f\"{worker_name}: {response}\")",
+      "supports_snippet": true,
+      "piece": "framework"
+    },
+    {
+      "query": "where the archived subagents behavior is documented inside Pipecat, if the docs say so",
+      "section": "Pipecat source reference",
+      "locator": "https://github.com/pipecat-ai/docs/blob/main/CLAUDE.md",
+      "excerpt": null,
+      "supports_snippet": false,
+      "piece": "framework"
+    }
+  ],
+  "quota_fallback": true,
+  "notes": "Context7 MCP returned Monthly quota exceeded. The HTTPS library search for Pipecat returned /pipecat-ai/docs first (branch main, versions empty). No release version is named in the returned sections, so version is null. The same search also listed /pipecat-ai/pipecat; these queries used /pipecat-ai/docs only. WorkerRunner plus a pipeline: your-first-agent.mdx section The WorkerRunner says the runner creates and manages the message bus, starts agents, tracks readiness, and creates an AsyncQueueBus when no bus is provided; agents are registered with runner.add_workers and do not take a bus= argument. RedisBus or PgmqBus can be passed for a distributed bus. overview.mdx section Core Architecture Concepts > Workers says a worker runs a pipeline, a worker that owns a pipeline is an agent, and a standalone voice bot is a single PipelineWorker. PipelineWorker in llms-full.txt documents the constructor (pipeline, params, observers) and says most parameters are read only at startup. Shared bus, handoff, and parallel jobs all appear. overview/pipecat.mdx section Pipecat Open Source Framework > A Multi-Agent System says WorkerRunner owns the bus, handoff transfers conversation control, and jobs and job groups dispatch work to one or many agents in parallel. agent-handoff.mdx section Agent Handoff > The activation model is copyable configuration: only one agent is active at a time, LLMWorker defaults to active=False, and activate_worker(name, deactivate_self=True) hands off. llms-full.txt section Handoff tool with activate_worker shows that call. job-coordination.mdx also has ModeratorAgent: LLMWorker with debate tool and job_group. The subagents query did not return subagents, an archived package, or pipecat-subagents. The only heading was Pipecat source reference, which says the framework repo is typically a sibling directory. That section has no setup text for this query. This lookup does not establish strategy or a tools list."
+}

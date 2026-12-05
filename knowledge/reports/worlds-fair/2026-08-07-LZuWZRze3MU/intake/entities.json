@@ -1,0 +1,366 @@
+{
+  "video_id": "LZuWZRze3MU",
+  "people": [
+    {
+      "id": "p-kwindla-hultman-kramer",
+      "name": "Kwindla Hultman Kramer",
+      "role": "executive",
+      "organization": "Daily",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/kwindla-hultman-kramer",
+      "resolution": "resolved",
+      "tavily_query": "Kwindla Hultman Kramer Daily co-founder CEO",
+      "note": "Speaker. Speech-to-text renders the name as Quinn La Holman Cramer. The recording says he works at Daily and that the team is behind Pipecat. It does not say CEO. Daily's page https://www.daily.co/resource/ai-in-video-development-with-kwindla-hultman-kramer calls him CEO and co-founder. The AI Engineer speaker page says he and John Underkoffler co-founded Oblong Industries in 2006. CommCon's speaker page also calls him CEO and co-founder of Daily. A Deepgram post on 2026-10-29, after this catalog date, says he joins Deepgram as Head of Open Source. That later title is not the role in this recording. AWS, Nvidia, and Anthropic are users he names, not his employer."
+    },
+    {
+      "id": "p-vannevar-bush",
+      "name": "Vannevar Bush",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "https://en.wikipedia.org/wiki/As_We_May_Think",
+      "resolution": "resolved",
+      "tavily_query": "Vannevar Bush As We May Think 1945 Atlantic",
+      "note": "Author of the 1945 essay the talk opens with. The Wikipedia essay page identifies him as the author and The Atlantic, July 1945, as the first publication. The recording calls him an engineer, an academic, and a civil servant. Not a company and not a speaker. A dedicated biography URL was not the page this search settled on; the essay page is the canonical work."
+    },
+    {
+      "id": "p-satya-nadella",
+      "name": "Satya Nadella",
+      "role": "executive",
+      "organization": "Microsoft",
+      "division": "product copilots and agent harnesses",
+      "canonical_url": "https://en.wikipedia.org/wiki/Satya_Nadella",
+      "resolution": "resolved",
+      "tavily_query": "Satya Nadella chairman and CEO Microsoft official bio",
+      "note": "Cited clip only. Wikipedia identifies him as chairman and CEO of Microsoft. The clip is the No Priors and Latent Space crossover at Microsoft Build, https://latent.space/p/satya-2026, published 2026-06-03. He talks about harnesses across products, naming GitHub Copilot and a security copilot. That is not Azure, and it is not Daily. He is not this speaker."
+    },
+    {
+      "id": "p-ivan-sutherland",
+      "name": "Ivan Sutherland",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-574.html",
+      "resolution": "resolved",
+      "tavily_query": "Ivan Sutherland Sketchpad 1963 thesis MIT",
+      "note": "Named for Sketchpad, the 1960s graphical programming system. The Cambridge report UCAM-CL-TR-574 is his January 1963 MIT dissertation, Sketchpad: A Man-Machine Graphical Communication System. Computer History Museum notes the 7 January 1963 introduction: https://www.computerhistory.org/tdih/january/7. Not a speaker and not a company."
+    },
+    {
+      "id": "p-john-underkoffler",
+      "name": "John Underkoffler",
+      "role": "executive",
+      "organization": "Oblong Industries",
+      "division": null,
+      "canonical_url": "https://fitc.ca/speaker/johnunderkoffler",
+      "resolution": "resolved",
+      "tavily_query": "John Underkoffler Oblong Industries co-founder 2006 Minority Report",
+      "note": "The recording credits him with the Minority Report and Iron Man interfaces and says the gestural UI came from his PhD at the MIT Media Lab. Kramer says he co-founded a startup with John in 2006 and does not say the company name. The AI Engineer page for Kramer says that company is Oblong Industries. FITC calls Underkoffler founder and chief scientist of Oblong. GamesBeat says he founded Oblong Industries in 2006 to commercialize the Minority Report interface. Not this speaker."
+    },
+    {
+      "id": "p-hassaan-raza",
+      "name": "Hassaan Raza",
+      "role": "executive",
+      "organization": "Tavus",
+      "division": null,
+      "canonical_url": "https://www.hassaanraza.com/about",
+      "resolution": "resolved",
+      "tavily_query": "Hassaan Raza co-founder CEO Tavus",
+      "note": "The Tavus clip Kramer plays addresses Hassaan. His about page says he is CEO and co-founder of Tavus. LinkedIn posts that include the same greeting identify the film as Tavus's Knowledge Navigator remake. He is not this speaker. The assistant in the recording is addressed as Tom; a Tavus post calls that assistant Dom. Those assistant names were not merged into a person. Tavus co-founder Quinn Favret is a different person and is not in the recording."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-daily",
+      "name": "Daily",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.daily.co/",
+      "resolution": "resolved",
+      "tavily_query": "www.daily.co realtime voice video AI developers",
+      "note": "Speaker's company in the recording: developer infrastructure for real-time audio, video, and AI, and the team behind Pipecat. The homepage says the same and says Daily is the team behind Pipecat. No internal division is named. The talk is about that infrastructure and Pipecat, not about AWS, Nvidia, or Anthropic. Deepgram's 2026-10-29 post says it is acquiring Daily. That is after this catalog date. Parent stays empty so this talk is not filed as a Deepgram division."
+    },
+    {
+      "id": "org-pipecat",
+      "name": "Pipecat",
+      "division": null,
+      "parent": "Daily",
+      "canonical_url": "https://github.com/pipecat-ai/pipecat",
+      "resolution": "resolved",
+      "tavily_query": "pipecat-ai/pipecat GitHub Daily open source voice agents",
+      "note": "Open-source framework for voice and multimodal agents. Speech-to-text says Pipe Cat. The README says it is maintained by Daily and the community. It is Daily's framework, not a separate parent company and not an employer apart from Daily. Catalog organization-column uses of the name Pipecat are the framework. AWS, Nvidia, and Anthropic are users named in the recording."
+    },
+    {
+      "id": "org-oblong",
+      "name": "Oblong Industries",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://ai.engineer/speakers/kwindla-hultman-kramer",
+      "resolution": "resolved",
+      "tavily_query": "Kwindla Kramer Oblong Industries co-founder Underkoffler",
+      "note": "The 2006 startup Kramer describes and does not name. The AI Engineer speaker page says he and John Underkoffler co-founded Oblong Industries in 2006 to turn Underkoffler's spatial-interface research into a product. A current company homepage was not returned, so this URL is the page that settles the name. The packet's TaoWeave parent was not confirmed from a primary source here. Parent stays empty."
+    },
+    {
+      "id": "org-mit-media-lab",
+      "name": "MIT Media Lab",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "John Underkoffler MIT Media Lab Oblong biography",
+      "note": "The recording says Underkoffler's Minority Report interface was based on his PhD at the MIT Media Lab. FITC and BBC bios say he spent about fifteen years there before Oblong. media.mit.edu was not opened, so no lab homepage is attached. Not the speaker's employer."
+    },
+    {
+      "id": "org-tavus",
+      "name": "Tavus",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.tavus.io",
+      "resolution": "resolved",
+      "tavily_query": "Tavus reimagined Knowledge Navigator video Hassaan",
+      "note": "Speech-to-text says Tavis. The team whose reimagined Knowledge Navigator Kramer plays. Y Combinator's company post and Tavus docs identify Tavus and https://www.tavus.io. Tavus docs describe a Pipecat integration and call Pipecat Daily's framework. Tavus is not Daily and not Kramer's employer. A dedicated URL for the four-minute film was not returned."
+    },
+    {
+      "id": "org-microsoft",
+      "name": "Microsoft",
+      "division": "product copilots and agent harnesses",
+      "parent": null,
+      "canonical_url": "https://latent.space/p/satya-2026",
+      "resolution": "resolved",
+      "tavily_query": "Satya Nadella No Priors Latent Space crossover agents 2026",
+      "note": "Cited clip only, distinct from Daily. The episode is Nadella on harnesses for Microsoft products, including GitHub Copilot and a security copilot. Not Azure. The 1980s portion of the talk also names Windows 1.0 and a Microsoft mission statement. This URL is the clip, not a corporate homepage. A microsoft.com leadership page was not opened."
+    },
+    {
+      "id": "org-apple",
+      "name": "Apple",
+      "division": "Knowledge Navigator concept video, 1987",
+      "parent": null,
+      "canonical_url": "https://en.wikipedia.org/wiki/Knowledge_Navigator",
+      "resolution": "resolved",
+      "tavily_query": "Apple Knowledge Navigator 1987 concept video",
+      "note": "The recording plays Apple's 1987 Knowledge Navigator concept video and describes a foldable tablet and a conversational assistant. Wikipedia identifies it as an Apple concept video premiered in 1987. Not a current Apple model-lab division, and not the speaker's employer. An apple.com page for the film was not opened."
+    },
+    {
+      "id": "org-aws",
+      "name": "AWS",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "pipecat-ai/pipecat GitHub Daily open source voice agents",
+      "note": "Named in the recording as a user of Pipecat, with Nvidia and Anthropic. Not the speaker's employer. Recorded as AWS, not as Amazon. A corporate homepage was not opened."
+    },
+    {
+      "id": "org-nvidia",
+      "name": "NVIDIA",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "pipecat-ai/pipecat GitHub Daily open source voice agents",
+      "note": "The recording says Nvidia and lists it as a Pipecat user. Not the speaker's employer. A corporate homepage was not opened."
+    },
+    {
+      "id": "org-anthropic",
+      "name": "Anthropic",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "pipecat-ai/pipecat GitHub Daily open source voice agents",
+      "note": "Named in the recording as a Pipecat user. Not the speaker's employer. A corporate homepage was not opened."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib-pipecat",
+      "name": "Pipecat",
+      "canonical_url": "https://github.com/pipecat-ai/pipecat",
+      "resolution": "resolved",
+      "tavily_query": "pipecat-ai/pipecat GitHub Daily open source voice agents",
+      "note": "Python framework for real-time voice and multimodal agents. Same work as org-pipecat. Maintained by Daily and the community. The recording calls it the most widely used framework for voice agents, open source and vendor neutral. Star counts are not in the recording and are not recorded here."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "repo-pipecat",
+      "name": "pipecat-ai/pipecat",
+      "canonical_url": "https://github.com/pipecat-ai/pipecat",
+      "resolution": "resolved",
+      "tavily_query": "pipecat-ai/pipecat GitHub Daily open source voice agents",
+      "note": "Official Pipecat repository. README: open source framework for voice agents, multimodal apps, and realtime AI, maintained by Daily and the community."
+    },
+    {
+      "id": "repo-gradient-bang",
+      "name": "pipecat-ai/gradient-bang",
+      "canonical_url": "https://github.com/pipecat-ai/gradient-bang",
+      "resolution": "resolved",
+      "tavily_query": "Gradient Bang pipecat-ai multiplayer game GitHub",
+      "note": "Gradient Bang source. The README describes a multiplayer universe where players and LLMs explore, trade, battle, and collaborate, and it names Supabase, Vercel, and a Pipecat Cloud deploy. Those three names are not in the recording."
+    }
+  ],
+  "papers": [
+    {
+      "id": "paper-as-we-may-think",
+      "name": "As We May Think",
+      "authors": ["Vannevar Bush"],
+      "year": 1945,
+      "canonical_url": "https://en.wikipedia.org/wiki/As_We_May_Think",
+      "resolution": "resolved",
+      "tavily_query": "Vannevar Bush As We May Think 1945 Atlantic",
+      "note": "Essay, first published in The Atlantic, July 1945. The talk's opening document. The memex is the device Bush designs in it. A theatlantic.com URL was not returned by search, so the Wikipedia entry is the page that settled the citation."
+    },
+    {
+      "id": "paper-sketchpad",
+      "name": "Sketchpad: A Man-Machine Graphical Communication System",
+      "authors": ["Ivan Edward Sutherland"],
+      "year": 1963,
+      "canonical_url": "https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-574.html",
+      "resolution": "resolved",
+      "tavily_query": "UCAM-CL-TR-574 Sketchpad Sutherland Cambridge technical report",
+      "note": "MIT dissertation submitted January 1963. This URL is the University of Cambridge Computer Laboratory reprint, UCAM-CL-TR-574, September 2003, which states that basis. The recording names Sketchpad as 1960s graphical programming."
+    }
+  ],
+  "models": [],
+  "products": [
+    {
+      "id": "prod-daily-infrastructure",
+      "name": "Daily real-time audio, video, and AI infrastructure",
+      "canonical_url": "https://www.daily.co/",
+      "resolution": "resolved",
+      "tavily_query": "www.daily.co realtime voice video AI developers",
+      "note": "What the recording says Daily makes. The homepage describes realtime voice, video, and AI, WebRTC infrastructure, and Pipecat. Pipecat Cloud appears on that homepage and is not named in the recording."
+    },
+    {
+      "id": "prod-gradient-bang",
+      "name": "Gradient Bang",
+      "canonical_url": "https://www.gradient-bang.com",
+      "resolution": "resolved",
+      "tavily_query": "Gradient Bang pipecat-ai multiplayer game GitHub",
+      "note": "The multiplayer game Kramer closes with. The repository about-line gives www.gradient-bang.com. He says LLMs are the core of every interaction and that hundreds of inference calls are in flight, and that they could not have built it a year earlier. He does not call it the first game of its kind."
+    },
+    {
+      "id": "prod-knowledge-navigator",
+      "name": "Apple Knowledge Navigator",
+      "canonical_url": "https://en.wikipedia.org/wiki/Knowledge_Navigator",
+      "resolution": "resolved",
+      "tavily_query": "Apple Knowledge Navigator 1987 concept video",
+      "note": "Apple's 1987 concept video. Kramer plays about twenty seconds and lists a foldable tablet, conversational assistant, real-time video, computer vision, task delegation, and continual learning."
+    },
+    {
+      "id": "prod-memex",
+      "name": "Memex",
+      "canonical_url": "https://en.wikipedia.org/wiki/As_We_May_Think",
+      "resolution": "resolved",
+      "tavily_query": "Vannevar Bush As We May Think 1945 Atlantic",
+      "note": "The personal knowledge device Bush designs in the 1945 essay. Kramer says it can now be built for real. Not a company."
+    },
+    {
+      "id": "prod-visicalc",
+      "name": "VisiCalc",
+      "canonical_url": "https://en.wikipedia.org/wiki/VisiCalc",
+      "resolution": "resolved",
+      "tavily_query": "VisiCalc first spreadsheet Software Arts Wikipedia",
+      "note": "Kramer calls it the first spreadsheet program and uses it as the example that a new tool expanded accounting work instead of ending it. Wikipedia describes the 1979 Apple II release."
+    },
+    {
+      "id": "prod-github-copilot",
+      "name": "GitHub Copilot",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Satya Nadella No Priors Latent Space crossover agents 2026",
+      "note": "Named inside the Nadella clip as one Microsoft product built as a multimodal harness. A product homepage was not opened. Not a Daily product."
+    },
+    {
+      "id": "prod-security-copilot",
+      "name": "Security Copilot",
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Satya Nadella No Priors Latent Space crossover agents 2026",
+      "note": "Named inside the Nadella clip alongside GitHub Copilot. The recording says security copilot. A product homepage was not opened. Microsoft's security product, not a Daily product."
+    },
+    {
+      "id": "prod-m-dash",
+      "name": "M dash",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Satya Nadella No Priors Latent Space crossover agents 2026",
+      "note": "Speech-to-text of one product in the Nadella clip, between the security copilot and discovery for science. Not settled. Not recorded as Microsoft 365 or any other expansion."
+    },
+    {
+      "id": "prod-hal-9000",
+      "name": "HAL 9000",
+      "canonical_url": "https://en.wikipedia.org/wiki/HAL_9000",
+      "resolution": "resolved",
+      "tavily_query": "HAL 9000 2001 A Space Odyssey fictional computer",
+      "note": "Cultural reference, not a company. The recording describes the computer in Kubrick's film of Clarke's 2001 as a dystopian talking computer, the year after the Star Trek scene he plays."
+    },
+    {
+      "id": "prod-star-trek-computer",
+      "name": "Star Trek talking computer",
+      "canonical_url": "https://qz.com/star-trek-technologies-came-true",
+      "resolution": "resolved",
+      "tavily_query": "Star Trek computer voice interface fictional not a company",
+      "note": "Cultural reference, not a company and not a studio. The recording plays a Star Trek scene of a computer that talks over punch-card sounds. Search did not return an official episode page. The Quartz article is the page that describes that fictional ship's computer. Not Paramount, CBS, or any operating company."
+    },
+    {
+      "id": "prod-jarvis",
+      "name": "Jarvis",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Jarvis Iron Man fictional assistant",
+      "note": "The recording names Jarvis from Iron Man as a fictional assistant that can now be built for real. A character page was not opened. Not a company. Not merged with any organization."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "cs-gradient-bang",
+      "name": "Gradient Bang",
+      "canonical_url": "https://github.com/pipecat-ai/gradient-bang",
+      "resolution": "resolved",
+      "tavily_query": "Gradient Bang pipecat-ai multiplayer game GitHub",
+      "note": "The closing demonstration. A massively multiplayer game Kramer says he is building with friends, with LLMs at the core of every interaction. The in-demo narration says it showcases real-time agent orchestration and demonstrates several patterns. A Daily walkthrough of the same patterns is https://www.youtube.com/watch?v=x_DDnZ2vewQ."
+    },
+    {
+      "id": "cs-async-context-compression",
+      "name": "Asynchronous non-blocking context compression",
+      "canonical_url": "https://github.com/pipecat-ai/gradient-bang",
+      "resolution": "resolved",
+      "tavily_query": "Gradient Bang pipecat-ai multiplayer game GitHub",
+      "note": "Pattern the Gradient Bang narration names and then shows with a short exchange. Not a separately shipped product. The speaker does not number it as one of five primitives."
+    },
+    {
+      "id": "cs-long-running-subagents",
+      "name": "Long-running subagents that share context",
+      "canonical_url": "https://github.com/pipecat-ai/gradient-bang",
+      "resolution": "resolved",
+      "tavily_query": "Gradient Bang pipecat-ai multiplayer game GitHub",
+      "note": "Pattern the Gradient Bang narration names, with fleet agents on trade and exploration loops. Not a separately shipped product, and not described in the recording as a class-based event bus."
+    },
+    {
+      "id": "cs-progressive-skills-loading",
+      "name": "Progressive skills loading",
+      "canonical_url": "https://github.com/pipecat-ai/gradient-bang",
+      "resolution": "resolved",
+      "tavily_query": "Gradient Bang pipecat-ai multiplayer game GitHub",
+      "note": "Pattern the Gradient Bang narration names. The recording does not define the mechanism beyond the label and a short exchange."
+    },
+    {
+      "id": "cs-dynamic-ui-generation",
+      "name": "Dynamic user interface generation",
+      "canonical_url": "https://github.com/pipecat-ai/gradient-bang",
+      "resolution": "resolved",
+      "tavily_query": "Gradient Bang pipecat-ai multiplayer game GitHub",
+      "note": "Pattern the Gradient Bang narration names, shown by asking for task history and hiding the map. The recording does not say React or JSON."
+    },
+    {
+      "id": "cs-conversational-voice",
+      "name": "Conversational voice",
+      "canonical_url": "https://github.com/pipecat-ai/gradient-bang",
+      "resolution": "resolved",
+      "tavily_query": "Gradient Bang pipecat-ai multiplayer game GitHub",
+      "note": "Pattern the Gradient Bang narration names last, in a spoken exchange about selling rather than exchanging a ship. The recording does not state a latency budget."
+    }
+  ]
+}
