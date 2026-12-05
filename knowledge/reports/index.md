@@ -54,3 +54,4 @@
 | [matthew-berman/2026-12-05-gRssSc5kJhQ](matthew-berman/2026-12-05-gRssSc5kJhQ/) | `matthew-berman` | draft | 2026-12-05 | What gRssSc5kJhQ adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-07-CoEIs6Xm8m8](worlds-fair/2026-08-07-CoEIs6Xm8m8/) | `worlds-fair` | draft | 2026-12-05 | What the stored talk and the captured maintainer, LiteLLM, Cline, and price-cut pages establish about CoEIs6Xm8m8 |
 | [matthew-berman/2026-12-05-DDfUoQWnrfM](matthew-berman/2026-12-05-DDfUoQWnrfM/) | `matthew-berman` | draft | 2026-12-05 | What DDfUoQWnrfM adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-07-FWMJQDH3iK0](worlds-fair/2026-08-07-FWMJQDH3iK0/) | `worlds-fair` | draft | 2026-12-05 | What the stored panel and the captured Prime Intellect, Arcee, NVIDIA, Ramp, vLLM, SGLang, and OpenMDW pages establish about FWMJQDH3iK0 |

@@ -1,0 +1,48 @@
+# Assertions
+
+- `c1` asserted. s2, catalog row FWMJQDH3iK0.
+- `c2` asserted. s1, storage `created_at` for the transcript object.
+- `c3` asserted. s3, event page. Event dates June 29–July 2, 2026 are not the catalog date.
+- `c4` asserted. s1, recording introductions.
+- `c5` asserted. s4, talk page.
+- `c6` asserted. s5, Carter Abdallah speaker page.
+- `c7` asserted. s6, Vincent Weisser speaker page.
+- `c8` asserted. s7, Lucas Atkins speaker page.
+- `c9` asserted. s8, Chris Alexiuk speaker page.
+- `c10` asserted. s9, prime-rl README quick setup.
+- `c11` asserted. s10, verifiers overview.
+- `c12` asserted. s11, NeMo RL news line and bare-metal quick start.
+- `c13` asserted. s12, NeMo Gym used-in-production line.
+- `c14` asserted. s13, abstract only.
+- `c15` asserted. s13, PDF section 3.2.4. The abstract does not carry this sentence.
+- `c16` asserted. s14, Ramp results table.
+- `c17` asserted. s14, opening summary. No week, no Trinity, no Nemotron.
+- `c18` asserted. s1, the recording's wording, not the case-study page.
+- `c19` insufficient. Saber is spoken once and is not on the Ramp page.
+- `c20` asserted. s15, Trinity-Mini prime-rl post dated July 30, 2026. Different case from Ramp.
+- `c21` asserted. s16, stable vLLM quickstart.
+- `c22` asserted. s17, vLLM README install line, with s18 for the paper citation.
+- `c23` asserted. s18, PagedAttention abstract.
+- `c24` asserted. s19, SGLang quickstart.
+- `c25` asserted. s21, SGLang abstract.
+- `c26` asserted. s22, Nemotron topic page names engines and shows no serve command.
+- `c27` asserted after correction. The verifier rejected the draft sentence that dated file commit d55fc217e4cd35e7d9ff6d0e7d40817468760e95 after 2026-08-07. That file commit is April 10, 2026. s23 documents the Super Spark serve. s1 does not name the file.
+- `c28` insufficient. The recording names a 4B phone model and no captured page names the checkpoint.
+- `c29` asserted. s24, Trinity Large abstract.
+- `c30` asserted. s25, Trinity-Large-Base card.
+- `c31` asserted. s26, collection labels. No license on that page.
+- `c32` contested. 400B, about 398B, and 399B are all printed. s24, s25, s26.
+- `c33` asserted. s27, Nano BF16 card license and prose counts. Release date December 15, 2025.
+- `c34` asserted. s28, Nemotron 3 Nano recipe section.
+- `c35` contested. 3.5B/30B versus 3.6B/31.6B. s27, s28.
+- `c36` asserted. s29, Nemotron-CC-v2.1 is a slice. The Nano card does not name it as the mix.
+- `c37` insufficient. Neither abstract names a customer deployment.
+- `c38` asserted. s30 and s31, OpenMDW-1.1 outputs paragraph. The word train is not in it.
+- `c39` asserted. s32, Linux Foundation post is v1.0, July 2, 2025.
+- `c40` asserted. s33, Ultra card, June 4, 2026, OpenMDW-1.1 for this model.
+- `c41` asserted. s34, Trinity-Large-Preview card.
+- `c42` asserted. s35, May 29, 2026 Trinity post, including the sentence about NVIDIA's future Nemotron releases.
+- `c43` asserted. s1, the recording's license sentence.
+- `c44` contested. Nano's card and Ultra's card name different licenses. The recording generalizes Nemotron.
+- `c45` insufficient. The opened license and the 2025 announcement cite no arXiv paper.
+- `c46` insufficient. Context7 returned no library id for Prime-RL or NeMo Gym. s36.
