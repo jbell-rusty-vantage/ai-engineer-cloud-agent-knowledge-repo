@@ -1,0 +1,121 @@
+{
+  "video_id": "-jY2T2PiJBE",
+  "checked_at": "2026-12-11T18:05:43Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "Catalog row -jY2T2PiJBE is published 2026-08-02, titled MCP Apps: Extending the Frontier \u2014 Ido Salomon & Liad Yosef, organization Model Context Protocol, category Tools, Protocols & Integrations."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "Queue metadata for ai-dot-engineer/-jY2T2PiJBE.txt records storage created_at 2026-08-15T03:59:34.615Z, distinct from the catalog publication date."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The SEP-1865 page and its capture list Ido Salomon (@idosal) and Liad Yosef (@liadyosef) among the authors, Created 2025-11-21, Status Final."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The 26 January 2026 blog says Ido Salomon and Liad Yosef created MCP-UI, and the MCP-UI-Org README at commit 2b10490910943640deeb2d9012ad417d4c0e9025 says mcp-ui is a project by Ido Salomon in collaboration with Liad Yosef."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The opening turns attribute MCPY and Adam Craft to the first speaker, and MCPUI in May last year plus a recent Aura co-founding to the second speaker. The recording does not say 2025 or SEP-1865."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The 2026-01-26 spec at commit 298e884ec3f02daba085acdb02042d73bd00b355 links a tool UI through _meta.ui.resourceUri, uses MIME type text/html;profile=mcp-app and JSON-RPC 2.0 over postMessage, and wraps the view in a sandbox on a different origin. SEP-1865 says UI-to-host communication goes through loggable JSON-RPC and that hosts can require approval for UI-initiated tool calls."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The refetched 26 January 2026 blog says MCP Apps are live, says ChatGPT, Claude, Goose, and Visual Studio Code have shipped support, shows connect, ontoolresult, callServerTool, and updateModelContext, and names Nick Cooper at OpenAI in the acknowledgements."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The refetched npm page shows version 2.0.4. The repository capture shows latest release v2.1.0 dated Nov 10, 2026. The quickstart capture title is v1.1.2 and its install block uses @modelcontextprotocol/sdk."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "examples/quickstart/mcp-app.html at commit 2109dccadb539bbb3fede948e1d18e9cf2a8d55f is the Get Time App page with button id get-time-btn and module script src /src/mcp-app.ts."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "examples/quickstart/server.ts at commit 8e1b3bd62ca9bb6e668249450ea14cc81de3a175 registers get-time with _meta.ui.resourceUri ui://get-time/mcp-app.html and imports McpServer from @modelcontextprotocol/server."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The ext-apps README at commit ceb8dba531b4b381f9167b850ee30c221c806e8f contains the server install of @modelcontextprotocol/ext-apps with @modelcontextprotocol/server@^2.0.0, @modelcontextprotocol/node@^2.0.0, @modelcontextprotocol/express@^2.0.0, and zod@^4.2.0."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The mcp-ui usage capture shows npm i @mcp-ui/server @modelcontextprotocol/ext-apps and a rawHtml module that imports App from esm.sh/@modelcontextprotocol/ext-apps@0.4.1."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The recording states three journey controls: notify the chat, ask the chat to run a prompt, and release responsibility to the chat. The stable spec names ui/message, tools/call, and ui/update-model-context, and that capture does not contain the phrase view tools."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The YouTube description capture places app tools, reusable views, and interoperability with A2UI and WebMCP under Future Developments, and describes app tools as letting the chat initiate actions inside the UI."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The refetched Google Developers Blog post is dated JUNE 17, 2026, bylines Ido Salomon and Liad Yosef, and describes three patterns including MIME type application/a2ui+json and the a2ui:// scheme."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The 15 December 2025 A2UI introduction is bylined Google A2UI Team, says MCP Apps treat UI as a ui:// resource typically rendered as pre-built HTML in a sandboxed iframe, and says the format is at v0.8."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The Chrome WebMCP capture is published May 18, 2026, last updated October 7, 2026, calls WebMCP a proposed web standard with an imperative API and a declarative API, and says the origin trial starts from Chrome 149."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "json-render.dev says predefined components and actions for predictable output. The vercel-labs/json-render README at commit ed5a7b591a8e555b41256ff6ac4620daacd0fd81, dated Dec 11, 2026, lists @json-render/mcp as MCP Apps integration for Claude, ChatGPT, Cursor, and VS Code."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The basic-host tree at commit ea3e9d0e624a20bc1c51310292f09d9b8ed17161, dated Nov 10, 2026, says the inner iframe receives HTML via srcdoc and the outer iframe runs on a separate origin. That date is after the 2026-08-02 upload."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "Catalog rows kR64LOqBBCU (2026-04-25, Ido Salomon, AgentCraft) and o-zkvb0iFDQ (2026-05-06, Liad Yosef and Ido Salomon, MCP UI) match those speakers by full name. videos.jsonl and the committed report bundles have no line or bundle for either id."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The Context7 excerpt for /modelcontextprotocol/ext-apps at v2.1.0, from docs/quickstart.md, installs the same split server packages as the README at ceb8dba, and that file is not the v1.1.2 quickstart document."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The overview capture says the host fetches a ui:// resource that contains an HTML page, renders it in a sandboxed iframe, and the app calls tools through the postMessage channel."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "Rewritten after rejection. The description spells the names and links ora.ai, x.com/liadyosef, and x.com/idosal1. Upload and publish dates are 2026-08-02 on the AI Engineer channel. The claim no longer says the page title was in the description notes."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "Rewritten after rejection. The architecture turn gives the follow-up tool call to the model. A separate turn says the host decides whether to call the recommended tool."
+    }
+  ],
+  "rejected": [],
+  "snippets": [
+    {
+      "snippet_id": "sn1",
+      "verdict": "accepted",
+      "reason": "The server install block is in README.md at commit ceb8dba531b4b381f9167b850ee30c221c806e8f."
+    },
+    {
+      "snippet_id": "sn2",
+      "verdict": "accepted",
+      "reason": "The HTML body is the full file examples/quickstart/mcp-app.html at commit 2109dccadb539bbb3fede948e1d18e9cf2a8d55f."
+    },
+    {
+      "snippet_id": "sn3",
+      "verdict": "accepted",
+      "reason": "The TypeScript body is the full file examples/quickstart/server.ts at commit 8e1b3bd62ca9bb6e668249450ea14cc81de3a175."
+    }
+  ],
+  "parent_action": "Rewrote c2 and c7 to the statements the re-check required, then cleared rejected."
+}
