@@ -1,0 +1,82 @@
+{
+  "video_id": "PfY9lVtM_H0",
+  "published_on": "2023-04-04",
+  "published_on_note": "Taken from the watch-page metadata datePublished 2023-04-04T11:01:57-07:00. uploadDate is the same timestamp. published_on is the YYYY-MM-DD calendar date in the -07:00 offset attached to that timestamp. That timestamp is 2023-04-04T18:01:57Z. The visible Uploaded at line is 2023-04-04 and was not used as the source of published_on. The visible Published at line is empty. Storage created_at 2026-09-02T01:14:44.540Z is not a publication date. arXiv v1 2023-03-30, v2 2023-04-02, v3 2023-05-25, and v4 2023-12-03 are paper dates, not published_on.",
+  "watch_title": "NEW HuggingGPT 🤗 - One Model to Rule Them All (Is this AGI?)",
+  "channel": "Matthew Berman",
+  "searches_used": 1,
+  "opens_used": 4,
+  "search_unused": 4,
+  "open_unused": 1,
+  "queries": [
+    "HuggingGPT"
+  ],
+  "searches": [
+    {
+      "query": "HuggingGPT",
+      "tool": "tavily_search",
+      "include_domains": ["huggingface.co"],
+      "capture_path": "artifacts/runs/616700b7-7ae1-4591-816b-e3101d8793d0/captures/tavily-hf.json",
+      "sha256": "cc8133fe663db334d1f9684bbba15636704380044ee796176b40a312ff1a99ab",
+      "chosen_url": null,
+      "request_id": "e64920fa-bb36-4a38-b481-5c7be14d9350",
+      "note": "Snippets are not facts. Results were a Hugging Face papers page, a papers search, a community Space, and microsoft/HuggingGPT Space pages. None of those URLs were opened. The paper URL used for the other opens came from the watch-page description, which had already been opened."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=PfY9lVtM_H0",
+      "final_url": "https://www.youtube.com/watch?v=PfY9lVtM_H0",
+      "tool": "firecrawl_scrape",
+      "title": "NEW HuggingGPT 🤗 - One Model to Rule Them All (Is this AGI?)",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-11T15:35:00Z",
+      "capture_path": "artifacts/runs/616700b7-7ae1-4591-816b-e3101d8793d0/captures/firecrawl-watch.json",
+      "sha256": "7fb001e5e74230aee7b7d6c65c071c10b185c56b45f2bc94a4c271d6cde370a8",
+      "supports": ["c67", "c68", "c69", "c70", "c71", "c72", "c73", "c74", "c75", "c76"],
+      "contradicts": [],
+      "leaves_open": ["c77", "c78", "c119"]
+    },
+    {
+      "url": "https://arxiv.org/abs/2303.17580",
+      "final_url": "https://arxiv.org/abs/2303.17580",
+      "tool": "firecrawl_scrape",
+      "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+      "publisher": "arXiv",
+      "retrieved_at": "2026-12-11T15:35:00Z",
+      "capture_path": "artifacts/runs/616700b7-7ae1-4591-816b-e3101d8793d0/captures/firecrawl-arxiv-abs.json",
+      "sha256": "63845b61744d8e0c9279ec0925e8af36d62fca7ed9d5c639646aabe702fc8126",
+      "supports": ["c79", "c80", "c81", "c82", "c83", "c84", "c85", "c122"],
+      "contradicts": [],
+      "leaves_open": ["c106"]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.17580.pdf",
+      "final_url": "https://arxiv.org/pdf/2303.17580.pdf",
+      "tool": "firecrawl_scrape",
+      "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+      "publisher": "arXiv",
+      "retrieved_at": "2026-12-11T15:35:00Z",
+      "capture_path": "artifacts/runs/616700b7-7ae1-4591-816b-e3101d8793d0/captures/firecrawl-arxiv-pdf.json",
+      "sha256": "faf495197a7603ae7897bf79dbd83fdfbd7d412664aa4ddba006dea14d8569a4",
+      "note": "This is the unversioned PDF linked from the description. The abs page says the current version is v4, last revised 3 Dec 2023.",
+      "supports": ["c86", "c87", "c88", "c89", "c90", "c91", "c92", "c93", "c94", "c95", "c96"],
+      "contradicts": ["c107", "c108"],
+      "leaves_open": ["c105"]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2303.17580v2.pdf",
+      "final_url": "https://arxiv.org/pdf/2303.17580v2.pdf",
+      "tool": "firecrawl_scrape",
+      "title": "HuggingGPT: Solving AI Tasks with ChatGPT and its Friends in Hugging Face",
+      "publisher": "arXiv",
+      "retrieved_at": "2026-12-11T15:35:00Z",
+      "capture_path": "artifacts/runs/616700b7-7ae1-4591-816b-e3101d8793d0/captures/firecrawl-arxiv-v2.json",
+      "sha256": "5f79ead04d74ef2eefe32ace07bffe50cf13151050548a68edf2c6d788fcc651",
+      "note": "v2 is dated 2 Apr 2023 on the abs submission history, the latest listed version before published_on.",
+      "supports": ["c97", "c98", "c99", "c100", "c101", "c102", "c103", "c104"],
+      "contradicts": ["c106"],
+      "leaves_open": ["c105", "c109", "c110"]
+    }
+  ]
+}
