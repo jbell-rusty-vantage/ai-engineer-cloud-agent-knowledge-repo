@@ -1,0 +1,35 @@
+[
+  {
+    "library_id": "/websites/gofastmcp",
+    "library_name": "FastMCP",
+    "query": "Enabling background tasks: pip install fastmcp[tasks], TasksExtension, and tool decorator task=True",
+    "version": null,
+    "section": "Enabling Background Tasks",
+    "setup_excerpt": "Background tasks require the `fastmcp-tasks` package:\n\n```bash theme={\"theme\":{\"light\":\"snazzy-light\",\"dark\":\"dark-plus\"}}\npip install \"fastmcp[tasks]\"\n```",
+    "configuration_excerpt": "Register `TasksExtension` on your server, then add `task=True` to a tool decorator. `task=True` marks the tool as *capable* of background execution; the extension is what actually runs it — a `task=True` tool on a server with no tasks extension registered raises at server startup.",
+    "absent": false,
+    "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS search for FastMCP returned this id with an empty versions array, so version is null. Both excerpts are from https://gofastmcp.com/docs/servers/tasks under Enabling Background Tasks. The retrieved chunks do not include the captured sentence New in version 4.0.0. TasksExtension, task=True, and pip install \"fastmcp[tasks]\" match that captured page. A different heading on https://gofastmcp.com/docs/getting-started/whats-new, Define a background task with @mcp.tool(task=True), uses await asyncio.sleep(duration) and the docstring Run a long computation. That is not the captured tasks-page block, and it is not copied here. A different heading on the tasks page, Enable Background Tasks for All Tools with tasks=True, shows FastMCP(\"MyServer\", tasks=True) plus TasksExtension(), which matches the captured server-wide default, and it is not copied into this section. Do not treat Context7 as the version source. The captured gofastmcp.com pages stay the snippet source. /llmstxt/gofastmcp_llms_txt and the DeepWiki FastMCP ids were not queried."
+  },
+  {
+    "library_id": "/prefecthq/fastmcp",
+    "library_name": "FastMCP",
+    "query": "Enabling background tasks: pip install fastmcp[tasks], TasksExtension, and tool decorator task=True",
+    "version": null,
+    "section": "Register TasksExtension and mark a tool with task=True",
+    "setup_excerpt": "Install the optional tasks extra to enable background task support. Required before registering TasksExtension.\n\n```bash\npip install \"fastmcp[tasks]\"\n```",
+    "configuration_excerpt": "Register TasksExtension on the server, then add task=True to a tool decorator to mark it as capable of background execution. The tool must be an async function; using task=True with a sync function raises a ValueError at registration time, and a task=True tool on a server without the extension raises at startup.\n\n```python\nimport asyncio\nfrom fastmcp import FastMCP\nfrom fastmcp_tasks import TasksExtension\n\nmcp = FastMCP(\"MyServer\")\nmcp.add_extension(TasksExtension())\n\n@mcp.tool(task=True)\nasync def slow_computation(duration: int) -> str:\n    \"\"\"A long-running operation.\"\"\"\n    for i in range(duration):\n        await asyncio.sleep(1)\n    return f\"Completed in {duration} seconds\"\n```",
+    "absent": false,
+    "note": "Same HTTPS search. The unversioned call that supplied these excerpts served blob/main, so version is null. Source file for both headings is docs/servers/tasks.mdx. setup_excerpt is the heading Install fastmcp-tasks package. Do not treat that heading as part of Register TasksExtension and mark a tool with task=True. The fenced example matches the captured Enabling Background Tasks block. The versions list includes v4.1.3 and v4.0.11 and does not include 4.0.0 or 4.1.5. A call with version=4.0.0 was served from blob/v4.0.11. A call with version=v4.1.3 was served from blob/v4.1.3. Public sections at main, v4.0.11, and v4.1.3 still show TasksExtension and @mcp.tool(task=True). There is no disagreement on those two names. v4.0.11 dev-docs say Status: Shipped and that task=True stays the authoring surface, and the same notes say The plan: rebuild task support on SEP-2663 and No SDK, in any language, ships a runtime for it yet. Those plan sentences are not the captured public page and are not the winner. Context7 did not return New in version 4.0.0 and did not serve a 4.0.0 tag. The captured gofastmcp.com pages stay the snippet source."
+  },
+  {
+    "library_id": "/modelcontextprotocol/python-sdk",
+    "library_name": "Model Context Protocol Python SDK",
+    "query": "pip or uv install the mcp package and define an MCPServer with a tool decorator",
+    "version": "v2.0.0",
+    "section": "Instantiate server with MCPServer (v2)",
+    "setup_excerpt": "* A **host** (Claude Desktop, an IDE) runs an MCP client that launches your server as a child process over stdio. Connecting means giving it one launch command.\n* That command is `uv run --with \"mcp[cli]\" mcp run /absolute/path/to/server.py`: no venv to activate, works from any directory.\n* **Claude Desktop** is the one host `mcp install` configures for you. It writes that same command (plus the absolute path to `uv`, `--frozen`, and an exact pin to the version you have installed) into `claude_desktop_config.json`, so you never have to.\n* **Claude Code** is `claude mcp add bookshop -- <launch command>`. **Cursor** is `.cursor/mcp.json` under `mcpServers`. **VS Code** is `.vscode/mcp.json` under `servers`, each entry with a `type`.\n* Absolute paths everywhere, restart the host after editing its config, and never let anything but the SDK write to stdout.",
+    "configuration_excerpt": "Initializes the primary server instance using MCPServer from mcp.server.mcpserver. Also imports Context for type-annotating injected ctx parameters.\n\n```python\nfrom mcp.server.mcpserver import MCPServer, Context\n\nmcp = MCPServer(\"Demo\")\n```",
+    "absent": true,
+    "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS search selected /modelcontextprotocol/python-sdk. Its versions list includes v2.0.0 and does not include 2.0.0a2. The context calls passed version=2.0.0a2, and every source URL is blob/v2.0.0. The pin's docs are absent. These excerpts are the served v2.0.0 pages, not mcp==2.0.0a2. setup_excerpt is the Recap section in docs/get-started/real-host.md. Do not treat that launch command as part of Instantiate server with MCPServer (v2) in docs/migration.md. A v2.0.0 AGENTS.md chunk says contributors use uv add and forbids uv pip install. That file is not user setup for the pin and is not copied here. The captured durable-async-mcp README line uv pip install -e \".[dev]\" remains the pin's install line. /websites/py_sdk_modelcontextprotocol_io (versions: v2 only) and the DeepWiki id were not queried. The durable-async-mcp capture does not name the Python package temporalio, so the Temporal Python SDK was not looked up."
+  }
+]
