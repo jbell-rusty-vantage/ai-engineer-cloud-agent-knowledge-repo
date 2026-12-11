@@ -1,0 +1,263 @@
+{
+  "video_id": "cJ0EOzey--o",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Tiago Almeida",
+      "kind": "person",
+      "role": "other",
+      "organization": "TypeSafe",
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "\"Tiago Almeida\" TypeSafe OR OpenAI OR InstructGPT",
+      "note": "Spoken name in the recording. He says he is talking about what comes after RLHF, that he worked on GPT-4, ChatGPT, and RLHF/InstructGPT at OpenAI, and that the work now is at TypeSafe. Search did not find a primary page for Tiago Almeida at TypeSafe or on the InstructGPT author list. Not merged with Diogo Almeida."
+    },
+    {
+      "id": "e2",
+      "name": "Diogo Almeida",
+      "kind": "person",
+      "role": "executive",
+      "organization": "TypeSafe",
+      "division": null,
+      "canonical_url": "https://typesafe.ai/team",
+      "resolution": "resolved",
+      "tavily_query": "Diogo Almeida TypeSafe AI OpenAI InstructGPT",
+      "note": "Catalog and August packet spelling. The TypeSafe team page lists him as CEO and says he co-invented RLHF and InstructGPT and was previously at Google Brain. The InstructGPT author line and the GPT-4 technical report contribution sections use Diogo Almeida. The recording says Tiago and does not say CEO or Google Brain. No primary page found here equates Tiago and Diogo, so they stay separate. A GPT-4V contributions page also lists Diogo Moitinho de Almeida under deployment, alignment, and post-training research. That page names a different person as ChatGPT engineering lead."
+    },
+    {
+      "id": "e3",
+      "name": "Erik Gafni",
+      "kind": "person",
+      "role": "engineer",
+      "organization": "TypeSafe",
+      "division": null,
+      "canonical_url": "https://typesafe.ai/team",
+      "resolution": "resolved",
+      "tavily_query": "TypeSafe AI typesafe.ai team Erik Gafni Sasha Sheng System1",
+      "note": "Not in the recording. The team page lists him as CTO and a repeat founder. Page fact only."
+    },
+    {
+      "id": "e4",
+      "name": "Sasha Sheng",
+      "kind": "person",
+      "role": "executive",
+      "organization": "TypeSafe",
+      "division": null,
+      "canonical_url": "https://typesafe.ai/team",
+      "resolution": "resolved",
+      "tavily_query": "TypeSafe AI typesafe.ai team Erik Gafni Sasha Sheng System1",
+      "note": "Not in the recording. The team page lists her as COO and an ex-research engineer from Meta/FAIR. Page fact only."
+    },
+    {
+      "id": "e5",
+      "name": "Garry Tan",
+      "kind": "person",
+      "role": "other",
+      "organization": "Y Combinator",
+      "division": null,
+      "canonical_url": "https://x.com/garrytan/status/2062044964268527739",
+      "resolution": "resolved",
+      "tavily_query": "Garry Tan golden age of just-in-time software",
+      "note": "Named for the phrase about the golden age of just-in-time software. The X post uses that phrase and labels the account Y Combinator. He is not the speaker of this recording. The recording does not say Y Combinator."
+    },
+    {
+      "id": "e6",
+      "name": "Yoshua Bengio",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "https://yoshuabengio.org/profile",
+      "resolution": "resolved",
+      "tavily_query": "Yoshua Bengio",
+      "note": "Question-and-answer aside only. The recording attributes a classifier-head-with-pre-training suggestion to him and does not develop it. Search did not settle a specific paper for that aside. His profile page is the person URL. The recording does not name Mila or a university."
+    },
+    {
+      "id": "e7",
+      "name": "Rich Sutton",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "http://incompleteideas.net/IncIdeas/BitterLesson.html",
+      "resolution": "resolved",
+      "tavily_query": "The Bitter Lesson Rich Sutton",
+      "note": "The recording says Sutton's bitter lesson and then gives the speaker's own stack, task over data over compute. The essay page is dated March 13, 2019, and argues for general methods that leverage computation. The recording does not say the essay's title or date."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "TypeSafe",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://typesafe.ai/",
+      "resolution": "resolved",
+      "tavily_query": "TypeSafe AI typesafe.ai team Erik Gafni Sasha Sheng System1",
+      "note": "The company the talk is about. Catalog organization is TypeSafe AI. The recording says it is still stealthy, releasing soon, with a mailing list and a careers page. Careers is at https://typesafe.ai/careers. A mailing-list URL was not settled. The team page states an in-person San Francisco office near the Embarcadero station. The terms page states TypeSafe AI, Inc., 255 California St, Suite 1300, San Francisco, CA 94117. The recording does not say the office, a headcount, or a founding year. The team-page snippet does not state 17-18 people or 2024. TypeSafe is not OpenAI."
+    },
+    {
+      "id": "o2",
+      "name": "OpenAI",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://openai.com/",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI charter",
+      "note": "Prior employer in the recording, not the company the talk is about. The speaker says he was on the team behind GPT-4, ChatGPT, and RLHF/InstructGPT. He does not name a division. OpenAI is not TypeSafe."
+    },
+    {
+      "id": "o3",
+      "name": "Y Combinator",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "resolved",
+      "tavily_query": "Garry Tan golden age of just-in-time software",
+      "note": "Affiliation label on the Garry Tan post and the organization column of his earlier catalog row. This recording does not say Y Combinator. No separate homepage hit was required to identify the label."
+    },
+    {
+      "id": "o4",
+      "name": "Anthropic",
+      "kind": "organization",
+      "division": "Claude Code",
+      "parent": null,
+      "canonical_url": "https://www.anthropic.com/claude-code",
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic",
+      "note": "The recording names Claude Code and does not say Anthropic. The product page is Anthropic's. Claude Code is an example of the assistance era in this talk. It is not the company the talk is about. This division is not other Anthropic talks."
+    }
+  ],
+  "libraries": [],
+  "repositories": [],
+  "papers": [
+    {
+      "id": "p1",
+      "name": "Training language models to follow instructions with human feedback",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2203.02155",
+      "resolution": "resolved",
+      "tavily_query": "InstructGPT Training language models to follow instructions with human feedback authors Almeida arxiv",
+      "note": "InstructGPT, arXiv 2203.02155. Author snippets list Diogo Almeida and do not list Tiago Almeida. The recording says RLHF/InstructGPT and does not cite the id. The OpenAI writeup of the same work is https://openai.com/index/instruction-following. The recording mentions a blog post on how RLHF worked and does not name that URL."
+    },
+    {
+      "id": "p2",
+      "name": "GPT-4 Technical Report",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2303.08774",
+      "resolution": "resolved",
+      "tavily_query": "\"Diogo Almeida\" GPT-4 technical report author contributions",
+      "note": "arXiv 2303.08774. Contribution snippets place Diogo Almeida on dataset contributions, foundational RLHF and InstructGPT work, and instruction-following and API evals. That supports a GPT-4 technical-report credit for Diogo Almeida. It does not attach that credit to the spoken name Tiago."
+    },
+    {
+      "id": "p3",
+      "name": "Generative Adversarial Nets",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/1406.2661",
+      "resolution": "resolved",
+      "tavily_query": "Generative Adversarial Nets Goodfellow arxiv 1406.2661",
+      "note": "The recording compares reward-model asymmetry and mode dropping to GANs. It does not cite Goodfellow or this id. arXiv 1406.2661 is the named GAN paper."
+    },
+    {
+      "id": "p4",
+      "name": "The Bitter Lesson",
+      "kind": "essay",
+      "canonical_url": "http://incompleteideas.net/IncIdeas/BitterLesson.html",
+      "resolution": "resolved",
+      "tavily_query": "The Bitter Lesson Rich Sutton",
+      "note": "Rich Sutton, March 13, 2019. The recording reinterprets the lesson as task over data over compute. That stack is the speaker's, not a sentence on the essay page returned here."
+    },
+    {
+      "id": "p5",
+      "name": "Tulu 3: Pushing Frontiers in Open Language Model Post-Training",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2411.15124",
+      "resolution": "resolved",
+      "tavily_query": "Tulu 3 reinforcement learning with verifiable rewards arxiv",
+      "note": "arXiv 2411.15124. The abstract snippet names Reinforcement Learning with Verifiable Rewards (RLVR). The recording says RLVR and log error rates of pure correctness. It does not say Tulu 3."
+    },
+    {
+      "id": "p6",
+      "name": "old meta study of preference versus results",
+      "kind": "paper",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "meta-analysis human preference versus actual results language models RLHF",
+      "note": "The recording says an old meta study showed a gap between human preference and results, and that the numbers have probably changed. Search did not settle which study."
+    }
+  ],
+  "models": [
+    {
+      "id": "m1",
+      "name": "GPT-4",
+      "kind": "model",
+      "canonical_url": "https://arxiv.org/abs/2303.08774",
+      "resolution": "resolved",
+      "tavily_query": "\"Diogo Almeida\" GPT-4 technical report author contributions",
+      "note": "Named in the recording as a co-authored system. The technical report is the settled page. Co-authorship attaches to Diogo Almeida on that report, not to the spoken name Tiago."
+    },
+    {
+      "id": "m2",
+      "name": "ChatGPT",
+      "kind": "model",
+      "canonical_url": "https://openai.com/index/chatgpt",
+      "resolution": "resolved",
+      "tavily_query": "Introducing ChatGPT OpenAI",
+      "note": "Named as a product and as something the speaker says he co-authored. The introduction post is the product page. Its snippet does not list Diogo Almeida or Tiago Almeida as authors, so the co-author claim stays unresolved."
+    },
+    {
+      "id": "m3",
+      "name": "InstructGPT",
+      "kind": "model",
+      "canonical_url": "https://arxiv.org/abs/2203.02155",
+      "resolution": "resolved",
+      "tavily_query": "InstructGPT Training language models to follow instructions with human feedback authors Almeida arxiv",
+      "note": "The recording says RLHF/InstructGPT. The paper names the resulting models InstructGPT. Author credit on the paper is Diogo Almeida, not Tiago Almeida."
+    },
+    {
+      "id": "m4",
+      "name": "Jev",
+      "kind": "model",
+      "canonical_url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+      "resolution": "resolved",
+      "tavily_query": "TypeSafe AI founded San Francisco employees mailing list",
+      "note": "Not in the recording. The launch post, bylined Diogo Almeida, calls Jev the first System One Model. The homepage uses System One Models, not the packet's System1. Page fact only. Later than this catalog date."
+    }
+  ],
+  "products": [
+    {
+      "id": "d1",
+      "name": "Claude Code",
+      "kind": "product",
+      "canonical_url": "https://www.anthropic.com/claude-code",
+      "resolution": "resolved",
+      "tavily_query": "Claude Code Anthropic",
+      "note": "The recording says the next era is not the Claude Code era because Claude Code is still RLHF and still assistance. Heard once as cloud code. Not a TypeSafe product."
+    },
+    {
+      "id": "d2",
+      "name": "OpenAI Charter",
+      "kind": "document",
+      "canonical_url": "https://openai.com/charter",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI charter",
+      "note": "Heard as opening eyes charter. The recording says the early charter wording is about doing work rather than making profit. The charter page defines the mission around broadly beneficial AGI and economically valuable work."
+    },
+    {
+      "id": "d3",
+      "name": "Arlatech",
+      "kind": "heard_name",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "\"Arlatech\"",
+      "note": "Heard as the thing that was a weird detour. Search returned unrelated company registries and no slide text. Not rewritten to RLHF."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [],
+  "case_studies": []
+}
