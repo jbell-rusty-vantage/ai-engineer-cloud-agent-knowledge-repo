@@ -1,0 +1,172 @@
+{
+  "video_id": "_PdK6x7PQNM",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Ari Morcos",
+      "kind": "person",
+      "role": "executive",
+      "organization": "DatologyAI",
+      "division": null,
+      "canonical_url": "https://www.arimorcos.com",
+      "resolution": "resolved",
+      "tavily_query": "Ari Morcos DatologyAI CEO co-founder",
+      "note": "Catalog, YouTube title, and the personal site. The recording says Ari Marcos. He says he is CEO and co-founder. The site says the same roles and names prior work at Meta AI Research (FAIR Team) and DeepMind. The recording says Meta for the scaling paper and does not say FAIR or DeepMind."
+    },
+    {
+      "id": "e2",
+      "name": "Bogdan Gaza",
+      "kind": "person",
+      "role": "executive",
+      "organization": "DatologyAI",
+      "division": null,
+      "canonical_url": "https://www.datologyai.com/about",
+      "resolution": "resolved",
+      "tavily_query": "Ari Morcos DatologyAI CEO co-founder",
+      "note": "About page lists Co-Founder, CTO. Not in the recording."
+    },
+    {
+      "id": "e3",
+      "name": "Matthew Leavitt",
+      "kind": "person",
+      "role": "other",
+      "organization": "DatologyAI",
+      "division": null,
+      "canonical_url": "https://www.datologyai.com/about",
+      "resolution": "resolved",
+      "tavily_query": "Ari Morcos DatologyAI CEO co-founder",
+      "note": "About page lists Co-Founder. Not in the recording. A later tokens& video uses the same talk title with his name. That video is not this World's Fair catalog row."
+    },
+    {
+      "id": "e4",
+      "name": "Jonathan Schwarz",
+      "kind": "person",
+      "role": "other",
+      "organization": "Thomson Reuters",
+      "division": null,
+      "canonical_url": "https://www.datologyai.com/blog/datologyai-and-thomson-reuters-partner-to-advance-domain-ai-models",
+      "resolution": "resolved",
+      "tavily_query": "Thomson Reuters DatologyAI LegalBench mid-training",
+      "note": "Quoted on the 9 April 2026 announcement as Head of AI Research at Thomson Reuters. Not the speaker of this recording."
+    },
+    {
+      "id": "e5",
+      "name": "Varun Singh",
+      "kind": "person",
+      "role": "other",
+      "organization": "Arcee AI",
+      "division": null,
+      "canonical_url": "https://www.arcee.ai/blog/trinity-large",
+      "resolution": "resolved",
+      "tavily_query": "arxiv Trinity Large Arcee 400B DatologyAI",
+      "note": "The recording says the pre-training lead, heard as verun, speaks later the same day. The catalog row xbPriQWXtWM is Varun Singh, Arcee AI, published 2026-07-31. He is not this speaker. Not merged with Lucas Atkins."
+    },
+    {
+      "id": "e6",
+      "name": "Lucas Atkins",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Arcee AI",
+      "division": null,
+      "canonical_url": "https://www.arcee.ai/blog/trinity-large",
+      "resolution": "resolved",
+      "tavily_query": "DatologyAI Arcee Trinity Large case study blog",
+      "note": "Byline on the 27 January 2026 Trinity Large post. Latest ledger line for FWMJQDH3iK0 lists him as a speaker at Arcee AI. He is not the speaker of this recording."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "DatologyAI",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.datologyai.com/about",
+      "resolution": "resolved",
+      "tavily_query": "Ari Morcos DatologyAI CEO co-founder",
+      "note": "The company the talk is about. The recording's heard form is Datlogy. The about page is the company page."
+    },
+    {
+      "id": "o2",
+      "name": "Meta AI Research (FAIR)",
+      "kind": "organization",
+      "division": "FAIR",
+      "parent": "Meta",
+      "canonical_url": "https://www.arimorcos.com",
+      "resolution": "resolved",
+      "tavily_query": "Ari Morcos DatologyAI CEO co-founder",
+      "note": "Prior employer on the personal site. The recording says the scaling paper was written at Meta. FAIR is the site's division name. This talk is not about Meta. FAIR is not a Meta product group from another ledger line."
+    },
+    {
+      "id": "o3",
+      "name": "Arcee AI",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.arcee.ai/blog/trinity-large",
+      "resolution": "resolved",
+      "tavily_query": "DatologyAI Arcee Trinity Large case study blog",
+      "note": "Customer in the recording, heard as rci. Same company as Lucas Atkins in FWMJQDH3iK0 and as Varun Singh's catalog talk xbPriQWXtWM. Different people."
+    },
+    {
+      "id": "o4",
+      "name": "Thomson Reuters",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.datologyai.com/blog/datologyai-and-thomson-reuters-partner-to-advance-domain-ai-models",
+      "resolution": "resolved",
+      "tavily_query": "Thomson Reuters DatologyAI LegalBench mid-training",
+      "note": "Customer for the legal mid-train. Not Thomson Reuters Labs. Earlier catalog talks by Shirsha Chaudhuri and Joel Hron are other speakers."
+    },
+    {
+      "id": "o5",
+      "name": "DeepMind",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.arimorcos.com",
+      "resolution": "resolved",
+      "tavily_query": "Ari Morcos DatologyAI CEO co-founder",
+      "note": "Named on the personal site as a prior employer. Not named in the recording. DeepMind is not Google."
+    }
+  ],
+  "papers": [
+    {
+      "id": "p1",
+      "name": "Beyond neural scaling laws: beating power law scaling via data pruning",
+      "canonical_url": "https://arxiv.org/abs/2206.14486",
+      "resolution": "resolved",
+      "tavily_query": "Beyond neural scaling laws beating power law scaling via data pruning arxiv Morcos"
+    },
+    {
+      "id": "p2",
+      "name": "BeyondWeb: Lessons from Scaling Synthetic Data for Trillion-scale Pretraining",
+      "canonical_url": "https://arxiv.org/abs/2508.10975",
+      "resolution": "resolved",
+      "tavily_query": "BeyondWeb rephrasing synthetic data DatologyAI arxiv"
+    },
+    {
+      "id": "p3",
+      "name": "20/20 Vision Language Models: A Prescription for Better VLMs through Data Curation Alone",
+      "canonical_url": "https://arxiv.org/abs/2605.11405",
+      "resolution": "resolved",
+      "tavily_query": "DatologyAI VLM curation Qwen 145x mammoth blog"
+    },
+    {
+      "id": "p4",
+      "name": "ÜberWeb: Insights from Multilingual Curation for a 20-Trillion-Token Dataset",
+      "canonical_url": "https://arxiv.org/abs/2602.15210",
+      "resolution": "resolved",
+      "tavily_query": "DatologyAI multilingual curation cross-lingual MMLU blog"
+    },
+    {
+      "id": "p5",
+      "name": "Scaling Language Models: Methods, Analysis & Insights from Training Gopher",
+      "canonical_url": "https://arxiv.org/abs/2112.11446",
+      "resolution": "unresolved",
+      "tavily_query": "Gopher language model heuristic filters",
+      "note": "Opened because the cleaning stage is heard as gopher. The abstract does not describe heuristic filters, so the spoken recipe is not identified with this paper."
+    }
+  ]
+}

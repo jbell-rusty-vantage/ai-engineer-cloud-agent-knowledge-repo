@@ -1,0 +1,67 @@
+{
+  "video_id": "_PdK6x7PQNM",
+  "searched": [
+    "knowledge/ledger/videos.jsonl speakers and organizations, latest line per video_id (35 videos)",
+    "knowledge/reports/worlds-fair/",
+    "artifacts/runs/1874bf10-b2ff-4090-9817-fa5a178f23a9/catalog.md organization and title columns",
+    "artifacts/runs/1874bf10-b2ff-4090-9817-fa5a178f23a9/packet/03-organizations.json",
+    "Drive folder _PdK6x7PQNM__data-quality-is-the-compute-multiplier-ari-morcos-datologyai"
+  ],
+  "matches": [
+    {
+      "kind": "organization",
+      "name": "Arcee AI",
+      "organization": "Arcee AI",
+      "division": null,
+      "earlier_video_id": "FWMJQDH3iK0",
+      "earlier_title": "Local Models: Trust, Control, Optimization",
+      "published_on": "2026-08-07",
+      "bundle_or_drive_path": "knowledge/reports/worlds-fair/2026-08-07-FWMJQDH3iK0",
+      "match_basis": "Same company. The ledger speaker there is Lucas Atkins, executive, Arcee AI. He is not Ari Morcos and he is not the pre-training lead this recording points to. The guide names that talk instead of repeating Arcee's local-model panel."
+    },
+    {
+      "kind": "person",
+      "name": "Varun Singh",
+      "organization": "Arcee AI",
+      "division": null,
+      "earlier_video_id": "xbPriQWXtWM",
+      "earlier_title": "The Base Model Is Dead — Varun Singh, Arcee AI",
+      "published_on": "2026-07-31",
+      "bundle_or_drive_path": "catalog row xbPriQWXtWM; ./01-model_foundations_behavior/xbPriQWXtWM__the-base-model-is-dead-varun-singh-arcee-ai/README.md",
+      "match_basis": "Same person and organization as the catalog row the recording says speaks later the same day. No ledger line and no committed worlds-fair bundle for xbPriQWXtWM. Not merged with Lucas Atkins."
+    },
+    {
+      "kind": "organization",
+      "name": "Thomson Reuters",
+      "organization": "Thomson Reuters",
+      "division": null,
+      "earlier_video_id": "kDEvo2__Ijg",
+      "earlier_title": "From Copilot to Colleague: Trustworthy Agents for High-Stakes - Joel Hron, CTO Thomson Reuters",
+      "published_on": "2025-07-23",
+      "bundle_or_drive_path": "catalog row kDEvo2__Ijg",
+      "match_basis": "Same company, different speaker. Joel Hron's keynote is not this legal mid-train. Thomson Reuters Labs is a different catalog organization string on xq9sz5MksVI (Shirsha Chaudhuri, 2025-04-23). This talk is not that labs talk. No ledger line for either earlier id."
+    }
+  ],
+  "non_matches": [
+    {
+      "name": "Ari Morcos",
+      "reason": "No other catalog title, no ledger speaker, and no committed bundle uses Ari Morcos or the spoken form Ari Marcos. The only catalog organization-column match for DatologyAI is this video."
+    },
+    {
+      "name": "Bogdan Gaza",
+      "reason": "About page only. No catalog title and no ledger speaker."
+    },
+    {
+      "name": "Matthew Leavitt",
+      "reason": "About page only. No catalog title in this Drive catalog and no ledger speaker. A shared company with Ari Morcos is not a second talk in this catalog."
+    },
+    {
+      "name": "Meta AI Research (FAIR)",
+      "reason": "Prior employer on the personal site. The recording says Meta. No latest ledger organization is FAIR or Meta. FAIR is not treated as another Meta division from a different talk."
+    },
+    {
+      "name": "DeepMind",
+      "reason": "Named on the personal site. Not in the recording. DeepMind is not Google. No ledger speaker match."
+    }
+  ]
+}
