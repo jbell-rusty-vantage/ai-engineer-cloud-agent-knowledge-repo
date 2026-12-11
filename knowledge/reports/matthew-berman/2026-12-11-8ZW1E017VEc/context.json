@@ -1,0 +1,84 @@
+{
+  "video_id": "8ZW1E017VEc",
+  "oldest_first_index": 37,
+  "published_on": "2023-04-15",
+  "published_on_basis": "Watch-page metadata datePublished is 2023-04-15T11:08:38-07:00. That offset is the UTC instant 2023-04-15T18:08:38Z, and the UTC calendar date is the same day. uploadDate is the same timestamp. The markdown header shows Uploaded at 2023-04-15 and a blank Published at line. The scrape metadata includes timezone America/New_York. published_on follows the datePublished offset. Storage created_at is not used. The LLaMA post date is February 24, 2023. The talk PDF states a 2022 founding year and a 2023 citation year. The GPT-4 PDF says to cite the work as OpenAI (2023) and does not print a full publication date. None of those dates is published_on.",
+  "watch_title": "GPT4All Story, Fine-Tuning, Model Bias, Centralization Risks, AGI (Andriy Mulyar)",
+  "channel": "Matthew Berman",
+  "queries": [
+    "Nomic AI official site Atlas GPT4All Andriy Mulyar",
+    "EleutherAI GPT-J 6B model card Apache-2.0 The Pile",
+    "LLaMA license Meta noncommercial GPL Facebook research weights",
+    "OpenAI GPT-4 technical report competitive reasons dataset method section",
+    "Meta AI LLaMA blog noncommercial license research use cases February 2023"
+  ],
+  "search_count": 5,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=8ZW1E017VEc",
+      "role": "watch page",
+      "capture": "captures/youtube.md",
+      "sha256": "452c1365c1b75d758c94104ac0731e3d89ef8797b842382a52fe877fa0e7b87e"
+    },
+    {
+      "url": "https://aclanthology.org/2023.nlposs-1.28.pdf",
+      "role": "NLP-OSS talk PDF naming Nomic's founders and products",
+      "capture": "captures/nomic-talk.md",
+      "sha256": "7ebcc7d2cca7fac1070072f36be23dbfcaeeb232bb172f45ded848b2efcba756"
+    },
+    {
+      "url": "https://huggingface.co/EleutherAI/gpt-j-6B",
+      "role": "GPT-J model card",
+      "capture": "captures/gpt-j.md",
+      "sha256": "0bec3f23747d28d79e85ef0337c98e7f8cddcddc1820c0fb40e835b20a93fe2a"
+    },
+    {
+      "url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+      "role": "LLaMA announcement",
+      "capture": "captures/llama.md",
+      "sha256": "88dbe829d8aed66cd6cc85316cc291766f30a171deabd3937aa188c8c31bae12"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4.pdf",
+      "role": "GPT-4 technical report",
+      "capture": "captures/gpt4.md",
+      "sha256": "303ab06774fa9052ea48c7bf2fa7e68cc15a3c42a16da4a8848df42e0272ed16"
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://home.nomic.ai/",
+    "https://gpt4all.io/index.html",
+    "https://github.com/nomic-ai/gpt4all",
+    "https://github.com/facebookresearch/llama/blob/main/MODEL_CARD.md",
+    "https://pile.eleuther.ai/",
+    "https://forwardfuture.ai/",
+    "https://bit.ly/44TC45V"
+  ],
+  "supports": [
+    "c675",
+    "c676",
+    "c682",
+    "c684",
+    "c694",
+    "c700"
+  ],
+  "contradicts": [
+    "c697",
+    "c706"
+  ],
+  "leaves_open": [
+    "c27",
+    "c104",
+    "c311",
+    "c330",
+    "c507",
+    "c556",
+    "c584",
+    "c669",
+    "c678",
+    "c707"
+  ],
+  "notes": "Five Tavily searches and five Firecrawl opens. One open is the watch page. Snippets were leads until the page was opened. The company homepage named in the description was not opened. The opened company-side page is the one-page NLP-OSS talk PDF. The model card states apache-2.0 and EleutherAI, not Luther AI. The LLaMA post states a noncommercial research license, not GPL. The GPT-4 PDF withholds dataset construction and training method for competitive and safety reasons, and the file's scrape page count is 100."
+}
