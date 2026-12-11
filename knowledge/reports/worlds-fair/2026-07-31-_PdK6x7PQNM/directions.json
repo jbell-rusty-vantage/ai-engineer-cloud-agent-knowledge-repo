@@ -1,0 +1,23 @@
+{
+  "video_id": "_PdK6x7PQNM",
+  "directions": [
+    {
+      "category_code": "ai_data_engineering",
+      "question": "What do DatologyAI's own research pages state about curation, rephrasing, multilingual mix, and the Arcee data mix, as distinct from the figures the 2026-07-31 recording states?",
+      "entity_ids": ["e1", "o1", "o3", "p2", "p3", "p4"],
+      "depends_on": []
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "question": "What does the NeurIPS 2022 data-pruning paper state about scaling, and what does its metric-score repository actually contain?",
+      "entity_ids": ["e1", "o2", "p1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What does DatologyAI's April 2026 Thomson Reuters announcement state about mid-training and the post-training delta, compared with the recording?",
+      "entity_ids": ["o4", "e4"],
+      "depends_on": []
+    }
+  ]
+}
