@@ -1,0 +1,11 @@
+{
+  "library_id": "/huggingface/datasets",
+  "library_name": "Hugging Face Datasets",
+  "query": "load_dataset from datasets how to load a hub dataset",
+  "version": "main",
+  "section": "Load a dataset from the Hub with load_dataset",
+  "setup_excerpt": "from datasets import load_dataset\ndataset = load_dataset(\"username/dataset_name\")",
+  "configuration_excerpt": "The dataset identifier is the repository name.",
+  "absent": false,
+  "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS API search with CONTEXT7_API_KEY returned /huggingface/datasets. The context call used libraryId /huggingface/datasets and did not print the key. The docs source is docs/source/upload_dataset.mdx on the main branch, so the version is main rather than a release tag. The APEX README example was not copied from these docs. It was copied from README commit 602aae2. Context7 does not establish the paper, the 24.0 percent score, or what the speaker said."
+}

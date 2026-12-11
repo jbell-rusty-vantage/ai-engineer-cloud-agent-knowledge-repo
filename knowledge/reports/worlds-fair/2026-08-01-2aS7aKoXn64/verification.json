@@ -1,0 +1,46 @@
+{
+  "video_id": "2aS7aKoXn64",
+  "verifier": "bundle-verifier",
+  "accepted_claim_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c6",
+    "c7",
+    "c8",
+    "c10",
+    "c11",
+    "c12",
+    "c17"
+  ],
+  "rejected": [
+    {
+      "claim_id": "c5",
+      "reason": "The recording supports the scalar-versus-binary definition, the 50 percent threshold with a 16-hour human example, model units of tokens, steps, and tool calls, a GPT example of 500,000 tokens, a later million-token trajectory tied to a larger context window or a better compaction endpoint, the Excel formatting task a model might script, and noisy estimates for the top 10 percent, 1 percent, and 0.1 percent of humans. It does not say Claude. The token-efficiency comparison is between the heard form of Codex and cloud models."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The recording supports 15 human hours on a 50-task sample, models still struggling, the score called mean five, GDPval plus the heard toolbench name plus Apex sitting below a long-horizon hour bar, saturation, a narrow Excel finance slice and an investment-banking Apex slice missing credit, debt, and risk, and rubric QA covering gold, no-op, variance, coverage, and expert agreement. The homepage has no 15-hour figure. The 57 percent sentence is the recording's reading of Apex investment-banking pass at one, not the paper's Pass@1. The rubric sentence is not supported: the recording says 20 subcriteria and 10 subcriteria per criterion, not 20 criteria and 10 subcriteria per criterion."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The README at commit 602aae289ba9f4b74c27635e6f3a1738b000e5be supports 480 tasks, 160 per job, 33 worlds, a mean of 4.06 criteria with a range of 1 to 10, investment-banking average estimated hours of 1.36, a benchmark total of 1.82 hours, Pass@1 as the probability that a uniformly sampled task passes all criteria in a single run, an investment-banking Pass@1 maximum of 27.3 percent for GPT-5 and GPT-5.2, no 57 percent figure, the Archipelago link, and the load_dataset example. It calls the set a benchmark for evaluating agents and licenses it CC-BY 4.0. It does not forbid training use."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The recording does not name a framework, a package, or a large-company agent fleet, and the homepage does not state that stack. The observability tool, GitHub CI/CD, the AWS log tool, and a database are introduced as the long-horizon tool set. The deployment-failure example names GitHub CI/CD logs and the AWS logs. It does not place the observability tool and the database inside that one example."
+    }
+  ],
+  "snippet_sn1": {
+    "status": "accepted",
+    "reason": "The How to load the dataset section of mercor/apex-agents README at commit 602aae289ba9f4b74c27635e6f3a1738b000e5be contains this block: load_dataset import, load_dataset(\"mercor/apex-agents\") with the org/name comment, print(ds), and print of the train row keys. The blob page and the dataset card at that revision match the snippet body. The raw resolve URL returned 401."
+  },
+  "parent_applied": {
+    "c5": "Restated the token-efficiency comparison as cloud models. The recording does not say Claude.",
+    "c9": "Restated the rubric as 20 subcriteria and 10 subcriteria per criterion. The 15-hour sample and the 57 percent reading stay provisional transcript claims.",
+    "c13": "Removed the training prohibition. The pinned README does not contain it.",
+    "c18": "Separated the general tool list from the deployment-failure example, which names GitHub CI/CD logs and AWS logs."
+  },
+  "notes": "Catalog row Published is 2026-08-01. The YouTube page lists upload and publication 2026-08-01 and length 21:14. Storage created_at for the transcript object is 2026-08-15T04:00:22.837Z. The abstract at arXiv:2503.14499 says about 50 minutes and does not name a code repository. The METR post says measurements above 16 hours are unreliable, the figure caption gives Claude 3.7 Sonnet about one hour, and it links github.com/METR/eval-analysis-public and github.com/METR/vivaria. The GDPval announcement has 1,320 tasks, 220 gold tasks, five finance occupations, and is not Excel-only. arXiv:2601.14242 gives Gemini 3 Flash 24.0 percent and n=480 and does not contain 57 percent. The recording's 57 percent is not that Pass@1. The Y Combinator page lists Rayan Garg as CEO, Gurvir Singh as CTO, Tanmay Sharma as CPO, Head of Product at DeepSilicon, team size 7, and the Operator 43 percent and 7x result. The homepage has no 15-hour figure and no repository. Context7 MCP returned a monthly quota error; the HTTPS docs query for /huggingface/datasets on main returned load_dataset(\"username/dataset_name\") and no APEX scores. c14, c15, and c16 were not opened as new searches. The homepage and the Y Combinator page still do not link a code repository or name a customer, and the Operator result is the memory-layer launch, which the recording does not mention."
+}

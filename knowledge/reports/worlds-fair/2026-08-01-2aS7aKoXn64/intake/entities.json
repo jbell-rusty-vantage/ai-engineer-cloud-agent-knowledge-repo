@@ -1,0 +1,200 @@
+{
+  "video_id": "2aS7aKoXn64",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Rayan Garg",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Theta Software",
+      "division": null,
+      "canonical_url": "https://www.ycombinator.com/founders/537913-rayan-garg",
+      "resolution": "resolved",
+      "tavily_query": "Rayan Garg Theta Software CEO co-founder",
+      "note": "Speaker. The recording says co-founder and CEO and founding engineer on ternary models. The Y Combinator company page lists Rayan Garg as Founder/CEO and says he was Head of Product at DeepSilicon. The titles are not the same. Catalog organization is Theta Software Inc."
+    },
+    {
+      "id": "e2",
+      "name": "Gurvir Singh",
+      "kind": "person",
+      "role": "engineer",
+      "organization": "Theta Software",
+      "division": null,
+      "canonical_url": "https://www.ycombinator.com/founders/1962783-gurvir-singh",
+      "resolution": "resolved",
+      "tavily_query": "Gurvir Singh Theta Software CTO",
+      "note": "The recording's CTO does not spell this name. The closer says Gver. The Y Combinator page lists one CTO, Gurvir Singh, Founder/CTO, and says he built distributed ML systems at Cornell on post-training and RL. Role plus that single CTO listing is the match. A shared surname would not be enough. He is not Tanmay Sharma."
+    },
+    {
+      "id": "e3",
+      "name": "Tanmay Sharma",
+      "kind": "person",
+      "role": "other",
+      "organization": "Theta Software",
+      "division": null,
+      "canonical_url": "https://www.ycombinator.com/founders/1027108-tanmay-sharma",
+      "resolution": "resolved",
+      "tavily_query": "Theta Software Inc co-founder CTO long horizon environments",
+      "note": "Not a speaker in this recording. Y Combinator lists him as Founder/CPO. The page says he built browser agents at MultiOn. He is not merged with the CTO."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Theta Software",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://thetasoftware.com/",
+      "resolution": "resolved",
+      "tavily_query": "Theta Software github RL environments thetasoftware.com",
+      "note": "Catalog organization column is Theta Software Inc. Y Combinator lists legal-style company Theta, Spring 2025, San Francisco, team size 7. Homepage sells simulation environments for long-horizon work. Not a mega-company division."
+    },
+    {
+      "id": "o2",
+      "name": "DeepSilicon",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com/deepsilicon/Sila",
+      "resolution": "resolved",
+      "tavily_query": "deepsilicon ternary models official site",
+      "note": "Prior employer, not the talk's company. The recording is heard as Deep Silken and ternary models. The Y Combinator team blurb says DeepSilicon. A Hacker News launch describes ternary transformers. The GitHub repository Sila says the ternary implementation will be released later. DeepSilicon is not Theta."
+    },
+    {
+      "id": "o3",
+      "name": "METR",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/",
+      "resolution": "resolved",
+      "tavily_query": "METR measuring AI ability to complete long tasks time horizon arxiv",
+      "note": "Named in the recording as meter. The blog is the time-horizon post."
+    },
+    {
+      "id": "o4",
+      "name": "OpenAI",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://openai.com/index/gdpval/",
+      "resolution": "resolved",
+      "tavily_query": "GDPval OpenAI benchmark arxiv finance",
+      "note": "Publisher of GDPval. The recording says GDP val. OpenAI is not Theta."
+    },
+    {
+      "id": "o5",
+      "name": "Mercor",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://arxiv.org/abs/2601.14242",
+      "resolution": "resolved",
+      "tavily_query": "APEX-Agents Mercor benchmark investment banking",
+      "note": "Publisher of APEX-Agents. The recording says Apex agents."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "l1",
+      "name": "datasets",
+      "kind": "library",
+      "canonical_url": "https://github.com/huggingface/datasets",
+      "resolution": "resolved",
+      "tavily_query": "huggingface datasets load_dataset",
+      "note": "Named by the APEX-Agents README load example. Not named in the recording."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "Mercor-Intelligence/archipelago",
+      "kind": "repository",
+      "canonical_url": "https://github.com/Mercor-Intelligence/archipelago",
+      "resolution": "resolved",
+      "tavily_query": "github Archipelago APEX-Agents Mercor",
+      "note": "Named on the APEX-Agents dataset README as the execution harness. Not a Theta repository."
+    },
+    {
+      "id": "r2",
+      "name": "METR/eval-analysis-public",
+      "kind": "repository",
+      "canonical_url": "https://github.com/METR/eval-analysis-public",
+      "resolution": "resolved",
+      "tavily_query": "METR measuring AI ability to complete long tasks time horizon arxiv",
+      "note": "Linked from the METR time-horizon post as analysis code."
+    },
+    {
+      "id": "r3",
+      "name": "METR/vivaria",
+      "kind": "repository",
+      "canonical_url": "https://github.com/METR/vivaria",
+      "resolution": "resolved",
+      "tavily_query": "METR vivaria infrastructure",
+      "note": "Linked from the same METR post as infrastructure."
+    }
+  ],
+  "papers": [
+    {
+      "id": "p1",
+      "name": "Measuring AI Ability to Complete Long Software Tasks",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2503.14499",
+      "resolution": "resolved",
+      "tavily_query": "METR measuring AI ability to complete long tasks time horizon arxiv",
+      "note": "arXiv 2503.14499. The recording describes the 50 percent human-time idea and does not cite the id."
+    },
+    {
+      "id": "p2",
+      "name": "GDPval",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2510.04374",
+      "resolution": "resolved",
+      "tavily_query": "GDPval OpenAI benchmark arxiv finance",
+      "note": "arXiv 2510.04374. The recording says GDP val."
+    },
+    {
+      "id": "p3",
+      "name": "APEX-Agents",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2601.14242",
+      "resolution": "resolved",
+      "tavily_query": "APEX-Agents Mercor benchmark investment banking",
+      "note": "arXiv 2601.14242. The recording says Apex agents."
+    }
+  ],
+  "models": [],
+  "products": [
+    {
+      "id": "b1",
+      "name": "GDPval",
+      "kind": "benchmark",
+      "canonical_url": "https://openai.com/index/gdpval/",
+      "resolution": "resolved",
+      "tavily_query": "GDPval OpenAI benchmark arxiv finance",
+      "note": "Heard as GDP val or GDP valer."
+    },
+    {
+      "id": "b2",
+      "name": "APEX-Agents",
+      "kind": "benchmark",
+      "canonical_url": "https://huggingface.co/datasets/mercor/apex-agents",
+      "resolution": "resolved",
+      "tavily_query": "APEX-Agents Mercor benchmark investment banking",
+      "note": "Heard as Apex agents, with an investment-banking section."
+    },
+    {
+      "id": "b3",
+      "name": "toolbench",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "ToolBench finance benchmark GDPval OR APEX hours",
+      "note": "Heard once, grouped with GDPval and APEX agents. Not identified with BankerToolBench or with the Qin tool-use ToolBench. Those remain candidates, not a match."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [],
+  "case_studies": []
+}
