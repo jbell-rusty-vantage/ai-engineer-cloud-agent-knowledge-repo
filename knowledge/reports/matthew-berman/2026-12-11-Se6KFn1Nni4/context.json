@@ -1,0 +1,104 @@
+{
+  "video_id": "Se6KFn1Nni4",
+  "oldest_first_index": 34,
+  "published_on": "2023-04-11",
+  "published_on_basis": "Watch-page metadata datePublished is 2023-04-11T08:07:20-07:00. That offset is the UTC instant 2023-04-11T15:07:20Z, and the UTC calendar date is the same day. uploadDate is the same timestamp. The markdown header shows Uploaded at 2023-04-11 and a blank Published at line. The scrape metadata includes timezone America/New_York. published_on follows the datePublished offset. Storage created_at is not used. The paper sentences are from the v1 PDF, dated Fri, 7 Apr 2023 01:55:19 UTC on the abs page. The abs page says the current revision is v2, Sun, 6 Aug 2023 00:21:19 UTC, which is after published_on. The description's unversioned PDF URL was not opened.",
+  "watch_title": "Fully Autonomous NPCs 🤯 - Putting \"Open World\" To Shame (ChatGPT-Powered)",
+  "channel": "Matthew Berman",
+  "queries": [
+    "\"Generative Agents: Interactive Simulacra of Human Behavior\" arxiv",
+    "reverie herokuapp arxiv_demo generative agents Smallville",
+    "Generative Agents Smallville 25 agents Stanford Google authors memory stream"
+  ],
+  "search_count": 3,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=Se6KFn1Nni4",
+      "role": "watch page",
+      "capture": "captures/youtube.md",
+      "sha256": "f6e2aed479f80b0d3fa741a72a53afc6326e15e17afe4a4254f3e126739d239c"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.03442",
+      "role": "arXiv abstract and version history",
+      "capture": "captures/arxiv-abs.md",
+      "sha256": "2cdad4d4c3eaca39218f9e77463d1f0d13bda02bdfb1ca7d67e5c5371c047440"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.03442v1",
+      "role": "v1 PDF, the revision dated before published_on",
+      "capture": "captures/arxiv-v1.md",
+      "sha256": "b578478c95e257af30f6b7c263775737e47078862d897efd6e9bcec73f1ab3d7"
+    },
+    {
+      "url": "https://reverie.herokuapp.com/arXiv_Demo/",
+      "role": "demo named in the description and the v1 footnote",
+      "capture": "captures/demo.md",
+      "sha256": "0906db352ae0c7366898b007cb102cdea5922fe7b593898858d07a7ce710fa54"
+    }
+  ],
+  "open_count": 4,
+  "supports": [
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c25",
+    "c26",
+    "c28",
+    "c31",
+    "c33",
+    "c34",
+    "c35",
+    "c36",
+    "c39",
+    "c40",
+    "c44",
+    "c45",
+    "c46",
+    "c47",
+    "c48",
+    "c51",
+    "c52",
+    "c53",
+    "c57",
+    "c62",
+    "c63",
+    "c64",
+    "c67",
+    "c74",
+    "c75",
+    "c76",
+    "c77",
+    "c80",
+    "c81",
+    "c82",
+    "c90",
+    "c91",
+    "c96",
+    "c98",
+    "c100",
+    "c112"
+  ],
+  "contradicts": [
+    "c12",
+    "c27",
+    "c68",
+    "c69",
+    "c71",
+    "c72",
+    "c83",
+    "c87",
+    "c104",
+    "c108",
+    "c116",
+    "c117"
+  ],
+  "leaves_open": [
+    "c7",
+    "c30",
+    "c116",
+    "c117"
+  ],
+  "notes": "Supports means an opened page states a sentence the caption is reading or a field the caption names. Contradicts means the opened page's string is not the value he states: Chachi PT versus ChatGPT and gpt3.5-turbo, planned versus plan, us customers versus his customers, the compressed John Lin paragraph versus the named people, the paint directive versus the election directive, friends versus Mei and Eddy, the two-degree chain versus Figure 9's extracted text, and hirokuapp versus herokuapp. c116 and c117 are also left open because the retrieved demo is the 6:00:30 AM replay frame, and the page has play and pause, so the later frame he describes was not the frame retrieved. c30 stays open: he says they may have used rimworld, and the v1 PDF does not name RimWorld. c7 stays open: no opened page defines simulacra. Search snippets were not used as facts. Snippets named github.com/joonspk-research/generative_agents. That repository was not opened. The description links https://forwardfuture.ai/ and https://bit.ly/44TC45V were not opened. Three Tavily searches and four Firecrawl opens were used, inside the cap of five and five."
+}
