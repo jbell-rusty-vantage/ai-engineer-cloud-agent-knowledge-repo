@@ -1,0 +1,11 @@
+{
+  "library_id": "/websites/modelcontextprotocol_io_specification_2025-06-18",
+  "library_name": "Model Context Protocol",
+  "query": "Tools section servers declare tools capability tools/list",
+  "version": "2025-06-18",
+  "section": "Tools > Capabilities",
+  "setup_excerpt": "Servers that support tools MUST declare the tools capability:\n\n{\n  \"capabilities\": {\n    \"tools\": {\n      \"listChanged\": true\n    }\n  }\n}",
+  "configuration_excerpt": "listChanged indicates whether the server will emit notifications when the list of available tools changes.",
+  "absent": false,
+  "note": "Context7 MCP resolve-library-id for Model Context Protocol returned Monthly quota exceeded. The HTTPS search was used and the key was not written. It returned /websites/modelcontextprotocol_io_specification_2025-06-18, /modelcontextprotocol/modelcontextprotocol, /websites/modelcontextprotocol_io_specification_2025-11-25, /websites/modelcontextprotocol_io_specification_2026-07-28, and /llmstxt/modelcontextprotocol_io_llms-full_txt. The chosen id is the 2025-06-18 specification snapshot that matches the captured tools page. The other ids were not queried. Exploit libraries were not searched. The context call did not pass a version parameter; this library id listed no versions, and every returned source is under /specification/2025-06-18/, so the version is 2025-06-18. Returned headings include tools/list, Tools > Capabilities, and Protocol Messages > Listing Tools. The section is Tools > Capabilities. The setup sentence is the protocol requirement that a server declare the tools capability. The get_weather example under tools/list was not copied. Context7 does not establish a paper, a case study, revenue, or what the speaker said."
+}

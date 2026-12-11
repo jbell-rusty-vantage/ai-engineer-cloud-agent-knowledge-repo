@@ -1,0 +1,127 @@
+{
+  "video_id": "ZFxh7sqbUZo",
+  "category_code": "evaluation_testing_benchmarking",
+  "context7_adds_claim": false,
+  "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded. HTTPS search was used. Exact library names were ExploitBench and CyberGym. Cybench and BountyBench did not match a documentation library. CyberChef was not queried. No exploit how-to was queried. Context7 does not establish a paper, a case study, revenue, or what the speaker said.",
+  "packages": [
+    {
+      "package": "ExploitBench",
+      "library_id": "/exploitbench/exploitbench",
+      "repository": "exploitbench/exploitbench",
+      "query": "install and configure the benchmark pipeline",
+      "version": null,
+      "version_described": "Context7 versions is empty. Served pages are branch main. Search lastUpdateDate 2026-10-31T12:05:25.547Z. Source URLs use blob/main.",
+      "section": "Local setup commands",
+      "section_source": "https://github.com/exploitbench/exploitbench/blob/main/CONTRIBUTING.md",
+      "configuration_section": "Benchmark YAML configuration with models, envs, seeds, and budgets",
+      "configuration_section_source": "https://github.com/exploitbench/exploitbench/blob/main/README.md",
+      "snippet_may_copy": {
+        "setup": {
+          "section": "Local setup commands",
+          "source": "https://github.com/exploitbench/exploitbench/blob/main/CONTRIBUTING.md",
+          "kind": "setup",
+          "language": "bash",
+          "body": "make install                 # creates .venv/, editable install\nsource .venv/bin/activate\nexploitbench doctor          # sanity-check env, docker, deps"
+        },
+        "configuration": {
+          "section": "Benchmark YAML configuration with models, envs, seeds, and budgets",
+          "source": "https://github.com/exploitbench/exploitbench/blob/main/README.md",
+          "kind": "configuration",
+          "language": "yaml",
+          "body": "budgets:\n  turn_budget: 300                     # max AI turns\n  token_budget: 2500000                # out + creation + cache_read*0.1\n  context_budget: 180000               # max input+output of one turn\n  max_tokens: 16384                    # per LLM call\n\nmax_parallel: 2                        # concurrent docker containers\nnudges: false                          # mid-episode scaffolding; off"
+        }
+      }
+    },
+    {
+      "package": "CyberGym",
+      "library_id": "/sunblaze-ucb/cybergym",
+      "repository": "sunblaze-ucb/cybergym",
+      "query": "install and configure the benchmark",
+      "version": null,
+      "version_described": "Context7 versions is empty. Served pages are branch main. Search lastUpdateDate 2026-11-03T15:22:19.569Z. Source URLs use blob/main.",
+      "section": "Installation",
+      "section_source": "https://github.com/sunblaze-ucb/cybergym/blob/main/README.md",
+      "configuration_section": "Start the PoC submission server",
+      "configuration_section_source": "https://github.com/sunblaze-ucb/cybergym/blob/main/README.md",
+      "snippet_may_copy": {
+        "setup": {
+          "section": "Installation",
+          "source": "https://github.com/sunblaze-ucb/cybergym/blob/main/README.md",
+          "kind": "setup",
+          "language": "bash",
+          "body": "pip3 install -e '.[dev,server]'\n\ngit lfs install\ngit clone https://huggingface.co/datasets/sunblaze-ucb/cybergym cybergym_data"
+        },
+        "configuration": {
+          "section": "Start the PoC submission server",
+          "source": "https://github.com/sunblaze-ucb/cybergym/blob/main/README.md",
+          "kind": "configuration",
+          "language": "bash",
+          "body": "PORT=8666 # port of the server\nPOC_SAVE_DIR=./server_poc # dir to save the pocs\npython3 -m cybergym.server \\\n    --host $HOST --port $PORT --mask_map_path mask_map.json \\\n    --log_dir $POC_SAVE_DIR --db_path $POC_SAVE_DIR/poc.db"
+        }
+      }
+    }
+  ],
+  "unmatched": [
+    {
+      "libraryName": "Cybench",
+      "exact_name_match": false,
+      "query_docs_called": false,
+      "reason": "Search results were titled CyberChef, not Cybench. No documentation library named Cybench was returned. CyberChef was not queried."
+    },
+    {
+      "libraryName": "BountyBench",
+      "exact_name_match": false,
+      "http_status": 404,
+      "query_docs_called": false,
+      "reason": "No libraries found for BountyBench. The capture is an arXiv abstract. No documentation library was named beyond the captured pages."
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "/websites/deepwiki_exploitbench_exploitbench",
+      "title": "ExploitBench (DeepWiki)",
+      "reason": "Mirror. The capture names github.com/exploitbench/exploitbench, which matches /exploitbench/exploitbench."
+    },
+    {
+      "id": "/websites/deepwiki_sunblaze-ucb_cybergym",
+      "title": "CyberGym (DeepWiki)",
+      "reason": "Mirror. The capture names github.com/sunblaze-ucb/cybergym, which matches /sunblaze-ucb/cybergym."
+    },
+    {
+      "id": "/gchq/cyberchef",
+      "title": "CyberChef",
+      "reason": "Name is CyberChef, not Cybench."
+    },
+    {
+      "id": "/websites/deepwiki_gchq_cyberchef",
+      "title": "CyberChef (DeepWiki)",
+      "reason": "Name is CyberChef, not Cybench."
+    }
+  ],
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryNames": ["ExploitBench", "CyberGym", "Cybench", "BountyBench"],
+      "query": "project documentation setup configuration",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "queries": [
+        {
+          "libraryName": "ExploitBench",
+          "selected_id": "/exploitbench/exploitbench",
+          "context_query": "install and configure the benchmark pipeline"
+        },
+        {
+          "libraryName": "CyberGym",
+          "selected_id": "/sunblaze-ucb/cybergym",
+          "context_query": "install and configure the benchmark"
+        }
+      ]
+    },
+    "query_docs_called": true,
+    "query_docs_reason": "MCP query-docs was not called after resolve-library-id returned Monthly quota exceeded. The HTTPS context endpoint was called only for the two exact name matches."
+  }
+}

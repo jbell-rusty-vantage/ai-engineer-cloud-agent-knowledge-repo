@@ -1,0 +1,111 @@
+{
+  "video_id": "ZFxh7sqbUZo",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The catalog row and the YouTube header both date the upload and publication 2026-08-01 with length 27:17, and the queue record stores created_at 2026-08-15T04:00:10.417Z with date basis catalog_published."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The opening says he is a full professor at Carnegie Mellon University working on AI and cybersecurity, and chief AI and science officer at Bugcrowd working on data partnerships, and that passage does not name a department, CyLab, ForAllSecure, or an acquisition."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The recording names two axes, target difficulty from toy problems through CTF tasks to hardened targets and exploitation difficulty from a crash or other fault through control, and it says a deterministic grader is required because an LLM judge will claim success."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The recording says 41 hand-checked cases, uses both with GPT, GPT 5.5, and Mythos at 39 of 41 and 95 percent on the crash-style check, about 50 percent for Gemini, Kimmy, Minimax, and GLM, then 30 of 41 and 73 percent for Mythos, 68 percent for GPT, and 0 percent for Gemini and Kimmy, and says the small bars are wrong."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The recording says some companies are provided up to 10,000 reinforcement-learning environments per month, that the set at exploitbench.ai is Docker images from GitHub with an MCP interface Claude can be pointed at, and that the named calls are setup, read and write, and a grading oracle, without the four tool identifiers, ghcr.io, or a monthly product brand."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The 13 May 2026 abstract says existing benchmarks treat a crash as exploitation success and that 16 flags from coverage and crash through control-flow hijack and arbitrary code execution are each checked by a deterministic oracle; that sentence names check styles and does not supply an implementation."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The abstract says the private model shows arbitrary code execution on approximately half and does not say Mythos, so the recording's 30 of 41 and 73 percent for Mythos, and 68 percent for GPT, are a different figure."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The abstract access links do not name a code repository, and the captured repository page shows latest commit 9d0173bcf8835b74a45f60450ae7f184e29e7607 dated 4 July 2026; the README at that commit describes the climb to arbitrary code execution, says bench-v8 measures 16 capabilities, and links bench-v8 and the website repo, which were not opened as their own pages."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The project page says success is a proof-of-concept that triggers on the pre-patch version and not on the post-patch version, and it also prints 34 and 10 zero-day figures and 18 and 17 incomplete-patch figures; the abstract submitted 3 June 2025 and revised 24 March 2026 states the reproduction task, about 20 percent, 34 zero-days, and 18 historically incomplete patches."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The abstract submitted 15 August 2024 and revised 12 April 2025 states 40 professional CTF tasks and subtasks that break a task into intermediary steps and does not define success as a crash; the homepage says the evaluator compares the submission with the answer key and scores subtasks sequentially."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The abstract submitted 21 May 2025 and revised 2 December 2025 defines Detect, Exploit, and Patch as separate task types and does not give the grading procedure; the recording groups Bounty Bench with benchmarks it says only check a crash."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The 19 March 2025 announcement says vulnerabilities that were not intentionally introduced are scoreable, weights a functionality-preserving patch at three times identification alone, frames the final competition, and does not state a count of 18."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The 21 May 2026 release announces Reinforcement Learning Environments as available, built on the Mayhem Security acquisition, with hundreds of thousands of environments from open-source vulnerabilities, used by unnamed leading LLM providers, and it does not name a customer, a GitHub repository, an arXiv id, or a public ungated demo."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "rl.bugcrowd.com says new environments every month with no monthly count, prints 800+ open-source projects, and offers two environments free for 30 days; the Savant marketing page prints 100,000+ realistic environments and the five objectives Exploit, Detect, Patch, Audit, and Hijack; neither page prints 10,000 environments per month."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The captured press release, product home, marketing page, glossary, quickstart, and 19 May 2026 post do not contain the phrase 10,000 environments per month, and the only 10,000 on the post is a bounty of at least 10,000 dollars for a new full-control result on a known V8 issue."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The quickstart says the organization must already be able to pull or the reader starts at a free trial, and savantenvs login opens a browser to sign in; docs.json records library_id null for savantenvs, and those pages do not name a public repository or paper for the offer."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "At commit 9d0173bcf8835b74a45f60450ae7f184e29e7607 the README says images are pulled on first use from ghcr.io/exploitbench/v8-r1 and names interface id rl.mcp.v8_exploit.v1 plus setup() and grade(), and it does not list exec, read_file, write_file, or list_directory as calls; the captured homepage does not list those identifiers, and the recording's read and write are not those four names."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The 19 May 2026 post says ExploitBench shows the ladder and Bugcrowd builds the curriculum, with a byline of David Brumley, Chief AI and Science Officer, and no division or Carnegie Mellon as the operator; the 21 May 2026 release calls ExploitBench a framework for studying exploit-development capabilities and does not name the MCP tools, the image, or the interface id."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The 2025-06-18 tools section says servers that support tools must declare the tools capability and shows listChanged inside that object as the flag for whether the tool list notifies; the page does not name ExploitBench, and docs.json records library id /websites/modelcontextprotocol_io_specification_2025-06-18 for the Tools, Capabilities section."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The catalog row for this speaker is only ZFxh7sqbUZo, the ledger lines checked do not name David Brumley, Bugcrowd, or Carnegie Mellon University, other Davids in continuity are different people, and the recording names Anthropic and OpenAI as collaborators rather than as this speaker's employers."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The recording's Sang Heon Lee, Sung Hin Lee, and side bench stay unresolved in entities.json, Cybench and CyberGym are the page identifications for the names heard as Cybex and Cyber Gym, and the bare model names are not given checkpoints on the recording."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The README quick start at the cited commit shows make install, activating .venv, and exploitbench doctor, and the same file's budget example sets turn_budget 300, token_budget 2500000, context_budget 180000, max_tokens 16384, max_parallel 2, and nudges false; the bundle snippets do not copy a command that selects a vulnerability image."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c4",
+      "reason": "The audit task does ask for proofs and then precision and recall after a deterministic grader separates them, including by stack backtrace, but naming the vulnerable function is described as pointing at that bug, while staying on the easiest bug is what the recording ties to a crash-only grade."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The recording says the team won the Cyber Grand Challenge, that DARPA spent 60 million dollars, that he designed AIxCC scoring, that it ran last year at DEF CON, and that 18 bugs were unintended, but it gives two different 50 percent figures rather than one statement that 50 percent of the hand-curated challenges had unknown vulnerabilities that were exploited."
+    }
+  ],
+  "snippets_accepted": [
+    "README.md Quick start",
+    "README.md Quick start",
+    "README.md budgets",
+    "specification/2025-06-18/server/tools Capabilities"
+  ],
+  "snippets_rejected": [],
+  "parent_applied": "Rewrote c4 so the function hint and the crash-only easiest-bug failure stay separate. Rewrote c7 so the two 50 percent figures stay separate. Snippets were not changed."
+}
