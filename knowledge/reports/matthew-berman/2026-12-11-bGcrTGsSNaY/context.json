@@ -1,0 +1,179 @@
+{
+  "video_id": "bGcrTGsSNaY",
+  "published_on": "2023-04-05",
+  "published_on_note": "Taken from the watch-page metadata datePublished 2023-04-05T08:34:46-07:00. uploadDate is the same timestamp. published_on is the YYYY-MM-DD calendar date in the -07:00 offset attached to that timestamp. That timestamp is 2023-04-05T15:34:46Z, so the UTC calendar date is also 2023-04-05. The visible Uploaded at line is 2023-04-05 and was not used as the source of published_on. The visible Published at line is empty. Storage created_at 2026-09-02T01:14:46.001Z is not a publication date. The beta_v0.5 release date Apr 3, 2023, the beta_v0.6 date Apr 13, 2023, the main README commit date May 13, 2023, the Beta 0.8 date May 27, 2023, and the Apple ports page Published Date July 28, 2026 are not published_on.",
+  "watch_title": "Alpaca Turbo - NEW ChatGPT-like UI For LOCAL Models (Tutorial)",
+  "channel": "Matthew Berman",
+  "searches_used": 3,
+  "opens_used": 5,
+  "search_unused": 2,
+  "open_unused": 0,
+  "queries": [
+    "Alpaca Turbo GitHub local LLM UI conda",
+    "macOS AirPlay Receiver port 5000",
+    "AirPlay Receiver Mac port 5000"
+  ],
+  "searches": [
+    {
+      "query": "Alpaca Turbo GitHub local LLM UI conda",
+      "tool": "tavily_search",
+      "capture_path": "artifacts/runs/05345d99-d6f0-4c9b-b1b1-b44ebba8cf6e/captures/tavily-repo.json",
+      "sha256": "2a87677436fd654b6418d2546840faf67520766bc9e8644a1e3b41bd0afa6e72",
+      "chosen_url": "https://github.com/ViperX7/Alpaca-Turbo",
+      "request_id": "8f420cec-969a-4997-a028-5fa8d737fd45",
+      "note": "Snippets are not facts. The result list included the watch page, ViperX7/Alpaca-Turbo, DigitSpinner/Alpaca-Turbo, tanawootc/Alpaca-Turbo-tanawoot, and ngxson/alpaca.cpp-webui. Only ViperX7/Alpaca-Turbo was opened, and the watch-page description also links that repository. The other repository URLs were not opened."
+    },
+    {
+      "query": "macOS AirPlay Receiver port 5000",
+      "tool": "tavily_search",
+      "capture_path": "artifacts/runs/05345d99-d6f0-4c9b-b1b1-b44ebba8cf6e/captures/tavily-airplay.json",
+      "sha256": "1da18ce61890f8859ebda4559c13654598997e9ee4b47df42f50d0dcbcb8c2a0",
+      "chosen_url": null,
+      "request_id": "963cc54e-b8ae-4108-8e74-bb49592723b4",
+      "note": "Snippets are not facts. Results were blog and scanner pages. None were opened."
+    },
+    {
+      "query": "AirPlay Receiver Mac port 5000",
+      "tool": "tavily_search",
+      "include_domains": [
+        "support.apple.com"
+      ],
+      "capture_path": "artifacts/runs/05345d99-d6f0-4c9b-b1b1-b44ebba8cf6e/captures/tavily-apple.json",
+      "sha256": "357cbd0d2e1ceff87da98d88449354fa1cc327d131212148ec161ded2ed66d3a",
+      "chosen_url": "https://support.apple.com/en-us/103229",
+      "request_id": "adebfbbe-3129-4d4b-ab6d-de333471cc23",
+      "note": "Snippets are not facts. The opened page is the Apple ports list. The AirPlay Receiver setup guide and the AirPlay Receiver preferences guide in the same result list were not opened."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=bGcrTGsSNaY",
+      "final_url": "https://www.youtube.com/watch?v=bGcrTGsSNaY",
+      "tool": "firecrawl_scrape",
+      "title": "Alpaca Turbo - NEW ChatGPT-like UI For LOCAL Models (Tutorial)",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-11T16:28:00Z",
+      "capture_path": "artifacts/runs/05345d99-d6f0-4c9b-b1b1-b44ebba8cf6e/captures/firecrawl-watch.json",
+      "sha256": "b898b4a065478716be7b163ae6968a05f6d95b69425119a720c28a9645c91c6e",
+      "supports": [
+        "c55",
+        "c56",
+        "c57",
+        "c58",
+        "c59",
+        "c60",
+        "c61",
+        "c62",
+        "c63",
+        "c64",
+        "c65",
+        "c66",
+        "c68"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c66",
+        "c96"
+      ]
+    },
+    {
+      "url": "https://github.com/ViperX7/Alpaca-Turbo",
+      "final_url": "https://github.com/ViperX7/Alpaca-Turbo",
+      "tool": "firecrawl_scrape",
+      "title": "GitHub - ViperX7/Alpaca-Turbo: Web UI to run alpaca model locally",
+      "publisher": "GitHub",
+      "retrieved_at": "2026-12-11T16:28:00Z",
+      "capture_path": "artifacts/runs/05345d99-d6f0-4c9b-b1b1-b44ebba8cf6e/captures/firecrawl-readme-main.json",
+      "sha256": "9882c9a1fa404c7f4a0f9f91be81024835832eb1778b5253ef5f28c004cb9dce",
+      "note": "Current main README. The displayed latest commit is May 13, 2023. That date is not published_on.",
+      "supports": [
+        "c81",
+        "c82"
+      ],
+      "contradicts": [
+        "c101"
+      ],
+      "leaves_open": [
+        "c104"
+      ]
+    },
+    {
+      "url": "https://github.com/ViperX7/Alpaca-Turbo/releases",
+      "final_url": "https://github.com/ViperX7/Alpaca-Turbo/releases",
+      "tool": "firecrawl_scrape",
+      "title": "Releases · ViperX7/Alpaca-Turbo",
+      "publisher": "GitHub",
+      "retrieved_at": "2026-12-11T16:28:00Z",
+      "capture_path": "artifacts/runs/05345d99-d6f0-4c9b-b1b1-b44ebba8cf6e/captures/firecrawl-releases.json",
+      "sha256": "b21a5a25e3f892b1520ac196e078fbc6d0a4a1d05b4db75bd27ed68cce0cc9a0",
+      "supports": [
+        "c76",
+        "c77",
+        "c78",
+        "c79",
+        "c80"
+      ],
+      "contradicts": [
+        "c91",
+        "c98"
+      ],
+      "leaves_open": [
+        "c91"
+      ]
+    },
+    {
+      "url": "https://github.com/ViperX7/Alpaca-Turbo/blob/beta_v0.5/README.md",
+      "final_url": "https://github.com/ViperX7/Alpaca-Turbo/blob/beta_v0.5/README.md",
+      "tool": "firecrawl_scrape",
+      "title": "Alpaca-Turbo/README.md at beta_v0.5 · ViperX7/Alpaca-Turbo",
+      "publisher": "GitHub",
+      "retrieved_at": "2026-12-11T16:28:00Z",
+      "capture_path": "artifacts/runs/05345d99-d6f0-4c9b-b1b1-b44ebba8cf6e/captures/firecrawl-readme-v05.json",
+      "sha256": "7ec5517e0a8bf0fedf59649a1a4f0f7f348154e4aad703e62bc4501c93a369b2",
+      "note": "README at tag beta_v0.5. The releases page dates that tag Apr 3, 2023, before published_on and before beta_v0.6.",
+      "supports": [
+        "c69",
+        "c70",
+        "c71",
+        "c72",
+        "c73",
+        "c74",
+        "c75"
+      ],
+      "contradicts": [
+        "c85",
+        "c86",
+        "c87",
+        "c88",
+        "c89",
+        "c90",
+        "c92",
+        "c98"
+      ],
+      "leaves_open": [
+        "c95",
+        "c97",
+        "c104"
+      ]
+    },
+    {
+      "url": "https://support.apple.com/en-us/103229",
+      "final_url": "https://support.apple.com/en-us/103229",
+      "tool": "firecrawl_scrape",
+      "title": "TCP and UDP ports used by Apple software products - Apple Support",
+      "publisher": "Apple",
+      "retrieved_at": "2026-12-11T16:28:00Z",
+      "capture_path": "artifacts/runs/05345d99-d6f0-4c9b-b1b1-b44ebba8cf6e/captures/firecrawl-apple.json",
+      "sha256": "2dddfea078e35d66ff8dbbc1a7979203db35d39e32936017a1243c922e2cf185",
+      "note": "Published Date on the page is July 28, 2026. That date is not published_on.",
+      "supports": [
+        "c83"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c84",
+        "c102"
+      ]
+    }
+  ]
+}
