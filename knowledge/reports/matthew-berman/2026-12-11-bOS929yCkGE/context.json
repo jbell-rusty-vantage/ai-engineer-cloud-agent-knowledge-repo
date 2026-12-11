@@ -1,0 +1,141 @@
+{
+  "video_id": "bOS929yCkGE",
+  "published_on": "2023-04-03",
+  "published_on_note": "Taken from the watch-page metadata datePublished 2023-04-03T13:12:45-07:00. uploadDate is the same timestamp. published_on is the YYYY-MM-DD calendar date in the -07:00 offset attached to that timestamp. That timestamp is 2023-04-03T20:12:45Z. The visible Uploaded at line is 2023-04-03 and was not used as the source of published_on. The visible Published at line is empty. Storage created_at 2026-09-02T01:14:44.726Z is not a publication date. The Meta release date February 1, 2023 and the Chroma issue date April 7, 2023 are not published_on.",
+  "watch_title": "How to Fine-Tune an LLM with a PDF - Langchain Tutorial",
+  "channel": "Matthew Berman",
+  "searches_used": 5,
+  "opens_used": 5,
+  "search_unused": 0,
+  "queries": [
+    "scientific coding langchain PDF github",
+    "chromadb embedded DuckDB without persistence",
+    "UnstructuredPDFLoader VectorstoreIndexCreator",
+    "Meta reports fourth quarter and full year 2022 results revenue",
+    "\"scientific coding\" langchain PDF"
+  ],
+  "searches": [
+    {
+      "query": "scientific coding langchain PDF github",
+      "tool": "tavily_search",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/tavily-searches.json",
+      "sha256": "fcecca5290ed6788d7361ed20a3fbf232693275d5e81a1df27b348f92b3d0a9e",
+      "chosen_url": null,
+      "request_id": "2e20f25b-5960-418f-af0d-63e4325caa66",
+      "note": "Snippets are not facts. No result was a repository named scientific coding. Did not open those results."
+    },
+    {
+      "query": "chromadb embedded DuckDB without persistence",
+      "tool": "tavily_search",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/tavily-searches.json",
+      "sha256": "fcecca5290ed6788d7361ed20a3fbf232693275d5e81a1df27b348f92b3d0a9e",
+      "chosen_url": "https://github.com/chroma-core/chroma/issues/306",
+      "request_id": "f0242cca-217c-4c09-87d4-ffb5acec9c55",
+      "note": "Snippets are not facts. Opened issue 306. Did not open the CSDN article, Stack Overflow, or the LangChain issue."
+    },
+    {
+      "query": "UnstructuredPDFLoader VectorstoreIndexCreator",
+      "tool": "tavily_search",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/tavily-searches.json",
+      "sha256": "fcecca5290ed6788d7361ed20a3fbf232693275d5e81a1df27b348f92b3d0a9e",
+      "chosen_url": null,
+      "request_id": "8d5c1d48-c38d-4b63-a378-71e0ea6a4aac",
+      "note": "Snippets are not facts. include_domains was python.langchain.com. Results were unrelated loaders. The description already linked the index URL, which was opened as its own page."
+    },
+    {
+      "query": "Meta reports fourth quarter and full year 2022 results revenue",
+      "tool": "tavily_search",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/tavily-searches.json",
+      "sha256": "fcecca5290ed6788d7361ed20a3fbf232693275d5e81a1df27b348f92b3d0a9e",
+      "chosen_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Fourth-Quarter-and-Full-Year-2022-Results/default.aspx",
+      "request_id": "869370fa-9065-427b-8193-38a549dc1bfe",
+      "note": "Snippets are not facts. Opened the investor.atmeta.com release. Did not open the PDF, PR Newswire, Nasdaq, or StockTitan."
+    },
+    {
+      "query": "\"scientific coding\" langchain PDF",
+      "tool": "tavily_search",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/tavily-searches.json",
+      "sha256": "fcecca5290ed6788d7361ed20a3fbf232693275d5e81a1df27b348f92b3d0a9e",
+      "chosen_url": null,
+      "request_id": "c8ff696d-0a56-4154-bce4-f913ad3cda4b",
+      "note": "Snippets are not facts. exact_match was set. No result was a 2023 GitHub repository by that name."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=bOS929yCkGE",
+      "final_url": "https://www.youtube.com/watch?v=bOS929yCkGE",
+      "tool": "firecrawl_scrape",
+      "title": "How to Fine-Tune an LLM with a PDF - Langchain Tutorial",
+      "publisher": "YouTube",
+      "retrieved_at": "2026-12-11T14:20:27Z",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/firecrawl-watch.json",
+      "sha256": "97542cb009cc99604d7fc798dcb414ef6678bed85d40b31e5851b972c13053d5",
+      "status_code": 200,
+      "supports": ["c60", "c61", "c63", "c64", "c65", "c66", "c67", "c68", "c69", "c70", "c71", "c72", "c73", "c74"],
+      "contradicts": [],
+      "leaves_open": ["c96"]
+    },
+    {
+      "url": "https://colab.research.google.com/drive/1RXTs4FPcFCVb9_ZAWBBxLoYQEcKz37x9",
+      "final_url": "https://colab.research.google.com/drive/1RXTs4FPcFCVb9_ZAWBBxLoYQEcKz37x9",
+      "tool": "firecrawl_scrape",
+      "title": "Google Colab",
+      "publisher": "Google",
+      "retrieved_at": "2026-12-11T14:20:27Z",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/firecrawl-colab.json",
+      "sha256": "73f456273c710d6676a33280e73c5858566a361f41f3fae7afa3fb98e924f9d3",
+      "status_code": 200,
+      "supports": ["c79"],
+      "contradicts": [],
+      "leaves_open": ["c80"]
+    },
+    {
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Fourth-Quarter-and-Full-Year-2022-Results/default.aspx",
+      "final_url": "https://investor.atmeta.com/investor-news/press-release-details/2023/Meta-Reports-Fourth-Quarter-and-Full-Year-2022-Results/default.aspx",
+      "tool": "firecrawl_scrape",
+      "title": "Meta Reports Fourth Quarter and Full Year 2022 Results",
+      "publisher": "Meta Investor Relations",
+      "retrieved_at": "2026-12-11T14:20:27Z",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/firecrawl-meta.json",
+      "sha256": "fdfaaa2bfcb1da0df8f2dc60457daac7a9ac5c921af3f9f7d7c5cab8e2a97cc2",
+      "status_code": 200,
+      "supports": ["c81", "c82", "c83", "c85"],
+      "contradicts": [],
+      "leaves_open": ["c87"]
+    },
+    {
+      "url": "https://github.com/chroma-core/chroma/issues/306",
+      "final_url": "https://github.com/chroma-core/chroma/issues/306",
+      "tool": "firecrawl_scrape",
+      "title": "Import error with chromadb.Client() · Issue #306",
+      "publisher": "chroma-core/chroma",
+      "retrieved_at": "2026-12-11T14:20:27Z",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/firecrawl-chroma-issue.json",
+      "sha256": "a17757e71121e8bad1a33defb599a74d236cf464dda138c6c16aa444cad78ded",
+      "status_code": 200,
+      "supports": ["c88", "c89", "c90"],
+      "contradicts": [],
+      "leaves_open": ["c92"]
+    },
+    {
+      "url": "https://python.langchain.com/en/latest/index.html",
+      "final_url": "https://docs.langchain.com/oss/python/langchain/overview",
+      "tool": "firecrawl_scrape",
+      "title": "LangChain overview",
+      "publisher": "LangChain",
+      "retrieved_at": "2026-12-11T14:20:27Z",
+      "capture_path": "artifacts/runs/66d47d6d-96f5-4a2b-b20f-b43a3dacff14/captures/firecrawl-langchain.json",
+      "sha256": "84be3d72e50a40ea4ee6579b5e08de7a2f9990abfc698ef14bc85776bba8562e",
+      "status_code": 200,
+      "supports": ["c93", "c94"],
+      "contradicts": [],
+      "leaves_open": ["c95"]
+    }
+  ],
+  "claim_support": {
+    "supported": ["c60", "c61", "c63", "c64", "c65", "c66", "c67", "c68", "c69", "c70", "c71", "c72", "c79", "c81", "c82", "c83", "c85", "c88", "c89", "c90", "c93", "c94"],
+    "contradicted": [],
+    "left_open": ["c80", "c87", "c92", "c95", "c96"]
+  }
+}
