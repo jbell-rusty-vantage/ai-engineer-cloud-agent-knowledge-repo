@@ -1,0 +1,59 @@
+# Assertions
+
+Transcript claims `c1` through `c69` are `asserted` against `s1`. `c122` and `c123` are `asserted` against `s1` and `s7`.
+
+- `c70` is `asserted` against s2. title; channel.
+- `c71` is `asserted` against s2. title.
+- `c72` is `asserted` against s2. datePublished; uploadDate.
+- `c73` is `asserted` against s2. Uploaded at; Published at.
+- `c74` is `asserted` against s2. timezone; datePublished.
+- `c75` is `asserted` against s2. Length; duration.
+- `c76` is `asserted` against s2. Category.
+- `c77` is `asserted` against s2. Views; Likes.
+- `c78` is `asserted` against s2, s7. datePublished; timeline entry 35.
+- `c79` is `asserted` against s2. Description.
+- `c80` is `asserted` against s1, s2. Description; spellings.
+- `c81` is `asserted` against s1, s2. title; Description; spellings.
+- `c82` is `asserted` against s2. Description links.
+- `c83` is `asserted` against s1. gaps.
+- `c84` is `asserted` against s1, s2. Description.
+- `c85` is `asserted` against s2. Description chapters.
+- `c86` is `asserted` against s2. Description.
+- `c87` is `insufficient` against s2. Description links.
+- `c88` is `asserted` against s3. Model Description; License.
+- `c89` is `asserted` against s3. Model Description.
+- `c90` is `asserted` against s3. Training Procedure.
+- `c91` is `asserted` against s3. Model Sources.
+- `c92` is `asserted` against s3. Model card.
+- `c93` is `asserted` against s1, s3. license; License.
+- `c94` is `asserted` against s1, s3. demo; Model Description.
+- `c95` is `asserted` against s4. GPT4All-J heading.
+- `c96` is `asserted` against s4. GPT4All-J Chat UI Installers.
+- `c97` is `asserted` against s4. GPT4All-J Chat UI Installers.
+- `c98` is `asserted` against s4. GPT4All-J Chat UI Installers.
+- `c99` is `asserted` against s1, s4. install; security warnings.
+- `c100` is `asserted` against s1, s4. installer; auto-update.
+- `c101` is `asserted` against s1, s4. launch; installers.
+- `c102` is `asserted` against s1, s4. demo; M1 Mac.
+- `c103` is `asserted` against s4. Original GPT4All Model.
+- `c104` is `asserted` against s4. Try it yourself.
+- `c105` is `asserted` against s4. Reproducibility.
+- `c106` is `asserted` against s4. Latest commit.
+- `c107` is `asserted` against s1, s4. installer; installers.
+- `c108` is `asserted` against s5. title; License.
+- `c109` is `asserted` against s5. Model Description.
+- `c110` is `asserted` against s5. Training data.
+- `c111` is `asserted` against s5. Out-of-scope use.
+- `c112` is `asserted` against s1, s5. license; organization.
+- `c113` is `asserted` against s1, s5. license; Model Description.
+- `c114` is `asserted` against s3, s5. Out-of-scope use; Model Description.
+- `c115` is `asserted` against s6. date line.
+- `c116` is `asserted` against s6. release paragraph.
+- `c117` is `asserted` against s1, s6. license; release paragraph.
+- `c118` is `asserted` against s4, s6. Original GPT4All Model; release paragraph.
+- `c119` is `asserted` against s1, s6. opening; model sizes.
+- `c120` is `insufficient` against s3, s4, s5, s6. opened pages.
+- `c121` is `insufficient` against s2, s3, s4. named URLs.
+- `c122` is `asserted` against s1, s7. timeline through index 35.
+- `c123` is `asserted` against s1, s7. timeline entry 25; launch.
+- `c124` is `asserted` against s3, s4. License; GPT4All-J heading.

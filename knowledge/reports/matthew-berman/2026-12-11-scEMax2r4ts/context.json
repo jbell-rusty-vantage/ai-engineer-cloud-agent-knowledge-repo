@@ -1,0 +1,78 @@
+{
+  "video_id": "scEMax2r4ts",
+  "oldest_first_index": 36,
+  "published_on": "2023-04-13",
+  "published_on_basis": "Watch-page metadata datePublished is 2023-04-13T13:52:09-07:00. That offset is the UTC instant 2023-04-13T20:52:09Z, and the UTC calendar date is the same day. uploadDate is the same timestamp. The markdown header shows Uploaded at 2023-04-13 and a blank Published at line. The scrape metadata includes timezone America/New_York. published_on follows the datePublished offset. Storage created_at is not used. The Meta post date is February 24, 2023. The GitHub file page shows a latest-commit line of May 28, 2024. Neither date is published_on.",
+  "watch_title": "GPT4All HUGE Upgrade 🚀 Commercial License, 1-Click Install, New UI, New Base Model",
+  "channel": "Matthew Berman",
+  "queries": [
+    "GPT4All-J Nomic commercial license one-click installer",
+    "EleutherAI GPT-J model license",
+    "LLaMA license non-commercial use Meta 2023",
+    "nomic-ai gpt4all-j huggingface GPT4All-J Apache",
+    "\"To maintain integrity and prevent misuse\" LLaMA noncommercial license"
+  ],
+  "search_count": 5,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=scEMax2r4ts",
+      "role": "watch page",
+      "capture": "captures/youtube.md",
+      "sha256": "5cf681c8d4d54beb79368a891814a07031e5b4f4de6649eabd5b60defb275d24"
+    },
+    {
+      "url": "https://huggingface.co/nomic-ai/gpt4all-j",
+      "role": "GPT4All-J model card",
+      "capture": "captures/gpt4all-j.md",
+      "sha256": "351ee6618d7c1f420eb2ce7e429f70e231d8085e355c1743d94dddc106efc43b"
+    },
+    {
+      "url": "https://github.com/nomic-ai/gpt4all/blob/cd70db29edaf0f02a567f5eea94f5e52240be3e9/gpt4all-training/old-README.md",
+      "role": "README section on GPT4All-J installers",
+      "capture": "captures/old-readme.md",
+      "sha256": "721335e8aa051a14f38028e17586d092aa199347c89d619d085f676c27741ac1"
+    },
+    {
+      "url": "https://huggingface.co/EleutherAI/gpt-j-6B",
+      "role": "GPT-J model card",
+      "capture": "captures/gpt-j.md",
+      "sha256": "a435d20992c51d414c62011900111c02588adefaf038add091932bc2da2b2acb"
+    },
+    {
+      "url": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/",
+      "role": "LLaMA announcement",
+      "capture": "captures/llama.md",
+      "sha256": "48e99260c6565fa8a73622d2e8b2aca29019d3e027d1cc478694a05d1172672f"
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://gpt4all.io/index.html",
+    "https://gpt4all.io/installers/gpt4all-installer-darwin.dmg",
+    "https://s3.amazonaws.com/static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf",
+    "https://static.nomic.ai/gpt4all/2023_GPT4All-J_Technical_Report_2.pdf",
+    "https://forwardfuture.ai/",
+    "https://bit.ly/44TC45V"
+  ],
+  "supports": [
+    "c88",
+    "c95",
+    "c96",
+    "c98",
+    "c108",
+    "c116",
+    "c124"
+  ],
+  "contradicts": [],
+  "leaves_open": [
+    "c4",
+    "c19",
+    "c24",
+    "c57",
+    "c87",
+    "c120",
+    "c121"
+  ],
+  "notes": "Five Tavily searches and five Firecrawl opens. One open is the watch page. Snippets were leads until the page was opened. The model card and the README agree on Apache-2 for GPT4All-J. Neither page contains his commercial-use sentence. The GPT-J card's out-of-scope paragraph is about the base model, not the finetuned card."
+}
