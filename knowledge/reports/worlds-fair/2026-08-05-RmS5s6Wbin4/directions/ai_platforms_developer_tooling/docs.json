@@ -1,0 +1,122 @@
+{
+  "video_id": "RmS5s6Wbin4",
+  "category_code": "ai_platforms_developer_tooling",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. These pages do not establish a paper, a case study, revenue, or what the speaker said.",
+  "package": "workerd",
+  "repository": "cloudflare/workerd",
+  "library_id": "/cloudflare/workerd",
+  "query": "npx workerd serve ./app/wrangler.json, the app/wrangler.json sample, and whether workerd is a hardened sandbox",
+  "version": null,
+  "version_note": "Context7 search lists versions v1.20260515.1, v1.20260730.1, v1.20260804.1, and v1.20261202.1. The context responses cite https://github.com/cloudflare/workerd/blob/main/README.md and do not name any of those tags, so the version the docs describe is null. The library record lastUpdateDate is 2026-11-09. The captured README tag v1.20261209.1 is not in that version list.",
+  "section": "Introduction > WARNING: `workerd` is not a hardened sandbox",
+  "section_source": "https://github.com/cloudflare/workerd/blob/main/README.md",
+  "snippet_may_copy_from_context7": false,
+  "snippet_may_copy_note": "The named command `npx workerd serve ./app/wrangler.json` and the captured app/wrangler.json sample are not in the Context7 sections, so those snippets cannot be copied from Context7. The security warning can be copied only as the older indexed wording, and that wording differs from the captured GitHub README Security section, so it is not a copy of the captured section.",
+  "differs_from_captured_readme": true,
+  "captured_readme": "artifacts/runs/5474da40-2f39-462b-9379-d5b16e14cad2/directions/ai_platforms_developer_tooling/captures/workerd-readme.md",
+  "captured_readme_locator": "Quick start; Security",
+  "not_looked_up": [
+    {
+      "name": "pnpm run-local",
+      "reason": "A script in cloudflare/cloudflare-os, not a separate library. pnpm was not resolved."
+    }
+  ],
+  "queries": [
+    {
+      "query": "npx workerd serve ./app/wrangler.json quick start command",
+      "section": "Getting Started > Configuring `workerd`",
+      "source": "https://github.com/cloudflare/workerd/blob/main/README.md",
+      "version": null,
+      "snippet_may_copy": false,
+      "differs_from_captured_readme": true,
+      "excerpt": "For simple projects, `workerd serve wrangler.jsonc` also accepts a Wrangler config. `main` is bundled with esbuild, as Wrangler does. The supported fields are `name`, `main`, `compatibility_date`, `compatibility_flags`, `vars`, `durable_objects`, `exports`, `migrations`, `no_bundle`, `$schema` and, with `--experimental`, `kv_namespaces`; any other field is an error.",
+      "also_returned": [
+        {
+          "section": "Run workerd with wrangler.jsonc",
+          "source": "https://github.com/cloudflare/workerd/blob/main/samples/wrangler/README.md",
+          "excerpt": "$ ./workerd serve wrangler.jsonc"
+        },
+        {
+          "section": "Getting Started > Running `workerd`",
+          "source": "https://github.com/cloudflare/workerd/blob/main/README.md",
+          "excerpt": "Prebuilt binaries are distributed via `npm`. Run `npx workerd ...` to use these."
+        }
+      ],
+      "comparison": "The captured README Quick start prints `npx workerd serve ./app/wrangler.json` and `docker run -p 8787:8787 -v ./app:/app cloudflare/workerd`, with sample files app/wrangler.json and app/index.js. Context7 does not return that command or that path. It returns `workerd serve wrangler.jsonc` and `./workerd serve wrangler.jsonc`, plus a generic `npx workerd ...`."
+    },
+    {
+      "query": "app/wrangler.json sample configuration for a Durable Object counter",
+      "section": "Getting Started > Configuring `workerd`",
+      "source": "https://github.com/cloudflare/workerd/blob/main/README.md",
+      "version": null,
+      "snippet_may_copy": false,
+      "differs_from_captured_readme": true,
+      "excerpt": "For simple projects, `workerd serve wrangler.jsonc` also accepts a Wrangler config. The supported fields are `name`, `main`, `compatibility_date`, `compatibility_flags`, `vars`, `durable_objects`, `exports`, `migrations`, `no_bundle`, `$schema` and, with `--experimental`, `kv_namespaces`.",
+      "also_returned": [
+        {
+          "section": "Wrangler Config Example",
+          "source": "https://github.com/cloudflare/workerd/blob/main/samples/wrangler/README.md",
+          "excerpt": "workerd can run a project configured with a `wrangler.jsonc` instead of a `config.capnp`. This one is a TypeScript Worker with a SQLite-backed Durable Object that counts visits per path."
+        }
+      ],
+      "comparison": "The captured README Quick start includes a JSON sample for app/wrangler.json: main index.js, no_bundle true, compatibility_date 2026-10-01, and exports.Counter as a durable-object with storage sqlite. Context7 names supported fields and describes samples/wrangler as wrangler.jsonc. It does not return that JSON body, compatibility_date 2026-10-01, or the app/wrangler.json path."
+    },
+    {
+      "query": "security note whether workerd is a hardened sandbox",
+      "section": "Introduction > WARNING: `workerd` is not a hardened sandbox",
+      "source": "https://github.com/cloudflare/workerd/blob/main/README.md",
+      "version": null,
+      "snippet_may_copy": true,
+      "snippet_may_copy_limit": "The indexed warning may be copied only with this section as its locator. It is not the captured README Security section.",
+      "differs_from_captured_readme": true,
+      "excerpt": "`workerd` tries to isolate each Worker so that it can only access the resources it is configured to access. However, `workerd` on its own does not contain suitable defense-in-depth against the possibility of implementation bugs. When using `workerd` to run possibly-malicious code, you must run it inside an appropriate secure sandbox, such as a virtual machine. The Cloudflare Workers hosting service in particular uses many additional layers of defense-in-depth.",
+      "comparison": "Both texts say workerd is not a hardened sandbox and link the same Cloudflare Spectre post. The captured README section is titled Security and says workerd isolates Workers to their configured bindings, lacks defense-in-depth against implementation bugs, and that possibly malicious code should run inside a virtual machine or another secure sandbox. It also states that in cluster mode one cluster is one trust domain and points vulnerability reports at the bug bounty or SECURITY.md. The Context7 section is titled Introduction > WARNING, says workerd tries to isolate each Worker to configured resources, says it does not contain suitable defense-in-depth, and says possibly malicious code must run inside an appropriate secure sandbox such as a virtual machine. That indexed section does not include the cluster trust-domain sentence or SECURITY.md."
+    }
+  ],
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "workerd",
+      "query": "npx workerd serve ./app/wrangler.json wrangler.json sample and whether workerd is a hardened sandbox",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "libraryName": "workerd",
+      "libraryId": "/cloudflare/workerd",
+      "type": "txt",
+      "tokens": 1200,
+      "search_http_status": 200,
+      "context_http_status": 200,
+      "matched_cloudflare_workerd": true,
+      "query_docs_called": true,
+      "query_docs_transport": "https",
+      "mcp_query_docs_called": false,
+      "mcp_query_docs_reason": "resolve-library-id already returned Monthly quota exceeded. The three documentation queries used the HTTPS context endpoint."
+    }
+  },
+  "not_selected": [
+    {
+      "id": "/websites/deepwiki_cloudflare_workerd",
+      "title": "workerd (DeepWiki)",
+      "reason": "Third-party DeepWiki mirror. The capture names cloudflare/workerd, which resolved and was queried."
+    },
+    {
+      "id": "/cloudflare/workers-sdk",
+      "title": "Cloudflare Workers",
+      "reason": "Wrangler and the Workers SDK. Not substituted for workerd."
+    },
+    {
+      "id": "/cloudflare/cloudflare-docs",
+      "title": "Cloudflare",
+      "reason": "Cloudflare docs site. Not the workerd repository."
+    },
+    {
+      "id": "/llmstxt/developers_cloudflare_workers_llms-full_txt",
+      "title": "Cloudflare Workers",
+      "reason": "Workers documentation export. Not the workerd repository."
+    }
+  ]
+}

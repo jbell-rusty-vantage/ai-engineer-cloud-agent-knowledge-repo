@@ -1,0 +1,29 @@
+# Assertions
+
+- `c1` is `asserted` from `s3`, the catalog row for RmS5s6Wbin4.
+- `c2` is `asserted` from `s2`, the YouTube title and published date.
+- `c3` is `asserted` from `s1`, object metadata, not the transcript bytes.
+- `c4` is `asserted` from `s2`, the description note. It does not name a calendar day for the recording.
+- `c5` is `asserted` from `s1` for the spoken introduction and from `s2` for the spelling Kenton Varda.
+- `c6` is `asserted` from `s1` as what he says. It is not a captured Workers metric page.
+- `c7` is `asserted` from `s1`, the opening through the share dialog.
+- `c8` is `asserted` from `s1`, the XSS section through the connectors. Null-origin is this recording.
+- `c9` is `asserted` from `s1`, the slide-builder introduction and the closing apology.
+- `c10` is `asserted` from `s4`, the August 5, 2026 dateline and the open-source section.
+- `c11` is `provisional` from `s4`. The post says thousands and does not define the count. The May rollout is an event date on that post.
+- `c12` is `asserted` from `s4`, Every app is a Worker and the blueprint paragraph. SQLite is this post, not the recording.
+- `c13` is `asserted` from `s4`, Agents start with no access. Snippet `sn9` is the capability example in that section. The section does not say null-origin or iframe.
+- `c14` is `asserted` from `s5`, Gadgets, Blueprints, Sandboxed and secure by default, and the README.md commit row. The default public-read rule is this README, not `c8` or `c13`.
+- `c15` is `asserted` from `s5`, Quick Start and the workerd section marked COMING SOON. Snippet `sn1`.
+- `c16` is `asserted` from `s6`, Quick start and Security. Snippets `sn2` and `sn3`. The sandbox warning is about workerd, not the gadget iframe.
+- `c17` is `asserted` from `s7`, Installation and the under 16 kB sentence. Snippets `sn4` and `sn5`.
+- `c18` is `asserted` from `s8`, the September 22, 2025 opening list. Under 10 kB stays on this post.
+- `c19` is `asserted` from `s9`, the MessagePort example. Snippet `sn6`. The page is not the gadget parent frame.
+- `c20` is `asserted` from `s10`, Authentication, Reachability, and TypeScript API. Snippet `sn8`.
+- `c21` is `asserted` from `s11`, the redirect URI and the Premium note. Snippet `sn7` uses the page's placeholders.
+- `c22` is `asserted` from `s12`, the post text. Sandstorm is this post, not the recording (`s1`).
+- `c23` is `insufficient`. The captured Cap'n Web and Cloudflare OS pages are a repository and product posts, not an arXiv paper.
+- `c24` is `insufficient`. The connector READMEs do not describe his basement.
+- `c25` is `insufficient`. No captured page gives Philip or Dne a surname, and the launch byline is not that identification.
+- `c26` is `asserted` from `s2` for the three slide edits and from `s5` for the general rule.
+- `c28` is `asserted` from `s5`, the Code Mode sentence. The linked post was not captured, so the claim stops at the sentence.

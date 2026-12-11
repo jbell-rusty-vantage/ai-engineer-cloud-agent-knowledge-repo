@@ -1,0 +1,321 @@
+{
+  "video_id": "RmS5s6Wbin4",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Kenton Varda",
+      "role": "engineer",
+      "organization": "Cloudflare",
+      "division": "Workers",
+      "canonical_url": "https://ai.engineer/speakers/kenton-varda",
+      "resolution": "resolved",
+      "tavily_query": "RmS5s6Wbin4 Gadgets personal app vibe coding Kenton Varda Cloudflare",
+      "note": "The recording says Kenton Varta, creator and still lead engineer of Cloudflare Workers, started in 2017 when he joined Cloudflare. The YouTube title and this speaker page spell Kenton Varda. Those pages are the spelling source. The speaker page says Principal Engineer. The recording says lead engineer. He presents Gadgets as a side project on Workers. The catalog organization column is Cloudflare OS, a name the recording does not say. The speaker page also mentions Sandstorm, Cap'n Proto, and Protocol Buffers. The recording does not. Workers is his division. Cloudflare OS / Gadgets is the product of the talk, not the parent company."
+    },
+    {
+      "id": "e2",
+      "name": "Philip",
+      "role": "other",
+      "organization": "Cloudflare",
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Philip Cloudflare product manager slide builder gadget",
+      "note": "Colleague and Cloudflare product manager who built the slide-builder gadget, which the speaker believes was vibed in an afternoon. The recording speaks no surname. The query returned this talk and a Cloudflare OS repository page. Neither page names a surname. No surname was added."
+    },
+    {
+      "id": "e3",
+      "name": "Dne",
+      "role": "executive",
+      "organization": "Cloudflare",
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "RmS5s6Wbin4 Gadgets personal app vibe coding Kenton Varda Cloudflare",
+      "note": "Heard name of the Cloudflare CTO who, last Thursday relative to the talk, told him not to publish the project and to hold it for a few weeks. The YouTube transcript extract renders the same string and gives no surname. A secondary recap on the query 'Cloudflare OS gadgets Kenton Varda official' writes Dane and still gives no surname. That recap is not a primary page of this talk. No surname was taken from a CTO list."
+    },
+    {
+      "id": "e4",
+      "name": "Swix",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Swix swyx AI Engineer one key takeaway talk",
+      "note": "The recording credits Swix with the rule that a talk gets one point. It speaks no surname. The query returns secondary pages about an AI Engineer founder styled swyx, and one blurb expands that to Sean Wang. Those pages are not a primary page of this talk. The surname stays unresolved."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Gadgets",
+      "division": null,
+      "parent": "Cloudflare",
+      "canonical_url": "https://blog.cloudflare.com/cloudflare-os",
+      "resolution": "resolved",
+      "tavily_query": "Cloudflare OS official blog.cloudflare.com os.cloudflare.app github cloudflare-os",
+      "note": "The product the talk is about. The recording calls it gadgets and describes a side project on Workers: one application instance per shared object, blueprints as code without data, and platform-managed sharing. It does not say Cloudflare OS. The catalog organization column is Cloudflare OS. The YouTube description note says he released Cloudflare OS. This blog is the public announcement returned for that name. The blog's Gatekeepers, employee-usage claims, and release timing are not recording facts. os.cloudflare.app appears in a third-party snippet and was not a returned result URL."
+    },
+    {
+      "id": "o2",
+      "name": "Cloudflare Workers",
+      "division": "Workers",
+      "parent": "Cloudflare",
+      "canonical_url": "https://developers.cloudflare.com/workers",
+      "resolution": "resolved",
+      "tavily_query": "Cloudflare Workers documentation developers.cloudflare.com/workers",
+      "note": "The platform he says he created in 2017 and still leads. He calls it serverless application hosting, with millions of developers and trillions of requests per day. Gadgets is a side project on it. Workers is not the parent company, and this talk is not a generic Cloudflare talk."
+    },
+    {
+      "id": "o3",
+      "name": "Cloudflare",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.cloudflare.com",
+      "resolution": "resolved",
+      "tavily_query": "www.cloudflare.com official homepage",
+      "note": "Employer he names: he joined in 2017, Philip is a product manager there, and Dne is their CTO. Directory pages for this query name cloudflare.com as the official site. The talk's subject is Gadgets on Workers, so the parent is the employer, not the product."
+    },
+    {
+      "id": "o4",
+      "name": "Apple",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.apple.com",
+      "resolution": "resolved",
+      "tavily_query": "Apple official website apple.com",
+      "note": "Named with Google as a mobile platform that has gatekept unsigned software for about fifteen years. Directory pages for this query name apple.com as the official site."
+    },
+    {
+      "id": "o5",
+      "name": "Google",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.google.com",
+      "resolution": "resolved",
+      "tavily_query": "Google official website google.com",
+      "note": "Named with Apple as a mobile gatekeeper, including the unsigned-software permission flow. Google Docs is a separate product he uses as the office-suite analogy and as the source document for the slides. Directory pages for this query name www.google.com as the official site."
+    },
+    {
+      "id": "o6",
+      "name": "Anthropic",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://claude.com",
+      "resolution": "resolved",
+      "tavily_query": "Claude by Anthropic official claude.com",
+      "note": "The recording says Claude and does not say Anthropic. This page says Claude is an AI trained by Anthropic. Claude is the agent that edited the slide gadget and the source he credits for a wiggling word on a slide."
+    },
+    {
+      "id": "o7",
+      "name": "OpenAI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://openai.com",
+      "resolution": "resolved",
+      "tavily_query": "OpenAI official GPT homepage",
+      "note": "The recording says GPT makes silly counters. It does not say OpenAI and does not name a model version. Third-party pages for this query name openai.com as OpenAI's site. No GPT version was attached."
+    },
+    {
+      "id": "o8",
+      "name": "GitHub",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com",
+      "resolution": "resolved",
+      "tavily_query": "GitHub official website github.com",
+      "note": "He has a gadget for sorting pull requests he needs to review, and he had planned to publish the project on GitHub at the end of the talk. The Wikipedia and ipaddress results identify github.com. The repository official-website/website in the same results is a different project. GitHub Next, the division on ledger video iQ5xldZ9StU, is not this mention."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "l1",
+      "name": "capnweb",
+      "canonical_url": "https://github.com/cloudflare/capnweb",
+      "resolution": "resolved",
+      "tavily_query": "Cap'n Web RPC Cloudflare github capnweb",
+      "note": "The repository page spells the project Cap'n Web and shows npm i capnweb. The recording says captain web and does not say the package name. The page says the protocol works over postMessage, which matches the channel he describes."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "cloudflare/workerd",
+      "canonical_url": "https://github.com/cloudflare/workerd",
+      "resolution": "resolved",
+      "tavily_query": "workerd Cloudflare open source Workers runtime github",
+      "note": "He says workerd is the open-source Workers runtime and that the demo is running on it locally. He does not say the owner/repo path, a release version, a license, or a star count. A sample on the current README mentions SQLite. The recording says there is no database."
+    },
+    {
+      "id": "r2",
+      "name": "cloudflare/capnweb",
+      "canonical_url": "https://github.com/cloudflare/capnweb",
+      "resolution": "resolved",
+      "tavily_query": "Cap'n Web RPC Cloudflare github capnweb",
+      "note": "Repository for the RPC he renders as captain web. See l1 and pr1. This is not Cap'n Proto."
+    },
+    {
+      "id": "r3",
+      "name": "cloudflare/cloudflare-os",
+      "canonical_url": "https://github.com/cloudflare/cloudflare-os",
+      "resolution": "unresolved",
+      "tavily_query": "Cloudflare OS official blog.cloudflare.com os.cloudflare.app github cloudflare-os",
+      "note": "The Cloudflare OS blog and a returned GitHub page point at this repository. The result URL carried a third-party ref query; the path above is the repository those pages name. The recording does not name the repository, does not say Cloudflare OS, and says he is not publishing that day. Whether this repository is the artifact he withheld is not settled by the recording."
+    }
+  ],
+  "papers": [],
+  "models": [
+    {
+      "id": "m1",
+      "name": "Claude",
+      "canonical_url": "https://claude.com",
+      "resolution": "resolved",
+      "tavily_query": "Claude by Anthropic official claude.com",
+      "note": "The agent he gave the slide doc to. It added strikethrough, centering, and an SVG paste box, then generated the SVG. He also credits Claude with a wiggling word on a slide. No model version is spoken."
+    },
+    {
+      "id": "m2",
+      "name": "GPT",
+      "canonical_url": "https://openai.com",
+      "resolution": "unresolved",
+      "tavily_query": "OpenAI official GPT homepage",
+      "note": "Named once, as the kind of model that makes silly counters, after the counter prompt failed. No version is spoken. The query did not settle a model card, so the family name stays unresolved beyond the company site."
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Gadgets",
+      "canonical_url": "https://blog.cloudflare.com/cloudflare-os",
+      "resolution": "resolved",
+      "tavily_query": "Cloudflare OS official blog.cloudflare.com os.cloudflare.app github cloudflare-os",
+      "note": "Same product as o1. Spoken name is gadgets. Cloudflare OS is the catalog and description name, not a spoken name."
+    },
+    {
+      "id": "p2",
+      "name": "Cloudflare Workers",
+      "canonical_url": "https://developers.cloudflare.com/workers",
+      "resolution": "resolved",
+      "tavily_query": "Cloudflare Workers documentation developers.cloudflare.com/workers",
+      "note": "Same product as o2. Serverless application hosting he created and still leads."
+    },
+    {
+      "id": "p3",
+      "name": "Durable Objects",
+      "canonical_url": "https://developers.cloudflare.com/durable-objects",
+      "resolution": "resolved",
+      "tavily_query": "Cloudflare Workers official durable objects documentation",
+      "note": "He says the gadget server code is a durable object and that there is no database, only durable objects. The recording does not say Durable Object Facets or SQLite. The docs page describes Durable Objects as stateful Workers with storage. Storage details on that page are not recording facts."
+    },
+    {
+      "id": "p4",
+      "name": "workerd",
+      "canonical_url": "https://github.com/cloudflare/workerd",
+      "resolution": "resolved",
+      "tavily_query": "workerd Cloudflare open source Workers runtime github",
+      "note": "Open-source Workers runtime. The demo ran locally on his laptop on workerd. See r1. No release date or version is spoken."
+    },
+    {
+      "id": "p5",
+      "name": "blueprints",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cloudflare OS official blog.cloudflare.com os.cloudflare.app github cloudflare-os",
+      "note": "His term for exporting a gadget's code without its data so someone else can instantiate it. He shows a document editor, a combon board, and Philip's slide builder as blueprints. Search did not settle a standalone product page for that term."
+    },
+    {
+      "id": "p6",
+      "name": "dynamic worker sandbox",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cloudflare Workers documentation developers.cloudflare.com/workers",
+      "note": "He says the server code runs in a dynamic worker sandbox and that there are no containers, only dynamic workers. The Workers overview does not settle a separate product page under that phrase. The August packet's sandshots spelling is not the recording."
+    },
+    {
+      "id": "p7",
+      "name": "Google Docs",
+      "canonical_url": "https://docs.google.com",
+      "resolution": "resolved",
+      "tavily_query": "Google Docs official docs.google.com",
+      "note": "The office-suite analogy for gadgets, and the document he gave Claude that described the slides. A Wikipedia result for this query lists the website as docs.google.com."
+    },
+    {
+      "id": "p8",
+      "name": "Jira",
+      "canonical_url": "https://www.atlassian.com/software/jira",
+      "resolution": "resolved",
+      "tavily_query": "Jira Atlassian official software page",
+      "note": "Where he says the product manager files feature requests that are never seen again. The recording does not say Atlassian. A Wikipedia result lists this website."
+    },
+    {
+      "id": "p9",
+      "name": "Home Assistant",
+      "canonical_url": "https://www.home-assistant.io",
+      "resolution": "resolved",
+      "tavily_query": "Home Assistant official home-assistant.io",
+      "note": "He says the platform has a Home Assistant connector and that he wants to run it in his basement for home automation. The query's reference pages name www.home-assistant.io. This is a stated connector and a wish, not a completed deployment story."
+    },
+    {
+      "id": "p10",
+      "name": "Spotify",
+      "canonical_url": "https://www.spotify.com",
+      "resolution": "resolved",
+      "tavily_query": "Spotify official site spotify.com",
+      "note": "Named with Home Assistant as a connector, for the same basement home-automation wish. The query returned Spotify pages on www.spotify.com."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "pr1",
+      "name": "Cap'n Web",
+      "canonical_url": "https://github.com/cloudflare/capnweb",
+      "resolution": "resolved",
+      "tavily_query": "Cap'n Web RPC Cloudflare github capnweb",
+      "note": "Heard as captain web RPC. The session rides the iframe's postMessage channel to the gadget's server code. The repository spells Cap'n Web and documents postMessage as a transport. Cap'n Proto is a different protocol and is not named in the recording."
+    },
+    {
+      "id": "pr2",
+      "name": "Content Security Policy",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "RmS5s6Wbin4 Gadgets personal app vibe coding Kenton Varda Cloudflare",
+      "note": "He says the gadget UI's content security policy stops it from talking to the rest of the world or reading cookies. No separate standards-page search was settled. The YouTube and talk-page snippets confirm the phrase in descriptions of this talk. They do not add a specification URL."
+    },
+    {
+      "id": "pr3",
+      "name": "postMessage",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cap'n Web RPC Cloudflare github capnweb",
+      "note": "He says the iframe can only postMessage the parent, and the RPC session is set up on that channel. The Cap'n Web repository says the protocol works over postMessage. A standalone Web API specification URL was not settled."
+    }
+  ],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Philip's slide builder extended by Claude",
+      "canonical_url": "https://www.youtube.com/watch?v=RmS5s6Wbin4",
+      "resolution": "resolved",
+      "tavily_query": "RmS5s6Wbin4 Gadgets personal app vibe coding Kenton Varda Cloudflare",
+      "note": "The demonstration the talk depends on. Philip's blueprint is instantiated per deck. Claude, given a Google Doc and permission to change the app, added strikethrough, centering, and an SVG paste box, then drew a diagram the app could not draw before. The YouTube page is the public page of this talk, not a separate case-study write-up."
+    },
+    {
+      "id": "c2",
+      "name": "Personal gadgets: whiteboard, Spanish email, GitHub pull requests",
+      "canonical_url": "https://www.youtube.com/watch?v=RmS5s6Wbin4",
+      "resolution": "resolved",
+      "tavily_query": "RmS5s6Wbin4 Gadgets personal app vibe coding Kenton Varda Cloudflare",
+      "note": "His own examples of gadgets vibed from scratch: a one-shot collaborative whiteboard, a filter for Spanish email, and a sorter for GitHub pull requests he reviews. They show per-user apps rather than a published customer deployment."
+    },
+    {
+      "id": "c3",
+      "name": "Basement home automation on workerd",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "workerd Cloudflare open source Workers runtime github",
+      "note": "He says Home Assistant and Spotify connectors are in the platform and that he wants to run it in his basement. The recording does not describe a finished deployment. Search did not settle a write-up of that setup."
+    }
+  ]
+}
