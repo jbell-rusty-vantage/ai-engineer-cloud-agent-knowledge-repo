@@ -1,0 +1,52 @@
+# Assertions
+
+Transcript claims `c1` through `c655` are `asserted` against `s1`. `c671` through `c674` are `asserted` against `s1`.
+
+- `c656` is `asserted` against s2. datePublished; uploadDate.
+- `c657` is `asserted` against s2. Uploaded at; Published at.
+- `c658` is `asserted` against s2. timezone; datePublished.
+- `c659` is `asserted` against s2. title.
+- `c660` is `asserted` against s2. channel.
+- `c661` is `asserted` against s2. title.
+- `c662` is `asserted` against s2. Length; duration.
+- `c663` is `asserted` against s2. Category.
+- `c664` is `asserted` against s2. Views; Likes.
+- `c665` is `asserted` against s2. Description.
+- `c666` is `asserted` against s2. Description.
+- `c667` is `asserted` against s2. Description.
+- `c668` is `asserted` against s1, s2. title; Description; spellings.
+- `c669` is `asserted` against s2. Description links.
+- `c670` is `asserted` against s1, s2, s7. caption; datePublished; timeline index 36.
+- `c675` is `asserted` against s3. founding sentence.
+- `c676` is `asserted` against s3. GPT4All; Atlas.
+- `c677` is `asserted` against s3. Biography; founding sentence.
+- `c678` is `asserted` against s3. Biography.
+- `c679` is `asserted` against s3. founding sentence; References.
+- `c680` is `asserted` against s3. page.
+- `c681` is `asserted` against s4. title; Model Description.
+- `c682` is `asserted` against s4. License.
+- `c683` is `asserted` against s4. n_ctx.
+- `c684` is `asserted` against s4. Training data.
+- `c685` is `asserted` against s4. Out-of-scope use.
+- `c686` is `asserted` against s4. Out-of-scope use.
+- `c687` is `asserted` against s4. Out-of-scope use.
+- `c688` is `asserted` against s4. License; Out-of-scope use.
+- `c689` is `asserted` against s4. Model card.
+- `c690` is `asserted` against s1, s4. license; License.
+- `c691` is `asserted` against s1, s4. license; License.
+- `c692` is `asserted` against s1, s4. n_ctx; token limit.
+- `c693` is `asserted` against s5. February 24, 2023.
+- `c694` is `asserted` against s5. noncommercial license.
+- `c695` is `asserted` against s5. noncommercial license.
+- `c696` is `asserted` against s5. page.
+- `c697` is `contested` against s1, s5. license; noncommercial license.
+- `c698` is `asserted` against s6. title.
+- `c699` is `asserted` against s6. citation line.
+- `c700` is `asserted` against s6. Section 2.
+- `c701` is `asserted` against s6. Section 2.
+- `c702` is `asserted` against s6. headings.
+- `c703` is `contested` against s1, s6. Section 2.
+- `c704` is `asserted` against s6. scrape metadata totalPages.
+- `c705` is `asserted` against s6. tables; references.
+- `c706` is `contested` against s1, s6. page count.
+- `c707` is `insufficient` against s6. page.

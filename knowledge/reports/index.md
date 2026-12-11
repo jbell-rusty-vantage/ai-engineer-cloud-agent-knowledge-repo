@@ -76,3 +76,4 @@
 | [worlds-fair/2026-08-01-2aS7aKoXn64](worlds-fair/2026-08-01-2aS7aKoXn64/) | `worlds-fair` | draft | 2026-12-11 | What the METR, GDPval, and APEX-Agents pages state about long-horizon measurement in 2aS7aKoXn64 |
 | [matthew-berman/2026-12-11-scEMax2r4ts](matthew-berman/2026-12-11-scEMax2r4ts/) | `matthew-berman` | draft | 2026-12-11 | What scEMax2r4ts adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-cJ0EOzey--o](worlds-fair/2026-07-31-cJ0EOzey--o/) | `worlds-fair` | draft | 2026-12-11 | What the InstructGPT paper, the Tulu 3 abstract, and TypeSafe's later pages state about cJ0EOzey--o |
+| [matthew-berman/2026-12-11-8ZW1E017VEc](matthew-berman/2026-12-11-8ZW1E017VEc/) | `matthew-berman` | draft | 2026-12-11 | What 8ZW1E017VEc adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
