@@ -1,0 +1,119 @@
+{
+  "video_id": "s4r6nk5WsZw",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The catalog Published date and the YouTube description capture both say 2026-08-02, the description capture lists length 23:54, and the queue metadata for this object records storage created_at 2026-08-15T03:59:46.982Z."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The local transcript introduces her as a technologist at Temporal and does not use the longer titles, while the live talk page byline reads Principal Technologist, Temporal."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The local transcript says the November tasks specification was marked experimental, that a new one is coming out in July, and that she is not switching the live demo to that version."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The local transcript describes the purchase-order demo, the invoice tool, ERP validation, human approval, the task-tracker client, the FastMCP splash screen, programmed retries, and a mid-flight kill she says she could have done but does not perform."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The local transcript gives the working, input-required, working, then complete, canceled, or fail lifecycle, and for tasks version one keeps tools/call with async metadata plus task get, cancel, list, and a task result that keeps a connection open."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The local transcript says task list has no filter, uses a million tasks as a hypothetical search problem, and says that endpoint is going away, without reporting a measured million-task run."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The local transcript names a May Angie Jones post, hears the foundation as Agoric, describes a stateless core with tasks as an extension, a client update compared with a Temporal signal, task result without the long session, an unchanged lifecycle, and should-persist rather than must."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The local transcript says FastMCP already has server-side and some client-side support, that she wrote the client, that the version-one reference implementation was FIFO for multiple input-required tasks, that the notifications work is promising and not far along, and that a simpler FastMCP implementation is the goal in the next month or two."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The 2025-11-25 tasks capture says tasks were introduced in that version and are experimental, that tasks MUST begin in working, and that the tasks/list request example shows an optional cursor and no filter field."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The 2025-11-25 tasks capture says a tasks/result request for working or input_required MUST block until the task reaches a terminal status."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The 2026-07-28 tasks extension capture introduces tasks/get, tasks/update, and tasks/cancel, says clients SHOULD persist task IDs, and does not define a tasks/list method."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "Changelog item 6 moves experimental tasks into io.modelcontextprotocol/tasks, replaces blocking tasks/result with tasks/get and tasks/update, removes tasks/list, and cites SEP-2663, while item 4 defines subscriptions/listen for list-change types and does not name task IDs."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The 2026-07-28 tasks extension capture says clients send subscriptions/listen with a list of task IDs to receive task status notifications."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The aaif.io capture is by Angie Jones, dated May 27, 2026, says MCP is becoming stateless at the protocol layer, spells the removed method tasks/lists, expects the final specification on July 28, 2026, and the bio calls her VP of the Agentic AI Foundation."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The July 28, 2026 specification post says tasks move into io.modelcontextprotocol/tasks with poll-based tasks/get and a new tasks/update under SEP-2663, and that change notifications move to a single subscriptions/listen stream."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The tasks overview tells clients to store task IDs durably, call tasks/get, send input with tasks/update, and receive notifications/tasks through subscriptions/listen, and its examples are not method schemas."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The README whose last commit is 968ed09, dated Jun 30, 2026, describes PurchaseOrderWorkflow, the child TaskTrackerWorkflow, concurrent inventory, notifications, and PO close, a UI limited to Temporal signals and queries, contributor cdavisafc Cornelia Davis, and MCP Dev Summit NA 2026 slides, and it does not name this video."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "Temporal's message-passing capture says signals are asynchronous write requests that change the running workflow and that the caller cannot await a response."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "Temporal's workflow capture says resume does not restore a memory snapshot, starts the code from the beginning, replays event history including Received Signal Z, and does not execute activities again during replay."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "Temporal's event-history capture says a crashed worker replays event history to the state just before the crash and resumes from the point of failure."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The live FastMCP server tasks page says background tasks are new in 4.0.0, shows pip install \"fastmcp[tasks]\", registers TasksExtension with task=True, and negotiates the tasks capability over 2026-07-28 connections."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The live FastMCP client tasks page says support is opt-in by installing fastmcp[tasks] and importing fastmcp_tasks, and lists status.status as working, input_required, completed, failed, or cancelled."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The PrefectHQ/fastmcp tree at a3a30d65, dated Nov 1, 2026, says FastMCP is made by Prefect, the server tasks page says Docket was originally built by Prefect, and neither page names Temporal or this video."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The durable-async-mcp README shows uv pip install -e \".[dev]\" with the mcp==2.0.0a2 comment, and the Context7 index for /modelcontextprotocol/python-sdk says the tasks extension is not implemented and that experimental tasks support was removed, without setup for tasks/get or tasks/update."
+    }
+  ],
+  "rejected": [],
+  "snippets": [
+    {
+      "id": "sn1",
+      "verdict": "accepted",
+      "reason": "The live server tasks page contains the exact install line pip install \"fastmcp[tasks]\"."
+    },
+    {
+      "id": "sn2",
+      "verdict": "accepted",
+      "reason": "The live server tasks page contains the exact TasksExtension and slow_computation example, including task=True."
+    },
+    {
+      "id": "sn3",
+      "verdict": "accepted",
+      "reason": "The live client tasks page contains the exact fastmcp_tasks import and call_tool example, including print(result.data)."
+    }
+  ]
+}

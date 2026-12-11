@@ -1,0 +1,160 @@
+{
+  "video_id": "s4r6nk5WsZw",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Cornelia Davis",
+      "kind": "person",
+      "role": "other",
+      "organization": "Temporal",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/cornelia-davis",
+      "resolution": "resolved",
+      "tavily_query": "Cornelia Davis Temporal official",
+      "note": "The recording says she is a technologist at Temporal. The World's Fair 2026 schedule and this speaker page say Principal Technologist. Spring I/O and the MCP Dev Summit schedule say Developer Advocate. A later interview says principal technologist, applied engineering. The recording does not say Developer Advocate, Principal Technologist, applied engineering, or February 2025. No phone or email is recorded. The speaker page says she is a former Weaveworks CTO and the author of Cloud Native Patterns, and it links github.com/cdavisafc/cloudnativepatterns. The recording says Weaveworks and a book, and does not give the book title. That companion repo is not the slides repo from this session."
+    },
+    {
+      "id": "e2",
+      "name": "Angie Jones",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Agentic AI Foundation",
+      "division": "developer experience",
+      "canonical_url": "https://angiejones.tech",
+      "resolution": "resolved",
+      "tavily_query": "Angie Jones Agentic AI Foundation developer experience MCP blog",
+      "note": "The recording says she is responsible for developer experience at the foundation where MCP now lives, and that she posted a blog in May about the protocol going stateless. The heard foundation name is Agoric. angiejones.tech and the AAIF author bio call her VP of the Agentic AI Foundation. The AI Engineer speaker page says vice president of developer experience. The May 27, 2026 post https://aaif.io/blog/mcp-is-growing-up matches the blog she describes. She is not the speaker of this video. The recording does not say VP, Block, or Anthropic. Search for Agoric AI Foundation with her name did not return a separate foundation."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Temporal",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://temporal.io",
+      "resolution": "resolved",
+      "tavily_query": "temporal.io official durable execution",
+      "note": "Speaker company. The recording says Temporal, not Temporal Technologies. https://temporal.io/product is the durable execution platform page returned with that host. She says this talk is not about Temporal. She uses its signal and a task-tracker workflow as the demo client. Temporal is not the Model Context Protocol and is not the maintainer of FastMCP."
+    },
+    {
+      "id": "o2",
+      "name": "Model Context Protocol",
+      "kind": "organization",
+      "division": null,
+      "parent": "Agentic AI Foundation",
+      "canonical_url": "https://modelcontextprotocol.io",
+      "resolution": "resolved",
+      "tavily_query": "MCP tasks specification site:modelcontextprotocol.io",
+      "note": "The protocol project this talk is about. The recording says MCP now lives at the foundation she names. That parent is the Agentic AI Foundation identified for Angie Jones, not Anthropic. The recording does not say a donation date or a prior owner. The specification host is modelcontextprotocol.io. Catalog organization column for this video is Model Context Protocol. That column is the protocol project, not her employer."
+    },
+    {
+      "id": "o3",
+      "name": "Agentic AI Foundation",
+      "kind": "organization",
+      "division": null,
+      "parent": "Linux Foundation",
+      "canonical_url": "https://aaif.io",
+      "resolution": "resolved",
+      "tavily_query": "Angie Jones May blog MCP stateless core tasks extension aaif.io",
+      "note": "The recording is heard as Agoric AI Foundation. aaif.io is the Agentic AI Foundation site, and its blog chrome says Linux Foundation. The speaker page for Angie Jones says the foundation is Linux Foundation-hosted. This foundation is not Anthropic. Adoption counts and a founding date were not taken from secondary pages."
+    },
+    {
+      "id": "o4",
+      "name": "Prefect",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.prefect.io",
+      "resolution": "resolved",
+      "tavily_query": "FastMCP official GitHub PrefectHQ",
+      "note": "Not named in the recording. gofastmcp.com says FastMCP is from the team at Prefect, and the repository owner is PrefectHQ. prefect.io identifies Prefect Technologies and lists FastMCP as a product. Prefect is not Temporal. FastMCP's maintainer is not Temporal."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "l1",
+      "name": "FastMCP",
+      "kind": "library",
+      "canonical_url": "https://github.com/PrefectHQ/fastmcp",
+      "resolution": "resolved",
+      "tavily_query": "FastMCP official GitHub PrefectHQ",
+      "note": "The recording says fast MCP on the client splash screen and on the server architecture, with existing server-side support and some client-side support. Her goal is to implement the tasks work there in the next month or so, or two. The GitHub page is the PrefectHQ repository. https://gofastmcp.com is the framework site the same search returned. Maintainer is Prefect, not Temporal."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "modelcontextprotocol/ext-tasks",
+      "kind": "repository",
+      "canonical_url": "https://github.com/modelcontextprotocol/ext-tasks",
+      "resolution": "resolved",
+      "tavily_query": "MCP tasks specification site:modelcontextprotocol.io",
+      "note": "The tasks working-group page names this as the tasks extension repository. It is the spec repository. It is not identified as the slides and demo git repo she shows at the end of the session."
+    },
+    {
+      "id": "r2",
+      "name": "Slides and demo repository",
+      "kind": "repository",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cornelia Davis MCP tasks GitHub repository Temporal",
+      "note": "She says she will share the code and put the slides in a git repo she is about to show. She does not say the URL. temporalio/edu-ai-workshop-mcp and temporal-community/durable-mcp appeared in search as a workshop and as durable MCP demos. Their pages do not say they are this session's repo, so those URLs stay provisional and are not canonical. github.com/cdavisafc/cloudnativepatterns is the book companion on her speaker page, not this demo."
+    }
+  ],
+  "papers": [],
+  "models": [],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Temporal",
+      "kind": "product",
+      "canonical_url": "https://temporal.io/product",
+      "resolution": "resolved",
+      "tavily_query": "temporal.io official durable execution",
+      "note": "Durable execution platform. The recording uses a signal into a long-running process and a task-tracker workflow as her MCP client. Docs for the durability model are at https://docs.temporal.io/temporal. She says the session is the client side of MCP tasks, not a Temporal product talk."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "proto1",
+      "name": "MCP Tasks",
+      "kind": "protocol",
+      "canonical_url": "https://modelcontextprotocol.io/extensions/tasks/overview",
+      "resolution": "resolved",
+      "tavily_query": "MCP tasks specification site:modelcontextprotocol.io",
+      "note": "The subject of the talk. She describes a November experimental version and a July version that is still coming, with a stateless core, tasks as an extension, task list removed, and a client update instead of a long input-required session. The 2025-11-25 tasks page says that version is experimental. The 2026-07-28 post and this overview name tasks/get, tasks/update, tasks/cancel, removal of tasks/list, and SEP-2663. She does not say those method tokens, the SEP id, or the years. Lifecycle states she names stay in the later design. https://blog.modelcontextprotocol.io/posts/2026-07-28 is the release post."
+    },
+    {
+      "id": "proto2",
+      "name": "MCP notifications stream",
+      "kind": "protocol",
+      "canonical_url": "https://blog.modelcontextprotocol.io/posts/2026-07-28",
+      "resolution": "resolved",
+      "tavily_query": "MCP tasks specification site:modelcontextprotocol.io",
+      "note": "She says a notifications part of the task specification, which she has not taken far, would replace a million clients pulling every task with one endpoint that reports whether something changed and which task to pull. The 2026-07-28 post calls that stream subscriptions/listen. She does not say that name. The URL is the release post that names it, not a separate notifications specification page."
+    },
+    {
+      "id": "proto3",
+      "name": "MCP-UI",
+      "kind": "protocol",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "AI Engineer World's Fair 2026 schedule Cornelia Davis MCP tasks",
+      "note": "She says people in the previous talks, including MCPUI two talks earlier, mentioned extensions, and that tasks are becoming an extension in the same way. She does not define MCPUI or give a URL. The World's Fair schedule lists an MCP Apps session with Liad Yosef and Ido Salomon. That session is a continuity candidate. It was not merged into a canonical MCP-UI URL here."
+    }
+  ],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Purchase-order and invoice task demo",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cornelia Davis MCP tasks GitHub repository Temporal",
+      "note": "Her live demo, not a named customer. A purchase order records goods received, then inventory and notifications run beside an invoice MCP tool that validates and reconciles against an ERP and stops for human approval. She submits before the servers are running, shows FastMCP on the client, approves at input required, and shows programmed retries before the task completes. The task-tracker workflow is her client. The second pass stays on the earlier protocol and shows a first-in-first-out limit when several tasks need input. No public URL for this demo was settled."
+    }
+  ]
+}
