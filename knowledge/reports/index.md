@@ -59,3 +59,4 @@
 | [worlds-fair/2026-08-07-J4_jCrTxMkk](worlds-fair/2026-08-07-J4_jCrTxMkk/) | `worlds-fair` | draft | 2026-12-05 | What the stored panel and the captured NVIDIA, Unsloth, Hugging Face, Ollama, and paper pages establish about J4_jCrTxMkk |
 | [matthew-berman/2026-12-05-PmCJoMX6KSo](matthew-berman/2026-12-05-PmCJoMX6KSo/) | `matthew-berman` | draft | 2026-12-05 | What PmCJoMX6KSo adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [matthew-berman/2026-12-11-bOS929yCkGE](matthew-berman/2026-12-11-bOS929yCkGE/) | `matthew-berman` | draft | 2026-12-11 | What bOS929yCkGE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-06-QHBjufYK8TA](worlds-fair/2026-08-06-QHBjufYK8TA/) | `worlds-fair` | draft | 2026-12-11 | What the recording, the vendor posts, and the captured docs establish about model routing in QHBjufYK8TA |
