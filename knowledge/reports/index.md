@@ -72,3 +72,4 @@
 | [worlds-fair/2026-08-02--npY6XjM8CQ](worlds-fair/2026-08-02--npY6XjM8CQ/) | `worlds-fair` | draft | 2026-12-11 | What the cited benchmark pages and Hemingway-bench establish about -npY6XjM8CQ |
 | [matthew-berman/2026-12-11-Se6KFn1Nni4](matthew-berman/2026-12-11-Se6KFn1Nni4/) | `matthew-berman` | draft | 2026-12-11 | What Se6KFn1Nni4 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-01-ZFxh7sqbUZo](worlds-fair/2026-08-01-ZFxh7sqbUZo/) | `worlds-fair` | draft | 2026-12-11 | What the official pages for ExploitBench, CyberGym, Cybench, BountyBench, and Bugcrowd's RL environments state about ZFxh7sqbUZo |
+| [matthew-berman/2026-12-11-V7iZcaIVFJw](matthew-berman/2026-12-11-V7iZcaIVFJw/) | `matthew-berman` | draft | 2026-12-11 | What V7iZcaIVFJw adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
