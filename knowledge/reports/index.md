@@ -66,3 +66,4 @@
 | [worlds-fair/2026-08-03-jQDXzEVHMSE](worlds-fair/2026-08-03-jQDXzEVHMSE/) | `worlds-fair` | draft | 2026-12-11 | What the recording, the architecture and pricing pages, napkin-math, and the SPFresh paper establish about jQDXzEVHMSE |
 | [matthew-berman/2026-12-11-guk_Y87gQjo](matthew-berman/2026-12-11-guk_Y87gQjo/) | `matthew-berman` | draft | 2026-12-11 | What guk_Y87gQjo adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-02--jY2T2PiJBE](worlds-fair/2026-08-02--jY2T2PiJBE/) | `worlds-fair` | draft | 2026-12-11 | What the recording, SEP-1865, ext-apps, and the A2UI and WebMCP pages establish about -jY2T2PiJBE |
+| [matthew-berman/2026-12-11-m6TwUf0seS8](matthew-berman/2026-12-11-m6TwUf0seS8/) | `matthew-berman` | draft | 2026-12-11 | What m6TwUf0seS8 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
