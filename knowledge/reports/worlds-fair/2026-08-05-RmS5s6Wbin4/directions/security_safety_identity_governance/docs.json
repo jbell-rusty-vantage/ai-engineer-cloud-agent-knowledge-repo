@@ -1,0 +1,257 @@
+{
+  "video_id": "RmS5s6Wbin4",
+  "run_id": "5474da40-2f39-462b-9379-d5b16e14cad2",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and transport locators for the npm package capnweb named by this direction. Context7 does not establish a paper, a case study, revenue, or what the speaker said. Cap'n Proto was not queried.",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded. Search and context calls used the HTTPS API in knowledge/README.md and returned HTTP 200. No served-version header was present. query-docs was not called on the MCP after the quota error.",
+  "library_id": "/cloudflare/capnweb",
+  "query": "npm install command for the capnweb package; postMessage or MessagePort transport",
+  "version": null,
+  "version_described": "Context calls omitted a version parameter. Returned sections cite blob/main paths and do not name a release. Search listed versions: capnweb_0.13.1. Index branch main. Index lastUpdateDate 2026-11-12T13:41:28.923Z. No served-version header was present.",
+  "section": "Create a MessagePort RPC session",
+  "section_source": "https://github.com/cloudflare/capnweb/blob/main/packages/docs/src/content/docs/transports/message-port.mdx",
+  "install_line": "npm i capnweb",
+  "install_section": "Installation",
+  "exact_lines": {
+    "install": [
+      "Cap'n Web is [a single npm package](https://www.npmjs.com/package/capnweb) with no dependencies.",
+      "",
+      "npm i capnweb",
+      "",
+      "There is no build step, no schema compiler, and no code generation. Import it and go:",
+      "",
+      "import { RpcTarget, RpcStub, newWebSocketRpcSession } from 'capnweb';"
+    ],
+    "message_port": [
+      "import { RpcTarget, RpcStub, newMessagePortRpcSession } from 'capnweb';",
+      "",
+      "// Declare our RPC interface.",
+      "class Greeter extends RpcTarget {",
+      "  greet(name: string): string {",
+      "    return `Hello, ${name}!`;",
+      "  }",
+      "}",
+      "",
+      "// Create a MessageChannel (pair of MessagePorts).",
+      "let channel = new MessageChannel();",
+      "",
+      "// Initialize the server on port1.",
+      "newMessagePortRpcSession(channel.port1, new Greeter());",
+      "",
+      "// Initialize the client on port2.",
+      "using stub: RpcStub<Greeter> = newMessagePortRpcSession<Greeter>(channel.port2);",
+      "",
+      "// Now you can make calls.",
+      "console.log(await stub.greet('Alice'));",
+      "console.log(await stub.greet('Bob'));"
+    ],
+    "post_message_transfer": [
+      "// Main thread",
+      "let worker = new Worker('./worker.js', { type: 'module' });",
+      "let channel = new MessageChannel();",
+      "",
+      "// Hand one end to the worker.",
+      "worker.postMessage({ rpcPort: channel.port2 }, [channel.port2]);",
+      "",
+      "// Keep the other end and start talking.",
+      "using api = newMessagePortRpcSession<WorkerApi>(channel.port1);",
+      "console.log(await api.crunchNumbers([1, 2, 3]));"
+    ]
+  },
+  "result": {
+    "package": "capnweb",
+    "repository": "cloudflare/capnweb",
+    "distinct_from_capn_proto": true,
+    "library_id": "/cloudflare/capnweb",
+    "title": "Cap'n Web",
+    "query": "npm install command for the capnweb package; postMessage or MessagePort transport",
+    "queries": [
+      {
+        "tool": "resolve-library-id",
+        "libraryName": "capnweb",
+        "query": "npm install capnweb and the postMessage or MessagePort transport for the Cloudflare JavaScript RPC library"
+      },
+      {
+        "tool": "query-docs",
+        "libraryId": "/cloudflare/capnweb",
+        "query": "npm install command for the capnweb package"
+      },
+      {
+        "tool": "query-docs",
+        "libraryId": "/cloudflare/capnweb",
+        "query": "postMessage or MessagePort transport"
+      }
+    ],
+    "version": null,
+    "version_described": "Context calls omitted a version parameter. Returned sections cite blob/main paths and do not name a release. Search listed versions: capnweb_0.13.1. Index branch main. Index lastUpdateDate 2026-11-12T13:41:28.923Z. No served-version header was present.",
+    "versions_listed_by_search": [
+      "capnweb_0.13.1"
+    ],
+    "section": "Create a MessagePort RPC session",
+    "section_source": "https://github.com/cloudflare/capnweb/blob/main/packages/docs/src/content/docs/transports/message-port.mdx",
+    "install_section": "Installation",
+    "install_section_source": "https://github.com/cloudflare/capnweb/blob/main/packages/docs/src/content/docs/start/installation.mdx",
+    "install_line": "npm i capnweb",
+    "snippet_may_copy": {
+      "setup": {
+        "section": "Installation",
+        "source": "https://github.com/cloudflare/capnweb/blob/main/packages/docs/src/content/docs/start/installation.mdx",
+        "query": "npm install command for the capnweb package",
+        "snippet_may_copy": true,
+        "install_line": "npm i capnweb",
+        "exact_lines": [
+          "Cap'n Web is [a single npm package](https://www.npmjs.com/package/capnweb) with no dependencies.",
+          "",
+          "npm i capnweb",
+          "",
+          "There is no build step, no schema compiler, and no code generation. Import it and go:",
+          "",
+          "import { RpcTarget, RpcStub, newWebSocketRpcSession } from 'capnweb';"
+        ]
+      },
+      "readme_installation": {
+        "section": "## Installation",
+        "source": "https://github.com/cloudflare/capnweb/blob/main/README.md",
+        "query": "npm install command for the capnweb package",
+        "snippet_may_copy": true,
+        "install_line": "npm i capnweb",
+        "exact_lines": [
+          "## Installation",
+          "",
+          "[Cap'n Web is an npm package.](https://www.npmjs.com/package/capnweb)",
+          "",
+          "npm i capnweb",
+          "",
+          "There is no build step, no schema compiler, and no code generation.",
+          "",
+          "import { RpcTarget, newWebSocketRpcSession } from \"capnweb\";",
+          "",
+          "To use `using` declarations, your `tsconfig.json` needs `\"target\": \"esnext\"` and matching `lib`s.",
+          "See [Installation](packages/docs/src/content/docs/start/installation.mdx)."
+        ]
+      },
+      "message_port": {
+        "section": "Create a MessagePort RPC session",
+        "source": "https://github.com/cloudflare/capnweb/blob/main/packages/docs/src/content/docs/transports/message-port.mdx",
+        "query": "postMessage or MessagePort transport",
+        "snippet_may_copy": true,
+        "exact_lines": [
+          "import { RpcTarget, RpcStub, newMessagePortRpcSession } from 'capnweb';",
+          "",
+          "// Declare our RPC interface.",
+          "class Greeter extends RpcTarget {",
+          "  greet(name: string): string {",
+          "    return `Hello, ${name}!`;",
+          "  }",
+          "}",
+          "",
+          "// Create a MessageChannel (pair of MessagePorts).",
+          "let channel = new MessageChannel();",
+          "",
+          "// Initialize the server on port1.",
+          "newMessagePortRpcSession(channel.port1, new Greeter());",
+          "",
+          "// Initialize the client on port2.",
+          "using stub: RpcStub<Greeter> = newMessagePortRpcSession<Greeter>(channel.port2);",
+          "",
+          "// Now you can make calls.",
+          "console.log(await stub.greet('Alice'));",
+          "console.log(await stub.greet('Bob'));"
+        ]
+      },
+      "post_message_transfer": {
+        "section": "Transfer a MessagePort to a worker (main thread)",
+        "source": "https://github.com/cloudflare/capnweb/blob/main/packages/docs/src/content/docs/transports/message-port.mdx",
+        "query": "postMessage or MessagePort transport",
+        "snippet_may_copy": true,
+        "exact_lines": [
+          "// Main thread",
+          "let worker = new Worker('./worker.js', { type: 'module' });",
+          "let channel = new MessageChannel();",
+          "",
+          "// Hand one end to the worker.",
+          "worker.postMessage({ rpcPort: channel.port2 }, [channel.port2]);",
+          "",
+          "// Keep the other end and start talking.",
+          "using api = newMessagePortRpcSession<WorkerApi>(channel.port1);",
+          "console.log(await api.crunchNumbers([1, 2, 3]));"
+        ]
+      },
+      "worker_receive": {
+        "section": "Receive a MessagePort in a worker (worker.js)",
+        "source": "https://github.com/cloudflare/capnweb/blob/main/packages/docs/src/content/docs/transports/message-port.mdx",
+        "query": "postMessage or MessagePort transport",
+        "snippet_may_copy": true,
+        "exact_lines": [
+          "// worker.js",
+          "import { RpcTarget, newMessagePortRpcSession } from 'capnweb';",
+          "",
+          "class WorkerApi extends RpcTarget {",
+          "  crunchNumbers(values: number[]) {",
+          "    return values.reduce((a, b) => a + b, 0);",
+          "  }",
+          "}",
+          "",
+          "self.addEventListener('message', (event) => {",
+          "  if (event.data?.rpcPort) {",
+          "    newMessagePortRpcSession(event.data.rpcPort, new WorkerApi());",
+          "  }",
+          "});"
+        ]
+      }
+    },
+    "also_returned": [
+      {
+        "section": "Install capnweb with npm",
+        "source": "https://github.com/cloudflare/capnweb/blob/main/README.md",
+        "snippet_may_copy": true,
+        "install_line": "npm i capnweb",
+        "exact_lines": [
+          "Install the capnweb npm package. There is no build step, no schema compiler, and no code generation.",
+          "npm i capnweb"
+        ]
+      },
+      {
+        "section": "Install capnweb and capnweb-validate",
+        "source": "https://github.com/cloudflare/capnweb/blob/main/packages/docs/src/content/docs/guides/validation.mdx",
+        "snippet_may_copy": false,
+        "reason": "This section installs capnweb-validate as well as capnweb. The captures named the capnweb package, not capnweb-validate.",
+        "exact_lines": [
+          "npm install capnweb capnweb-validate"
+        ]
+      },
+      {
+        "section": "capnweb-validate > Install",
+        "source": "https://github.com/cloudflare/capnweb/blob/main/packages/capnweb-validate/README.md",
+        "snippet_may_copy": false,
+        "reason": "Different package. Not queried as a substitute.",
+        "exact_lines": [
+          "npm install capnweb capnweb-validate"
+        ]
+      },
+      {
+        "section": "newMessagePortRpcSession",
+        "source": "https://github.com/cloudflare/capnweb",
+        "snippet_may_copy": false,
+        "reason": "Context7 returned this from the repository root without a file path. It shows an iframe postMessage handoff. It does not name a null-origin iframe or Content-Security-Policy. The copyable transport lines are the message-port.mdx sections.",
+        "exact_lines": [
+          "import { newMessagePortRpcSession } from \"capnweb\";",
+          "",
+          "// Parent frame:",
+          "const channel = new MessageChannel();",
+          "let iframeApi = newMessagePortRpcSession(channel.port1, new ParentApi());",
+          "iframe.contentWindow.postMessage(null, \"*\", [channel.port2]);",
+          "",
+          "// Iframe:",
+          "window.addEventListener(\"message\", (event) => {",
+          "  let parentApi = newMessagePortRpcSession(event.ports[0], new ChildApi());",
+          "  await parentApi.someMethod();",
+          "});"
+        ]
+      }
+    ]
+  },
+  "category_code": "security_safety_identity_governance",
+  "only_package_named": "capnweb",
+  "null_origin_iframe_and_csp": "Null-origin iframe and CSP were not established by Context7."
+}

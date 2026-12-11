@@ -61,3 +61,4 @@
 | [matthew-berman/2026-12-11-bOS929yCkGE](matthew-berman/2026-12-11-bOS929yCkGE/) | `matthew-berman` | draft | 2026-12-11 | What bOS929yCkGE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-06-QHBjufYK8TA](worlds-fair/2026-08-06-QHBjufYK8TA/) | `worlds-fair` | draft | 2026-12-11 | What the recording, the vendor posts, and the captured docs establish about model routing in QHBjufYK8TA |
 | [matthew-berman/2026-12-11-PfY9lVtM_H0](matthew-berman/2026-12-11-PfY9lVtM_H0/) | `matthew-berman` | draft | 2026-12-11 | What PfY9lVtM_H0 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-05-RmS5s6Wbin4](worlds-fair/2026-08-05-RmS5s6Wbin4/) | `worlds-fair` | draft | 2026-12-11 | What the recording, the Cloudflare OS post and README, Cap'n Web, and the gatekeeper READMEs establish about personal gadgets in RmS5s6Wbin4 |

@@ -1,0 +1,29 @@
+{
+  "video_id": "RmS5s6Wbin4",
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do Cloudflare's public pages and repositories establish about Gadgets, the personal-app platform this talk demonstrates, including any later public name, the blueprint and one-instance sharing model, and the Workers and workerd substrate the speaker says it runs on?",
+      "entity_ids": ["e1", "o1", "o2", "p1", "p2", "p3", "p4", "p5", "r1", "r3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do primary pages establish about the null-origin iframe, content security policy, postMessage channel, and dynamic worker sandbox the talk says make an XSS bug in vibe-coded gadget code unable to reach the rest of the world?",
+      "entity_ids": ["e1", "o1", "p1", "p6", "pr1", "pr2", "pr3", "l1", "r2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What do the Cap'n Web repository and docs, and any public connector pages, establish about the RPC the talk calls captain web and about the Home Assistant and Spotify connectors the speaker names but does not explain?",
+      "entity_ids": ["l1", "r2", "pr1", "pr3", "p9", "p10", "c3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What does the slide-builder demonstration, plus any public product page, establish about an agent adding features to an existing gadget rather than only generating a new app?",
+      "entity_ids": ["e1", "e2", "m1", "p1", "p7", "c1"],
+      "depends_on": []
+    }
+  ]
+}
