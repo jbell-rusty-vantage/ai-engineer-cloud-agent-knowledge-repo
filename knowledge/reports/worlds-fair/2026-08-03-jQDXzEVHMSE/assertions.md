@@ -1,0 +1,29 @@
+# Assertions
+
+- `c1` is `asserted` from `s3`, the catalog row for jQDXzEVHMSE.
+- `c2` is `asserted` from `s2`, the YouTube title and uploaded date.
+- `c3` is `asserted` from `s1`, object metadata, not the transcript bytes.
+- `c4` is `asserted` from `s2`, the speaker cards.
+- `c5` is `asserted` from `s1` for the 2013–2021 Shopify years and from `s9` for the spelling and the V1 sentence.
+- `c6` is `asserted` from `s1` for the table, the two prices, the bandwidth remark, and the fsync example, and from `s2` for the public quote at 19:49.
+- `c7` is `asserted` from `s7`, the cost table and the cargo bench note at commit 44e8f8ab. Those prices are not `c6`.
+- `c8` is `asserted` from `s1`, the Readwise budget paragraph.
+- `c9` is `asserted` from `s1`, July 2023, October 2023, and the 200 millisecond S3 p99.
+- `c10` is `asserted` from `s1`, the cluster-file design, nginx, and the durability sentence.
+- `c11` is `asserted` from `s4`, the cache paragraph and the WAL rate.
+- `c12` is `asserted` from `s4`, the SPFresh paragraph, the round-trip budget, and the BM25 sentence.
+- `c13` is `asserted` from `s4`, `s5`, and `s6`. The ACM date is 2023-10-23. The arXiv submission date is 2024-10-18.
+- `c14` is `asserted` from `s5`, the abstract. It is the paper's claim about LIRE, not a turbopuffer metric.
+- `c15` is `asserted` from `s1` and `s4`. The absence is the point.
+- `c16` is `insufficient`. The abstract page has no repository link, and the ACM badge targets were not opened.
+- `c17` is `insufficient`. The opened docs describe a hosted API and a Python client, not the 2023 server source.
+- `c18` is `asserted` from `s1` and from `s2` for the four-thousand-dollar quote.
+- `c19` is `asserted` from `s1` and from `s2` for the public price quote.
+- `c20` is `asserted` from `s10`, the three plan minimums and the f32 paragraph. The calculator grid was not used.
+- `c21` is `asserted` from `s8`. Snippets `sn1` and `sn2`.
+- `c22` is `asserted` from `s11`, library id `/turbopuffer/turbopuffer-python` at v1.12.1.
+- `c23` is `asserted` from `s9`. The scale figures and the backers are this page. The memo date is 2023-10-04.
+- `c24` is `asserted` from `s1`, the CPU and machine-type answer.
+- `c25` is `insufficient`. A transcript search found no Toxiproxy.
+- `c26` is `asserted` from `s3` plus the ledger, which has no line for those four ids.
+- `c27` is `insufficient`. No captured page gives Aman or Swallow a surname.
