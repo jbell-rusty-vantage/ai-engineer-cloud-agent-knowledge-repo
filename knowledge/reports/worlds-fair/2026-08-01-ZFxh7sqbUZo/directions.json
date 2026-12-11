@@ -1,0 +1,23 @@
+{
+  "video_id": "ZFxh7sqbUZo",
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do the official pages and papers for ExploitBench, CyberGym, Cybench, and BountyBench state about how they grade success, and which of those statements match the recording's claims that existing benchmarks assume one vulnerability and stop at a crash?",
+      "entity_ids": ["b1", "b2", "b4", "b5", "pa1", "r1", "c2", "c3", "c5", "c6", "m2", "o5", "o6", "o7", "e1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What does Bugcrowd's public material on reinforcement-learning environments state about the offer, the stated volume, and whether a repository, paper, or runnable demonstration is named?",
+      "entity_ids": ["o2", "e1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do the ExploitBench repository and site state about the container and MCP harness, and which of strategy, framework, and tools does Bugcrowd's public material name for running those environments?",
+      "entity_ids": ["r1", "pr1", "b5", "p1", "o2", "e1"],
+      "depends_on": []
+    }
+  ]
+}

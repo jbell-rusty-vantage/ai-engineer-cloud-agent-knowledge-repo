@@ -1,0 +1,71 @@
+{
+  "video_id": "ZFxh7sqbUZo",
+  "category_code": "post_training_continual_learning",
+  "package": "savantenvs",
+  "library_id": null,
+  "query": "savantenvs login, savantenvs list, and savantenvs pull <environment>",
+  "version": null,
+  "section": null,
+  "snippet_allowed": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, revenue, or what the speaker said.",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "savantenvs",
+      "query": "savantenvs CLI login list pull environment setup",
+      "result": "Monthly quota exceeded"
+    },
+    "https": [
+      {
+        "endpoint": "https://context7.com/api/v2/libs/search",
+        "libraryName": "savantenvs",
+        "query": "savantenvs CLI login list pull environment setup",
+        "http_status": 404,
+        "error": "no_libraries_found",
+        "message": "No libraries found for \"savantenvs\".",
+        "library_id": null
+      },
+      {
+        "endpoint": "https://context7.com/api/v2/libs/search",
+        "libraryName": "Bugcrowd Savant",
+        "query": "Bugcrowd Savant savantenvs CLI login list pull",
+        "http_status": 200,
+        "searchFilterApplied": false,
+        "library_id": null,
+        "results_not_selected": [
+          {
+            "id": "/websites/bugcrowd",
+            "title": "Bugcrowd",
+            "reason": "Crowdsourced bug-bounty platform docs. Not the savantenvs CLI or Savant Environments."
+          },
+          {
+            "id": "/websites/sw33tlie_github_io_bbscope",
+            "title": "bbscope",
+            "reason": "Bug-bounty scope aggregator. Not savantenvs."
+          },
+          {
+            "id": "/sw33tlie/bbscope",
+            "title": "bbscope",
+            "reason": "Bug-bounty scope aggregator. Not savantenvs."
+          }
+        ]
+      }
+    ],
+    "query_docs_called": false,
+    "query_docs_reason": "No Context7 library id matches savantenvs or Bugcrowd Savant. query-docs was not called. No version was recorded."
+  },
+  "captured_setup_page": {
+    "source_id": "s5",
+    "url": "https://rl.bugcrowd.com/docs/getting-started/quickstart",
+    "title": "Quickstart · Savant Environments",
+    "capture": "captures/quickstart.md",
+    "commands": [
+      "savantenvs login",
+      "savantenvs list",
+      "savantenvs pull <environment>"
+    ],
+    "copied_into_context7": false
+  },
+  "note": "Context7 has no page for savantenvs. MCP resolve-library-id returned Monthly quota exceeded. The HTTPS search for savantenvs returned no libraries. The HTTPS search for Bugcrowd Savant returned Bugcrowd and bbscope, which are different products, so no library id was selected and no section or version was recorded. Setup text in the bundle must come from the captured quickstart (s5, captures/quickstart.md), not from Context7."
+}

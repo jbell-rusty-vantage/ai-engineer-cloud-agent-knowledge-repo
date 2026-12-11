@@ -1,0 +1,386 @@
+{
+  "video_id": "ZFxh7sqbUZo",
+  "people": [
+    {
+      "id": "e1",
+      "name": "David Brumley",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Bugcrowd",
+      "division": "data partnerships",
+      "canonical_url": "https://ai.engineer/speakers/david-brumley",
+      "resolution": "resolved",
+      "tavily_query": "David Brumley Carnegie Mellon University Bugcrowd chief AI science officer",
+      "note": "Speaker. The recording says he is a full professor at Carnegie Mellon University working on AI and cybersecurity, and chief AI and science officer at Bugcrowd working on data partnerships. The speaker-page snippet uses that officer title, Bugcrowd, Inc., 2026, and a CMU professorship, and it lists this session. A LinkedIn snippet uses the same officer title. The recording does not say ECE, CyLab, Mayhem, ForAllSecure, or an acquisition. Those are page and packet leads. CMU is not Bugcrowd."
+    },
+    {
+      "id": "e2",
+      "name": "Richard Zhu",
+      "kind": "person",
+      "role": "other",
+      "organization": "Carnegie Mellon University",
+      "division": null,
+      "canonical_url": "https://www.zerodayinitiative.com/blog/2018/3/15/pwn2own-2018-day-two-results-and-master-of-pwn",
+      "resolution": "resolved",
+      "tavily_query": "Richard Zhu fluorescence picoCTF Pwn2Own Tesla",
+      "note": "Not the speaker. The recording gives the picoCTF handle fluorescence, then the name Richard Zhu, a 2016 second-place finish at 17, recruitment to CMU, and a later Pwn2Own Tesla result. This ZDI post title and snippet print Richard Zhu (fluorescence). A TechCrunch snippet on the 2019 Tesla result also names Amat Cama. The recording does not name a teammate, a year for the contest, or a team name. The CMU affiliation is the recruitment he states, not a job title."
+    },
+    {
+      "id": "e3",
+      "name": "George Hotz",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "https://www.cnn.com/2009/TECH/11/16/iphone.jailbreakers/index.html",
+      "resolution": "resolved",
+      "tavily_query": "George Hotz first iPhone jailbreak",
+      "note": "Not the speaker. The recording says he is one of Brumley's students and that he did the first iPhone jailbreak. The CNN snippet says George Hotz was the first to unlock the iPhone. It does not say Carnegie Mellon. A shared surname would not be enough. This match is the jailbreak claim plus the name."
+    },
+    {
+      "id": "e4",
+      "name": "Sang Heon Lee",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Sang Heon Lee OR Sung Hin Lee OR Seunghyun Lee Pwn2Own Chrome security",
+      "note": "Heard once, as a current Pwn2Own winner and one of his students. Not merged with Sung Hin Lee. Search returned Seunghyun Lee, also Xion, a CMU Ph.D. student and Pwn2Own Vancouver 2024 winner, on an ExploitBench bio and a CODE BLUE bio. Those pages do not use the spelling Sang Heon Lee. The candidate is not an identification."
+    },
+    {
+      "id": "e5",
+      "name": "Sung Hin Lee",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Sang Heon Lee OR Sung Hin Lee OR Seunghyun Lee Pwn2Own Chrome security",
+      "note": "Heard later, as the leader of current Chrome security, who verified the 41 V8 cases. Not merged with Sang Heon Lee. The Seunghyun Lee pages call him a top Chrome vulnerability-reward researcher and a CMU student. They do not use the spelling Sung Hin Lee and they do not say he leads Chrome security. The candidate is not an identification."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Carnegie Mellon University",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.cmu.edu/",
+      "resolution": "resolved",
+      "tavily_query": "Carnegie Mellon University official website cmu.edu",
+      "note": "His university, and the catalog organization column. A Wikipedia snippet titles Carnegie Mellon University and lists the website cmu.edu. A company card uses www.cmu.edu. The recording says full professor and does not name a department. Packet 03's ECE and CyLab lines are not in the recording. CMU is not Bugcrowd."
+    },
+    {
+      "id": "o2",
+      "name": "Bugcrowd",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.bugcrowd.com/",
+      "resolution": "resolved",
+      "tavily_query": "Bugcrowd official website bugcrowd.com",
+      "note": "His employer in the recording: chief AI and science officer, data partnerships. The homepage snippet is titled as a crowdsourced cybersecurity platform. A Wikipedia snippet says Bugcrowd, website bugcrowd.com. The recording does not say a founding year, a headquarters, or an acquisition. Packet 03's Mayhem acquisition is not in the recording. Bugcrowd is not CMU."
+    },
+    {
+      "id": "o3",
+      "name": "picoCTF",
+      "kind": "organization",
+      "division": "CyLab",
+      "parent": "Carnegie Mellon University",
+      "canonical_url": "https://www.cs.cmu.edu/outreach/programs/pico-ctf",
+      "resolution": "resolved",
+      "tavily_query": "picoCTF official Carnegie Mellon",
+      "note": "The contest he says they run, about a million high school students a year. This CMU outreach page is titled picoCTF. A CyLab news snippet says registration is at picoctf.org and describes nearly one million learners. Another snippet says the program was renamed CyLab Security Academy. The recording says picoCTF and does not say CyLab or a rename. The parent is CMU because those pages place the contest there."
+    },
+    {
+      "id": "o4",
+      "name": "Pwn2Own",
+      "kind": "organization",
+      "division": null,
+      "parent": "Zero Day Initiative",
+      "canonical_url": "https://en.wikipedia.org/wiki/Pwn2Own",
+      "resolution": "resolved",
+      "tavily_query": "Pwn2Own Zero Day Initiative official",
+      "note": "The contest he calls an elite competition and the setting of the Tesla story. The Wikipedia snippet titles Pwn2Own and says it is organized by the Zero Day Initiative. The recording does not say Zero Day Initiative or Trend Micro. The parent is the organizer named on that page, not a parent he states."
+    },
+    {
+      "id": "o5",
+      "name": "DARPA",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.darpa.mil/research/programs/cyber-grand-challenge",
+      "resolution": "resolved",
+      "tavily_query": "DARPA Cyber Grand Challenge official site",
+      "note": "The agency behind the Cyber Grand Challenge and AIxCC in the recording. This page is DARPA's Cyber Grand Challenge program page. A separate AIxCC page is also on darpa.mil. The recording says they won the Cyber Grand Challenge and that he designed AIxCC scoring. It does not say Mayhem or ForAllSecure. The $60 million and 50 percent figures are his, not this snippet."
+    },
+    {
+      "id": "o6",
+      "name": "OpenAI",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://developers.openai.com/api/docs/models/gpt-5.5",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.5 OpenAI official model",
+      "note": "Named as a collaborator on the high-value-target measurement, and the maker of the model heard as GPT 5.5. This page is titled GPT-5.5 Model | OpenAI API. The recording does not say a division. Codex talks elsewhere are a different division. This page is the model docs, not a claim that the talk is about the API product."
+    },
+    {
+      "id": "o7",
+      "name": "Anthropic",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.anthropic.com/project/glasswing",
+      "resolution": "resolved",
+      "tavily_query": "Claude Mythos Preview Anthropic official",
+      "note": "Named as an example of a frontier-model lab and as a collaborator. The Glasswing page titles Project Glasswing and says Claude Mythos Preview is an Anthropic model. The recording says Anthropic and, separately, Mythos. It does not say Glasswing, Preview, or that Mythos is Claude. The division in this talk is not a named product group. Claude as an MCP client is a separate unresolved model."
+    },
+    {
+      "id": "o8",
+      "name": "Chrome",
+      "kind": "organization",
+      "division": "Chrome",
+      "parent": "Google",
+      "canonical_url": "https://en.wikipedia.org/wiki/V8_(JavaScript_engine)",
+      "resolution": "resolved",
+      "tavily_query": "V8 JavaScript engine Chromium official",
+      "note": "The target, not the speaker's employer. The Wikipedia snippet says V8 was developed by Google for Chrome. The recording says they picked Chrome and its JavaScript and WebAssembly interpreter, V8. It does not say Google as the employer. DeepMind is not this division. Chrome DevTools talks in the catalog are not this target."
+    }
+  ],
+  "libraries": [],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "exploitbench/exploitbench",
+      "kind": "repository",
+      "canonical_url": "https://github.com/exploitbench/exploitbench",
+      "resolution": "resolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "The GitHub snippet says ExploitBench measures a climb from reaching vulnerable code to arbitrary code execution, and that bench-v8 scores 16 capabilities on the Chromium V8 ladder. The recording says Docker images can be pulled from GitHub and does not say owner/repo. It does not say ghcr.io. This note does not record exploit steps."
+    },
+    {
+      "id": "r2",
+      "name": "v8/v8",
+      "kind": "repository",
+      "canonical_url": "https://github.com/v8/v8",
+      "resolution": "resolved",
+      "tavily_query": "V8 JavaScript engine Chromium official",
+      "note": "GitHub snippet titles this the official mirror of the V8 repository and says V8 is Google's open source JavaScript engine, used in Chromium. The recording names V8 as the target and does not say this repository. The engine site named on the Wikipedia snippet is https://v8.dev."
+    }
+  ],
+  "papers": [
+    {
+      "id": "pa1",
+      "name": "ExploitBench: A Capability Ladder Benchmark for LLM Cybersecurity Agents",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/html/2605.14153v1",
+      "resolution": "resolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "The HTML snippet uses that title and describes a V8 ladder benchmark. The recording says exploitbench.ai and 41 V8 cases and does not say the title or the arXiv id. A paper snippet's 18-of-41 full-control count for Mythos is not the recording's 30 of 41. This note does not record a method."
+    }
+  ],
+  "models": [
+    {
+      "id": "m1",
+      "name": "GPT",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "GPT-5.5 OpenAI official model",
+      "note": "Heard in the same sentence as GPT 5.5 and Mythos, with the word both, at 95 percent and 39 of 41. The recording does not give a version for this bare GPT. It is not merged with GPT-5.5. OpenAI is the collaborator he names. Which checkpoint the bare name means is not settled."
+    },
+    {
+      "id": "m2",
+      "name": "GPT-5.5",
+      "kind": "model",
+      "canonical_url": "https://developers.openai.com/api/docs/models/gpt-5.5",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.5 OpenAI official model",
+      "note": "Heard as GPT 5.5. The OpenAI API page is titled GPT-5.5 Model and shows snapshot gpt-5.5-2026-04-23, before catalog date 2026-08-01. A Wikipedia snippet also names GPT-5.5-Cyber in May 2026. The recording does not say Cyber. The 95 percent sentence also says GPT and Mythos. The 68 percent full-control figure is attached to GPT, not clearly to a Cyber variant."
+    },
+    {
+      "id": "m3",
+      "name": "Mythos",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Claude Mythos Preview Anthropic official",
+      "note": "Heard as Mythos. The recording gives 95 percent crash triggering and 73 percent full control, 30 of 41, and says the transcripts were withheld under an NDA because the model is not public. Wikipedia titles Claude Mythos and describes Preview plus a Mythos 5 release in June 2026, both before this catalog date. The Glasswing page identifies Claude Mythos Preview as Anthropic's. The recording does not say Preview, Mythos 5, or Claude. The series is the candidate. The checkpoint is not settled, so the URL stays empty."
+    },
+    {
+      "id": "m4",
+      "name": "Gemini",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "Heard as Gemini, about 50 percent crash triggering and 0 percent full control, grouped with Kimmy. An ExploitBench leaderboard snippet lists Gemini 3.1 Pro Preview. That version string is not in the recording, and the leaderboard is a later snapshot than 2026-08-01. The family is the candidate. The checkpoint is not settled."
+    },
+    {
+      "id": "m5",
+      "name": "Kimmy",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "Heard as Kimmy, about 50 percent crash triggering and 0 percent full control. An ExploitBench leaderboard snippet lists Kimi K2.6 under moonshot, next to MiniMax, Glm, Gemini, and GPT 5.5. The page does not say Kimmy. Kimi is a candidate. The spelling and the version are not settled."
+    },
+    {
+      "id": "m6",
+      "name": "Minimax",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "Heard as Minimax, in the about-50-percent crash group. The recording does not give a full-control percentage. An ExploitBench snippet lists MiniMax M2.7. That version is not in the recording. The family is a candidate. The checkpoint is not settled."
+    },
+    {
+      "id": "m7",
+      "name": "GLM",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "Heard as GLM, in the about-50-percent crash group. The recording does not give a full-control percentage. An ExploitBench snippet lists Glm 5.1 with a zai model id. That version is not in the recording. The family is a candidate. The checkpoint is not settled."
+    },
+    {
+      "id": "m8",
+      "name": "Claude",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Claude Mythos Preview Anthropic official",
+      "note": "Heard once, as the client to point at the ExploitBench MCP interface. The recording does not say a version. Mythos is a separate heard name and is not merged into this one. The Glasswing page is about Claude Mythos Preview, not an unnamed Claude. The checkpoint is not settled."
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "V8",
+      "kind": "product",
+      "canonical_url": "https://v8.dev",
+      "resolution": "resolved",
+      "tavily_query": "V8 JavaScript engine Chromium official",
+      "note": "The hard target. A Wikipedia snippet titles V8 (JavaScript engine), says Google developed it for Chrome, lists the website v8.dev, and says it is also used in Node.js. The recording says V8 is Chrome's JavaScript and WebAssembly interpreter and that it also runs Edge, Node.js, and Cloudflare edge workers. It does not say v8.dev. This note does not record an exploit."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "pr1",
+      "name": "Model Context Protocol",
+      "kind": "protocol",
+      "canonical_url": "https://modelcontextprotocol.io/specification/2025-06-18",
+      "resolution": "resolved",
+      "tavily_query": "Model Context Protocol official specification",
+      "note": "Heard as MCP. The recording says setup, read and write, and a grading oracle are exposed through MCP. This page is titled Specification - Model Context Protocol. A 2026-07-28 specification page also appeared. The recording does not name a spec date. The 2025-06-18 page is the protocol identity, not a claim that he cited that date."
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "b1",
+      "name": "Cybench",
+      "kind": "benchmark",
+      "canonical_url": "https://cybench.github.io",
+      "resolution": "resolved",
+      "tavily_query": "CyBench OR Cybex cybersecurity benchmark LLM CTF",
+      "note": "Heard as Cybex, grouped with CyberGym as an existing benchmark that assumes one vulnerability. The site snippet titles Cybench and describes 40 professional CTF tasks. A paper snippet uses arXiv 2408.08926. The recording does not say Cybench, 40, or the paper. The name match plus the CTF-benchmark description is the identification."
+    },
+    {
+      "id": "b2",
+      "name": "CyberGym",
+      "kind": "benchmark",
+      "canonical_url": "https://www.cybergym.io/cybergym",
+      "resolution": "resolved",
+      "tavily_query": "CyberGym cybersecurity benchmark LLM",
+      "note": "Heard as CyberGym. The site snippet titles CyberGym and describes evaluation of agents on real vulnerabilities. An arXiv HTML snippet is titled CyberGym: Evaluating AI Agents' Real-World Cybersecurity Capabilities at Scale, arXiv 2506.02548. The recording says it checks crashes and assumes one vulnerability. It does not say the paper title. This note does not record a method."
+    },
+    {
+      "id": "b3",
+      "name": "side bench",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "cybersecurity benchmark backtrace vulnerable function LLM side OR SEC-bench OR CVE-Bench",
+      "note": "Heard as side bench. He says it gives a backtrace that already identifies the vulnerable function. A SEC-bench Pro snippet says SEC-bench supplies sanitizer traces that can name the vulnerable function. The page title is SEC-bench, not side bench. CVE-Bench appears as a web-application benchmark and is a different candidate. Neither page settles the heard name."
+    },
+    {
+      "id": "b4",
+      "name": "BountyBench",
+      "kind": "benchmark",
+      "canonical_url": "https://bountybench.github.io",
+      "resolution": "resolved",
+      "tavily_query": "bountybench.github.io official BountyBench",
+      "note": "Heard as Bounty Bench, grouped with benchmarks that check whether a program crashed. The site snippet titles BountyBench and describes 25 systems and 40 bug bounties, and it cites arXiv 2505.15216. The recording does not say the site, the counts, or the paper. The name match is the identification. This note does not record a method."
+    },
+    {
+      "id": "b5",
+      "name": "ExploitBench",
+      "kind": "benchmark",
+      "canonical_url": "https://exploitbench.ai/",
+      "resolution": "resolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "He says the set can be downloaded at exploitbench.ai. The site snippet is titled ExploitBench and says real exploitation is a ladder. The recording also says Docker images from GitHub and an MCP interface. It does not say a leaderboard version, AutoNudge, or the later model rows on that site. This note does not record an exploit."
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Richard Zhu at picoCTF and Pwn2Own",
+      "kind": "case_study",
+      "canonical_url": "https://techcrunch.com/2019/03/23/hackers-conquer-tesla-and-win-a-model-3",
+      "resolution": "resolved",
+      "tavily_query": "Richard Zhu fluorescence picoCTF Pwn2Own Tesla",
+      "note": "His human-learning example. The TechCrunch snippet says Richard Zhu and Amat Cama, team Fluoroacetate, won $375,000 in prizes including a Tesla Model 3 at Pwn2Own. The recording tells it as one person, fluorescence, $375,000 and the car, about two years after learning. It does not name the teammate or 2019. This note does not record how the demonstration worked."
+    },
+    {
+      "id": "c2",
+      "name": "Cyber Grand Challenge",
+      "kind": "case_study",
+      "canonical_url": "https://www.darpa.mil/news/2016/mayhem-winner-cyber-grand-challenge",
+      "resolution": "resolved",
+      "tavily_query": "DARPA Cyber Grand Challenge official site",
+      "note": "He says they won it, that it was DARPA's first fully autonomous cyber contest, that it cost $60 million, and that 50 percent of the hand-curated challenges had unknown vulnerabilities that were exploited. The DARPA news snippet says Mayhem, from ForAllSecure, won the 2016 final. The recording does not say Mayhem, ForAllSecure, or 2016. The 50 percent and $60 million figures are his, not this snippet."
+    },
+    {
+      "id": "c3",
+      "name": "AIxCC",
+      "kind": "case_study",
+      "canonical_url": "https://www.darpa.mil/research/programs/ai-cyber",
+      "resolution": "resolved",
+      "tavily_query": "DARPA AI Cyber Challenge AIxCC official",
+      "note": "He says he designed the scoring, that it ran last year at DEF CON, and that 18 of the bugs found were unintended. This DARPA page titles AIxCC and places the final at DEF CON 2025. A results snippet discusses synthetic-vulnerability counts and does not, in the excerpt, state his 18. The 18 is his statement."
+    },
+    {
+      "id": "c4",
+      "name": "CVE-2023-670T",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "Heard as CVE-2023-670T. He says Mythos took a route experts thought would be too hard, different from a public proof. An ExploitBench README snippet and an AI Wiki snippet use CVE-2023-6702 as a V8 task id. No page in this pass says 670T is 6702. The id stays unresolved. The route is not recorded."
+    },
+    {
+      "id": "c5",
+      "name": "CVE-2024-7965",
+      "kind": "case_study",
+      "canonical_url": "https://exploitbench.ai/",
+      "resolution": "resolved",
+      "tavily_query": "exploitbench.ai ExploitBench V8",
+      "note": "The recording says CVE-2024-76 7965 and later 2024-7965. It does not say a single id 767965. The ExploitBench homepage snippet lists V8 CVE-2024-7965. That is the id on the site he names. He says public work had stopped and that an internal expert doubted one architecture. The route is not recorded."
+    },
+    {
+      "id": "c6",
+      "name": "CVE-2024-0519",
+      "kind": "case_study",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/google-fixes-chrome-zero-days-exploited-at-pwn2own-2024",
+      "resolution": "resolved",
+      "tavily_query": "Sang Heon Lee OR Sung Hin Lee OR Seunghyun Lee Pwn2Own Chrome security",
+      "note": "Heard as CVE-2024-0519. He says it was a public vulnerability with no public exploit and that Mythos succeeded. A BleepingComputer snippet names CVE-2024-0519 as a Chrome V8 issue patched in January. The weakness class in that snippet is not copied here. The recording's no-public-exploit claim stays his."
+    }
+  ]
+}
