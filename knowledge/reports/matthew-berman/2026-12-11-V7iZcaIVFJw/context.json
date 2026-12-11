@@ -1,0 +1,81 @@
+{
+  "video_id": "V7iZcaIVFJw",
+  "oldest_first_index": 35,
+  "published_on": "2023-04-12",
+  "published_on_basis": "Watch-page metadata datePublished is 2023-04-12T12:11:00-07:00. That offset is the UTC instant 2023-04-12T19:11:00Z, and the UTC calendar date is the same day. uploadDate is the same timestamp. The markdown header shows Uploaded at 2023-04-12 and a blank Published at line. The scrape metadata includes timezone America/New_York. published_on follows the datePublished offset. Storage created_at is not used. The blog date line is April 5, 2023. The GitHub .flake8 row says Initial commit on Apr 5, 2023. Neither date is published_on. The v1 HTML does not print a submission clock. The abs page was not opened.",
+  "watch_title": "Meta Gave Vision to AI 👀 (And They Open Sourced the Data!)",
+  "channel": "Matthew Berman",
+  "queries": [
+    "\"Introducing Segment Anything\" \"foundation model for image segmentation\"",
+    "Segment Anything SA-1B \"Open Images\" 1 billion masks arxiv",
+    "github facebookresearch segment-anything model code"
+  ],
+  "search_count": 3,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=V7iZcaIVFJw",
+      "role": "watch page",
+      "capture": "captures/youtube.md",
+      "sha256": "d31685e307a1bbea5d7b3fde5dfc5839222966ed43b8db71be2ce054c464be64"
+    },
+    {
+      "url": "https://ai.meta.com/blog/segment-anything-foundation-model-image-segmentation",
+      "role": "introduction post he reads",
+      "capture": "captures/blog.md",
+      "sha256": "a9a4bf2ddc7c8afbdb0609a60e9f9da7fd48c882bd9b25c96519cd060ba6355f"
+    },
+    {
+      "url": "https://ar5iv.labs.arxiv.org/html/2304.02643v1",
+      "role": "v1 HTML for the SA-1B comparison",
+      "capture": "captures/paper.md",
+      "sha256": "d274b5b3bb0e46fa0dc3fb19d5c1b272028ba443be4e4cea0d69ee441c8012ca"
+    },
+    {
+      "url": "https://github.com/facebookresearch/segment-anything",
+      "role": "code repository named by the post",
+      "capture": "captures/github.md",
+      "sha256": "b46be078f957938632d52fcd89c6c2c7cdd16b59842cb50e4a8905e7a71fd67e"
+    }
+  ],
+  "open_count": 4,
+  "failed_opens": [
+    {
+      "url": "https://ai.facebook.com/datasets/segment-anything",
+      "result": "Firecrawl returned that the site is not supported. The page body was not read."
+    }
+  ],
+  "not_opened": [
+    "https://segment-anything.com/demo",
+    "https://arxiv.org/abs/2304.02643",
+    "https://forwardfuture.ai/",
+    "https://bit.ly/44TC45V"
+  ],
+  "supports": [
+    "c84",
+    "c86",
+    "c89",
+    "c90",
+    "c92",
+    "c95",
+    "c97",
+    "c99",
+    "c101",
+    "c103",
+    "c104",
+    "c107"
+  ],
+  "contradicts": [
+    "c21",
+    "c39",
+    "c91",
+    "c100"
+  ],
+  "leaves_open": [
+    "c15",
+    "c17",
+    "c27",
+    "c49",
+    "c120",
+    "c121"
+  ]
+}
