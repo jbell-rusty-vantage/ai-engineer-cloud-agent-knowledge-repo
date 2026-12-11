@@ -1,0 +1,294 @@
+{
+  "video_id": "-npY6XjM8CQ",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Nick Heiner",
+      "kind": "person",
+      "role": "other",
+      "organization": "Surge AI",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/nick-heiner",
+      "resolution": "resolved",
+      "tavily_query": "Nick Heiner Surge AI",
+      "note": "Speaker. The recording says Surge, later heard as Serge, that he makes benchmarks, that Surge maximizes quality rather than minimizing cost, and that people should follow his substack. It does not state a job title. The speaker page says VP of RL Environments at Surge AI for 2026. A LinkedIn snippet says Lead of RL Environments. A Neuron title says VP of Product. The Substack about page says he leads RL environment development. Those titles disagree. No phone or email is recorded. The August summary's VP of Product / Lead of RL Environments line is a packet lead."
+    },
+    {
+      "id": "e2",
+      "name": "Andrej Karpathy",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "https://karpathy.ai",
+      "resolution": "resolved",
+      "tavily_query": "Andrej Karpathy LMArena nested lists emojis",
+      "note": "Not the speaker. The recording says Andre Karpathy and that the models he thought were best did not line up with Elmarina, and it paraphrases better Elm Marina models with nested list bullet points and emojis. The post at https://x.com/karpathy/status/1917546757929722115 says better LM Arena models, whatever that is, possibly nested lists, bullet points, and emoji. karpathy.ai is the personal site a Stanford page and a Wikipedia snippet point at. The recording does not say a current employer. A shared surname would not be enough. This match is the quote plus the name."
+    },
+    {
+      "id": "e3",
+      "name": "Gwern Branwen",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": "https://gwern.net",
+      "resolution": "resolved",
+      "tavily_query": "Gwern LMArena easily gamed more harm than good",
+      "note": "Heard as Wor. Not the speaker. The recording says a thought leader who says the arena can be easily gamed and that it is past time for the Elm Marina people to consider whether they are doing more harm than good. A Hacker News comment by username gwern at https://news.ycombinator.com/item?id=43623704 contains both ideas, aimed at LMArena. gwern.net is Gwern Branwen's site. The recording does not say Gwern, Branwen, or Hacker News."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Surge AI",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.surgehq.ai/",
+      "resolution": "resolved",
+      "tavily_query": "Surge AI official website surgehq.ai",
+      "note": "Speaker company and the maker of Hemingway bench. The recording says At Surge, then at Serge for the writing benchmark and the hiring pitch. Search did not return a separate employer named Serge. surgehq.ai is the site. A Wikipedia snippet states a 2020 founding, Edwin Chen, San Francisco, a revenue, and a headcount. Packet 03 states about 228 employees. The recording says none of that. No division is spoken. Surge is not a parent of Arena, Anthropic, or Zapier."
+    },
+    {
+      "id": "o2",
+      "name": "Arena",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://arena.ai/",
+      "resolution": "resolved",
+      "tavily_query": "LMArena official website arena.ai",
+      "note": "The platform heard as Elm Marina, Elmarina, and El Marina. arena.ai is the current site. The rebrand post https://arena.ai/blog/lmarena-is-now-arena says it began as a UC Berkeley / LMSYS research project and is now Arena. Wikipedia's Arena.ai snippet says formerly LMArena and Chatbot Arena. The recording does not say those names, LMSYS, a rebrand date, a headcount, or a funding round. Packet 03's September 2024 graduation, January 2026 rebrand, about 50 employees, and $250M are packet leads. Current parent is not recorded as LMSYS. This Arena is not Meta's reported prediction-market app of the same word."
+    },
+    {
+      "id": "o3",
+      "name": "Anthropic",
+      "kind": "organization",
+      "division": "Claude",
+      "parent": null,
+      "canonical_url": "https://www.anthropic.com/system-cards",
+      "resolution": "resolved",
+      "tavily_query": "Claude Opus 4.8 system card site:anthropic.com",
+      "note": "Not named in the recording. The system-cards index lists Claude Opus 4.8, Claude Fable, and Claude Haiku. The talk's Opus 4.8, Haiku, and Fable are those Claude names. The division the scores are about is Claude, not a named product group inside the talk. The recording does not say Anthropic. AWS is not Amazon. This division is not Meta and is not Google."
+    },
+    {
+      "id": "o4",
+      "name": "Meta",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://ai.meta.com",
+      "resolution": "resolved",
+      "tavily_query": "Meta AI official website",
+      "note": "The recording says Meta tested 27 models without disclosing it, on a chart in a paper about Elmarina. It does not say a division, Llama, or FAIR. ai.meta.com is the AI at Meta site returned for that query. The Leaderboard Illusion abstract says 27 private LLM variants from Meta before Llama 4. Llama 4 is the paper, not the recording. Meta's reported prediction-market app called Arena is a different product from this leaderboard."
+    },
+    {
+      "id": "o5",
+      "name": "Zapier",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://zapier.com/benchmarks",
+      "resolution": "resolved",
+      "tavily_query": "AutomationBench Zapier official benchmark phone number",
+      "note": "Not named in the recording. The benchmarks page and https://github.com/zapier identify Zapier as the maker of AutomationBench. The recording says Automation bench. Zapier is not Surge AI. Earlier Zapier talks in the catalog are other speakers."
+    },
+    {
+      "id": "o6",
+      "name": "Google Research",
+      "kind": "organization",
+      "division": "Google Research",
+      "parent": "Google",
+      "canonical_url": "https://github.com/google-research",
+      "resolution": "resolved",
+      "tavily_query": "IFEval instruction following benchmark Google Research",
+      "note": "Not named in the recording. IFEval search snippets attribute the instruction-following benchmark and the repository google-research/instruction_following_eval to Google Research. The parent is Google. The recording says ifal, If eval, and If. Google is not the speaker's company. DeepMind is not this division."
+    }
+  ],
+  "libraries": [],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "SWE-bench/SWE-bench",
+      "kind": "repository",
+      "canonical_url": "https://github.com/SWE-bench/SWE-bench",
+      "resolution": "resolved",
+      "tavily_query": "github.com SWE-bench SWE-bench official repository",
+      "note": "Code and data for the SWE-bench paper. The recording does not say the repository. It says SweetBench verified, Sweepbench verified, and Sweetbench. This is not identified as a repo he shows in the session. He does not give a URL."
+    },
+    {
+      "id": "r2",
+      "name": "google-research/instruction_following_eval",
+      "kind": "repository",
+      "canonical_url": "https://github.com/google-research/google-research/tree/master/instruction_following_eval",
+      "resolution": "resolved",
+      "tavily_query": "IFEval instruction following benchmark Google Research",
+      "note": "IFEval evaluation code. The recording does not say the repository or Google. The Hindi, bullet-count, sentence-splitter, and Cyrillic-character examples are his description of If eval. Those exact rows were not opened in the repo."
+    },
+    {
+      "id": "r3",
+      "name": "zapier/AutomationBench",
+      "kind": "repository",
+      "canonical_url": "https://github.com/zapier/AutomationBench",
+      "resolution": "resolved",
+      "tavily_query": "github zapier AutomationBench",
+      "note": "Public task set for AutomationBench. The README snippet says the official leaderboard is scored on a held-out private set. The recording does not say the repository, Zapier, or a private set. The phone-number verifier and the 20% scores are the recording, not this README snippet."
+    }
+  ],
+  "papers": [
+    {
+      "id": "pa1",
+      "name": "The Leaderboard Illusion",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2504.20879",
+      "resolution": "resolved",
+      "tavily_query": "The Leaderboard Illusion arxiv Meta 27 models",
+      "note": "The recording says a paper about Elmarina and a chart that Meta tested 27 models without disclosing it. The abstract says undisclosed private testing on Chatbot Arena and 27 private LLM variants from Meta before Llama 4. He does not say the title, the arXiv id, or Llama 4. PDF locator https://arxiv.org/pdf/2504.20879. The PDF text was not opened beyond the search snippet."
+    },
+    {
+      "id": "pa2",
+      "name": "Instruction-Following Evaluation for Large Language Models",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2311.07911",
+      "resolution": "resolved",
+      "tavily_query": "IFEval instruction following benchmark Google Research",
+      "note": "IFEval paper, Zhou and colleagues, associated with Google Research in the search snippets. The recording says ifal, If eval, and If, cited on many model cards, and describes unsolvable and weakly verified prompts. It does not say the title, the year, or Google. The specific prompts he reads were not confirmed against the paper text in this pass."
+    },
+    {
+      "id": "pa3",
+      "name": "SWE-bench: Can Language Models Resolve Real-World GitHub Issues?",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2310.06770",
+      "resolution": "resolved",
+      "tavily_query": "SWE-bench Can Language Models Resolve Real-World GitHub Issues arxiv",
+      "note": "The original SWE-bench paper. The recording's example is the verified subset and Opus memorization, not this paper's method. It does not say the title or arXiv id. The paper establishes the benchmark the verified subset comes from. It does not, in the abstract snippet, state the contamination finding he describes."
+    }
+  ],
+  "models": [
+    {
+      "id": "m1",
+      "name": "Claude Opus 4.8",
+      "kind": "model",
+      "canonical_url": "https://www.anthropic.com/news/claude-opus-4-8",
+      "resolution": "resolved",
+      "tavily_query": "Claude Opus 4.8 system card site:anthropic.com",
+      "note": "Heard as Opus and Opus 4.8. The news page and the system-cards index identify Claude Opus 4.8, with a system-card PDF snippet dated May 28, 2026. The recording says the most recent model card talks about its SWE score and does not disclose the Sweetbench contamination. It does not say Claude, Anthropic, May 2026, or a number. The card snippets returned here did not include the SWE table or a contamination passage, so the non-disclosure stays his statement. Parent organization is Anthropic."
+    },
+    {
+      "id": "m2",
+      "name": "Claude Haiku",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Claude Opus 4.8 system card site:anthropic.com",
+      "note": "Heard as Haiku, scoring 20% on Automation bench because it makes mistakes. The system-cards index lists Claude Haiku 5.5 with an October 2026 date, which is after catalog published 2026-08-02. A GitHub README snippet shows a model id claude-haiku-4-5-20251001. Neither page says it is the Haiku in this talk. The recording does not say Claude, a version, or Anthropic. The family is the candidate. The card is not settled."
+    },
+    {
+      "id": "m3",
+      "name": "Claude Fable",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Claude Fable 5 Anthropic official system card",
+      "note": "Heard as Fable, scoring 20% on Automation bench because it is right 80% of the time and then picks another phone-number format. The system-cards index lists Claude Fable 5 and Mythos 5 in June 2026, before this catalog date, and Claude Fable 5.1 in September 2026, after it. The recording does not say Claude, a version, Mythos, or Anthropic. The June card is the candidate. The version is not settled, so the URL stays empty. The 20% and 80% figures are the recording. They were not on the Zapier snippets."
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Nick Heiner's Substack",
+      "kind": "product",
+      "canonical_url": "https://nickheiner.substack.com",
+      "resolution": "resolved",
+      "tavily_query": "Nick Heiner Substack",
+      "note": "The recording says follow my substack and does not say the URL. nickheiner.substack.com is that publication. Search also returned https://www.nickheiner.com for the same Substack. The about page's claim that Surge is the biggest post-training data and evals provider is the page, not the recording."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [
+    {
+      "id": "b1",
+      "name": "SWE-bench Verified",
+      "kind": "benchmark",
+      "canonical_url": "https://www.swebench.com/",
+      "resolution": "resolved",
+      "tavily_query": "SWE-bench Verified official swebench.com",
+      "note": "Heard as SweetBench verified, Sweepbench verified, and Sweetbench. The leaderboard snippet says Verified is a human-filtered subset of 500 instances, and a news line says SWE-bench x OpenAI = SWE-bench Verified. The recording says Opus completes a prompt from the first part and does the same with the answers, and that a repo comparison showed memorization the Opus 4.8 card does not disclose. It does not say 500, OpenAI, or SWE-bench. Packet 04's later OpenAI post, 59.4% figure, and named models are not in the recording."
+    },
+    {
+      "id": "b2",
+      "name": "IFEval",
+      "kind": "benchmark",
+      "canonical_url": "https://arxiv.org/abs/2311.07911",
+      "resolution": "resolved",
+      "tavily_query": "IFEval instruction following benchmark Google Research",
+      "note": "Heard as ifal, If eval, and If. Instruction-following evaluation with machine-checked constraints. A snippet says the set includes instructions such as not using commas. The recording adds the letter T at most once, repeat verbatim plus translate to Hindi, one bullet point plus a few bullet points, a mismatched sentence splitter, and a story verifier that only checks an ASCII I, which a Cyrillic character satisfies. Those prompt rows were not opened. The recording does not say IFEval, Google, or the paper title. Packet 04 said no first-party URL was found. This search settled the paper."
+    },
+    {
+      "id": "b3",
+      "name": "AutomationBench",
+      "kind": "benchmark",
+      "canonical_url": "https://zapier.com/benchmarks",
+      "resolution": "resolved",
+      "tavily_query": "AutomationBench Zapier official benchmark phone number",
+      "note": "Heard as Automation bench. Zapier's page describes enterprise workflow execution and deterministic end-state scoring. The intro post mentions inconsistent formats. The recording says hard-coded phone-number verifiers and Haiku and Fable both at 20%. Those details were not in the Zapier snippets. The recording does not say Zapier. An Artificial Analysis snippet names arXiv 2604.18934. That id was not opened on arxiv.org, so it is not a resolved paper."
+    },
+    {
+      "id": "b4",
+      "name": "LMArena leaderboard",
+      "kind": "benchmark",
+      "canonical_url": "https://arena.ai/",
+      "resolution": "resolved",
+      "tavily_query": "LMArena official website arena.ai",
+      "note": "The leaderboard heard as Elm Marina, Elmarina, and El Marina. Same site as the Arena organization. The recording criticizes popularity, prediction-market wagers, vote armies, watermarks, a deranged what-time-is-it answer at the top, and the 27-model chart. It does not say Elo, a user count, or the rebrand. Packet 03's funding and headcount are not in the recording."
+    },
+    {
+      "id": "b5",
+      "name": "Hemingway-bench",
+      "kind": "benchmark",
+      "canonical_url": "https://surgehq.ai/benchmarks/hemingway-bench",
+      "resolution": "resolved",
+      "tavily_query": "Hemingway-bench Surge AI official",
+      "note": "Heard as Hemingway bench, created at Serge, which is Surge. The recording says thousands of professional writers, technical writers, poets, journalists, and editors, blind model comparisons, because mechanical metrics and an LM as a judge lack taste. The blog snippet adds screenwriters, speechwriters, copyeditors, and more than 5,000 comparisons. Packet 04 dates it to February 2026. The recording says none of those extras. The leaderboard page is the canonical URL. No public code repository was settled."
+    },
+    {
+      "id": "b6",
+      "name": "Apex",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Apex RAG benchmark placeholder values rubric files agent",
+      "note": "The recording says Apex is a RAG benchmark: files and questions, rubric and ground truth that do not line up, a negative score for following the file, and synthetic placeholder values, dates, or places that do not exist, which encourages eval awareness. Mercor APEX-Agents, https://arxiv.org/abs/2601.14242, is a files-and-rubrics professional-work benchmark. The abstract snippet does not call it RAG and does not mention placeholder dates or places. That candidate is not an identification. The August packet states the criticism as if the benchmark were already identified. The criticism is his. The page is not settled."
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Opus memorization comparison on SWE-bench Verified repos",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "SWE-bench Verified official swebench.com",
+      "note": "His investigation, not a named paper in the recording. He says they compared how much Opus had memorized Sweepbench verified contents versus the rest of the repos it was built from, and found clear memorization, including completing a prompt and the answers from a partial input. No public write-up of that comparison was settled. The swebench.com snippet does not describe this investigation."
+    },
+    {
+      "id": "c2",
+      "name": "Prediction markets on arena outcomes",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "prediction market Polymarket LMArena OR Chatbot Arena wager",
+      "note": "The recording says millions of dollars on prediction markets are wagered on Elm Marina outcomes. It does not name the venue. Polymarket pages resolve markets on Chatbot Arena scores. The volumes in those snippets are not the millions he states, so Polymarket is a lead, not the identification. A Meta Platforms app called Arena is a different product."
+    },
+    {
+      "id": "c3",
+      "name": "Crowdsourced arena votes and watermarks",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "more harm than good LMArena OR chatbot arena gamed",
+      "note": "The recording says he has heard stories of hiring a crowdsource army to vote on Elmarina, which does basically no workforce filtering, and that a watermark tells the crowd who to vote for. No operator, date, or page was settled. The Gwern comment mentions a report of a prediction-market user manipulating votes. That is a lead in the comment, not an identification of the story he means."
+    }
+  ]
+}

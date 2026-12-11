@@ -69,3 +69,4 @@
 | [matthew-berman/2026-12-11-m6TwUf0seS8](matthew-berman/2026-12-11-m6TwUf0seS8/) | `matthew-berman` | draft | 2026-12-11 | What m6TwUf0seS8 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-08-02-s4r6nk5WsZw](worlds-fair/2026-08-02-s4r6nk5WsZw/) | `worlds-fair` | draft | 2026-12-11 | What the recording, the November tasks page, the 2026-07-28 extension, and the purchase-order repository establish about s4r6nk5WsZw |
 | [matthew-berman/2026-12-11-pAtguEz7CBs](matthew-berman/2026-12-11-pAtguEz7CBs/) | `matthew-berman` | draft | 2026-12-11 | What pAtguEz7CBs adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-08-02--npY6XjM8CQ](worlds-fair/2026-08-02--npY6XjM8CQ/) | `worlds-fair` | draft | 2026-12-11 | What the cited benchmark pages and Hemingway-bench establish about -npY6XjM8CQ |
