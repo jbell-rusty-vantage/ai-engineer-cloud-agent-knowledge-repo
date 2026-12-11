@@ -1,0 +1,386 @@
+{
+  "video_id": "QHBjufYK8TA",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Nader Khalil",
+      "role": "executive",
+      "organization": "NVIDIA",
+      "division": "Developer Technology",
+      "canonical_url": "https://ai.engineer/speakers/nader-khalil",
+      "resolution": "resolved",
+      "tavily_query": "Nader Khalil NVIDIA AI Engineer moderator speaker",
+      "note": "Moderator. The recording never says his name. The YouTube description calls him the NVIDIA moderator, the talk page byline includes him, and the World's Fair schedule lists him as Director of Developer Technology on this Model Routing session. His speaker page uses that title and features the earlier local panel. Developer Technology is the division. He discusses Nemotron and Dynamo. He is not the Nemotron speaker."
+    },
+    {
+      "id": "e2",
+      "name": "Walden Yan",
+      "role": "executive",
+      "organization": "Cognition",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/walden-yan",
+      "resolution": "resolved",
+      "tavily_query": "Walden co-founder Cognition Devin AI Engineer",
+      "note": "Says he is Walden, co-founder of Cognition, and that they build Devin. The speaker page for this talk names Walden Yan, co-founder and chief product officer. The recording does not say the surname or the CPO title."
+    },
+    {
+      "id": "e3",
+      "name": "Carter Abdallah",
+      "role": "engineer",
+      "organization": "NVIDIA",
+      "division": "Developer Technology",
+      "canonical_url": "https://ai.engineer/speakers/carter-abdallah",
+      "resolution": "resolved",
+      "tavily_query": "Carter NVIDIA developer technology engineer AI Engineer model routing",
+      "note": "Says he is Carter, a developer technology engineer at NVIDIA, and that the room heard him earlier. The speaker page lists this talk and the next day's local-models panel, with the affiliation Senior Developer Tech at NVIDIA. John Carter, also an NVIDIA DevTech engineer, is a different person. Developer Technology is not Nemotron."
+    },
+    {
+      "id": "e4",
+      "name": "Tanay Varshney",
+      "role": "engineer",
+      "organization": "NVIDIA",
+      "division": "NeMo",
+      "canonical_url": "https://ai.engineer/speakers/tanay-varshney",
+      "resolution": "resolved",
+      "tavily_query": "Tanay Varshney NVIDIA AI Engineer speaker model evaluations",
+      "note": "The recording introduces him as Donne and Walden later says Tuhin. Those strings are not in his published name. The talk page maps the model-evaluation seat to Tanay Varshney, and his speaker page lists this talk. It calls him a senior product research engineer working with NeMo and NVIDIA inference microservices. The schedule says Principal Engineer. NeMo is the group that page names. He is not Chris Alexiuk and this is not the Nemotron division."
+    },
+    {
+      "id": "e5",
+      "name": "Alex Atallah",
+      "role": "executive",
+      "organization": "OpenRouter",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/alex-atallah",
+      "resolution": "resolved",
+      "tavily_query": "Alex OpenRouter co-founder AI Engineer model routing panel",
+      "note": "Says he is Alex from OpenRouter. The talk page, the YouTube description, and his speaker page name Alex Atallah, co-founder and CEO, on this panel and on the 2025 OpenRouter talk. The recording does not say the surname or the CEO title."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Cognition",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://cognition.com/",
+      "resolution": "resolved",
+      "tavily_query": "Cognition official Devin Fusion announcement blog"
+    },
+    {
+      "id": "o2",
+      "name": "OpenRouter",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://openrouter.ai/",
+      "resolution": "resolved",
+      "tavily_query": "OpenRouter auto router documentation openrouter.ai/docs"
+    },
+    {
+      "id": "o3",
+      "name": "NVIDIA",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.nvidia.com/",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron official models datasets weights recipes",
+      "note": "Parent company. The talk's NVIDIA seats are Developer Technology and NeMo. Nemotron is a model family the moderator describes, not the speaker division of Chris Alexiuk's later panel."
+    },
+    {
+      "id": "o4",
+      "name": "NVIDIA Nemotron",
+      "division": "Nemotron",
+      "parent": "NVIDIA",
+      "canonical_url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/llm-info",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron official models datasets weights recipes",
+      "note": "The moderator's open release, datasets through weights and customization recipes, matches this family. The private transcript says NeMo Triton. This is not the Developer Technology division and not Tanay Varshney's NeMo seat."
+    },
+    {
+      "id": "o5",
+      "name": "Anthropic",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://platform.claude.com/docs/en/models/overview",
+      "resolution": "resolved",
+      "tavily_query": "Anthropic Fable model official Claude Opus Haiku",
+      "note": "Named when Walden talks about long context windows. Fable, Opus, and Haiku are the model names in the recording. No version numbers are spoken. Applied AI is a different division."
+    },
+    {
+      "id": "o6",
+      "name": "OpenAI",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://openai.com/index/gpt-5-6",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.5 GPT-5.6 OpenAI official model docs",
+      "note": "The recording names GPT-5.5 and GPT-5.6 and does not say OpenAI. Those names are OpenAI model families. Codex is a different division."
+    },
+    {
+      "id": "o7",
+      "name": "OpenClaw",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com/openclaw/openclaw",
+      "resolution": "resolved",
+      "tavily_query": "OpenClaw official website github heartbeat",
+      "note": "The app whose heartbeats Alex says created two intelligence needs inside one product. The project documents a configurable heartbeat. Alex's ten-minute interval is his account of that workload."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "l1",
+      "name": "Headroom",
+      "canonical_url": "https://github.com/headroomlabs-ai/headroom",
+      "resolution": "resolved",
+      "tavily_query": "Headroom context compression AI agents proxy",
+      "note": "Named beside RTK while compaction is described as lossy. This repository is the local context-compression layer for tool output, logs, files, and history."
+    },
+    {
+      "id": "l2",
+      "name": "RTK",
+      "canonical_url": "https://github.com/rtk-ai/rtk",
+      "resolution": "resolved",
+      "tavily_query": "RTK rust token killer CLI",
+      "note": "Named beside Headroom. This is Rust Token Killer, the CLI that compresses command output before it reaches an agent. reachingforthejack/rtk is Rust Type Kit, a different project."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "NVIDIA-NeMo/Nemotron",
+      "canonical_url": "https://github.com/NVIDIA-NeMo/Nemotron",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron official models datasets weights recipes",
+      "note": "Recipes and cookbooks for the Nemotron family the moderator describes. The recording does not say this repository path. NeMo Switchyard is a different repository and is not named."
+    },
+    {
+      "id": "r2",
+      "name": "openclaw/openclaw",
+      "canonical_url": "https://github.com/openclaw/openclaw",
+      "resolution": "resolved",
+      "tavily_query": "OpenClaw official website github heartbeat"
+    },
+    {
+      "id": "r3",
+      "name": "headroomlabs-ai/headroom",
+      "canonical_url": "https://github.com/headroomlabs-ai/headroom",
+      "resolution": "resolved",
+      "tavily_query": "Headroom context compression AI agents proxy"
+    },
+    {
+      "id": "r4",
+      "name": "rtk-ai/rtk",
+      "canonical_url": "https://github.com/rtk-ai/rtk",
+      "resolution": "resolved",
+      "tavily_query": "RTK rust token killer CLI"
+    }
+  ],
+  "papers": [
+    {
+      "id": "a1",
+      "name": "RouterBench: A Benchmark for Multi-LLM Routing System",
+      "canonical_url": "https://arxiv.org/abs/2403.12031",
+      "resolution": "resolved",
+      "tavily_query": "RouterBench LM router bench benchmark official",
+      "note": "The recording says LM router bench and gives an accuracy range that depends on the pool and the task. It does not cite this id. RouterBench is the published benchmark under that name. The 10 percent remark is not attributed to a table in the paper."
+    },
+    {
+      "id": "a2",
+      "name": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+      "canonical_url": "https://arxiv.org/abs/2507.19457",
+      "resolution": "resolved",
+      "tavily_query": "GEPA Reflective Prompt Evolution arxiv",
+      "note": "The prompt-tuning question says Japa. A GEPA talk's own captions render the same method as Japa. GEPA is Genetic-Pareto reflective prompt evolution. Walden answers about mechanical prompt tuning and trace repair. He does not walk through this paper."
+    }
+  ],
+  "models": [
+    {
+      "id": "m1",
+      "name": "NVIDIA Nemotron",
+      "canonical_url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/llm-info",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Nemotron official models datasets weights recipes",
+      "note": "Family, not a single checkpoint. The recording does not name a Nemotron version."
+    },
+    {
+      "id": "m2",
+      "name": "Claude Fable",
+      "canonical_url": "https://platform.claude.com/docs/en/models/overview",
+      "resolution": "resolved",
+      "tavily_query": "Anthropic Fable model official Claude Opus Haiku",
+      "note": "Named as Fable, without a version. The overview is the family page. A later version number on that page is not a transcript fact."
+    },
+    {
+      "id": "m3",
+      "name": "Claude Opus",
+      "canonical_url": "https://platform.claude.com/docs/en/models/overview",
+      "resolution": "resolved",
+      "tavily_query": "Anthropic Fable model official Claude Opus Haiku",
+      "note": "Named as Opus, without a version."
+    },
+    {
+      "id": "m4",
+      "name": "Claude Haiku",
+      "canonical_url": "https://platform.claude.com/docs/en/models/overview",
+      "resolution": "resolved",
+      "tavily_query": "Anthropic Fable model official Claude Opus Haiku",
+      "note": "Named as Haiku, without a version."
+    },
+    {
+      "id": "m5",
+      "name": "GPT-5.5",
+      "canonical_url": "https://openai.com/index/introducing-gpt-5-5",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.5 site:openai.com official"
+    },
+    {
+      "id": "m6",
+      "name": "GPT-5.6",
+      "canonical_url": "https://openai.com/index/gpt-5-6",
+      "resolution": "resolved",
+      "tavily_query": "GPT-5.5 GPT-5.6 OpenAI official model docs",
+      "note": "Named with GPT-5.5 as frontier models that delegate. The recording does not name Sol, Terra, or Luna."
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Devin",
+      "canonical_url": "https://app.devin.ai",
+      "resolution": "resolved",
+      "tavily_query": "Cognition official Devin Fusion announcement blog",
+      "note": "Walden says Cognition builds Devin. The Fusion post sends readers to the Devin app."
+    },
+    {
+      "id": "p2",
+      "name": "Devin Fusion",
+      "canonical_url": "https://cognition.com/blog/devin-fusion",
+      "resolution": "resolved",
+      "tavily_query": "Cognition Devin Fusion router blog 40 percent Fable",
+      "note": "Cognition's router and sidekick harness. The recording's figure is about a 40 percent cut in the cost of Fable-level intelligence. The post's later FrontierCode chart is not what the recording says."
+    },
+    {
+      "id": "p3",
+      "name": "OpenRouter Auto Router",
+      "canonical_url": "https://openrouter.ai/docs/guides/routing/routers/auto-router",
+      "resolution": "resolved",
+      "tavily_query": "OpenRouter auto router documentation openrouter.ai/docs"
+    },
+    {
+      "id": "p4",
+      "name": "OpenRouter Pareto Code",
+      "canonical_url": "https://openrouter.ai/openrouter/pareto-code",
+      "resolution": "resolved",
+      "tavily_query": "OpenRouter auto router Pareto code fusion official",
+      "note": "Alex describes a tunable router that picks a Pareto-optimal coding model. The English slug matches the localized OpenRouter pages returned for Pareto Code."
+    },
+    {
+      "id": "p5",
+      "name": "OpenRouter Fusion",
+      "canonical_url": "https://openrouter.ai/docs/guides/routing/routers/fusion-router",
+      "resolution": "resolved",
+      "tavily_query": "OpenRouter fusion router docs openrouter.ai/docs",
+      "note": "OpenRouter's multi-model router. It is not Cognition's Devin Fusion."
+    },
+    {
+      "id": "p6",
+      "name": "OpenClaw",
+      "canonical_url": "https://github.com/openclaw/openclaw",
+      "resolution": "resolved",
+      "tavily_query": "OpenClaw agent heartbeat every 10 minutes model"
+    },
+    {
+      "id": "p7",
+      "name": "Flex Run",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "NVIDIA FlexRun distill model footprints switch decoding",
+      "note": "Tanay describes distilling a main model into smaller footprints and switching the decoder by task complexity. Search did not find an NVIDIA product page under Flex Run or FlexRun. Startup writeups of this panel only repeat the recording."
+    },
+    {
+      "id": "p8",
+      "name": "NVIDIA Dynamo",
+      "canonical_url": "https://developer.nvidia.com/dynamo",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Dynamo inference framework official",
+      "note": "The moderator points at Dynamo for prefix-cache optimizations on self-hosted deployments. The page describes distributed inference, KV-cache routing, and cache offload."
+    },
+    {
+      "id": "p9",
+      "name": "NVIDIA DGX Spark",
+      "canonical_url": "https://www.nvidia.com/en-sg/products/workstations/dgx-spark",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA DGX Spark official product page"
+    },
+    {
+      "id": "p10",
+      "name": "NVIDIA Vera Rubin",
+      "canonical_url": "https://developer.nvidia.com/blog/inside-the-nvidia-rubin-platform-six-new-chips-one-ai-supercomputer",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Vera Rubin platform unified memory",
+      "note": "The cache-duration remarks pair unified memory with a name rendered as Rubin. NVIDIA's Vera Rubin platform is the coherent-memory system described with that name. The recording does not say Vera."
+    },
+    {
+      "id": "p11",
+      "name": "OpenRouter advisor tool",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "OpenRouter fusion router docs openrouter.ai/docs",
+      "note": "Alex names a sub-agent and an advisor tool as orchestration primitives. Search did not settle a page whose title is the advisor tool. OpenRouter Fusion's server tool is a related surface, not a confirmed match for that name."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [
+    {
+      "id": "b1",
+      "name": "Terminal-Bench",
+      "canonical_url": "https://www.tbench.ai",
+      "resolution": "resolved",
+      "tavily_query": "Terminal-Bench official benchmark tbench",
+      "note": "Alex says terminal bench and compares Opus with Haiku on cost and score. He does not name a Terminal-Bench version."
+    },
+    {
+      "id": "b2",
+      "name": "RouterBench",
+      "canonical_url": "https://arxiv.org/abs/2403.12031",
+      "resolution": "resolved",
+      "tavily_query": "RouterBench LM router bench benchmark official",
+      "note": "Spoken as LM router bench. See paper a1."
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Devin Fusion sidekick routing",
+      "canonical_url": "https://cognition.com/blog/devin-fusion",
+      "resolution": "resolved",
+      "tavily_query": "Cognition Devin Fusion router blog 40 percent Fable",
+      "note": "Cognition's own production router, as Walden describes it. The recording's cost claim is the 40 percent Fable-level figure. FrontierCode numbers on the post are not the recording."
+    },
+    {
+      "id": "c2",
+      "name": "OpenClaw heartbeats and OpenRouter Auto Router adoption",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "OpenClaw agent heartbeat every 10 minutes model",
+      "note": "Alex's account that the Auto Router was barely used for about two years until OpenClaw heartbeats created two intelligence needs. No single write-up of that adoption story was settled. The OpenClaw project and the Auto Router docs are separate pages."
+    },
+    {
+      "id": "c3",
+      "name": "Cognition direct compute before cached-token pricing",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Fusion router blog 40 percent Fable",
+      "note": "Walden says that in 2024 Cognition bought compute directly so repeated context was not billed as full-price tokens. Search did not settle a page for that procurement story."
+    },
+    {
+      "id": "c4",
+      "name": "OpenRouter Fusion deep-research outer model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "OpenRouter fusion router docs openrouter.ai/docs",
+      "note": "Alex says results published a couple of weeks earlier, on deep research rather than coding, worked best with the smart model as the outer model. The specific post was not settled."
+    }
+  ]
+}
