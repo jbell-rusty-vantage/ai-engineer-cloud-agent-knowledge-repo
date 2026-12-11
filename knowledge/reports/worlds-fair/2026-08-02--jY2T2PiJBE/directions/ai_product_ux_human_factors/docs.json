@@ -1,0 +1,14 @@
+{
+  "packages": [
+    {
+      "name": "json-render",
+      "library_id": "/vercel-labs/json-render",
+      "version": "v0.24.0",
+      "query": "defineCatalog catalog configuration version of @json-render/core",
+      "section": "Define catalog with defineCatalog and Zod schemas",
+      "locator": "https://github.com/vercel-labs/json-render/blob/v0.24.0/apps/web/content/docs/quick-start.mdx",
+      "configuration_excerpt": "Creates a catalog that defines components and actions AI can use. Uses defineCatalog from '@json-render/core' and schema from '@json-render/react/schema'. Each component and action has a Zod schema for props/params and a description.\n\n// lib/catalog.ts\nimport { defineCatalog } from '@json-render/core';\nimport { schema } from '@json-render/react/schema';\nimport { z } from 'zod';\n\nexport const catalog = defineCatalog(schema, {\n  components: {\n    Card: {\n      props: z.object({\n        title: z.string(),\n        description: z.string().nullable(),\n      }),\n      slots: [\"default\"],\n      description: \"Container card with optional title\",\n    },\n    Button: {\n      props: z.object({\n        label: z.string(),\n        action: z.string().nullable(),\n      }),\n      description: \"Clickable button that triggers an action\",\n    },\n    Text: {\n      props: z.object({\n        content: z.string(),\n      }),\n      description: \"Text paragraph\",\n    },\n  },\n  actions: {\n    submit: {\n      params: z.object({ formId: z.string() }),\n      description: \"Submit a form\",\n    },\n    navigate: {\n      params: z.object({ url: z.string() }),\n      description: \"Navigate to a URL\",\n    },\n  },\n});",
+      "note": "Context7 MCP returned Monthly quota exceeded. The HTTPS API search matched id /vercel-labs/json-render (repo vercel-labs/json-render). The context call requested version 0.24.0 and the response version.status was verified, version.served v0.24.0, version.libraryId /vercel-labs/json-render/v0.24.0. Excerpt is that response's quick-start snippet (pageTitle: Quick Start Guide for json-render). @modelcontextprotocol/ext-apps was not queried; the SDK overview capture already names host display modes, and the protocol SDK is the other direction."
+    }
+  ]
+}
