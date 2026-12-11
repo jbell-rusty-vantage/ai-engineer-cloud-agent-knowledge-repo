@@ -1,0 +1,87 @@
+{
+  "video_id": "pAtguEz7CBs",
+  "oldest_first_index": 33,
+  "published_on": "2023-04-09",
+  "published_on_basis": "Watch-page metadata datePublished is 2023-04-09T08:00:38-07:00. That offset is the UTC instant 2023-04-09T15:00:38Z, and the UTC calendar date is the same day. uploadDate is the same timestamp. The markdown header shows Uploaded at 2023-04-09 and a blank Published at line. No separate timezone field was present in this scrape. Storage created_at is not used. The README, env example, and script opened below are commit 7135fde32f40d6085d3b2943f824fd4f06c7104d. The history page dates that commit Apr 8, 2023, with no clock, so it is the previous calendar day before published_on. The same page lists b46a0f5 above it, also Apr 8, 2023, with no clock. That commit was not opened.",
+  "watch_title": "NEW BabyAGI 👶 - The Birth of Fully Autonomous AI (Tutorial)",
+  "channel": "Matthew Berman",
+  "queries": [
+    "baby AGI GitHub README infinite loop execution agent Pinecone how it works",
+    "babyagi .env.example OPENAI_API_MODEL PINECONE_API_KEY \"pip install -r requirements.txt\" babyagi.py",
+    "yoheinakajima babyagi .env.example OPENAI_API_MODEL gpt-3.5-turbo PINECONE_ENVIRONMENT TABLE_NAME github commit April 2023",
+    "\"finding its purpose\" BabyAGI Nakajima",
+    "github.com/yoheinakajima/babyagi commits README.md April 2023 \"How It Works\" .env.example"
+  ],
+  "search_count": 5,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=pAtguEz7CBs",
+      "role": "watch page",
+      "capture": "captures/youtube.md",
+      "sha256": "6d8d12223adcefc7cffe0907be9d46bb5e92e1d44925eb70ef78714d0ebf01a5"
+    },
+    {
+      "url": "https://github.com/yoheinakajima/babyagi_archive/commits/main/.env.example?until=2023-04-20T00:00:00Z",
+      "role": "env-example commit history through 2023-04-20",
+      "capture": "captures/commits-env-example.md",
+      "sha256": "a1e35d0477c530581bc96722e16bd086019ed70187c9c39d21965c84d4f95971"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yoheinakajima/babyagi_archive/7135fde32f40d6085d3b2943f824fd4f06c7104d/README.md",
+      "role": "README at commit 7135fde",
+      "capture": "captures/readme-7135fde.md",
+      "sha256": "e6dd898ef5190779db071b96d8b1189850bc1d7a06efe94e96ecbad2e87db7bb"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yoheinakajima/babyagi_archive/7135fde32f40d6085d3b2943f824fd4f06c7104d/.env.example",
+      "role": "env example at commit 7135fde",
+      "capture": "captures/env-7135fde.md",
+      "sha256": "c0ff69868c2d8e38df96e055ea2471714810d9b7c2ac268500fc6d392974570a"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/yoheinakajima/babyagi_archive/7135fde32f40d6085d3b2943f824fd4f06c7104d/babyagi.py",
+      "role": "script at commit 7135fde",
+      "capture": "captures/babyagi-7135fde.py",
+      "sha256": "49a1113a37633b4ad60ce19c59c8b37459ef18c405700fb0177564ef353a1dd7"
+    }
+  ],
+  "open_count": 5,
+  "supports": [
+    "c2",
+    "c3",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c14",
+    "c21",
+    "c23",
+    "c27",
+    "c28",
+    "c43",
+    "c44",
+    "c45",
+    "c46",
+    "c50",
+    "c51"
+  ],
+  "contradicts": [
+    "c31",
+    "c38",
+    "c41"
+  ],
+  "leaves_open": [
+    "c5",
+    "c6",
+    "c16",
+    "c17",
+    "c35",
+    "c36",
+    "c54",
+    "c57",
+    "c59",
+    "c68"
+  ],
+  "notes": "Supports means an opened page states a sentence the caption is reading or a field the caption names. Contradicts means the opened example's line numbers or pre-populated region are not the values he states. Leaves open means the caption states it and no opened page settles it. Search snippets were not used as facts. The description link to github.com/yoheinakajima/babyagi was not opened as its own page."
+}
