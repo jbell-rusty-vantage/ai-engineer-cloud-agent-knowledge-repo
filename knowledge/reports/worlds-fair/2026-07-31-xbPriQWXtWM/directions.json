@@ -1,0 +1,44 @@
+{
+  "video_id": "xbPriQWXtWM",
+  "directions": [
+    {
+      "category_code": "model_foundations_behavior",
+      "question": "What do the GPT-3, Llama 3, GLM-4.5, and GLM-5 reports, and Arcee's own Trinity pages, state about pre-training and the data mix that a base model is built from?",
+      "entity_ids": [
+        "e1",
+        "o1",
+        "m_trinity",
+        "m_gpt3",
+        "m_llama3",
+        "m_glm45",
+        "m_glm5"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "question": "What do MAI-Thinking-1, Nemotron 3 Ultra, Kimi K2, and the Swallow Code and Swallow Math paper state about synthetic data, web-text share, and SFT-shaped tokens in pre-training?",
+      "entity_ids": [
+        "m_mai",
+        "m_nemotron",
+        "m_kimi",
+        "d_swallow"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do the RL skill-composition papers, DeepSeek-R1, the o1 release, the MiMo compute interview, Composer 2.5, and ZAYA1 state about preparing a base model for reinforcement learning?",
+      "entity_ids": [
+        "pa_compose",
+        "pa_atomic",
+        "m_r1",
+        "m_o1",
+        "o_mimo",
+        "m_composer",
+        "m_zaya"
+      ],
+      "depends_on": []
+    }
+  ]
+}

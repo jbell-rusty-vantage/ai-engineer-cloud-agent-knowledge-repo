@@ -1,0 +1,19 @@
+{
+  "video_id": "xbPriQWXtWM",
+  "category_code": "post_training_continual_learning",
+  "package": "flash-attn",
+  "library_id": "/dao-ailab/flash-attention",
+  "query": "What do the docs say about installing flash-attn?",
+  "version": null,
+  "version_stated": false,
+  "section": "Installation and features",
+  "locator": "https://github.com/dao-ailab/flash-attention/blob/main/README.md",
+  "readme_line": "pip install flash-attn --no-build-isolation",
+  "readme_line_matches_docs": true,
+  "repository": "PRIME-RL/RL-Compositionality",
+  "commit_sha": "dd9cd6608fa7dd9bd7ad59b9c98f6b07e24cafbd",
+  "capture": "captures/github-PRIME-RL-RL-Compositionality.md",
+  "setup_excerpt": "pip install flash-attn --no-build-isolation",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded. Search and context used the HTTPS API in knowledge/README.md. The key was not written.",
+  "note": "libraryName=flash-attn did not return a flash-attn library. It returned /fla-org/flash-linear-attention, /lucidrains/flash-pytorch, and /lucidrains/flash-attention-jax. Those were not queried. libraryName=FlashAttention returned /dao-ailab/flash-attention first, with indexed versions v2.3.6, v2.7.4, and v2.8.3. The context call did not request a version. The served install text is from blob/main and does not state a release version. Section Installation and features says to install with pip install flash-attn --no-build-isolation, which is the README line. The same command is also in section Install FlashAttention-2 from source on that README. training/README.md section Install FlashAttention says pip install flash-attn without --no-build-isolation. Sections for flash-attn-4 are a different package. The README lines virtualenv rl_comp, source rl_comp/bin/activate, and pip install -e . are the RL-Compositionality environment setup and are not in the flash-attn install section. Context7 does not establish a paper."
+}
