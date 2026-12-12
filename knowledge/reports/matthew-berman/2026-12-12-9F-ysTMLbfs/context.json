@@ -1,0 +1,95 @@
+{
+  "video_id": "9F-ysTMLbfs",
+  "oldest_first_index": 44,
+  "published_on": "2023-04-29",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-04-29T11:53:08-07:00, which is 2023-04-29T18:53:08Z. The UTC calendar date matches 2023-04-29. The visible Uploaded at line is 2023-04-29. The visible Published at line is blank.",
+  "watch_title": "AI Drake & The Weeknd Song Rattles The Music Industry (Plus More AI News)",
+  "channel": "Matthew Berman",
+  "queries": [
+    "Billboard Drake AI song Heart on My Sleeve music industry",
+    "OpenAI disable chat history and training ChatGPT new ways to manage your data",
+    "Replit series B extension funding 1.16 billion announcement",
+    "Pinecone series B 100 million funding announcement vector database",
+    "Grimes AI voice royalties split successful generated song no label"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=9F-ysTMLbfs",
+      "role": "watch page: title, channel, publish date, description",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "b248ac2440156440e99953f550661c6656a33ccf5f29f6cbf3e5f28662f1c878",
+      "capture_note": "Saved capture stops before the watch-page transcript block."
+    },
+    {
+      "url": "https://www.billboard.com/pro/fake-drake-ai-song-earned-millions-streams-get-paid/",
+      "role": "Billboard article, dated 2023-04-19, that names Heart on My Sleeve and a Munch deepfake",
+      "capture": "captures/billboard.md",
+      "sha256": "160ce942c52506266d0f122a6932940508a8efa2da9581d579428a261aa80e57",
+      "capture_note": "Saved capture keeps the article text that precedes the subscribe wall."
+    },
+    {
+      "url": "https://openai.com/index/new-ways-to-manage-your-data-in-chatgpt/",
+      "role": "OpenAI post on chat history, training, export, and ChatGPT Business",
+      "capture": "captures/openai-data-controls.md",
+      "sha256": "ae22e1340052b1abffd1a731156523c293aed8ead898230febc83b29b1809bba"
+    },
+    {
+      "url": "https://replit.com/blog/b-extension",
+      "role": "Replit post on the $97.4 million round at a $1.16 billion post-money valuation",
+      "capture": "captures/replit-b-extension.md",
+      "sha256": "68451754536ef49165359a890089760cb36dd772e94b3fb338d717860314ad6c",
+      "capture_note": "The retrieved page shows Updated Oct 5, 2023, after published_on."
+    },
+    {
+      "url": "https://www.pinecone.io/blog/series-b/",
+      "role": "Pinecone post on the $100 million Series B and $750 million valuation",
+      "capture": "captures/pinecone-series-b.md",
+      "sha256": "479dba8d15bcee420759e009447202855edce7de462897eea9206ad789558556"
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "a Grimes post stating the 50 royalties lines",
+    "a Sam Altman post stating the chat-history tweet",
+    "a GitHub page for copilot X",
+    "https://www.prnewswire.com/news-releases/cloud-developer-platform-replit-raises-97-4m-at-1-16b-valuation-to-further-its-lead-in-ai-development-and-continue-its-exponential-growth-301807085.html",
+    "https://www.billboard.com/pro/fake-ai-drake-the-weeknd-song-pulled-streaming/",
+    "https://www.billboard.com/music/rb-hip-hop/drake-reacts-ice-spice-munch-ai-1235303454/",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. Firecrawl searches located Billboard, OpenAI, Replit, and Pinecone URLs. Those searches were not counted as opens. Facts are taken from the five opened pages. The description does not link a Billboard article.",
+  "claim_support": {
+    "supports": [
+      "c78",
+      "c90",
+      "c99",
+      "c102",
+      "c108",
+      "c109",
+      "c117",
+      "c123"
+    ],
+    "contradicts": [
+      "c135",
+      "c136",
+      "c139"
+    ],
+    "leaves_open": [
+      "c145",
+      "c146",
+      "c147",
+      "c148",
+      "c149",
+      "c150",
+      "c151"
+    ]
+  }
+}
