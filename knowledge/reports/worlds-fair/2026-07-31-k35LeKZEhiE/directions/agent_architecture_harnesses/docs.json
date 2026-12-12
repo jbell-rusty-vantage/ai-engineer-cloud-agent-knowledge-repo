@@ -1,0 +1,68 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-12T00:50:34Z",
+  "context7_mcp": "Monthly quota exceeded",
+  "transport": "HTTPS API documented in knowledge/README.md. The API key was not printed.",
+  "packages_named_in_captures": [
+    {
+      "package": "polar",
+      "version": "0.1.0",
+      "where": "pyproject.toml [project] and README uv pip install -e .",
+      "claim_id": "c15"
+    },
+    {
+      "package": "sglang",
+      "version": "0.5.13",
+      "where": "README Installation fence uv pip install \"sglang==0.5.13\"",
+      "claim_id": "c6"
+    },
+    {
+      "package": "vllm",
+      "version": null,
+      "where": "README Installation fence uv pip install vllm --torch-backend=auto",
+      "claim_id": "c6"
+    },
+    {
+      "package": "nemo-fabric",
+      "version": "0.5.0a20261006",
+      "where": "agent README preset nemo_fabric",
+      "queried": false,
+      "note": "Named on the agent page. Not sent to Context7. sglang is the pinned pip install that was queried."
+    }
+  ],
+  "lookups": [
+    {
+      "library_name": "polar",
+      "query": "Python package polar CLI polar.cli rollout server for agent RL, install with uv pip install -e . from NVIDIA-NeMo ProRL-Agent-Server",
+      "selected": false,
+      "reason": "The search returned Polar billing products (polar.sh, polarsource/polar, polar-python). Those are not the NVIDIA-NeMo rollout package named polar in pyproject.toml. Their documentation was not queried and does not establish this direction.",
+      "result_ids": [
+        "/websites/polar_sh",
+        "/polarsource/polar",
+        "/enesgules/polar",
+        "/polarsource/polar-python",
+        "/llmstxt/polar_sh_llms-full_txt"
+      ]
+    },
+    {
+      "library_name": "sglang",
+      "query": "install sglang and launch_server python -m sglang.launch_server",
+      "library_id": "/sgl-project/sglang",
+      "version_requested": "0.5.13",
+      "version_docs_describe": "v0.5.16",
+      "version_note": "The API response stated that /sgl-project/sglang has no indexed documentation for version v0.5.13 and served v0.5.16, the closest indexed release of that line.",
+      "section": "Install and Launch DeepSeek V3 with pip",
+      "section_url": "https://github.com/sgl-project/sglang/blob/v0.5.16/benchmark/deepseek_v3/README.md",
+      "snippet_id": "sn9",
+      "claim_id": "c18",
+      "does_not_establish": [
+        "the Polar paper",
+        "the SWE-Gym case study",
+        "revenue",
+        "what the speaker said",
+        "that sglang==0.5.13 behaves as the v0.5.16 section"
+      ]
+    }
+  ],
+  "vllm_not_queried": "vLLM is named in the README install fence. Context7 was not asked for vLLM. The README fence is the setup source for that package."
+}

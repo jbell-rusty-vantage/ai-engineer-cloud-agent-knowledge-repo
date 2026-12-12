@@ -1,0 +1,35 @@
+{
+  "video_id": "k35LeKZEhiE",
+  "category_code": "post_training_continual_learning",
+  "context7": "MCP resolve-library-id for libraryName ac2 returned Monthly quota exceeded. The HTTPS API search was used. The key was not written.",
+  "package_named": "ac2",
+  "named_by": [
+    "https://docs.appliedcompute.com/platform/training/opsd imports ac2.sdk and the ac2 CLI",
+    "https://docs.appliedcompute.com/platform/harnesses imports ac2.harness and ac2.sdk",
+    "https://docs.appliedcompute.com/platform/data/pipelines imports ac2.sdk and ac2.runtime",
+    "Applied-Compute/ac2-cookbook harness.py imports ac2.harness and ac2.runtime"
+  ],
+  "libraries": [],
+  "queries": [
+    {
+      "libraryName": "ac2",
+      "query": "AC2 Python SDK on-policy self-distillation OPSDConfig and harness grade_group setup",
+      "result": "No Applied Compute library. Top ids were AWS CLI, Amazon EC2, and Boto3."
+    },
+    {
+      "libraryName": "Applied Compute",
+      "query": "AC2 SDK ac2.harness grade_group OPSD",
+      "result": "No Applied Compute library. Top ids were Applied Energistics 2."
+    },
+    {
+      "libraryName": "ac2-cookbook",
+      "query": "Applied-Compute ac2-cookbook SmokeHarness",
+      "result": "No Applied Compute library. Top ids were unrelated cookbooks."
+    }
+  ],
+  "query_docs": null,
+  "reason": "Context7 has no library for the ac2 package named in these captures. No documentation query was run. Context7 was not used to establish a paper, a case study, or revenue.",
+  "not_queried": [
+    "DeepSeekMath GRPO, because the captures do not name a Python package that implements the paper's algorithm."
+  ]
+}

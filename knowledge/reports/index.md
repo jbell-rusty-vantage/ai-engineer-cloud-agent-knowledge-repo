@@ -79,3 +79,4 @@
 | [matthew-berman/2026-12-11-8ZW1E017VEc](matthew-berman/2026-12-11-8ZW1E017VEc/) | `matthew-berman` | draft | 2026-12-11 | What 8ZW1E017VEc adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-_PdK6x7PQNM](worlds-fair/2026-07-31-_PdK6x7PQNM/) | `worlds-fair` | draft | 2026-12-11 | What the data-pruning paper, the Datology abstracts, and the Arcee and Thomson Reuters pages state about _PdK6x7PQNM |
 | [matthew-berman/2026-12-12-uF86vcwM6Js](matthew-berman/2026-12-12-uF86vcwM6Js/) | `matthew-berman` | draft | 2026-12-12 | What uF86vcwM6Js adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-31-k35LeKZEhiE](worlds-fair/2026-07-31-k35LeKZEhiE/) | `worlds-fair` | draft | 2026-12-12 | What the GRPO paper, Polar, Applied Compute's dated pages, and the Era of Experience preprint establish about k35LeKZEhiE |

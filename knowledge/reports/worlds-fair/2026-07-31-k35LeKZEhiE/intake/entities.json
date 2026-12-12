@@ -1,0 +1,128 @@
+{
+  "video_id": "k35LeKZEhiE",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Raymond Feng",
+      "kind": "person",
+      "role": "other",
+      "organization": "Applied Compute",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/raymond-feng",
+      "resolution": "resolved",
+      "tavily_query": "Raymond Feng Applied Compute",
+      "note": "Speaker page title is Raymond Feng and the affiliation line is Researcher, Applied Compute, 2026. It lists this talk. YouTube title matches the catalog: https://www.youtube.com/watch?v=k35LeKZEhiE. Talk page title is the same subject with different capitalization: https://ai.engineer/talks/k35LeKZEhiE-learning-on-job-future-post-training. The recording does not say his name. Division is null. Platform Research is Samuel Denton's division, not this page's."
+    },
+    {
+      "id": "e2",
+      "name": "Jack",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Jack host AI Engineer World's Fair 2026",
+      "note": "The recording thanks Jack and gives no surname. The schedule result names Jack Morris of Engram for a different talk. Same given name is not an identity."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Applied Compute",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.appliedcompute.com/",
+      "resolution": "resolved",
+      "tavily_query": "Applied Compute official website",
+      "note": "Homepage result title is Applied Compute. Independent company. Not a division of another firm. The recording does not say the company name. Funding, headcount, and customer names on later pages are leads."
+    },
+    {
+      "id": "o2",
+      "name": "NVIDIA",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://github.com/NVIDIA-NeMo/ProRL-Agent-Server",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA-NeMo ProRL-Agent-Server Polar github",
+      "note": "The recording says Nvidia for Polar. The repository result title is NVIDIA-NeMo/ProRL-Agent-Server and the subtitle matches the Polar paper. No nvidia.com homepage was the agreeing result. Division is not Nemotron, Developer Technology, Model Optimizer, or the NeMo group from other ledger talks. Not a customer name in the recording."
+    }
+  ],
+  "libraries": [],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "NVIDIA-NeMo/ProRL-Agent-Server",
+      "kind": "repository",
+      "canonical_url": "https://github.com/NVIDIA-NeMo/ProRL-Agent-Server",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA-NeMo ProRL-Agent-Server Polar github",
+      "note": "Result title pairs this repository with Agentic RL on Any Harness at Scale, the Polar paper title. The recording does not name the repository."
+    }
+  ],
+  "papers": [
+    {
+      "id": "pa1",
+      "name": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/pdf/2402.03300",
+      "resolution": "resolved",
+      "tavily_query": "GRPO Group Relative Policy Optimization DeepSeekMath arxiv",
+      "note": "PDF result title is this paper and the result says it introduces Group Relative Policy Optimization (GRPO), arXiv 2402.03300. The recording says GRPO and does not say DeepSeek or the expansion."
+    },
+    {
+      "id": "pa2",
+      "name": "Polar: Agentic RL on Any Harness at Scale",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2605.24220",
+      "resolution": "resolved",
+      "tavily_query": "NVIDIA Polar agentic RL black-box harness arxiv",
+      "note": "Abstract result title matches. The result says submitted 22 May 2026 and describes a black-box harness via proxied model calls. The recording says Polar, Nvidia, about a month before the talk, and listening on a black-box harness. It does not say the submission date or a benchmark score."
+    },
+    {
+      "id": "pa3",
+      "name": "Welcome to the Era of Experience",
+      "kind": "paper",
+      "canonical_url": "https://storage.googleapis.com/deepmind-media/Era-of-Experience%20/The%20Era%20of%20Experience%20Paper.pdf",
+      "resolution": "resolved",
+      "tavily_query": "experience will become the dominant medium of improvement paper",
+      "note": "PDF result title is Welcome to the Era of Experience and the result contains the sentence he paraphrases. Other result titles name David Silver and Richard S. Sutton. A commentary says 2024 and a video page says 2025-04-23, so the year is not settled. The recording does not name the paper or the authors. It places the paper about a year earlier."
+    }
+  ],
+  "models": [],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Bring your own harness",
+      "kind": "product",
+      "canonical_url": "https://www.appliedcompute.com/platform/bring-your-own-harness-to-ac2",
+      "resolution": "resolved",
+      "tavily_query": "Bring Your Own Harness Applied Compute AC2",
+      "note": "Page title is Bring Your Own Harness to AC2. The recording says bring your own harness and does not say AC2, a ship date, or a protocol method list. Those page details are leads."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Trading-run tool-call failures",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Raymond Feng Applied Compute",
+      "note": "His example of a trading run where tool calls failed about 10 percent of the time and answers got shorter. No customer name. Not settled to a company."
+    },
+    {
+      "id": "c2",
+      "name": "Sandbox-timeout rollouts",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Learning on the Job The Future of Post-Training Raymond Feng Applied Compute k35LeKZEhiE",
+      "note": "His example of a model timing out a sandbox so the rollout is dropped. No customer name. Not settled to a company."
+    }
+  ]
+}
