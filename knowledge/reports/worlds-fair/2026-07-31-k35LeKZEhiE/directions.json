@@ -1,0 +1,30 @@
+{
+  "video_id": "k35LeKZEhiE",
+  "directions": [
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do the GRPO paper, Applied Compute's public pages, and the Era of Experience paper establish about the post-training ladder in this talk: graded single-turn chats, replayable sandboxes, reward hacking, self-distillation, automated data pipelines, and qualitative feedback?",
+      "entity_ids": [
+        "e1",
+        "o1",
+        "pa1",
+        "pa3",
+        "p1",
+        "c1",
+        "c2"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do the Polar paper and its code repository establish about training against a black-box harness, and which strategy, framework, and tools does that source name?",
+      "entity_ids": [
+        "o2",
+        "r1",
+        "pa2",
+        "p1"
+      ],
+      "depends_on": []
+    }
+  ]
+}
