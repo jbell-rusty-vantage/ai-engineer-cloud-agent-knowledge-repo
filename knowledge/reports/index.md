@@ -94,3 +94,4 @@
 | [matthew-berman/2026-12-12-9F-ysTMLbfs](matthew-berman/2026-12-12-9F-ysTMLbfs/) | `matthew-berman` | draft | 2026-12-12 | What 9F-ysTMLbfs adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-lCBf9slCanI](worlds-fair/2026-07-31-lCBf9slCanI/) | `worlds-fair` | draft | 2026-12-12 | What the recording, the conference pages, the later Taste-AI/skills tree, and the papers the talk page lists establish about lCBf9slCanI |
 | [matthew-berman/2026-12-12-f6_Egt-ijlo](matthew-berman/2026-12-12-f6_Egt-ijlo/) | `matthew-berman` | draft | 2026-12-12 | What f6_Egt-ijlo adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-31-jWq-aZIU0kM](worlds-fair/2026-07-31-jWq-aZIU0kM/) | `worlds-fair` | draft | 2026-12-12 | What the recording, the DeepSWE audit, SWE-Bench Pro, and the SWE-Marathon C-compiler task establish about jWq-aZIU0kM |

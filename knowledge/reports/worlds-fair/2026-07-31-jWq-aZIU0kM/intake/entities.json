@@ -1,0 +1,138 @@
+{
+  "video_id": "jWq-aZIU0kM",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Ali Khial",
+      "kind": "person",
+      "role": "executive",
+      "organization": "G2i",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/ali-khial",
+      "resolution": "resolved",
+      "tavily_query": "Ali Khial site:ai.engineer",
+      "note": "Speaker. The recording says Ali, director of AI and ML at G2I, a software engineer with zero ML experience and more than 50 abandoned side projects. It does not say a surname. The talk page https://ai.engineer/talks/jWq-aZIU0kM-benchmarks-good-bad-ugly is the conference page for this video id, and its slide caption says director of AI/ML. The speaker page prints Ali Khial and Head of AI/ML · G2i · 2026. Head is not the spoken title. LinkedIn snippets also say Head of AI/ML and add a city, a school, and earlier employers. LinkedIn is not used to settle a role. YouTube https://www.youtube.com/watch?v=jWq-aZIU0kM uses the catalog title. Query for that page was YouTube jWq-aZIU0kM."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "G2i",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.g2i.ai",
+      "resolution": "resolved",
+      "tavily_query": "G2i Inc official website g2i.ai",
+      "note": "Spoken as G2I and later as G2i. Catalog organization column is G2i Inc. The g2i.ai result title is the AI-training homepage. The query G2i official site returned https://www.g2i.co, titled as a hiring platform. The recording names neither domain. Conference org page https://ai.engineer/orgs/g2i lists a Gabriel Martinez talk that is not this video. Headcount, founding year, headquarters, certification, and customer names in snippets and in packet 03 are leads. G2i is not Scale and not Datacurve."
+    },
+    {
+      "id": "o2",
+      "name": "Scale AI",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://scale.com/blog/swe-bench-pro",
+      "resolution": "resolved",
+      "tavily_query": "SWE-bench Pro official site Scale",
+      "note": "Not named in the recording. The blog result title is SWE-Bench Pro: Raising the Bar for Agentic Coding | Scale AI. The leaderboard result is https://labs.scale.com/leaderboard/swe_bench_pro. Packet employee counts and Pass@1 scores are not resolved. Scale is not G2i. No division is spoken."
+    },
+    {
+      "id": "o3",
+      "name": "Datacurve",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Datacurve official website",
+      "note": "Not named in the recording. DeepSWE coverage and the host deepswe.datacurve.ai use the name Datacurve. This query's first-party-looking result https://datacurve.io is titled as a fan-identity company and is not that host. https://datacurve.ai was not a result URL. Directory snippets name that domain, a founding year, founders, and funding totals. Those figures, and the packet's headcount and funding, are not resolved. Datacurve is not G2i. James Shi's catalog video is a different person."
+    },
+    {
+      "id": "o4",
+      "name": "Abundant",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Abundant AI official website",
+      "note": "Not named in the recording. SWE-Marathon result text says the evals were conducted by Abundant, and the repository owner is abundant-ai. https://www.abundant.ai/home describes expert humans via an API. Welcome and LinkedIn snippets describe an RL-environment lab. Those pages do not settle one company URL. Catalog talks by Rishi Desai and Jesse Hu are other people. Abundant is not G2i."
+    }
+  ],
+  "libraries": [],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "abundant-ai/swe-marathon",
+      "kind": "repository",
+      "canonical_url": "https://github.com/abundant-ai/swe-marathon",
+      "resolution": "resolved",
+      "tavily_query": "SWE-Marathon official site",
+      "note": "Official repository for the benchmark the recording calls Sweet Marathon. A result URL is the task tree https://github.com/abundant-ai/swe-marathon/tree/main/tasks/rust-c-compiler. The recording does not say the repository. It says Sweet Marathon asks for a C compiler in Rust. No SWE-Bench Pro GitHub URL was a result. The packet's scaleapi repository, issue numbers, and pull-request numbers are not resolved."
+    }
+  ],
+  "papers": [
+    {
+      "id": "pa1",
+      "name": "SWE-Marathon: Can Agents Autonomously Complete Ultra-Long-Horizon Software Work?",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2606.07682",
+      "resolution": "resolved",
+      "tavily_query": "SWE-Marathon Can Agents Autonomously Complete Ultra-Long-Horizon Software Work arxiv",
+      "note": "Abstract result title matches this paper. The snippet says submitted on 5 Jun 2026. PDF locator https://arxiv.org/pdf/2606.07682. The recording says Sweet Marathon and does not cite a paper, an arXiv id, or authors. An ADS snippet lists Rishi Desai and Jesse Hu among the authors. Those catalog speakers are other people. The paper text was not opened."
+    },
+    {
+      "id": "pa2",
+      "name": "SWE-Bench Pro: Can AI Agents Solve Long-Horizon Software Engineering Tasks?",
+      "kind": "paper",
+      "canonical_url": "https://labs.scale.com/papers/swe-bench-pro",
+      "resolution": "resolved",
+      "tavily_query": "SWE-bench Pro official site Scale",
+      "note": "Scale Labs paper page for the benchmark the recording calls SweetBench Pro. The recording does not name a paper. An ar5iv result in the SweetBench Pro query is SWE-Bench Pro V2, arXiv 2610.24206, and a leaderboard snippet dates a V2 update to 22 Sep 2026, after this catalog date. That V2 page is not this paper. No arXiv id for this original paper was in the Scale paper-page snippet. Packet Pass@1 scores are not resolved."
+    }
+  ],
+  "models": [],
+  "products": [],
+  "protocols": [],
+  "benchmarks": [
+    {
+      "id": "b1",
+      "name": "SWE-Bench Pro",
+      "kind": "benchmark",
+      "canonical_url": "https://labs.scale.com/leaderboard/swe_bench_pro",
+      "resolution": "resolved",
+      "tavily_query": "SweetBench Pro benchmark",
+      "note": "Heard as SweetBench Pro and Sweet Bench Pro. The recording says a quick count of 481 words per instruction on average, a two-pager, a leaky prompt that points at the test file, and a full interface. The leaderboard result title is SWE-Bench Pro. A launch-video transcript snippet says the benchmark is called SweetBench Pro while the video title is Introducing SWE-Bench Pro. The recording does not say SWE-bench Pro, Scale, a task count, or a Pass@1 score. Those packet figures are not resolved."
+    },
+    {
+      "id": "b2",
+      "name": "SWE-Marathon",
+      "kind": "benchmark",
+      "canonical_url": "https://www.swe-marathon.org",
+      "resolution": "resolved",
+      "tavily_query": "Sweet Marathon C compiler in Rust benchmark",
+      "note": "Heard as Sweet Marathon. The recording says the prompt is well formed and asks for a C compiler in Rust, and that this is not economically valuable. The site result title is SWE-Marathon. A Rishi Desai talk transcript snippet says Sweet Marathon and asks whether agents can build a C compiler in Rust. The recording does not say SWE-Marathon, Abundant, a task count, or a score. Catalog video Rx8f05JI_WA is that other speaker."
+    },
+    {
+      "id": "b3",
+      "name": "DeepSWE",
+      "kind": "benchmark",
+      "canonical_url": "https://deepswe.datacurve.ai",
+      "resolution": "resolved",
+      "tavily_query": "DeepSWE official benchmark site",
+      "note": "Heard as Deep Sweet. The recording says Deep Sweet compared their benchmark with Sweet Bench Pro, with 8.5% of tasks accepting a wrong implementation and more than 24% rejecting correct implementations. The heard-name query Deep Sweet benchmark 8.5% 24% returned result titles that use DeepSWE for that comparison. This official-site result title is DeepSWE. Its snippet does not restate 8.5% or 24%. The recording does not say DeepSWE, Datacurve, an audit, or the other rates and scores in secondary snippets. Catalog video Yk87oUPVaxU is James Shi, a different person. This is not the training-run paper that also uses the DeepSWE name."
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "Three engineers shown one benchmark prompt",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Ali Khial G2i",
+      "note": "The recording says he showed one benchmark prompt to three of the team's best engineers and they said they would not write it. No separate write-up names the task or the engineers. The YouTube and talk-page snippets retell the episode. They are not an external case study. The engineers are not named."
+    }
+  ]
+}

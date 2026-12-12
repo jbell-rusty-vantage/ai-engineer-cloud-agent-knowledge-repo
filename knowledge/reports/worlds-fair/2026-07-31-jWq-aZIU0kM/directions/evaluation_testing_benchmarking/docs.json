@@ -1,0 +1,69 @@
+{
+  "video_id": "jWq-aZIU0kM",
+  "category_code": "evaluation_testing_benchmarking",
+  "context7_called": true,
+  "context7_adds_claim": true,
+  "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded for datacurve-pier and mini-swe-agent. The HTTPS API was used. Context7 does not establish the DeepSWE paper, the 8.5% figure, company revenue, or what the speaker said.",
+  "packages": [
+    {
+      "package": "datacurve-pier",
+      "library_id": "/datacurve-ai/pier",
+      "repository": "datacurve-ai/pier",
+      "query": "install datacurve-pier and run pier against a Harbor task directory",
+      "version": null,
+      "version_described": "Context7 versions is empty. Served pages are branch main. Search lastUpdateDate 2026-11-01T08:37:55.548Z.",
+      "section": "Install datacurve-pier with uv or pip",
+      "section_source": "https://github.com/datacurve-ai/pier/blob/main/README.md",
+      "snippet_claim_id": "c37"
+    },
+    {
+      "package": "mini-swe-agent",
+      "library_id": "/swe-agent/mini-swe-agent",
+      "repository": "swe-agent/mini-swe-agent",
+      "query": "install mini-swe-agent and configure the mini CLI",
+      "version": "v2.4.6",
+      "version_described": "Search versions lists v2.4.6. Served quickstart pages are branch main. Search lastUpdateDate 2026-11-06T18:05:10.234Z.",
+      "section": "Install mini-swe-agent with pip",
+      "section_source": "https://github.com/swe-agent/mini-swe-agent/blob/main/docs/quickstart.md",
+      "snippet_claim_id": "c38"
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "/websites/deepwiki_swe-agent_mini-swe-agent",
+      "title": "mini-swe-agent (DeepWiki)",
+      "reason": "Mirror. The capture names mini-swe-agent, which matches /swe-agent/mini-swe-agent."
+    },
+    {
+      "id": "/swe-bench/swe-bench",
+      "title": "SWE-bench",
+      "reason": "Returned beside mini-swe-agent. The README names mini-swe-agent and datacurve-pier as the packages to install. SWE-bench was not queried."
+    }
+  ],
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryNames": [
+        "datacurve-pier",
+        "mini-swe-agent"
+      ],
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "queries": [
+        {
+          "libraryName": "datacurve-pier",
+          "selected_id": "/datacurve-ai/pier"
+        },
+        {
+          "libraryName": "mini-swe-agent",
+          "selected_id": "/swe-agent/mini-swe-agent"
+        }
+      ]
+    },
+    "query_docs_called": false,
+    "query_docs_reason": "MCP query-docs was not called after resolve-library-id returned Monthly quota exceeded. The HTTPS context endpoint was called for the two exact name matches."
+  }
+}
