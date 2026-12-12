@@ -1,0 +1,13 @@
+{
+  "video_id": "3ZMUiFaQ3qg",
+  "category_code": "evaluation_testing_benchmarking",
+  "status": "documented",
+  "context7_called": true,
+  "context7_adds_claim": false,
+  "library_id": "/swe-agent/mini-swe-agent",
+  "query": "install and run mini-swe-agent",
+  "version": null,
+  "section": "Quick start > Installation Options",
+  "snippet_allowed": false,
+  "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS search and context endpoints were used. The library id is /swe-agent/mini-swe-agent, versions listed v2.4.6, and the context call omitted a version so the section cites blob/main. The SpatialBench README command is spatialbench run --agent minisweagent. That line is not the Context7 install section. The install line pip install mini-swe-agent was confirmed on docs/quickstart.md at commit 04d809ceab9df28f9adaed044884180159172930 and is claimed from that file, not from Context7 alone. Context7 does not establish the SpatialBench paper or the benchmark counts."
+}

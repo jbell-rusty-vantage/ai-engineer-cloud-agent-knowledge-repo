@@ -1,0 +1,269 @@
+{
+  "video_id": "3ZMUiFaQ3qg",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Latch co-founder and CTO",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Latch",
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Kenny Workman LatchBio co-founder CTO",
+      "note": "The recording says the speaker is a co-founder and CTO at Latch. It does not say a personal name. The catalog title says Kenny Workman, LatchBio. Tavily returned HTTP 432 and no result title. The spoken role and the catalog name are not equated. The speaker page settles this spoken role as Kenny Workman at LatchBio. The recording's word remains Latch. See c3."
+    },
+    {
+      "id": "e2",
+      "name": "Kenny Workman",
+      "kind": "person",
+      "role": "executive",
+      "organization": "LatchBio",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/kenny-workman",
+      "resolution": "resolved",
+      "tavily_query": "Kenny Workman LatchBio co-founder CTO",
+      "note": "Catalog title Verifiable Environments for AI in Biology \u2014 Kenny Workman, LatchBio, organization column LatchBio, published 2026-07-31. The catalog title does not state a role. No result title attached a page. Not equated with the spoken co-founder and CTO at Latch. No ledger speaker line uses this name. Parent later opened the speaker page. The affiliation line reads CTO \u00b7 LatchBio \u00b7 2026, and the biography says co-founder and chief technology officer of LatchBio. The recording still does not say the personal name. See claims c1, c2, and c3."
+    },
+    {
+      "id": "e3",
+      "name": "Eric",
+      "kind": "person",
+      "role": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording gives only the first name Eric, showing benchmarks at their cloud science launch, in the same stretch as recent Anthropic model cards. No surname, employer, or role title is spoken. No result title settled the name. Catalog rows for Eric Simons, Eric Hou, and Eric Allam are other people and other companies. Not equated with them."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Latch",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Kenny Workman LatchBio co-founder CTO",
+      "note": "The recording says the speaker is co-founder and CTO at Latch, and describes a vertical AI lab for benchmark and agent engineering that still does research and deployment for customers and kit manufacturers. No result title attached a homepage. Not equated with the catalog organization LatchBio. The speaker page uses LatchBio for the same co-founder and CTO role. Spoken Latch is not rewritten inside the recording claims."
+    },
+    {
+      "id": "o2",
+      "name": "LatchBio",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://wiki.latch.bio/agent/overview",
+      "resolution": "resolved",
+      "tavily_query": "Kenny Workman LatchBio co-founder CTO",
+      "note": "Catalog organization column for this video. No result title attached a homepage. Not equated with spoken Latch. No ledger organization uses this name. Packet funding, headcount, city, and customer-count sentences are not in the recording. The opened speaker page and the Latch Agent overview use LatchBio. The company homepage was not opened. The overview URL is the product page that was captured."
+    },
+    {
+      "id": "o3",
+      "name": "Berkeley",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording says they started five years ago out of Berkeley. A short following phrase is unclear and is not read as a year. No result title equated this with UC Berkeley, Sky Computing Lab, or the School of Information. Those ledger rows are other speakers."
+    },
+    {
+      "id": "o4",
+      "name": "Anthropic",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording says a slide came from Anthropic's Claude science announcement the day before the talk, and that the spatial benchmark now appears in recent Anthropic model cards. No result title attached a page. Ledger Anthropic rows are other speakers and other divisions. Not the speaker's company."
+    },
+    {
+      "id": "o5",
+      "name": "American Wetware",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "American Wetware Latch biology",
+      "note": "The recording says a collaboration with American Wetware, released the morning of the talk, alongside a surveillance company called Aquid. Tavily returned HTTP 432 and no result title. The heard spelling is not attached to a page. Packet city, founding, and founder sentences are not in the recording."
+    },
+    {
+      "id": "o6",
+      "name": "Aquid",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Aquid surveillance company biology",
+      "note": "The recording calls Aquid a surveillance company in the same new collaboration as American Wetware. Tavily returned HTTP 432 and no result title. Not renamed. The packet spelling was not settled."
+    },
+    {
+      "id": "o7",
+      "name": "unnamed biosecurity company",
+      "kind": "organization",
+      "division": "biosecurity team",
+      "parent": "Latch",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording says they acquired a company that was building in biosecurity in order to form a biosecurity team. It does not name the company. No result title settled the name. The packet's printed company name is not used here. Parent is the spoken Latch, not the catalog LatchBio string."
+    }
+  ],
+  "libraries": [],
+  "repositories": [],
+  "papers": [
+    {
+      "id": "pa1",
+      "name": "unnamed papers beyond spatial",
+      "kind": "paper",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording says they published more papers beyond the spatial work, covering other experiment types including single-cell and epigenomics, plus long-horizon extensions. It does not say titles or identifiers. No result title attached a page. Packet preprint URLs were not result titles."
+    }
+  ],
+  "models": [
+    {
+      "id": "m1",
+      "name": "Fable",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Fable fuzzles biology mitochondria AI model",
+      "note": "The recording says asking Fable basic questions about mitochondria does not get an answer, in the biosecurity evaluation stretch. Tavily returned HTTP 432 and no result title. Not equated with catalog titles Field Guide to Fable or Claude Fable, which name other speakers. Not renamed."
+    },
+    {
+      "id": "m2",
+      "name": "fuzzles",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Fable fuzzles biology mitochondria AI model",
+      "note": "The recording uses fuzzles for something that is not working well in biology, immediately before Fable and the evaluation problem. It does not define the word. Tavily returned HTTP 432 and no result title. Not renamed."
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "Claude science",
+      "kind": "product",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording says a slide was taken from Anthropic's Claude science announcement the day before the talk. No result title attached a page. Not equated with the spoken cloud science launch, and not equated with the Claude product division on later ledger lines."
+    },
+    {
+      "id": "p2",
+      "name": "cloud science",
+      "kind": "product",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording says Eric showed the benchmarks at their cloud science launch, with a picture from the day before the talk. No result title attached a page. Not equated with Claude science."
+    },
+    {
+      "id": "p3",
+      "name": "unnamed blog",
+      "kind": "product",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording says the speaker has written about data analysis as a verifiable substrate on a blog and points at a link he does not read out. No title or URL is spoken. No result title attached a page."
+    },
+    {
+      "id": "p4",
+      "name": "unnamed biology agent product",
+      "kind": "product",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording describes products built on coding models: a chat, dashboards, and operations dispatched to external compute, used on large spatial experiment files with existing customers and kit manufacturers. It does not say a product name or a site. No result title attached a page. Packet site names are not used here."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "pr1",
+      "name": "sequencing base spatial",
+      "kind": "protocol",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording names sequencing base spatial as one capture technique they use: a slide of beads with DNA that binds RNA in a tissue section and keeps the location. The output is described as a numeric matrix and a high-content image. No result title attached a page. Not renamed to a vendor platform."
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "b1",
+      "name": "spatial bench",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "SpatialBench Latch biology benchmark",
+      "note": "The recording calls the benchmark spatial bench, places it in the previous December, and says it has 146 problems spanning the kits and the analysis tasks, with data nodes, a prompt, grader configuration, and a deterministic Python function. Tavily returned HTTP 432 and no result title. Not renamed to the packet spelling. The packet's later problem count, platform list, and accuracy figures are not in the recording."
+    },
+    {
+      "id": "b2",
+      "name": "SweetBench",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "SweetBench SWE-bench",
+      "note": "The recording says the spatial evaluation looks a lot like SweetBench, and that they borrowed early ideas and tried to extend them. Tavily returned HTTP 432 and no result title. The heard name is not renamed. The packet spelling was not settled."
+    },
+    {
+      "id": "b3",
+      "name": "long-horizon biology tasks",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording describes a longer set meant to imitate paper result sections or industrial go or no-go drug decisions. Each task took about a week for three people. End rewards are weakly informative, so they are trying rubrics at invariant choke points, with only a loose numeric correlation. No separate name is spoken. No result title attached a page. The packet's long-horizon product name and top score are not in the recording."
+    },
+    {
+      "id": "b4",
+      "name": "preclinical pharmacology benchmark for small molecules",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording says they just released a first benchmark on preclinical pharmacology for small molecules, as part of indexing drug discovery from discovery through development to translation. It does not say a product name. No result title attached a page."
+    },
+    {
+      "id": "b5",
+      "name": "biosecurity evaluation with American Wetware and Aquid",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "American Wetware Latch biology",
+      "note": "The recording says new work with American Wetware and Aquid was released the morning of the talk. It describes routine scientist tasks and separate red-team tasks that look innocuous but hide a harmful structure, including a GFP cover story. It says routine tasks are used much more often than the red-team tasks. It does not say a benchmark name or counts. Tavily returned HTTP 432 and no result title. The Aquid query also returned no titles. Packet names, counts, and rates are not used here."
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "metastatic niche reconstruction",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not sent; Tavily MCP returned HTTP 432 before a further query",
+      "note": "The recording uses one long-horizon evaluation as an example: from a tumor biopsy and biopsies of where it spread, use genetics and mRNA to find the part of the tumor that seeded the spread. No model gets it right yet. No paper or dataset name is spoken. No result title attached a page."
+    },
+    {
+      "id": "c2",
+      "name": "routine tasks and red-team tasks",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Fable fuzzles biology mitochondria AI model",
+      "note": "The recording describes routine scientist tasks and separate red-team tasks that look innocuous but hide a harmful structure, including a GFP cover story. Routine tasks are used much more often than the red-team tasks. Tavily returned HTTP 432 and no result title. The example is not expanded."
+    }
+  ]
+}
