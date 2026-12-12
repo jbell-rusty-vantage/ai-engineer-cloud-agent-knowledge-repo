@@ -1,0 +1,141 @@
+{
+  "video_id": "zkX03APVj0M",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The opening introduces Joseph and co-founder Sid and calls Emulated a data lab focused on reliability and autonomy of AI agents."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The recording names SweBench Pro, Terminal Bench, Frontier Code, and Deep Sweep, and describes codebase tasks over 50 to 100 turns that produce a couple-thousand-line PR."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The recording puts software engineering companies in containerized environments with projects, incidents, and customer conversations, plus network failures, data corruption, and clock skew."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The recording says a standard post-training pipeline runs harbor and that everything is a single containerized sandbox."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The recording describes a multi-node sandbox with real cloud resources and says cloud box could be another name for it."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The recording says an AWS Lambda stack takes hours to spin up and that the sim-to-real gap still needs live customer traffic and scale-only problems."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The recording starts with infrastructure because it matches the founders' background, and contrasts Superbase and Modal with a YC summer 2026 company still seeking product-market fit."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The Joseph Wang page heading is Joseph Wang, the affiliation line is CEO · Emulated · 2026, and the body says co-founder and chief executive at AI Engineer World's Fair 2026. The page is tied to this video, not a surname-only match."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The recording says Joseph and Sid and does not say Wang, Patllollu, CEO, or CTO."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The Sid Patllollu page heading is Sid Patllollu, the affiliation line is Emulated · 2026 and does not say CTO, and the body says he co-founded Emulated with Joseph Wang."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The homepage says Emulated builds post-training datasets and reinforcement learning environments for software engineering, AI R&D, and science, with ready-to-use datasets across the four named areas."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The homepage lists a serverless runtime like AWS Lambda, LoRA adapters, and alignment and interpretability questions, and its Benchmarks section names Autoresearch Bench, the Software Development Automation Benchmark, and GDPx (materials science partner). It names no GitHub repository or arXiv id."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The benchmark page prints April 2026 · Emulated, Inc., introduces 80 tasks that grade deploy, debug, migrate, and maintain, says tasks run up to 12 hours, and weights feature, operational, and engineering correctness 60, 30, and 10 percent."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "Pass@1 Composite on that page is Claude Opus 4.6 at 13.9 percent, GPT-5.4 at 7.5 percent, Gemini 3.1 Pro at 7.5 percent, and Grok 4.20 Beta at 4.0 percent, defined as the share of tasks solved with a perfect score on the first attempt. The recording does not state those scores."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The page says cloudboxes are sandboxed clouds on AWS, Azure, and GCP and that a cloudbox task runs against real cloud APIs, not mocked ones. The recording says cloud box."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The abs page was submitted on 21 Sep 2025 and last revised 14 Nov 2025 as v2. The abstract states 1,865 problems from 41 repositories, the 11/12/18 repository split, and hours to days. It links the PDF and does not name a code repository. The claim reports those abstract sentences and does not explain a method from the abstract."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "HTML section 3.3 states 1865 problems split into 731 public, 276 commercial, and 858 held-out, names scaleapi/SWE-bench_Pro-os, and its abstract says below 45% (Pass@1). That HTML does not mention 642, and the abs capture does not contain the 45% sentence."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The README at commit 66f92766bba642462d4bbe5479e83f91f9211862, shown 22 Sep 2026 with release v2.0.0, says V2 is 642 tasks across 11 repositories under v2/tasks, that v1 is the original 731, and that the oracle line resolves 642/642. It links laude-institute/harbor and does not say hours to days or 1,865."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The dataset card's default V2 config is 642 tasks split go 256, python 237, js 145, and ts 4, with hard 51 and v1 731, and it says 89 of the 731 v1 tasks were dropped. Number of rows is a separate label at 1,424. The card states no held-out or commercial count."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The Scale Labs page is dated 9/19/2025 and says performance remains below 25% (Pass@1), with GPT-5 at 23.3%. That is not the v2 HTML abstract's below-45% sentence."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The leaderboard Dataset Summary says 1865 tasks from 41 repositories, a public set of 731, a Private Set of 276 from 18 proprietary codebases, and a held-out set of 858. Private Set is the count the v2 HTML calls commercial."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The 2026-12-12 tbench.ai capture is titled TERMINAL-BENCH and rank 1 is Copilot Fusion (max), GitHub Copilot, 71.2% ± 2.9%, dated Nov 17, 2026. The July 31 recording does not state that row."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The terminal-bench README at commit 71b2c051655e09abb8e88058b4bc05d0431b89ae, shown 12 Dec 2026, has uv tool install 'harbor[modal]' and dataset terminal-bench/terminal-bench@latest, shows release v4.1.0 on Nov 3, 2026, and says Terminal-Bench is hosted by Harbor and Laude Institute."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The harbor-framework/harbor README rendered at commit 4969b4058c2219e4cd497b468520abf828cfaffc, shown 11 Dec 2026, has both install lines, says Harbor is the official harness for Terminal-Bench-2.0, links laude-institute/terminal-bench-2, uses dataset terminal-bench@2.0, and shows release v0.28.0 on Dec 4, 2026. The owner is harbor-framework, not the laude-institute/harbor URL on the SWE-bench Pro README."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The Installation section of harbor-framework/harbor at v0.28.0 contains uv tool install harbor and pip install harbor. The direction record selects library id /harbor-framework/harbor and does not use /goharbor/harbor. A Context7 re-query hit the monthly quota."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The cookbook page is dated March 27, 2026 and shows the cited harbor run line after uv tool install harbor and pip install harbor."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The FrontierCode post byline is 2026.06.08. It defines Diamond, Main, and Extended as 50, 100, and 150 tasks, reports Claude Opus 4.8 at 13.4%, 34.3%, and 51.8%, and says an 81% lower false positive rate compared to SWE-Bench Pro. The recording says Frontier Code and does not state those splits or scores."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The ledger has no Joseph Wang, Sid Patllollu, or Emulated line. The catalog's only Emulated row is this video. No other committed World's Fair manifest names this pair, and agent-research-bundles does not list this video."
+    }
+  ],
+  "rejected": [],
+  "snippets_accepted": [
+    {
+      "snippet_id": "sn1",
+      "reason": "uv tool install harbor is a full line in the harbor-framework/harbor README capture at commit 4969b4058c2219e4cd497b468520abf828cfaffc."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "pip install harbor is a full line in that same README capture."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "uv tool install 'harbor[modal]' is a full line in the terminal-bench README capture at commit 71b2c051655e09abb8e88058b4bc05d0431b89ae."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The harbor run cookbook line matches the Get started block on the captured cookbook page, after the two install lines."
+    },
+    {
+      "snippet_id": "sn5",
+      "reason": "The oracle line, including the 642/642 comment, matches the SWE-bench Pro README capture at commit 66f92766bba642462d4bbe5479e83f91f9211862."
+    }
+  ],
+  "snippets_rejected": []
+}

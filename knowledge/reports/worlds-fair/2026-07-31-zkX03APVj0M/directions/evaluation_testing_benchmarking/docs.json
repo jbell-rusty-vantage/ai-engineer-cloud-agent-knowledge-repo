@@ -1,0 +1,93 @@
+{
+  "category_code": "evaluation_testing_benchmarking",
+  "video_id": "zkX03APVj0M",
+  "package": "harbor",
+  "library_id": "/harbor-framework/harbor",
+  "version": "v0.28.0",
+  "query": "Harbor Installation uv tool install harbor pip install harbor",
+  "section": "Installation",
+  "snippet_may_copy": true,
+  "snippet_may_copy_from_context7": true,
+  "section_source": "https://github.com/harbor-framework/harbor/blob/v0.28.0/README.md",
+  "setup_lines": [
+    "uv tool install harbor",
+    "pip install harbor"
+  ],
+  "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS search and context endpoints were used. The selected library is the agent-evaluation framework harbor-framework/harbor. The CNCF registry /goharbor/harbor was returned and was not queried. The same Installation commands also appear on branch main. The cookbook commands were returned only from the unversioned main query, so they are not attributed to v0.28.0. Context7 does not establish a paper, a case study, revenue, or what the speaker said.",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "harbor",
+      "query": "install the Harbor agent evaluation framework harness for Terminal-Bench with uv tool install harbor and harbor run",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "selected_id": "/harbor-framework/harbor",
+      "version_queried": "v0.28.0",
+      "served_ref": "v0.28.0"
+    }
+  },
+  "additional_sections": [
+    {
+      "library_id": "/harbor-framework/harbor",
+      "version": null,
+      "served_ref": "main",
+      "query": "uv tool install harbor and pip install harbor setup and harbor run",
+      "section": "Explore the Harbor cookbook > Get started",
+      "section_source": "https://github.com/harbor-framework/harbor/blob/main/docs-mintlify/news/harbor-cookbook.mdx",
+      "snippet_may_copy": true,
+      "setup_lines": [
+        "uv tool install harbor",
+        "pip install harbor",
+        "harbor run -p harbor_cookbook/recipes/simple-task -a \"<agent>\" -m \"<model>\""
+      ]
+    },
+    {
+      "library_id": "/harbor-framework/harbor",
+      "version": null,
+      "served_ref": "main",
+      "query": "Terminal-Bench dataset id terminal-bench@2.0 and uv tool install harbor[modal]",
+      "section": "Install Harbor with modal extra using uv",
+      "section_source": "https://github.com/harbor-framework/harbor/blob/main/docs-mintlify/getting-started/installation.mdx",
+      "snippet_may_copy": true,
+      "setup_lines": [
+        "uv tool install \"harbor[modal]\""
+      ],
+      "limit": "This section uses double quotes. It does not contain the single-quoted terminal-bench README line or the dataset id terminal-bench/terminal-bench@latest. Those captured lines stay sourced from the terminal-bench README, not from Context7."
+    }
+  ],
+  "not_copied_from_context7": [
+    {
+      "line": "uv tool install 'harbor[modal]'",
+      "reason": "The single-quoted form and dataset id terminal-bench/terminal-bench@latest are in the captured harbor-framework/terminal-bench README at commit 71b2c051655e09abb8e88058b4bc05d0431b89ae. They were not in the Context7 v0.28.0 Installation section."
+    },
+    {
+      "line": "terminal-bench@2.0",
+      "reason": "The v0.28.0 Installation section does not include this dataset id. Do not copy an official-harness sentence from Context7."
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "/goharbor/harbor",
+      "title": "Harbor",
+      "reason": "CNCF container registry. Not harbor-framework/harbor. Docs were not queried and were not copied."
+    },
+    {
+      "id": "/av/harbor",
+      "title": "Harbor",
+      "reason": "A local LLM stack CLI. Not the agent-evaluation framework."
+    },
+    {
+      "id": "/websites/harborframework",
+      "title": "Harbor",
+      "reason": "Docs-site index for the same product. The package library /harbor-framework/harbor was selected."
+    },
+    {
+      "id": "/websites/deepwiki_harbor-framework_harbor",
+      "title": "Harbor (DeepWiki)",
+      "reason": "Mirror. The package library /harbor-framework/harbor was selected."
+    }
+  ]
+}
