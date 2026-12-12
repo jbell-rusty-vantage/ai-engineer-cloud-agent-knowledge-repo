@@ -1,0 +1,96 @@
+{
+  "video_id": "UM-66lc4oxc",
+  "oldest_first_index": 43,
+  "published_on": "2023-04-26",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-04-26T10:09:20-07:00, which is 2023-04-26T17:09:20Z. The UTC calendar date matches 2023-04-26. The visible Uploaded at line is 2023-04-26. The visible Published at line is blank.",
+  "watch_title": "NEW HuggingChat 🤗 - VERY GOOD ChatGPT Competitor (Open Source)",
+  "channel": "Matthew Berman",
+  "queries": [
+    "HuggingChat Hugging Face Open Assistant Llama 30B",
+    "HuggingChat OpenAssistant announcement",
+    "OpenAssistant Llama 30B model card",
+    "OpenAssistant Llama 30B training data cutoff 2021",
+    "Introducing HuggingChat Hugging Face blog"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=UM-66lc4oxc",
+      "role": "watch page: title, channel, publish date, description links",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "cbb2fe2566c380083f69fd693c1aa530655d710c0025d2b26f790cf3537dc014",
+      "capture_note": "Saved capture stops before the watch-page transcript block."
+    },
+    {
+      "url": "https://huggingface.co/chat/",
+      "role": "the Hugging Chat URL in the description",
+      "capture": "captures/huggingchat.md",
+      "sha256": "e6f1efade3a74ab7e205c3dde0c6953f425f47594d0bafff01ccb20f6d10de92"
+    },
+    {
+      "url": "https://huggingface.co/OpenAssistant/oasst-sft-6-llama-30b-xor",
+      "role": "OpenAssistant LLaMa 30B SFT 6 model card named by a Firecrawl search lead",
+      "capture": "captures/model-card.md",
+      "sha256": "9cc26ddabd6b1b6241a94828ba254ce0224f7b660e336baa3e7039127e19a55d"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.07327",
+      "role": "abs page cited on the model card as the OASST dataset paper",
+      "capture": "captures/oasst-abs.md",
+      "sha256": "6686ab11446401814e4653f6ff023a97f8a307200001d8eb5d39f411e71d6000"
+    },
+    {
+      "url": "https://github.com/LAION-AI/Open-Assistant",
+      "role": "Open-Assistant README for a chat deployment of the named project",
+      "capture": "captures/open-assistant-readme.md",
+      "sha256": "86c696608460f1df34bb71758f25850a1208cb314e2e6f786804f76ee41d0815",
+      "capture_note": "Saved capture keeps the About line, the license label, the chat-frontend sentence, and the completion note."
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://arxiv.org/abs/2304.07327v1",
+    "https://arxiv.org/pdf/2304.07327",
+    "https://open-assistant.io/",
+    "https://open-assistant.io/chat",
+    "https://projects.laion.ai/Open-Assistant/blog/2023/10/25/open-assistant-is-completed",
+    "https://huggingface.co/datasets/OpenAssistant/oasst2",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://www.youtube.com/watch?v=PfY9lVtM_H0"
+  ],
+  "discovery_note": "Tavily returned no leads. Three Firecrawl searches looked for a Hugging Face page that names the model behind HuggingChat. Facts are taken from the five opened pages. The searches were not counted as opens.",
+  "claim_support": {
+    "supports": [
+      "c106",
+      "c110",
+      "c118",
+      "c134",
+      "c137",
+      "c140",
+      "c148",
+      "c151",
+      "c156"
+    ],
+    "contradicts": [
+      "c162",
+      "c163",
+      "c164",
+      "c166",
+      "c168",
+      "c177",
+      "c178"
+    ],
+    "leaves_open": [
+      "c169",
+      "c170",
+      "c171"
+    ]
+  }
+}
