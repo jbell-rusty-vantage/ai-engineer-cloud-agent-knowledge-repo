@@ -1,0 +1,63 @@
+{
+  "category_code": "coding_agents_software_engineering",
+  "video_id": "jWq-aZIU0kM",
+  "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS search and context endpoints were used. Context7 does not establish either paper. The v1 file swe_bench_pro_eval.py names modal and docker in code. Its requirements.txt was not opened. The README links https://docs.docker.com/engine/install/ and does not include a Docker install command, so no Docker library section was copied.",
+  "packages": [
+    {
+      "package": "harbor",
+      "library_id": "/harbor-framework/harbor",
+      "version": null,
+      "served_ref": "main",
+      "query": "uv tool install harbor and uv tool install harbor[modal] setup",
+      "section": "Install Harbor with modal extra using uv",
+      "section_source": "https://github.com/harbor-framework/harbor/blob/main/docs-mintlify/getting-started/installation.mdx",
+      "snippet_may_copy": true,
+      "setup_lines": [
+        "uv tool install \"harbor[modal]\"",
+        "uv tool install harbor",
+        "pip install harbor"
+      ],
+      "limit": "The section does not contain the v2 README line uv tool install 'harbor[modal]>=0.22'. That line stays sourced from v2/README.md."
+    },
+    {
+      "package": "modal",
+      "library_id": "/modal-labs/modal-client",
+      "version": null,
+      "served_ref": "main",
+      "query": "modal setup command to generate a token",
+      "section": "Modal Python SDK > Installation",
+      "section_source": "https://github.com/modal-labs/modal-client/blob/main/py/README.md",
+      "snippet_may_copy": true,
+      "setup_lines": [
+        "uv pip install modal",
+        "python3 -m modal setup"
+      ],
+      "limit": "The SWE-bench Pro README line is modal setup with a comment. That line was not the fenced command in this section."
+    }
+  ],
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "harbor",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "selected_ids": [
+        "/harbor-framework/harbor",
+        "/modal-labs/modal-client"
+      ]
+    }
+  },
+  "not_selected": [
+    {
+      "id": "/websites/harborframework",
+      "reason": "Website docs mirror. The GitHub library /harbor-framework/harbor was queried."
+    },
+    {
+      "id": "/websites/modal",
+      "reason": "Product site. The Python SDK /modal-labs/modal-client was queried."
+    }
+  ]
+}
