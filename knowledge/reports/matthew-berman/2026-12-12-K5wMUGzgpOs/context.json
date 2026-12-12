@@ -1,0 +1,67 @@
+{
+  "video_id": "K5wMUGzgpOs",
+  "oldest_first_index": 42,
+  "published_on": "2023-04-25",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-04-25T09:40:38-07:00, which is 2023-04-25T16:40:38Z. The UTC calendar date matches 2023-04-25. The visible Uploaded at line is 2023-04-25. The visible Published at line is blank.",
+  "watch_title": "The Biggest Problem for AGI Just Got Fixed!",
+  "channel": "Matthew Berman",
+  "queries": [
+    "two million tokens context recurrent neural network transformer hybrid paper",
+    "Matthew Berman The Biggest Problem for AGI Just Got Fixed two million tokens",
+    "OpenAI GPT-4 context length 8192 tokens 32768",
+    "OpenAI ChatGPT knowledge cutoff September 2021",
+    "two million tokens memory transformer RNN arXiv 2023"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=K5wMUGzgpOs",
+      "role": "watch page: title, channel, publish date, description links",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "63dcb5602a6e02ac7607202c07dcf7d02f7f3b6d1871873237dfd84ba4cf0814",
+      "capture_note": "Saved capture stops before the watch-page transcript block."
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.11062",
+      "role": "abs page for the description's Scaling Transformers link, arXiv:2304.11062",
+      "capture": "captures/rmt-abs.md",
+      "sha256": "2e4bab25aca3e20c75d941ece706aed0d465e565a61fec81066d88c3ae427bcd"
+    },
+    {
+      "url": "https://openai.com/index/gpt-4-research/",
+      "role": "GPT-4 post for the 8,192 and 32,768 context lengths and the September 2021 cutoff",
+      "capture": "captures/gpt4-research.md",
+      "sha256": "836d44751497fe5655e80f74d9f09baf5413dfc850b1ba5f79f1e1b16f73266e"
+    },
+    {
+      "url": "https://openai.com/index/chatgpt/",
+      "role": "Introducing ChatGPT post for a September knowledge-cutoff sentence",
+      "capture": "captures/chatgpt-intro.md",
+      "sha256": "4f27e13f3a1a7863a053fe904b1c29603c69f3e904d96f0dd45e6b75000bd7c5"
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.03442",
+      "role": "abs page for the description's Autonomous Agents link, arXiv:2304.03442",
+      "capture": "captures/generative-agents-abs.md",
+      "sha256": "2cdad4d4c3eaca39218f9e77463d1f0d13bda02bdfb1ca7d67e5c5371c047440"
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://arxiv.org/pdf/2304.11062.pdf",
+    "https://arxiv.org/abs/2304.11062v1",
+    "https://arxiv.org/pdf/2304.03442.pdf",
+    "https://arxiv.org/pdf/2304.03442v1",
+    "https://community.openai.com/t/knowledge-cutoff-date-of-september-2021/66215",
+    "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. One Firecrawl search looked for an OpenAI page stating a September cutoff and returned forum threads plus the current release notes. Those URLs were not opened. Facts are taken from the five opened pages."
+}
