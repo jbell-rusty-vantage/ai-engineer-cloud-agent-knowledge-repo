@@ -1,0 +1,63 @@
+{
+  "video_id": "QVmQBU6_m6o",
+  "oldest_first_index": 41,
+  "published_on": "2023-04-24",
+  "published_on_basis": "Watch-page datePublished is 2023-04-24T11:00:43-07:00, which is 2023-04-24T18:00:43Z. The UTC calendar date matches 2023-04-24. The visible Uploaded at line is 2023-04-24. The visible Published at line is blank.",
+  "watch_title": "How to Use ChatGPT to Write 10X Code - My Workflow (Tutorial)",
+  "channel": "Matthew Berman",
+  "queries": [
+    "OpenAI ChatGPT GPT-4 25 messages every 3 hours rate limit",
+    "OpenAI GPT-4 32,768 context window GPT-3.5 4,096 tokens",
+    "OpenAI chat completions API gpt-3.5-turbo system role messages",
+    "Introducing GitHub Copilot X GitHub blog",
+    "OpenAI introducing ChatGPT and Whisper APIs gpt-3.5-turbo price March 2023"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=QVmQBU6_m6o",
+      "role": "watch page: title, channel, publish date",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "2f9d6ea381b19510d0535e8afbd3a2cd8d0e7d9c571d8d3df2fedf3d15341dbe"
+    },
+    {
+      "url": "https://openai.com/index/gpt-4-research/",
+      "role": "GPT-4 post for the context lengths and the Plus usage cap",
+      "capture": "captures/gpt4-research.md",
+      "sha256": "051bf2007798bb59f77126309d3ee2c7d287663ad4216563d6a58232b481a1ff"
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
+      "role": "API post for gpt-3.5-turbo, the chat-completions sample, and the price",
+      "capture": "captures/chatgpt-whisper-apis.md",
+      "sha256": "c5f59a42a8de113607e7d837cb7001eed37034d3e1dec317f91801052587ab2f"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "role": "release notes for a dated GPT-4 message cap",
+      "capture": "captures/chatgpt-release-notes.md",
+      "sha256": "b63acc8541f9889cd6f2ba9a09310a81c2a1bc726c1d1ccb7e7851ea66ac1f17"
+    },
+    {
+      "url": "https://github.blog/engineering/github-copilot-x-the-ai-powered-developer-experience/",
+      "role": "Copilot X announcement",
+      "capture": "captures/copilot-x.md",
+      "sha256": "fffbc44db69765cb9e15dd1774305b1289bc677e205d7c87f7af59550ebd5219"
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://community.openai.com/t/gpt-4-currently-has-a-cap-of-25-messages-every-3-hours/287749",
+    "https://help.openai.com/en/articles/20001625-understanding-chatgpt-and-codex-usage-limits",
+    "https://platform.openai.com/docs/guides/chat",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. Firecrawl search was used only to choose official URLs after that error. Facts are taken from the five opened pages. Forum threads were not opened."
+}

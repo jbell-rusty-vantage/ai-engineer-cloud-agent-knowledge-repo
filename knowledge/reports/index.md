@@ -85,3 +85,4 @@
 | [matthew-berman/2026-12-12-qXtJjoEfTnA](matthew-berman/2026-12-12-qXtJjoEfTnA/) | `matthew-berman` | draft | 2026-12-12 | What qXtJjoEfTnA adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 
 | [worlds-fair/2026-07-31-2bvtay8wGYI](worlds-fair/2026-07-31-2bvtay8wGYI/) | `worlds-fair` | draft | 2026-12-12 | What the Galactica paper, KellyBench, the OpenReward pages, and the DeepSeekMath abstract establish about 2bvtay8wGYI |
+| [matthew-berman/2026-12-12-QVmQBU6_m6o](matthew-berman/2026-12-12-QVmQBU6_m6o/) | `matthew-berman` | draft | 2026-12-12 | What QVmQBU6_m6o adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
