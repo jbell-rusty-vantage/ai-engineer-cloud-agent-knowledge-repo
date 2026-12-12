@@ -1,0 +1,23 @@
+{
+  "video_id": "zkX03APVj0M",
+  "directions": [
+    {
+      "category_code": "ai_data_engineering",
+      "question": "What do Emulated's own pages establish about the datasets and environments they build for software-engineering agents, and is there a public repository, paper, named customer, or runnable demonstration?",
+      "entity_ids": ["e1", "e2", "o1", "c3", "p12"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do the official pages for SWE-bench Pro, Terminal-Bench, FrontierCode, and Harbor establish about how those evaluations measure agent work, and which spoken benchmark names stay unresolved?",
+      "entity_ids": ["b1", "b2", "b3", "b5", "p7", "pa1", "r1", "r2", "r3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What does the SWE-bench Pro paper and its code repository establish about long-horizon software-engineering tasks, including task count, horizon, and what the tasks include?",
+      "entity_ids": ["pa1", "r3", "b1"],
+      "depends_on": []
+    }
+  ]
+}
