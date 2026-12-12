@@ -1,0 +1,145 @@
+{
+  "video_id": "2bvtay8wGYI",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The transcript opening identifies the first speaker as Ross, CEO of GR, a London reinforcement-learning company."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The same opening introduces Chengxi as co-founder and president of GR, before her own later introduction."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "Her own introduction uses Chengxi Taylor, co-founder and president, and General Intelligence Inc., and that name is not stated as General Reasoning, Inc."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The Galactica abstract page was submitted on 16 Nov 2022 and lists Ross Taylor first."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The Galactica abstract states the LaTeX, mathematical MMLU, and MATH comparisons with the percentages and comparators in the claim."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "Galactica Table 1 states a total dataset size of 106 billion tokens, and the claim does not adopt a 105 billion figure."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The results section and Figure 6 caption state falling validation loss across four epochs, training of 450 billion tokens or about 4.25 epochs, and first overfitting signs for the 120B model at the start of the fifth epoch."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The tokenization section wraps step-by-step reasoning in the working-memory token written as <work>."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The galai README shows pip install galai, the five named model sizes, and that GALACTICA is not instruction tuned, and the repo page shows commit 3a724f562af1a0c8ff97a096c5fbebe579e2160f."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The KellyBench abstract says every evaluated frontier model loses money on average across five seeds and that the best average return is -8%."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "Section 4.1 states mean ROI from -89.6% for Kimi K2.5 to -7.9% for GPT-5.4, the table note normalises the displayed bankroll to \u00a3100,000, and the figure caption normalises it to \u00a3100K; the pound amount is the paper's."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The Figure 2 caption says the evaluated frontier models used 500-1000 tool calls to complete an episode and around 100K-1.7M unique tokens."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "Section 3.5 says episodes use 500-1000 tool calls, so agents need to be effective at compaction and context management."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The paper develops KellyBench with the Open Reward Standard, serves it on OpenReward at the stated URL, and uses the firehorse library at the stated GitHub URL."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The captured HTML identifier line is arXiv:2604.27865v1 dated 30 Apr 2026."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The page metadata has that Open Graph title, the 2026-04-10 published timestamp, and a first-60-words field naming the KellyBench report, General Reasoning, and losses by models from Google, OpenAI, and Anthropic; the body is a registration wall and the page does not say front page."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The gr.inc OpenReward page says environments are hosted as API endpoints and displays 380+ environments, and it does not say openreview.ai."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The Introducing OpenReward page is labelled March 2026 and says the platform already features 330+ environments."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The docs say the Open Reward Standard treats actions as tools, that tool results surface reward and finished, and that MCP does not specify reward, episode termination, tasks, or splits."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The quickstart shows pip install openreward with no package version, and it shows OpenReward() and environments.get for GeneralReasoning/CTF."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The DeepSeekMath abstract says GRPO is a variant of PPO that enhances mathematical reasoning while optimizing PPO memory use, and it does not describe how advantages are computed."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "No opened page documents a recipe titled RSP, and the recording calls that recipe unpublished."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "Neither the KellyBench paper nor the DeepSeekMath abstract states an off-policy limit of about eight steps or a value-model bootstrap before the episode ends."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The KellyBench HTML does not name a filesystem scratchpad, a self-search tool over the previous trajectory, or an archive tool."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The OpenReward product page, March 2026 release, and docs do not name openreview.ai or state an environment count of 350."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "No ledger line pairs Ross Taylor or Chengxi Taylor with General Reasoning, and the ewtOo0scUh0 continuity file refuses the given-name Ross match."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c4",
+      "reason": "The KellyBench author HTML attaches General Reasoning, Inc. only to Thomas Grady; Chengxi Taylor and Ross Taylor have no affiliation note, and the following note is correspondence rather than that affiliation."
+    }
+  ],
+  "snippets_accepted": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The README Install section on the cited commit contains pip install galai."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "The import and load_model lines appear together in the README quickstart on the cited commit."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "The quickstart page contains pip install openreward with no version pin."
+    }
+  ],
+  "snippets_rejected": [
+    {
+      "snippet_id": "sn4",
+      "reason": "That contiguous body is not on the quickstart page, because OpenReward() is not immediately followed by environments.get in the sample."
+    }
+  ],
+  "parent_applied": [
+    {
+      "claim_id": "c4",
+      "action": "Rewrote the statement so General Reasoning, Inc. is Thomas Grady's affiliation line and hello@gr.inc is the correspondence line after Ross Taylor."
+    },
+    {
+      "snippet_id": "sn4",
+      "action": "Replaced the body with the contiguous quickstart lines, including the OpenAI import and the lines between OpenReward() and environments.get."
+    }
+  ]
+}

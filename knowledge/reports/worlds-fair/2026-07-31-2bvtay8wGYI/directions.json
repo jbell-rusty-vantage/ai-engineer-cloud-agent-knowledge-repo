@@ -1,0 +1,47 @@
+{
+  "video_id": "2bvtay8wGYI",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "post_training_continual_learning",
+  "dropped": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "reason": "The August packet rated this 0.60 and said the focus is RL training mechanics rather than agent loops or planner design. Taxonomy exclusion puts agent-loop design here and compaction, scratchpads, and long-running state in context_engineering_memory. The filesystem, self-search, and archive tools are context tools in the recording, not a harness architecture."
+    },
+    {
+      "category_code": "finance_trading",
+      "reason": "Application domain on the video, not a research team. KellyBench stays under evaluation_testing_benchmarking."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do primary sources state about PPO with a value model, GRPO, pipeline RL, and bootstrapping for long-horizon training, and is the unpublished RSP recipe documented outside this recording?",
+      "entity_ids": ["e1", "e2", "o1", "p3", "p4", "m2", "m7"],
+      "depends_on": []
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "question": "What does the Galactica paper state about corpus size, multi-epoch training, thinking tokens, and the benchmark comparisons the recording repeats?",
+      "entity_ids": ["e1", "o3", "pa1", "m1", "r1", "c1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What does KellyBench measure, and what do the paper and the Financial Times article report about frontier models and Premier League trading losses?",
+      "entity_ids": ["e1", "e2", "o1", "o9", "b1", "pa2", "c2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What primary source documents compaction, filesystem scratchpads, trajectory self-search, or archive tools for the long-horizon setup this talk describes?",
+      "entity_ids": ["e2", "o1", "p2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do General Reasoning's own pages say OpenReward is, including environment count and API, and do they identify the heard names Open Review and openreview.ai?",
+      "entity_ids": ["o1", "p1", "p2"],
+      "depends_on": []
+    }
+  ]
+}
