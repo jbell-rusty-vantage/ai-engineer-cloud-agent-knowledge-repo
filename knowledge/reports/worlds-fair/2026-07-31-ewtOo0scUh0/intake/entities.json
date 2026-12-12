@@ -1,0 +1,413 @@
+{
+  "video_id": "ewtOo0scUh0",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Mahesh Sathiamoorthy",
+      "kind": "person",
+      "role": "speaker",
+      "organization": "Bespoke Labs",
+      "division": null,
+      "canonical_url": "https://www.startuphub.ai/people/mahesh-sathiamoorthy",
+      "resolution": "resolved",
+      "tavily_query": "Mahesh Sathiamoorthy Bespoke Labs CEO",
+      "note": "Profile title is Mahesh Sathiamoorthy - Co-founder and CEO at Bespoke Labs. The about page https://bespokelabs.ai/about names Mahesh Sathiamoorthy next to Alex Dimakis. YouTube title matches the catalog: https://www.youtube.com/watch?v=ewtOo0scUh0. The recording says Mahesh Satyimi. A speaker-page result used the host sponsors@ai.engineer and was not used as the URL."
+    },
+    {
+      "id": "e2",
+      "name": "Alex Dimakis",
+      "kind": "person",
+      "role": "other",
+      "organization": "Bespoke Labs",
+      "division": null,
+      "canonical_url": "https://www.linkedin.com/in/alex-dimakis-b1b20320",
+      "resolution": "resolved",
+      "tavily_query": "Bespoke Labs co-founder chief scientist professor UC Berkeley",
+      "note": "LinkedIn title is Alex Dimakis - Professor, University of California Berkeley. Co-Founder. The snippet says Co-Founder and Chief Scientist at BespokeLabsAi and Professor at University of California, Berkeley. Latent Space title is Alex Dimakis and the snippet says Alexandros G. Dimakis, UC Berkeley EECS professor, co-founder and CSO of Bespoke Labs: https://latent.space/wiki/alex-dimakis. The recording says Alex, chief scientist, professor at UC Berkeley. A Business Wire snippet says Chief Science Officer. He is not Alex Shaw. Laude Institute is not assigned to him."
+    },
+    {
+      "id": "e3",
+      "name": "John Schulman",
+      "kind": "person",
+      "role": "other",
+      "organization": "Thinking Machines Lab",
+      "division": null,
+      "canonical_url": "https://www.alphaxiv.org/@john-schulman",
+      "resolution": "resolved",
+      "tavily_query": "John Schulman Thinking Machines",
+      "note": "Page title is John Schulman. The snippet says Co-Founder and Chief Scientist at Thinking Machines. The recording says John Schulman and colleagues use OpenThoughts internally at thinking machines. It does not say OpenAI or Anthropic."
+    },
+    {
+      "id": "e4",
+      "name": "Nick",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not run; given name only",
+      "note": "The recording thanks a previous talk by Nick on similar data and RL-environment work and gives no surname. Nick Heiner of Surge AI is not this person. No surname search was run."
+    },
+    {
+      "id": "e5",
+      "name": "Ross",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not run; given name only",
+      "note": "The recording credits Ross with a long-horizon talk and with a point about attacks, and gives no surname. Ross Taylor is not this person. No surname search was run."
+    },
+    {
+      "id": "e6",
+      "name": "Microsoft CSO",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "OpenThoughts Microsoft CSO tweet",
+      "note": "The recording says a Microsoft cso tweeted about the work. The search returned a Microsoft Research thread and Mahesh Sathiamoorthy's own launch tweet. Neither result title is a person whose name is Microsoft CSO. Not settled to a named executive."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Bespoke Labs",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://bespokelabs.ai",
+      "resolution": "resolved",
+      "tavily_query": "bespokelabs.ai Bespoke Labs",
+      "note": "Homepage title is Bespoke Labs: Ship Reliable AI Agents with SOTA Data Curation. The about page names the two founders. bespokelabs.co is a Detroit print company and is not this lab. Homepage snippet figures for downloads and GEPA teams are not in the recording."
+    },
+    {
+      "id": "o2",
+      "name": "Google DeepMind",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://en.wikipedia.org/wiki/Google_DeepMind",
+      "resolution": "resolved",
+      "tavily_query": "Google DeepMind official site",
+      "note": "Wikipedia title is Google DeepMind. The snippet says the trade name is Google DeepMind, formerly DeepMind, and that it is a subsidiary of Alphabet. The recording says he was previously a researcher and engineer at Google deep mind. This talk's company is Bespoke Labs. DeepMind is not Google. Parent is left null so the lab is not collapsed into Google."
+    },
+    {
+      "id": "o3",
+      "name": "Intuit",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.intuit.com",
+      "resolution": "resolved",
+      "tavily_query": "Intuit official website",
+      "note": "Homepage title is Intuit: Outdo your financial goals—all in one place. The recording says intude. The homepage snippet also names Credit Karma as a product. Intuit is the customer company in the example, not the speaker's employer."
+    },
+    {
+      "id": "o4",
+      "name": "Credit Karma",
+      "kind": "organization",
+      "division": null,
+      "parent": "Intuit",
+      "canonical_url": "https://en.wikipedia.org/wiki/Credit_Karma",
+      "resolution": "resolved",
+      "tavily_query": "Credit Karma subsidiary of Intuit",
+      "note": "Wikipedia title is Credit Karma and the infobox snippet says Parent: Intuit and a brand of Intuit since December 2020. https://www.creditkarma.com/about/howitworks is titled How does Credit Karma work? | Intuit Credit Karma and says Credit Karma is part of the Intuit family and operates as a distinct entity. The recording says credit karma. Parent is recorded because those pages say so."
+    },
+    {
+      "id": "o5",
+      "name": "Thinking Machines Lab",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://thinkingmachines.ai/blog/announcing-tinker",
+      "resolution": "resolved",
+      "tavily_query": "Tinker Thinking Machines post-training SDK",
+      "note": "Page title is Announcing Tinker - Thinking Machines Lab. The recording says thinking machines. John Schulman's page uses the same lab name."
+    },
+    {
+      "id": "o6",
+      "name": "Fireworks",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://fireworks.ai/product/inference",
+      "resolution": "resolved",
+      "tavily_query": "Fireworks AI inference fireworks.ai",
+      "note": "Page title is Fast Open Model Inference: Serverless and On-Demand | Fireworks. The recording lists fireworks as post-training infrastructure. A result host written as support@fireworks.ai was not used. Catalog Fireworks talks are a different speaker."
+    },
+    {
+      "id": "o7",
+      "name": "Hugging Face",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://huggingface.co",
+      "resolution": "resolved",
+      "tavily_query": "Hugging Face official website",
+      "note": "Homepage title is Hugging Face – The AI community building the future. The recording says a hugging face dataset. A directory card claimed parent NVIDIA. The homepage title does not say that, so parent stays null."
+    },
+    {
+      "id": "o8",
+      "name": "Stanford",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "http://open-thoughts.ai",
+      "resolution": "resolved",
+      "tavily_query": "University of Washington OpenThoughts consortium",
+      "note": "The OpenThoughts page title is OpenThoughts. The about snippet lists Stanford with UC Berkeley and the University of Washington. The recording says Stanford. A stanford.edu homepage was not the result title."
+    },
+    {
+      "id": "o9",
+      "name": "UC Berkeley",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "http://open-thoughts.ai",
+      "resolution": "resolved",
+      "tavily_query": "University of Washington OpenThoughts consortium",
+      "note": "Named in the same OpenThoughts about snippet, and the recording says UC Berkeley for the consortium and for Alex's professorship. Ledger speakers Parth Asawa and Frank Coyle are other UC Berkeley people. A berkeley.edu homepage was not the result title."
+    },
+    {
+      "id": "o10",
+      "name": "University of Washington",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "http://open-thoughts.ai",
+      "resolution": "resolved",
+      "tavily_query": "University of Washington OpenThoughts consortium",
+      "note": "The OpenThoughts about snippet lists the University of Washington with Stanford and UC Berkeley. The recording says Udub and does not spell the university name. A washington.edu homepage was not the result title."
+    },
+    {
+      "id": "o11",
+      "name": "DeepSeek",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://en.wikipedia.org/wiki/DeepSeek",
+      "resolution": "resolved",
+      "tavily_query": "DeepSeek Wikipedia",
+      "note": "Wikipedia title is DeepSeek. The recording says deepse and DC and does not spell the name. Used as the lab whose reasoning models showed up before bespoke stratos, and as a teacher-model family. Not the speaker's company."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "l1",
+      "name": "Curator",
+      "kind": "library",
+      "canonical_url": "https://github.com/bespokelabsai/curator",
+      "resolution": "resolved",
+      "tavily_query": "bespokelabsai curator github synthetic data",
+      "note": "Repository title is GitHub - bespokelabsai/curator: Synthetic data curation for post-training and structured data extraction. The recording says curator, a tool for synthetic post-training data, with tinker and fireworks integrations, used originally for open thoughts."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "bespokelabsai/curator",
+      "kind": "repository",
+      "canonical_url": "https://github.com/bespokelabsai/curator",
+      "resolution": "resolved",
+      "tavily_query": "bespokelabsai curator github synthetic data",
+      "note": "Same repository title as the Curator library. The recording does not say the owner/repo string."
+    },
+    {
+      "id": "r2",
+      "name": "thinking-machines-lab/tinker-cookbook",
+      "kind": "repository",
+      "canonical_url": "https://github.com/thinking-machines-lab/tinker-cookbook",
+      "resolution": "resolved",
+      "tavily_query": "Tinker Thinking Machines post-training SDK",
+      "note": "Title is GitHub - thinking-machines-lab/tinker-cookbook: Post-training with Tinker. The recording says tinker as infrastructure and as a curator integration. It does not name this repository."
+    }
+  ],
+  "papers": [
+    {
+      "id": "pa1",
+      "name": "OpenThoughts: Data Recipes for Reasoning Models",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2506.04178",
+      "resolution": "resolved",
+      "tavily_query": "OpenThoughts Data Recipes for Reasoning Models arxiv",
+      "note": "Abstract title is OpenThoughts: Data Recipes for Reasoning Models, arXiv 2506.04178. The snippet says submitted 4 Jun 2025 and names AIME and LiveCodeBench. The recording says a paper in night of this year and does not say the arXiv id or a venue. PDF locator on that record is https://arxiv.org/pdf/2506.04178."
+    },
+    {
+      "id": "pa2",
+      "name": "OpenThoughts-Agent: Data Recipes for Agentic Models",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2606.24855",
+      "resolution": "resolved",
+      "tavily_query": "OpenThoughts-Agent paper arxiv",
+      "note": "Title is OpenThoughts-Agent: Data Recipes for Agentic Models. The snippet says submitted 23 Jun 2026. The recording says open thoughts agents and a second scaling figure. It does not say this id. Author-list snippets include Ryan Marten and Alexander Glenn Shaw. Those names are not this speaker."
+    },
+    {
+      "id": "pa3",
+      "name": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2507.19457",
+      "resolution": "resolved",
+      "tavily_query": "GEPA prompt optimization reflection arxiv",
+      "note": "Title is GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning. The abstract snippet says GEPA (Genetic-Pareto) is a prompt optimizer that uses natural language reflection. The recording says Japa and does not spell GEPA. A YouTube result titled [ICLR 2026 Oral Talk] GEPA uses Japa in its transcript snippet: https://www.youtube.com/watch?v=HbGah-uP1fI. The recording does not say the 6% or 35x figures in the abstract."
+    }
+  ],
+  "models": [
+    {
+      "id": "m1",
+      "name": "DeepSeek",
+      "kind": "model",
+      "canonical_url": "https://en.wikipedia.org/wiki/DeepSeek",
+      "resolution": "resolved",
+      "tavily_query": "DeepSeek Wikipedia",
+      "note": "Wikipedia title is DeepSeek. The recording says deepse, DC, and deepseek as teacher models and does not spell the name. The chatbot article is https://en.wikipedia.org/wiki/DeepSeek_(chatbot)."
+    },
+    {
+      "id": "m2",
+      "name": "Qwen",
+      "kind": "model",
+      "canonical_url": "https://en.wikipedia.org/wiki/Qwen",
+      "resolution": "resolved",
+      "tavily_query": "Qwen Alibaba large language model",
+      "note": "Wikipedia title is Qwen. The snippet says a model family by Alibaba Cloud and website qwen.ai. The recording says quen and quen-based models and does not spell Qwen. The agent-teacher comparison is hedged with I think."
+    },
+    {
+      "id": "m3",
+      "name": "Gemini",
+      "kind": "model",
+      "canonical_url": "https://dev.to/kushkrg/what-is-google-gemini-googles-ai-assistant-explained-4jmd",
+      "resolution": "resolved",
+      "tavily_query": "Gemini Google AI official",
+      "note": "Result title is What Is Google Gemini? Google's AI Assistant Explained. The recording says gemini as a teacher model. The snippet says the models are presented on a DeepMind page and the app is gemini.google.com. No result was a page titled Gemini at gemini.google.com. This model mention is not his DeepMind employment, and DeepMind is not Google."
+    },
+    {
+      "id": "m4",
+      "name": "Claude",
+      "kind": "model",
+      "canonical_url": "https://grokipedia.com/page/Claude_(language_model)",
+      "resolution": "resolved",
+      "tavily_query": "Claude Anthropic official",
+      "note": "Result title is Claude (language model). The snippet says a family developed by Anthropic, with claude.ai and docs.anthropic.com. The recording says claude models as teachers. No result was a page titled Claude at claude.ai or anthropic.com."
+    }
+  ],
+  "products": [
+    {
+      "id": "p1",
+      "name": "OpenThoughts",
+      "kind": "product",
+      "canonical_url": "http://open-thoughts.ai",
+      "resolution": "resolved",
+      "tavily_query": "openthoughts.ai OpenThoughts",
+      "note": "Page title is OpenThoughts. The recording says open thoughts, a reasoning dataset and a paper, then open thoughts agents. The about snippet names the university collaboration."
+    },
+    {
+      "id": "p2",
+      "name": "Bespoke-Stratos",
+      "kind": "product",
+      "canonical_url": "https://huggingface.co/datasets/bespokelabs/Bespoke-Stratos-17k",
+      "resolution": "resolved",
+      "tavily_query": "Bespoke-Stratos-17k dataset huggingface",
+      "note": "Dataset title is bespokelabs/Bespoke-Stratos-17k. The recording says bespoke stratos, the effort that became open thoughts. The page describes a 17k reasoning dataset. The recording does not say 17k."
+    },
+    {
+      "id": "p3",
+      "name": "Tinker",
+      "kind": "product",
+      "canonical_url": "https://thinkingmachines.ai/blog/announcing-tinker",
+      "resolution": "resolved",
+      "tavily_query": "Tinker Thinking Machines post-training SDK",
+      "note": "Page title is Announcing Tinker - Thinking Machines Lab. The snippet describes a managed post-training service. The recording lists tinker with fireworks and slime world."
+    },
+    {
+      "id": "p4",
+      "name": "slime",
+      "kind": "product",
+      "canonical_url": "https://www.lmsys.org/blog/2025-07-09-slime",
+      "resolution": "resolved",
+      "tavily_query": "slime world RL post-training framework",
+      "note": "Page title is slime: An SGLang-Native Post-Training Framework for RL Scaling. The same title appears at https://thudm.github.io/slime/blogs/introducing_slime.html. The recording says slime world and does not spell slime. The search returned this one post-training framework."
+    },
+    {
+      "id": "p5",
+      "name": "Dynamic Semantic Tags",
+      "kind": "product",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Dynamic Semantic Tags Credit Karma Bespoke",
+      "note": "The recording says tags that focus the model on form rather than specific numbers. The SeeWhy page body uses Dynamic Semantic Tags. That page's title is Post-Training SeeWhy, not Dynamic Semantic Tags. The name is not settled by a title."
+    },
+    {
+      "id": "p6",
+      "name": "Stack Exchange",
+      "kind": "product",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Stack Exchange",
+      "note": "The recording names stack exchange as one source of agent tasks. No search was saved whose title and URL are the Stack Exchange site. Left unresolved rather than guessed."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [
+    {
+      "id": "b1",
+      "name": "LiveCodeBench",
+      "kind": "benchmark",
+      "canonical_url": "https://github.com/LiveCodeBench/LiveCodeBench",
+      "resolution": "resolved",
+      "tavily_query": "LiveCodeBench official",
+      "note": "Repository title names LiveCodeBench: Holistic and Contamination Free Evaluation of Large Language Models for Code. The recording says live codebench. The OpenThoughts abstract pairs it with AIME."
+    },
+    {
+      "id": "b2",
+      "name": "AIME",
+      "kind": "benchmark",
+      "canonical_url": "https://arxiv.org/abs/2506.04178",
+      "resolution": "resolved",
+      "tavily_query": "OpenThoughts Data Recipes for Reasoning Models arxiv",
+      "note": "The OpenThoughts abstract on this page names AIME and LiveCodeBench as the standard reasoning benchmarks in that sentence. The recording says Amy and live codebench for the figure. The recording does not spell AIME. A contest homepage was not the result title."
+    },
+    {
+      "id": "b3",
+      "name": "SWE-bench",
+      "kind": "benchmark",
+      "canonical_url": "https://www.swebench.com",
+      "resolution": "resolved",
+      "tavily_query": "SWE-bench official benchmark",
+      "note": "Leaderboard title is SWE-bench Leaderboards. The FAQ result title is FAQ - SWE-bench and says it evaluates models on real GitHub issues. The recording says swb bench and does not spell SWE-bench."
+    },
+    {
+      "id": "b4",
+      "name": "Terminal-Bench",
+      "kind": "benchmark",
+      "canonical_url": "https://www.tbench.ai/about",
+      "resolution": "resolved",
+      "tavily_query": "tbench.ai Terminal-Bench",
+      "note": "Page title is Introducing Terminal-Bench. The recording says terminal bench and that Bespoke are core contributors. The about snippet does not say Laude Institute. Laude Institute is the catalog organization of jRCpXUjz4CI, not this speaker's organization."
+    },
+    {
+      "id": "b5",
+      "name": "Unnamed knowledge benchmark",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "not run; the recording does not name it",
+      "note": "The recording describes a popular older benchmark of STEM and humanities knowledge and does not say its name. Not settled to MMLU or any other named benchmark."
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "SeeWhy credit-card explanations with Intuit Credit Karma",
+      "kind": "case_study",
+      "canonical_url": "https://bespokelabs.ai/blog/post-training-seewhy-with-intuit-credit-karma",
+      "resolution": "resolved",
+      "tavily_query": "Dynamic Semantic Tags Credit Karma Bespoke",
+      "note": "Page title is Post-Training SeeWhy: A Small Specialized Model with Intuit/Credit Karma. The recording describes the credit karma app, recommendation reasons, compliance, latency, 0% APR imbalance, and tags. It does not say SeeWhy. The page body names Dynamic Semantic Tags and prints accuracy, latency, and cost figures. Those figures are not in the recording, and they are not the August summary's 99.4% or 42% figures."
+    }
+  ]
+}

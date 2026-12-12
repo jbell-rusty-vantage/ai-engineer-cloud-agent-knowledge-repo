@@ -1,0 +1,75 @@
+{
+  "video_id": "ewtOo0scUh0",
+  "category_code": "post_training_continual_learning",
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "section": null,
+  "context7": "MCP resolve-library-id returned Monthly quota exceeded. HTTPS GET https://context7.com/api/v2/libs/search was used for libraryName SkyRL and libraryName harbor only. The context endpoint was not called. The key was not written. SeeWhy was not queried.",
+  "note": "Appendix D.8 of the OpenThoughts-Agent HTML pins penfever/SkyRL at ada3bd4f and laude-institute/harbor at 94f358bc as reproducibility pins. Those pins are not the subject of a docs claim. No returned library id is either pinned repository. query-docs was not called. No setup section was copied.",
+  "searches": [
+    {
+      "libraryName": "SkyRL",
+      "query": "SkyRL installation setup configuration",
+      "pinned_repository": "penfever/SkyRL",
+      "pinned_branch": "penfever/working",
+      "pinned_commit": "ada3bd4f",
+      "library_id": null,
+      "version": null,
+      "section": null,
+      "matched": false,
+      "returned": [
+        {
+          "id": "/skyrl-project/skyrl",
+          "title": "SkyRL",
+          "versions": [],
+          "selected": false,
+          "reason": "The id is skyrl-project/skyrl. It is not the pinned fork penfever/SkyRL at commit ada3bd4f."
+        }
+      ]
+    },
+    {
+      "libraryName": "harbor",
+      "query": "harbor installation setup configuration",
+      "pinned_repository": "laude-institute/harbor",
+      "pinned_branch": "penfever/temp-override",
+      "pinned_commit": "94f358bc",
+      "library_id": null,
+      "version": null,
+      "section": null,
+      "matched": false,
+      "returned": [
+        {
+          "id": "/goharbor/harbor",
+          "title": "Harbor",
+          "selected": false,
+          "reason": "Harbor container registry. Not laude-institute/harbor."
+        },
+        {
+          "id": "/websites/goharbor_io",
+          "title": "Harbor",
+          "selected": false,
+          "reason": "Harbor registry website. Not laude-institute/harbor."
+        },
+        {
+          "id": "/goharbor/harbor-helm",
+          "title": "Harbor Helm",
+          "selected": false,
+          "reason": "Helm chart for the Harbor registry. Not laude-institute/harbor."
+        },
+        {
+          "id": "/goharbor/website",
+          "title": "Harbor",
+          "selected": false,
+          "reason": "Harbor website repository. Not laude-institute/harbor."
+        },
+        {
+          "id": "/goharbor/harbor-cli",
+          "title": "Harbor CLI",
+          "selected": false,
+          "reason": "CLI for the Harbor registry. Not laude-institute/harbor."
+        }
+      ]
+    }
+  ]
+}

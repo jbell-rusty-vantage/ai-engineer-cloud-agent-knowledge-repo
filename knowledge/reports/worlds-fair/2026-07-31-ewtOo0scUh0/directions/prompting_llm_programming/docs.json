@@ -1,0 +1,49 @@
+{
+  "video_id": "ewtOo0scUh0",
+  "category_code": "prompting_llm_programming",
+  "context7_adds_claim": false,
+  "context7_scope": "Install and gepa.optimize setup only. These pages do not establish a paper, a case study, revenue, or what the speaker said.",
+  "package": "gepa",
+  "repository": "gepa-ai/gepa",
+  "library_id": "/gepa-ai/gepa",
+  "query": "pip install gepa and gepa.optimize setup",
+  "version": "v0.1.4",
+  "section": "Optimize with DefaultAdapter",
+  "source": "https://github.com/gepa-ai/gepa/blob/v0.1.4/docs/docs/guides/quickstart.md",
+  "snippet_may_copy": true,
+  "install_section": {
+    "section": "Installation",
+    "source": "https://github.com/gepa-ai/gepa/blob/v0.1.4/README.md",
+    "snippet_may_copy": "pip install gepa"
+  },
+  "version_note": "Search listed versions v0.1.4 and v0.0.27, branch main, last indexed 2026-11-11. The context call passed version v0.1.4. Returned pages cite blob/v0.1.4. That tag is not capture commit a1c0d0339aaac1b547448c3b7f0aa7eab63ecc47.",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "gepa",
+      "query": "pip install gepa and gepa.optimize setup for prompt optimization",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "libraryName": "gepa",
+      "libraryId": "/gepa-ai/gepa",
+      "query": "pip install gepa and gepa.optimize setup",
+      "version": "v0.1.4",
+      "type": "txt",
+      "http_status": 200,
+      "query_docs_called": true
+    }
+  },
+  "not_queried": [
+    {
+      "library_id": "/websites/gepa-ai_github_io_gepa",
+      "reason": "Docs site for the same project. The named package is github.com/gepa-ai/gepa, so only /gepa-ai/gepa was queried."
+    },
+    {
+      "library_id": "/websites/gepa-ai_github_io_gepa_guides",
+      "reason": "Guides site for the same project. Not the package library. Not queried."
+    }
+  ]
+}

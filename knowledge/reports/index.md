@@ -81,3 +81,4 @@
 | [matthew-berman/2026-12-12-uF86vcwM6Js](matthew-berman/2026-12-12-uF86vcwM6Js/) | `matthew-berman` | draft | 2026-12-12 | What uF86vcwM6Js adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-k35LeKZEhiE](worlds-fair/2026-07-31-k35LeKZEhiE/) | `worlds-fair` | draft | 2026-12-12 | What the GRPO paper, Polar, Applied Compute's dated pages, and the Era of Experience preprint establish about k35LeKZEhiE |
 | [matthew-berman/2026-12-12-NrRX8iG1oys](matthew-berman/2026-12-12-NrRX8iG1oys/) | `matthew-berman` | draft | 2026-12-12 | What NrRX8iG1oys adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-31-ewtOo0scUh0](worlds-fair/2026-07-31-ewtOo0scUh0/) | `worlds-fair` | draft | 2026-12-12 | What the OpenThoughts papers, the SeeWhy report, the Curator README, and the GEPA paper establish about ewtOo0scUh0 |
