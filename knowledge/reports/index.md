@@ -92,3 +92,4 @@
 | [matthew-berman/2026-12-12-UM-66lc4oxc](matthew-berman/2026-12-12-UM-66lc4oxc/) | `matthew-berman` | draft | 2026-12-12 | What UM-66lc4oxc adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-3ZMUiFaQ3qg](worlds-fair/2026-07-31-3ZMUiFaQ3qg/) | `worlds-fair` | draft | 2026-12-12 | What the SpatialBench paper, the later README, the Latch posts, and the agent docs establish about 3ZMUiFaQ3qg |
 | [matthew-berman/2026-12-12-9F-ysTMLbfs](matthew-berman/2026-12-12-9F-ysTMLbfs/) | `matthew-berman` | draft | 2026-12-12 | What 9F-ysTMLbfs adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-31-lCBf9slCanI](worlds-fair/2026-07-31-lCBf9slCanI/) | `worlds-fair` | draft | 2026-12-12 | What the recording, the conference pages, the later Taste-AI/skills tree, and the papers the talk page lists establish about lCBf9slCanI |

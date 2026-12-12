@@ -1,0 +1,138 @@
+{
+  "video_id": "lCBf9slCanI",
+  "people": [
+    {
+      "id": "e1",
+      "name": "Tais",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Taste Labs",
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Thais Castello Branco Taste Labs",
+      "note": "The recording says Tais, founder of Taste Labs. It does not say a surname or chief executive. Not equated with the catalog spelling inside the recording claim. See c3."
+    },
+    {
+      "id": "e2",
+      "name": "Thais Castello Branco",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Taste Labs",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/thais-castello-branco",
+      "resolution": "resolved",
+      "tavily_query": "Thais Castello Branco Taste Labs",
+      "note": "Catalog title, talk page, and speaker page. Affiliation line Founder · Taste Labs · 2026. Biography says founder and chief executive. The recording does not say this full name. See c1 and c2."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Taste Labs",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://tastelabs.com",
+      "resolution": "resolved",
+      "tavily_query": "Taste Labs tastelabs.com founder",
+      "note": "Catalog organization, recording, homepage, and GitHub organization Taste-AI whose profile name is Taste Labs and whose blog field is https://tastelabs.com. See c12 and c14."
+    },
+    {
+      "id": "o2",
+      "name": "Reducto",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://reducto.ai/",
+      "resolution": "resolved",
+      "tavily_query": "Reducto brand design website",
+      "note": "The talk page names Reducto and links reducto.ai as the brand example. The recording says reduct and reductal. The homepage of reducto.ai was not captured. See c9."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib1",
+      "name": "skills",
+      "kind": "library",
+      "canonical_url": "https://github.com/vercel-labs/skills",
+      "resolution": "resolved",
+      "tavily_query": "not a Tavily hit; named by the Taste-AI/skills README as the SKILL.md standard and by Context7 as /vercel-labs/skills",
+      "note": "The recording names no library. Context7 HTTPS returned docs/commands.md. See c16."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "r1",
+      "name": "Taste-AI/skills",
+      "kind": "repository",
+      "canonical_url": "https://github.com/Taste-AI/skills",
+      "commit_sha": "881d1ace016f1ff5ee80cc3111186b403197857a",
+      "resolution": "resolved",
+      "tavily_query": "Taste Labs github repository",
+      "note": "Public org repo. Commit date 2026-12-12, after the catalog date. Recording does not name it. See c14."
+    },
+    {
+      "id": "r2",
+      "name": "Taste-AI/wsp-defect-neurons",
+      "kind": "repository",
+      "canonical_url": "https://github.com/Taste-AI/wsp-defect-neurons",
+      "resolution": "unresolved",
+      "tavily_query": "Taste Labs github repository",
+      "note": "Listed on the org on 2026-12-12. Description is hand-wired defect neurons in Qwen3.5-0.8B as a Harbor task. The recording does not mention it. Not used as this talk's code."
+    }
+  ],
+  "papers": [
+    {
+      "id": "p1",
+      "name": "TASTE: A Designer-Annotated Multi-Dimensional Preference Dataset for AI-Generated Graphic Design",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2605.20731",
+      "resolution": "resolved",
+      "tavily_query": "Taste Labs arxiv paper preference data",
+      "note": "Different authors. Not a Taste Labs paper. See c17 and c18."
+    },
+    {
+      "id": "p2",
+      "name": "A Roadmap to Pluralistic Alignment",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2402.05070",
+      "resolution": "resolved",
+      "tavily_query": "named on the talk page further reading, then opened",
+      "note": "Taylor Sorensen and coauthors. Talk page further reading. Recording does not cite it. See c20."
+    },
+    {
+      "id": "p3",
+      "name": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2306.05685",
+      "resolution": "unresolved",
+      "tavily_query": "listed on the talk page; abstract not opened",
+      "note": "Talk page lists the URL and the date 2023-06-09. Method not established. See c21."
+    }
+  ],
+  "models": [],
+  "products": [
+    {
+      "id": "prod1",
+      "name": "Taste Engine",
+      "kind": "product",
+      "canonical_url": "https://engine.tastelabs.com/login",
+      "resolution": "resolved",
+      "tavily_query": "Taste Labs tastelabs.com founder",
+      "note": "Homepage try-for-free link and the skills README. Not named in the recording. See c12 and c14."
+    },
+    {
+      "id": "prod2",
+      "name": "Taste Makers",
+      "kind": "product",
+      "canonical_url": "https://portal.tastelabs.com/",
+      "resolution": "resolved",
+      "tavily_query": "TasteMakers Taste Labs designers community",
+      "note": "Homepage community link. The recording says a community of over a thousand experts and does not say this product name. The portal page was not captured."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [],
+  "case_studies": []
+}

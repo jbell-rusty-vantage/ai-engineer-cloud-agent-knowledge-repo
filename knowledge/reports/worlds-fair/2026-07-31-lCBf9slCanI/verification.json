@@ -1,0 +1,46 @@
+{
+  "video_id": "lCBf9slCanI",
+  "verifier": "bundle-verifier",
+  "accepted_claim_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c7",
+    "c8",
+    "c9",
+    "c10",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23"
+  ],
+  "rejected": [
+    {
+      "claim_id": "c11",
+      "reason": "The recording describes a missing feedback loop with labs about what affected an outcome, and it does not say that partner labs fail to report which data caused which model change."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The Context7 capture shows the GitHub shorthand and lists v1.10.0, but it does not record a monthly quota error from the MCP call."
+    }
+  ],
+  "accepted_snippet_ids": [
+    "sn1",
+    "sn2",
+    "sn3",
+    "sn4",
+    "sn5"
+  ],
+  "rejected_snippets": [],
+  "parent_resolution": "Narrowed c11 to the recording's missing feedback loop and removed the MCP quota sentence from c16. Snippets were unchanged."
+}
