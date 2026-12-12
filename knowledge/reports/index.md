@@ -91,3 +91,4 @@
 | [worlds-fair/2026-07-31-xbPriQWXtWM](worlds-fair/2026-07-31-xbPriQWXtWM/) | `worlds-fair` | draft | 2026-12-12 | What the GPT-3, Llama 3, Trinity, MAI-Thinking-1, Nemotron 3 Ultra, Kimi K2, and Swallow pages establish about xbPriQWXtWM |
 | [matthew-berman/2026-12-12-UM-66lc4oxc](matthew-berman/2026-12-12-UM-66lc4oxc/) | `matthew-berman` | draft | 2026-12-12 | What UM-66lc4oxc adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-3ZMUiFaQ3qg](worlds-fair/2026-07-31-3ZMUiFaQ3qg/) | `worlds-fair` | draft | 2026-12-12 | What the SpatialBench paper, the later README, the Latch posts, and the agent docs establish about 3ZMUiFaQ3qg |
+| [matthew-berman/2026-12-12-9F-ysTMLbfs](matthew-berman/2026-12-12-9F-ysTMLbfs/) | `matthew-berman` | draft | 2026-12-12 | What 9F-ysTMLbfs adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
