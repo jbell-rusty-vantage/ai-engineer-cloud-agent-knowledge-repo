@@ -1,0 +1,226 @@
+{
+  "video_id": "xbPriQWXtWM",
+  "category_code": "model_foundations_behavior",
+  "status": "documented",
+  "context7_called": true,
+  "context7_adds_claim": false,
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "section": null,
+  "snippet_allowed": true,
+  "note": "Captures name setup or configuration commands for huggingface-hub, vllm, and sglang. Context7 MCP resolve-library-id returned Monthly quota exceeded. The HTTPS search and context endpoints were used. Served pages cite blob/main. Context7 does not establish a paper, a case study, revenue, or what the speaker said. huggingface/transformers is cited and was not queried: the captures do not contain an install or from_pretrained command for it.",
+  "libraries": [
+    {
+      "package": "huggingface_hub",
+      "capture_install_name": "huggingface-hub",
+      "library_id": "/huggingface/huggingface_hub",
+      "title": "Hugging Face Hub",
+      "branch": "main",
+      "lastUpdateDate": "2026-12-07T20:06:44.775Z",
+      "versions_listed": ["v1.5.0", "v1.33.0", "v2.4.0", "v1.31.0", "v0.36.2", "v1.0.1", "v1.19.0"],
+      "version": null,
+      "version_described": "Context calls omitted a version parameter. Returned sections cite blob/main of huggingface/huggingface_hub. The listed tags were not queried.",
+      "query": "pip install huggingface-hub and huggingface-cli download --include --local-dir setup",
+      "section": "Install huggingface_hub with pip",
+      "section_source": "https://github.com/huggingface/huggingface_hub/blob/main/README.md",
+      "snippet_may_copy": true,
+      "setup_text": "pip install huggingface_hub",
+      "configuration_query": "huggingface-cli download command is it an alias of hf download",
+      "configuration_section": "hf download",
+      "configuration_source": "https://github.com/huggingface/huggingface_hub/blob/main/docs/source/en/package_reference/cli.md",
+      "configuration_text": "hf download [OPTIONS] REPO_ID [FILENAMES]... Options include --include and --local-dir.",
+      "limit": "The llama3 capture says pip install huggingface-hub and huggingface-cli download with --include and --local-dir. The Install section contains pip install huggingface_hub and says that install also installs the hf CLI. It does not contain pip install huggingface-hub or a huggingface-cli download example. The Console script registration section says the current console script is hf=huggingface_hub.cli.hf:main, the current equivalent of the historical huggingface-cli entry point. Do not copy the capture's huggingface-cli download line from these sections."
+    },
+    {
+      "package": "vllm",
+      "library_id": "/vllm-project/vllm",
+      "title": "vLLM",
+      "branch": "main",
+      "lastUpdateDate": "2026-11-28T07:38:01.234Z",
+      "version": null,
+      "version_described": "Context calls omitted a version parameter. Returned sections cite blob/main of vllm-project/vllm. Search listed release tags through v0.34.0. Those tags were not queried.",
+      "query": "install vllm and the vllm serve command with tensor-parallel-size tool-call-parser reasoning-parser",
+      "section": "Getting Started",
+      "section_source": "https://github.com/vllm-project/vllm/blob/main/README.md",
+      "snippet_may_copy": true,
+      "setup_text": "uv pip install vllm\nvllm download-kernels",
+      "configuration_section": "Enable reasoning parser with vllm serve --reasoning-parser",
+      "configuration_source": "https://github.com/vllm-project/vllm/blob/main/docs/features/reasoning_outputs.md",
+      "configuration_text": "vllm serve <model_tag> --reasoning-parser example",
+      "also_returned": [
+        {
+          "section": "Quickstart > Installation > NVIDIA CUDA",
+          "source": "https://github.com/vllm-project/vllm/blob/main/docs/getting_started/quickstart.md",
+          "kind": "setup",
+          "text": "uv venv --python 3.14 --seed\nsource .venv/bin/activate\nuv pip install vllm --torch-backend=auto\nvllm download-kernels"
+        },
+        {
+          "section": "Start vLLM server with Qwen3 for Codex",
+          "source": "https://github.com/vllm-project/vllm/blob/main/docs/serving/integrations/codex.md",
+          "kind": "configuration",
+          "text": "vllm serve Qwen/Qwen3.6-27B --port 8000 --tensor-parallel-size 8 --max-model-len 262144 --reasoning-parser qwen3 --enable-auto-tool-choice --tool-call-parser qwen3_coder"
+        }
+      ],
+      "limit": "The GLM-4.5 capture runs vllm serve zai-org/GLM-4.7-FP8 with --tensor-parallel-size 4, --tool-call-parser glm47, --reasoning-parser glm45, and --enable-auto-tool-choice. Those GLM model and parser values are not in the returned sections. A snippet may copy the Getting Started install and the flag examples above. It may not present the GLM-4.7-FP8 command as Context7 text."
+    },
+    {
+      "package": "sglang",
+      "library_id": "/sgl-project/sglang",
+      "title": "SGLang",
+      "branch": "main",
+      "lastUpdateDate": "2026-12-07T06:21:40.904Z",
+      "versions_listed": ["v0.5.16", "v0.5.22", "v0.3.6", "v0.4.10", "v1.0.0"],
+      "version": null,
+      "version_described": "Context calls omitted a version parameter. Returned sections cite blob/main of sgl-project/sglang. The listed tags were not queried.",
+      "query": "install sglang and python -m sglang.launch_server --model-path --tp-size --tool-call-parser",
+      "section": "Install SGLang with uv",
+      "section_source": "https://github.com/sgl-project/sglang/blob/main/README.md",
+      "snippet_may_copy": true,
+      "setup_text": "uv pip install --prerelease=allow sglang",
+      "configuration_section": "Launch server with --enable-mscclpp",
+      "configuration_source": "https://github.com/sgl-project/sglang/blob/main/benchmark/kernels/all_reduce/README.md",
+      "configuration_text": "python -m sglang.launch_server --model-path Qwen/Qwen3-8B --tp-size 8 --enable-mscclpp",
+      "router_query": "python -m sglang_router.launch_router pd-disaggregation install and configuration",
+      "router_section": "Launch Router for PD Disaggregation",
+      "router_source": "https://github.com/sgl-project/sglang/blob/main/python/sglang/srt/mem_cache/storage/mooncake_store/README.md",
+      "router_text": "sgl-router --model-id [model_path] --no-tokenizer --worker-urls \"http://127.0.0.1:30000\" \"http://127.0.0.1:30001\" --host 0.0.0.0 --port 8000",
+      "router_setup_section": "Build sgl-router from source",
+      "router_setup_source": "https://github.com/sgl-project/sglang/blob/main/sgl-router/README.md",
+      "router_setup_text": "cd sgl-router\ncargo build --release",
+      "also_returned": [
+        {
+          "section": "Get Started",
+          "source": "https://github.com/sgl-project/sglang/blob/main/README.md",
+          "kind": "setup",
+          "text": "docker pull lmsysorg/sglang:latest"
+        },
+        {
+          "section": "Run evaluation > Evaluate sglang",
+          "source": "https://github.com/sgl-project/sglang/blob/main/benchmark/mmmu/README.md",
+          "kind": "configuration",
+          "text": "python3 -m sglang.launch_server --model-path zai-org/GLM-4.1V-9B-Thinking --reasoning-parser glm45"
+        }
+      ],
+      "limit": "The GLM-4.5 capture uses python3 -m sglang.launch_server for zai-org/GLM-4.7-FP8 with --tool-call-parser glm47 and --reasoning-parser glm45, and python -m sglang_router.launch_router. The returned launch_server examples do not use GLM-4.7-FP8 or --tool-call-parser glm47. The returned router sections use the sgl-router binary, not python -m sglang_router.launch_router. A search for library name sglang-router returned only /sgl-project/sglang. Do not replace the captured launch_router command with sgl-router, or the reverse. The rust/sglang-mm line pip install -e \"python\" is a different tree and is not the setup section."
+    }
+  ],
+  "libraries_cited_without_setup": [
+    {
+      "name": "huggingface/transformers",
+      "reason": "The Trinity HTML capture cites https://github.com/huggingface/transformers. GLM-4.5 and GLM-5 link the same repository. No capture contains an install or from_pretrained command. The llama3 capture shows transformers.pipeline usage and was not treated as a setup command. Context7 was not called."
+    },
+    {
+      "name": "PrimeIntellect-ai/verifiers",
+      "reason": "Cited in the Trinity HTML capture. No setup or configuration command in the captures."
+    },
+    {
+      "name": "KellerJordan/Muon",
+      "reason": "Cited in the Trinity HTML capture. No setup or configuration command in the captures."
+    },
+    {
+      "name": "openai/gpt-3",
+      "reason": "Repository capture. No install or configuration command in the capture."
+    },
+    {
+      "name": "meta-llama/llama-models",
+      "reason": "Cited from the Llama 3 paper as the evaluation-settings path. No setup command in the captures."
+    },
+    {
+      "name": "openai/tiktoken",
+      "reason": "Cited from the Llama 3 paper as the tokenizer repository. No setup command in the captures."
+    },
+    {
+      "name": "THUDM/slime",
+      "reason": "Cited as the GLM RL framework. The GLM-5 capture says Slime v0.3.0+ and does not include an install command."
+    },
+    {
+      "name": "zai-org/GLM-4",
+      "reason": "Cited from the GLM-5 paper as a model used in an ablation. No setup command in the captures."
+    },
+    {
+      "name": "arcee-ai/trinity-large-tech-report",
+      "reason": "Repository capture. No setup or configuration command."
+    },
+    {
+      "name": "kvcache-ai/ktransformers",
+      "reason": "Linked from the GLM-5 serve section. The capture does not include a setup command."
+    },
+    {
+      "name": "unslothai/unsloth",
+      "reason": "Linked from the GLM-5 serve section. The capture does not include a setup command."
+    },
+    {
+      "name": "lightseekorg/tokenspeed",
+      "reason": "Linked from the GLM-5 serve section. The capture does not include a setup command."
+    },
+    {
+      "name": "modelscope/ms-swift",
+      "reason": "The GLM-5 capture says ms-swift v4.4.0+ supports SFT, PPO, and GRPO. It does not include an install command."
+    }
+  ],
+  "repository_setup_not_a_package": {
+    "name": "meta-llama/llama3",
+    "command": "pip install -e .",
+    "reason": "The llama3 capture Quick Start contains this editable install of the cloned repository. The command does not name a published package, so Context7 was not called for it. The named package in that capture is huggingface-hub."
+  },
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "calls": [
+        {
+          "libraryName": "huggingface-hub",
+          "query": "pip install huggingface-hub and huggingface-cli download include local-dir",
+          "result": "Monthly quota exceeded"
+        },
+        {
+          "libraryName": "vLLM",
+          "query": "vllm serve tensor-parallel-size tool-call-parser reasoning-parser installation",
+          "result": "Monthly quota exceeded"
+        },
+        {
+          "libraryName": "SGLang",
+          "query": "python -m sglang.launch_server model-path tp-size tool-call-parser installation",
+          "result": "Monthly quota exceeded"
+        }
+      ]
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "type": "txt",
+      "selected_ids": [
+        "/huggingface/huggingface_hub",
+        "/vllm-project/vllm",
+        "/sgl-project/sglang"
+      ]
+    }
+  },
+  "not_selected": [
+    {
+      "id": "/websites/huggingface_co_huggingface_hub",
+      "title": "Hugging Face Hub",
+      "reason": "Docs site for the same client. The package library /huggingface/huggingface_hub was selected."
+    },
+    {
+      "id": "/huggingface/hub-docs",
+      "title": "Hugging Face Hub",
+      "reason": "Hub product documentation, not the huggingface_hub Python package."
+    },
+    {
+      "id": "/websites/vllm_ai_en_stable",
+      "title": "vLLM",
+      "reason": "Docs site. The capture links github.com/vllm-project/vllm, which matches /vllm-project/vllm."
+    },
+    {
+      "id": "/websites/sglang_io",
+      "title": "SGLang",
+      "reason": "Docs site. The capture links github.com/sgl-project/sglang, which matches /sgl-project/sglang."
+    },
+    {
+      "id": "/efschu/htsglang",
+      "title": "SGLang",
+      "reason": "A fork. Not the repository named in the captures."
+    }
+  ]
+}

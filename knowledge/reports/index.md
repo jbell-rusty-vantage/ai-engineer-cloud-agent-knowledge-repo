@@ -88,3 +88,4 @@
 | [matthew-berman/2026-12-12-QVmQBU6_m6o](matthew-berman/2026-12-12-QVmQBU6_m6o/) | `matthew-berman` | draft | 2026-12-12 | What QVmQBU6_m6o adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-zkX03APVj0M](worlds-fair/2026-07-31-zkX03APVj0M/) | `worlds-fair` | draft | 2026-12-12 | What Emulated's pages, SWE-Bench Pro, Terminal-Bench, FrontierCode, and Harbor establish about zkX03APVj0M |
 | [matthew-berman/2026-12-12-K5wMUGzgpOs](matthew-berman/2026-12-12-K5wMUGzgpOs/) | `matthew-berman` | draft | 2026-12-12 | What K5wMUGzgpOs adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-31-xbPriQWXtWM](worlds-fair/2026-07-31-xbPriQWXtWM/) | `worlds-fair` | draft | 2026-12-12 | What the GPT-3, Llama 3, Trinity, MAI-Thinking-1, Nemotron 3 Ultra, Kimi K2, and Swallow pages establish about xbPriQWXtWM |
