@@ -1,0 +1,72 @@
+{
+  "video_id": "f6_Egt-ijlo",
+  "oldest_first_index": 45,
+  "published_on": "2023-05-03",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-05-03T05:58:06-07:00, which is 2023-05-03T12:58:06Z. The UTC calendar date matches 2023-05-03. The visible Uploaded at line is 2023-05-03. The visible Published at line is blank.",
+  "watch_title": "BabyAGI Gets A NEW UI, More Models, and Easier to Install",
+  "channel": "Matthew Berman",
+  "queries": [
+    "baby AGI UI GitHub Next.js Tailwind LangChain",
+    "introducing baby AGI UI Yohei Nakajima",
+    "OpenAI gpt-3.5-turbo 90% cheaper text-davinci-003 pricing",
+    "babyagi-ui npm run dev localhost 3001 GitHub",
+    "BabyAGI Gets A NEW UI Matthew Berman YouTube"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=f6_Egt-ijlo",
+      "role": "watch page: title, channel, publish date, description",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "5dca297abab1af8a00bcc08e343f6c332484f6e3937a69d041fe801ed3565063",
+      "capture_note": "Saved capture stops before the watch-page transcript block and keeps the scrape metadata fields used for published_on and duration."
+    },
+    {
+      "url": "https://github.com/miurla/babyagi-ui",
+      "role": "repository page linked from the description, including the README getting-started list",
+      "capture": "captures/github-readme.md",
+      "sha256": "08757a43ee21e5965248ac99e8269c002e2c52c18aa76f9203877bf387b05a15",
+      "capture_note": "The retrieved README's latest commit is dated Oct 24, 2024, after published_on."
+    },
+    {
+      "url": "https://twitter.com/miiura/status/1653026609606320130",
+      "role": "announcement post linked from the description",
+      "capture": "captures/tweet.md",
+      "sha256": "b9b8b0f58c410d5802ebc9a0d6a9e355a0352eb2344320153a47b7a6b8105389"
+    },
+    {
+      "url": "https://github.com/miurla",
+      "role": "GitHub profile of the repository owner, for the displayed name",
+      "capture": "captures/github-profile.md",
+      "sha256": "674e948504efd357083060b934ff8c1abfe0ae25e4198e74ac08a7fe553385d3"
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-and-whisper-apis/",
+      "role": "OpenAI post stating a gpt-3.5-turbo price and a comparison with earlier GPT-3.5 models",
+      "capture": "captures/openai-apis.md",
+      "sha256": "7946d45cf9c5dde55e034ba77759179c88f0b575af630bb78f29f60975817118",
+      "capture_note": "The retrieved page shows Updated April 24, 2024. The extract does not show a first-publication date."
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://babyagi-ui.vercel.app",
+    "a README blob as of 2023-05-03",
+    "a source file that lists DaVinci 003, 3.5 turbo, and gpt4 in the UI selector",
+    "https://github.com/yoheinakajima/babyagi",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. The watch page was opened first. Its description supplied the tweet, the Vercel app, and https://github.com/miurla/babyagi-ui. One Firecrawl search located the OpenAI post. That search was not counted as an open. Facts are taken from the five opened pages.",
+  "claim_support": {
+    "supports": ["c91", "c95", "c102", "c106", "c108", "c113", "c122", "c133"],
+    "contradicts": ["c145", "c152"],
+    "leaves_open": ["c153", "c154", "c155", "c156", "c164", "c165", "c166"]
+  }
+}
