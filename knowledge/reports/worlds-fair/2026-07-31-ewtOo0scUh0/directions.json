@@ -1,0 +1,29 @@
+{
+  "video_id": "ewtOo0scUh0",
+  "directions": [
+    {
+      "category_code": "ai_data_engineering",
+      "question": "What do the OpenThoughts paper, the OpenThoughts-Agent paper, and the code or datasets those papers name establish about the curation recipe: question sources and mixing, multiple answers per question, teacher-model choice, and which filters or rewrites did not help?",
+      "entity_ids": ["e1", "e2", "o1", "o8", "o9", "o10", "o11", "pa1", "pa2", "p1", "p2", "b1", "b2", "b3", "b4", "m1", "m2", "m3", "m4"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do primary pages establish about the SFT-versus-RL split for agent training in this talk, and about the Intuit Credit Karma production example of tagged data, compliance, latency, and owning the model?",
+      "entity_ids": ["o3", "o4", "c1", "p5", "pa2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do the Curator repository and its documentation establish about setup and configuration for synthetic post-training data, including any Tinker or Fireworks integration the repository or docs actually show?",
+      "entity_ids": ["l1", "r1", "r2", "p3", "o5", "o6", "o7"],
+      "depends_on": []
+    },
+    {
+      "category_code": "prompting_llm_programming",
+      "question": "What do the GEPA paper and its repository establish about reflection-based prompt and harness optimization, and do those pages name the people or lab this recording points at when it says Japa?",
+      "entity_ids": ["e2", "pa3", "o1"],
+      "depends_on": []
+    }
+  ]
+}

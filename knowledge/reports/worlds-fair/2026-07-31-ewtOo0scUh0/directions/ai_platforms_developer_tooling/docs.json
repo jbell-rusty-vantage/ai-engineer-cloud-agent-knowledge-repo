@@ -1,0 +1,107 @@
+{
+  "video_id": "ewtOo0scUh0",
+  "category_code": "ai_platforms_developer_tooling",
+  "tool": "context7-https",
+  "mcp": "Monthly quota exceeded",
+  "packages": [
+    {
+      "name": "bespokelabs-curator",
+      "import": "bespokelabs.curator",
+      "repository": "bespokelabsai/curator",
+      "library_id": "/bespokelabsai/curator",
+      "query": "How to install and set up bespokelabs-curator",
+      "version": null,
+      "versions": [],
+      "branch": "main",
+      "indexed_at": "2026-11-18T11:26:06.919Z",
+      "section": "Install bespokelabs-curator with pip",
+      "url": "https://github.com/bespokelabsai/curator/blob/main/README.md",
+      "snippet_may_copy": "pip install bespokelabs-curator",
+      "note": "Context7 listed no release versions. The source URL is blob/main, not README commit 315854449f10a73dfe88c6c7c89274a12e13a4ab. The same query also returned Install Curator and Sandbox together, Installation, Extract structured data from prescription pdfs using gemini models. > Setup > Install Curator, and Install and set Tinker API key. Those are not the copy section for this package install."
+    },
+    {
+      "name": "bespokelabs-curator",
+      "import": "bespokelabs.curator",
+      "repository": "bespokelabsai/curator",
+      "library_id": "/bespokelabsai/curator",
+      "query": "TinkerTrainerConfig",
+      "version": null,
+      "versions": [],
+      "branch": "main",
+      "indexed_at": "2026-11-18T11:26:06.919Z",
+      "section": "Fine-Tuning with Tinker",
+      "context7_snippet_title": "Fine-tune a LoRA model with TinkerTrainer",
+      "url": "https://github.com/bespokelabsai/curator/blob/main/README.md",
+      "snippet_may_copy": "from bespokelabs.curator import TinkerTrainer, TinkerTrainerConfig",
+      "note": "The README heading Fine-Tuning with Tinker contains TinkerTrainerConfig. Context7 titles the same block Fine-tune a LoRA model with TinkerTrainer. Source URL is blob/main. The same query also returned Fine-Tuning with Tinker > Custom Data Formats, Custom data format with TinkerTrainer subclass, and Resume training from a checkpoint. Those sections do not define TinkerTrainerConfig."
+    }
+  ],
+  "queries_found_nothing": [
+    {
+      "name": "tinker",
+      "library_id": "/thinking-machines-lab/tinker",
+      "query": "TinkerTrainerConfig",
+      "version": null,
+      "versions": [],
+      "branch": "main",
+      "indexed_at": "2026-09-01T14:08:50.115Z",
+      "section": null,
+      "snippet_may_copy": null,
+      "note": "A library id exists for the Tinker Python SDK. The TinkerTrainerConfig query returned no section that names TinkerTrainerConfig. Returned titles were Environment Variables > SDK Behavior, Tinker SDK Configuration Reference > Overview, Configure TINKER_PROJECT_ID, ServiceClient Constructor, and Tinker SDK Technical Reference Index > configuration.md. Those sections were not copied."
+    }
+  ],
+  "library_ids_not_queried": [
+    {
+      "name": "bespokelabs-curator",
+      "library_id": "/websites/deepwiki_bespokelabsai_curator",
+      "reason": "DeepWiki mirror of the same repository. The GitHub library id was queried instead."
+    },
+    {
+      "name": "bespokelabs-curator",
+      "library_id": "/baladithyab/curator",
+      "reason": "Different repository from bespokelabsai/curator."
+    },
+    {
+      "name": "bespokelabs-curator",
+      "library_id": "/websites/bespokelabs_ai",
+      "reason": "Bespoke Labs site index, not the bespokelabs-curator package."
+    },
+    {
+      "name": "tinker",
+      "library_id": "/websites/tinker-docs_thinkingmachines_ai",
+      "versions": [],
+      "reason": "Tinker docs site. The named package query used the Tinker Python SDK id."
+    },
+    {
+      "name": "tinker",
+      "library_id": "/thinking-machines-lab/tinker-cookbook",
+      "versions": ["v0.7.1"],
+      "reason": "Tinker Cookbook, a different repository from the tinker package. Not queried, so v0.7.1 is not the version of a copied section."
+    },
+    {
+      "name": "tinker",
+      "library_id": "/websites/deepwiki_thinking-machines-lab_tinker-cookbook",
+      "reason": "DeepWiki mirror of tinker-cookbook. Not queried."
+    },
+    {
+      "name": "fireworks-ai",
+      "library_id": "/websites/fireworks_ai",
+      "versions": [],
+      "branch": "_contextdev_",
+      "indexed_at": "2026-11-01T07:57:49.929Z",
+      "reason": "Search returned Fireworks AI website indexes. FireworksTrainerConfig was not queried. No section was copied."
+    },
+    {
+      "name": "fireworks-ai",
+      "library_id": "/llmstxt/fireworks_ai_llms_txt",
+      "versions": [],
+      "reason": "llms.txt index for Fireworks AI. Not queried."
+    },
+    {
+      "name": "fireworks-ai",
+      "library_id": "/llmstxt/fireworks_ai_llms-full_txt",
+      "versions": [],
+      "reason": "Full llms.txt index for Fireworks AI. Not queried."
+    }
+  ]
+}
