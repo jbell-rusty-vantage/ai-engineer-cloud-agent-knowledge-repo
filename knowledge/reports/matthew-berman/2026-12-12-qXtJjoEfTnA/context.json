@@ -1,0 +1,65 @@
+{
+  "video_id": "qXtJjoEfTnA",
+  "oldest_first_index": 40,
+  "published_on": "2023-04-20",
+  "published_on_basis": "Watch-page datePublished is 2023-04-20T10:51:03-07:00, which is 2023-04-20T17:51:03Z. The UTC calendar date matches 2023-04-20. The visible Uploaded at line is 2023-04-20. The visible Published at line is blank.",
+  "watch_title": "StableLM is here! Open Source and Commercial Use (Quick Setup)",
+  "channel": "Matthew Berman",
+  "queries": [
+    "Stability AI launches the first of its StableLM suite of language models CC BY-SA 1.5 trillion",
+    "Stability-AI StableLM GitHub checkpoints 3B 7B 15B 65B 175B coming soon",
+    "stabilityai stablelm-base-alpha-7b Hugging Face model card license",
+    "StableLM EleutherAI Pythia the Pile experimental dataset three times larger",
+    "stabilityai stablelm-tuned-alpha-7b model card Alpaca Dolly ShareGPT HH"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=qXtJjoEfTnA",
+      "role": "watch page: title, channel, publish date",
+      "capture": "captures/youtube-watch.json",
+      "sha256": "f9b82d2cf9ab7b071afe0dfefa8bb39098217dadbb18f7227abc0e727927db44"
+    },
+    {
+      "url": "https://stability.ai/blog/stability-ai-launches-the-first-of-its-stablelm-suite-of-language-models",
+      "final_url": "https://stability.ai/news-updates/stability-ai-launches-the-first-of-its-stablelm-suite-of-language-models",
+      "role": "launch post named in the description and read in the captions",
+      "capture": "captures/launch-post.json",
+      "sha256": "b18fd86cf71511fc258170eff83f5522651ac3ed084ad21e24d1f928fc8e6da1"
+    },
+    {
+      "url": "https://github.com/Stability-AI/StableLM",
+      "role": "repository named by the Colab path and the launch post",
+      "capture": "captures/github-stablelm.json",
+      "sha256": "1649426a372916519d38e4c1dd4380962c9f4392b56d1f6350369b5a82b446bd"
+    },
+    {
+      "url": "https://huggingface.co/stabilityai/stablelm-base-alpha-7b",
+      "role": "base Alpha 7B checkpoint he selects",
+      "capture": "captures/base-alpha-7b.json",
+      "sha256": "9a3c2ad8ab35cd3553b41e4bf1ac161f9bd661c2b56af67c5cd5c0d2fa619fd4"
+    },
+    {
+      "url": "https://huggingface.co/stabilityai/stablelm-tuned-alpha-7b",
+      "role": "tuned Alpha 7B checkpoint he compares",
+      "capture": "captures/tuned-alpha-7b.json",
+      "sha256": "95cda4390eb05a6e2d9b2130f4acf7516174a73d9901566f014145e0acf9bb25"
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://colab.research.google.com/github/Stability-AI/StableLM/blob/main/notebooks/stablelm-alpha.ipynb",
+    "https://www.wired.com/story/openai-ceo-sam-altman-the-age-of-giant-ai-models-is-already-over/",
+    "https://www.eleuther.ai/",
+    "https://pile.eleuther.ai/",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. The blog URL and the notebook path came from the opened watch-page description. One Firecrawl developer search, after those Tavily errors, supplied the model-card URLs that the opened GitHub README also links."
+}
