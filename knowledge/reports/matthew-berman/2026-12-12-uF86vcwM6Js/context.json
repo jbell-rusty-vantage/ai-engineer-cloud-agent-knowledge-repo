@@ -1,0 +1,88 @@
+{
+  "video_id": "uF86vcwM6Js",
+  "oldest_first_index": 38,
+  "published_on": "2023-04-18",
+  "published_on_basis": "Watch-page metadata datePublished is 2023-04-18T08:17:17-07:00. That offset is the UTC instant 2023-04-18T15:17:17Z, and the UTC calendar date is the same day. uploadDate is the same timestamp. The markdown header shows Uploaded at 2023-04-18 and a blank Published at line. The scrape metadata includes timezone America/New_York. published_on follows the datePublished offset. Storage created_at is not used. The announcement header says Published 4/17/2023. The dataset card cites April 2023 and a Wikipedia dump of 2023-03-20. None of those dates is published_on.",
+  "watch_title": "NEW LLaMA Model Coming - Completely Rebuilt From the Ground Up",
+  "channel": "Matthew Berman",
+  "queries": [
+    "RedPajama Together reproduce LLaMA training dataset 1.2 trillion tokens announcement",
+    "RedPajama-Data-1T Hugging Face seven slices Common Crawl C4 GitHub arXiv books Wikipedia StackExchange",
+    "LLaMA paper 1.2 trillion tokens 7B trained beyond Chinchilla optimal point",
+    "RedPajama base models Oak Ridge Leadership Computing Facility INCITE Together blog",
+    "Matthew Berman YouTube uF86vcwM6Js NEW LLaMA Model Coming Completely Rebuilt"
+  ],
+  "search_count": 5,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=uF86vcwM6Js",
+      "role": "watch page",
+      "capture": "captures/youtube.md",
+      "sha256": "f9c977fed4e1007838112ed1e441dd3936e33ce95d2b5b40835c6d09c6608cec"
+    },
+    {
+      "url": "https://www.together.xyz/blog/redpajama",
+      "final_url": "https://www.together.ai/blog/redpajama",
+      "role": "RedPajama announcement he reads",
+      "capture": "captures/blog.md",
+      "sha256": "15c2807d1fb4276128443eb91d59ca21d05d5bd7d53f04d1492d38880b9a9f9e"
+    },
+    {
+      "url": "https://huggingface.co/datasets/togethercomputer/RedPajama-Data-1T",
+      "role": "dataset card linked as the data sample",
+      "capture": "captures/hf.md",
+      "sha256": "e0e40bfe708e18f72549a0004ba8b1e322021e7a0de9ba2c0b13742c157e60d5"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2302.13971",
+      "role": "LLaMA paper linked from the announcement",
+      "capture": "captures/llama-paper.md",
+      "sha256": "c3f9aa44a353e0531477aef72b07a0852d1c2021efeebee4097bc3229a5a2ba6"
+    }
+  ],
+  "open_count": 4,
+  "failed_opens": [],
+  "not_opened": [
+    "https://github.com/togethercomputer/RedPajama-Data",
+    "https://github.com/hazyresearch/meerkat",
+    "https://huggingface.co/datasets/togethercomputer/RedPajama-Data-1T-Sample",
+    "https://ai.facebook.com/blog/large-language-model-llama-meta-ai/",
+    "https://github.com/facebookresearch/llama",
+    "https://forwardfuture.ai/",
+    "https://bit.ly/44TC45V",
+    "https://www.together.ai/blog/redpajama-models-v1"
+  ],
+  "supports": [
+    "c153",
+    "c157",
+    "c158",
+    "c162",
+    "c165",
+    "c166",
+    "c167",
+    "c186",
+    "c187",
+    "c206",
+    "c213",
+    "c214"
+  ],
+  "contradicts": [
+    "c182",
+    "c195",
+    "c197",
+    "c198",
+    "c199",
+    "c216"
+  ],
+  "leaves_open": [
+    "c21",
+    "c69",
+    "c163",
+    "c175",
+    "c178",
+    "c189",
+    "c194",
+    "c205"
+  ],
+  "notes": "Five Tavily searches and four Firecrawl opens. One open is the watch page. The fifth open was not used. Snippets were leads until the page was opened. The third search did not return the LLaMA paper. The paper URL was taken from the opened announcement, which links https://arxiv.org/pdf/2302.13971. The announcement states the 1.2 trillion token dataset, the seven-slice table, INCITE at Oak Ridge, and the non-commercial limit on LLaMA. The paper states roughly 1.4T tokens in the dataset and 1.0T tokens for the 6.7B run. The dataset card retrieved the same day marks the book config defunct and does not date that note."
+}
