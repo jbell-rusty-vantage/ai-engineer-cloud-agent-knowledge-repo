@@ -1,0 +1,73 @@
+{
+  "video_id": "jDJfvn5akg0",
+  "oldest_first_index": 46,
+  "published_on": "2023-05-04",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-05-04T06:23:47-07:00, which is 2023-05-04T13:23:47Z. The UTC calendar date matches 2023-05-04. The visible Uploaded at line is 2023-05-04. The visible Published at line is blank.",
+  "watch_title": "NEW Stable Vicuña - World's First RLHF LLM Chatbot",
+  "channel": "Matthew Berman",
+  "queries": [
+    "StableVicuna world's first open-source RLHF LLM chatbot",
+    "CarperAI stable-vicuna Hugging Face space",
+    "Vicuna-13B v1.3 instruction fine-tuned LLaMA LMSYS",
+    "trlX CarperAI RLHF training repository",
+    "StableVicuna Stability AI blog announcement"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=jDJfvn5akg0",
+      "role": "watch page: title, channel, publish date, description",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "224022ff067302a89cb11b982eab8733e433352b4ad5ae7219c69ee53a9b20b0",
+      "capture_note": "Saved capture stops before the watch-page transcript block and keeps the scrape metadata fields used for published_on and duration."
+    },
+    {
+      "url": "https://stability.ai/blog/stablevicuna-open-source-rlhf-chatbot",
+      "role": "announcement linked from the description",
+      "capture": "captures/stability-blog.md",
+      "sha256": "63ec86f1832ad3d26b3a04e1cd60d983856e8320b586ffc675c412c8fc11cd0d"
+    },
+    {
+      "url": "https://huggingface.co/spaces/CarperAI/StableVicuna",
+      "role": "Hugging Face Space linked from the description",
+      "capture": "captures/hf-space.md",
+      "sha256": "c6eebd6accb66a10b54f8f43a85d9f620f0b73e0f1fdbf8fe1588943e85d57c6"
+    },
+    {
+      "url": "https://huggingface.co/CarperAI/stable-vicuna-13b-delta",
+      "role": "weight-delta model card linked from the description",
+      "capture": "captures/model-card.md",
+      "sha256": "7d1a043265eb574903a58946cdfda8e4094ed0d6b7f5b82f38c281294d1c8d10"
+    },
+    {
+      "url": "https://huggingface.co/lmsys/vicuna-13b-delta-v0",
+      "role": "base model named on the StableVicuna card as Vicuna-13B v0",
+      "capture": "captures/vicuna-card.md",
+      "sha256": "ee6f98d0914a9b3ed430e9549b0cf46b871495329c890381d037c7615a842898",
+      "capture_note": "The retrieved card links a paper line dated Jun 9, 2023, after published_on. That paper was not opened."
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://github.com/CarperAI/trlx",
+    "https://vicuna.lmsys.org/",
+    "https://lmsys.org/blog/2023-03-30-vicuna/",
+    "https://ai.facebook.com/blog/large-language-model-llama-meta-ai/",
+    "https://arxiv.org/abs/2009.01325",
+    "https://arxiv.org/pdf/2203.02155.pdf",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. The watch page was opened first. Its description supplied the Stability AI post, the Hugging Face Space, and the delta model card. The delta card names Vicuna-13B v0 and links the lmsys delta page, which was the fifth open. Facts are taken from the five opened pages.",
+  "claim_support": {
+    "supports": ["c99", "c103", "c106", "c108", "c110", "c111", "c115", "c116", "c126", "c128", "c129", "c141"],
+    "contradicts": ["c152", "c155", "c163", "c164", "c165", "c166", "c167"],
+    "leaves_open": ["c162", "c170", "c171", "c172", "c173", "c174"]
+  }
+}
