@@ -96,3 +96,4 @@
 | [matthew-berman/2026-12-12-f6_Egt-ijlo](matthew-berman/2026-12-12-f6_Egt-ijlo/) | `matthew-berman` | draft | 2026-12-12 | What f6_Egt-ijlo adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-jWq-aZIU0kM](worlds-fair/2026-07-31-jWq-aZIU0kM/) | `worlds-fair` | draft | 2026-12-12 | What the recording, the DeepSWE audit, SWE-Bench Pro, and the SWE-Marathon C-compiler task establish about jWq-aZIU0kM |
 | [matthew-berman/2026-12-14-jDJfvn5akg0](matthew-berman/2026-12-14-jDJfvn5akg0/) | `matthew-berman` | draft | 2026-12-14 | What jDJfvn5akg0 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-31-AQv3qRCG6Gw](worlds-fair/2026-07-31-AQv3qRCG6Gw/) | `worlds-fair` | draft | 2026-12-14 | What the recording, the General Agent post, the ECHO paper, and the prime-rl and verifiers files establish about AQv3qRCG6Gw |
