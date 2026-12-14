@@ -1,0 +1,72 @@
+{
+  "video_id": "S2enYqexRHM",
+  "oldest_first_index": 47,
+  "published_on": "2023-05-05",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-05-05T07:00:14-07:00, which is 2023-05-05T14:00:14Z. The UTC calendar date matches 2023-05-05. The visible Uploaded at line is 2023-05-05. The visible Published at line is blank.",
+  "watch_title": "Insane Tech: Stable Diffusion Used To Read The Human Brain 🧠",
+  "channel": "Matthew Berman",
+  "queries": [
+    "high resolution image reconstruction with latent diffusion models from human brain activity",
+    "NSD 7 Tesla fMRI dataset sessions images brain",
+    "stability.ai Stable Diffusion latent diffusion model release",
+    "fMRI stable diffusion reconstruction perceptual similarity human raters",
+    "Osaka University stable diffusion brain activity image reconstruction"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=S2enYqexRHM",
+      "role": "watch page: title, channel, publish date, description",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "2dbca2f31bdba80d40e33c6f7dad9052352aa150b51dbe21a8128d34c89b0a5b",
+      "capture_note": "Saved capture stops before the watch-page transcript block and keeps the scrape metadata fields used for published_on and duration."
+    },
+    {
+      "url": "https://www.biorxiv.org/content/10.1101/2022.11.18.517004v3.full.pdf",
+      "role": "research paper linked from the description",
+      "capture": "captures/biorxiv-paper.md",
+      "sha256": "7ec85cc5f000bb4a52de43a92be83a46b9a609dabbe3e5028308514439428963",
+      "capture_note": "Firecrawl PDF extract, maxPages 20. The extract includes the abstract, methods, results, conclusions, references, and an Appendix A heading."
+    },
+    {
+      "url": "http://naturalscenesdataset.org/",
+      "role": "NSD website named in the paper footnote",
+      "capture": "captures/nsd.md",
+      "sha256": "01c8255b8c8809b8154cc2f62e694875d59c2a1d9f13a38e6ceec0babf5f28f8"
+    },
+    {
+      "url": "https://github.com/CompVis/stable-diffusion",
+      "role": "repository the paper footnote points at for the Stable Diffusion code",
+      "capture": "captures/github.md",
+      "sha256": "33c07b2a374e2bfbfba8c59a3944565528fb867c8bc228eb59f4fd3daeb9439f"
+    },
+    {
+      "url": "https://huggingface.co/CompVis/stable-diffusion",
+      "role": "model card linked from the CompVis README",
+      "capture": "captures/hf-model-card.md",
+      "sha256": "24efa0b51f0e4c78a4f3587c56ffc340bee2372b3dff94f511521fbaa6ac75b4"
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://sites.google.com/view/stablediffusion-withbrain/",
+    "https://arxiv.org/abs/2112.10752",
+    "https://doi.org/10.1038/s41593-021-00962-x",
+    "https://huggingface.co/CompVis/stable-diffusion-v1-4",
+    "https://stability.ai/",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. The watch page was opened first. Its description supplied the bioRxiv PDF. That PDF names http://naturalscenesdataset.org/ and a CompVis stable-diffusion script URL. The README of that repository links the Hugging Face model card, which was the fifth open. Facts are taken from the five opened pages.",
+  "claim_support": {
+    "supports": ["c69", "c83", "c92", "c95", "c96", "c112", "c126", "c128"],
+    "contradicts": ["c124", "c125", "c127", "c133", "c138"],
+    "leaves_open": ["c139", "c140", "c141", "c142"]
+  }
+}
