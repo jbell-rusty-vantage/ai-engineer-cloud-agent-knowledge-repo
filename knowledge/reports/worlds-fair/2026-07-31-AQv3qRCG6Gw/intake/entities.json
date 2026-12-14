@@ -1,0 +1,153 @@
+{
+  "video_id": "AQv3qRCG6Gw",
+  "people": [
+    {
+      "id": "p-will-brown",
+      "name": "Will Brown",
+      "kind": "person",
+      "role": "other",
+      "organization": "Prime Intellect",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/will-brown",
+      "resolution": "resolved",
+      "tavily_query": "Will Brown Prime Intellect site:ai.engineer",
+      "note": "The recording says: I'm Will Brown. I lead applied research at Primordial AI. Later sentences say Primary and Like and Prime and Elect. The speaker page is titled Will Brown: Bio, Work & Ideas and says he leads applied research at Prime Intellect and created Verifiers. The speakers index lists Will Brown as Researcher · Prime Intellect · Morgan Stanley. The World's Fair schedule lists this talk with Will Brown, Prime Intellect, Researcher. The same speaker page says he joined Morgan Stanley’s Machine Learning Research group after roles at AWS, Two Sigma, MongoDB, and AmFam. Role is other. The pages say researcher and applied-research lead. They do not say a chief-executive title or the word engineer. Morgan Stanley is not Prime Intellect. AWS is not Amazon. willcb.com is printed on the speaker page and was not opened as its own result."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "org-prime-intellect",
+      "name": "Prime Intellect",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://www.primeintellect.ai",
+      "resolution": "resolved",
+      "tavily_query": "Prime Intellect official site",
+      "note": "The recording says Primordial AI, Primary and Like, and Prime and Elect. The catalog organization column is Prime Intellect, Inc. The homepage result is titled Prime Intellect - The Open Superintelligence Stack. A company card in that official-site search states legal name Prime Intellect, Inc. and website www.primeintellect.ai. The recording does not say a legal suffix, a funding round, a headcount, or a customer count. Those figures in the August organization file are not resolved facts. Prime Intellect is not NVIDIA. Division is null. Parent is null."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib-verifiers",
+      "name": "verifiers",
+      "kind": "library",
+      "canonical_url": "https://github.com/PrimeIntellect-ai/verifiers",
+      "resolution": "resolved",
+      "tavily_query": "PrimeIntellect-ai/verifiers github",
+      "note": "The recording says harnesses and verifiers as tools you can mix and match, and it also uses verifiers as a name for rewards. The talk page capitalizes Verifiers in the tooling list. The GitHub result is titled GitHub - PrimeIntellect-ai/verifiers: Our library for RL environments + evals. The speaker page says he created Verifiers. The extracted GitHub snippet does not show an author line. The recording does not say the GitHub owner or a version."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "repo-prime-rl",
+      "name": "prime-rl",
+      "kind": "repository",
+      "canonical_url": "https://github.com/PrimeIntellect-ai/prime-rl",
+      "resolution": "resolved",
+      "tavily_query": "PrimeIntellect-ai/prime-rl github",
+      "note": "The recording says the Primary RL training framework, which powers large-scale reinforcement learning and other algorithms. The talk page says PRIME-RL. The GitHub result is titled GitHub - PrimeIntellect-ai/prime-rl: Agentic RL Training at Scale. The README text in that search says a large-scale reinforcement-learning framework and names FSDP2, vLLM, and 1000+ GPUs. The recording does not say FSDP2, vLLM, or a GPU count."
+    }
+  ],
+  "papers": [
+    {
+      "id": "paper-echo",
+      "name": "ECHO",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2605.24517",
+      "resolution": "resolved",
+      "tavily_query": "ECHO environment cross-entropy hybrid objective arxiv",
+      "note": "The recording says Echo, from researchers they are friends with and have been collaborating with, and then their own deep dive. It describes a supervised signal from the environment, a native world model, and a likelihood over environment tokens. The abstract result is titled [2605.24517] ECHO: Terminal Agents Learn World Models for Free, and the snippet expands ECHO as Environment Cross-entropy Hybrid Objective. A Microsoft Research page hosts that title. https://github.com/microsoft/echo-rl describes the same objective. The recording does not say Microsoft, the expansion, TerminalBench, or a score."
+    },
+    {
+      "id": "paper-gepa",
+      "name": "GEPA",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2507.19457",
+      "resolution": "resolved",
+      "tavily_query": "GEPA prompt optimization arxiv",
+      "note": "The local recording says prompt optimization like Jeph I. A YouTube caption snippet for this watch page says prompt optimization like JPA. The abstract result is titled GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning. A result expands GEPA as Genetic-Pareto. The v1 page says submitted on 25 Jul 2025. https://github.com/gepa-ai/gepa is the code repository in that search. The saved talk-page snippets do not print GEPA, Jeph I, or JPA. The paper's reported deltas are page text. The recording does not state them."
+    },
+    {
+      "id": "paper-grpo",
+      "name": "GRPO",
+      "kind": "paper",
+      "canonical_url": "https://arxiv.org/abs/2402.03300",
+      "resolution": "resolved",
+      "tavily_query": "GRPO Group Relative Policy Optimization arxiv DeepSeekMath",
+      "note": "The recording and the talk page both say GRPO, as one member of the policy-gradient family. Search results expand it as Group Relative Policy Optimization and print https://arxiv.org/abs/2402.03300 for the DeepSeekMath paper. The recording does not say the expansion, DeepSeek, or DeepSeekMath."
+    },
+    {
+      "id": "paper-cispo",
+      "name": "CISPO",
+      "kind": "paper",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "CISPO reinforcement learning policy optimization arxiv",
+      "note": "The recording says SISPO. The talk page says Brown places GRPO, REINFORCE, and CISPO in the policy-gradient framework. Search results include https://docs.nvidia.com/nemo/rl/0.7.0/about/algorithms/cispo.html titled CISPO — NeMo-RL, and a blog titled Clipped IS-weight Policy Optimization (CISPO). Other results cite CISPO beside GRPO. No result is an arXiv abstract whose title is CISPO. The paper URL stays unresolved. The transcript-only summary keeps SISPO."
+    },
+    {
+      "id": "paper-reinforce",
+      "name": "REINFORCE",
+      "kind": "paper",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "REINFORCE Williams 1992 policy gradient paper",
+      "note": "The recording says reinforce. The talk page spells REINFORCE. Search results name Ronald Williams, 1992, and the paper Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning. No result URL is that paper's publisher page or PDF. The URL stays unresolved."
+    }
+  ],
+  "models": [],
+  "products": [
+    {
+      "id": "product-lab",
+      "name": "Lab",
+      "kind": "product",
+      "canonical_url": "https://docs.primeintellect.ai/hosted-training/what-is-lab",
+      "resolution": "resolved",
+      "tavily_query": "Prime Intellect Lab docs",
+      "note": "The recording says a training platform called Lab, anchored on environments, with hosted training, evaluations, and inference, plus monitoring, run management, eval iteration, and deployment. The docs result at this URL is titled Platform Overview - Prime Intellect Docs. Its snippet describes Environments Hub and Model Factory. https://www.primeintellect.ai/blog/lab is titled Introducing Lab: The Full-Stack Platform for Training your Own Models and says hosted training launches with agentic RL and LoRA on prime-rl. The recording does not say LoRA, Environments Hub, or Model Factory."
+    }
+  ],
+  "protocols": [
+    {
+      "id": "protocol-mcp",
+      "name": "Model Context Protocol",
+      "kind": "protocol",
+      "canonical_url": "https://modelcontextprotocol.io/specification/2025-06-18",
+      "resolution": "resolved",
+      "tavily_query": "Model Context Protocol official specification",
+      "note": "The recording says MCP tools, grouped with CLI tools, websites, and applications whose backends the team cannot fully program. This result is titled Specification - Model Context Protocol. The recording does not describe the specification."
+    }
+  ],
+  "benchmarks": [
+    {
+      "id": "bench-tool-use",
+      "name": "popular tool-use benchmarks",
+      "kind": "benchmark",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Prime Intellect general agent blog",
+      "note": "The recording says a great uplift on popular benchmarks for tool use and does not name them. The general-agent blog snippet names BFCL-v3 and MCP-Atlas and states percentages. Those names were not given their own pages in this run. The percentages are not resolved talk facts. No benchmark homepage was settled."
+    }
+  ],
+  "case_studies": [
+    {
+      "id": "case-general-agent",
+      "name": "general agent",
+      "kind": "case_study",
+      "canonical_url": "https://www.primeintellect.ai/blog/general-agent",
+      "resolution": "resolved",
+      "tavily_query": "Prime Intellect general agent blog",
+      "note": "The recording says a blog called general agent, for tool use: an online loop of generating, solving, and synthesizing new tasks, gating on pass rate, then training, with uplift on popular tool-use benchmarks. The page is titled General Agent: A Self-Evolving, Synthetic Agent Environment. Its bibtex snippet names Mika Senghaas and May 2026. The snippet discusses BFCL-v3 and MCP-Atlas. An X card for the post states a task-corpus size. The recording does not name the author, the benchmarks, or those counts."
+    },
+    {
+      "id": "case-echo-deep-dive",
+      "name": "Echo deep dive",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "ECHO environment cross-entropy hybrid objective arxiv",
+      "note": "The recording says they did their own deep dive into Echo, combining reinforcement learning with a supervised signal from the environment. The Echo search returned the arXiv paper, a Microsoft Research publication page, and microsoft/echo-rl. It did not return a Prime Intellect post for that deep dive. The August packet names a blog and a PaW paper. Those names are not in the recording and were not in the saved Echo results."
+    }
+  ]
+}

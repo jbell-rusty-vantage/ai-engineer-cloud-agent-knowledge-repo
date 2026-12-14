@@ -1,0 +1,23 @@
+{
+  "video_id": "AQv3qRCG6Gw",
+  "directions": [
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do the captured Prime Intellect pages, the ECHO paper, and the GEPA paper establish about reinforcement learning when the reward is not a deterministic checker, including the environment-token supervised signal the recording calls Echo?",
+      "entity_ids": ["p-will-brown", "org-prime-intellect", "paper-echo", "paper-gepa", "paper-grpo", "paper-cispo", "product-lab", "repo-prime-rl"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do the General Agent post and the verifiers library establish about pass-rate gating, LLM judges, and rubrics when a task has no deterministic checker?",
+      "entity_ids": ["case-general-agent", "lib-verifiers", "bench-tool-use", "p-will-brown"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, training framework, and tools does Prime Intellect document for an agent defined as a model plus a harness inside an environment of tasks, worlds, and rewards?",
+      "entity_ids": ["org-prime-intellect", "repo-prime-rl", "lib-verifiers", "product-lab", "p-will-brown"],
+      "depends_on": []
+    }
+  ]
+}

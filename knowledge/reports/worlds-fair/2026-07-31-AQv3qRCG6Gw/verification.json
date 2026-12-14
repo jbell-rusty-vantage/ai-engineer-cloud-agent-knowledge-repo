@@ -1,0 +1,163 @@
+{
+  "video_id": "AQv3qRCG6Gw",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The recording's opening names Will Brown and says he leads applied research at Primordial AI."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The talk page title is Reinforcement Learning without Verifiable Rewards \u2014 Will Brown, Prime Intellect, and the byline links Will Brown and Prime Intellect."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The recording defines an agent as a model plus a harness in an environment it calls a task plus a world, and later says an environment is tasks, a harness, and rewards."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The recording says the advantage is the reward minus a baseline and names GRPO, reinforce, and SISPO as members of the policy-gradient family."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The talk-page essay places GRPO, REINFORCE, and CISPO in that policy-gradient framework and says the same task, harness, and reward setup supports evals, synthetic data, SFT, RL, on-policy distillation, and GEPA."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The recording's tooling passage, heard as Primary, lists GPU orchestration, an RL training framework, mix-and-match environments, and Lab for hosted training, evaluation, and inference, and a later line is heard as Prime and Elect."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The prime-rl README overview describes a large-scale reinforcement-learning framework, says it can scale to 1000+ GPUs, and says FSDP2 and vLLM train those models."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The pinned reverse-text rl.toml at commit 8718eba82fad2d2d11928edccf046715048c089f sets env.taskset.id to reverse-text and env.agent.harness.id to the quoted string null under orchestrator.train.source."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The verifiers README at commit 9faadc87da00e7b530b6dfa21c34f9bbd8d66839 contains the Astral uv installer, uv tool install prime, and uv add verifiers && prime lab setup --skip-install."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "Context7 library id /primeintellect-ai/verifiers quotes the uv installer and uv tool install prime from the verifiers README on main, and a prime-rl library search returned /primeintellect-ai/prime, /primeintellect-ai/prime-agent, and a website mirror, not an id named prime-rl."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The Lab post dated 10 February 2026 says Lab unifies the Environments Hub with Hosted Training and Hosted Evaluations, and that prime lab setup prepares a workspace."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The environment-model doc says a Verifiers v1 environment splits a taskset from a harness and that hosted training declares environments as [[orchestrator.train.source]] tables."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The General Agent post dated 18 May 2026 says the open-sourced environment held 4,504 tasks across 1,040 domains and over 8,000 unique tools, and that each tier is gated on a target pass-rate band."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "In general-agent.md the SFT section fine-tunes Nemotron-3-Nano-30B-A3B-Base-BF16 on 4,417 raw multi-turn conversations, calls that run 4.4k traces, and states the lift from 18.9% to 52.3% on BFCL and from 0.6% to 12.1% on MCP-Atlas."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "That post's RL section runs a small RL job on Qwen/Qwen3-30B-A3B-Instruct for 200 steps and reports average reward from 30% to about 70% and average turns from about 8 to about 24."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "talk-page.md under the General-agent slide chapter says that after SFT on 4.4k traces, BFCL rose from 19 to 52 and MCP-Atlas from 0 to 12."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The recording describes the general-agent blog as an online generate, solve, and synthesize loop gated on pass rate with uplift on tool-use benchmarks, and it does not name BFCL, MCP-Atlas, or those percentages."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The ECHO abstract submitted 23 May 2026 defines the hybrid of policy-gradient loss on action tokens and an auxiliary loss that predicts environment observation tokens, states the TerminalBench-2.0 pass@1 spans 2.70% to 5.17% and 5.17% to 10.79%, and section 3.1 states that same split."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "echo-html.md section 3.1 says the auxiliary term is length-normalized cross-entropy on a subset of observation tokens, added to GRPO's policy-gradient loss on action tokens."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The microsoft/echo-rl README describes the environment cross-entropy hybrid objective, prints SkyRL checkout 43aab09782953cc7cfc93bda52b1635d717ce446, and does not print an echo-rl commit."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The recording attributes Echo to researchers the speaker is collaborating with, says the team did its own deep dive, and describes supervised learning from tokens the environment generates, without Microsoft, TerminalBench, or the pass@1 figures."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The 10 June 2026 True Agents post says ECHO and PaW combine RL on assistant tokens with SFT on tool-response tokens and reports the company's early forth-lang and deepdive runs with a constant positive advantage alpha on the SFT tokens."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The PaW abstract page shows submission on 1 June 2026 and revision on 14 September 2026, and the revised abstract says PaW adds auxiliary world-model supervision during RL without changing the inference paradigm."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The GEPA abstract, submitted 25 July 2025 and revised 14 February 2026, calls it Genetic-Pareto, a prompt optimizer that uses natural-language reflection, and the gepa README installation line is pip install gepa."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The recording says prompt optimization like Jeph I and does not say GEPA, and the talk page prints GEPA."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The DeepSeekMath abstract dated 27 April 2024 introduces Group Relative Policy Optimization (GRPO) as a variant of PPO, and the recording names GRPO and does not name DeepSeekMath."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The MiniMax-M1 abstract submitted 16 June 2025 says CISPO clips importance sampling weights rather than token updates, which is the CISPO sentence and not the rental-cost sentence; the talk page spells CISPO and the recording says SISPO."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The fetch of examples/basic/reverse-text/rl.toml is a 404 page, and the README path that was read is dev/examples/reverse-text/rl.toml at commit 8718eba82fad2d2d11928edccf046715048c089f."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "Rewritten after rejection. Quick Setup is only curl -sSL https://raw.githubusercontent.com/PrimeIntellect-ai/prime-rl/main/scripts/install.sh | bash."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "Parent split this out of the rejected c8 sentence. README validation step 5 is uv run rl @ dev/examples/reverse-text/rl.toml and says the check requires 2 GPUs."
+    }
+  ],
+  "rejected": [],
+  "snippets_accepted": [
+    {
+      "snippet_id": "sn2",
+      "reason": "The line uv add verifiers && prime lab setup --skip-install is in the verifiers README capture at commit 9faadc87da00e7b530b6dfa21c34f9bbd8d66839."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "The command uv run rl @ dev/examples/reverse-text/rl.toml is in the prime-rl README capture."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The five-line body matches the pinned reverse-text-rl-8718eba.toml under [[orchestrator.train.source]], including harness id as the string null."
+    },
+    {
+      "snippet_id": "sn5",
+      "reason": "The prime eval run command for general-agent-solver-local and day_spa is in general-agent.md."
+    },
+    {
+      "snippet_id": "sn6",
+      "reason": "pip install gepa is the Installation block in the gepa README capture."
+    },
+    {
+      "snippet_id": "sn1",
+      "reason": "Body now includes the two comment lines that sit in the verifiers README between and before the commands, at commit 9faadc87."
+    }
+  ],
+  "snippets_rejected": [],
+  "applied_rejections": [
+    {
+      "claim_id": "c8",
+      "reason": "Quick Setup in the prime-rl README is only the published install.sh curl; uv run rl @ dev/examples/reverse-text/rl.toml is validation step 5 after Manual Setup, not a command inside Quick Setup."
+    },
+    {
+      "snippet_id": "sn1",
+      "reason": "Both commands are in the verifiers README at the cited commit, but the capture places the comment line '# install the prime CLI' between them, so the two-line body is not in the file."
+    }
+  ]
+}
