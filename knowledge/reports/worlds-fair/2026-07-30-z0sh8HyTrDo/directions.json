@@ -1,0 +1,43 @@
+{
+  "video_id": "z0sh8HyTrDo",
+  "taxonomy_version": "1.0.0",
+  "date_basis": "catalog_published",
+  "published_on": "2026-07-30",
+  "storage_created_at": "2026-08-16T22:59:36.775Z",
+  "dropped": [
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "MCP is one primitive inside the harness. Exclusion says the agent loop that uses tools belongs in agent_architecture_harnesses. The specification was not the subject of the recording."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "The macOS widget is one harness primitive. It does not carry a separate product repository or a setup section of its own. The human-verifier point stays on the harness direction."
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "reason": "SOX is a constraint the speaker puts on the loop. Inclusion requires governance to be the primary subject. The primary subject is the coding loop."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording describes parallel local worktrees and a repair loop. It does not describe a durable workflow engine, queue, or crash recovery. Exclusion sends in-memory agent loops to agent_architecture_harnesses."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What do the recording, the talk page, and the git-worktree manual establish about isolating a QA ticket in its own checkout and carrying it to stage, and is there a public Auditoria harness repository?",
+      "entity_ids": ["p1", "o1", "repo1", "lib1", "cs1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, framework, and tools does the recording separate for Auditoria's developer harness, and which of those have a public doc or repository?",
+      "entity_ids": ["p1", "o1", "lib1", "lib2", "proto1", "prod1"],
+      "depends_on": [],
+      "orchestration": {
+        "required": true,
+        "division": "Auditoria.AI. Independent company. Do not treat it as a division of a parent, and do not treat the homepage finance agents as the developer harness."
+      }
+    }
+  ]
+}
