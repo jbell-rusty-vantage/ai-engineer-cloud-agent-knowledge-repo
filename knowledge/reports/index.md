@@ -115,3 +115,4 @@
 | [worlds-fair/2026-07-29-iKQ78wyJEXU](worlds-fair/2026-07-29-iKQ78wyJEXU/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, and the further-reading documents establish about iKQ78wyJEXU |
 | [matthew-berman/2026-12-15-HSdp_Qe4VgY](matthew-berman/2026-12-15-HSdp_Qe4VgY/) | `matthew-berman` | draft | 2026-12-15 | What HSdp_Qe4VgY adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-29-Tt2kX2sgQio](worlds-fair/2026-07-29-Tt2kX2sgQio/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, and the Claude case study establish about Tt2kX2sgQio |
+| [worlds-fair/2026-07-29-YnNF55QV0zs](worlds-fair/2026-07-29-YnNF55QV0zs/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, and the papers those pages name establish about YnNF55QV0zs |

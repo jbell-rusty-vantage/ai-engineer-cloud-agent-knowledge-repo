@@ -1,0 +1,32 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`. The title, uploader, uploaded-at date, and 21:09 length are on the YouTube page.
+- `c2` is `asserted` from `s1`. Storage `created_at` is not `published_on`.
+- `c3` is `asserted` from `s1`. The recording says Ishan Nand and chief AI officer, and it does not name Research Replay or a colleague.
+- `c4` is `contested`. The recording says Nand. The YouTube title, the speaker page, and the homepage print Anand.
+- `c5` is `asserted` from `s4`. The affiliation line and the Layer0 biography are this page. The `ianand` repositories are personal.
+- `c6` is `asserted` from `s5`. Research Replay and the four leadership names are this page. The leadership block does not print the officer title.
+- `c7` is `asserted` from `s3`. The 1,052, about 83 percent, 66 percent, and 80 percent figures are slide captions.
+- `c8` is `asserted` from `s1`. The recording says about a thousand, about two and a half hours, about 83 percent, and about 80 percent.
+- `c9` is `asserted` from `s8`. v1 is 1,052 people and 85 percent as accurate as the two-week GSS repeats. No code link.
+- `c10` is `asserted` from `s9`. v4 is revised 2026-11-16 and states 72.8 percent and 79.5 percent. That is after the catalog date.
+- `c11` is `contested`. The recording, the talk page, and the v4 abstract disagree on interview length.
+- `c12` is `asserted` from `s6`. Lisa P. Argyle, GPT-3, silicon samples, DOI 10.1017/pan.2023.2. No code link.
+- `c13` is `asserted` from `s7`. The vote completion, Davinci, 175 billion parameters, and temperature 0.7 are the HTML.
+- `c14` is `asserted` from `s1` and `s3`. The recording says the Argyle paper. The talk page supplies the "I am a strong liberal" example and the abs link.
+- `c15` is `asserted` from `s10`. 3,362 questions, 70K pairs, up to 46 percent, and the GitHub URL.
+- `c16` is `contested`. "Almost the same degree" is the recording and the essay. "Up to 46 percent" is the abstract.
+- `c17` is `asserted` from `s11`. The install fence is README commit `e0569aca48361415779aac7407aed1e2cbb67b4a`. The license is BSD-3-Clause.
+- `c18` is `asserted` from `s12`. Blind subjects, 40 products, and salient controls are the abstract. Inverted U is not.
+- `c19` is `asserted` from `s1` and `s3`. The inverted U and the two proxies are the recording and the essay's attribution.
+- `c20` is `asserted` from `s13`. 57 surveys, 9,300 responses, 90 percent of test-retest, KS similarity greater than 0.85. No code link.
+- `c21` is `contested`. The essay says 1 minus KS distance. The abstract says KS similarity greater than 0.85.
+- `c22` is `asserted` from `s1`. Correlation plus shape, and a split-half floor. No named formula.
+- `c23` is `asserted` from `s3`. The named distances are a slide caption.
+- `c24` is `asserted` from `s14` and `s1`. Wikipedia dates and the book title are not in the recording.
+- `c25` is `asserted` from `s15`. This Argyle abstract is not the SubPOP fine-tune.
+- `c26` is `insufficient`. No Insight Sciences repository. The personal `ianand` list is not that product. Four abstracts link no code.
+- `c27` is `asserted` from `s1` and `s3`. Generative agent-based modeling is named and not shown.
+- `c28` is `insufficient`. The 50/50 average and the survey-versus-field split have no opened paper abstract. The GPT-4 sentence is a caption.
+- `c29` is `asserted` from `s2`. The description's "how you ask" sentence is not the recording.
+- `c30` is `asserted` from `s3`. The gold-watch fence is the page's proposal.

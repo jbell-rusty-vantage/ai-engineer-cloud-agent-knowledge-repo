@@ -1,0 +1,195 @@
+{
+  "video_id": "YnNF55QV0zs",
+  "tavily": "MCP tavily_search returned HTTP 432. The HTTPS search API returned HTTP 432. tvly was not on PATH and was not installed. No page was opened. Packet URLs were not used as canonical URLs.",
+  "entities": [
+    {
+      "id": "p1",
+      "kind": "person",
+      "name": "Ishan Nand",
+      "recording_form": "Ishan; Ishan Nand",
+      "packet_form": "Ishan Anand",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says he is Ishan Nand, chief AI officer at Insight Sciences. The catalog title prints Ishan Anand. The packet prints Ishan Anand, Chief AI Officer and Co-Founder, with a LinkedIn URL and a speaker-page URL. Those pages were not opened. No source used here prints both surnames for one person. The surnames were not equated. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "p2",
+      "kind": "person",
+      "name": "Jill Lepore",
+      "recording_form": "Jill Lepore",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Simulmatics was extensively covered by Jill Lepore. It gives no book title and no role beyond that coverage. The packet's named-entity table does not list her. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "p3",
+      "kind": "person",
+      "name": "Jeremy Levitan",
+      "recording_form": null,
+      "packet_form": "Jeremy Levitan",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file names Jeremy Levitan on the leadership team and attributes a LinkedIn post about Research Replay to him. The recording does not name him. That page was not opened. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "p4",
+      "kind": "person",
+      "name": "Addie Conner",
+      "recording_form": null,
+      "packet_form": "Addie Conner",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file names Addie Conner as Co-Founder and CIO. The recording does not name her. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "p5",
+      "kind": "person",
+      "name": "Martin Holzner",
+      "recording_form": null,
+      "packet_form": "Martin Holzner",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file names Martin Holzner on the leadership team. The recording does not name him. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "p6",
+      "kind": "person",
+      "name": "Ed Greenfield",
+      "recording_form": null,
+      "packet_form": "Ed Greenfield",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file says Ed Greenfield founded Simulmatics. The recording does not name a founder. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o1",
+      "kind": "organization",
+      "name": "Insight Sciences",
+      "recording_form": "Insight Sciences; insights sciences.ai",
+      "packet_form": "Insight Sciences Inc.; InsightSciences.ai",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says he is chief AI officer at Insight Sciences and that the company constructs LLM synthetic personas for market research and market insights teams. He gives the site as insights sciences.ai. The catalog organization cell prints Insight Sciences Inc. The packet prints https://insightsciences.ai/. That page was not opened. This talk's company is Insight Sciences as the speaker's employer. It is not described as a division of a parent. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o2",
+      "kind": "organization",
+      "name": "Simulmatics",
+      "recording_form": "Simulmatics",
+      "packet_form": "Simulmatics Corporation",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Simulmatics as a 1950s and 1960s company, covered by Jill Lepore, that promised to simulate and predict the electorate and did not succeed. The packet prints a Wikipedia URL and adds a founder, a machine name, voter-category counts, an election, a computer, a language, and an end year. That page was not opened. The recording does not say those details. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "paper1",
+      "kind": "paper",
+      "name": "Argyle paper",
+      "recording_form": "the Argyle paper",
+      "packet_form": "Out of One, Many: Using Language Models to Simulate Human Samples",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording calls it the Argyle paper, one of the seminal papers, early enough that the model was a text-completion model. The prompt is a statement of I am, with a 2016 vote completion. The packet prints a title, arXiv 2209.06899, a Cambridge Core URL, GPT-3, silicon samples, and algorithmic fidelity. Those pages were not opened. The recording does not say that title, that id, or those terms. They were not equated. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "paper2",
+      "kind": "paper",
+      "name": "Subpop paper",
+      "recording_form": "the Subpop paper",
+      "packet_form": "Kim and Lee fine-tuning paper (Subpop paper)",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording calls it the Subpop paper: a demographic template, a survey question, fine-tuning until the model distribution matches the human distribution, with unseen groups improving almost as much as the groups that were shown. The packet names Kim and Lee and says the original source was unverified, then lists arXiv 2504.03822 as the technique URL. The recording does not say Kim, Lee, or an arXiv id. That id was not equated to this paper. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "paper3",
+      "kind": "paper",
+      "name": "Arti-fickle Intelligence survey",
+      "recording_form": null,
+      "packet_form": "Arti-'fickle' Intelligence: Using LLMs as a Tool for Inference in the Political and Social Sciences",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The packet resources name this survey and arXiv 2504.03822, and the technologies file attaches that id to the Subpop fine-tuning technique. The packet notes say the survey cites Kim and Lee and that the original Subpop source was unverified. The recording does not name this survey. The id was not treated as the Subpop paper. That page was not opened. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "m1",
+      "kind": "model",
+      "name": "text completion model",
+      "recording_form": "text completion model",
+      "packet_form": "GPT-3",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the Argyle paper used a text-completion model, which is why the prompt is I am rather than a chat. It does not name a vendor or a model card. The packet says GPT-3. Those names were not equated. The technologies file also names GPT-4o, Llama 3.1, and Claude 3.5 Sonnet as later extensions. The recording does not name them. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod1",
+      "kind": "product",
+      "name": "Research Replay",
+      "recording_form": null,
+      "packet_form": "Research Replay",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file calls Research Replay a self-service platform launched September 2025 and says the talk's queryable-asset close corresponds to it. The recording describes a living queryable asset and does not name Research Replay. The homepage and the LinkedIn post were not opened. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod2",
+      "kind": "product",
+      "name": "Precision Modeled Audiences",
+      "recording_form": null,
+      "packet_form": "Precision Modeled Audiences",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file calls Precision Modeled Audiences an enterprise platform engine built over 18 months. The recording does not name it. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs1",
+      "kind": "case_study",
+      "name": "thousand-person interview demonstration",
+      "recording_form": "about a thousand humans; about two and a half hours; about 83 percent; about 80 percent two weeks later",
+      "packet_form": "approximately 1000 humans; 2.5 hours; 83 percent alignment; 80 percent self-consistency",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording describes this demonstration separately from the Argyle paper and does not name authors, a title, or a model. Agents replayed the same surveys and tests. The 83 percent figure is normalized against humans who were about 80 percent consistent with themselves two weeks later. The packet folds the demonstration into the Argyle-paper concept note. Those were not equated. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs2",
+      "kind": "case_study",
+      "name": "purchase-probability price study",
+      "recording_form": "inverted U; expiration date; competing products' prices",
+      "packet_form": "price as a proxy for quality",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording describes an unnamed purchase prompt. Humans sloped downward as price rose. The LLMs drew an inverted U. He says the model used price as a proxy for expiration date and competing prices that humans held fixed. The packet says quality. The recording does not name the researchers or a paper. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs3",
+      "kind": "case_study",
+      "name": "choice-order bias study",
+      "recording_form": "yes moved from first to second; average washed to 50/50",
+      "packet_form": "order bias collapsed to 50/50 noise",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording describes one unnamed researcher swapping choice order on the same question. Humans have a first-order bias, not to this extent. The recording does not name the researcher or a paper. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs4",
+      "kind": "case_study",
+      "name": "social-science experiment predictions",
+      "recording_form": "LLM in a black circle; experts in blue; surveys on top; field experiments on the bottom",
+      "packet_form": "LLMs about as good as experts; better on surveys than field experiments",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says a group of researchers used an LLM to predict known social-science experiments. Overall the LLM and the experts are about equally good. Models tend to do better on the survey half and worse on the field-experiment half. He does not name the paper. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs5",
+      "kind": "case_study",
+      "name": "voting-pattern persona constructions",
+      "recording_form": "reality on the left; four persona constructions on the right",
+      "packet_form": "adding persona detail amplified bias away from reality",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says this voting study compared reality with four constructions, and that more detail amplified model bias. He does not name the paper. It is not identified with the Argyle paper. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs6",
+      "kind": "case_study",
+      "name": "text-expression purchase scale",
+      "recording_form": "text instead of a one-to-five rating; semantic similarity to human-written anchors",
+      "packet_form": "Text-Expression Mapping via Semantic Similarity",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording describes a team that replaced a 1-to-5 purchase score with text, then mapped that text onto human-written anchors by semantic similarity, and showed a shape-similarity chart. He does not name the team or a paper. The packet says no standalone paper was identified. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs7",
+      "kind": "case_study",
+      "name": "Simulmatics electorate simulation",
+      "recording_form": "simulate and predict the electorate; raw statistics; computational power at the time",
+      "packet_form": "People-Machine; 480 voter categories; 1960 election",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording uses Simulmatics as the failed people-forecast before LLMs. It does not name a machine, a category count, or an election. The packet adds those details and a Wikipedia URL. That page was not opened. Tavily returned HTTP 432. No canonical URL was settled."
+    }
+  ]
+}
