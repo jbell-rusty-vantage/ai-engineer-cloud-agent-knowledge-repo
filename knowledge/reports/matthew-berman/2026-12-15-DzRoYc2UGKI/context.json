@@ -1,0 +1,161 @@
+{
+  "video_id": "DzRoYc2UGKI",
+  "oldest_first_index": 60,
+  "published_on": "2023-05-25",
+  "published_on_basis": "datePublished and uploadDate are both 2023-05-25T07:20:56-07:00, which is 2023-05-25T14:20:56Z. The visible Uploaded at line is 2023-05-25 and the visible Published at line is empty. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "New 🧑‍💻 Smol AI Developer - Build ENTIRE Codebases With A Single Prompt (ChatGPT)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "New 🧑‍💻 Smol AI Developer - Build ENTIRE Codebases With A Single Prompt (ChatGPT)",
+  "channel": "Matthew Berman",
+  "length_visible": "07:37",
+  "duration_metadata": "PT7M37S",
+  "length_note": "The visible Length line is 07:37 and the duration metadata is PT7M37S. Those strings state the same seven minutes and thirty-seven seconds.",
+  "category": "Science & Technology",
+  "views": 46924,
+  "likes": 1694,
+  "counts_note": "Views and likes are this retrieval on 2026-12-15. The watch-page lines read Views 46924 and Likes 1694. Schema userInteractionCount lists 1694 then 46924.",
+  "queries": [
+    {
+      "query": "Smol developer GitHub humancentric coherent whole program synthesis",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "include_raw_content": false,
+      "http_status": 432,
+      "error": "Search failed. status 432. detail.error: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. documentation: https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "capture_path": "artifacts/runs/e84584e8-bef4-449e-80ed-f7bb1706e7ba/captures/tavily-smol-developer-github.json",
+      "sha256": "6d3722eb57ede2c376f4828c8653cca8c8e8527d6db0391a33d5e7b7374b60ab"
+    }
+  ],
+  "search_count": 1,
+  "search_limit_note": "The first Tavily search returned HTTP 432. No further Tavily search was sent. The description links named the repository and Modal, so the later opens used those URLs. A snippet was not available to use as a lead.",
+  "open_count": 5,
+  "open_limit_note": "Five opens were used. The watch-page markdown also contained a Transcript section. That section was not saved and was not used for what he says. The stored caption object remains the transcript source. The v0 readme body, the LICENSE body, and an OpenAI API docs page were not opened.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=DzRoYc2UGKI",
+      "final_url": "https://www.youtube.com/watch?v=DzRoYc2UGKI",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/e84584e8-bef4-449e-80ed-f7bb1706e7ba/captures/youtube-watch-DzRoYc2UGKI.json",
+      "sha256": "d5cc4deb9ac10ff17078aef2e31e8201bdd2ec0ee962499e28adde4b07868cd3",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-05-25T07:20:56-07:00. Visible Uploaded at is 2023-05-25. Visible Published at is empty. Duration is PT7M37S. Visible length is 07:37."
+    },
+    {
+      "url": "https://github.com/smol-ai/developer",
+      "final_url": "https://github.com/smol-ai/developer",
+      "role": "repository linked from the description",
+      "capture_path": "artifacts/runs/e84584e8-bef4-449e-80ed-f7bb1706e7ba/captures/github-smol-ai-developer.md",
+      "sha256": "fc1af7f23ad50286a28004c9d8ce7dcc57cc407cdcd046ed2136bb7b90c2945d",
+      "http_status": 200,
+      "page_date_note": "The latest commit line is Sep 25, 2023, a6747d1. The readme.md row is Aug 10, 2023. Those dates are after published_on."
+    },
+    {
+      "url": "https://modal.com",
+      "final_url": "https://modal.com/",
+      "role": "Modal homepage linked from the description",
+      "capture_path": "artifacts/runs/e84584e8-bef4-449e-80ed-f7bb1706e7ba/captures/modal-homepage.md",
+      "sha256": "53f3311aeb6e76e2160a089669902853a6782a58b21e5a246e02132b50345c81",
+      "http_status": 200,
+      "page_date_note": "The extract has no publication date. This is a 2026-12-15 retrieval. It does not say private beta."
+    },
+    {
+      "url": "https://github.com/smol-ai/developer/tree/main/v0",
+      "final_url": "https://github.com/smol-ai/developer/tree/main/v0",
+      "role": "v0 directory named on the repository page",
+      "capture_path": "artifacts/runs/e84584e8-bef4-449e-80ed-f7bb1706e7ba/captures/github-v0-directory.md",
+      "sha256": "5c6e49b5aa8e7573d0bdd46e03dbc21d7e06d9772e12fdbc0782375d7082f986",
+      "http_status": 200,
+      "page_date_note": "The latest commit on this directory page is Jul 11, 2023. That is after published_on. The v0 readme body was not opened."
+    },
+    {
+      "url": "https://github.com/smol-ai/developer/blob/main/.example.env",
+      "final_url": "https://github.com/smol-ai/developer/blob/main/.example.env",
+      "role": "example environment file named on the repository page",
+      "capture_path": "artifacts/runs/e84584e8-bef4-449e-80ed-f7bb1706e7ba/captures/github-example-env.md",
+      "sha256": "f0f9166331aa0fe44222d211a66f5945b6fe26bbbb775c934ad742f18f23867c",
+      "http_status": 200,
+      "page_date_note": "The latest commit on this file page is May 30, 2023. That is after published_on."
+    }
+  ],
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/smol-ai/developer/",
+    "https://modal.com"
+  ],
+  "not_opened": [
+    "https://github.com/smol-ai/developer/blob/main/v0/readme.md",
+    "https://github.com/smol-ai/developer/blob/main/v0/main_no_modal.py",
+    "https://github.com/smol-ai/developer/blob/main/LICENSE",
+    "https://github.com/smol-ai/developer/blob/main/prompt.md",
+    "https://forwardfuture.ai/",
+    "https://bit.ly/44TC45V"
+  ],
+  "pages": [
+    {
+      "url": "https://www.youtube.com/watch?v=DzRoYc2UGKI",
+      "facts": [
+        "Title matches the order file. Channel: Matthew Berman.",
+        "Uploaded at 2023-05-25. Published at is empty. datePublished and uploadDate are 2023-05-25T07:20:56-07:00. Length 07:37. Duration PT7M37S. Views 46924. Likes 1694. Category Science & Technology.",
+        "Description names Smol AI Developer, an automated Jr. Developer, and ChatGPT writing entires coding projects, not just one file or single methods.",
+        "Description links GitHub https://github.com/smol-ai/developer/ and Modal https://modal.com."
+      ],
+      "supports": ["c110", "c111", "c112", "c113", "c114", "c115", "c116"],
+      "contradicts": [],
+      "leaves_open": ["c199", "c203"]
+    },
+    {
+      "url": "https://github.com/smol-ai/developer",
+      "facts": [
+        "Tagline: Human-centric & Coherent Whole Program Synthesis, aka your own personal junior developer.",
+        "The page says it scaffolds an entire codebase once you give it a product spec.",
+        "Retrieved counts are 12.2k stars and 1.1k forks. The page does not print 7,000 or 500.",
+        "Install block: git clone https://github.com/smol-ai/developer.git, poetry install, python main.py defaulting to gpt-4-0613, and python main.py --prompt prompt.md.",
+        "Head commit Sep 25, 2023. readme.md row Aug 10, 2023."
+      ],
+      "supports": ["c120", "c121", "c122", "c123", "c124", "c125", "c126", "c127", "c128", "c132"],
+      "contradicts": ["c191", "c192", "c193", "c194"],
+      "leaves_open": ["c129", "c198"]
+    },
+    {
+      "url": "https://modal.com",
+      "facts": [
+        "Title: Modal: The platform for production AI.",
+        "The extract does not contain private beta, modal-client, or Docker.",
+        "It has a Sign up link, a line $30 / month free compute, and a Windows Sandboxes public Beta note."
+      ],
+      "supports": ["c140", "c141", "c142", "c143"],
+      "contradicts": ["c195", "c196"],
+      "leaves_open": ["c202"]
+    },
+    {
+      "url": "https://github.com/smol-ai/developer/tree/main/v0",
+      "facts": [
+        "The directory calls itself the archive of v0, the original Modal.com based version, rewritten in the root.",
+        "The listing includes main_no_modal.py. The readme body was not opened.",
+        "The commit on this page is Jul 11, 2023."
+      ],
+      "supports": ["c150", "c151", "c152"],
+      "contradicts": [],
+      "leaves_open": ["c193"]
+    },
+    {
+      "url": "https://github.com/smol-ai/developer/blob/main/.example.env",
+      "facts": [
+        "The only line sets OPENAI_API_KEY to a placeholder.",
+        "The commit on this page is May 30, 2023.",
+        "The file does not name Anthropic."
+      ],
+      "supports": ["c155"],
+      "contradicts": ["c197", "c201"],
+      "leaves_open": []
+    }
+  ]
+}

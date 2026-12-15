@@ -123,3 +123,4 @@
 | [worlds-fair/2026-07-29-KMR_RBoCa4M](worlds-fair/2026-07-29-KMR_RBoCa4M/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, arXiv 2606.08867, and the public Snowglobe and GEPA packages establish about KMR_RBoCa4M |
 | [matthew-berman/2026-12-15-yANg61GJlu8](matthew-berman/2026-12-15-yANg61GJlu8/) | `matthew-berman` | draft | 2026-12-15 | What yANg61GJlu8 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-29-7jjudsEhBtM](worlds-fair/2026-07-29-7jjudsEhBtM/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, the Agent Skills documents, and skills-demo establish about 7jjudsEhBtM |
+| [matthew-berman/2026-12-15-DzRoYc2UGKI](matthew-berman/2026-12-15-DzRoYc2UGKI/) | `matthew-berman` | draft | 2026-12-15 | What DzRoYc2UGKI adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
