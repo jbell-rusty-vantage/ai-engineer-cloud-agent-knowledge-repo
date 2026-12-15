@@ -1,0 +1,27 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`, catalog row `z0sh8HyTrDo`.
+- `c2` is `asserted` from `s1` and `s2`. Storage time is not `published_on`.
+- `c3` is `asserted` from `s1`, opening self-introduction.
+- `c4` is `asserted` from `s3`, affiliation line.
+- `c5` is `asserted` from `s5`, profile title and bio.
+- `c6` is `asserted` from `s5`, the public repository list and the organization 404.
+- `c7` is `asserted` from `s1`, the four-primitives passage.
+- `c8` is `asserted` from `s4`, duration, prerequisites, and the worktree reading.
+- `c9` is `asserted` from `s1`, steps 1 and 9.
+- `c10` is `asserted` from `s4`, section s4.
+- `c11` is `asserted` from `s1` and `s4`. The recording says socks. The talk page spells SOX.
+- `c12` is `asserted` from `s1` and `s4`. The recording says Cloud. The talk page says Claude and Claude Code.
+- `c13` is `asserted` from `s1` as names spoken. Product pages were not opened.
+- `c14` is `asserted` from `s1` and `s4`. RALF and RLHF stay different wordings.
+- `c15` is `asserted` from `s6`, SYNOPSIS.
+- `c16` is `asserted` from `s7`, with the talk-page link on `s4`.
+- `c17` is `asserted` from `s8`, with the talk-page link on `s4`.
+- `c18` is `asserted` from `s9`, product and certification lines.
+- `c19` is `provisional` because the scoreboard figures are a single vendor page, and the recording does not name the customers.
+- `c20` is `provisional` because the 20K and $35B+ lines are a single company page without an opened methodology.
+- `c21` is `provisional` because the organization page states founders and 2025 dollar figures and points at press releases this session did not open. The company page does not state those same figures.
+- `c22` is `insufficient`. The talk page resources list no arXiv id, and a name-plus-arxiv search did not return a paper id.
+- `c23` is `insufficient`. The recording says frameworks can be swapped and names none. The public GitHub list is not that framework.
+- `c24` is `asserted` from `s3` and `s1`. SmartResearch is on the speaker page and not in the recording.
+- `c25` is `asserted` from `s1` and `s4`. The recording says five to six bug tickets. The talk page says five or six tickets and calls the month a proposal.
