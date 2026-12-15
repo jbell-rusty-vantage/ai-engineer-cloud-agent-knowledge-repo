@@ -1,0 +1,23 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`. datePublished is 2026-07-29. Duration metadata is PT16M24S.
+- `c2` is `asserted` from storage metadata on `s1`. Storage time is not `published_on`.
+- `c3` is `asserted` from `s1`. Nubank, SARIF, Skill Vetter, 1.6K, and 450 are absent from the recording.
+- `c4` is `asserted` from `s2`. The description prints Nubank and Skill Vector and does not state 1,500 or SARIF.
+- `c5` is `asserted` from `s3`. The affiliation line is Information Security Manager · Nubank · 2026.
+- `c6` is `provisional`. The LinkedIn capture is a provider rendering with data build 2026-12-10.
+- `c7` is `asserted` from `s6`. The homepage prints 130 milhões and does not name this system.
+- `c8` is `asserted` from `s4`. The essay spells Skill Vector and SARIF, states more than 1,500 and 1,000 probably remediated, and gives temperature variability as a reason to retain the deterministic checks.
+- `c9` is `contested`. The slide chapter on `s4` says Skill Vetter, 1.6K, and about 450. `s1` and `s2` do not.
+- `c10` is `asserted` from `s4`. The slide alt text says SARIF visibility.
+- `c11` is `asserted` from `s4` and `s1`. The three further-reading URLs are the talk page. The recording does not name them.
+- `c12` is `asserted` from `s7`. The directory and the name and description limits are the specification. Nubank is not named.
+- `c13` is `asserted` from `s8`. Version 2.1.0 and the 10 MB gzip limit are GitHub code scanning. They are not a Skill Vector file.
+- `c14` is `insufficient`. `org:nubank skill vector` returned total_count 0. Tavily returned HTTP 432.
+- `c15` is `insufficient`. No paper is named in the recording or in the talk-page resources.
+- `c16` is `provisional`. The case is the talk's account of an internal marketplace. No separate customer page was opened.
+- `c17` is `asserted` from `s1` and `s4`. The markdown line is the essay's illustration.
+- `c18` is `contested`. The description's local-habit sentence and the recording's local-scan passage are not the same claim.
+- `c19` is `contested`. The recording says shell comments. `s2` and `s4` say shell commands.
+- `c20` is `asserted` from `s4` and `s1`. MCP Vector and rules checks are named. No repository is linked.
+- `c21` is `contested`. The description says a piece of code. The recording says instructions and context.
