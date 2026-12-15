@@ -1,0 +1,45 @@
+{
+  "video_id": "Owb8g3yDyzo",
+  "directions": [
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What training steps does the recording state for the grounded advisor, and which repository, paper, case study, and demonstration exist for that procedure?",
+      "entity_ids": [
+        "p1",
+        "o1",
+        "m1",
+        "prod1",
+        "prod2",
+        "prod3",
+        "prod4",
+        "cs8"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What does the recording state about the 100,000-situation highlight, the Princeton 500-day simulation, and the price illustration, and which paper or leaderboard states those results?",
+      "entity_ids": [
+        "o2",
+        "p3",
+        "paper1",
+        "paper2",
+        "bench1",
+        "proto1",
+        "cs5",
+        "cs6"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "question": "What does the recording say the AI business advisor shows, and which product page describes that experience?",
+      "entity_ids": [
+        "prod5",
+        "p1",
+        "o1"
+      ],
+      "depends_on": []
+    }
+  ]
+}
