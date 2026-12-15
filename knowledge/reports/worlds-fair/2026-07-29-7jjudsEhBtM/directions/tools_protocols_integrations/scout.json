@@ -1,0 +1,29 @@
+{
+  "video_id": "7jjudsEhBtM",
+  "category_code": "tools_protocols_integrations",
+  "entity_ids": ["proto1", "o2", "cs6"],
+  "question": "What official specification and repository define the open skill format the recording says was shipped last October and then adopted, including SKILL.md front matter, body, referenced files, and scripts?",
+  "status": "plan_limit",
+  "queries": [
+    {
+      "query": "Agent Skills specification SKILL.md site:agentskills.io",
+      "runner": "tvly",
+      "exit_code": 3,
+      "result": "plan_limit",
+      "output": null
+    },
+    {
+      "query": "Agent Skills specification SKILL.md site:agentskills.io",
+      "runner": "https://api.tavily.com/search",
+      "http_status": 432,
+      "result": "plan_limit",
+      "output": "artifacts/runs/3244fa3e-2e34-4109-9627-c8caee85149d/directions/tools_protocols_integrations/tavily/curl-agent-skills-specification.json"
+    }
+  ],
+  "queries_not_sent": [
+    "Anthropic agent skills open source GitHub SKILL.md",
+    "\"Don't Build Agents, Build Skills Instead\" Barry Zhang arxiv",
+    "agentskills.io specification front matter"
+  ],
+  "shortlist": []
+}

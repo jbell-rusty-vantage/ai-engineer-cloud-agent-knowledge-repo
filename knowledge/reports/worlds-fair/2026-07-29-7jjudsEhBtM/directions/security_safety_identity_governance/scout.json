@@ -1,0 +1,39 @@
+{
+  "video_id": "7jjudsEhBtM",
+  "category_code": "security_safety_identity_governance",
+  "question": "What public policy, repository, or company document specifies skill-library admission, named owners, semantic versions with deprecation, periodic audits, and tool allow-lists as access control?",
+  "entity_ids": ["cs5", "o1", "prod1"],
+  "status": "empty",
+  "reason": "tvly returned a plan usage limit (exit 3) and did not write a result file. One HTTPS fallback returned HTTP 432 with the same plan usage limit. No further searches were sent. No result URLs were returned.",
+  "queries": [
+    {
+      "query": "FactSet skill library governance allow list",
+      "channel": "tvly",
+      "outcome": "plan_limit",
+      "exit_code": 3
+    },
+    {
+      "query": "FactSet skill library governance allow list",
+      "channel": "https",
+      "outcome": "plan_limit",
+      "http_status": 432,
+      "file": "artifacts/runs/3244fa3e-2e34-4109-9627-c8caee85149d/directions/security_safety_identity_governance/tavily/factset-skill-library-governance-allow-list.json"
+    },
+    {
+      "query": "agent skills CODEOWNERS semantic versioning agentskills.io",
+      "channel": "not_sent",
+      "outcome": "stopped_after_plan_limit"
+    },
+    {
+      "query": "\"skill library\" admission ownership boundaries lifecycle coherence",
+      "channel": "not_sent",
+      "outcome": "stopped_after_plan_limit"
+    },
+    {
+      "query": "Anthropic agent skills governance allow tools",
+      "channel": "not_sent",
+      "outcome": "stopped_after_plan_limit"
+    }
+  ],
+  "shortlist": []
+}

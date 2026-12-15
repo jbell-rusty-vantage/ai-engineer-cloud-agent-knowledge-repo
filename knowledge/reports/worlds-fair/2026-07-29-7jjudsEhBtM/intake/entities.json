@@ -1,0 +1,246 @@
+{
+  "video_id": "7jjudsEhBtM",
+  "tavily": {
+    "command": "tvly search",
+    "query_run": "Yogendra Miraje FactSet",
+    "exit_code": 3,
+    "http_status": null,
+    "body": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "retried": false,
+    "queries_not_sent": [
+      "Yogi FactSet principal AI engineer skills",
+      "FactSet official site",
+      "How to Build Planning Agents without losing control Yogendra Miraje",
+      "Anthropic agent skills specification SKILL.md",
+      "Don't Build Agents, Build Skills Instead Barry Zhang Mahesh Murag"
+    ],
+    "result_file": "artifacts/runs/3244fa3e-2e34-4109-9627-c8caee85149d/intake/tavily/yogendra-miraje-factset.json"
+  },
+  "entities": [
+    {
+      "id": "p1",
+      "kind": "person",
+      "name": "Yogi",
+      "recording_form": "Yogi; principal AI engineer",
+      "packet_form": "Yogendra Miraje; Principal AI Engineer, GenAI team",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says he is Yogi, principal AI engineer at Faxet. The catalog title prints Yogendra Miraje, FactSet. The August packet prints Yogendra Miraje and https://yogendramiraje.com/. That page was not opened. The heard name and the printed name stay separate forms. Tavily query \"Yogendra Miraje FactSet\" returned a plan-limit error (tvly exit 3, no HTTP status in the body) and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "o1",
+      "kind": "organization",
+      "name": "Faxet",
+      "recording_form": "Faxet; a financial data and research company",
+      "packet_form": "FactSet",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Faxet is a financial data and research company and is his employer. The catalog organization cell prints FactSet. The August packet prints FactSet, a GenAI team, and https://www.factset.com/ plus product, insight, and investor URLs. Those pages were not opened. The heard workplace and the printed company stay separate forms. The planned query \"FactSet official site\" was not sent after the plan-limit error. No canonical URL was settled."
+    },
+    {
+      "id": "o2",
+      "kind": "organization",
+      "name": "Antropic",
+      "recording_form": "Antropic",
+      "packet_form": "Anthropic",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Antropic shipped skills last October, warned against building agents, and had already open-sourced the skills, which is why his group stopped keeping its own standard. The packet prints Anthropic and https://www.anthropic.com/. That page was not opened. The heard spelling and the printed spelling stay separate forms. FactSet is a different catalog organization. The planned specification query was not sent after the plan-limit error. No canonical URL was settled."
+    },
+    {
+      "id": "proto1",
+      "kind": "protocol",
+      "name": "skills",
+      "recording_form": "skills; skill.md; name and description in the front matter; progressive disclosure",
+      "packet_form": "Agent Skills Specification (SKILL.md)",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording describes a skill as a standardized way to teach an agent a specific task, with skill.md as the heart, name and description in the front matter for discovery, and instructions plus file and script references in the body. He says only name, description, and path go into the system prompt, and he calls that progressive disclosure. He says Antropic shipped this last October and open-sourced it. The packet names an Agent Skills specification and https://agentskills.io/specification. That page was not opened. The recording does not say that URL. The planned query was not sent after the plan-limit error. No canonical URL was settled."
+    },
+    {
+      "id": "prod1",
+      "kind": "product",
+      "name": "minimal skill harness",
+      "recording_form": "skill registry; system prompt; basic file read tool; bash or a code-running sandbox when scripts run",
+      "packet_form": "Skill-Centric Agent Harness",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the bare minimum for skill support is a skill registry, a system prompt, and a file-read tool, plus bash or a sandbox when scripts run. The registry holds name, description, and path. The loop keeps messages, calls the model with tools, and stops when a turn has no tool call. The packet names this architecture and points at a GitHub demo and a FactSet AI URL. Those pages were not opened. The recording names no repository. No canonical URL was settled."
+    },
+    {
+      "id": "prod2",
+      "kind": "product",
+      "name": "company research skill",
+      "recording_form": "company research skill; basic web search for a company; produce markdown",
+      "packet_form": "company_research",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names this as one of three example skills: a basic web search for a company that produces markdown. In the worked example the agent calls it for a report request. No public package URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod3",
+      "kind": "product",
+      "name": "report HTML skill",
+      "recording_form": "report HTML skill; turn the markdown into HTML",
+      "packet_form": "report HTML",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names this as the example skill that turns markdown into HTML. The shown run produced HTML. No public package URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod4",
+      "kind": "product",
+      "name": "report PDF skill",
+      "recording_form": "report PDF skill; turn the markdown into PDF; use only when the user asks for a PDF report",
+      "packet_form": "report PDF",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names this as the example skill that turns markdown into a PDF. He says its description tells the agent to use it only when the user asks for a PDF report, and he treats the word PDF as the trigger. The shown run did not select it. No public package URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod5",
+      "kind": "product",
+      "name": "build report skill",
+      "recording_form": "build report skill",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. In the activation passage the recording says the agent uses the build report skill to produce the report HTML. The three skills he lists for the registry are company research, report HTML, and report PDF. This intake does not fold the activation name into report HTML. The packet does not print the name build report. No URL was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod6",
+      "kind": "product",
+      "name": "estimation analysis skill",
+      "recording_form": "estimation analysis; estimate analysis",
+      "packet_form": "estimate analysis skill",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says an early narrow skill was estimation analysis, and later says an estimate analysis skill is the wrong cut compared with an earning preparation skill. No URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod7",
+      "kind": "product",
+      "name": "fundamentals skill",
+      "recording_form": "fundamentals",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording lists fundamentals among the early narrow skills. No URL is in the recording. The packet summary does not print this name. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod8",
+      "kind": "product",
+      "name": "news and analysis skill",
+      "recording_form": "news and analysis",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says a news-and-analysis skill was the wrong cut, and that a pre-market briefing skill replaced that kind of skill. No URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod9",
+      "kind": "product",
+      "name": "analyst rating skill",
+      "recording_form": "analyst rating skill",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording groups an analyst rating skill with the news-and-analysis cut, and points at a pre-market briefing skill instead. No URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod10",
+      "kind": "product",
+      "name": "earning preparation skill",
+      "recording_form": "earning preparation skill",
+      "packet_form": "earnings preparation skill",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the intent-based replacement for an estimate analysis skill is an earning preparation skill. The packet prints earnings preparation. The heard wording and the printed wording stay separate. No URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod11",
+      "kind": "product",
+      "name": "pre-market briefing skill",
+      "recording_form": "pre-market briefing skill",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says a pre-market briefing skill is the intent-based replacement for a news-and-analysis skill and an analyst rating skill. No URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "prod12",
+      "kind": "product",
+      "name": "cloud code",
+      "recording_form": "cloud code",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names cloud code as a place people have built skills, and he sets that coding-agent context aside. The packet does not print this name. No page was opened. The heard spelling was not joined to any catalog product. No canonical URL was settled."
+    },
+    {
+      "id": "prod13",
+      "kind": "product",
+      "name": "codeex",
+      "recording_form": "codeex",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names codeex next to cloud code as a coding-agent context he is not covering. The packet does not print this name. No page was opened. The heard spelling was not joined to any catalog product. No canonical URL was settled."
+    },
+    {
+      "id": "m1",
+      "kind": "model",
+      "name": "unnamed new model",
+      "recording_form": "a new model; the stack was updated",
+      "packet_form": "a model upgrade",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says they updated the stack to a new model and the agent stopped obeying skills, because the new model focused on the beginning of the skill while a critical instruction was at the end. He names no model. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "cs1",
+      "kind": "case_study",
+      "name": "last year's blueprints talk",
+      "recording_form": "last year's talk at this conference; blueprints; a simple set of steps or a recipe handed to an agent",
+      "packet_form": "proprietary blueprints",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says last year's talk at this conference was about blueprints, a naive form of a skill, and that they later moved away from blueprints. It does not give that talk a title or a video id. Catalog row sl3icG-IjHo prints a planning-agents title with Yogendra Miraje, Factset. That catalog identity match is in continuity.json. This intake does not treat the planning-agents title as the recording's wording. The planned title query was not sent after the plan-limit error. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "cs2",
+      "kind": "case_study",
+      "name": "equity research",
+      "recording_form": "equity research; a finance workflow that used to be buttons, dropdowns, and screens and is now a skill",
+      "packet_form": "equity research",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names equity research as one of two important finance workflows that moved from screens to skills. It names no product URL. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "cs3",
+      "kind": "case_study",
+      "name": "wealth management",
+      "recording_form": "wealth management; a finance workflow that used to be buttons, dropdowns, and screens and is now a skill",
+      "packet_form": "wealth management",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names wealth management as the other finance workflow that moved from screens to skills. It names no product URL. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "cs4",
+      "kind": "case_study",
+      "name": "NVDI report example",
+      "recording_form": "publish a report of NVDI",
+      "packet_form": "company research for NVDA",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording's worked example asks to publish a report of a name spelled NVDI, then company research, web search, and the build report skill for HTML. The packet taxonomy prints NVDA. Those spellings stay separate. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "cs5",
+      "kind": "case_study",
+      "name": "skill library governance",
+      "recording_form": "admission; ownership; boundaries; life cycle; coherence",
+      "packet_form": "admission, ownership, boundaries, lifecycle, and coherence",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names five aspects and no product name. Admission asks whether a skill should exist or join an existing skill; the transcript says an automated get for the registries with a human in the loop, compared with pull-request review. Ownership is application teams and named maintainers, compared with code owners. Life cycle is semantic version, deprecation warnings, and changelogs. Coherence is periodic audits and skill validation checks so a large library still makes sense. Boundaries are an allow-list of tools, and he treats tools as access control. He says this is for hundreds of skills and is non-negotiable at enterprise scale. The packet spells lifecycle as one word and adds a git-gate gloss. No governance product URL is in the recording. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "cs6",
+      "kind": "case_study",
+      "name": "talk that warned against building agents",
+      "recording_form": "Antropic warned us not to build agents; this talk inspired the skill-centric work",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Antropic warned against building agents and that this talk inspired the skill-centric work. It does not name the speakers of that talk. Catalog row CEvIs9y1uog prints Don't Build Agents, Build Skills Instead for Barry Zhang and Mahesh Murag at Anthropic, published_on 2025-12-08. That row is a continuity non-match. The planned query naming those speakers was not sent after the plan-limit error. No page was opened. No canonical URL was settled."
+    },
+    {
+      "id": "repo1",
+      "kind": "repository",
+      "name": "yogi-miraje/skills-demo",
+      "recording_form": null,
+      "packet_form": "yogi-miraje/skills-demo",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file names yogi-miraje/skills-demo and https://github.com/yogi-miraje/skills-demo. The recording does not name a repository. That page was not opened. No canonical URL was settled."
+    }
+  ]
+}
