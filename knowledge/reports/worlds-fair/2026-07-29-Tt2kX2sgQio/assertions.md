@@ -1,0 +1,24 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`. datePublished is 2026-07-29. Duration metadata is PT22M30S.
+- `c2` is `asserted` from storage metadata on `s1`. Storage time is not `published_on`.
+- `c3` is `asserted` from `s1`. The recording says Venu Ganesh and the three tenants, and it says 94 percent, GLM 52, and Opus 48.
+- `c4` is `asserted` from `s1`. Vinoo, Claude as the reasoning layer, Opus 4.7, Sonnet 4.6, a pull-request tenet, 26 million filings, and 38 to 46 percent are absent from the recording.
+- `c5` is `asserted` from `s2`. The description prints Vinoo Ganesh and a pull-request third tenet, and it links the X, LinkedIn, and vinoo.io URLs.
+- `c6` is `asserted` from `s2`. The description does not say derivation chains, and it links a talk-page slug this session did not open.
+- `c7` is `asserted` from `s3`. The opened talk page prints the role and links the case study, kepler.ai, and the GLM-5.2 card.
+- `c8` is `asserted` from `s3`. The essay names GLM-5.2 and Opus 4.8. A slide caption says 94 percent first-pass line-item match and Verast.
+- `c9` is `asserted` from `s4`. The affiliation line is CEO & Co-Founder · Kepler · 2026. The biography adds Veraset, Ashler, and John McRaven. hugo-ink is a personal repository.
+- `c10` is `asserted` from `s5`. publishedTime is 2026-04-30. The quick pitch names the founders and the stack without versions.
+- `c11` is `asserted` from `s5`. Claude is the reasoning layer. Opus 4.7 and Sonnet 4.6 are the stage assignment. 94 percent is taxonomy-code mapping against 38-46 percent.
+- `c12` is `asserted` from `s5`. The filing counts, SOC 2 Type II, and ISO 27001 underway are this page. No repository URL is linked.
+- `c13` is `asserted` from `s5`. Execution environments, the ontology, and idempotent skills are described. No package version is printed.
+- `c14` is `asserted` from `s6`. The essay dated 2026-07-29 keeps the three pillars and omits the 94 percent figure.
+- `c15` is `insufficient`. No arXiv id is on the opened pages. The cited GitHub search page does not list a Kepler Finance repository.
+- `c16` is `contested`. The description's third tenet is a pull request. The recording and the essay say derivation chains.
+- `c17` is `contested`. The recording, the case study, and the slide caption use three different 94 percent wordings.
+- `c18` is `asserted` from `s1`. Customers want analyst time back. No firm is named.
+- `c19` is `asserted` from `s4`. The earlier forward-deployed talk is linked and was not opened.
+- `c20` is `asserted` from `s3`. The Decimal block uses teaching values 1000 and 269 and is labeled as an illustration of the calculation boundary.
+- `c21` is `insufficient`. No Kepler package version. Context7 was not called.
+- `c22` is `asserted` from `s1`. The model writes a reference. Extraction and XBRL parsing stay outside the model.
