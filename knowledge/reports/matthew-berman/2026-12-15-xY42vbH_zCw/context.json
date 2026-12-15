@@ -1,0 +1,124 @@
+{
+  "video_id": "xY42vbH_zCw",
+  "oldest_first_index": 58,
+  "published_on": "2023-05-23",
+  "published_on_basis": "datePublished is 2023-05-23T07:27:23-07:00 and uploadDate is the same instant. That instant is 2023-05-23T14:27:23Z, so the UTC calendar date is also 2023-05-23. The visible Uploaded at line is 2023-05-23. The visible Published at line is empty. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "New Prompt Achieves 🚀 900% Logic & Reasoning Improvement (GPT-4)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "New Prompt Achieves 🚀 900% Logic & Reasoning Improvement (GPT-4)",
+  "channel": "Matthew Berman",
+  "length_visible": "19:24",
+  "duration_metadata": "PT19M25S",
+  "length_note": "The visible Length line is 19:24 and the duration metadata is PT19M25S. Those strings differ by one second.",
+  "category": "Science & Technology",
+  "views": 86553,
+  "likes": 2972,
+  "counts_note": "Views and likes are this retrieval on 2026-12-15. The watch-page lines read Views 86553 and Likes 2972. Schema userInteractionCount lists 2972 then 86553 for LikeAction and WatchAction.",
+  "queries": [
+    {
+      "query": "tree of thoughts deliberate problem solving with large language models",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "include_raw_content": false,
+      "http_status": 432,
+      "error": "Search failed. status 432. detail.error: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. documentation: https://docs.tavily.com/documentation/api-reference/endpoint/search"
+    }
+  ],
+  "search_count": 1,
+  "search_limit_note": "The first Tavily search returned HTTP 432. No further Tavily search was sent.",
+  "open_count": 5,
+  "open_limit_note": "Five opens were used. The fifth open is the v1 PDF, because the abstract page says the current version is v2, revised 3 Dec 2023, after published_on. The ysymyth and princeton-nlp repositories named by those PDFs were not opened.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=xY42vbH_zCw",
+      "final_url": "https://www.youtube.com/watch?v=xY42vbH_zCw",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/da0a7b85-4ec6-4583-85c2-b9c025d2bb12/captures/youtube-watch-xY42vbH_zCw.md",
+      "sha256": "faa492354a28479eb7f4b36a2d703a5ae67701ffa764ad3c5a8295454af25868",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-05-23T07:27:23-07:00. Visible Uploaded at is 2023-05-23. Visible Published at is empty."
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.10601",
+      "final_url": "https://arxiv.org/abs/2305.10601v2",
+      "role": "arXiv abstract linked from the watch description",
+      "capture_path": "artifacts/runs/da0a7b85-4ec6-4583-85c2-b9c025d2bb12/captures/arxiv-2305.10601-abs.md",
+      "sha256": "fde81a52b333e838db2c588c78e4c779fb57910ea99696042cecd0db3f56e041",
+      "http_status": 200,
+      "page_date_note": "Submitted on 17 May 2023 (v1). Last revised 3 Dec 2023 (this version, v2). Comments say NeurIPS 2023 camera ready version. The code URL on this page is https://github.com/princeton-nlp/tree-of-thought-llm."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.10601",
+      "final_url": "https://arxiv.org/pdf/2305.10601",
+      "role": "unversioned PDF identified by the abstract page as v2",
+      "capture_path": "artifacts/runs/da0a7b85-4ec6-4583-85c2-b9c025d2bb12/captures/arxiv-2305.10601-pdf.md",
+      "sha256": "02003ea12b600afa9ac86c7ce5c244281595390b63e94365a76ee30b827b93cf",
+      "http_status": 200,
+      "page_date_note": "The abstract page identifies this current file as v2, last revised 3 Dec 2023, after published_on. Its code URL is the princeton-nlp repository. Author order in the extract places Jeffrey Zhao before Thomas L. Griffiths."
+    },
+    {
+      "url": "https://github.com/kyegomez/tree-of-thoughts",
+      "final_url": "https://github.com/kyegomez/tree-of-thoughts",
+      "role": "GitHub repository linked from the watch description",
+      "capture_path": "artifacts/runs/da0a7b85-4ec6-4583-85c2-b9c025d2bb12/captures/github-kyegomez-tree-of-thoughts.md",
+      "sha256": "ff2965981e4904c6f6672d3ff9c7c0650ff9fb1226d227324eba34d611a74370",
+      "http_status": 200,
+      "page_date_note": "The extracted README has no publication date. The quickstart names model_name gpt-5.4. This is a 2026-12-15 retrieval."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.10601v1",
+      "final_url": "https://arxiv.org/pdf/2305.10601v1",
+      "role": "v1 PDF, the version submitted before published_on",
+      "capture_path": "artifacts/runs/da0a7b85-4ec6-4583-85c2-b9c025d2bb12/captures/arxiv-2305.10601v1-pdf.md",
+      "sha256": "a075d9defabc19d7fe856f06dcda1175baca7cabd14161f9a3e5b9e5a9a290de",
+      "http_status": 200,
+      "page_date_note": "The abstract page dates this file to the 17 May 2023 submission. The Game of 24 table in this extract matches the later PDF's 7.3%, 4.0%, 9.0%, 45%, 74%, and 49% cells. The code URL in this PDF is https://github.com/ysymyth/tree-of-thought-llm."
+    }
+  ],
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://arxiv.org/abs/2305.10601",
+    "https://github.com/kyegomez/tree-of-thoughts"
+  ],
+  "not_opened": [
+    "https://github.com/ysymyth/tree-of-thought-llm",
+    "https://github.com/princeton-nlp/tree-of-thought-llm",
+    "https://github.com/kyegomez/tree-of-thoughts/blob/main/LICENSE",
+    "https://forwardfuture.ai/",
+    "https://bit.ly/44TC45V"
+  ],
+  "findings": [
+    {
+      "objective": "Watch page title, channel, and publish date",
+      "page": "https://www.youtube.com/watch?v=xY42vbH_zCw",
+      "supports": ["c110", "c111", "c112", "c113", "c114", "c115", "c116", "c117", "c118"],
+      "note": "Title matches the order file. published_on is 2023-05-23. The description links the arXiv abstract and kyegomez/tree-of-thoughts. It names ChatGPT (GPT-4) and does not say 900%."
+    },
+    {
+      "objective": "Paper title, authors, and Game of 24 figures",
+      "page": "https://arxiv.org/pdf/2305.10601v1",
+      "supports": ["c120", "c121", "c122", "c123", "c124", "c125", "c128", "c134"],
+      "contradicts_or_leaves_open": ["c190", "c191", "c192", "c193", "c194", "c195", "c201"],
+      "note": "v1 states 4% and 74% in the abstract and Table 2 states IO 7.3%, CoT 4.0%, CoT-SC 9.0%, ToT b=1 45%, ToT b=5 74%, and CoT best of 100 49%. The site is 4nums.com with 1,362 games indexed 901-1,000. The PDF does not contain 10x, 900, or the cleaned-and-released sentence."
+    },
+    {
+      "objective": "Version and code URL after published_on",
+      "page": "https://arxiv.org/abs/2305.10601",
+      "supports": ["c140", "c142"],
+      "note": "v2 is dated 3 Dec 2023 and prints the princeton-nlp code URL. v1 prints the ysymyth code URL. Neither repository was opened."
+    },
+    {
+      "objective": "Repository install named in the description",
+      "page": "https://github.com/kyegomez/tree-of-thoughts",
+      "supports": ["c150", "c151", "c154"],
+      "contradicts_or_leaves_open": ["c196", "c197", "c205"],
+      "note": "The current README installs Swarms, names gpt-5.4, and does not print Kai Gomez, example.pi, or a date. It repeats the 4% and 74% sentence and the page title says atleast 70%."
+    }
+  ]
+}
