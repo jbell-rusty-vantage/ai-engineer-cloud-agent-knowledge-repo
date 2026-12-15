@@ -1,0 +1,321 @@
+{
+  "video_id": "wpOA-UXynoM",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query": "Eno Reyes Factory CTO",
+    "mcp_http_status": 432,
+    "mcp_retried": false,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_sent": "Eno Reyes Factory CTO",
+    "https_body": {
+      "query": "Eno Reyes Factory CTO",
+      "max_results": 5,
+      "search_depth": "advanced"
+    },
+    "https_http_status": 432,
+    "https_retried": false,
+    "https_result_file": "artifacts/runs/8cde55f5-664a-40a3-befa-a5653fa0d393/intake/tavily/eno-reyes-factory.json",
+    "further_queries_sent": false
+  },
+  "speaker_self_identification": {
+    "eno_states_own_name": false,
+    "eno_states_title": false,
+    "eno_states_hugging_face": false,
+    "eno_states_microsoft": false,
+    "introducer_states_name": "Eno Reyes",
+    "introducer_states_title": "co-founder and CTO at Factory",
+    "introducer_states_previous_work": "machine learning and software engineering at Hugging Face and Microsoft",
+    "microsoft_division_in_introducer_sentence": null,
+    "email_as_heard": "eno@factory.ai",
+    "role_as_heard": "engineer, deployed"
+  },
+  "not_in_recording": [
+    "papers",
+    "libraries",
+    "repositories",
+    "named models",
+    "protocols",
+    "benchmarks",
+    "EY",
+    "Comarch",
+    "Blackstone",
+    "Adyen",
+    "Wipro",
+    "Groq",
+    "Chainguard",
+    "You.com",
+    "Podium",
+    "NVIDIA",
+    "Adobe",
+    "Palo Alto Networks",
+    "Factory 2.0",
+    "funding totals",
+    "valuation",
+    "employee counts",
+    "Khosla Ventures",
+    "Series C",
+    "SOC 2",
+    "ISO 42001",
+    "GDPR",
+    "Droid Computers",
+    "Factory Desktop App"
+  ],
+  "packet_customer_leads_not_equated": [
+    {"name": "EY", "url": "https://www.ey.com/", "status": "lead"},
+    {"name": "EY", "url": "https://factory.ai/case-studies/ey", "status": "lead"},
+    {"name": "Comarch", "url": "https://www.comarch.com/", "status": "lead"},
+    {"name": "Comarch", "url": "https://www.linkedin.com/posts/factory-hq_see-how-comarch-is-building-its-own-software-activity-7488600951604330496-yeyp", "status": "lead"}
+  ],
+  "entities": [
+    {
+      "id": "p-eno-reyes",
+      "kind": "person",
+      "name_as_heard": null,
+      "name_as_printed": "Eno Reyes",
+      "name_basis": "The introducer says Eno Reyes. The catalog title prints Eno Reyes. Eno does not say his name.",
+      "title_as_heard_from_eno": null,
+      "title_as_said_by_introducer": "co-founder and CTO",
+      "email_as_heard": "eno@factory.ai",
+      "role_as_heard": "engineer, deployed",
+      "role_basis": "He says the careers-page role is called engineer, deployed. He does not apply that string to himself as a title.",
+      "organization": "Factory",
+      "division": null,
+      "says_hugging_face": false,
+      "says_microsoft": false,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {
+          "url": "https://www.linkedin.com/in/enoreyes",
+          "status": "lead",
+          "note": "August packet LinkedIn URL. Not opened."
+        }
+      ],
+      "search": "MCP tavily_search for \"Eno Reyes Factory CTO\" returned HTTP 432 and was not retried. HTTPS POST https://api.tavily.com/search for the same query returned HTTP 432 and was not retried. Result file artifacts/runs/8cde55f5-664a-40a3-befa-a5653fa0d393/intake/tavily/eno-reyes-factory.json. No page was opened."
+    },
+    {
+      "id": "o-factory",
+      "kind": "organization",
+      "name_as_heard": "Factory",
+      "name_as_printed": "Factory",
+      "also_printed_in_an_earlier_title": "Factory AI",
+      "division": null,
+      "division_basis": "This talk is about Factory. The introducer and Eno say Factory. Catalog organization cell is Factory. The earlier title ShuJ_CN6zr4 prints Factory AI and the organization cell on that row is still Factory. That title was not treated as a separate division.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://factory.ai/", "status": "lead"},
+        {"url": "https://factory.ai/enterprise", "status": "lead"},
+        {"url": "https://factory.ai/company", "status": "lead"},
+        {"url": "https://factory.ai/news/series-c", "status": "lead"},
+        {"url": "https://factory.ai/news/software-factory", "status": "lead"}
+      ],
+      "search": "No second Tavily query was sent after HTTP 432. Packet URLs stay leads. They were not opened. The recording does not say Factory 2.0, funding, valuation, or employee counts."
+    },
+    {
+      "id": "o-palantir",
+      "kind": "organization",
+      "name_as_heard": "Palantir",
+      "heard_by": ["introducer", "Eno"],
+      "heard_role": "Historical origin of forward deployed engineering. The introducer says Palantir pioneered embedding software engineers in customer organizations. Eno discusses nuances in the Palantir-era playbook.",
+      "name_as_printed": null,
+      "organization": "Palantir",
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No Palantir query was sent after HTTP 432. No packet URL for Palantir was present in the August organization or technology files. Catalog organization cell Palantir Technologies on KwhgfwOSToQ was not equated to this mention."
+    },
+    {
+      "id": "o-hugging-face",
+      "kind": "organization",
+      "name_as_heard": "Hugging Face",
+      "heard_by": ["introducer"],
+      "heard_role": "Previous machine-learning and software-engineering employer in the introducer's sentence. Eno does not say Hugging Face.",
+      "name_as_printed": "Hugging Face",
+      "organization": "Hugging Face",
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No Hugging Face query was sent after HTTP 432. This talk is about Factory. Merve Noyan was not merged with Eno."
+    },
+    {
+      "id": "o-microsoft",
+      "kind": "organization",
+      "name_as_heard": "Microsoft",
+      "heard_by": ["introducer"],
+      "heard_role": "Previous machine-learning and software-engineering employer in the introducer's sentence. Eno does not say Microsoft.",
+      "name_as_printed": "Microsoft",
+      "organization": "Microsoft",
+      "division": null,
+      "division_basis": "The introducer's sentence names Microsoft and no division. Azure is not this mention. VS Code is not this mention.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No Microsoft query was sent after HTTP 432. This talk is about Factory."
+    },
+    {
+      "id": "o-introducer-track",
+      "kind": "organization",
+      "name_as_heard": "OpenAI, Anthropic, Google DeepMind, Cursor, Ramp, Decagon",
+      "heard_by": ["introducer"],
+      "heard_role": "The introducer names OpenAI, Anthropic, and Google DeepMind as companies building teams he calls FTE teams, and Anthropic, Cursor, Factory, Ramp, and Decagon as sources of speakers on the track. Eno does not say these names.",
+      "name_as_printed": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No query was sent for these names after HTTP 432. They were not equated to Factory customers or to Eno's employers. Google DeepMind was not treated as Google."
+    },
+    {
+      "id": "prod-droid",
+      "kind": "product",
+      "name_as_heard": "Droid",
+      "also_heard": ["the droid harness", "the hardness that we build"],
+      "name_as_printed": "Droid",
+      "heard_features": [
+        "model independence",
+        "access to data that flows in and out",
+        "centralized governance at the enterprise layer",
+        "air gap",
+        "enterprise controls",
+        "workflows",
+        "observability tools",
+        "cost controls",
+        "auto model routing"
+      ],
+      "organization": "Factory",
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://factory.ai/product/droids", "status": "lead"},
+        {"url": "https://docs.factory.ai/enterprise", "status": "lead"},
+        {"url": "https://docs.factory.ai/", "status": "lead"}
+      ],
+      "search": "No Droid query was sent after HTTP 432. Packet URLs were not opened. The one transcript token \"hardness\" sits beside the Droid sentence. Later he says the droid harness. No repository was named or opened."
+    },
+    {
+      "id": "prod-missions",
+      "kind": "product",
+      "name_as_heard": "missions",
+      "name_as_printed": "Missions",
+      "heard_role": "A long-running harness for extremely difficult knowledge-work problems that can be validated. Human involvement is concentrated at planning. Completion has to be verifiable.",
+      "organization": "Factory",
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://docs.factory.ai/", "status": "lead"},
+        {"url": "https://factory.ai/news/software-factory", "status": "lead"},
+        {"url": "https://factory.ai/news/series-c", "status": "lead"}
+      ],
+      "search": "No Missions query was sent after HTTP 432. Packet URLs were not opened. The recording does not tie Missions to a named customer, a paper, or a repository."
+    },
+    {
+      "id": "prod-software-factory",
+      "kind": "product",
+      "name_as_heard": "software factory",
+      "name_as_printed": "Software Factory",
+      "heard_role": "Building blocks customers use to run a loop from outside signals through triage, plans, code changes, validation, and deploy, so the signal-to-deploy flow is not interrupted by a person. He says it is built, not bought.",
+      "organization": "Factory",
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://factory.ai/product/software-factory", "status": "lead"},
+        {"url": "https://factory.ai/news/software-factory", "status": "lead"}
+      ],
+      "search": "No software-factory query was sent after HTTP 432. The recording does not say Factory 2.0. Packet URLs were not opened."
+    },
+    {
+      "id": "prod-legal-droid",
+      "kind": "product",
+      "name_as_heard": "legal droid",
+      "name_as_printed": "Legal Droid",
+      "heard_role": "Factory's own legal workflow. He offers it as a contained internal tool that is effectively 100 percent autonomously maintained.",
+      "organization": "Factory",
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No Legal Droid query was sent after HTTP 432. The August taxonomy file's legal-and-compliance domain was not used as evidence. No page was opened."
+    },
+    {
+      "id": "cs-large-migrations",
+      "kind": "case_study",
+      "name_as_heard": "migrating 30, 40, 50 million plus line code bases fully autonomously",
+      "name_as_printed": null,
+      "customer": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "Unnamed example in the Missions stretch. Not equated to the equity-research example or to any packet customer. No page was opened."
+    },
+    {
+      "id": "cs-biomed-healthcare",
+      "kind": "case_study",
+      "name_as_heard": "advanced deep learning strategies around biomed and healthcare",
+      "name_as_printed": null,
+      "customer": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "Unnamed example, listed separately from the large-codebase migrations and from equity research. No page was opened."
+    },
+    {
+      "id": "cs-equity-research",
+      "kind": "case_study",
+      "name_as_heard": "financial institutions that optimize equity research",
+      "name_as_printed": null,
+      "customer": null,
+      "heard_work": "Build models of different equities, analyze and compare them, and a system that can then adjust or trade on those equities.",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "Unnamed example. Kept separate from the 30, 40, and 50 million line migration example. Not equated to a packet customer. No page was opened."
+    },
+    {
+      "id": "cs-factory-codebase",
+      "kind": "case_study",
+      "name_as_heard": "our own code base",
+      "name_as_printed": null,
+      "organization": "Factory",
+      "division": null,
+      "heard_figures": "Roughly 15 to 20 percent of what they call autonomy, and an autonomy ratio in the upper 80 percent. He defines that ratio as the ratio of actions done by humans to AI systems before interruption.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "Heard figures about Factory's own codebase. The maybe-87-percent line is a different, hypothetical ROI illustration and is not this figure. No page was opened."
+    },
+    {
+      "id": "illus-scale",
+      "kind": "illustration",
+      "name_as_heard": "45,000 people, maybe hundreds of thousands of engineers, maybe tens of thousands of code bases",
+      "name_as_printed": null,
+      "basis": "Hypothetical scale he gives for why the product has to self-assemble. Not a named customer's headcount.",
+      "canonical_url": null,
+      "url_status": "unresolved"
+    },
+    {
+      "id": "illus-roi",
+      "kind": "illustration",
+      "name_as_heard": "maybe 87% less likely to hit a bug",
+      "name_as_printed": null,
+      "basis": "Hypothetical ROI story for AI code review, AI QA, and AI security analysis, followed by a bug-rate change he leaves as X and a satisfaction change he leaves as Y. Not a measured result. Distinct from the upper-80-percent autonomy ratio.",
+      "canonical_url": null,
+      "url_status": "unresolved"
+    },
+    {
+      "id": "analogy-epcot",
+      "kind": "case_study",
+      "name_as_heard": "Walt Disney's Epcot",
+      "name_as_printed": "Epcot",
+      "heard_role": "Analogy. He says Disney wanted a master-planned city of the future, that it became a theme park, and that later cities still used some of those ideas. He uses it for a codebase example that is ahead of an organization without becoming inapplicable.",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "Named in the recording as an analogy. No page was opened. He also cites the line that the future is here and is not evenly distributed, and he does not name an author."
+    }
+  ]
+}

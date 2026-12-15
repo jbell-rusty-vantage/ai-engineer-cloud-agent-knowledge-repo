@@ -1,0 +1,165 @@
+{
+  "video_id": "wpOA-UXynoM",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "8cde55f5-664a-40a3-befa-a5653fa0d393",
+  "package": "@factory/droid-sdk",
+  "library_id": "/websites/factory_ai",
+  "match": "library_id",
+  "setup_section_found": true,
+  "query": "@factory/droid-sdk npm install Node.js run import from @factory/droid-sdk/node createSession version 0.10.0",
+  "version": null,
+  "version_requested": "0.10.0",
+  "version_described": "current",
+  "version_note": "/websites/factory_ai has no indexed documentation for version 0.10.0; current documentation is served instead. The install and configuration sections do not name a release. versions on the search hit is an empty array.",
+  "section": "Install @factory/droid-sdk npm package",
+  "section_source": "https://docs.factory.com/sdk/typescript",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators for @factory/droid-sdk only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded. Search and context used the HTTPS API in knowledge/README.md. query-docs was not called on the MCP after the quota error. The key was not written.",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "@factory/droid-sdk",
+      "query": "npm install @factory/droid-sdk Node.js setup run from @factory/droid-sdk/node createSession version 0.10.0",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "type": "txt",
+      "tokens": 2500,
+      "http_status": 200
+    }
+  },
+  "search": {
+    "libraryName": "@factory/droid-sdk",
+    "query": "npm install @factory/droid-sdk Node.js setup run from @factory/droid-sdk/node createSession version 0.10.0",
+    "searchFilterApplied": false,
+    "selected_library_id": "/websites/factory_ai",
+    "selected_because": "The context call for this id returned the @factory/droid-sdk install section at https://docs.factory.com/sdk/typescript. The other search hit, /factory-ai/factory, returned Factory CLI install sections and did not name @factory/droid-sdk.",
+    "title": "Factory",
+    "description": "Factory is an AI development platform featuring the Droid CLI to automate engineering tasks and execute tool operations across projects.",
+    "branch": "_contextdev_",
+    "lastUpdateDate": "2026-11-19T11:08:43.133Z",
+    "state": "finalized",
+    "versions": []
+  },
+  "snippet_may_copy": [
+    {
+      "section": "Install @factory/droid-sdk npm package",
+      "source": "https://docs.factory.com/sdk/typescript",
+      "kind": "setup",
+      "version_described": "current",
+      "not_version": "0.10.0",
+      "snippet_may_copy": true,
+      "text": "Install the public npm package for the Factory Droid SDK. Requires Node.js 18 or later.\n\nnpm install @factory/droid-sdk"
+    },
+    {
+      "section": "Install and authenticate",
+      "source": "https://docs.factory.com/sdk/typescript",
+      "kind": "configuration",
+      "version_described": "current",
+      "not_version": "0.10.0",
+      "snippet_may_copy": true,
+      "text": "Install the public npm package:\n\nnpm install @factory/droid-sdk\n\nIf your code imports Zod for structured output or SDK MCP tools, use Zod 3:\n\nnpm install zod@^3.24.0\n\nImport Node.js APIs from `@factory/droid-sdk/node`. Browser and daemon clients are available from the root entrypoint, and the REST API client from `@factory/droid-sdk/api`. This guide covers the high-level public API; the exported TypeScript declarations define the complete compile-time API.\n\nThe SDK requires Node.js 18 or later.\n\nBy default, the SDK starts the `droid` CLI from `PATH`. Pass `execPath` to use a different `droid` executable.\n\nSet an API key:\n\nexport FACTORY_API_KEY=\"your-key\"\n\nThe SDK reads `FACTORY_API_KEY` from the process environment by default. You can also pass `apiKey` to `run()`, `createSession()`, or `resumeSession()`."
+    }
+  ],
+  "also_returned": [
+    {
+      "section": "createSession()",
+      "source": "https://docs.factory.com/sdk/typescript",
+      "kind": "code",
+      "version_described": "current",
+      "not_version": "0.10.0",
+      "snippet_may_copy": true,
+      "note": "Current docs page. The response does not name release 0.10.0. The same section lists modelId as required and also says to omit it to use the Droid default.",
+      "text": "Creates a new Droid session with the specified model configuration. The model ID must be a configured model ID or 'auto' for the Factory Router. Import createSession from @factory/droid-sdk/node. Returns a session object with methods stream(), close(), updateSettings(), and enterSpecMode()."
+    },
+    {
+      "section": "createSession(options?)",
+      "source": "https://docs.factory.com/sdk/typescript",
+      "kind": "code",
+      "version_described": "current",
+      "not_version": "0.10.0",
+      "snippet_may_copy": true,
+      "text": "Creates a new Droid session. This is a top-level function in the @factory/droid-sdk/node entrypoint. Signature createSession(options?). options is optional. Returns Promise<DroidSession>."
+    },
+    {
+      "section": "run(prompt, options?)",
+      "source": "https://docs.factory.com/sdk/typescript",
+      "kind": "code",
+      "version_described": "current",
+      "not_version": "0.10.0",
+      "snippet_may_copy": true,
+      "text": "Starts a Droid subprocess and runs a prompt, returning a terminal result. This is a top-level function in the @factory/droid-sdk/node entrypoint. Signature run(prompt, options?). prompt is required. options is optional. Returns Promise<DroidResult>."
+    }
+  ],
+  "not_the_sdk_match": {
+    "library_id": "/factory-ai/factory",
+    "title": "Factory",
+    "description": "Factory is an agent-native development platform powered by the Droid CLI, offering TypeScript and Python SDKs to automate development tasks.",
+    "branch": "main",
+    "lastUpdateDate": "2026-11-05T00:26:19.527Z",
+    "versions": [],
+    "query": "npm install @factory/droid-sdk Node.js setup run from @factory/droid-sdk/node version 0.10.0",
+    "version_parameter": "0.10.0",
+    "version_note": "/factory-ai/factory has no indexed documentation for version 0.10.0; current documentation is served instead.",
+    "setup_section_for_at_factory_droid_sdk": false,
+    "snippet_may_copy_as_sdk_0_10_0": false,
+    "reason": "Queried because the @factory/droid-sdk search returned this id. The sections are Factory CLI install for the droid package. Sources are blob/main. They do not name @factory/droid-sdk. One example names droid@0.174.0. That pin is the CLI example in current blob/main docs, not npm package @factory/droid-sdk at 0.10.0.",
+    "sections": [
+      {
+        "section": "Installation > Installing a specific version > npm",
+        "source": "https://github.com/factory-ai/factory/blob/main/docs/reference/cli-reference.mdx",
+        "version_named_in_example": "droid@0.174.0",
+        "version_described": "main",
+        "snippet_may_copy": false
+      },
+      {
+        "section": "Factory > Installation",
+        "source": "https://github.com/factory-ai/factory/blob/main/README.md",
+        "version_described": "main",
+        "snippet_may_copy": false,
+        "names": [
+          "curl -fsSL https://app.factory.ai/cli | sh",
+          "npm -g install droid"
+        ]
+      },
+      {
+        "section": "Install specific Droid version via npm",
+        "source": "https://github.com/factory-ai/factory/blob/main/docs/reference/cli-reference.mdx",
+        "version_named_in_example": "droid@0.174.0",
+        "version_described": "main",
+        "snippet_may_copy": false
+      },
+      {
+        "section": "Install Factory CLI via npm",
+        "source": "https://github.com/factory-ai/factory/blob/main/README.md",
+        "version_described": "main",
+        "snippet_may_copy": false
+      },
+      {
+        "section": "Start a Factory Session",
+        "source": "https://github.com/factory-ai/factory/blob/main/README.md",
+        "version_described": "main",
+        "snippet_may_copy": false
+      }
+    ]
+  },
+  "not_queried": [
+    {
+      "name": "curl -fsSL https://app.factory.ai/cli | sh",
+      "reason": "Captured install line is a URL, not a Context7 library id. It was not resolved. The same command appears inside the /factory-ai/factory blob/main README section above as CLI install, not as @factory/droid-sdk."
+    },
+    {
+      "name": "/install-code-review",
+      "repository": "Factory-AI/droid-action",
+      "reason": "Repository command named in captures. Not a docs library. Not resolved and not queried."
+    },
+    {
+      "library_id": "/ovachiever/droid-tings",
+      "title": "Droid Tings",
+      "reason": "A second search used libraryName droid-sdk-typescript, the captured repository name for the same npm package. The only hit was this skills collection. It is not @factory/droid-sdk. Docs were not queried."
+    }
+  ]
+}

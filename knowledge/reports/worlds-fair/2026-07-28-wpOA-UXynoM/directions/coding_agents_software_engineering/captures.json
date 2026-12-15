@@ -1,0 +1,258 @@
+{
+  "category_code": "coding_agents_software_engineering",
+  "video_id": "wpOA-UXynoM",
+  "firecrawl_conversation_id": "7c787ef8-62c7-491e-8021-492d221754ee",
+  "tool": "firecrawl_scrape",
+  "request": {
+    "formats": ["markdown"],
+    "onlyMainContent": true,
+    "maxAge": 0
+  },
+  "urls_failed": [],
+  "not_on_shortlist": {
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is coding_agents_software_engineering. No separate strategy, framework, or tooling capture was invented."
+  },
+  "earlier_talks": "None of these five pages identifies bjNYEc908oQ, iheWKg2Tkrk, or ShuJ_CN6zr4. They are not treated as the same source.",
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=wpOA-UXynoM",
+      "final_url": "https://www.youtube.com/watch?v=wpOA-UXynoM",
+      "http_or_tool_status": "200",
+      "output_file": "artifacts/runs/8cde55f5-664a-40a3-befa-a5653fa0d393/directions/coding_agents_software_engineering/captures/youtube.md",
+      "sha256": "6992d0a25f1543ab402ab4562284b92484f68f1ab68286aabbccef96ec5bd05c",
+      "title": "How Forward Deployed Engineering is done at Factory — Eno Reyes",
+      "publication_date": "2026-07-28",
+      "publication_date_locator": "Page header lines Uploaded at and Published at. Tool metadata datePublished is 2026-07-28T15:00:06-07:00.",
+      "locator_headings": [
+        "# How Forward Deployed Engineering is done at Factory — Eno Reyes",
+        "## Description",
+        "## Transcript"
+      ],
+      "thin": false,
+      "transcript_body_saved": false,
+      "page_states": [
+        "Under the page heading, the watch page says the video is public, uploaded by AI Engineer, published 2026-07-28, and 21:21 long.",
+        "Under ## Description, the page says forward deployed engineers sit at the tip of the product and pipe signals into how the agent, Droid, gets built.",
+        "Under ## Description, the page says the non-negotiable piece is a model-independent harness the customer owns, so traces and data stay theirs and Droid can run air-gapped.",
+        "Under ## Description, the page says Factory scores a codebase on how agent-ready it is, including linters, type checkers, and how much work an agent can finish and verify without a human.",
+        "Under ## Description, the page says the payoff shows up on jobs like migrating 30 to 50 million line equities systems at a bank.",
+        "Under ## Description, the timestamp list names chapters 'The autonomy maturity model', 'Making a codebase agent ready', 'Migrating 40 million line codebases', and 'Constrained autonomy and legal droid'. Those are chapter titles on this page, not a measured ratio."
+      ],
+      "absent_from_saved_description": [
+        "The saved ## Description does not state a 15-20 percent autonomy figure or an upper-80 percent autonomy ratio.",
+        "The saved ## Description does not define legal droid beyond the chapter title, and it does not include the email named in the assignment.",
+        "Firecrawl also returned a ## Transcript section. That body was not written into youtube.md and is not quoted here. This file cannot be cited for the wording of those spoken lines."
+      ],
+      "code_blocks": []
+    },
+    {
+      "url": "https://factory.ai/product/droids",
+      "final_url": "https://factory.com/product/droids",
+      "http_or_tool_status": "200",
+      "redirect_note": "Requested factory.ai. The tool reported final URL factory.com and statusCode 200.",
+      "output_file": "artifacts/runs/8cde55f5-664a-40a3-befa-a5653fa0d393/directions/coding_agents_software_engineering/captures/product-droids.md",
+      "sha256": "ef7788ca46755b180e20e28f0afd4f4e16f560f82b83d3023545b9a00b60f52e",
+      "title": "Factory Droids | AI Coding Agents",
+      "publication_date": null,
+      "locator_headings": [
+        "## One platform. Every workflow."
+      ],
+      "thin": true,
+      "page_states": [
+        "The page, above the only heading, says Droids take a natural-language task and plan, write, test, and ship code, in the terminal, IDE, browser, or Slack.",
+        "The label Install Factory CLI sits above a code span. The captured span is truncated and is not a complete install command.",
+        "Under ## One platform. Every workflow., the page says Droids keep knowledge across tools, names terminal, IDE, browser, Slack, Jira, and CLI, and says to begin in the IDE and expand from design docs to review automation.",
+        "The same heading includes a quote attributed on the page to Justin Ammerlaan, CTO, Tilt. The page does not define agent readiness."
+      ],
+      "absent_from_page": [
+        "Does not state 15-20 percent autonomy, an upper-80 percent autonomy ratio, legal droid, 30-50 million line migrations, or the email named in the assignment.",
+        "Does not identify earlier talks bjNYEc908oQ, iheWKg2Tkrk, or ShuJ_CN6zr4."
+      ],
+      "code_blocks": [
+        {
+          "heading": "Install Factory CLI",
+          "heading_kind": "text label, not an ATX heading",
+          "complete": false,
+          "note": "The captured command ends at https://app.factor. Do not treat it as runnable.",
+          "body": "> curl -fsSL https://app.factor"
+        }
+      ]
+    },
+    {
+      "url": "https://docs.factory.ai/",
+      "final_url": "https://docs.factory.com/",
+      "http_or_tool_status": "200",
+      "redirect_note": "Requested docs.factory.ai. The tool reported final URL docs.factory.com and statusCode 200.",
+      "output_file": "artifacts/runs/8cde55f5-664a-40a3-befa-a5653fa0d393/directions/coding_agents_software_engineering/captures/docs-index.md",
+      "sha256": "efbcf80eea39b64ef210414cc8ea7d6d06f88743c593539415a95c8548ef29d1",
+      "title": "Welcome to Factory",
+      "publication_date": null,
+      "locator_headings": [
+        "# Welcome to Factory",
+        "## Choose a path",
+        "## Start with a surface",
+        "## Explore the docs"
+      ],
+      "thin": false,
+      "install_curl_truncated": true,
+      "page_states": [
+        "Under # Welcome to Factory, the page says to install Droid, delegate a first task, and scale from a single session to an automated SDLC.",
+        "Under ## Choose a path, the page offers Ship Code Faster, Automate the Full SDLC (code review, QA, and documentation on autopilot), and Plan an Enterprise Rollout (deploy, secure, govern, and observe Droid).",
+        "Under ## Start with a surface, the page says Droid runs the same everywhere and lists desktop downloads for Mac Apple Silicon, Mac Intel, Windows x64, Windows ARM64, and a Linux script or .deb link.",
+        "Under ## Start with a surface, an image caption says the Droid CLI welcome screen shows the autonomy level, the model, and the prompt box. The page does not give a numeric autonomy ratio.",
+        "Under ## Start with a surface, the page says nothing to install for the browser path: cloud session sync and Droid Computers make sessions available at app.factory.ai.",
+        "Under ## Explore the docs, Platform Capabilities are listed as Missions, model independence, autonomy controls, and harness customization. Automations are listed as triage, code review, QA, docs, and incident response. Workstreams are an orchestrator that runs a team of agents in parallel."
+      ],
+      "absent_from_page": [
+        "Does not state 15-20 percent autonomy, an upper-80 percent autonomy ratio, legal droid, 30-50 million line migrations, or the email named in the assignment.",
+        "Does not identify earlier talks bjNYEc908oQ, iheWKg2Tkrk, or ShuJ_CN6zr4.",
+        "Does not define how agent readiness is scored. Autonomy appears as a CLI welcome-screen label and as the phrase autonomy controls."
+      ],
+      "code_blocks": [
+        {
+          "heading": "## Start with a surface",
+          "sublabel": "Run one command, then start `droid` in any repository.",
+          "complete": false,
+          "note": "The captured command ends at https://ap. Do not treat it as runnable.",
+          "body": "> curl -fsSL https://ap"
+        },
+        {
+          "heading": "## Start with a surface",
+          "sublabel": "Bash",
+          "complete": true,
+          "body": "npm install @factory/droid-sdk"
+        },
+        {
+          "heading": "## Start with a surface",
+          "sublabel": "TypeScript",
+          "complete": true,
+          "body": "import { run } from '@factory/droid-sdk/node';\n\nconst result = await run('Summarize this repository.');\nconsole.log(result.text);"
+        }
+      ]
+    },
+    {
+      "url": "https://github.com/Factory-AI/droid-code-review",
+      "final_url": "https://github.com/Factory-AI/droid-code-review",
+      "http_or_tool_status": "200",
+      "output_file": "artifacts/runs/8cde55f5-664a-40a3-befa-a5653fa0d393/directions/coding_agents_software_engineering/captures/droid-code-review-readme.md",
+      "sha256": "89d2bf699555f96829594923c8af5dd181cefea7ea875fb6413e7458e02872cd",
+      "title": "GitHub - Factory-AI/droid-code-review: Droid code review",
+      "publication_date": null,
+      "publication_date_note": "The page does not state a publication date. Under ## Latest commit it shows the commit date Aug 7, 2026.",
+      "locator_headings": [
+        "## Repository navigation",
+        "## Latest commit",
+        "## History",
+        "## Folders and files",
+        "## Repository files README",
+        "# Factory Droid Review"
+      ],
+      "owner_repo": "Factory-AI/droid-code-review",
+      "default_branch": "main",
+      "default_branch_locator": "Links under ## History and ## Folders and files use /commits/main/ and /blob/main/.",
+      "commit_sha": "fa58733ee0cdfbde5bc81f01260b1314330afceb",
+      "commit_sha_locator": "## Latest commit. The page also prints the short form fa58733 and the date Aug 7, 2026. Message: docs: soften deprecation notice (#17).",
+      "commit_sha_note": "This SHA is the latest commit the page itself shows. It was not looked up from an API.",
+      "tag": null,
+      "tag_note": "The page says 2 Tags and links to the tags page. It does not print a tag name. tag is null.",
+      "other_commit_shas_shown_on_file_rows": [
+        {
+          "path": "LICENSE",
+          "commit_sha": "faaa6a4998a969858ad8c710358f44ecfebbc0ea",
+          "date_shown": "Oct 20, 2025",
+          "message": "feat: Review Droid"
+        },
+        {
+          "path": "action.yml",
+          "commit_sha": "3d3c24d5def30e51b3ffb5844fb1c0595a3a974c",
+          "date_shown": "Nov 7, 2025",
+          "message": "fix: cleanup (#15)"
+        }
+      ],
+      "page_states": [
+        "Under # Factory Droid Review, the README says this is an AI-powered code review GitHub Action using Factory's Droid to analyze code changes and identify critical issues.",
+        "Under # Factory Droid Review, the README says the action is deprecated in favor of Factory-AI/droid-action and to use droid-action for new integrations. That repository URL was not on the shortlist and was not fetched.",
+        "The captured README has no install steps and no code block. The saved markdown ends at the deprecation note."
+      ],
+      "absent_from_page": [
+        "Does not state 15-20 percent autonomy, an upper-80 percent autonomy ratio, legal droid, 30-50 million line migrations, or the email named in the assignment.",
+        "Does not mention agent readiness.",
+        "Does not identify earlier talks bjNYEc908oQ, iheWKg2Tkrk, or ShuJ_CN6zr4."
+      ],
+      "code_blocks": []
+    },
+    {
+      "url": "https://github.com/Factory-AI/droid-sdk-python",
+      "final_url": "https://github.com/Factory-AI/droid-sdk-python",
+      "http_or_tool_status": "200",
+      "output_file": "artifacts/runs/8cde55f5-664a-40a3-befa-a5653fa0d393/directions/coding_agents_software_engineering/captures/droid-sdk-python-readme.md",
+      "sha256": "964be90e59ff48b6f01c9312b1b5aef2ce1e22a9700f1aa5876c02ef215d7e45",
+      "title": "GitHub - Factory-AI/droid-sdk-python",
+      "publication_date": null,
+      "locator_headings": [
+        "# Factory Droid SDK for Python",
+        "## Install and authenticate",
+        "## One turn or a conversation",
+        "## Results, errors, and typing",
+        "## Structured output and attachments",
+        "## Discover available models",
+        "## Interactions and controls",
+        "## SDK attribution",
+        "## Custom system prompts",
+        "## Resume and replacement ownership",
+        "## MCP and custom runtime",
+        "## Saved sessions and examples",
+        "## Limitations"
+      ],
+      "owner_repo": "Factory-AI/droid-sdk-python",
+      "default_branch": "main",
+      "default_branch_locator": "The LICENSE link at the end of the README uses /blob/main/LICENSE. The capture has no branch selector and no commit header.",
+      "commit_sha": null,
+      "commit_sha_note": "The saved page does not show a commit SHA or a tag name. commit_sha is null. No SHA was looked up.",
+      "tag": null,
+      "example_path_named_on_page": "examples/",
+      "example_path_fetched": false,
+      "example_path_note": "Under ## Saved sessions and examples the README says runnable examples are under examples/. The scout did not name a file URL, so that path was not fetched.",
+      "page_states": [
+        "Under # Factory Droid SDK for Python, the README says this is an async Python 3.10+ SDK for local Factory Droid sessions.",
+        "Under ## Install and authenticate, it says to pip install droid-sdk, use an authenticated local Droid CLI session or set FACTORY_API_KEY, and that the droid executable must be on PATH. Keys are passed through the child process environment, never command arguments.",
+        "Under ## Interactions and controls, SessionConfig and update_settings() support model, reasoning, mode, autonomy, tags, and four native-tool controls. model=\"auto\" selects the Factory Router. Autonomy here is a setting name, not a measured ratio.",
+        "Under ## Limitations, the README lists local droid subprocesses only, asyncio only, one active turn per session, hooks remaining file-configured, and image URLs unsupported.",
+        "Under ## Saved sessions and examples, the README points at https://docs.factory.ai/sdk/python for the command matrix. That docs URL was not on the shortlist and was not fetched."
+      ],
+      "absent_from_page": [
+        "Does not state 15-20 percent autonomy, an upper-80 percent autonomy ratio, legal droid, 30-50 million line migrations, or the email named in the assignment.",
+        "Does not mention agent readiness.",
+        "Does not identify earlier talks bjNYEc908oQ, iheWKg2Tkrk, or ShuJ_CN6zr4.",
+        "Does not show a commit SHA."
+      ],
+      "code_blocks": [
+        {
+          "heading": "## Install and authenticate",
+          "complete": true,
+          "body": "pip install droid-sdk"
+        },
+        {
+          "heading": "## One turn or a conversation",
+          "sublabel": "Use `run()` for one turn",
+          "complete": true,
+          "body": "import asyncio\nfrom droid_sdk import run\n\nasync def main() -> None:\n    result = await run(\"Summarize this repository.\", timeout=60)\n    print(result.text if result.success else result.subtype)\n\nasyncio.run(main())"
+        },
+        {
+          "heading": "## One turn or a conversation",
+          "sublabel": "Use `Session` for shared history and operations",
+          "complete": true,
+          "body": "import asyncio\n\nfrom droid_sdk import AssistantMessage, Session\n\nasync def main() -> None:\n    async with Session() as session:\n        async with session.stream(\"What does this project do?\") as stream:\n            async for event in stream:\n                if isinstance(event, AssistantMessage):\n                    print(event.text)\n        print(stream.result.subtype, session.id)\n\nasyncio.run(main())"
+        },
+        {
+          "heading": "## MCP and custom runtime",
+          "complete": true,
+          "inline_before_fence": "pip install \"droid-sdk[mcp]\"",
+          "body": "from droid_sdk import SessionConfig\nfrom droid_sdk.mcp import create_sdk_mcp_server, tool\n\n@tool(\"lookup\", \"Look up a local value.\")\ndef lookup(key: str) -> str:\n    return f\"value:{key}\"\n\nserver = create_sdk_mcp_server(\"local-tools\", [lookup])\nconfig = SessionConfig(mcp_servers=[server])"
+        }
+      ]
+    }
+  ]
+}

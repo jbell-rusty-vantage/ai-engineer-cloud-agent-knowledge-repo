@@ -1,0 +1,390 @@
+{
+  "video_id": "wpOA-UXynoM",
+  "category_code": "agent_architecture_harnesses",
+  "company": "Factory",
+  "division": null,
+  "paper": {
+    "status": "insufficient",
+    "arxiv_id": null,
+    "note": "No arXiv URL was on the shortlist. None of the captured pages is a paper."
+  },
+  "failures": [],
+  "docs_factory_ai_enterprise_404": false,
+  "notes": {
+    "strategy": "strategy.md",
+    "framework": "framework.md",
+    "tools": "tools.md"
+  },
+  "captures": [
+    {
+      "url": "https://docs.factory.ai/enterprise",
+      "status": 200,
+      "output_file": "captures/docs-enterprise.md",
+      "sha256": "f0aed1b0f8a62e9453aeea55a207d6129bbaea95e99eae8d0a7307a00b27dbe0",
+      "title": "Factory for Enterprise",
+      "publication_date": null,
+      "locator_headings": [
+        {
+          "heading": "Factory for Enterprise",
+          "anchor": null
+        },
+        {
+          "heading": "Enterprise playbook",
+          "anchor": "https://docs.factory.com/enterprise#enterprise-playbook"
+        },
+        {
+          "heading": "Core model",
+          "anchor": "https://docs.factory.com/enterprise#core-model"
+        },
+        {
+          "heading": "Trust",
+          "anchor": "https://docs.factory.com/enterprise#trust"
+        }
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "note": "HTTP 200. Did not 404. Firecrawl followed the page to the final_url. That final_url is the scrape metadata url, not a guessed replacement path.",
+      "final_url": "https://docs.factory.com/enterprise"
+    },
+    {
+      "url": "https://factory.ai/enterprise",
+      "status": 200,
+      "output_file": "captures/factory-enterprise.md",
+      "sha256": "36d25a58a91778aacd92123348755887c6026a3cc7aada2a1ff1215fc8ef108e",
+      "title": "Factory Enterprise | Agent-Native Development",
+      "publication_date": null,
+      "locator_headings": [
+        {
+          "heading": "Built for large enterprises",
+          "anchor": null
+        },
+        {
+          "heading": "Customer case studies",
+          "anchor": null
+        },
+        {
+          "heading": "Native Integrations",
+          "anchor": null
+        },
+        {
+          "heading": "Industry-grade security and compliance",
+          "anchor": null
+        },
+        {
+          "heading": "Plan your enterprise AI rollout",
+          "anchor": null
+        },
+        {
+          "heading": "Self-hosted AI agents: who runs the control plane",
+          "anchor": "https://factory.com/articles/self-hosted-ai-agents"
+        },
+        {
+          "heading": "AI code data residency: where your code really goes",
+          "anchor": "https://factory.com/articles/ai-code-data-residency"
+        }
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "note": "HTTP 200. Firecrawl followed the page to the final_url.",
+      "final_url": "https://factory.com/enterprise"
+    },
+    {
+      "url": "https://factory.ai/product/software-factory",
+      "status": 200,
+      "output_file": "captures/product-software-factory.md",
+      "sha256": "c385a3ef1921d48554b46226ddcda5010587d9d3817654952b0ff4926716cbea",
+      "title": "Software Factory | Factory",
+      "publication_date": null,
+      "locator_headings": [
+        {
+          "heading": "Model Routing",
+          "anchor": null
+        },
+        {
+          "heading": "Across the SDLC",
+          "anchor": null
+        },
+        {
+          "heading": "Sovereign Deployment",
+          "anchor": null
+        },
+        {
+          "heading": "The parts of the Software Factory.",
+          "anchor": null
+        },
+        {
+          "heading": "The execution core of the Software Factory.",
+          "anchor": null
+        },
+        {
+          "heading": "Twelve starting points. Each one is a Droid on a schedule.",
+          "anchor": null
+        },
+        {
+          "heading": "Measure outcomes, not tokens.",
+          "anchor": null
+        },
+        {
+          "heading": "Real-world results.",
+          "anchor": null
+        },
+        {
+          "heading": "Start anywhere. Connect everything.",
+          "anchor": null
+        }
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "note": "HTTP 200. Firecrawl followed the page to the final_url.",
+      "final_url": "https://factory.com/product/software-factory"
+    },
+    {
+      "url": "https://docs.factory.ai/",
+      "status": 200,
+      "output_file": "captures/docs-index.md",
+      "sha256": "84dfe6cbd19ab196d100dda4d0ea14e6f8c6374a943059b33b40a9f976156959",
+      "title": "Welcome to Factory",
+      "publication_date": null,
+      "locator_headings": [
+        {
+          "heading": "Welcome to Factory",
+          "anchor": null
+        },
+        {
+          "heading": "Choose a path",
+          "anchor": "https://docs.factory.com/#choose-a-path"
+        },
+        {
+          "heading": "Start with a surface",
+          "anchor": "https://docs.factory.com/#start-with-a-surface"
+        },
+        {
+          "heading": "Explore the docs",
+          "anchor": "https://docs.factory.com/#explore-the-docs"
+        }
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "note": "HTTP 200. Saved markdown is a second scrape of this same URL with waitFor 3000. The first scrape cut the CLI install line to `> curl -fsSL https://app`. The saved file contains `> curl -fsSL https://app.factory.ai/cli | sh`. Final URL is the scrape metadata url.",
+      "final_url": "https://docs.factory.com/"
+    },
+    {
+      "url": "https://github.com/Factory-AI/droid-sdk-typescript",
+      "status": 200,
+      "output_file": "captures/droid-sdk-typescript-readme.md",
+      "sha256": "54942c1414c7ab9bc9a1f6e6b2da533ed6f42a4695799bbea3f68e5aa9ac3530",
+      "title": "GitHub - Factory-AI/droid-sdk-typescript \u00b7 GitHub",
+      "publication_date": null,
+      "locator_headings": [
+        {
+          "heading": "@factory/droid-sdk",
+          "anchor": "https://github.com/Factory-AI/droid-sdk-typescript#factorydroid-sdk"
+        },
+        {
+          "heading": "Installation",
+          "anchor": "https://github.com/Factory-AI/droid-sdk-typescript#installation"
+        },
+        {
+          "heading": "Entrypoints",
+          "anchor": "https://github.com/Factory-AI/droid-sdk-typescript#entrypoints"
+        },
+        {
+          "heading": "Quick start",
+          "anchor": "https://github.com/Factory-AI/droid-sdk-typescript#quick-start"
+        },
+        {
+          "heading": "Documentation",
+          "anchor": "https://github.com/Factory-AI/droid-sdk-typescript#documentation"
+        },
+        {
+          "heading": "Browser security",
+          "anchor": "https://github.com/Factory-AI/droid-sdk-typescript#browser-security"
+        },
+        {
+          "heading": "Verify the examples",
+          "anchor": "https://github.com/Factory-AI/droid-sdk-typescript#verify-the-examples"
+        },
+        {
+          "heading": "License",
+          "anchor": "https://github.com/Factory-AI/droid-sdk-typescript#license"
+        }
+      ],
+      "owner_repo": "Factory-AI/droid-sdk-typescript",
+      "commit_sha": null,
+      "note": "The README markdown does not show a repository commit SHA. Documentation links use blob/main. HTML release metadata is identical on both GitHub pages and is not a repository commit, so it is not recorded as commit_sha. Scout recorded named_in_recording false.",
+      "final_url": "https://github.com/Factory-AI/droid-sdk-typescript",
+      "version_stated": "0.10.0",
+      "refs_shown": [
+        "blob/main"
+      ],
+      "named_paths_not_fetched": [
+        "docs/typescript-sdk-reference.md",
+        "examples/node",
+        "examples/browser",
+        "examples/node/daemon-session.ts",
+        "examples/node/mission.ts",
+        "examples/node/start-workstream.ts",
+        "scripts/run-examples.mjs"
+      ]
+    },
+    {
+      "url": "https://github.com/Factory-AI/droid-action",
+      "status": 200,
+      "output_file": "captures/droid-action-readme.md",
+      "sha256": "bd555cf568aa163706293fd179f248d7ddaa28868cab4c4e3d4516b0cdbaaf33",
+      "title": "GitHub - Factory-AI/droid-action: Factory's Droid actions \u00b7 GitHub",
+      "publication_date": null,
+      "locator_headings": [
+        {
+          "heading": "Droid Actions for GitHub",
+          "anchor": "https://github.com/Factory-AI/droid-action#droid-actions-for-github"
+        },
+        {
+          "heading": "CI Steward",
+          "anchor": "https://github.com/Factory-AI/droid-action#ci-steward"
+        },
+        {
+          "heading": "Trust boundary",
+          "anchor": "https://github.com/Factory-AI/droid-action#trust-boundary"
+        },
+        {
+          "heading": "What Happens When You Tag `@droid`",
+          "anchor": "https://github.com/Factory-AI/droid-action#what-happens-when-you-tag-droid"
+        },
+        {
+          "heading": "Installation",
+          "anchor": "https://github.com/Factory-AI/droid-action#installation"
+        },
+        {
+          "heading": "Quick Setup with `/install-code-review` (Recommended)",
+          "anchor": "https://github.com/Factory-AI/droid-action#quick-setup-with-install-code-review-recommended"
+        },
+        {
+          "heading": "GitLab",
+          "anchor": "https://github.com/Factory-AI/droid-action#gitlab"
+        },
+        {
+          "heading": "Bitbucket",
+          "anchor": "https://github.com/Factory-AI/droid-action#bitbucket"
+        },
+        {
+          "heading": "Azure DevOps",
+          "anchor": "https://github.com/Factory-AI/droid-action#azure-devops"
+        },
+        {
+          "heading": "Manual Setup",
+          "anchor": "https://github.com/Factory-AI/droid-action#manual-setup"
+        },
+        {
+          "heading": "Setup",
+          "anchor": "https://github.com/Factory-AI/droid-action#setup"
+        },
+        {
+          "heading": "Using the Commands",
+          "anchor": "https://github.com/Factory-AI/droid-action#using-the-commands"
+        },
+        {
+          "heading": "`@droid fill`",
+          "anchor": "https://github.com/Factory-AI/droid-action#droid-fill"
+        },
+        {
+          "heading": "`@droid review`",
+          "anchor": "https://github.com/Factory-AI/droid-action#droid-review"
+        },
+        {
+          "heading": "`@droid fix`",
+          "anchor": "https://github.com/Factory-AI/droid-action#droid-fix"
+        },
+        {
+          "heading": "Review UX and visible defaults",
+          "anchor": "https://github.com/Factory-AI/droid-action#review-ux-and-visible-defaults"
+        },
+        {
+          "heading": "`@droid security`",
+          "anchor": "https://github.com/Factory-AI/droid-action#droid-security"
+        },
+        {
+          "heading": "`@droid security --full`",
+          "anchor": "https://github.com/Factory-AI/droid-action#droid-security---full"
+        },
+        {
+          "heading": "Enabling automatic security review",
+          "anchor": "https://github.com/Factory-AI/droid-action#enabling-automatic-security-review"
+        },
+        {
+          "heading": "Scheduling full-repo scans",
+          "anchor": "https://github.com/Factory-AI/droid-action#scheduling-full-repo-scans"
+        },
+        {
+          "heading": "Authentication",
+          "anchor": "https://github.com/Factory-AI/droid-action#authentication"
+        },
+        {
+          "heading": "1. Factory API key (run Droid)",
+          "anchor": "https://github.com/Factory-AI/droid-action#1-factory-api-key-run-droid"
+        },
+        {
+          "heading": "2. GitHub access (post reviews)",
+          "anchor": "https://github.com/Factory-AI/droid-action#2-github-access-post-reviews"
+        },
+        {
+          "heading": "Configuration",
+          "anchor": "https://github.com/Factory-AI/droid-action#configuration"
+        },
+        {
+          "heading": "Core Inputs",
+          "anchor": "https://github.com/Factory-AI/droid-action#core-inputs"
+        },
+        {
+          "heading": "Review Configuration",
+          "anchor": "https://github.com/Factory-AI/droid-action#review-configuration"
+        },
+        {
+          "heading": "Review UX Inputs",
+          "anchor": "https://github.com/Factory-AI/droid-action#review-ux-inputs"
+        },
+        {
+          "heading": "Base-branch repository configuration",
+          "anchor": "https://github.com/Factory-AI/droid-action#base-branch-repository-configuration"
+        },
+        {
+          "heading": "Review Depth",
+          "anchor": "https://github.com/Factory-AI/droid-action#review-depth"
+        },
+        {
+          "heading": "Security Configuration",
+          "anchor": "https://github.com/Factory-AI/droid-action#security-configuration"
+        },
+        {
+          "heading": "Custom Review Guidelines",
+          "anchor": "https://github.com/Factory-AI/droid-action#custom-review-guidelines"
+        },
+        {
+          "heading": "Learning guidelines from past reviews",
+          "anchor": "https://github.com/Factory-AI/droid-action#learning-guidelines-from-past-reviews"
+        },
+        {
+          "heading": "Security Skills",
+          "anchor": "https://github.com/Factory-AI/droid-action#security-skills"
+        },
+        {
+          "heading": "Advanced: Model Overrides",
+          "anchor": "https://github.com/Factory-AI/droid-action#advanced-model-overrides"
+        },
+        {
+          "heading": "Troubleshooting & Support",
+          "anchor": "https://github.com/Factory-AI/droid-action#troubleshooting--support"
+        }
+      ],
+      "owner_repo": "Factory-AI/droid-action",
+      "commit_sha": null,
+      "note": "The README markdown does not show a repository commit SHA or a release tag name. It says release tags are signed and links blob/dev/docs/releasing.md, which was not fetched. Example workflows pin @main. In-repo doc links use blob/dev. HTML release metadata matches the other GitHub page and is not recorded as commit_sha. Scout recorded named_in_recording false.",
+      "final_url": "https://github.com/Factory-AI/droid-action",
+      "refs_shown": [
+        "blob/dev",
+        "Factory-AI/droid-action@main",
+        "ref: main"
+      ]
+    }
+  ]
+}
