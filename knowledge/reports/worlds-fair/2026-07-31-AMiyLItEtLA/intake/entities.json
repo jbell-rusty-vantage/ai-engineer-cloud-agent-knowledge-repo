@@ -1,0 +1,132 @@
+{
+  "video_id": "AMiyLItEtLA",
+  "people": [
+    {
+      "id": "p1",
+      "name": "Vaibhav",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Boundary",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/vaibhav-gupta",
+      "resolution": "resolved",
+      "tavily_query": "HTTPS Tavily returned HTTP 432. Parent opened the watch page, then the talk page it prints.",
+      "note": "The recording says My name is Vaibhav and does not say a surname, Boundary, or CEO. The watch page title is fighting slop with slop — Vaibhav Gupta, Boundary, and the description uses that full name for this video. The talk page links the speaker page. The speaker page says Conference affiliation: CEO · Boundary · 2026 and lists this video. The role executive is that page, not the recording."
+    },
+    {
+      "id": "p2",
+      "name": "Vaibhav Gupta",
+      "kind": "person",
+      "role": "executive",
+      "organization": "Boundary",
+      "division": null,
+      "canonical_url": "https://ai.engineer/speakers/vaibhav-gupta",
+      "resolution": "resolved",
+      "tavily_query": "HTTPS Tavily returned HTTP 432. Settled by the watch page and https://ai.engineer/speakers/vaibhav-gupta.",
+      "note": "Catalog name. Equated with spoken Vaibhav because the speaker page lists this video and the watch page uses the full name. Not equated with Vaibhav Page, Vaibhav Sisinty, or any other Gupta in the catalog."
+    },
+    {
+      "id": "p3",
+      "name": "Slop Sue",
+      "kind": "person",
+      "role": "other",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Slop Sue returned HTTP 432.",
+      "note": "Spoken mentor, called he. The talk page slide caption says a mock Slop Tzu quote. Those two spellings were not equated."
+    }
+  ],
+  "organizations": [
+    {
+      "id": "o1",
+      "name": "Boundary",
+      "kind": "organization",
+      "division": null,
+      "parent": null,
+      "canonical_url": "https://boundaryml.com/",
+      "resolution": "resolved",
+      "tavily_query": "Boundary BAML official site returned HTTP 432. The org page and the repository README name the site.",
+      "note": "Catalog organization. The recording does not say Boundary. The watch page description says At Boundary. https://ai.engineer/orgs/boundary says the company builds BAML and names Vaibhav Gupta, CEO. The root README says HQ in Seattle, WA. That city is the README, not the recording."
+    }
+  ],
+  "libraries": [
+    {
+      "id": "lib1",
+      "name": "baml",
+      "kind": "library",
+      "canonical_url": "https://developer.boundaryml.com/baml/get-started",
+      "resolution": "resolved",
+      "note": "Current get-started page prints brew install baml and baml toolchain use canary. Context7 library /boundaryml/baml version 0.218.1 documents cargo install baml-cli. Those are different commands."
+    }
+  ],
+  "repositories": [
+    {
+      "id": "repo1",
+      "name": "BoundaryML/baml",
+      "kind": "repository",
+      "canonical_url": "https://github.com/BoundaryML/baml",
+      "commit_sha": "7d83ec9d3a25fd4d56210e3df148bf6fe3fc174f",
+      "resolution": "resolved",
+      "note": "Default branch canary. Commit date 2026-12-14T22:36:24Z, after catalog published_on 2026-07-31. README.md is the programming-language README. README.v0.md is the prompting-language README. Apache-2.0 is the LICENSE file header and the GitHub license field."
+    }
+  ],
+  "papers": [],
+  "models": [
+    {
+      "id": "m1",
+      "name": "Claude",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "note": "Spoken as one tool engineers want, and as the transcript agents inspect. No model card was opened."
+    },
+    {
+      "id": "m2",
+      "name": "Codex",
+      "kind": "model",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "note": "Spoken as another tool. No product page was opened."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod1",
+      "name": "BAML",
+      "kind": "product",
+      "canonical_url": "https://www.boundaryml.com/",
+      "resolution": "resolved",
+      "note": "The recording says BAML programs, what BAML really can do, building BAML, and a partial C compiler in BAML. The root README expands the name to Basically A Made-up Language. The recording says basically going to be a made-up language and does not spell the expansion."
+    },
+    {
+      "id": "prod2",
+      "name": "Bemo",
+      "kind": "product",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "note": "Spoken only in the closing line, I work on Bemo. Not equated with BAML or Boundary."
+    },
+    {
+      "id": "prod3",
+      "name": "ML",
+      "kind": "product",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "note": "The cross-language stretch says ML, including the ML calculate function called from Python. Not renamed to BAML."
+    }
+  ],
+  "protocols": [],
+  "benchmarks": [],
+  "case_studies": [
+    {
+      "id": "c1",
+      "name": "partial C compiler in BAML",
+      "kind": "case_study",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "note": "The recording says one engineer built a partial C compiler purely in BAML just yesterday. No public write-up was opened."
+    }
+  ]
+}
