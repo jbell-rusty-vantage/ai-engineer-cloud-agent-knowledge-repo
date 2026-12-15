@@ -7,6 +7,13 @@ Cloud agents open this repository to research the frontier AI model ecosystem an
 
 The AI Engineer World's Fair remains one research path. It is no longer the only one.
 
+## Direction
+
+**2026-12-15.** This repository will be the GitHub repository that coding cloud agents (Codex, Claude Code and
+Cursor) use for knowledge work **for missions, for Knowledge Services**. Mission Control assigns the mission, and the
+knowledge the agent produces is for Knowledge Services. Neither connection is built yet. Until it is, agents run
+from recurring automations and commit report bundles, as described below.
+
 GitHub: [`jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo`](https://github.com/jbell-rusty-vantage/ai-engineer-cloud-agent-knowledge-repo) (public). Durable mission orchestration belongs to Mission Control, which is not connected yet. The schema authority remains [`ai-engineer-db-contract`](https://github.com/jbell-rusty-vantage/agent-engineer-db-contract). While that schema is in development, agents leave database tables unchanged and commit markdown reports plus structured files.
 
 - [Knowledge work](knowledge/README.md): tracks, report bundles, attribution, and tool reach. This is the default for a recurring automation.
