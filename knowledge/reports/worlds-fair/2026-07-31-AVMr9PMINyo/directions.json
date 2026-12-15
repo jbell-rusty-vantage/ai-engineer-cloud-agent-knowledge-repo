@@ -1,0 +1,58 @@
+{
+  "video_id": "AVMr9PMINyo",
+  "directions": [
+    {
+      "category_code": "inference_model_systems",
+      "question": "What do the Together AI serving post, the kernels-team post, and the MiniMax Sparse Attention paper and repository establish about writing kernels and managing KV cache for MiniMax M3?",
+      "entity_ids": [
+        "p2",
+        "o1",
+        "m1",
+        "prod1",
+        "paper1",
+        "repo-msa",
+        "c1"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do the MiniMax M3 blog and model page establish about multimodal training from scratch, RL environments for kernel and long-horizon tasks, and the self-evolution loop described for the 2.7 and M3 series?",
+      "entity_ids": [
+        "p4",
+        "o2",
+        "m1",
+        "m2",
+        "m4",
+        "paper2"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "Which of ParallelKernelBench, KernelBench, OSWorld, and SVG bench do the M3 blog or paper actually name, and what does each primary page establish?",
+      "entity_ids": [
+        "b1",
+        "b2",
+        "b3",
+        "b4",
+        "repo-pkb",
+        "repo-kernelbench",
+        "repo-osworld"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, framework, and tools do MiniMax and Together AI document for a model that builds its own harness and for serving agentic multi-turn workloads, and which division does each source name?",
+      "entity_ids": [
+        "p4",
+        "o2",
+        "p2",
+        "o1",
+        "m1"
+      ],
+      "depends_on": []
+    }
+  ]
+}

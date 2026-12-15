@@ -1,0 +1,315 @@
+{
+  "video_id": "AVMr9PMINyo",
+  "run_id": "b50fad5b-12d4-4cca-9007-3ab7dc511200",
+  "direction": "inference_model_systems",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. These pages do not establish a paper, a case study, revenue, or what the speaker said. ThunderKittens, vLLM, SGLang, and TensorRT were not queried. The kernels-team post was not used as a setup source.",
+  "libraries_without_context7_id": [
+    "MiniMax-AI/MSA",
+    "CuTe",
+    "CuTe-DSL"
+  ],
+  "libraries_without_context7_id_note": "MiniMax-AI/MSA has no Context7 library. A search for CuTe returned only Cute Framework, and a search for CuTe-DSL returned unrelated projects, so there is no Context7 id for NVIDIA CuTe or CuTe-DSL as its own library. nvidia-cutlass resolved to NVIDIA CUTLASS ids, and those were queried. CUTLASS and the CUDA Toolkit have Context7 ids.",
+  "lookup": {
+    "mcp": {
+      "namespace": "context7",
+      "tools": [
+        "resolve-library-id",
+        "query-docs"
+      ],
+      "result": "The context7 namespace is not connected in this session, so resolve-library-id and query-docs were not invoked as MCP tools. The response was not Monthly quota exceeded."
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "type": "txt",
+      "tokens": 2000,
+      "reason": "CONTEXT7_API_KEY is set. The HTTPS search and context endpoints in knowledge/README.md were used because the Context7 MCP namespace is not connected.",
+      "search_http_status": 200,
+      "context_http_status": 200,
+      "monthly_quota_exceeded": false,
+      "version_parameter": "omitted on every context call"
+    }
+  },
+  "readme_capture": {
+    "path": "artifacts/runs/b50fad5b-12d4-4cca-9007-3ab7dc511200/directions/inference_model_systems/captures/msa-readme.md",
+    "url": "https://github.com/MiniMax-AI/MSA",
+    "owner_repo": "MiniMax-AI/MSA",
+    "commit": "3418b9cf6811c501b75efb6a399c42713d65a8f8",
+    "branch": "main",
+    "date_page_states": "Dec 7, 2026",
+    "snippet_source": "Copy an MSA install or verify snippet from this capture. Context7 has no MiniMax-AI/MSA package.",
+    "install": {
+      "heading": "### Install",
+      "locator": "MiniMax-AI/MSA at commit 3418b9cf6811c501b75efb6a399c42713d65a8f8, heading ### Install, in captures/msa-readme.md",
+      "capture_text": "`git clone --recursive` so the CUTLASS submodule at `python/fmha_sm100/cutlass/` is present, then `pip install .`. The page says csrc kernels are JIT-compiled at first import."
+    },
+    "verify": {
+      "heading": "### Verify",
+      "locator": "MiniMax-AI/MSA at commit 3418b9cf6811c501b75efb6a399c42713d65a8f8, heading ### Verify, in captures/msa-readme.md",
+      "capture_text": "`python tests/smoke/test_sparse_topk_forced.py`. The page says the first run JIT-compiles `sparse_topk_select`."
+    },
+    "requirements": {
+      "heading": "### Requirements",
+      "locator": "MiniMax-AI/MSA at commit 3418b9cf6811c501b75efb6a399c42713d65a8f8, heading ### Requirements, in captures/msa-readme.md",
+      "capture_text": "GPU NVIDIA SM100. CUDA Toolkit with `nvcc` on `PATH` (or `CUDA_HOME` / `CUDA_PATH`). Python ≥ 3.10. OS Linux x86_64."
+    },
+    "cute_dsl_row": {
+      "heading": "## MSA stack table, row CuTe-DSL",
+      "locator": "MiniMax-AI/MSA at commit 3418b9cf6811c501b75efb6a399c42713d65a8f8, heading ## MSA, stack table row CuTe-DSL, in captures/msa-readme.md",
+      "capture_text": "CuTe-DSL path `python/fmha_sm100/cute/`. Full sparse attention (forward + paged FP8 decode, BF16 / FP8 / NVFP4 / FP4), compiled at runtime via `cute.compile`."
+    }
+  },
+  "libraries": [
+    {
+      "package": "MiniMax-AI/MSA",
+      "library_id": null,
+      "docs_lookup": "insufficient",
+      "query": "MiniMax MSA fmha_sm100 git clone recursive pip install",
+      "version": null,
+      "section": null,
+      "setup_text": null,
+      "snippet_may_copy_from_context7": false,
+      "snippet_may_copy_from_capture": true,
+      "snippet_locator": "captures/msa-readme.md headings ### Install and ### Verify at commit 3418b9cf6811c501b75efb6a399c42713d65a8f8",
+      "reason": "Search for libraryName MiniMax-AI/MSA and libraryName MSA returned other projects. None is the MiniMax-AI/MSA repository. query-docs was not called for those other projects."
+    },
+    {
+      "package": "CUTLASS",
+      "named_as": "git submodule at python/fmha_sm100/cutlass/",
+      "library_id": "/nvidia/cutlass",
+      "title": "CUTLASS",
+      "docs_lookup": "resolved",
+      "query": "How to install and build CUTLASS with CMake and the CUDA toolkit, including quickstart clone and requirements",
+      "follow_up_query": "Use CUTLASS as a git submodule header library include path and CMake setup",
+      "branch": "main",
+      "lastUpdateDate": "2026-11-01T22:30:19.309Z",
+      "versions_listed": [
+        "v4.3.6",
+        "v3.9.2",
+        "v4.2.2",
+        "v4.8.1",
+        "v2.11.0",
+        "v4.9.0"
+      ],
+      "version": null,
+      "version_note": "The context call omitted a version. The section a snippet may copy cites https://github.com/nvidia/cutlass/blob/main/README.md and does not name v4.3.6, v3.9.2, v4.2.2, v4.8.1, v2.11.0, or v4.9.0.",
+      "section": "Building CUTLASS",
+      "source": "https://github.com/nvidia/cutlass/blob/main/README.md",
+      "snippet_may_copy": true,
+      "setup_text": "CUTLASS is a header-only template library and does not need to be built to be used by other projects. Client applications should target CUTLASS's `include/` directory in their include paths.",
+      "setup_text_note": "This is the Context7 section for using CUTLASS from another project. It does not name the MSA submodule path python/fmha_sm100/cutlass/. The MSA clone and pip install lines stay on the README capture.",
+      "also_returned": [
+        {
+          "section": "Create build directory and configure CMake with CUTLASS_NVCC_ARCHS",
+          "source": "https://github.com/nvidia/cutlass/blob/main/README.md",
+          "version": null,
+          "snippet_may_copy": true,
+          "snippet_limit": "This section builds CUTLASS's own tree and sets CUTLASS_NVCC_ARCHS=80 for Ampere. It is not the SM100 requirement in the MSA README.",
+          "setup_text": "Run CMake from a build directory inside the CUTLASS project. Set CUTLASS_NVCC_ARCHS to limit target architectures and reduce compile time; the example compiles for Ampere (80).\n\n$ mkdir build && cd build\n\n$ cmake .. -DCUTLASS_NVCC_ARCHS=80               # compiles for NVIDIA's Ampere Architecture"
+        },
+        {
+          "section": "Building CUTLASS",
+          "source": "https://github.com/nvidia/cutlass/wiki/Building-CUTLASS",
+          "version": null,
+          "snippet_may_copy": true,
+          "setup_text": "CUTLASS unit tests, examples, and utilities can be build with CMake starting version 3.12. Make sure the `CUDACXX` environment variable points to NVCC in the CUDA Toolkit installed on your system.\n\nCreate a build directory within the CUTLASS project, then run CMake. By default CUTLASS will build kernels for CUDA architecture versions 5.0, 6.0, 6.1, 7.0, 7.5, 8.0, and 8.6. To reduce compile time you can specify the architectures to build CUTLASS for by changing the CMake configuration setting `CUTLASS_NVCC_ARCHS`."
+        },
+        {
+          "section": "Set CUDACXX environment variable",
+          "source": "https://github.com/nvidia/cutlass/wiki/Building-CUTLASS",
+          "version": null,
+          "snippet_may_copy": true,
+          "setup_text": "Points CMake to the NVCC compiler located in your CUDA Toolkit installation path. Required before configuring and building CUTLASS tests or examples.\n\n$ export CUDACXX=${CUDA_INSTALL_PATH}/bin/nvcc"
+        }
+      ]
+    },
+    {
+      "package": "nvidia-cutlass",
+      "also_named": "CuTe-DSL, queried because a separate CuTe library id does not exist and nvidia-cutlass does",
+      "library_id": "/websites/nvidia_cutlass",
+      "same_product_library_id": "/nvidia/cutlass",
+      "title": "NVIDIA CUTLASS",
+      "docs_lookup": "resolved",
+      "query": "pip install nvidia-cutlass CuTe DSL quick start setup",
+      "repo_query": "CuTe DSL quick start setup.sh requirements Python and CUDA toolkit install",
+      "compile_query": "CuTe DSL cute.compile Python runtime compilation setup pip install and configuration",
+      "branch": "_contextdev_",
+      "lastUpdateDate": "2026-11-03T11:12:29.698Z",
+      "versions_listed": [],
+      "version": null,
+      "version_note": "The docs-site installation section cites https://docs.nvidia.com/cutlass/latest/media/docs/pythonDSL/quick_start.html and does not name a release. The same-product GitHub page, queried as /nvidia/cutlass without a version, has a compatibility section that says the CUTLASS DSL 4.8 release, and python/CuTeDSL/requirements-cu13.txt on blob/main pins nvidia-cutlass-dsl[cu13]==4.8.1. Search of /nvidia/cutlass listed v4.3.6, v3.9.2, v4.2.2, v4.8.1, v2.11.0, and v4.9.0. The context calls did not pass one of those tags.",
+      "section": "Quick Start Guide > Installation",
+      "source": "https://docs.nvidia.com/cutlass/latest/media/docs/pythonDSL/quick_start.html",
+      "snippet_may_copy": true,
+      "snippet_limit": "This is the upstream CUTLASS DSL install. It is not the MSA README install. MSA still uses git clone --recursive and pip install . from the capture.",
+      "setup_text": "To ensure compatibility with the examples and code on GitHub, use the setup.sh file from the corresponding commit in the repository.\n\ngit clone https://github.com/NVIDIA/cutlass.git\n\n# For CUDA Toolkit 12.9:\n./cutlass/python/CuTeDSL/setup.sh --cu12\n\n# For CUDA Toolkit 13.x:\n./cutlass/python/CuTeDSL/setup.sh --cu13\n\nIf you just want to try out the last known stable release of the CUTLASS DSL (may not be compatible with the latest examples and code), run:\n\n# For CUDA Toolkit 12.9:\npip install nvidia-cutlass-dsl\n\n# For CUDA Toolkit 13.x:\npip install \"nvidia-cutlass-dsl[cu13]\"\n\nThe `nvidia-cutlass-dsl` wheel includes everything needed to generate GPU kernels.\n\nTo install a preview release, install from pypi.nvidia.com:\n\n# For CUDA Toolkit 12.9:\npip install --pre nvidia-cutlass-dsl --extra-index-url https://pypi.nvidia.com\n\n# For CUDA Toolkit 13.x:\npip install --pre \"nvidia-cutlass-dsl[cu13]\" --extra-index-url https://pypi.nvidia.com",
+      "configuration_section": "Pass compilation options as strings to cute.compile",
+      "configuration_source": "https://github.com/nvidia/cutlass/blob/main/media/docs/pythonDSL/cute_dsl_general/dsl_jit_compilation_options.rst",
+      "configuration_library_id": "/nvidia/cutlass",
+      "configuration_version": null,
+      "configuration_text": "Pass command-line style option strings to cute.compile using the options parameter. The DSL parses driver options using argparse and raises an error on invalid options.\n\njit_executor_with_opt_level_2 = cute.compile(add, 1, 2, options=\"--opt-level 2\")\njit_executor_with_opt_level_1 = cute.compile(add, 1, 2, options=\"--opt-level 1\")\njit_executor_with_enable_assertions = cute.compile(add, 1, 2, options=\"--enable-assertions\")\njit_executor_with_keep_cubin = cute.compile(add, 1, 2, options=\"--keep-cubin\")\njit_executor_with_keep_ptx = cute.compile(add, 1, 2, options=\"--keep-ptx\")\njit_executor_with_keep_sass = cute.compile(add, 1, 2, options=\"--keep-sass\")\njit_executor_with_nvdisasm_options = cute.compile(add, 1, 2, options=\"--keep-sass --nvdisasm-options '-c'\")\njit_executor_with_ptxas_options = cute.compile(add, 1, 2, options=\"--ptxas-options '--opt-level=2'\")",
+      "version_bearing_section": {
+        "section": "Quick Start Guide > Compatibility Requirements",
+        "source": "https://github.com/nvidia/cutlass/blob/main/media/docs/pythonDSL/quick_start.rst",
+        "library_id": "/nvidia/cutlass",
+        "version": "CUTLASS DSL 4.8",
+        "setup_text": "The CUTLASS DSL 4.8 release currently supports Linux / Windows and Python 3.10 - 3.14t only.\n\nBoth Linux and Windows x86_64 are supported. aarch64 is only supported on Linux. Additional platform support will be added in future releases.\n\nCUTLASS DSL supports the same NVIDIA driver version as the corresponding CUDA Toolkit (CUDA Toolkit 12.9 or CUDA Toolkit 13.4). Specifically, for 12.9, the driver version must be 575.51.03 or later."
+      },
+      "also_returned": [
+        {
+          "section": "Install nvidia-cutlass via pip",
+          "source": "https://github.com/nvidia/cutlass/blob/main/python/README.md",
+          "library_id": "/nvidia/cutlass",
+          "version": null,
+          "setup_text": "Install the stable release of the CUTLASS Python interface from PyPI.\n\npip install nvidia-cutlass"
+        },
+        {
+          "section": "Install CuTeDSL dependencies for CUDA 13 with pip",
+          "source": "https://github.com/nvidia/cutlass/blob/main/python/CuTeDSL/requirements-cu13.txt",
+          "library_id": "/nvidia/cutlass",
+          "version": "4.8.1",
+          "setup_text": "Use this requirements file with `pip install -r requirements-cu13.txt` to install a wheel consistent with the current state of the GitHub repository. It pins `nvidia-cutlass-dsl[cu13]` to version 4.8.1.\n\nnvidia-cutlass-dsl[cu13]==4.8.1"
+        },
+        {
+          "section": "cute.compile with options string",
+          "source": "https://docs.nvidia.com/cutlass/latest/media/docs/pythonDSL/cute_dsl_general/dsl_jit_compilation_options.html",
+          "library_id": "/websites/nvidia_cutlass",
+          "version": null,
+          "setup_text": "Pass compilation options as a string to cute.compile. The options are parsed by argparse and invalid options raise an error. Documented options include --opt-level, --enable-assertions, --keep-cubin, --keep-ptx, --keep-sass, --nvdisasm-options, --ptxas-options, --generate-line-info, --gpu-arch, --host-target, and --enable-tvm-ffi."
+        }
+      ]
+    },
+    {
+      "package": "CuTe",
+      "library_id": null,
+      "docs_lookup": "insufficient",
+      "query": "CuTe DSL cute.compile Python runtime compilation setup and configuration",
+      "version": null,
+      "section": null,
+      "setup_text": null,
+      "snippet_may_copy_from_context7": false,
+      "reason": "libraryName CuTe returned only /randygaul/cute_framework, Cute Framework, a 2D game library. That id was not queried. NVIDIA CuTe DSL setup was taken from the nvidia-cutlass library ids instead."
+    },
+    {
+      "package": "CuTe-DSL",
+      "library_id": null,
+      "docs_lookup": "insufficient",
+      "query": "CuTe-DSL cute.compile runtime compilation Python package setup",
+      "version": null,
+      "section": null,
+      "setup_text": null,
+      "snippet_may_copy_from_context7": false,
+      "reason": "libraryName CuTe-DSL did not return an NVIDIA CuTe-DSL library. The MSA capture's own locator for this stack is the README stack table row CuTe-DSL. Upstream install and cute.compile sections are recorded under nvidia-cutlass."
+    },
+    {
+      "package": "CUDA Toolkit",
+      "library_id": "/websites/nvidia_cuda",
+      "title": "NVIDIA CUDA Toolkit",
+      "docs_lookup": "resolved",
+      "query": "CUDA Installation Guide Linux post-installation environment variables PATH CUDA_HOME CUDA_PATH nvcc",
+      "branch": "_contextdev_",
+      "lastUpdateDate": "2026-12-10T12:13:52.471Z",
+      "versions_listed": [],
+      "version": "13.4",
+      "version_note": "The installation-guide environment section uses the path /usr/local/cuda-13.4. The library record lists no versions. Other sections returned in the same call use cuda-13.5 and are not this section. The section does not name CUDA_HOME or CUDA_PATH.",
+      "section": "11. Post-installation Actions > 11.1. Mandatory Actions > 11.1.1. Environment Setup",
+      "source": "https://docs.nvidia.com/cuda/cuda-installation-guide-linux/",
+      "snippet_may_copy": true,
+      "setup_text": "The `PATH` variable needs to include `export PATH=/usr/local/cuda-13.4/bin${PATH:+:${PATH}}`. Nsight Compute has moved to `/opt/nvidia/nsight-compute/` only in rpm/deb installation method. When using `.run` installer it is still located under `/usr/local/cuda-13.4/`.\n\nTo add this path to the `PATH` variable:\n\n$ export PATH=${PATH}:/usr/local/cuda-13.4/bin\n\nIn addition, when using the runfile installation method, the `LD_LIBRARY_PATH` variable needs to contain `/usr/local/cuda-13.4/lib64` on a 64-bit system and `/usr/local/cuda-13.4/lib` for the 32 bit compatibility:\n\n$ export LD_LIBRARY_PATH=${LD_LIBRARY_PATH}:/usr/local/cuda-13.4/lib64\n\nNote that the above paths change when using a custom install path with the runfile installation method.",
+      "cuda_home_and_cuda_path": "The installation-guide section does not set CUDA_HOME or CUDA_PATH. A CUDA_HOME export was returned from https://docs.nvidia.com/cuda/mathdx_tile/getting_started.html for an nvmath-python extra and CUDA 13.5. CUDA_PATH appears in https://docs.nvidia.com/cuda/ptx-compiler-api/index.html section 7.1. Build Instruction, which assumes CUDA_PATH already points at a toolkit and shows Windows and Linux compiler lines. Neither of those pages is the installation-guide environment section, so an MSA snippet for CUDA_HOME or CUDA_PATH is not copied from them.",
+      "also_returned": [
+        {
+          "section": "Set environment for system CUDA toolkit",
+          "source": "https://docs.nvidia.com/cuda/mathdx_tile/getting_started.html",
+          "version": "13.5",
+          "snippet_may_copy_as_cuda_toolkit_install": false,
+          "setup_text": "export CUDA_HOME=/usr/local/cuda-13.5\nexport PATH=\"${CUDA_HOME}/bin:${PATH}\"\nexport LD_LIBRARY_PATH=\"${CUDA_HOME}/lib64:${LD_LIBRARY_PATH}\""
+        },
+        {
+          "section": "15. Frequently Asked Questions > 15.2. Why do I see “nvcc: No such file or directory” when I try to build a CUDA application?",
+          "source": "https://docs.nvidia.com/cuda/pdf/CUDA_Installation_Guide_Linux.pdf",
+          "version": "13.5",
+          "setup_text": "Your PATH environment variable is not set up correctly. Ensure that your PATH includes the bin directory where you installed the Toolkit, usually ∕usr∕local∕cuda-13.5∕bin.\n\n$ export PATH=∕usr∕local∕cuda-13.5∕bin${PATH:+:${PATH}}"
+        }
+      ]
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "/websites/deepwiki_nvidia_cutlass",
+      "title": "CUTLASS (DeepWiki)",
+      "reason": "Third-party DeepWiki mirror. /nvidia/cutlass and /websites/nvidia_cutlass were queried."
+    },
+    {
+      "id": "/randygaul/cute_framework",
+      "title": "Cute Framework",
+      "reason": "2D game library returned for libraryName CuTe. Not NVIDIA CuTe. Not queried."
+    },
+    {
+      "id": "/ozontech/cute",
+      "title": "CUTE",
+      "reason": "Go HTTP test library returned for libraryName CuTe-DSL. Not queried."
+    },
+    {
+      "id": "/andresharpe/cute",
+      "title": "Cute",
+      "reason": "Contentful CLI returned for libraryName CuTe-DSL. Not queried."
+    },
+    {
+      "id": "/hanggrian/kotlinpoet-dsl",
+      "title": "KotlinPoet DSL",
+      "reason": "Returned for libraryName CuTe-DSL. Not queried."
+    },
+    {
+      "id": "/cutechess/cutechess",
+      "title": "Cute Chess",
+      "reason": "Returned for libraryName CuTe-DSL. Not queried."
+    },
+    {
+      "id": "/websites/platform_minimax_io",
+      "title": "MiniMax",
+      "reason": "MiniMax platform docs. Not MiniMax-AI/MSA. Not queried."
+    },
+    {
+      "id": "/minimax-ai/cli",
+      "title": "MiniMax CLI",
+      "reason": "MiniMax CLI. Not the MSA package. Not queried."
+    },
+    {
+      "id": "/minimax-ai/minimax-h3",
+      "title": "MiniMax H3",
+      "reason": "Not the MSA package. Not queried."
+    },
+    {
+      "id": "/minimax-ai/minimax-mcp",
+      "title": "MiniMax MCP",
+      "reason": "Not the MSA package. Not queried."
+    },
+    {
+      "id": "/nvim-mini/minimax",
+      "title": "MiniMax",
+      "reason": "Neovim config generator. Not queried."
+    },
+    {
+      "id": "/minecraft-rs/minecraft-msa-auth",
+      "title": "Minecraft MSA Auth",
+      "reason": "Returned for libraryName MSA. Not MiniMax-AI/MSA. Not queried."
+    },
+    {
+      "id": "/websites/msa_biojs_net",
+      "title": "MSAViewer",
+      "reason": "Returned for libraryName MSA. Not queried."
+    },
+    {
+      "id": "/websites/msaexp_readthedocs_io",
+      "title": "msaexp",
+      "reason": "Returned for libraryName MSA. Not queried."
+    },
+    {
+      "id": "/websites/nvidia_cuda_archive_11_0_ga",
+      "title": "NVIDIA CUDA Toolkit",
+      "reason": "CUDA 11.0 GA archive of the same toolkit. The current id /websites/nvidia_cuda was queried instead."
+    }
+  ]
+}

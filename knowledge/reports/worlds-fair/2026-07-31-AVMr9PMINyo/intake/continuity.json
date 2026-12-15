@@ -1,0 +1,113 @@
+{
+  "video_id": "AVMr9PMINyo",
+  "match_count": 3,
+  "searched": [
+    "knowledge/ledger/videos.jsonl speakers and organizations, latest line per video_id (45 videos, 93 lines). Strings checked in the full latest-line JSON: MiniMax, Together, Olive, Dan Fu, Song. No latest line contains those strings. The only Dan-prefix speaker is Daniel Han, Unsloth, on J4_jCrTxMkk.",
+    "knowledge/reports/worlds-fair/ committed bundles, case-insensitive MiniMax, Together AI, Dan Fu, Olive Song, lY1iFbDPRlw, N7b1PJc7SFc, TUnPNY4E2fw, gcseUQJ6Gbg, Ryabinin, Bhargava. No bundle directory exists for those video ids. Hits are continuity notes and model mentions in other bundles.",
+    "artifacts/runs/b50fad5b-12d4-4cca-9007-3ab7dc511200/catalog.md for MiniMax, Together, Together AI, Dan Fu, Olive Song, Dan, Fu, Song, Ingrid, Hassan El Mghari, Rishabh, Ryabinin, Bhargava.",
+    "artifacts/runs/b50fad5b-12d4-4cca-9007-3ab7dc511200/packet/03-organizations.md. It names MiniMax and Together AI and does not name an earlier video.",
+    "Google Drive list_folder on agent-research-bundles, folder id 1EFuPLZd8eokrfXQDczJVDgcMV6BEIzxE, pageSize 200. The response ended at README.md and had no nextPageToken.",
+    "Tavily MCP tavily_search, five calls, all HTTP 432 with no result titles: YouTube domain for AVMr9PMINyo, ai.engineer domain for the catalog names, Dan Fu at Together AI, Olive Song at MiniMax, and a basic retry for Dan Fu Together AI kernels. The YouTube watch page and the AI Engineer talk page were not confirmed."
+  ],
+  "drive_folder_note": "agent-research-bundles has no folder named AVMr9PMINyo, lY1iFbDPRlw, N7b1PJc7SFc, TUnPNY4E2fw, or gcseUQJ6Gbg. No ledger line exists for AVMr9PMINyo. No committed bundle directory knowledge/reports/worlds-fair/*AVMr9PMINyo exists. The August packet is already on disk under this run's packet/. Nothing was uploaded.",
+  "matches": [
+    {
+      "kind": "person",
+      "name": "Olive Song",
+      "organization": "MiniMax",
+      "division": null,
+      "earlier_video_id": "lY1iFbDPRlw",
+      "published_on": "2025-12-13",
+      "bundle_path": null,
+      "catalog_path": "17-ai_platforms_developer_tooling/lY1iFbDPRlw__minimax-m2-building-the-1-open-model-olive-song-minimax/README.md",
+      "drive_path": null,
+      "reason": "Same catalog name and same company. Catalog title Minimax M2: Building the #1 Open Model – Olive Song, MiniMax. Organization column MiniMax. Form talk. Published 2025-12-13. Category AI Platforms & Developer Tooling. This recording says Olive, research lead of RL at MiniMax, and does not say Song. A later HTTPS result, https://ai.engineer/speakers/olive-song, says RL Lead · MiniMax · 2026, and the watch page for this video names Olive Song. The recording still does not say Song. The match is the catalog full name plus MiniMax. No ledger line. No committed bundle. No agent-research-bundles folder."
+    },
+    {
+      "kind": "organization",
+      "name": "Together AI",
+      "organization": "Together AI",
+      "division": null,
+      "earlier_video_id": "N7b1PJc7SFc",
+      "published_on": "2026-05-31",
+      "bundle_path": null,
+      "catalog_path": "17-ai_platforms_developer_tooling/N7b1PJc7SFc__engineering-voice-agents-latency-quality-and-scale-rishabh-bhargava-toge/README.md",
+      "drive_path": null,
+      "reason": "Same company, different person. Catalog title Engineering voice agents: Latency, quality, and scale — Rishabh Bhargava, Together AI. Organization column Together. The title says Together AI. The column says Together. Those two strings on this row are the catalog's pair for this talk. Rishabh Bhargava is not Dan. The talk topic is voice agents, not the kernels group Dan names. Together AI is not MiniMax. No ledger line. No committed bundle. No agent-research-bundles folder."
+    },
+    {
+      "kind": "organization",
+      "name": "Together AI",
+      "organization": "Together AI",
+      "division": null,
+      "earlier_video_id": "TUnPNY4E2fw",
+      "published_on": "2026-06-08",
+      "bundle_path": null,
+      "catalog_path": "17-ai_platforms_developer_tooling/TUnPNY4E2fw__road-to-5-million-tokens-breaking-barriers-in-long-context-training-max/README.md",
+      "drive_path": null,
+      "reason": "Same company, different person. Catalog title Road to 5 Million Tokens: Breaking Barriers in Long Context Training — Max Ryabinin, Together AI. Organization column Together AI. Form talk. Published 2026-06-08. Category AI Platforms & Developer Tooling. Max Ryabinin is not Dan. The catalog does not label a Kernels division. This recording's Together speaker says he leads Kernels. Together AI is not MiniMax. No ledger line. No committed bundle. No agent-research-bundles folder."
+    }
+  ],
+  "non_matches": [
+    {
+      "name": "AVMr9PMINyo",
+      "reason": "This video is not a match of itself. Catalog published 2026-07-31, organization column MiniMax, category Inference & Model Systems, form panel. No ledger line. No committed bundle. agent-research-bundles has no folder titled AVMr9PMINyo."
+    },
+    {
+      "name": "Dan",
+      "reason": "Spoken given name and VP of Kernels at Together AI. The recording does not say Fu. No earlier catalog title is Dan Fu. No ledger speaker is Dan Fu or VP of Kernels at Together AI. Not equated with the catalog surname, because no result title settled the pair."
+    },
+    {
+      "name": "Dan Fu",
+      "reason": "Catalog speaker on this row only. Catalog search finds Dan Fu only on AVMr9PMINyo. No earlier row uses that full name. No ledger speaker is Dan Fu."
+    },
+    {
+      "name": "Other Dans",
+      "reason": "Catalog row 7AYUCAuFYeA is Dan Cleary, PromptHub, published 2025-02-05. Catalog row MGzymaYBiss is Dan Shipper, Every, published 2025-12-18. Catalog row X1kp-ABIIxQ is Dan Farrelly, CTO, Inngest, published 2026-07-21. Latest ledger line for J4_jCrTxMkk records Daniel Han, organization Unsloth, published 2026-08-07, which is later than this video, bundle knowledge/reports/worlds-fair/2026-08-07-J4_jCrTxMkk. Each has a different surname or a different full name and a different company. A shared given name is not a match."
+    },
+    {
+      "name": "Olive",
+      "reason": "Spoken given name and research lead of RL at MiniMax. The recording does not say Song. The catalog match above is the full catalog name Olive Song plus MiniMax. Spoken Olive is not merged with that catalog person inside the recording."
+    },
+    {
+      "name": "Joanne Song",
+      "reason": "Catalog row 418t26CVz-w is Joanne Song, The New York Times, published 2026-07-23. Different given name and different company. A shared surname is not a match. No ledger line for that id. agent-research-bundles has no folder titled 418t26CVz-w."
+    },
+    {
+      "name": "ONNX Runtime/Olive",
+      "reason": "Catalog row l614N5W60ls is Foundry Local with ONNX Runtime/Olive, Emma Ning, Microsoft, published 2025-06-27. Olive there is a product name in the title, not the MiniMax speaker. Different person and different company."
+    },
+    {
+      "name": "A Song of Types",
+      "reason": "Catalog row UlFB6efYN5Q is A Song of Types and Agents, Roberto Stagi, Ratel, published 2026-07-12. The title word Song is not a person named Song. Different speaker and different company."
+    },
+    {
+      "name": "Ingrid",
+      "reason": "Spoken given name only, in the moderator's retelling of a conversation about M3 speed. No surname and no company. No catalog row and no ledger speaker were matched on that given name."
+    },
+    {
+      "name": "Hassan El Mghari",
+      "reason": "Catalog row gcseUQJ6Gbg is Hassan El Mghari, organization column Together, published 2025-07-15. The title does not say Together AI. No result title equated the column Together with spoken Together AI, so this row is not recorded as a Together AI match. Catalog row MarPORTD8vo is the same person at Roomgpt, published 2023-11-22. Roomgpt is not Together AI. No ledger line and no agent-research-bundles folder for either id."
+    },
+    {
+      "name": "Other Bhargavas",
+      "reason": "Catalog row bCGbuyv8PMk is Rishabh Garg, Tesla Optimus, published 2025-08-25. Catalog row 2e9ANoOEn28 is Aditya Bhargava, Etsy, published 2026-07-07. Different people and different companies from Rishabh Bhargava, Together AI. A shared given name or surname is not a match."
+    },
+    {
+      "name": "Later MiniMax mentions",
+      "reason": "knowledge/reports/worlds-fair/2026-08-09-OL7kfezynJM mentions MiniMax as a model friends had heard was good. The speaker is not Olive and the talk does not present MiniMax. knowledge/reports/worlds-fair/2026-08-01-ZFxh7sqbUZo mentions Minimax as a heard model name on a benchmark comparison. knowledge/reports/worlds-fair/2026-07-31-AQv3qRCG6Gw discusses a MiniMax paper name in a different company's report. Those are not earlier MiniMax talks by this speaker. Catalog row lY1iFbDPRlw is the earlier MiniMax match recorded above."
+    },
+    {
+      "name": "Together AI as a named host in another bundle",
+      "reason": "knowledge/reports/worlds-fair/2026-08-07-FWMJQDH3iK0 names Together AI as one inference host among others. That talk's speaker company is not Together AI. It is not an earlier Together AI kernels talk. The Together AI catalog matches are N7b1PJc7SFc and TUnPNY4E2fw."
+    },
+    {
+      "name": "03-organizations.md",
+      "reason": "The packet names MiniMax and Together AI and gives homepage URLs, funding, a listing, and customer names. It does not name lY1iFbDPRlw, N7b1PJc7SFc, or TUnPNY4E2fw. Those URLs were not Tavily result titles. The packet does not match a ledger speaker to this talk."
+    },
+    {
+      "name": "Same-day catalog rows",
+      "reason": "Other 2026-07-31 catalog rows are different people and companies. Same day is not the same speaker. This video's organization column MiniMax does not appear on those other same-day rows. Together AI does not appear as their organization column."
+    }
+  ]
+}
