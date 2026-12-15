@@ -120,3 +120,4 @@
 | [matthew-berman/2026-12-15-Kg8xoqHcdL4](matthew-berman/2026-12-15-Kg8xoqHcdL4/) | `matthew-berman` | draft | 2026-12-15 | What Kg8xoqHcdL4 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-29-Owb8g3yDyzo](worlds-fair/2026-07-29-Owb8g3yDyzo/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, and the CEO-Bench versions establish about Owb8g3yDyzo |
 | [matthew-berman/2026-12-15-xY42vbH_zCw](matthew-berman/2026-12-15-xY42vbH_zCw/) | `matthew-berman` | draft | 2026-12-15 | What xY42vbH_zCw adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-29-KMR_RBoCa4M](worlds-fair/2026-07-29-KMR_RBoCa4M/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, arXiv 2606.08867, and the public Snowglobe and GEPA packages establish about KMR_RBoCa4M |

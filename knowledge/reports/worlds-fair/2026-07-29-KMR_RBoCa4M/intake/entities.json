@@ -1,0 +1,184 @@
+{
+  "video_id": "KMR_RBoCa4M",
+  "tavily": {
+    "tool": "tavily_search",
+    "query": "Shreya Rajpal Snowglobe CEO",
+    "http_status": 432,
+    "detail": "This request exceeds your plan's set usage limit.",
+    "retried": false,
+    "urls_settled": false
+  },
+  "entities": [
+    {
+      "id": "p1",
+      "kind": "person",
+      "name": "Shrea",
+      "recording_form": "Shrea; Shria; Fria; CEO of Snow Globe",
+      "packet_form": "Shreya Rajpal, CEO and co-founder, Snowglobe by Guardrails AI",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording has the first speaker say her name is Shrea and that she is the CEO of Snow Globe. The other speaker later says Shria and Fria. The catalog title prints Shreya Rajpal (Snowglobe). The August packet prints the surname, a co-founder title, and Guardrails AI. Those pages were not opened. Tavily returned HTTP 432 and was not retried. The heard name and the printed name were not equated."
+    },
+    {
+      "id": "p2",
+      "kind": "person",
+      "name": "Aman",
+      "recording_form": "Ammon; Amen; Aman; principal machine learning engineer at new",
+      "packet_form": "Aman Gupta, Principal ML Engineer, Nubank AI Core",
+      "canonical_url": null,
+      "resolution": "Unresolved. The introducer says Ammon, a principal machine learning engineer at new, and later says Amen. The second speaker says he is Aman and then describes New Bank. The catalog title prints Aman Gupta (Nubank). The packet adds the surname Gupta and the division AI Core. Those pages were not opened. Tavily returned HTTP 432 and was not retried. The heard forms and the printed full name were not equated. Vaibhav Gupta at Boundary is a different person."
+    },
+    {
+      "id": "o1",
+      "kind": "organization",
+      "name": "New Bank",
+      "recording_form": "New Bank; at new",
+      "packet_form": "Nubank; Nu Holdings Ltd.",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says New Bank, the leading digital bank in Latin America, 135 million customers in Brazil, Mexico, and Colombia, a US launch real soon, and quarterly revenue that crossed 5 billion in Q1 2026, with no currency spoken. The catalog organization cell prints Nubank. The packet prints Nubank, Nu Holdings, an exchange listing, incorporation and IPO details, subsidiary names, dollar figures, and https://nubank.com.br/. Those pages were not opened. Tavily returned HTTP 432 and was not retried. The heard name and the printed name were not equated."
+    },
+    {
+      "id": "o2",
+      "kind": "organization",
+      "name": "Snow Globe",
+      "recording_form": "Snow Globe; snow globe SDK",
+      "packet_form": "Snowglobe, product of Guardrails AI",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says she is CEO of Snow Globe and describes a Snow Globe SDK pointed at an agent. The packet prints Snowglobe as a product organization whose parent is Guardrails AI, with https://guardrailsai.com/snowglobe and https://snowglobe.so/. Those pages were not opened. Tavily returned HTTP 432 and was not retried. Snow Globe was not equated with the one-word spelling or with Guardrails AI. Snow Globe is not Nubank."
+    },
+    {
+      "id": "o3",
+      "kind": "organization",
+      "name": "Guardrails AI",
+      "recording_form": null,
+      "packet_form": "Guardrails AI",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organizations file says Guardrails AI builds Snowglobe and that the co-presenter is its CEO. The recording does not say Guardrails. The packet URL https://guardrailsai.com/ was not opened. Tavily returned HTTP 432 and was not retried. Guardrails AI is not recorded as the same organization as Snow Globe."
+    },
+    {
+      "id": "o4",
+      "kind": "organization",
+      "name": "Nu Holdings",
+      "recording_form": null,
+      "packet_form": "Nu Holdings Ltd.",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organizations file describes Nu Holdings as the listed parent of the Nubank brand and cites a Form 20-F URL. The recording says New Bank and does not say Nu Holdings. That page was not opened. Tavily returned HTTP 432 and was not retried."
+    },
+    {
+      "id": "prod1",
+      "kind": "product",
+      "name": "Snow Globe SDK",
+      "recording_form": "snow globe SDK; point the SDK at the agent; no code changes; mocked tools",
+      "packet_form": "Snowglobe SDK; Snowglobe web platform",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the SDK is pointed at an agent without code changes, tools are mocked, personas and use cases are inputs, and the output is thousands of multi-turn conversations plus per-turn judge information for an evaluation pipeline. The packet adds a package install, a decorator, DPO pairs, reward models, and SFT triples, and it gives product URLs. Those pages were not opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "paper1",
+      "kind": "paper",
+      "name": "KD paper",
+      "recording_form": "KD paper; QR code; presented in Korea in August",
+      "packet_form": "KDD 2026; arXiv 2606.08867; Building Customer Support AI Agents at 100M-User Scale",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording mentions a QR code for a KD paper to be presented in Korea in August. It does not say a title, an arXiv id, or KDD. The packet prints arXiv 2606.08867, a 100M-user-scale title, and paper metrics of 37 percentage points of tNPS and 29 percentage points of SSR. That page was not opened. Tavily returned HTTP 432 and was not retried. The heard paper and the printed id were not equated. The spoken production figures are a doubled TNPS on one agent and a 4% SSR case, which this intake does not merge with the packet's paper deltas."
+    },
+    {
+      "id": "paper2",
+      "kind": "paper",
+      "name": "Japa",
+      "recording_form": "Japa; algorithms like Japa; automated prompt optimization",
+      "packet_form": "DSPy; GEPA",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Japa as an example algorithm for automated prompt optimization inside the self-improvement loop. It does not say DSPy or GEPA. The packet summary prints DSPy in that sentence. The technologies file prints GEPA as part of the paper framework. Those pages were not opened. Tavily returned HTTP 432 and was not retried. Japa was not equated with DSPy or with GEPA. The kind is unsettled: the recording says an algorithm and does not say a paper or a library."
+    },
+    {
+      "id": "lib1",
+      "kind": "library",
+      "name": "DSPy",
+      "recording_form": null,
+      "packet_form": "DSPy",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The August summary uses DSPy as the example of automated prompt optimization. The recording says Japa in that place. No DSPy page was opened. Tavily returned HTTP 432 and was not retried. DSPy was not equated with Japa."
+    },
+    {
+      "id": "paper3",
+      "kind": "paper",
+      "name": "GEPA",
+      "recording_form": null,
+      "packet_form": "GEPA optimization",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file lists GEPA optimization among the paper's evaluation methods. The recording does not say GEPA. No page was opened. Tavily returned HTTP 432 and was not retried. GEPA was not equated with Japa or with DSPy."
+    },
+    {
+      "id": "bench1",
+      "kind": "benchmark",
+      "name": "TNPS",
+      "recording_form": "TNPS; a measure of customer satisfaction; TPS in one later sentence",
+      "packet_form": "tNPS (transactional NPS)",
+      "canonical_url": null,
+      "resolution": "Unresolved as a published metric definition. The recording defines TNPS as a measure of customer satisfaction for five production agents, says one agent's TNPS doubled, and later says TPS in a sentence about keeping rates high. The packet expands the acronym to transactional NPS. That expansion was not spoken and no page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled. TNPS is distinct in the recording from the separate NPS customer-love line."
+    },
+    {
+      "id": "bench2",
+      "kind": "benchmark",
+      "name": "SSR",
+      "recording_form": "self-service rate; SSR",
+      "packet_form": "SSR (self-service rate)",
+      "canonical_url": null,
+      "resolution": "The recording defines SSR as self-service rate, says it can trade off with TNPS, says it improved across the board, and says one case improved by 4%. The packet uses the same expansion. No metric-definition page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "bench3",
+      "kind": "benchmark",
+      "name": "NPS",
+      "recording_form": "NPS; customer love",
+      "packet_form": "high NPS",
+      "canonical_url": null,
+      "resolution": "Unresolved as a published definition. The recording says NPS customer love is very high, in the company glance, separate from the TNPS series on the five agents. The packet also says high NPS. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "model1",
+      "kind": "model",
+      "name": "open-source models",
+      "recording_form": "open source models",
+      "packet_form": "open-source models",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says various open-source models were tried in the agent harness and that an AB test against frontier models was running during the talk. It names no model. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "model2",
+      "kind": "model",
+      "name": "frontier models",
+      "recording_form": "frontier models",
+      "packet_form": "frontier models",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names frontier models only as the comparison set for the open-source AB test. It names no model. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "cs1",
+      "kind": "case_study",
+      "name": "Maria Souza",
+      "recording_form": "Maria Souza; synthetic user; first-time credit card customer",
+      "packet_form": "Maria Souza",
+      "canonical_url": null,
+      "resolution": "Synthetic persona in the recording, not a public person. The recording describes a totally synthetic user, age 34, a designer, ordering a credit card, with a fake address, a fake credit card, curt one-line messages, and consistent account grounding so a mocked tool can identify her and the address can be verified. The packet sketches the same persona. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "cs2",
+      "kind": "case_study",
+      "name": "five production customer-support agents",
+      "recording_form": "five AI agents in production; customer support",
+      "packet_form": "five AI customer-support agents at Nubank",
+      "canonical_url": null,
+      "resolution": "Unresolved as a public case-study page. The recording describes five production customer-support agents, a TNPS rise over a few months and a few quarters, many approaching and then exceeding human quality, a caught regression, a caught self-service issue, one doubled TNPS, and an SSR gain across the board with one 4% case. The employer spelling New Bank was not equated with Nubank. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "cs3",
+      "kind": "case_study",
+      "name": "open-source model comparison in the agent harness",
+      "recording_form": "open source models in the agent harness; AB test running during the talk",
+      "packet_form": "open-source models tested against frontier models",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says simulation was used to try open-source models in the harness, saving multiple weeks, and that an AB test versus frontier models was running as he spoke. No model, repository, or write-up is named. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    }
+  ]
+}

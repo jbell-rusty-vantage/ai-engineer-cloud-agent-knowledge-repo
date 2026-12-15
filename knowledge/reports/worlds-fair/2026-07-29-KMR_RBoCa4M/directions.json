@@ -1,0 +1,39 @@
+{
+  "video_id": "KMR_RBoCa4M",
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do primary pages establish about generating agent evaluation data in simulation instead of manual authoring or production traces, including the sim-to-real check, the 80 percent expert-label line, tNPS, self-service rate, and the paper the recording calls a KD paper to be presented in Korea?",
+      "entity_ids": [
+        "paper1",
+        "cs2",
+        "bench1",
+        "bench2",
+        "o1"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What public SDK, repository, or documentation shows how the product the recording calls Snow Globe wraps an agent, mocks tools, and returns simulated multi-turn conversations, including install and configuration?",
+      "entity_ids": [
+        "prod1",
+        "o2",
+        "o3"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do primary pages establish about the ship-observe-simulate loop for the customer-support agents this talk describes, including the prompt-optimization method the recording calls Japa, the agent harness, and the strategy, framework, and tools of the division that runs those agents?",
+      "entity_ids": [
+        "p2",
+        "o1",
+        "paper2",
+        "paper3",
+        "cs2"
+      ],
+      "depends_on": []
+    }
+  ]
+}
