@@ -1,0 +1,26 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`. Title, uploader, uploaded-at date, and 19:50 length are the YouTube page.
+- `c2` is `asserted` from `s1`. Storage `created_at` is not `published_on`.
+- `c3` is `asserted` from `s1`. The recording says Udy Menquez and into it.
+- `c4` is `asserted` from `s4` and `s2`. The affiliation line and the YouTube title print Udi Menkes. The YouTube capture's transcript section prints Udy Menquez.
+- `c5` is `asserted` from `s1`. The 40 percent line includes "of the time," and the combined line says "from the profit."
+- `c6` is `asserted` from `s1`. The landlord and egg-supplier numbers are the recording.
+- `c7` is `asserted` from `s1`. The recording does not say CEO-Bench.
+- `c8` is `asserted` from `s6`. v1 names Opus 4.8 and GPT-5.5 and does not mention a rule-based baseline.
+- `c9` is `asserted` from `s5`. v2 names three models and says all evaluated models stay below the rule-based baseline.
+- `c10` is `asserted` from `s7`. Bankruptcy, the $1M start, and the best-of-three rule are the HTML.
+- `c11` is `asserted` from `s9`. The December board and the June published line are that page.
+- `c12` is `contested`. The recording says error. The talk page and the speaker page say effect.
+- `c13` is `asserted` from `s1`. The recording says Turboax, an R model, and reinforcement learning.
+- `c14` is `insufficient`. The `menkesu` repositories are not the advisor.
+- `c15` is `insufficient`. The 100,000-situation paper was not opened.
+- `c16` is `asserted` from `s10` and `s1`. Thousands on Foresight is not millions in the recording.
+- `c17` is `asserted` from `s2` and `s1`. The 100M+ line and the latency line are the description. A 5 percent figure was not opened.
+- `c18` is `asserted` from `s3`, `s11`, and `s12`. The notebook is v0.11.1. Context7 listed v0.14 and v0.12.
+- `c19` is `asserted` from `s8`, `s7`, and `s3`. The README commit is 2026-11-17. The stripped v2 HTML did not contain `github.com`.
+- `c20` is `asserted` from `s13`. Jaspreet Singh and Mahesh Sathiamoorthy are different speakers.
+- `c21` is `asserted` from `s3` and `s1`. GRPO, TurboTax, and the 3 to 8 percent line are the essay. The recording does not say them.
+- `c22` is `asserted` from `s1`. The apparel shares are the recording.
+- `c23` is `contested`. The recording, v1, v2, and the December board do not state one comparison.
+- `c24` is `asserted` from `s1`, `s2`, `s6`, and `s5`. Fourth of July is spoken. The upload date is 2026-07-29.
