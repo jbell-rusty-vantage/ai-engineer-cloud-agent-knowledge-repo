@@ -1,0 +1,409 @@
+{
+  "video_id": "_59AsSyMERQ",
+  "oldest_first_index": 64,
+  "published_on": "2023-05-30",
+  "published_on_basis": "Watch-page datePublished and uploadDate are both 2023-05-30T08:21:22-07:00. The visible Uploaded at line is 2023-05-30. The visible Published at line is empty. That instant is 2023-05-30 in Pacific time and in UTC.",
+  "watch_title": "Run ANY LLM Using Cloud GPU and TextGen WebUI (aka OobaBooga)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Run ANY LLM Using Cloud GPU and TextGen WebUI (aka OobaBooga)",
+  "channel": "Matthew Berman",
+  "length_visible": "07:51",
+  "duration_metadata": "PT7M51S",
+  "length_note": "Visible length 07:51 and duration metadata PT7M51S match.",
+  "category": "Science & Technology",
+  "views": 94508,
+  "likes": 2329,
+  "counts_note": "Views 94508 and likes 2329 are this retrieval from the watch page.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://bit.ly/3OtbnQx",
+    "https://runpod.io/gsc?template=qk29nkmbfr&ref=54s0k2f8",
+    "https://www.huggingface.co",
+    "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+    "https://github.com/oobabooga/text-generation-webui"
+  ],
+  "queries": [],
+  "search_count": 0,
+  "open_count": 5,
+  "limit_note": "No Tavily search was sent, and Tavily did not error. The description already linked the four primary pages, and those four opens plus the watch page filled the open limit.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "final_url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/d994cf74-f64f-4eb8-8041-b38c079ca4e5/captures/watch.json",
+      "sha256": "83990bd125f373577ccf3dd05184bf4fb3dac8bf60f7ee18bdfa54a627666912",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-05-30T08:21:22-07:00. Visible Uploaded at is 2023-05-30. Visible Published at is empty. og:url is the watch URL. The transcript section was removed before saving.",
+      "supports": [
+        "c9",
+        "c11",
+        "c37",
+        "c74"
+      ],
+      "contradicts_wording": [],
+      "leaves_open": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c24",
+        "c26",
+        "c34",
+        "c36",
+        "c53",
+        "c75"
+      ]
+    },
+    {
+      "url": "https://bit.ly/3OtbnQx",
+      "final_url": "https://www.runpod.io/?ref=54s0k2f8",
+      "role": "RunPod affiliate homepage for the hourly-price and RTX 6000 Ada objective",
+      "capture_path": "artifacts/runs/d994cf74-f64f-4eb8-8041-b38c079ca4e5/captures/runpod-home.json",
+      "sha256": "0058c0f5e25e1dce2898782ceb0f19402c2f602fe1ca3696fd3a9af229bbec75",
+      "http_status": 200,
+      "page_date_note": "No datePublished or upload date. A heading reads Fall 2026 State of AI Compute. This page is a 2026 retrieval and does not date a GPU price list to 2023-05-30.",
+      "supports": [
+        "c7",
+        "c9",
+        "c11"
+      ],
+      "contradicts_wording": [],
+      "leaves_open": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c19",
+        "c24",
+        "c26"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "final_url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "role": "TheBloke Guanaco 65B GPTQ model card",
+      "capture_path": "artifacts/runs/d994cf74-f64f-4eb8-8041-b38c079ca4e5/captures/hf-guanaco-65b-gptq.json",
+      "sha256": "ac1070e546f358c1aeae358c7f4bba1ed0fd3959928cd1e970a87f9a769ef80d",
+      "http_status": 200,
+      "page_date_note": "No publication date on the card. The card says main-branch files uploaded before August 2023 were made with GPTQ-for-LLaMa. That August 2023 line is a file-history cutoff on this retrieval, not a card publication date.",
+      "supports": [
+        "c57",
+        "c58",
+        "c59",
+        "c63",
+        "c67",
+        "c73",
+        "c78",
+        "c80",
+        "c83"
+      ],
+      "contradicts_wording": [
+        "c75"
+      ],
+      "leaves_open": [
+        "c64",
+        "c71",
+        "c76",
+        "c77",
+        "c79",
+        "c85"
+      ]
+    },
+    {
+      "url": "https://runpod.io/gsc?template=qk29nkmbfr&ref=54s0k2f8",
+      "final_url": "https://console.runpod.io/deploy",
+      "role": "TheBloke RunPod template deploy page",
+      "capture_path": "artifacts/runs/d994cf74-f64f-4eb8-8041-b38c079ca4e5/captures/runpod-template.json",
+      "sha256": "be4958925673367107bd5d4f13234ba78f20f1943371d3fb65e7ba08e96401fb",
+      "http_status": 200,
+      "page_date_note": "No date on the deploy page. Hourly GPU prices on this page are this retrieval and are not dated to 2023-05-30.",
+      "supports": [
+        "c32",
+        "c38",
+        "c39"
+      ],
+      "contradicts_wording": [],
+      "leaves_open": [
+        "c13",
+        "c14",
+        "c15",
+        "c16",
+        "c24",
+        "c26",
+        "c34",
+        "c36",
+        "c40"
+      ]
+    },
+    {
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "final_url": "https://github.com/oobabooga/textgen",
+      "role": "text-generation-webui repository",
+      "capture_path": "artifacts/runs/d994cf74-f64f-4eb8-8041-b38c079ca4e5/captures/github-textgen.json",
+      "sha256": "d92d16c1ad5bfa92b4962d5e0157266df4aef192508f01b239988204d4c04574",
+      "http_status": 200,
+      "page_date_note": "No publication date on the README. The page is the current repository at this retrieval.",
+      "supports": [
+        "c53",
+        "c93",
+        "c95"
+      ],
+      "contradicts_wording": [],
+      "leaves_open": [
+        "c30"
+      ]
+    }
+  ],
+  "page_facts": [
+    {
+      "statement": "The watch-page title is Run ANY LLM Using Cloud GPU and TextGen WebUI (aka OobaBooga).",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "og:title",
+      "publication_date": "2023-05-30",
+      "event_date": null
+    },
+    {
+      "statement": "The watch page names the channel Matthew Berman at youtube.com/@matthew_berman.",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "Uploaded by",
+      "publication_date": "2023-05-30",
+      "event_date": null
+    },
+    {
+      "statement": "datePublished and uploadDate are 2023-05-30T08:21:22-07:00, the visible Uploaded at line is 2023-05-30, and the visible Published at line is empty.",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "datePublished, uploadDate, Uploaded at, Published at",
+      "publication_date": "2023-05-30",
+      "event_date": null
+    },
+    {
+      "statement": "The visible length is 07:51 and the duration metadata is PT7M51S.",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "Length and duration",
+      "publication_date": "2023-05-30",
+      "event_date": null
+    },
+    {
+      "statement": "The watch-page category is Science & Technology.",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "Category",
+      "publication_date": "2023-05-30",
+      "event_date": null
+    },
+    {
+      "statement": "This retrieval of the watch page shows 94508 views and 2329 likes.",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "Views and Likes",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The og:url is https://www.youtube.com/watch?v=_59AsSyMERQ.",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "og:url",
+      "publication_date": "2023-05-30",
+      "event_date": null
+    },
+    {
+      "statement": "The description links RunPod at https://bit.ly/3OtbnQx, the TheBloke template at https://runpod.io/gsc?template=qk29nkmbfr&ref=54s0k2f8, the Guanaco card at https://huggingface.co/TheBloke/guanaco-65B-GPTQ, and TextGen WebUI at https://github.com/oobabooga/text-generation-webui.",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "Description Links",
+      "publication_date": "2023-05-30",
+      "event_date": null
+    },
+    {
+      "statement": "The description calls the interface Text Generation WebUI (aka OobaBooga) and compares it to Automatic1111 for large language models.",
+      "url": "https://www.youtube.com/watch?v=_59AsSyMERQ",
+      "locator": "Description",
+      "publication_date": "2023-05-30",
+      "event_date": null
+    },
+    {
+      "statement": "The RunPod affiliate link resolves to https://www.runpod.io/?ref=54s0k2f8.",
+      "url": "https://www.runpod.io/?ref=54s0k2f8",
+      "locator": "final URL",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The RunPod homepage says cloud GPU capacity is rented by the hour or second.",
+      "url": "https://www.runpod.io/?ref=54s0k2f8",
+      "locator": "FAQ What is AI Infrastructure as a Service",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The RunPod homepage says it supports over 30 GPU SKUs from B200s to RTX 4090s, and the page text does not include $2.30, $1.29, $0.69, RTX 6000 Ada, or 83 GB of RAM.",
+      "url": "https://www.runpod.io/?ref=54s0k2f8",
+      "locator": "Launch a GPU pod in seconds",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The RunPod homepage referral line offers a random credit bonus between $5 and $500 when the first $10 is spent.",
+      "url": "https://www.runpod.io/?ref=54s0k2f8",
+      "locator": "You've unlocked a referral bonus",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The model card id is TheBloke/guanaco-65B-GPTQ, the card title is Guanaco 65B - GPTQ, and the description says the files are GPTQ conversions of Tim Dettmers' Guanaco 65B.",
+      "url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "locator": "title and Description",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The opened Guanaco 65B GPTQ card text does not display a license name.",
+      "url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "locator": "model card body",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "Step 8 of the card's text-generation-webui section says to set any custom settings and then click Save settings for this model followed by Reload the Model, and the following note says manual GPTQ parameters should not be set because they come from quantize_config.json.",
+      "url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "locator": "How to easily download and use this model in text-generation-webui",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The card's main branch row is 4-bit with group size 128, no 4-bit row uses group size None, and one 3-bit branch uses group size None.",
+      "url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "locator": "Provided files and GPTQ parameters",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The card says files in the main branch uploaded before August 2023 were made with GPTQ-for-LLaMa.",
+      "url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "locator": "Provided files and GPTQ parameters",
+      "publication_date": null,
+      "event_date": "2023-08"
+    },
+    {
+      "statement": "The card header tags include llama and 4-bit precision, and the text-generation-webui steps do not tell the reader to set model type to llama or wbits to 4.",
+      "url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "locator": "model header and webui steps",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The card's text-generation-webui section links https://github.com/oobabooga/text-generation-webui and tells the reader to enter TheBloke/guanaco-65B-GPTQ under Download custom model or LoRA.",
+      "url": "https://huggingface.co/TheBloke/guanaco-65B-GPTQ",
+      "locator": "How to easily download and use this model in text-generation-webui",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The description template URL resolves to https://console.runpod.io/deploy with the selected template titled TheBloke Local LLMs One-Click UI and image thebloke/cuda11.8.0-ubuntu22.04-oneclick:latest.",
+      "url": "https://console.runpod.io/deploy",
+      "locator": "Current selected template",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "That deploy page does not name Samantha 33B, Wizard Vicuna, Guanaco 65B, Vic unlocked, or Alpaca 65B.",
+      "url": "https://console.runpod.io/deploy",
+      "locator": "Current selected template",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "On this retrieval the deploy list shows L4 at $0.69 per hour with 24GB VRAM and 62GB RAM, RTX 4090 at $0.89 per hour with 24GB VRAM and 61GB RAM, and RTX PRO 6000 at $2.69 per hour with 96GB VRAM and 94GB RAM, and it does not list RTX 6000 Ada, $2.30 per hour, $1.29 per hour, or 83GB RAM.",
+      "url": "https://console.runpod.io/deploy",
+      "locator": "Compute",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The deploy page storage line reads 10 GB disk with no volume, and the container-disk note says the root filesystem will be erased when the Pod is stopped.",
+      "url": "https://console.runpod.io/deploy",
+      "locator": "Storage and Container disk",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The description repository URL https://github.com/oobabooga/text-generation-webui resolves to https://github.com/oobabooga/textgen, and the README heading is TextGen.",
+      "url": "https://github.com/oobabooga/textgen",
+      "locator": "title",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The README says the web UI is opened at http://127.0.0.1:7860.",
+      "url": "https://github.com/oobabooga/textgen",
+      "locator": "One-click installer and Start the web UI",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The README training bullet links https://github.com/oobabooga/textgen/wiki/05-%E2%80%90-Training-Tab.",
+      "url": "https://github.com/oobabooga/textgen",
+      "locator": "Training & image generation",
+      "publication_date": null,
+      "event_date": null
+    },
+    {
+      "statement": "The README heading is TextGen. The owner path is oobabooga. The page links https://www.reddit.com/r/Oobabooga/ and a Docker note links https://github.com/Atinoda/text-generation-webui-docker. The heading does not say aka OobaBooga. The README is this retrieval and is not dated 2023-05-30.",
+      "url": "https://github.com/oobabooga/textgen",
+      "locator": "README body",
+      "publication_date": null,
+      "event_date": null
+    }
+  ],
+  "claim_effects": {
+    "supports": {
+      "c7": "The RunPod homepage says GPU capacity is rented by the hour or second.",
+      "c9": "The watch description and both opened RunPod pages name RunPod.",
+      "c11": "The description contains RunPod links, and the affiliate link resolves to www.runpod.io.",
+      "c32": "The template URL opens a deploy screen whose selected template is TheBloke Local LLMs One-Click UI.",
+      "c37": "The description includes a Runpod The Bloke Template link.",
+      "c38": "That deploy screen shows the TheBloke template as the current selected template.",
+      "c39": "Opening the description template URL lands on that selected template.",
+      "c53": "The repository README tells the reader to open the web UI at http://127.0.0.1:7860.",
+      "c57": "The model card names the control Download custom model or LoRA.",
+      "c58": "The model card says to enter TheBloke/guanaco-65B-GPTQ in that control.",
+      "c59": "The card is a 65B GPTQ model, titled Guanaco 65B - GPTQ.",
+      "c63": "The card's step 3 says to click Download.",
+      "c67": "The card's steps 5 and 6 say to refresh and then choose the downloaded model.",
+      "c73": "The card has a section titled How to easily download and use this model in text-generation-webui.",
+      "c74": "The watch description compares Text Generation WebUI to Automatic1111 for large language models.",
+      "c78": "The card's step 8 says to click Save settings for this model.",
+      "c80": "The card's step 8 says to click Reload the Model.",
+      "c83": "The card's step 9 says to click the Text Generation tab.",
+      "c93": "The README has a Training section for fine-tuning LoRAs.",
+      "c95": "The README links a Training Tab tutorial."
+    },
+    "contradicts_wording": {
+      "c75": "The current card's step 8 does not set bits or wbits to 4, group size to none, and model type to llama. It says to save any custom settings and reload, and the next note says manual GPTQ parameters should not be set. The 4-bit rows use group sizes 32, 64, or 128. Group size None appears on a 3-bit branch. The string wbits does not appear."
+    },
+    "leaves_open": {
+      "c13": "No opened page shows an hourly price of $2.30 dated to the upload.",
+      "c14": "No opened page shows an hourly price of $1.29 dated to the upload.",
+      "c15": "The deploy page shows L4 at $0.69 per hour on this retrieval, with no date tying that price to 2023-05-30.",
+      "c16": "The deploy page lists RTX 4090 and does not list RTX 6000 or A6000.",
+      "c19": "No opened page dates a GPU rate of about a dollar or less per hour to the upload.",
+      "c24": "No opened page lists a GPU with 24 GB of VRAM and 83 GB of RAM.",
+      "c26": "No opened page lists an RTX 6000 Ada option.",
+      "c30": "No opened page calls text generation web UI basically Stable Diffusion for large language models.",
+      "c34": "The template deploy page does not name Samantha 33B, Wizard Vicuna, Guanaco 65B, Vic unlocked, or Alpaca 65B.",
+      "c36": "The template deploy page does not say which models that template runs.",
+      "c40": "The deploy page says the container disk is erased when the Pod is stopped and shows no volume, which is different wording from a restart data-loss warning.",
+      "c64": "The model card does not state a download folder named models/the_bloke_quanaco-65b-gptq.",
+      "c71": "The card still has a settings section, and it also says manual GPTQ parameters are set from quantize_config.json.",
+      "c76": "The card does not show a GPTQ wbits control set to 4.",
+      "c77": "The card does not show group size none and model type llama as the load settings for the 4-bit file.",
+      "c79": "The card does not show a saved-settings confirmation string.",
+      "c85": "The card labels the prompt template Guanaco, with a Human and Assistant pattern, and does not name instruct guanaco non-chat.",
+      "license": "The opened Guanaco card does not display a license name, so the license objective stays open.",
+      "oobabooga_alias": "The watch description says aka OobaBooga. The opened README heading is TextGen. The page also links reddit.com/r/Oobabooga. The README is this retrieval and is not dated 2023-05-30."
+    }
+  }
+}
