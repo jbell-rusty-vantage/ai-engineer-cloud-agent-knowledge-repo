@@ -1,0 +1,73 @@
+{
+  "video_id": "BInpv7lGp1o",
+  "category_code": "observability_reliability_llmops",
+  "library_id": "/openai/openai-agents-python",
+  "query": "Tracing built-in tracking of agent runs so you can view, debug, and optimize workflows README",
+  "version": "0.19.1",
+  "section": "Tracing: Built-in tracking of agent runs, allowing you to view, debug and optimize your workflows",
+  "snippet_may_copy": {
+    "language": "markdown",
+    "kind": "configuration",
+    "body": "[**Tracing**](https://openai.github.io/openai-agents-python/tracing/): Built-in tracking of agent runs, allowing you to view, debug and optimize your workflows",
+    "package": "openai-agents",
+    "repository": "openai/openai-agents-python",
+    "version": "0.19.1",
+    "commit_sha": "ddc39d0e54c92dfda4700cc9c43d6e00b5041e17",
+    "committed_at": "2026-07-29T07:42:45Z",
+    "path": "README.md",
+    "heading": "Core concepts",
+    "source": "https://github.com/openai/openai-agents-python/blob/ddc39d0e54c92dfda4700cc9c43d6e00b5041e17/README.md",
+    "capture": "captures/agents-readme-0.19.1.md",
+    "image_alt": "Image of the Agents Tracing UI",
+    "runnable": true
+  },
+  "five_question_receipt": {
+    "questions": [
+      "trigger",
+      "inherited state",
+      "authority",
+      "execution",
+      "user-visible evidence"
+    ],
+    "in_section": false,
+    "mark": "not in that section"
+  },
+  "lookup": {
+    "mcp": {
+      "tools": ["resolve-library-id", "query-docs"],
+      "called": false,
+      "result": "Monthly quota exceeded. MCP was not called."
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "libraryName": "openai-agents-python",
+      "library_id": "/openai/openai-agents-python",
+      "type": "txt",
+      "tokens": 1200,
+      "version_parameter": "0.19.1",
+      "search_http_status": 200,
+      "context_http_status": 200,
+      "indexed_versions_include_0_19_1": false,
+      "context_sources_tag": "v0.19.4",
+      "served_version_header": null
+    }
+  },
+  "context7_response": {
+    "version_the_response_describes": "v0.19.4",
+    "section_returned": "Tracing",
+    "source": "https://github.com/openai/openai-agents-python/blob/v0.19.4/docs/tracing.md",
+    "snippet_may_copy": false,
+    "reason": "The version parameter 0.19.1 is not an indexed release. The context call cited tag v0.19.4, which is later than README 0.19.1 at ddc39d0e54c92dfda4700cc9c43d6e00b5041e17. That tracing.md section is not the talk-day snippet."
+  },
+  "not_copied": [
+    {
+      "capture": "captures/context7-tracing.txt",
+      "source": "https://github.com/openai/openai-agents-python/blob/main/src/agents/run_internal/turn_resolution.py",
+      "section": "Runtime tracing of an agent handoff, including failure recording",
+      "snippet_may_copy": false,
+      "reason": "Cites blob/main handoff_span code. That tree is later than 0.19.1. Do not copy it as a talk-day snippet."
+    }
+  ],
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said."
+}

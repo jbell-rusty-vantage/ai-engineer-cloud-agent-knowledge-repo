@@ -1,0 +1,67 @@
+{
+  "video_id": "BInpv7lGp1o",
+  "category_code": "observability_reliability_llmops",
+  "entity_ids": ["prod-openai-agents-sdk", "prod-agent-stack", "cs-open-claw-failures"],
+  "question": "What public tracing or receipt surface records the five audit questions — trigger, inherited state, authority, execution, and user-visible evidence — for one agent run?",
+  "queries": [
+    {
+      "query": "open AI agents SDK tracing receipt github",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "urls": [],
+      "reason": "This session already received HTTP 432 from MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "agent run receipt trigger inherited state authority execution user-visible evidence arxiv",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "urls": [],
+      "reason": "This session already received HTTP 432 from MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "open claw public trace receipt one agent run case study",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "urls": [],
+      "reason": "This session already received HTTP 432 from MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "\"the agent stack\" run receipt trace demonstration",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "urls": [],
+      "reason": "This session already received HTTP 432 from MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    }
+  ],
+  "urls": [],
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "reason": "Query was not sent after HTTP 432. urls is empty."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "reason": "Query was not sent after HTTP 432. urls is empty."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "reason": "Query was not sent after HTTP 432. urls is empty."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "reason": "Query was not sent after HTTP 432. urls is empty."
+    }
+  ]
+}

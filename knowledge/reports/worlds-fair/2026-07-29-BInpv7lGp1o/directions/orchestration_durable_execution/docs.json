@@ -1,0 +1,97 @@
+{
+  "video_id": "BInpv7lGp1o",
+  "category_code": "orchestration_durable_execution",
+  "library_id": "/openai/openai-agents-python",
+  "query": "Sessions automatic conversation history Human in the loop dangling tool call deadline approval expiry",
+  "version": "Opened README is release 0.19.1 at commit ddc39d0e54c92dfda4700cc9c43d6e00b5041e17 (2026-07-29T07:42:45Z). Context7 search for /openai/openai-agents-python indexes branch main, lastUpdateDate 2026-12-11T15:03:42.502Z. Listed versions include v0.19.4 and v0.18.3 and do not include 0.19.1. The unversioned context call cites blob/main. The context call with version=0.19.1 served blob/v0.19.4.",
+  "section": null,
+  "snippet_may_copy": false,
+  "retrieved_at": "2026-12-15T13:51:58Z",
+  "context7": {
+    "transport": "HTTPS API. MCP was not called. Monthly quota exceeded.",
+    "library_id": "/openai/openai-agents-python",
+    "title": "OpenAI Agents Python",
+    "branch": "main",
+    "lastUpdateDate": "2026-12-11T15:03:42.502Z",
+    "versions_listed": ["v0_2_9", "v0.7.0", "v0.24.0", "v0.19.4", "v0.22.3", "v0.25.0", "v0.26.0", "v0.20.0", "v0.18.3", "v0.17.8", "v0.15.3", "v0.14.8", "v0.13.6", "v0.12.5", "v0.10.5", "v0.9.3", "v0.8.4", "v0.6.9", "v0.5.1", "v0.4.2", "v0.3.3", "v0.1.0", "v0.0.19"],
+    "query": "Sessions automatic conversation history Human in the loop dangling tool call deadline approval expiry",
+    "unversioned_section": "Resuming interrupted runs with the same session",
+    "unversioned_source": "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+    "version_parameter": "0.19.1",
+    "version_served": "v0.19.4",
+    "versioned_section": "Automatic conversation management with SQLiteSession",
+    "versioned_source": "https://github.com/openai/openai-agents-python/blob/v0.19.4/docs/running_agents.md",
+    "snippet_may_copy": false,
+    "also_returned_not_queried": [
+      "/websites/openai_github_io_openai-agents-python",
+      "/websites/openai_github_io_openai-agents-python_zh",
+      "/websites/deepwiki_openai_openai-agents-python"
+    ]
+  },
+  "limits": [
+    {
+      "repository": "openai/openai-agents-python",
+      "path": "README.md",
+      "commit": "ddc39d0e54c92dfda4700cc9c43d6e00b5041e17",
+      "release": "0.19.1",
+      "released_at": "2026-07-29T07:42:45Z",
+      "section": "Core concepts",
+      "names": [
+        "Sessions: Automatic conversation history management across agent runs",
+        "Human in the loop: Built-in mechanisms for involving humans across agent runs"
+      ],
+      "does_not_document": [
+        "dangling-tool-call deadline",
+        "approval expiry field"
+      ],
+      "division_stated": false
+    },
+    {
+      "file": "captures/context7-hitl.txt",
+      "cites": "https://github.com/openai/openai-agents-python/blob/main/docs/results.md and https://github.com/openai/openai-agents-python/blob/main/docs/human_in_the_loop.md RunState.approve via state.approve(interruption)",
+      "is_0_19_1_file": false,
+      "snippet_may_copy": false,
+      "does_not_document": [
+        "dangling-tool-call deadline",
+        "approval expiry field"
+      ]
+    },
+    {
+      "repository": "openclaw/openclaw",
+      "path": "README.md",
+      "commit": "c6dfee1b78b465ff858fdb6396537d7c2227b36f",
+      "names": [
+        "Gateway daemon (launchd/systemd user service/Scheduled Task)",
+        "sessions_list",
+        "sessions_history",
+        "sessions_send"
+      ],
+      "does_not_document": [
+        "single-writer mutex"
+      ],
+      "division_stated": false,
+      "context7_queried": false
+    }
+  ],
+  "strategy": {
+    "status": "not_in_these_docs",
+    "organization": "OpenAI",
+    "division": "core data and AI infrastructure"
+  },
+  "framework": {
+    "status": "not_in_these_docs",
+    "organization": "OpenAI",
+    "division": "core data and AI infrastructure"
+  },
+  "tools": {
+    "status": "not_in_these_docs",
+    "organization": "OpenAI",
+    "division": "core data and AI infrastructure"
+  },
+  "division": {
+    "organization": "OpenAI",
+    "name": "core data and AI infrastructure",
+    "stated_by_these_readmes": false
+  },
+  "note": "The only durable-execution documentation opened is the OpenAI Agents SDK README at commit ddc39d0e54c92dfda4700cc9c43d6e00b5041e17, release 0.19.1, 2026-07-29T07:42:45Z. Its Core concepts section names Sessions as automatic conversation history management across agent runs, and Human in the loop. It does not document a dangling-tool-call deadline or an approval expiry field. captures/context7-hitl.txt cites blob/main RunState.approve, which is not the 0.19.1 file. The same-day HTTPS query's unversioned section Resuming interrupted runs with the same session also cites blob/main and calls state.approve(interruption). A version=0.19.1 query was served from blob/v0.19.4. Neither Context7 source is the 0.19.1 file, so no snippet may be copied from them as 0.19.1 setup or configuration. Those served sections also do not contain a dangling-tool-call deadline or an approval expiry field. The OpenClaw README at commit c6dfee1b78b465ff858fdb6396537d7c2227b36f names a Gateway daemon and session tools sessions_list, sessions_history, and sessions_send. It does not document a single-writer mutex. OpenClaw was not resolved as another library. Strategy, framework, and tools for OpenAI core data and AI infrastructure were not in these docs. The division stays core data and AI infrastructure. These READMEs do not say that division. Context7 does not establish a paper, a case study, revenue, or what the speaker said."
+}

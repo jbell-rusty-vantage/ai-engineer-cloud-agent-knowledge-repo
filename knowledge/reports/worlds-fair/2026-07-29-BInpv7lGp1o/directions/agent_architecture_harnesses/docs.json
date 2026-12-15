@@ -1,0 +1,311 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "video_id": "BInpv7lGp1o",
+  "context7_mcp": "Monthly quota exceeded. MCP was not called. The HTTPS search and context bodies already saved under captures/ were read.",
+  "note": "Context7 main snippets are not the talk-day commit. Sessions, human-in-the-loop, tracing, and the unlabeled agents context cite https://github.com/openai/openai-agents-python/blob/main. The capture named context7-query-agents-0.19.1.txt cites blob/v0.19.4 on every source URL. Neither set is release 0.19.1 at commit ddc39d0e54c92dfda4700cc9c43d6e00b5041e17. A snippet may copy only from the talk-day README sections named below. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. The saved search body has no query field. The context bodies have no query field. No openclaw library id was in the saved search, and a new library was not resolved.",
+  "search": {
+    "endpoint": "https://context7.com/api/v2/libs/search",
+    "saved": "captures/context7-search-agents.json",
+    "query": null,
+    "selected_library_id": "/openai/openai-agents-python",
+    "title": "OpenAI Agents Python",
+    "branch": "main",
+    "lastUpdateDate": "2026-12-11T15:03:42.502Z",
+    "versions_listed": [
+      "v0_2_9",
+      "v0.7.0",
+      "v0.24.0",
+      "v0.19.4",
+      "v0.22.3",
+      "v0.25.0",
+      "v0.26.0",
+      "v0.20.0",
+      "v0.18.3",
+      "v0.17.8",
+      "v0.15.3",
+      "v0.14.8",
+      "v0.13.6",
+      "v0.12.5",
+      "v0.10.5",
+      "v0.9.3",
+      "v0.8.4",
+      "v0.6.9",
+      "v0.5.1",
+      "v0.4.2",
+      "v0.3.3",
+      "v0.1.0",
+      "v0.0.19"
+    ],
+    "versions_note": "The listed tags do not include 0.19.1. v0.19.4 is listed."
+  },
+  "not_selected": [
+    {
+      "id": "/websites/openai_github_io_openai-agents-python",
+      "reason": "Same search. Docs site mirror. The GitHub library was the selected id."
+    },
+    {
+      "id": "/websites/openai_github_io_openai-agents-python_zh",
+      "reason": "Same search. Chinese docs mirror. Not queried."
+    },
+    {
+      "id": "/websites/deepwiki_openai_openai-agents-python",
+      "reason": "Same search. DeepWiki mirror. Not queried."
+    }
+  ],
+  "packages": [
+    {
+      "package": "openai-agents",
+      "registry": "PyPI",
+      "library_id": "/openai/openai-agents-python",
+      "talk_day": {
+        "commit": "ddc39d0e54c92dfda4700cc9c43d6e00b5041e17",
+        "release": "0.19.1",
+        "committed_at": "2026-07-29T07:42:45Z",
+        "file": "captures/agents-readme-0.19.1.md",
+        "snippet_may_copy": true,
+        "sections": [
+          {
+            "section": "Get started",
+            "subsection": "venv",
+            "version_described": "0.19.1",
+            "kind": "setup",
+            "lines": [
+              "pip install openai-agents"
+            ]
+          },
+          {
+            "section": "Core concepts",
+            "version_described": "0.19.1",
+            "kind": "names",
+            "lists": [
+              "Sessions",
+              "Tracing",
+              "Guardrails",
+              "Human in the loop"
+            ]
+          }
+        ]
+      },
+      "queries": [
+        {
+          "saved": "captures/context7-sessions.txt",
+          "endpoint": "https://context7.com/api/v2/context",
+          "library_id": "/openai/openai-agents-python",
+          "query": null,
+          "version_parameter": null,
+          "version_described": "main",
+          "snippet_may_copy": false,
+          "sections": [
+            {
+              "section": "Automatic conversation management with SQLiteSession",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/running_agents.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Quick start with SQLiteSession",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Complete session memory example with SQLiteSession",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+              "version_described": "main"
+            },
+            {
+              "section": "SQLiteSession usage",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Basic SQLiteSession operations",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+              "version_described": "main"
+            }
+          ]
+        },
+        {
+          "saved": "captures/context7-hitl.txt",
+          "endpoint": "https://context7.com/api/v2/context",
+          "library_id": "/openai/openai-agents-python",
+          "query": null,
+          "version_parameter": null,
+          "version_described": "main",
+          "snippet_may_copy": false,
+          "sections": [
+            {
+              "section": "Handle interruptions and resume with RunState",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/results.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Pause, approve, and resume a run with RunState",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/human_in_the_loop.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Runner.run with interruption handling",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/results.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Resume interrupted run with session and approve interruptions",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Resume streamed run after tool approval",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/streaming.md",
+              "version_described": "main"
+            }
+          ]
+        },
+        {
+          "saved": "captures/context7-tracing.txt",
+          "endpoint": "https://context7.com/api/v2/context",
+          "library_id": "/openai/openai-agents-python",
+          "query": null,
+          "version_parameter": null,
+          "version_described": "main",
+          "snippet_may_copy": false,
+          "sections": [
+            {
+              "section": "Runtime tracing of an agent handoff, including failure recording",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/src/agents/run_internal/turn_resolution.py",
+              "version_described": "main"
+            },
+            {
+              "section": "Processor interface",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/ref/tracing/processor_interface.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Custom tracing processors",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/tracing.md",
+              "version_described": "main"
+            },
+            {
+              "section": "TraceImpl",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/ref/tracing/traces.md",
+              "version_described": "main"
+            },
+            {
+              "section": "trace_include_sensitive_data for tracing privacy",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/src/agents/run_config.py",
+              "version_described": "main"
+            }
+          ]
+        },
+        {
+          "saved": "captures/context7-query-agents.txt",
+          "endpoint": "https://context7.com/api/v2/context",
+          "library_id": "/openai/openai-agents-python",
+          "query": null,
+          "version_parameter": null,
+          "version_described": "main",
+          "snippet_may_copy": false,
+          "sections": [
+            {
+              "section": "Approve a tool call when tool_approval_required is emitted",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/realtime/guide.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Automatic conversation management with SQLiteSession",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/running_agents.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Resuming interrupted runs with the same session",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Tools, approvals, handoffs, and guardrails > Tool approvals",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/realtime/guide.md",
+              "version_described": "main"
+            },
+            {
+              "section": "Quick start with SQLiteSession",
+              "source": "https://github.com/openai/openai-agents-python/blob/main/docs/sessions/index.md",
+              "version_described": "main"
+            }
+          ]
+        },
+        {
+          "saved": "captures/context7-query-agents-0.19.1.txt",
+          "endpoint": "https://context7.com/api/v2/context",
+          "library_id": "/openai/openai-agents-python",
+          "query": null,
+          "version_parameter_inferred_from_filename": "0.19.1",
+          "version_described": "v0.19.4",
+          "snippet_may_copy": false,
+          "note": "The filename says 0.19.1. Every Source URL in the body is blob/v0.19.4. The search versions list includes v0.19.4 and does not include 0.19.1. These sections describe v0.19.4.",
+          "sections": [
+            {
+              "section": "Automatic conversation management with SQLiteSession",
+              "source": "https://github.com/openai/openai-agents-python/blob/v0.19.4/docs/running_agents.md",
+              "version_described": "v0.19.4"
+            },
+            {
+              "section": "Approve a tool call in a realtime session",
+              "source": "https://github.com/openai/openai-agents-python/blob/v0.19.4/docs/realtime/guide.md",
+              "version_described": "v0.19.4"
+            },
+            {
+              "section": "State and conversation management > Conversations/chat threads > Automatic conversation management with sessions",
+              "source": "https://github.com/openai/openai-agents-python/blob/v0.19.4/docs/running_agents.md",
+              "version_described": "v0.19.4"
+            },
+            {
+              "section": "Core session behavior",
+              "source": "https://github.com/openai/openai-agents-python/blob/v0.19.4/docs/sessions/index.md",
+              "version_described": "v0.19.4"
+            },
+            {
+              "section": "Use OpenAIConversationsSession for conversation history",
+              "source": "https://github.com/openai/openai-agents-python/blob/v0.19.4/docs/sessions/index.md",
+              "version_described": "v0.19.4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "package": "openclaw",
+      "registry": "npm",
+      "library_id": null,
+      "query": null,
+      "context7": "No saved search or context file names openclaw. A new library was not resolved.",
+      "talk_day": {
+        "commit": "c6dfee1b78b465ff858fdb6396537d7c2227b36f",
+        "committed_at": "2026-07-29T15:53:57Z",
+        "file": "captures/openclaw-readme-pretalk.md",
+        "version_described": "talk-day README at c6dfee1b78b465ff858fdb6396537d7c2227b36f",
+        "snippet_may_copy": true,
+        "sections": [
+          {
+            "section": "Install",
+            "version_described": "talk-day README at c6dfee1b78b465ff858fdb6396537d7c2227b36f",
+            "kind": "setup",
+            "lines": [
+              "npm install -g openclaw@latest",
+              "openclaw onboard --install-daemon"
+            ]
+          },
+          {
+            "section": "Highlights",
+            "version_described": "talk-day README at c6dfee1b78b465ff858fdb6396537d7c2227b36f",
+            "kind": "configuration",
+            "sentence": "Local-first Gateway — single control plane for sessions, channels, tools, and events."
+          }
+        ]
+      },
+      "later_npm": {
+        "version": "2026.12.12",
+        "retrieved": "2026-12-15",
+        "snippet_may_copy": false,
+        "note": "2026.12.12 is later than the talk-day README. The Install section uses openclaw@latest and does not pin 2026.12.12."
+      }
+    }
+  ]
+}
