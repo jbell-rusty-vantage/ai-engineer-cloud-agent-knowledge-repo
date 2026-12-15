@@ -1,0 +1,254 @@
+{
+  "video_id": "AVMr9PMINyo",
+  "run_id": "b50fad5b-12d4-4cca-9007-3ab7dc511200",
+  "direction": "agent_architecture_harnesses",
+  "uv_had_context7_id": true,
+  "library_id": "/astral-sh/uv",
+  "query": "How to install uv",
+  "version": null,
+  "section": "Install uv on macOS and Linux with curl",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. These pages do not establish a paper, a case study, revenue, or what the speaker said. Forge, ThunderAgent, Claude Code, and MCP are not documented as libraries.",
+  "lookup": {
+    "mcp": {
+      "namespace": "context7",
+      "tools": [
+        "resolve-library-id",
+        "query-docs"
+      ],
+      "result": "The context7 namespace is not connected in this session, so resolve-library-id and query-docs were not invoked as MCP tools. The response was not Monthly quota exceeded."
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "type": "txt",
+      "tokens": 2000,
+      "reason": "CONTEXT7_API_KEY is set. The HTTPS search and context endpoints in knowledge/README.md were used because the Context7 MCP namespace is not connected.",
+      "searches": [
+        {
+          "libraryName": "uv",
+          "query": "install uv",
+          "http_status": 200
+        },
+        {
+          "libraryName": "astral uv",
+          "query": "install uv",
+          "http_status": 200
+        }
+      ],
+      "context_http_status": 200,
+      "monthly_quota_exceeded": false,
+      "version_parameter": "omitted"
+    }
+  },
+  "libraries": [
+    {
+      "package": "uv",
+      "library_id": "/astral-sh/uv",
+      "title": "Uv",
+      "docs_lookup": "resolved",
+      "query": "How to install uv",
+      "search_library_names": [
+        "uv",
+        "astral uv"
+      ],
+      "branch": "main",
+      "lastUpdateDate": "2026-12-14T21:27:54.977Z",
+      "versions_listed": [
+        "0.12.22",
+        "0.11.0",
+        "0.13.0",
+        "0.13.2",
+        "0.13.5",
+        "0.9.5",
+        "0.13.4",
+        "0.8.24",
+        "0.10.12",
+        "0.7.22",
+        "0.6.17",
+        "0.5.31"
+      ],
+      "version": null,
+      "version_note": "The context call omitted a version. The section a snippet may copy cites https://github.com/astral-sh/uv/blob/main/docs/getting-started/installation.md. That section text does not name 0.12.22, 0.11.0, 0.13.0, 0.13.2, 0.13.5, 0.9.5, 0.13.4, 0.8.24, 0.10.12, 0.7.22, 0.6.17, or 0.5.31.",
+      "section": "Install uv on macOS and Linux with curl",
+      "source": "https://github.com/astral-sh/uv/blob/main/docs/getting-started/installation.md",
+      "snippet_may_copy": true,
+      "setup_text": "Use the standalone installer to download and install uv on macOS and Linux. Requires curl.\n\n$ curl -LsSf https://astral.sh/uv/install.sh | sh",
+      "also_returned": [
+        {
+          "section": "Install uv with pipx",
+          "source": "https://github.com/astral-sh/uv/blob/main/docs/getting-started/installation.md",
+          "version": null,
+          "snippet_may_copy": false,
+          "snippet_limit": "This is a different installer from the curl line the Mini-Agent README names. It was not copied into a snippet.",
+          "setup_text": "Recommended method for installing uv from PyPI into an isolated environment.\n\n$ pipx install uv"
+        },
+        {
+          "section": "Install uv on macOS and Linux with wget",
+          "source": "https://github.com/astral-sh/uv/blob/main/docs/getting-started/installation.md",
+          "version": null,
+          "snippet_may_copy": false,
+          "snippet_limit": "The Mini-Agent capture uses the curl installer. This wget line was not copied into a snippet.",
+          "setup_text": "Alternative standalone installer for systems without curl. Requires wget.\n\n$ wget -qO- https://astral.sh/uv/install.sh | sh"
+        },
+        {
+          "section": "Install uv via pip",
+          "source": "https://github.com/astral-sh/uv/blob/main/README.md",
+          "version": null,
+          "snippet_may_copy": false,
+          "snippet_limit": "This installs the uv package. It is not the Mini-Agent requirements line. It was not copied into a snippet.",
+          "setup_text": "Installs the uv package from PyPI using pip.\n\n# With pip.\npip install uv"
+        },
+        {
+          "section": "Install uv with Homebrew",
+          "source": "https://github.com/astral-sh/uv/blob/main/docs/getting-started/installation.md",
+          "version": null,
+          "snippet_may_copy": false,
+          "snippet_limit": "The Mini-Agent capture does not use Homebrew. This line was not copied into a snippet.",
+          "setup_text": "Install uv from the core Homebrew packages.\n\n$ brew install uv"
+        }
+      ]
+    },
+    {
+      "package": "Mini-Agent",
+      "repository": "MiniMax-AI/Mini-Agent",
+      "library_id": null,
+      "docs_lookup": "no Context7 package",
+      "context7_queried": false,
+      "query": null,
+      "version": null,
+      "version_note": "No Context7 version. The README file commit on the captured page is 24812a33778d5277289735936c90323c43f1b2a8. The latest repo commit widget is d76a4f6389688cabda39c224a6cdfa274215d47c. Snippets cite the README file commit.",
+      "section": "Prerequisites: Install uv",
+      "additional_sections": [
+        "Installation",
+        "Installation & Configuration"
+      ],
+      "source": "https://github.com/MiniMax-AI/Mini-Agent/blob/main/README.md",
+      "capture": "captures/mini-agent.md",
+      "readme_commit": "24812a33778d5277289735936c90323c43f1b2a8",
+      "repo_commit": "d76a4f6389688cabda39c224a6cdfa274215d47c",
+      "branch": "main",
+      "snippet_may_copy_from_context7": false,
+      "snippet_may_copy_from_capture": true,
+      "reason": "There is no Context7 package for Mini-Agent. Context7 was not searched for Mini-Agent. Setup is copied from the capture headings Prerequisites: Install uv, Installation, and Installation & Configuration."
+    }
+  ],
+  "snippets": [
+    {
+      "language": "shell",
+      "body": "$ curl -LsSf https://astral.sh/uv/install.sh | sh",
+      "kind": "setup",
+      "package": "uv",
+      "library_id": "/astral-sh/uv",
+      "version": null,
+      "path": "https://github.com/astral-sh/uv/blob/main/docs/getting-started/installation.md",
+      "section": "Install uv on macOS and Linux with curl",
+      "runnable": true,
+      "runnable_basis": "The body is the console line returned for that Context7 section, including the leading $."
+    },
+    {
+      "language": "shell",
+      "body": "curl -LsSf https://astral.sh/uv/install.sh | sh",
+      "kind": "setup",
+      "repository": "MiniMax-AI/Mini-Agent",
+      "package": "Mini-Agent",
+      "version": null,
+      "commit_sha": "24812a33778d5277289735936c90323c43f1b2a8",
+      "path": "README.md",
+      "capture": "captures/mini-agent.md",
+      "section": "Prerequisites: Install uv",
+      "runnable": true,
+      "runnable_basis": "The body is the macOS/Linux/WSL line in that capture heading. The same line is repeated under Installation & Configuration."
+    },
+    {
+      "language": "shell",
+      "body": "uv tool install git+https://github.com/MiniMax-AI/Mini-Agent.git",
+      "kind": "setup",
+      "repository": "MiniMax-AI/Mini-Agent",
+      "package": "Mini-Agent",
+      "version": null,
+      "commit_sha": "24812a33778d5277289735936c90323c43f1b2a8",
+      "path": "README.md",
+      "capture": "captures/mini-agent.md",
+      "section": "Installation",
+      "runnable": true,
+      "runnable_basis": "The body is the Quick Start Mode install line under the Installation heading in the capture."
+    },
+    {
+      "language": "shell",
+      "body": "uv sync",
+      "kind": "setup",
+      "repository": "MiniMax-AI/Mini-Agent",
+      "package": "Mini-Agent",
+      "version": null,
+      "commit_sha": "24812a33778d5277289735936c90323c43f1b2a8",
+      "path": "README.md",
+      "capture": "captures/mini-agent.md",
+      "section": "Installation & Configuration",
+      "runnable": true,
+      "runnable_basis": "The body is the Development Mode sync line under Installation & Configuration in the capture."
+    },
+    {
+      "language": "shell",
+      "body": "# pip install -r requirements.txt",
+      "kind": "setup",
+      "repository": "MiniMax-AI/Mini-Agent",
+      "package": "Mini-Agent",
+      "version": null,
+      "commit_sha": "24812a33778d5277289735936c90323c43f1b2a8",
+      "path": "README.md",
+      "capture": "captures/mini-agent.md",
+      "section": "Installation & Configuration",
+      "runnable": true,
+      "presented_as_comment": true,
+      "runnable_basis": "The body is copied with the leading # from the alternative line under Installation & Configuration. The README presents it as a comment."
+    }
+  ],
+  "forge": {
+    "code_repository_on_opened_pages": false,
+    "library_id": null,
+    "documented_as_library": false,
+    "note": "Forge has no code repository on the opened pages. The opened pages are the M2.7 research post, M2.7 news, arXiv abs, arXiv HTML, Forge research, Forge news, MiniMax Code harness, Mini-Agent, M3 research, and Olive Song. The Forge research post ends with a Hugging Face blog link that was not opened."
+  },
+  "not_documented_as_libraries": [
+    {
+      "name": "ThunderAgent",
+      "reason": "The ThunderAgent blog prints a GitHub URL. That URL was not opened. ThunderAgent is not documented as a library."
+    },
+    {
+      "name": "Claude Code",
+      "reason": "Not a setup this direction established. Not queried."
+    },
+    {
+      "name": "MCP",
+      "reason": "Named inside the Mini-Agent example heading Web Search & Summarization (MCP Tool). Not a setup this direction established. Not queried."
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "/websites/astral_sh_uv",
+      "title": "uv",
+      "reason": "Docs site for the same uv product. /astral-sh/uv already returned the install section. Not queried."
+    },
+    {
+      "id": "/llmstxt/astral_sh_uv_llms_txt",
+      "title": "uv",
+      "reason": "llms.txt mirror of uv docs. Not queried."
+    },
+    {
+      "id": "/astral-sh/setup-uv",
+      "title": "Uv",
+      "reason": "GitHub Actions setup action. A different library from astral-sh/uv. Not queried."
+    },
+    {
+      "id": "/websites/deepwiki_astral-sh_uv",
+      "title": "uv (DeepWiki)",
+      "reason": "Third-party DeepWiki mirror. Not queried."
+    },
+    {
+      "id": "/astral-sh/docs",
+      "title": "Astral Documentation",
+      "reason": "Returned for libraryName astral uv. Covers the Astral toolchain, including Ruff and ty. Not queried."
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "video_id": "AVMr9PMINyo",
+  "run_id": "b50fad5b-12d4-4cca-9007-3ab7dc511200",
+  "direction": "evaluation_testing_benchmarking",
+  "context7_adds_claim": false,
+  "context7_queried": false,
+  "install_command_in_captures": false,
+  "setup_section_captured": false,
+  "runnable": false,
+  "snippet": null,
+  "snippets": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "section": null,
+  "context7_scope": "Setup and configuration locators only. No setup section was captured, so no snippet is runnable. These pages do not establish a paper, a case study, or what the speaker said. Context7 was not called.",
+  "lookup": {
+    "mcp": {
+      "namespace": "context7",
+      "tools": [
+        "resolve-library-id",
+        "query-docs"
+      ],
+      "result": "The context7 namespace is not connected in this session, so resolve-library-id and query-docs were not invoked as MCP tools. The response was not Monthly quota exceeded."
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "called": false,
+      "reason": "No capture file contains an install or configuration command. The HTTPS Context7 API was not called."
+    }
+  },
+  "captures_read": [
+    "captures/index.md",
+    "captures/parallelkernelbench-readme.md",
+    "captures/kernelbench-readme.md",
+    "captures/kernelbench-blog.md",
+    "captures/arxiv-abs-2502.10517.md",
+    "captures/arxiv-html-2502.10517v1.md",
+    "captures/kernelbench-pub.md"
+  ],
+  "readme_captures": {
+    "form": "locators, not full file copies",
+    "files": [
+      "captures/parallelkernelbench-readme.md",
+      "captures/kernelbench-readme.md"
+    ],
+    "prints_pip_or_uv_install_command": false
+  },
+  "measurement_heading_is_not_a_setup_section": {
+    "capture": "captures/arxiv-html-2502.10517v1.md",
+    "heading": "### B.1 Kernel Evaluation Setup",
+    "what_it_records": "num_correctness is 5; wall-clock time of nn.module.forward; warmup of 3 iterations; num_profile of 100 CUDA events; speedup = T_Model / T_ModelNew. That speedup is compared with threshold p to compute fast_p.",
+    "package_install_or_configuration_command": false
+  },
+  "benchmarks": [
+    {
+      "name": "ParallelKernelBench",
+      "distinct_from": "KernelBench",
+      "owner_repo": "togethercomputer/ParallelKernelBench",
+      "url": "https://github.com/togethercomputer/ParallelKernelBench",
+      "capture": "captures/parallelkernelbench-readme.md",
+      "commit": "3cc0f9b435010b4957ccf7b4b85791480c7c69a6",
+      "commit_message_on_page": "Merge pull request #15 from togethercomputer/new_problems",
+      "date_page_states": "Jun 24, 2026",
+      "tags": 0,
+      "releases": "No releases published.",
+      "arxiv_id": null,
+      "paper_link_on_page": "https://www.alphaxiv.org/abs/2606.parallel-kernel-bench",
+      "alphaxiv_slug": "2606.parallel-kernel-bench",
+      "alphaxiv_slug_is_arxiv_id": false,
+      "citation_has_eprint": false,
+      "names_minimax_or_this_talk": false
+    },
+    {
+      "name": "KernelBench",
+      "distinct_from": "ParallelKernelBench",
+      "owner_repo": "ScalingIntelligence/KernelBench",
+      "url": "https://github.com/ScalingIntelligence/KernelBench",
+      "capture": "captures/kernelbench-readme.md",
+      "commit": "423217d9fda91e0c2d67e4a43bf62f96f6d104f1",
+      "commit_message_on_page": "update all legacy python commands to UV + document integration (#143)",
+      "date_page_states": "Mar 5, 2026",
+      "tags": 0,
+      "releases": "No releases published.",
+      "versions_heading": "Links tree/v0.1 and tree/v0. Those tree links were not opened. The page says the latest stable version is the main branch. The tags widget says 0 tags.",
+      "arxiv_id": "2502.10517",
+      "html_url": "https://arxiv.org/html/2502.10517v1",
+      "abs_url": "https://arxiv.org/abs/2502.10517",
+      "names_minimax_or_this_talk": false
+    }
+  ],
+  "named_without_an_install_command": [
+    {
+      "name": "UV",
+      "capture": "captures/kernelbench-readme.md",
+      "where": "Commit message on the KernelBench page: update all legacy python commands to UV + document integration (#143).",
+      "install_or_configuration_command_in_capture": false,
+      "context7_queried": false,
+      "reason": "The README capture is locators, not a full file copy. The commit message mentions UV and does not show the command."
+    },
+    {
+      "name": "PyTorch",
+      "captures": [
+        "captures/kernelbench-readme.md",
+        "captures/arxiv-html-2502.10517v1.md",
+        "captures/parallelkernelbench-readme.md",
+        "captures/kernelbench-blog.md",
+        "captures/arxiv-abs-2502.10517.md",
+        "captures/kernelbench-pub.md"
+      ],
+      "where": "Timing baseline in the fast_p definition. Speedup is PyTorch wall-clock time over generated kernel time. ParallelKernelBench names a PyTorch + NCCL reference under reference/.",
+      "install_or_configuration_command_in_capture": false,
+      "context7_queried": false,
+      "reason": "PyTorch is the timing baseline in the fast_p definition, not an install section."
+    },
+    {
+      "name": "NCCL",
+      "capture": "captures/parallelkernelbench-readme.md",
+      "where": "Heading ## 👋 Overview. PyTorch + NCCL reference under reference/, with candidates in solutions_<backend>/.",
+      "install_or_configuration_command_in_capture": false,
+      "context7_queried": false,
+      "reason": "NCCL is the ParallelKernelBench reference stack. The capture does not print an NCCL install or configuration command."
+    },
+    {
+      "name": "Hugging Face",
+      "captures": [
+        "captures/kernelbench-readme.md",
+        "captures/kernelbench-blog.md",
+        "captures/arxiv-abs-2502.10517.md"
+      ],
+      "where": "KernelBench README links the dataset id ScalingIntelligence/KernelBench. Level 4 is labeled Level Hugging Face. The arXiv abs page lists Hugging Face in the arXivLabs toggle under # Code, Data and Media Associated with this Article.",
+      "install_or_configuration_command_in_capture": false,
+      "context7_queried": false,
+      "reason": "The dataset id ScalingIntelligence/KernelBench is a dataset link, not a setup command. The arXivLabs list does not print a KernelBench code URL."
+    },
+    {
+      "name": "ThunderKittens 2",
+      "capture": "captures/parallelkernelbench-readme.md",
+      "where": "Heading ## 👋 Overview. Optional timing versus the reference: 500 warmup iterations and 100 timed iterations, citing ThunderKittens 2.",
+      "install_or_configuration_command_in_capture": false,
+      "context7_queried": false,
+      "reason": "ThunderKittens 2 is a citation for the timing loop, not a package this direction installed."
+    },
+    {
+      "name": "CUTLASS",
+      "capture": "captures/arxiv-html-2502.10517v1.md",
+      "where": "GitHub links in the references, with DeepSeek-V3 and attention repositories. The captured HTML does not print a GitHub URL for ScalingIntelligence/KernelBench.",
+      "install_or_configuration_command_in_capture": false,
+      "context7_queried": false,
+      "reason": "A reference link. Not an install or configuration command, and not a library this direction set up."
+    }
+  ],
+  "pages_name_minimax_or_this_talk": false,
+  "pages_name_minimax_note": "None of the opened pages names MiniMax, M3, or this talk. The KernelBench HTML uses \"AI engineers\" for people who write kernels. That phrase is not the talk.",
+  "does_not_establish": [
+    "a paper",
+    "a case study",
+    "what the speaker said"
+  ]
+}

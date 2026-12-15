@@ -1,0 +1,76 @@
+{
+  "video_id": "AVMr9PMINyo",
+  "direction": "post_training_continual_learning",
+  "package": "Triton",
+  "package_note": "GPU kernel language named in the kernel-task paragraphs. Hosts, scaffolds, and other repositories named on the same pages were not queried.",
+  "library_id": "/websites/triton-lang",
+  "title": "Triton",
+  "query": "pip install Triton GPU kernel language installation command",
+  "version": "main",
+  "version_note": "Search listed versions [\"main\"] for /websites/triton-lang. The returned sections cite https://triton-lang.org/main/. The install section says the latest stable release and names CPython 3.10-3.14. It does not name a numbered package release. /triton-lang/triton was returned by search with release tags and was not queried, so those tags are not the version these sections describe.",
+  "section": "Install Triton from pip",
+  "source": "https://triton-lang.org/main/getting-started/installation.html",
+  "copyable_section_exists": true,
+  "snippet_may_copy": true,
+  "snippet_reason": "This section contains the install command pip install triton.",
+  "snippet": {
+    "kind": "install",
+    "language": "bash",
+    "section": "Install Triton from pip",
+    "source": "https://triton-lang.org/main/getting-started/installation.html",
+    "body": "pip install triton",
+    "copied_from_section": true
+  },
+  "kernel_definition_section": {
+    "section": "Define Triton add_kernel with triton.jit",
+    "source": "https://triton-lang.org/main/getting-started/tutorials/01-vector-add.html",
+    "query": "define a GPU kernel with the triton.jit decorator @triton.jit def kernel",
+    "contains_kernel_definition_form": true,
+    "form": "@triton.jit def add_kernel",
+    "what_it_is": "The vector-add tutorial kernel. It is not the Hopper FP8 GEMM skeleton described on the blog or the model page."
+  },
+  "runnable": false,
+  "skeleton_body": null,
+  "skeleton_note": "The docs do not contain the blog's Triton skeleton. No skeleton body is recorded.",
+  "blog_and_model_page_triton_install_command": false,
+  "page_record": {
+    "blog": {
+      "capture": "captures/minimax-io-blog-minimax-m3.md",
+      "locator": "CUDA Kernel Optimization",
+      "prints_triton_install_command": false,
+      "prints_skeleton_body": false,
+      "states": "The model started with a task description, a benchmark evaluation script, and a Triton skeleton that could not run directly, on NVIDIA Hopper."
+    },
+    "model_page": {
+      "capture": "captures/minimax-io-models-text-m3.md",
+      "locator": "CUDA Kernel Optimization: 147 Iterations, 9.4× Speedup",
+      "prints_triton_install_command": false,
+      "prints_skeleton_body": false,
+      "states": "The model started from a task description and a non-runnable Triton skeleton."
+    }
+  },
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "Triton",
+      "query": "Triton GPU kernel language pip install and kernel definition decorator",
+      "result": "MCP server does not exist: context7. query-docs was not served by MCP."
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "libraryName": "Triton",
+      "search_query": "GPU kernel language triton-lang openai/triton pip install @triton.jit kernel definition",
+      "search_http_status": 200,
+      "context_http_status": 200,
+      "type": "txt",
+      "reason": "CONTEXT7_API_KEY is set. The MCP server is not available in this session, so search and context used the HTTPS API in knowledge/README.md."
+    },
+    "not_queried": [
+      "/triton-lang/triton",
+      "/websites/triton-lang_main_python-api",
+      "/websites/deepwiki_triton-lang_triton",
+      "/jax-ml/jax-triton"
+    ]
+  }
+}
