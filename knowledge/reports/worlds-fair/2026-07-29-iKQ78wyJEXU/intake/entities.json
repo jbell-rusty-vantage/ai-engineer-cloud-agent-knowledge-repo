@@ -1,0 +1,158 @@
+{
+  "video_id": "iKQ78wyJEXU",
+  "entities": [
+    {
+      "id": "p1",
+      "kind": "person",
+      "name": "Lucas Palma",
+      "recording_form": "Lucas Palma; LP",
+      "packet_form": "Lucas Palma",
+      "canonical_url": "https://ai.engineer/speakers/lucas-palma",
+      "resolution": "Unresolved. The recording says he is Lucas Palma, that many people call him LP, and that he is the product security manager at New Bank. The catalog title prints Lucas Palma, Nubank. The August packet prints Information Security Manager III and a LinkedIn post URL. That page was not opened. Tavily was not retried after HTTP 432. No canonical URL was settled. Opened after intake. The speaker page prints Information Security Manager · Nubank · 2026 and product security manager. The YouTube description links https://www.linkedin.com/in/lucaspalma/. The recording still says New Bank."
+    },
+    {
+      "id": "o1",
+      "kind": "organization",
+      "name": "Nubank",
+      "recording_form": "New Bank",
+      "packet_form": "Nubank",
+      "canonical_url": "https://nubank.com.br/",
+      "resolution": "Unresolved. The recording says New Bank and a product-security structure within security. The catalog organization cell prints Nubank. The August packet prints Nubank, Nu Holdings, an NYSE ticker, customer and headcount figures, and https://international.nubank.com.br/about plus https://building.nubank.com/what-is-nubank/. Those pages were not opened. This intake does not treat the heard name and the printed name as settled identity. Tavily was not retried after HTTP 432. No canonical URL was settled. Opened after intake. The YouTube description, the speaker page, and the LinkedIn capture print Nubank. The homepage is https://nubank.com.br/. The recording says New Bank."
+    },
+    {
+      "id": "prod1",
+      "kind": "product",
+      "name": "skill vector",
+      "recording_form": "skill vector",
+      "packet_form": "Skill Vector",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names an internal CI tool, skill vector, that checks a skill before marketplace distribution, classifies risks, and requests remediation. Engineers can run it locally; it runs again after upload. The packet calls it Skill Vector and says it has no public release. No repository URL is in the recording. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs1",
+      "kind": "case_study",
+      "name": "internal skills marketplace",
+      "recording_form": "marketplace; internal marketplace; trusted AI marketplace",
+      "packet_form": "internal marketplace; trusted marketplace",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording describes an internal marketplace where skills are shared canonically, with plugins, as the boundary before developers receive a skill. A later passage calls a trusted AI marketplace the canonical place to scan and share, including third-party skills and plugins that must be uploaded before use. The packet uses the same role and does not give a product URL. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "proto1",
+      "kind": "protocol",
+      "name": "SARIF",
+      "recording_form": "serif",
+      "packet_form": "SARIF (Static Analysis Results Interchange Format)",
+      "canonical_url": "https://docs.github.com/en/code-security/reference/code-scanning/sarif-files/sarif-support",
+      "resolution": "Unresolved. The recording says they emit a serif so security tools can consume the findings and place them in the vulnerability-management program. The packet expands that to SARIF and gives OASIS specification URLs. Those pages were not opened. The heard word and the printed format name were not settled as the same specification. Tavily was not retried after HTTP 432. No canonical URL was settled. Opened after intake. The essay and a slide alt text spell SARIF. The recording says serif. The GitHub page is further reading on the talk page, not a captured Nubank file."
+    },
+    {
+      "id": "proto2",
+      "kind": "protocol",
+      "name": "MCP",
+      "recording_form": "MCP; MCP servers; risky MCP usage",
+      "packet_form": "Model Context Protocol (MCP)",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording lists MCP servers among supply-chain artifacts, lists risky MCP usage as a scan target, and says the same lessons can apply to MCP servers. The packet expands the initials to Model Context Protocol and attaches cheat-sheet, government, and paper URLs. Those pages were not opened. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod2",
+      "kind": "product",
+      "name": "plugins",
+      "recording_form": "plugins",
+      "packet_form": "plugins",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names plugins as supply-chain artifacts bundled with skills in the marketplace, and as a later extension target. It does not name a plugin vendor or a repository. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod3",
+      "kind": "product",
+      "name": "AI skills",
+      "recording_form": "AI skills; skills",
+      "packet_form": "AI skills",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording describes an AI skill as instructions and context bundled for a model or an agent inside an AI tool, shared from one person to another, and reviewed before marketplace distribution. The packet calls the same artifacts AI skills and, in one taxonomy line, code bundles. No public skill package URL is in the recording. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod4",
+      "kind": "product",
+      "name": "MCP vector",
+      "recording_form": "MCP vector",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says they also have the MCP vector, applicable alongside the skill checks, with different risks. The August packet describes an extension to MCP servers and does not print the name MCP vector. No URL was opened. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod5",
+      "kind": "product",
+      "name": "rules checks",
+      "recording_form": "rules checks",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says they also have the rules checks, with different risks and different gates by policy and marketplace. The packet names rules as an extension target and does not print a product named rules checks. No URL was opened. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod6",
+      "kind": "product",
+      "name": "agent rules",
+      "recording_form": "agent rules; rules",
+      "packet_form": "rules",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording lists agent rules with skills, plugins, and MCP servers as supply-chain artifacts, and later names rules among the next places the same lesson applies. No rule format or repository is named. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod7",
+      "kind": "product",
+      "name": "hooks",
+      "recording_form": "hooks",
+      "packet_form": "hooks",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names hooks as part of checking a real human approval path, and as an artifact class the same lesson can cover. No hook framework is named. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "repo1",
+      "kind": "repository",
+      "name": "NVIDIA/SkillSpector",
+      "recording_form": null,
+      "packet_form": "NVIDIA/SkillSpector",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file names NVIDIA/SkillSpector and https://github.com/NVIDIA/SkillSpector. The recording does not name NVIDIA or SkillSpector. That page was not opened. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "repo2",
+      "kind": "repository",
+      "name": "skill-veil",
+      "recording_form": null,
+      "packet_form": "skill-veil",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file names skill-veil and https://github.com/seifreed/skill-veil. The recording does not name it. That page was not opened. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "repo3",
+      "kind": "repository",
+      "name": "MCPScan",
+      "recording_form": null,
+      "packet_form": "MCPScan (Ant Group)",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file names MCPScan (Ant Group) and https://github.com/antgroup/MCPScan. The recording does not name it. That page was not opened. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "paper1",
+      "kind": "paper",
+      "name": "SkillFortify",
+      "recording_form": null,
+      "packet_form": "SkillFortify",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file calls SkillFortify an academic paper and gives https://arxiv.org/html/2603.00195. The recording does not name a paper. That page was not opened. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "paper2",
+      "kind": "paper",
+      "name": "arXiv study of 1,899 MCP servers",
+      "recording_form": null,
+      "packet_form": "arXiv study of 1,899 MCP servers",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file describes an arXiv study of 1,899 MCP servers and gives https://arxiv.org/html/2506.13538v1. It does not print a paper title in the files read. The recording does not name a paper. That page was not opened. Tavily was not retried after HTTP 432. No canonical URL was settled."
+    }
+  ]
+}
