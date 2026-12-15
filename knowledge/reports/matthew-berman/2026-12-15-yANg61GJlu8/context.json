@@ -1,0 +1,220 @@
+{
+  "video_id": "yANg61GJlu8",
+  "oldest_first_index": 59,
+  "published_on": "2023-05-24",
+  "published_on_basis": "The visible Uploaded at line is 2023-05-24 and the visible Published at line is empty. The saved watch capture does not contain datePublished, uploadDate, or a duration metadata string. published_on follows the visible Uploaded at line. Storage created_at was not used.",
+  "watch_title": "AI + Photoshop: Does It Live Up To the Hype? (Generative Fill)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "AI + Photoshop: Does It Live Up To the Hype? (Generative Fill)",
+  "channel": "Matthew Berman",
+  "length_visible": "13:05",
+  "duration_metadata": null,
+  "length_note": "The visible Length line is 13:05. The saved watch capture does not contain a duration metadata string.",
+  "category": "Science & Technology",
+  "views": 3300,
+  "likes": 120,
+  "counts_note": "Views and likes are this retrieval on 2026-12-15. The watch-page lines read Views 3300 and Likes 120. Schema userInteractionCount lists 120 then 3300.",
+  "queries": [
+    {
+      "query": "Adobe Photoshop Generative Fill announcement",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 8,
+      "topic": "general",
+      "include_domains": [
+        "adobe.com",
+        "blog.adobe.com",
+        "helpx.adobe.com",
+        "news.adobe.com"
+      ],
+      "include_raw_content": false,
+      "http_status": 432,
+      "error": "Search failed. status 432. detail.error: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. documentation: https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "capture_path": "artifacts/runs/c2c37833-1451-4bd3-b18f-3b29fbb34942/captures/tavily-generative-fill-announcement.json",
+      "sha256": "9f1dcc2b35b1e46c875315f8819683fa25a4a769c022db061259017faba864f7"
+    }
+  ],
+  "search_count": 1,
+  "search_limit_note": "The first Tavily search returned HTTP 432. No further Tavily search was sent. The description does not link an Adobe page, so the later opens used known Adobe URLs. A snippet was not available to use as a lead.",
+  "open_count": 5,
+  "open_limit_note": "Five opens were used. The guessed May 23, 2023 blog URL returned HTTP 404 and was not retried. The Generative AI user-guidelines page, the Photoshop beta install page, and the Firefly text-to-image feature page are linked from opened pages and were not opened.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=yANg61GJlu8",
+      "final_url": "https://www.youtube.com/watch?v=yANg61GJlu8",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/c2c37833-1451-4bd3-b18f-3b29fbb34942/captures/youtube-watch-yANg61GJlu8.md",
+      "sha256": "6a7206cf6f9a7fe896064f374a2bdd209eb7b7785e20460a49746ccc8071ba45",
+      "http_status": 200,
+      "page_date_note": "Visible Uploaded at is 2023-05-24. Visible Published at is empty. The saved capture does not contain datePublished, uploadDate, or a duration metadata string."
+    },
+    {
+      "url": "https://blog.adobe.com/en/publish/2023/05/23/future-of-photoshop-now-in-beta",
+      "final_url": "https://blog.adobe.com/en/publish/2023/05/23/future-of-photoshop-now-in-beta",
+      "role": "guessed Adobe blog URL; saved capture is not an announcement",
+      "capture_path": "artifacts/runs/c2c37833-1451-4bd3-b18f-3b29fbb34942/captures/adobe-blog-future-of-photoshop-404.md",
+      "sha256": "558f413e80ce6db89aea13d2cec11449f9bfaafefc18915dec77a1fb086ca95c",
+      "http_status": 404,
+      "page_date_note": "The saved capture is headed These are uncharted waters. It does not contain the string 404 or the name Generative Fill. The context role recorded HTTP 404."
+    },
+    {
+      "url": "https://helpx.adobe.com/photoshop/using/generative-fill.html",
+      "final_url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html",
+      "role": "Photoshop Generative Fill help page",
+      "capture_path": "artifacts/runs/c2c37833-1451-4bd3-b18f-3b29fbb34942/captures/helpx-generative-fill.md",
+      "sha256": "3dd00576ab002db442592aa1421ff32274f8cfc74b31c9d00a43549afd19dd82",
+      "http_status": 200,
+      "page_date_note": "The article says Last updated on Nov 30, 2026. The saved capture does not contain publishDate or lastModifiedDate metadata."
+    },
+    {
+      "url": "https://www.adobe.com/products/firefly.html",
+      "final_url": "https://www.adobe.com/products/firefly.html",
+      "role": "Adobe Firefly product page",
+      "capture_path": "artifacts/runs/c2c37833-1451-4bd3-b18f-3b29fbb34942/captures/adobe-firefly.md",
+      "sha256": "15cf5e48793ba9ddfb2c750b7a0cb7fa6038e3463cfd326b7c9e5239c2eb1b1e",
+      "http_status": 200,
+      "page_date_note": "The extract heading is Firefly. It has no publication date and no Last updated line. This is a 2026-12-15 retrieval."
+    },
+    {
+      "url": "https://www.adobe.com/products/photoshop/free-trial-download.html",
+      "final_url": "https://www.adobe.com/products/photoshop/free-trial-download.html",
+      "role": "Photoshop free-trial download page",
+      "capture_path": "artifacts/runs/c2c37833-1451-4bd3-b18f-3b29fbb34942/captures/photoshop-free-trial.md",
+      "sha256": "8ce1db133afe5da82d68bf86d29f771d9dfa0f6e5a2997ddf6662e84c260609e",
+      "http_status": 200,
+      "page_date_note": "The extract has no publish date. Image paths include /tests/2026/q4/. The heading is Start a 7-day free trial of Photoshop. The string Get Photoshop free with a 7-day trial is not in the saved capture."
+    }
+  ],
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "not_opened": [
+    "https://www.adobe.com/legal/licenses-terms/adobe-gen-ai-user-guidelines.html",
+    "https://helpx.adobe.com/x-productkb/global/creative-cloud-beta.html",
+    "https://www.adobe.com/products/firefly/features/text-to-image.html",
+    "https://helpx.adobe.com/manage-account/using/cancel-subscription.html",
+    "https://forwardfuture.ai/",
+    "https://bit.ly/44TC45V"
+  ],
+  "pages": [
+    {
+      "url": "https://www.youtube.com/watch?v=yANg61GJlu8",
+      "facts": [
+        "Title: AI + Photoshop: Does It Live Up To the Hype? (Generative Fill). Channel: Matthew Berman.",
+        "Uploaded at 2023-05-24. Published at is empty. Length 13:05. Views 3300. Likes 120. Category Science & Technology.",
+        "The saved capture does not contain datePublished, uploadDate, or a duration metadata string.",
+        "Description: Adobe's new beta version of Photoshop, which include an AI feature called Generative Fill. This is like Adobe Firefly added to Photoshop.",
+        "Description links do not include an Adobe page."
+      ],
+      "supports": [
+        "c110",
+        "c111",
+        "c112",
+        "c113",
+        "c114",
+        "c115",
+        "c116"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c17",
+        "c19",
+        "c30",
+        "c75",
+        "c85"
+      ]
+    },
+    {
+      "url": "https://blog.adobe.com/en/publish/2023/05/23/future-of-photoshop-now-in-beta",
+      "facts": [
+        "Heading: These are uncharted waters.",
+        "The capture does not contain 404, Generative Fill, Firefly, or beta."
+      ],
+      "supports": [
+        "c150"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c1",
+        "c18",
+        "c96"
+      ]
+    },
+    {
+      "url": "https://helpx.adobe.com/photoshop/desktop/create-open-import-images/create-images/edit-images-with-generative-fill.html",
+      "facts": [
+        "Title Edit images with Generative Fill. Last updated on Nov 30, 2026.",
+        "Blank prompt fills the selection using surrounding pixels. Then choose a variation from the Properties panel.",
+        "The article section does not contain three, guidelines, Photoshop format, layer, or beta."
+      ],
+      "supports": [
+        "c120",
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c125"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c30",
+        "c31",
+        "c55",
+        "c85",
+        "c96"
+      ]
+    },
+    {
+      "url": "https://www.adobe.com/products/firefly.html",
+      "facts": [
+        "Heading Firefly. Text-to-image content is listed, and Generative Fill, Generative Expand, and Prompt to Edit are named beside it.",
+        "Training FAQ: licensed content from Adobe Stock and public domain content where copyright has expired. The page does not say exclusively or photos Adobe owns.",
+        "The extract does not contain Midjourney or a guidelines-removal sentence, and it has no date."
+      ],
+      "supports": [
+        "c130",
+        "c131",
+        "c132",
+        "c133",
+        "c134",
+        "c135",
+        "c136"
+      ],
+      "contradicts": [
+        "c75"
+      ],
+      "leaves_open": [
+        "c4",
+        "c85"
+      ]
+    },
+    {
+      "url": "https://www.adobe.com/products/photoshop/free-trial-download.html",
+      "facts": [
+        "Heading Start a 7-day free trial of Photoshop. The trial starts at checkout and lasts for seven days.",
+        "Billing information is requested. The page does not say credit card.",
+        "Creative Cloud Pro prices and /tests/2026/q4/ image paths are on this retrieval. Generative Fill is named in the full-app trial and in the Creative Cloud Pro list."
+      ],
+      "supports": [
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144",
+        "c145",
+        "c146"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c19",
+        "c18",
+        "c10"
+      ]
+    }
+  ]
+}
