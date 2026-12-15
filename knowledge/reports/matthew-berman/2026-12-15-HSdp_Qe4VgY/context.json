@@ -1,0 +1,323 @@
+{
+  "video_id": "HSdp_Qe4VgY",
+  "oldest_first_index": 55,
+  "published_on": "2023-05-18",
+  "published_on_basis": "Watch-page metadata fields datePublished and uploadDate are both 2023-05-18T09:25:26-07:00. published_on is the calendar date in that timestamp. The UTC instant is 2023-05-18T16:25:26Z, the same calendar date. The visible Uploaded at line is 2023-05-18. The visible Published at line is empty. The timestamp offset printed on the page is -07:00. The scrape metadata timezone field is America/New_York. Storage created_at is not used.",
+  "watch_title": "StableStudio: Open-Source \"MidJourney\" That You Can Install Locally (Free)",
+  "title_matches_order_file": true,
+  "channel": "Matthew Berman",
+  "length_visible": "08:54",
+  "duration_metadata": "PT8M54S",
+  "length_note": "Visible length is 08:54. Metadata duration is PT8M54S, 8 minutes 54 seconds. Those strings match.",
+  "category": "Science & Technology",
+  "views": "22481",
+  "likes": "497",
+  "counts_note": "View count and like count are from this retrieval. LikeAction count is 497. WatchAction count is 22481.",
+  "queries": [
+    {
+      "query": "Stability AI text-to-image release readable text announcement",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 8,
+      "topic": "general",
+      "http_status": 432,
+      "error": "Search failed",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    }
+  ],
+  "search_count": 1,
+  "tavily_succeeded": false,
+  "tavily_error": {
+    "http_status": 432,
+    "error": "Search failed",
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=HSdp_Qe4VgY",
+      "final_url": "https://www.youtube.com/watch?v=HSdp_Qe4VgY",
+      "role": "watch_page",
+      "capture_path": "artifacts/runs/a5d07325-4580-4b5d-add5-91982808141a/captures/youtube-watch-HSdp_Qe4VgY.md",
+      "sha256": "0c2da07418a93e28e0d74a8f6d7783883cd059c713c9fca29922a8cbd650f7d2",
+      "capture_note": "HTTP 200. Transcript section removed before save. Description kept in full.",
+      "http_status": 200
+    },
+    {
+      "url": "https://stability.ai/blog/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "final_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "role": "stability-announcement",
+      "capture_path": "artifacts/runs/a5d07325-4580-4b5d-add5-91982808141a/captures/stability-stablestudio-announcement.md",
+      "sha256": "a916068a1d07692a3cba1ff78efc627c37a83c72101d20a8a6df072375c37a50",
+      "http_status": 200,
+      "page_published": "2023-05-17",
+      "datePublished": "2023-05-17T13:00:00+0000",
+      "dateModified": "2024-10-14T09:57:40+0000",
+      "printed_on": "https://www.youtube.com/watch?v=HSdp_Qe4VgY description Links"
+    },
+    {
+      "url": "https://github.com/Stability-AI/StableStudio",
+      "final_url": "https://github.com/Stability-AI/StableStudio",
+      "role": "github-repository",
+      "capture_path": "artifacts/runs/a5d07325-4580-4b5d-add5-91982808141a/captures/github-Stability-AI-StableStudio.md",
+      "sha256": "86b9120ca4eeee4c9397dc718423488521237b7b512841bd373bb34bc9622286",
+      "http_status": 200,
+      "owner": "Stability-AI",
+      "repo": "StableStudio",
+      "license_stated": "MIT license",
+      "readme_file_date": "May 23, 2023",
+      "latest_commit_date": "Jun 1, 2023",
+      "printed_on": "https://www.youtube.com/watch?v=HSdp_Qe4VgY description Links"
+    },
+    {
+      "url": "https://platform.stability.ai/docs/getting-started/authentication",
+      "final_url": "https://docs.stability.ai/",
+      "role": "api-key-page",
+      "capture_path": "artifacts/runs/a5d07325-4580-4b5d-add5-91982808141a/captures/stability-api-authentication.md",
+      "sha256": "57c9f25d025ed49dd1b970531be9d79e122e90bcf3d8a11ca556eff666563d8f",
+      "http_status": 200,
+      "dateModified": "2026-12-11T05:02:42.537Z",
+      "printed_on": "https://github.com/Stability-AI/StableStudio README Quick Start API key link"
+    }
+  ],
+  "open_count": 4,
+  "open_note": "Tavily returned HTTP 432 on the first search, so no further searches were sent. The description links the Stability announcement and https://github.com/Stability-AI/StableStudio. Those two pages were opened. The README's API-key link was opened fourth and redirected to the current Stable Audio docs homepage. No opened page links a text-in-image release, an image-upscaling release, a stable animation SDK page, or an announcement tweet. The failed search returned no URL. The fifth open was not taken. No URL was guessed. The README also links https://dreamstudio.ai/account for billing and API key management. That account page was not opened.",
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://stability.ai/blog/stablestudio-open-source-community-driven-future-dreamstudio-release",
+    "https://github.com/Stability-AI/StableStudio",
+    "https://www.youtube.com/watch?v=b2noslOWyK4"
+  ],
+  "page_facts": [
+    {
+      "fact": "The watch-page title is StableStudio: Open-Source \"MidJourney\" That You Can Install Locally (Free), and the channel is Matthew Berman.",
+      "source_url": "https://www.youtube.com/watch?v=HSdp_Qe4VgY",
+      "locator": "og:title and the page heading",
+      "claim_ids": ["c105"],
+      "effect": "supports",
+      "note": "The title string matches the order-file title. c105 says that title is not a caption sentence. This page does not show the caption file."
+    },
+    {
+      "fact": "datePublished and uploadDate are 2023-05-18T09:25:26-07:00. The visible Uploaded at line is 2023-05-18. The visible Published at line is empty. Visible length is 08:54 and metadata duration is PT8M54S.",
+      "source_url": "https://www.youtube.com/watch?v=HSdp_Qe4VgY",
+      "locator": "datePublished, uploadDate, visible Uploaded at, visible Published at, Length, and duration",
+      "claim_ids": ["c99"],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The description says StableStudio is the newly released open-source generative art product from StabilityAI, that it is a direct competitor to midjourney and can be installed locally, and that right now you still have to use StabilityAI's hosted infrastructure.",
+      "source_url": "https://www.youtube.com/watch?v=HSdp_Qe4VgY",
+      "locator": "Description",
+      "claim_ids": ["c7", "c13", "c37", "c101", "c105"],
+      "effect": "supports"
+    },
+    {
+      "fact": "The description Links section prints the blog URL https://stability.ai/blog/stablestudio-open-source-community-driven-future-dreamstudio-release and the GitHub URL https://github.com/Stability-AI/StableStudio. It also links the earlier video https://www.youtube.com/watch?v=b2noslOWyK4 under the label We Have No Moat. It does not link a tweet, a text-in-image release, an upscaling release, or an animation SDK.",
+      "source_url": "https://www.youtube.com/watch?v=HSdp_Qe4VgY",
+      "locator": "Description Links",
+      "claim_ids": ["c8", "c14", "c73", "c97"],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The announcement headline is Stability AI Releases StableStudio, the Open Source Future of DreamStudio. The visible date line is May 17, 2023. datePublished is 2023-05-17T13:00:00+0000. dateModified is 2024-10-14T09:57:40+0000. The byline is Joshua Lopez.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "headline, visible date line, datePublished, dateModified, and byline",
+      "claim_ids": ["c14", "c102"],
+      "effect": "supports",
+      "note": "The retrieved article was modified on 2024-10-14. Sentences below are the current page text."
+    },
+    {
+      "fact": "Stability AI is thrilled to announce StableStudio, the open-source release of our premiere text-to-image consumer application DreamStudio. StableStudio marks a fresh chapter for our imaging pipeline and showcases Stability AI's dedication to advancing open-source development within the AI ecosystem.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "First paragraph",
+      "claim_ids": ["c7", "c9", "c15", "c16", "c102"],
+      "effect": "supports"
+    },
+    {
+      "fact": "The first paragraph announces StableStudio. It does not announce Stable Diffusion in that sentence. The next paragraph says: Since the original release of Stable Diffusion, DreamStudio has served as Stability AI's primary interface for its new models and features.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "First paragraph and the following paragraph",
+      "claim_ids": ["c15"],
+      "effect": "contradicts",
+      "note": "c15 says the blog line he reads announces stable diffusion and an open-source release of the consumer application. The current first sentence announces StableStudio as that release."
+    },
+    {
+      "fact": "Since then, millions of images have been created by its users.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "Paragraph beginning Since the original release of Stable Diffusion",
+      "claim_ids": ["c19"],
+      "effect": "supports"
+    },
+    {
+      "fact": "Although DreamStudio will remain Stability's hosted StableStudio implementation, we aim to foster a project that can outpace anything a single company develops.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "Section StableStudio: A New Home for Open-Source Collaboration",
+      "claim_ids": ["c23", "c24"],
+      "effect": "supports",
+      "note": "The current sentence does not contain the phrase your implementation. The page dateModified is 2024-10-14."
+    },
+    {
+      "fact": "To that end, we'll be working on releasing our upcoming chat interface within the StableStudio project. The words chat interface link to https://stability-ai.squarespace.com/blog/stablevicuna-open-source-rlhf-chatbot.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "Section Expanding StableStudio's Capabilities",
+      "claim_ids": ["c5", "c29", "c92"],
+      "effect": "supports",
+      "note": "That linked post was not opened. The path spelling is stablevicuna. The caption form is stable vicunia."
+    },
+    {
+      "fact": "From enabling local-first development to experimenting with a new plugin system, we've tried hard to make things extensible for external developers.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "Section Help Shape the Future of StableStudio",
+      "claim_ids": ["c30", "c31", "c32"],
+      "effect": "supports"
+    },
+    {
+      "fact": "The same section lists Local inference through WebGPU, Local inference through stable-diffusion-webui, Desktop installation, ControlNet tools, and Tell us what you want to see! The stable-diffusion-webui words link to https://github.com/AUTOMATIC1111/stable-diffusion-webui. The last item links to https://github.com/Stability-AI/StableStudio/issues. Desktop installation is not described as a double-click install and the page does not name GPT for all.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "Section Help Shape the Future of StableStudio, the support list",
+      "claim_ids": ["c33", "c34", "c35", "c36", "c94", "c95", "c96"],
+      "effect": "supports"
+    },
+    {
+      "fact": "The announcement does not link a text-in-image release, an image-upscaling release, a stable animation SDK page, or a tweet. It does not print an API key step, a credit integer, or a dollar price. It does not use the string deep void.",
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "locator": "Article body and link list",
+      "claim_ids": ["c3", "c4", "c6", "c8", "c38", "c39", "c40", "c41", "c91", "c103"],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The repository owner is Stability-AI and the repository name is StableStudio. The page title calls it a community interface for generative AI. The About sidebar states MIT license. The README says StableStudio is Stability AI's official open-source variant of DreamStudio.",
+      "source_url": "https://github.com/Stability-AI/StableStudio",
+      "locator": "Repository heading, About sidebar, and README About",
+      "claim_ids": ["c7", "c9", "c13", "c73", "c98"],
+      "effect": "supports"
+    },
+    {
+      "fact": "The README Quick Start prints git clone https://github.com/Stability-AI/StableStudio.git, cd StableStudio, yarn, and yarn dev. It says StableStudio will be running at localhost:3000 by default.",
+      "source_url": "https://github.com/Stability-AI/StableStudio",
+      "locator": "README Quick Start",
+      "claim_ids": ["c74", "c75", "c76", "c77", "c79", "c80"],
+      "effect": "supports",
+      "note": "The file list dates README.md to May 23, 2023, which is later than published_on 2023-05-18. These lines are that later README, not a file dated on the video day. The command is yarn dev, lowercase, not yarn Dev."
+    },
+    {
+      "fact": "If you are using the default Stability API plugin, You'll need to have your API key handy. The words API key link to https://platform.stability.ai/docs/getting-started/authentication. The README also says Stability-specific account features such as billing and API key management were removed, and that these features are still available at DreamStudio's account page, https://dreamstudio.ai/account.",
+      "source_url": "https://github.com/Stability-AI/StableStudio",
+      "locator": "README Quick Start note and FAQ difference section",
+      "claim_ids": ["c37", "c38", "c83", "c84", "c85", "c101"],
+      "effect": "supports",
+      "note": "The account page was not opened. The README does not print a credit integer or a dollar price."
+    },
+    {
+      "fact": "Yes! Stability's hosted deployment of StableStudio will remain DreamStudio.",
+      "source_url": "https://github.com/Stability-AI/StableStudio",
+      "locator": "README FAQ, Will DreamStudio still be supported?",
+      "claim_ids": ["c23", "c83"],
+      "effect": "supports"
+    },
+    {
+      "fact": "The file list shows README.md last commit Update README on May 23, 2023, LICENSE last commit Initial commit on May 12, 2023, and the repository latest commit 76772d7 on Jun 1, 2023. The page states MIT license as a sidebar label. The LICENSE file body was not opened.",
+      "source_url": "https://github.com/Stability-AI/StableStudio",
+      "locator": "Latest commit line, file list, and About sidebar",
+      "claim_ids": ["c73", "c98"],
+      "effect": "supports"
+    },
+    {
+      "fact": "The requested API-key URL redirects to https://docs.stability.ai/. The page title is Stability AI Platform. The visible text says the Stability AI Platform API lets developers generate and edit audio with Stability AI's latest Stable Audio models. dateModified in the page payload is 2026-12-11T05:02:42.537Z.",
+      "source_url": "https://docs.stability.ai/",
+      "locator": "Final URL, title, and opening paragraph",
+      "claim_ids": ["c38", "c84"],
+      "effect": "leaves_open",
+      "note": "This is the current platform homepage, not a DreamStudio image-generation key page dated with the video."
+    },
+    {
+      "fact": "The page payload includes a Getting started card, Learn how to authenticate, use credits, and make calls to our APIs, a Pricing card, Credit costs for every Stable Audio service, and a button labeled Get API key linking to https://platform.stability.ai/dashboard/api-keys. The page prints no dollar amount, no integer credit balance, and no free-allowance figure, and it does not contain DreamStudio.",
+      "source_url": "https://docs.stability.ai/",
+      "locator": "Documentation cards and navbar button in the page payload",
+      "claim_ids": ["c39", "c40", "c41", "c98"],
+      "effect": "leaves_open"
+    }
+  ],
+  "mismatches": [
+    {
+      "topic": "product spelling",
+      "caption": "stable Studio, dream Studio, stability AI, mid-journey, mid Journey",
+      "page": "StableStudio, DreamStudio, Stability AI. The watch title uses MidJourney. The description uses StabilityAI and midjourney."
+    },
+    {
+      "topic": "announcement sentence",
+      "caption": "The line he reads announces stable diffusion and an open-source release of their premiere text-image consumer application.",
+      "page": "The current first sentence announces StableStudio, the open-source release of our premiere text-to-image consumer application DreamStudio. Stable Diffusion is named in the next paragraph as the original release. dateModified is 2024-10-14."
+    },
+    {
+      "topic": "hosted wording",
+      "caption": "dream Studio will remain stability's hosted product and stable Studio is the viewer's own implementation.",
+      "page": "Although DreamStudio will remain Stability's hosted StableStudio implementation. The current article does not contain your implementation. The README says Stability's hosted deployment of StableStudio will remain DreamStudio."
+    },
+    {
+      "topic": "install command case and README date",
+      "caption": "yarn Dev, then localhost port 3000, directory stable Studio.",
+      "page": "The README prints yarn dev, lowercase, cd StableStudio, and localhost:3000. README.md is dated May 23, 2023, later than published_on 2023-05-18. The latest repository commit on the page is Jun 1, 2023. Do not treat this README as the file on the video day. git clone https://github.com/Stability-AI/StableStudio.git and yarn do match the steps he describes."
+    },
+    {
+      "topic": "license",
+      "caption": "The caption file states no license name.",
+      "page": "The repository page states MIT license. The LICENSE file row is dated May 12, 2023. The license text was not opened."
+    },
+    {
+      "topic": "developer-request names",
+      "caption": "web GPU, stable diffusion web UI, control net, and a desktop installation like GPT for all.",
+      "page": "WebGPU, stable-diffusion-webui linking https://github.com/AUTOMATIC1111/stable-diffusion-webui, ControlNet tools, and Desktop installation. The announcement does not name GPT for all or a double click."
+    },
+    {
+      "topic": "stable vicunia",
+      "caption": "stable vicunia",
+      "page": "The chat-interface link path is stablevicuna-open-source-rlhf-chatbot. That page was not opened."
+    },
+    {
+      "topic": "deep void",
+      "caption": "deep void, described as text-to-image that can render readable text.",
+      "page": "No opened page uses deep void or names that release. The fifth open was not available."
+    },
+    {
+      "topic": "price and credits",
+      "caption": "Free and limited, more credits can be bought. No integer and no dollar amount.",
+      "page": "No opened page prints a dollar price, an integer credit balance, or a free-allowance figure. The title says (Free). The description says hosted infrastructure is still required. The README says the default plugin needs an API key. The API-key URL now opens a Stable Audio docs homepage last modified 2026-12-11 that says use credits and Credit costs for every Stable Audio service without a number."
+    },
+    {
+      "topic": "dates",
+      "caption": "The caption file states no publication date.",
+      "page": "Watch datePublished is 2023-05-18. The announcement visible date is May 17, 2023, with dateModified 2024-10-14. The README file date is May 23, 2023."
+    }
+  ],
+  "claim_effects": [
+    {
+      "source_url": "https://www.youtube.com/watch?v=HSdp_Qe4VgY",
+      "supports": ["c7", "c13", "c37", "c101", "c105"],
+      "contradicts": [],
+      "leaves_open": ["c8", "c14", "c15", "c39", "c40", "c41", "c73", "c88", "c89", "c90", "c97", "c99"]
+    },
+    {
+      "source_url": "https://stability.ai/news-updates/stablestudio-open-source-community-driven-future-dreamstudio-release",
+      "supports": ["c7", "c9", "c14", "c15", "c16", "c19", "c23", "c24", "c29", "c30", "c31", "c32", "c33", "c34", "c35", "c36", "c102"],
+      "contradicts": ["c15"],
+      "leaves_open": ["c3", "c4", "c5", "c6", "c8", "c38", "c39", "c40", "c41", "c91", "c92", "c96", "c103"]
+    },
+    {
+      "source_url": "https://github.com/Stability-AI/StableStudio",
+      "supports": ["c7", "c9", "c13", "c23", "c37", "c38", "c50", "c73", "c74", "c75", "c76", "c77", "c79", "c80", "c83", "c84", "c85", "c98", "c101"],
+      "contradicts": [],
+      "leaves_open": ["c39", "c40", "c41", "c78", "c82"]
+    },
+    {
+      "source_url": "https://docs.stability.ai/",
+      "supports": [],
+      "contradicts": [],
+      "leaves_open": ["c38", "c39", "c40", "c41", "c84", "c98"]
+    }
+  ]
+}

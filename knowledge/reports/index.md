@@ -113,3 +113,4 @@
 | [worlds-fair/2026-07-29-s67bE2Ur3bY](worlds-fair/2026-07-29-s67bE2Ur3bY/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, the papers those pages name, and the public repositories establish about s67bE2Ur3bY |
 | [matthew-berman/2026-12-15-9HbwG4_aKgs](matthew-berman/2026-12-15-9HbwG4_aKgs/) | `matthew-berman` | draft | 2026-12-15 | What 9HbwG4_aKgs adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-29-iKQ78wyJEXU](worlds-fair/2026-07-29-iKQ78wyJEXU/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, and the further-reading documents establish about iKQ78wyJEXU |
+| [matthew-berman/2026-12-15-HSdp_Qe4VgY](matthew-berman/2026-12-15-HSdp_Qe4VgY/) | `matthew-berman` | draft | 2026-12-15 | What HSdp_Qe4VgY adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
