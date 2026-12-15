@@ -1,0 +1,87 @@
+{
+  "video_id": "o6U_2vd967Y",
+  "direction": "orchestration_durable_execution",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and behavior locators for Azure Cosmos DB, the product the recording and the talk page name. Context7 does not establish a paper, a case study, revenue, or what the speaker said.",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded for Azure Cosmos DB and for Azure Durable Functions. Search and context calls used the HTTPS API in knowledge/README.md and returned HTTP 200. The context response had no served-version header. query-docs was not called on the MCP after the quota error.",
+  "library_id": "/websites/learn_microsoft_en-us_azure_cosmos-db",
+  "library_title": "Azure Cosmos DB",
+  "query": "change feed processor partition key order exactly once and at-least-once semantics",
+  "version": null,
+  "version_stated": false,
+  "version_described": "The docs text returned for this query does not name a product, API, or SDK version. The library search listed versions as an empty array. The context response had no served-version header. Index lastUpdateDate on the search hit was 2026-11-24T20:09:26.291Z and is an index timestamp, not a version the docs state.",
+  "section": "Features of change feed > Sort order of items in change feed",
+  "section_source": "https://learn.microsoft.com/en-us/azure/cosmos-db/change-feed",
+  "behavior_sentence": "Change feed items come in the order of their modification time. This sort order is guaranteed per partition key, and there's no guaranteed order across the partition key values.",
+  "queries": [
+    {
+      "tool": "resolve-library-id",
+      "libraryName": "Azure Cosmos DB",
+      "query": "change feed processor partition-key order at-least-once",
+      "mcp": "Monthly quota exceeded",
+      "https": "GET https://context7.com/api/v2/libs/search",
+      "http_status": 200,
+      "selected_library_id": "/websites/learn_microsoft_en-us_azure_cosmos-db"
+    },
+    {
+      "tool": "query-docs",
+      "libraryId": "/websites/learn_microsoft_en-us_azure_cosmos-db",
+      "query": "change feed processor partition key order exactly once and at-least-once semantics",
+      "https": "GET https://context7.com/api/v2/context",
+      "type": "txt",
+      "tokens": 2500,
+      "http_status": 200
+    }
+  ],
+  "snippet_may_copy": [
+    {
+      "section": "Features of change feed > Sort order of items in change feed",
+      "source": "https://learn.microsoft.com/en-us/azure/cosmos-db/change-feed",
+      "kind": "behavior",
+      "snippet_may_copy": true,
+      "sentence": "Change feed items come in the order of their modification time. This sort order is guaranteed per partition key, and there's no guaranteed order across the partition key values."
+    },
+    {
+      "section": "Features of change feed",
+      "source": "https://learn.microsoft.com/en-us/azure/cosmos-db/change-feed",
+      "kind": "behavior",
+      "snippet_may_copy": true,
+      "sentence": "Each change appears exactly once in the change feed, and the clients must manage the checkpointing logic. If you want to avoid the complexity of managing checkpoints, the change feed processor provides automatic checkpointing and \"at least once\" semantics."
+    },
+    {
+      "section": "Error handling",
+      "source": "https://learn.microsoft.com/en-us/azure/cosmos-db/change-feed-processor",
+      "kind": "behavior",
+      "snippet_may_copy": true,
+      "sentence": "It's the reason why the change feed processor has an _at least once_ guarantee."
+    }
+  ],
+  "not_queried": [
+    {
+      "library_id": "/azure/azure-cosmos-dotnet-v3",
+      "title": "Microsoft Azure Cosmos DB .NET SDK Version 3",
+      "reason": "Returned by the Azure Cosmos DB search. Not selected. The direction capture is the Microsoft Learn change-feed article, which matches /websites/learn_microsoft_en-us_azure_cosmos-db. SDK versions listed on that other hit were not used."
+    }
+  ],
+  "durable_functions": {
+    "libraryName": "Azure Durable Functions",
+    "library_id": "/websites/learn_microsoft_en-us_azure_azure-functions_durable",
+    "library_id_exists": true,
+    "title": "Azure Durable Functions",
+    "query": "fan-out fan-in orchestration pattern",
+    "queried_docs": false,
+    "version": null,
+    "version_stated": false,
+    "versions_listed_by_search": [],
+    "snippet": null,
+    "label": "Travel repository stack. Cloud-Jas/DurableMultiAgents README names Azure Durable Functions for ContosoTravelAgency. The fraud talk does not name Durable Functions. This id is not the fraud talk runtime.",
+    "note": "Resolved only to see whether a library id exists. Docs were not queried, so no fan-out sentence was copied.",
+    "also_returned_by_the_same_search": {
+      "library_id": "/websites/learn_microsoft_en-us_azure_azure-functions",
+      "title": "Azure Functions",
+      "queried_docs": false,
+      "version_stated": false,
+      "note": "Present in the Durable Functions search results. Not a separate resolve, and not documented."
+    }
+  }
+}

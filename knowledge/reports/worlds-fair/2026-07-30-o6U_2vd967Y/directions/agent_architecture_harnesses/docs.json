@@ -1,0 +1,19 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "video_id": "o6U_2vd967Y",
+  "library_id": "/azure/azure-dev",
+  "library_name": "Azure Developer CLI",
+  "query": "What does the azd up command do?",
+  "version": null,
+  "version_note": "The HTTPS search returned an empty versions array. Context URLs are https://github.com/azure/azure-dev/blob/main/cli/azd/internal/cmd/provision.go and https://github.com/azure/azure-dev/blob/main/cli/azd/docs/feature-stages.md. The docs describe the main branch, not a released version.",
+  "section": "azd provision command and its what-if/preview flag",
+  "source": "https://github.com/azure/azure-dev/blob/main/cli/azd/internal/cmd/provision.go",
+  "azd_up_in_docs_text": true,
+  "snippet_allowed": true,
+  "setup_excerpt": "The same --preview flag is used by `azd deploy` and `azd up` (which composes provision + deploy); these commands are registered alongside `azd env new` in cmd/root.go and cmd/env.go.",
+  "configuration_excerpt": null,
+  "absent": false,
+  "named_in_fraud_recording": false,
+  "insufficient_for_fraud_system": true,
+  "note": "Context7 MCP resolve-library-id for Azure Developer CLI returned Monthly quota exceeded. The HTTPS search selected /azure/azure-dev, title Azure Developer CLI. Other search ids were not queried. The context response contains the command `azd up` once, in the section azd provision command and its what-if/preview flag. That sentence is the only snippet. The Go block in the same section defines azd provision and does not contain the command azd up, so it is not copied. The feature-stages table lists Command up as Stable and does not contain the string azd up. This package is not named in the fraud recording. The transcript has no match for Azure Developer CLI, azd, Semantic Kernel, or PowerShell. The name appears in Cloud-Jas/DurableMultiAgents, a Contoso travel demo, not the fraud proof of concept. Its README prerequisites say to install the Azure Developer CLI, install the Azure Functions Core Tools, and install PowerShell with dotnet tool update --global PowerShell, then azd up. Semantic Kernel is not the fraud system's framework and was not queried."
+}
