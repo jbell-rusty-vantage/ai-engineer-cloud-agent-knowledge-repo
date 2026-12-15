@@ -101,3 +101,4 @@
 | [worlds-fair/2026-07-31-AVMr9PMINyo](worlds-fair/2026-07-31-AVMr9PMINyo/) | `worlds-fair` | draft | 2026-12-14 | What the recording, the MiniMax M3 pages, the MiniMax Sparse Attention paper, the Together serving post, and the kernel-benchmark repositories establish about AVMr9PMINyo |
 | [matthew-berman/2026-12-15-b2noslOWyK4](matthew-berman/2026-12-15-b2noslOWyK4/) | `matthew-berman` | draft | 2026-12-15 | What b2noslOWyK4 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-31-AMiyLItEtLA](worlds-fair/2026-07-31-AMiyLItEtLA/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, and the current BAML repository and docs establish about AMiyLItEtLA |
+| [matthew-berman/2026-12-15-ogDkQmGUOhQ](matthew-berman/2026-12-15-ogDkQmGUOhQ/) | `matthew-berman` | draft | 2026-12-15 | What ogDkQmGUOhQ adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
