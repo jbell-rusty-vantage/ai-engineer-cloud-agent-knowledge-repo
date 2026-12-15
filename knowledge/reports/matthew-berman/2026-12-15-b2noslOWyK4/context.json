@@ -1,0 +1,77 @@
+{
+  "video_id": "b2noslOWyK4",
+  "oldest_first_index": 48,
+  "published_on": "2023-05-08",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-05-08T06:45:57-07:00, which is 2023-05-08T13:45:57Z. The UTC calendar date matches 2023-05-08. The visible Uploaded at line is 2023-05-08. The visible Published at line is blank.",
+  "watch_title": "Leaked Internal Google AI Memo About “Google and OpenAI”",
+  "channel": "Matthew Berman",
+  "queries": [
+    "leaked Google document third faction eating our lunch open source models",
+    "\"13 billion\" \"540 billion\" hundred dollars open source Google leaked",
+    "pixel 6 \"5 tokens per second\" foundation models Google leaked document",
+    "vicuna 13B 92 alpaca llama leaked Google internal document quality",
+    "\"low rank adaptation\" \"several thousand\" leaked Google open source language models"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=b2noslOWyK4",
+      "role": "watch page: title, channel, publish date, description",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "d11fedb25d58a4bc1e76c0949db7cdb9b0541a30aa3ca83d97e9add6f8d0a182",
+      "capture_note": "Saved capture stops before the watch-page transcript block and keeps the scrape metadata fields used for published_on and duration."
+    },
+    {
+      "url": "https://www.semianalysis.com/p/google-we-have-no-moat-and-neither",
+      "retrieved_url": "https://newsletter.semianalysis.com/p/google-we-have-no-moat-and-neither",
+      "role": "leaked document linked from the description",
+      "capture": "captures/semianalysis.md",
+      "sha256": "40f0574e217a1502f288641adf2225fe8e8114832177c429f80567eb5e5d08c5",
+      "capture_note": "The retrieved markdown includes the document and the timeline, then a paid-subscriber sign-in block. article:modified_time is 2025-10-08."
+    },
+    {
+      "url": "https://lmsys.org/blog/2023-03-30-vicuna/",
+      "role": "Vicuna post linked from the document for the $100 and 13B sentence and the quality chart image",
+      "capture": "captures/vicuna.md",
+      "sha256": "8faf7e014f8c456a36043afbf2b2ed43c1ce69464a4de779007fd8dce9d3300a"
+    },
+    {
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "role": "GPT4All repository linked from the description and from the document's March 25 line",
+      "capture": "captures/gpt4all.md",
+      "sha256": "d2b6a91da37cc7e0f3e5c404d87f32d06db73d1a46a16622c465e03b9bd287f9",
+      "capture_note": "Retrieved README includes a DeepSeek R1 line and is not dated to 2023-03-25."
+    },
+    {
+      "url": "https://bair.berkeley.edu/blog/2023/04/03/koala/",
+      "role": "Berkeley Koala post linked from the document's April 3 line",
+      "capture": "captures/koala.md",
+      "sha256": "4fa1234ca967ac50949afb93bfbfab2b8e114104768cbf2c96e9165e2739e1ac"
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://arxiv.org/abs/2106.09685",
+    "https://twitter.com/thiteanish/status/1635678053853536256",
+    "https://github.com/ggerganov/llama.cpp/issues/58",
+    "https://ai.facebook.com/blog/large-language-model-llama-meta-ai/",
+    "https://crfm.stanford.edu/2023/03/13/alpaca.html",
+    "https://github.com/tloen/alpaca-lora",
+    "https://open-assistant.io/",
+    "https://www.lmsys.org/images/blog/vicuna/chart.svg",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. The watch page was opened first. Its description supplied the SemiAnalysis document and the GPT4All repository. The document links the Vicuna post for the $100 and 13B sentence and links the Berkeley Koala post from the April 3 timeline line. Those two posts were the fourth and fifth opens. Facts are taken from the five opened pages.",
+  "claim_support": {
+    "supports": ["c19", "c30", "c35", "c86", "c186", "c211", "c212", "c214", "c232"],
+    "contradicts": ["c245", "c250", "c251", "c256", "c259"],
+    "leaves_open": ["c248", "c268", "c269"]
+  }
+}
