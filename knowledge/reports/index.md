@@ -128,3 +128,4 @@
 | [matthew-berman/2026-12-15-TEiWvZvPEo0](matthew-berman/2026-12-15-TEiWvZvPEo0/) | `matthew-berman` | draft | 2026-12-15 | What TEiWvZvPEo0 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-29-BInpv7lGp1o](worlds-fair/2026-07-29-BInpv7lGp1o/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the YouTube page, the talk-day OpenClaw README, and Agents SDK 0.19.1 establish about BInpv7lGp1o |
 | [matthew-berman/2026-12-15-qhJCbxui8SA](matthew-berman/2026-12-15-qhJCbxui8SA/) | `matthew-berman` | draft | 2026-12-15 | What qhJCbxui8SA adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-28-wpOA-UXynoM](worlds-fair/2026-07-28-wpOA-UXynoM/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the YouTube page, the talk page, and Factory's current docs and repositories establish about wpOA-UXynoM |

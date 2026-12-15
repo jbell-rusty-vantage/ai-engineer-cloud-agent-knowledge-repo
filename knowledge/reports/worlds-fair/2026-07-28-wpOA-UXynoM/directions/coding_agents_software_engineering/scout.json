@@ -1,0 +1,165 @@
+{
+  "category_code": "coding_agents_software_engineering",
+  "question": "What do Factory's current public product pages and docs, plus any official repository, establish about Droid as a coding agent and about agent readiness, without repeating the earlier Eno Reyes catalog talks bjNYEc908oQ, iheWKg2Tkrk, and ShuJ_CN6zr4?",
+  "video_id": "wpOA-UXynoM",
+  "entity_ids": [
+    "prod-droid",
+    "prod-software-factory",
+    "cs-factory-codebase",
+    "cs-large-migrations",
+    "p-eno-reyes",
+    "o-factory"
+  ],
+  "tavily": {
+    "status": "http_432",
+    "http_status": 432,
+    "sent_query": "Eno Reyes Factory CTO",
+    "channels": [
+      "tavily_search",
+      "https://api.tavily.com/search"
+    ],
+    "result_file": "artifacts/runs/8cde55f5-664a-40a3-befa-a5653fa0d393/intake/tavily/eno-reyes-factory.json",
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "urls_returned": [],
+    "further_queries_sent": false
+  },
+  "queries_not_sent": [
+    {
+      "query": "Factory Droid coding agent official docs",
+      "tool": "tavily_search",
+      "sent": false,
+      "reason": "HTTP 432 on the prior query Eno Reyes Factory CTO"
+    },
+    {
+      "query": "Factory agent readiness documentation",
+      "tool": "tavily_search",
+      "sent": false,
+      "reason": "HTTP 432 on the prior query Eno Reyes Factory CTO"
+    },
+    {
+      "query": "Factory Droid github repository",
+      "tool": "tavily_search",
+      "sent": false,
+      "reason": "HTTP 432 on the prior query Eno Reyes Factory CTO"
+    },
+    {
+      "query": "Eno Reyes Factory arxiv",
+      "tool": "tavily_search",
+      "sent": false,
+      "reason": "HTTP 432 on the prior query Eno Reyes Factory CTO"
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=wpOA-UXynoM",
+      "origin": "parent_known_watch_page",
+      "query": null,
+      "query_sent": false,
+      "why": "Watch page for this recording, wpOA-UXynoM. Catalog title: How Forward Deployed Engineering is done at Factory — Eno Reyes, published 2026-07-28, organization Factory. Included for that title and the page description. It is the talk this question answers. Earlier Eno Reyes and Factory talks are not on this shortlist."
+    },
+    {
+      "url": "https://factory.ai/product/droids",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "why": "Packet lead on prod-droid. Factory public product page for Droid. Inside this question as the current product page for Droid as a coding agent. Not opened. Not a Tavily result."
+    },
+    {
+      "url": "https://docs.factory.ai/",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "why": "Packet lead on prod-droid. Factory docs root. Inside this question as the current public docs for Droid and for agent readiness. Not opened. Not a Tavily result."
+    },
+    {
+      "url": "https://github.com/Factory-AI/droid-code-review",
+      "origin": "parent_github_search",
+      "query": null,
+      "query_sent": false,
+      "owner_repo": "Factory-AI/droid-code-review",
+      "created": "2025-10-16",
+      "default_branch": "main",
+      "visibility": "public",
+      "named_in_recording": false,
+      "why": "Public repository under org Factory-AI, created 2025-10-16, default branch main. The recording does not name this repo. Inside this question as an official Factory-AI repository that may establish Droid code review. Not opened. The query Factory Droid github repository was not sent."
+    },
+    {
+      "url": "https://github.com/Factory-AI/droid-sdk-python",
+      "origin": "parent_github_search",
+      "query": null,
+      "query_sent": false,
+      "owner_repo": "Factory-AI/droid-sdk-python",
+      "created": "2026-03-24",
+      "visibility": "public",
+      "named_in_recording": false,
+      "why": "Public repository, created 2026-03-24. The recording does not name this repo. Inside this question as an official Factory-AI repository for a Droid Python SDK. Not opened. The query Factory Droid github repository was not sent."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "lead",
+      "named_in_recording": false,
+      "urls": [
+        "https://github.com/Factory-AI/droid-code-review",
+        "https://github.com/Factory-AI/droid-sdk-python"
+      ],
+      "note": "The recording names no repository. These two public Factory-AI repositories came from the parent GitHub search. Query not sent after HTTP 432: Factory Droid github repository. Pages were not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "abs_url": null,
+      "note": "No arXiv id was named in the recording and no arXiv search was sent after HTTP 432. Query not sent: Eno Reyes Factory arxiv."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "customer": null,
+      "entity_ids": ["cs-large-migrations", "cs-factory-codebase"],
+      "urls": [],
+      "note": "The recording's large-migration example names no customer. Factory's own codebase is a separate heard example and names no public case-study URL. No packet customer was substituted. No case-study URL is on the shortlist."
+    },
+    "demonstration": {
+      "status": "lead",
+      "urls": [
+        "https://www.youtube.com/watch?v=wpOA-UXynoM"
+      ],
+      "note": "The watch page is this talk. No separate demonstration URL was named in the recording. No demonstration search was sent after HTTP 432. The product page, docs root, and two repositories were not opened."
+    }
+  },
+  "earlier_talks_not_to_repeat": [
+    {
+      "video_id": "bjNYEc908oQ",
+      "published_on": "2024-08-20",
+      "title": "Building Reliable Agentic Systems: Eno Reyes",
+      "person": "Eno Reyes",
+      "organization": "Factory",
+      "bundle": null
+    },
+    {
+      "video_id": "iheWKg2Tkrk",
+      "published_on": "2025-07-25",
+      "title": "Ship Production Software in Minutes, Not Months — Eno Reyes, Factory",
+      "person": "Eno Reyes",
+      "organization": "Factory",
+      "bundle": null
+    },
+    {
+      "video_id": "ShuJ_CN6zr4",
+      "published_on": "2025-12-22",
+      "title": "Making Codebases Agent Ready – Eno Reyes, Factory AI",
+      "person": "Eno Reyes",
+      "organization": "Factory",
+      "bundle": null
+    },
+    {
+      "video_id": "ow1we5PzK-o",
+      "published_on": "2026-05-06",
+      "title": "The Multi-Agent Architecture That Actually Ships — Luke Alvoeiro, Factory",
+      "person": "Luke Alvoeiro",
+      "organization": "Factory",
+      "same_company_different_person": true,
+      "bundle": null
+    }
+  ],
+  "omitted": "EY, Comarch, funding, and Series C URLs were not added. The recording does not name those."
+}

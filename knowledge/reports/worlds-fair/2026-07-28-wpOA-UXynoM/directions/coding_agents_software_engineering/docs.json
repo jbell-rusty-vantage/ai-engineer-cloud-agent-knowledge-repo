@@ -1,0 +1,74 @@
+{
+  "category_code": "coding_agents_software_engineering",
+  "video_id": "wpOA-UXynoM",
+  "context7_mcp": "Monthly quota exceeded on resolve-library-id for @factory/droid-sdk and for droid-sdk. Query-docs was not called on MCP. HTTPS search and context used the API in knowledge/README.md. The key was not written to these files.",
+  "note": "Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. The README version 0.10.0 is not the version these Context7 sections describe. Search results for both selected and rejected library ids list versions as an empty array.",
+  "packages": [
+    {
+      "package": "@factory/droid-sdk",
+      "registry": "npm",
+      "library_id": "/websites/factory_ai",
+      "query": "npm install @factory/droid-sdk TypeScript SDK setup import run from @factory/droid-sdk/node",
+      "version_described": "Unversioned docs.factory.com/sdk/typescript. The Install and authenticate section does not name a package version. A later section on the same page, Observability and advanced APIs > Factory REST API, says @factory/droid-sdk/api is available in @factory/droid-sdk 0.11.0 or later.",
+      "snippet_may_copy": true,
+      "saved_search": "docs/search-factory-droid-sdk.json",
+      "saved_context": "docs/context-websites-factory-ai-typescript.txt",
+      "source": "https://docs.factory.com/sdk/typescript",
+      "section": "Install and authenticate",
+      "setup": [
+        "Install the public npm package: npm install @factory/droid-sdk",
+        "If your code imports Zod for structured output or SDK MCP tools, use Zod 3: npm install zod@^3.24.0",
+        "Import Node.js APIs from @factory/droid-sdk/node. Browser and daemon clients are available from the root entrypoint, and the REST API client from @factory/droid-sdk/api.",
+        "The SDK requires Node.js 18 or later.",
+        "By default, the SDK starts the droid CLI from PATH. Pass execPath to use a different droid executable.",
+        "Set an API key: export FACTORY_API_KEY=\"your-key\"",
+        "The SDK reads FACTORY_API_KEY from the process environment by default. You can also pass apiKey to run(), createSession(), or resumeSession()."
+      ]
+    },
+    {
+      "package": "droid-sdk",
+      "registry": "PyPI",
+      "library_id": "/websites/factory_ai",
+      "query": "pip install droid-sdk Python SDK install and authenticate FACTORY_API_KEY",
+      "version_described": "Unversioned docs.factory.com/sdk/python. The Install and authenticate section does not name a package version.",
+      "snippet_may_copy": true,
+      "library_id_note": "The droid-sdk name search did not return /websites/factory_ai. That id is the first result of the @factory/droid-sdk search. The context query for pip install droid-sdk on that id returned the Python SDK page.",
+      "saved_search": "docs/search-droid-sdk.json",
+      "saved_context": "docs/context-websites-factory-ai-python.txt",
+      "source": "https://docs.factory.com/sdk/python",
+      "section": "Droid Python SDK > Install and authenticate",
+      "setup": [
+        "Install the droid-sdk package and import it as droid_sdk: pip install droid-sdk",
+        "The package provides an async API for running Droid locally.",
+        "Requirements: Python 3.10 or later, droid on PATH, and an authenticated Droid CLI session or a Factory API key.",
+        "The SDK uses the Droid CLI's local authentication by default. It reads FACTORY_API_KEY when present; pass api_key= only when the key comes from application configuration. The SDK never places keys in command arguments, logs, or exception messages."
+      ]
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "/factory-ai/factory",
+      "reason": "Second result of the @factory/droid-sdk search. Context for the TypeScript install query returned the npm packages section of building-plugins.mdx, which documents marketplace plugin package fields, not @factory/droid-sdk. Context for the Python install query returned CLI FACTORY_API_KEY setup and Droid CLI installation, not pip install droid-sdk. versions is empty. No snippet from this id."
+    },
+    {
+      "id": "/cloudbuilderspa/factory-portable-config",
+      "reason": "droid-sdk name search. Not the PyPI package. Not queried."
+    },
+    {
+      "id": "/cloudbuilderspa/droidebyok",
+      "reason": "droid-sdk name search. Not the PyPI package. Not queried."
+    },
+    {
+      "id": "/ovachiever/droid-tings",
+      "reason": "droid-sdk and droid-sdk-python name searches. Not the PyPI package. Not queried."
+    },
+    {
+      "id": "/mzdk100/droid-wrap",
+      "reason": "droid-sdk-typescript name search. Not @factory/droid-sdk. Not queried."
+    },
+    {
+      "id": "/mg1937/asc",
+      "reason": "droid-sdk-python name search. Not the PyPI package. Not queried."
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "video_id": "wpOA-UXynoM",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do Factory's current docs establish about the Droid harness, Missions, model independence, trace ownership, air-gapped deployment, and the strategy, framework, and tools Factory's deployed engineers use?",
+  "entity_ids": ["prod-droid", "prod-missions", "prod-legal-droid", "o-factory"],
+  "company": "Factory",
+  "division": null,
+  "tavily": {
+    "status": "http_432",
+    "mcp_http_status": 432,
+    "https_post_http_status": 432,
+    "further_queries_sent": false,
+    "note": "Tavily MCP and one HTTPS POST already returned HTTP 432. No query for this direction was sent."
+  },
+  "queries_not_sent": [
+    "Factory Droid harness documentation air gap",
+    "Factory Missions long-running agent docs",
+    "Factory Droid model independence enterprise governance",
+    "Factory Missions arxiv"
+  ],
+  "excluded_earlier_talks": ["bjNYEc908oQ", "iheWKg2Tkrk", "ShuJ_CN6zr4", "ow1we5PzK-o"],
+  "not_this_direction": [
+    "Microsoft and Hugging Face are previous employers named only by the introducer.",
+    "Funding, EY, and Comarch URLs were not added."
+  ],
+  "shortlist": [
+    {
+      "url": "https://docs.factory.ai/enterprise",
+      "origin": "packet_lead",
+      "note": "Air gap and enterprise controls."
+    },
+    {
+      "url": "https://factory.ai/enterprise",
+      "origin": "packet_lead"
+    },
+    {
+      "url": "https://factory.ai/product/software-factory",
+      "origin": "packet_lead"
+    },
+    {
+      "url": "https://docs.factory.ai/",
+      "origin": "packet_lead",
+      "note": "Use only to find Missions or harness doc links. Not a paper."
+    },
+    {
+      "url": "https://github.com/Factory-AI/droid-sdk-typescript",
+      "origin": "parent_github_search",
+      "owner_repo": "Factory-AI/droid-sdk-typescript",
+      "created": "2026-03-25",
+      "named_in_recording": false,
+      "note": "Public repo. The recording does not name this repo."
+    },
+    {
+      "url": "https://github.com/Factory-AI/droid-action",
+      "origin": "parent_github_search",
+      "owner_repo": "Factory-AI/droid-action",
+      "created": "2025-11-15",
+      "default_branch": "dev",
+      "named_in_recording": false,
+      "note": "Public repo. The recording does not name this repo."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "lead",
+      "urls": [
+        "https://github.com/Factory-AI/droid-sdk-typescript",
+        "https://github.com/Factory-AI/droid-action"
+      ],
+      "note": "Parent GitHub search supplied these public repositories. The recording does not name either repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "note": "The recording names no arXiv id. No arXiv search was sent. https://docs.factory.ai/ is a docs-index lead, not a paper."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "note": "Legal droid is an internal workflow with no URL in the recording."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "note": "The recording names no demonstration URL. The two GitHub repositories are parent search leads and were not named in the recording."
+    },
+    "strategy": {
+      "status": "lead",
+      "company": "Factory",
+      "division": null,
+      "urls": [
+        "https://docs.factory.ai/enterprise",
+        "https://factory.ai/enterprise",
+        "https://factory.ai/product/software-factory"
+      ],
+      "note": "Factory is the company of this talk. It is not a division of Microsoft or Hugging Face."
+    },
+    "framework": {
+      "status": "lead",
+      "company": "Factory",
+      "division": null,
+      "urls": [
+        "https://docs.factory.ai/",
+        "https://docs.factory.ai/enterprise",
+        "https://factory.ai/product/software-factory"
+      ],
+      "note": "Docs index is only a lead for Missions or harness doc links."
+    },
+    "tools": {
+      "status": "lead",
+      "company": "Factory",
+      "division": null,
+      "urls": [
+        "https://github.com/Factory-AI/droid-sdk-typescript",
+        "https://github.com/Factory-AI/droid-action",
+        "https://docs.factory.ai/enterprise"
+      ],
+      "note": "Repository URLs are parent GitHub search leads. The recording does not name them."
+    }
+  }
+}
