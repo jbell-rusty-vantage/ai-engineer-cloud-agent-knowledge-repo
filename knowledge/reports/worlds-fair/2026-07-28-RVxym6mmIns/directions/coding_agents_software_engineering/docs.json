@@ -1,0 +1,84 @@
+{
+  "video_id": "RVxym6mmIns",
+  "category_code": "coding_agents_software_engineering",
+  "run_id": "95ec9cec-ea81-4ad8-ac70-18d49a28d8b2",
+  "package": "devin",
+  "library_id": "/websites/devin_ai",
+  "version": null,
+  "query": "Devin CLI install and quickstart: curl install.sh, npm install -g devin, brew install --cask devin-cli",
+  "section": "Quickstart > 1. Install Devin CLI",
+  "section_source": "https://docs.devin.ai/cli",
+  "snippet_may_copy": true,
+  "retrieved_at": "2026-12-15T16:48:07Z",
+  "transport": "Context7 MCP resolve-library-id for libraryName devin returned Monthly quota exceeded. Search and context used the HTTPS API in knowledge/README.md. query-docs was not called on the MCP after the quota error. The key was not written.",
+  "version_note": "The search hit versions array is empty. The context text does not name a release. version is null.",
+  "search": {
+    "libraryName": "devin",
+    "also_searched_libraryName": "devin-cli",
+    "selected_library_id": "/websites/devin_ai",
+    "title": "Devin",
+    "description": "Devin is an AI-powered software development platform that provides REST APIs for integrating autonomous coding capabilities, session management, and workflow automation into applications.",
+    "branch": "_contextdev_",
+    "lastUpdateDate": "2026-11-17T01:19:25.549Z",
+    "state": "finalized",
+    "versions": [],
+    "selected_because": "Both searches ranked /websites/devin_ai first. The context call returned the Devin CLI quickstart at https://docs.devin.ai/cli. No result was titled devin-cli or the npm package devin as its own repository index.",
+    "not_selected": [
+      {
+        "id": "/wncfht/devin2api",
+        "reason": "Unofficial proxy. Not the npm package devin and not CognitionAI/devin-cli. Not queried."
+      },
+      {
+        "id": "/websites/wncfht_github_io_devin2api",
+        "reason": "Docs for that unofficial proxy. Not queried."
+      }
+    ]
+  },
+  "copyable": [
+    {
+      "section": "Quickstart > 1. Install Devin CLI",
+      "source": "https://docs.devin.ai/cli",
+      "kind": "setup",
+      "snippet_may_copy": true,
+      "text": "curl -fsSL https://cli.devin.ai/install.sh | bash"
+    },
+    {
+      "section": "Quickstart > 1. Install Devin CLI",
+      "source": "https://docs.devin.ai/cli",
+      "kind": "setup",
+      "snippet_may_copy": true,
+      "text": "brew install --cask devin-cli"
+    },
+    {
+      "section": "Quickstart > 1. Install Devin CLI",
+      "source": "https://docs.devin.ai/cli",
+      "kind": "setup",
+      "snippet_may_copy": true,
+      "text": "brew upgrade --cask devin-cli"
+    }
+  ],
+  "not_in_this_section": [
+    "npm install -g devin"
+  ],
+  "also_returned": [
+    {
+      "section": "Install Devin CLI",
+      "source": "https://docs.devin.ai/get-started/devin-intro",
+      "snippet_may_copy": true,
+      "text": "curl -fsSL https://cli.devin.ai/install.sh | bash"
+    },
+    {
+      "section": "Install Devin CLI via Homebrew",
+      "source": "https://docs.devin.ai/cli",
+      "snippet_may_copy": true,
+      "text": "brew install --cask devin-cli\nbrew upgrade --cask devin-cli"
+    },
+    {
+      "section": "Devin CLI > Download Devin CLI",
+      "source": "https://docs.devin.ai/work-with-devin/devin-cli",
+      "snippet_may_copy": true,
+      "text": "curl -fsSL https://cli.devin.ai/install.sh | bash"
+    }
+  ],
+  "limits": "Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. The npm global install is on the opened CognitionAI/devin-cli README and is not in the returned quickstart section."
+}

@@ -1,0 +1,128 @@
+{
+  "video_id": "RVxym6mmIns",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do the benchmark pages and the public case studies establish about the heard SweepBench 13% starting point, session-based engineering-hour metrics, the about-82% delivery reduction, the about-150% headcount figure, and the near-doubling of pull requests?",
+  "entity_ids": ["bench-sweepbench", "prod-devin", "case-nubank-etl", "case-latam-bank", "case-built-card"],
+  "queries": [
+    {
+      "query": "SWE-bench paper arxiv",
+      "mcp": {
+        "tool": "tavily_search",
+        "search_depth": "advanced",
+        "max_results": 8,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/mcp-01-swe-bench-paper-arxiv.json"
+      },
+      "https": {
+        "endpoint": "https://api.tavily.com/search",
+        "search_depth": "advanced",
+        "max_results": 5,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/https-01.json"
+      }
+    },
+    {
+      "query": "Devin SWE-bench 13.86 Cognition launch",
+      "mcp": {
+        "tool": "tavily_search",
+        "search_depth": "advanced",
+        "max_results": 8,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/mcp-02-devin-swe-bench-1386-cognition-launch.json"
+      },
+      "https": {
+        "endpoint": "https://api.tavily.com/search",
+        "search_depth": "advanced",
+        "max_results": 5,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/https-02.json"
+      }
+    },
+    {
+      "query": "Devin session engineering hours metric",
+      "mcp": {
+        "tool": "tavily_search",
+        "search_depth": "advanced",
+        "max_results": 8,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/mcp-03-devin-session-engineering-hours-metric.json"
+      },
+      "https": {
+        "endpoint": "https://api.tavily.com/search",
+        "search_depth": "advanced",
+        "max_results": 5,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/https-03.json"
+      }
+    },
+    {
+      "query": "Devin 82% delivery timeline case study",
+      "mcp": {
+        "tool": "tavily_search",
+        "search_depth": "advanced",
+        "max_results": 8,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/mcp-04-devin-82-delivery-timeline-case-study.json"
+      },
+      "https": {
+        "endpoint": "https://api.tavily.com/search",
+        "search_depth": "advanced",
+        "max_results": 5,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/https-04.json"
+      }
+    },
+    {
+      "query": "swebench.com leaderboard Devin",
+      "mcp": {
+        "tool": "tavily_search",
+        "search_depth": "advanced",
+        "max_results": 8,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/mcp-05-swebench-com-leaderboard-devin.json"
+      },
+      "https": {
+        "endpoint": "https://api.tavily.com/search",
+        "search_depth": "advanced",
+        "max_results": 5,
+        "http_status": 432,
+        "urls": [],
+        "file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/directions/evaluation_testing_benchmarking/tavily/https-05.json"
+      }
+    }
+  ],
+  "shortlist": [],
+  "equated_sweepbench_to_swebench": false,
+  "equate_reason": "Both Tavily channels returned HTTP 432 and no page title or URL. SweepBench was not equated to SWE-bench or 13.86%.",
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "reason": "MCP tavily_search and POST https://api.tavily.com/search returned HTTP 432 for every assigned query. No repository URL was returned."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "reason": "The query SWE-bench paper arxiv returned HTTP 432 on MCP and on HTTPS. No arXiv abstract URL was returned."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "reason": "The queries for the session engineering-hours metric and the 82% delivery timeline returned HTTP 432 on MCP and on HTTPS. No case-study URL was returned."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "reason": "The query swebench.com leaderboard Devin returned HTTP 432 on MCP and on HTTPS. No demonstration or leaderboard URL was returned."
+    }
+  ]
+}
