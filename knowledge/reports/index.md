@@ -110,3 +110,4 @@
 | [matthew-berman/2026-12-15-jxSPx1bfl2M](matthew-berman/2026-12-15-jxSPx1bfl2M/) | `matthew-berman` | draft | 2026-12-15 | What jxSPx1bfl2M adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-30-o6U_2vd967Y](worlds-fair/2026-07-30-o6U_2vd967Y/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, the change-feed article, and the public travel repository establish about o6U_2vd967Y |
 | [matthew-berman/2026-12-15-PnMkZGf-ZYk](matthew-berman/2026-12-15-PnMkZGf-ZYk/) | `matthew-berman` | draft | 2026-12-15 | What PnMkZGf-ZYk adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-29-s67bE2Ur3bY](worlds-fair/2026-07-29-s67bE2Ur3bY/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, the papers those pages name, and the public repositories establish about s67bE2Ur3bY |

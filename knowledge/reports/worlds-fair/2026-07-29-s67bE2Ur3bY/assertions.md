@@ -1,0 +1,27 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`. datePublished is 2026-07-29. Duration metadata is PT19M9S.
+- `c2` is `asserted` from storage metadata on `s1`. Storage time is not `published_on`.
+- `c3` is `asserted` from `s1`. The surname, Fidelity, Jataayu, and arXiv ids are absent from the recording.
+- `c4` is `asserted` from `s4`, the affiliation line and the 2022 and 2025 employment sentences.
+- `c5` is `asserted` from `s3`. Eight months, Guard, Smriti, Route, and Jataayu are on the talk page.
+- `c6` is `asserted` from `s10`. The homepage does not name this system.
+- `c7` is `asserted` from `s9`. Judith is a free-time sentence. The CV line says February 2021.
+- `c8` is `asserted` from `s5` and `s1`. The counts are the companion page. Eight months is the recording.
+- `c9` is `asserted` from `s1` and `s3`. Inspect agent and 50 percent are the recording. InjecAgent, 50 percent, and 66 percent are the talk page.
+- `c10` is `asserted` from `s13`. 1,054 cases and 24 percent are the abstract. 50 and 66 are not.
+- `c11` is `asserted` from `s11`. 90.0 percent is accuracy. No code repository is on the abstract page.
+- `c12` is `asserted` from `s12`. 22.25 percent and 18.2 percent are the abstract. No code repository is on the abstract page.
+- `c13` is `contested`. The recording, `s11`, and `s12` use 90 in different quantities.
+- `c14` is `asserted` from `s7`. The commit date is 2026-12-12. ARCHITECTURE.md on main is a 404.
+- `c15` is `asserted` from `s6` and `s1`. 71 patterns, Qwen3.5-0.8B, and the 100 and 0 split are the documentation page.
+- `c16` is `asserted` from `s14` and `s3`. v1 is 2026-06-18. v2 is 2026-09-03. The talk page does not print the id.
+- `c17` is `asserted` from `s14`. The method section is the revised HTML, after the talk.
+- `c18` is `asserted` from `s15`, `s14`, and `s3`. The README commit is 2026-06-23. The talk page does not link it.
+- `c19` is `asserted` from `s16` and `s3`. The draft author is not the speaker. The abstract prefers a hash-slot insert over a per-user LoRA.
+- `c20` is `insufficient`. The talk page names cache-aware ingestion and no algorithm and no repository.
+- `c21` is `insufficient`. The recording says the classifier is still in progress. The README classifier is prompt injection.
+- `c22` is `asserted` from `s18`. Juditha is a non-match. No jataayu or LRE library id.
+- `c23` is `asserted` from `s8`. The profile description is the Fidelity line. The page does not describe the group harness. Pinned-repository subjects are not part of this claim.
+- `c24` is `asserted` from `s17`. Submission is 2026-08-10, after the catalog date.
+- `c25` is `asserted` from `s3`, `s5`, `s6`, `s7`, and `s10`. Strategy is personal. The package postdates the talk. Smriti has no opened repository. Fidelity has no product page here.
