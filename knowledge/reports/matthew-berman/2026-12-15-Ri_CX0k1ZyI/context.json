@@ -1,0 +1,96 @@
+{
+  "video_id": "Ri_CX0k1ZyI",
+  "oldest_first_index": 50,
+  "published_on": "2023-05-11",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-05-11T07:51:16-07:00, which is 2023-05-11T14:51:16Z. The UTC calendar date matches 2023-05-11. The visible Uploaded at line is 2023-05-11. The visible Published at line is blank.",
+  "watch_title": "ChatGPT ALPHA Models Do Things No Other LLM Can Do",
+  "channel": "Matthew Berman",
+  "queries": [
+    "OpenAI ChatGPT plugins only three plugins at a time Kayak OpenTable Instacart Expedia",
+    "OpenAI ChatGPT browsing GPT-4 knowledge cutoff September 2021",
+    "OpenAI ChatGPT code interpreter alpha upload file run Python",
+    "OpenAI ChatGPT Plus pricing 20 dollars per month",
+    "Generative Agents Interactive Simulacra of Human Behavior Stanford Google 25 agents"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=Ri_CX0k1ZyI",
+      "role": "watch page: title, channel, publish date, description",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "e8327ab0a161824f28b326c45dadec6dc87d9d633bcf30c75947f35d93f19ab1",
+      "capture_note": "Saved capture stops before the watch-page transcript block and keeps the scrape metadata fields used for published_on and duration."
+    },
+    {
+      "url": "https://openai.com/index/chatgpt-plugins/",
+      "role": "OpenAI plugins announcement for the named plugins, browsing, and code interpreter",
+      "capture": "captures/plugins.md",
+      "sha256": "57f48ec3b0a4880e056cd184c8a3f6e7f93b19e69c2ff8d253c9ae8ac602f7f5",
+      "capture_note": "Dated March 23, 2023. The retrieved page says the launch post is outdated. It does not state a three-plugin cap or a twenty-dollar price."
+    },
+    {
+      "url": "https://openai.com/index/gpt-4-research/",
+      "role": "GPT-4 post for the September 2021 cutoff sentence",
+      "capture": "captures/gpt4.md",
+      "sha256": "f4a84ee08b3957a4bf7429c38b455ca64ddc5a0257121d71f5b6f4f07a52620f",
+      "capture_note": "Dated March 14, 2023. The limitations paragraph names September 2021. The page does not state a monthly price."
+    },
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-plus/",
+      "role": "ChatGPT Plus announcement checked for the twenty-dollar price",
+      "capture": "captures/plus-404.md",
+      "sha256": "755901c6fd5caf89ecfe2a0ef01207f99d44582caa4959a947cbf85c492ff416",
+      "capture_note": "HTTP 404. The page does not state a price."
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.03442",
+      "role": "generative-agents abstract for the agent count and the author line",
+      "capture": "captures/arxiv.md",
+      "sha256": "f76461520afed460085f4930ccfb7599162dd8061c678c06c6fd9b54ae3e17ac",
+      "capture_note": "Retrieved page is v2, revised 2023-08-06, after published_on. v1 was submitted 2023-04-07. The v1 PDF was not opened."
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [
+    {
+      "url": "https://openai.com/index/introducing-chatgpt-plus/",
+      "status": 404
+    }
+  ],
+  "not_opened": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://openai.com/business/plugins/",
+    "https://arxiv.org/pdf/2304.03442",
+    "https://arxiv.org/abs/2304.03442v1"
+  ],
+  "discovery_note": "Tavily returned no leads. The watch page was opened first. Its description does not link an OpenAI post or a paper. The second open was the ChatGPT plugins post at the /index/ path used by other OpenAI posts in this corpus. The third open was the GPT-4 post already used in this corpus for the September 2021 parenthetical. The fourth open was the ChatGPT Plus announcement path, which returned 404. The fifth open was the generative-agents abstract already cited by index 34 and index 42. Facts are taken from the five opened pages.",
+  "claim_support": {
+    "supports": [
+      "c100",
+      "c112",
+      "c123",
+      "c133",
+      "c149",
+      "c158"
+    ],
+    "contradicts": [
+      "c117",
+      "c140",
+      "c147",
+      "c152",
+      "c161",
+      "c162"
+    ],
+    "leaves_open": [
+      "c165",
+      "c166",
+      "c171"
+    ]
+  }
+}
