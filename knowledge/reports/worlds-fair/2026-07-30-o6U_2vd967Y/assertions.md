@@ -1,0 +1,25 @@
+# Assertions
+
+- `c1` is `asserted` from `s2`. Uploaded and published dates are both 2026-07-30. Length on that page is 21:36.
+- `c2` is `asserted` from storage metadata on `s1`. Storage time is not `published_on`.
+- `c3` is `asserted` from `s1`. The named products, the company, and the speaker's name are absent from the recording.
+- `c4` is `asserted` from `s1` and the talk-page slide chapters on `s4`.
+- `c5` is `asserted` from `s1` and the fan-out section on `s4`.
+- `c6` is `asserted` from `s1` and `s4`. No false-positive rate is on those pages.
+- `c7` is `asserted` from `s1` and `s4`. The 500-millisecond line is a stated SLA.
+- `c8` is `asserted` from `s1` and `s4`. The recording says Cosmos DB. It does not say Azure.
+- `c9` is `asserted` from `s1` and `s4`. The broker stays unnamed.
+- `c10` is `asserted` from `s1` and `s4`. Serverless on the recording is the stalled demo database.
+- `c11` is `asserted` from `s2`. The description's agent list and the word serverless are not `c5` and `c10`.
+- `c12` is `asserted` from `s3`, the affiliation line.
+- `c13` is `contested`. The profile header and the speaker page say FlyersSoft. The profile README says H&M.
+- `c14` is `asserted` from `s6`. The homepage does not describe this fraud flow.
+- `c15` is `asserted` from `s3`. The related-work list is three other repositories.
+- `c16` is `asserted` from `s7`. The domain on the README is travel. The commit date is 2025-03-26.
+- `c17` is `asserted` from `s4`. The essay's TypeScript block is not a repository file.
+- `c18` is `asserted` from `s8`. Those abstract event names are not in `s1`.
+- `c19` is `asserted` from `s11`. Video `2x4Gv4GX3Ao` is not this video.
+- `c20` is `asserted` from `s9`. The recording does not state partition order or processor delivery.
+- `c21` is `asserted` from `s10`. The sample is a shopping cart.
+- `c22` is `insufficient`. The resources list, the transcript, and the travel README do not yield a fraud repository or an arXiv id.
+- `c23` is `asserted` from `s1` and `s4`. The laptop purchase is the speaker's.

@@ -1,0 +1,66 @@
+{
+  "video_id": "o6U_2vd967Y",
+  "match_count": 0,
+  "searched": [
+    "knowledge/ledger/videos.jsonl on origin/main at 391de63. Latest line per video_id wins. No line is o6U_2vd967Y, Divakar Kumar, or FlyersSoft.",
+    "knowledge/reports/worlds-fair/ committed bundles before this session. No bundle is this speaker or this company.",
+    "Drive catalog.md for this run. The only Divakar Kumar and FlyersSoft row is o6U_2vd967Y, published_on 2026-07-30.",
+    "This video's packet 03-organizations.json. It names Flyers Soft Private Limited and Microsoft. It does not name an earlier video_id. The recording does not say those names.",
+    "Google Drive agent-research-bundles, folder id 1EFuPLZd8eokrfXQDczJVDgcMV6BEIzxE. Title searches for o6U_2vd967Y, Divakar, and Flyers returned no transmitted bundle. The pre-research folder is 1DUzbNXFWD_TnIBDKIq4QCzQ0Ft3ucpID.",
+    "Tavily returned HTTP 432. Pages opened after that were the speaker page, the talk page, YouTube, the GitHub profile, the company homepage, the travel repository, the DDD Europe session, the change-feed article, the shopping-cart sample, and the Cosmos DB Conf agenda."
+  ],
+  "matches": [],
+  "non_matches": [
+    {
+      "kind": "person",
+      "name": "Vibhor Kumar",
+      "earlier_video_id": "kwnCvA9l-TY",
+      "bundle_or_drive_path": "catalog.md",
+      "reason": "Shared surname Kumar. Different given name and company."
+    },
+    {
+      "kind": "person",
+      "name": "Tejas Kumar",
+      "earlier_video_id": "C_GG5g38vLU",
+      "bundle_or_drive_path": "catalog.md",
+      "reason": "Shared surname Kumar. Different given name and company."
+    },
+    {
+      "kind": "person",
+      "name": "Sachin Kumar",
+      "earlier_video_id": "IQkVMvXQKLY",
+      "bundle_or_drive_path": "catalog.md",
+      "reason": "Shared surname Kumar. Different given name and company."
+    },
+    {
+      "kind": "organization",
+      "name": "Microsoft",
+      "earlier_video_id": null,
+      "bundle_or_drive_path": "catalog.md organization column Microsoft",
+      "reason": "The recording names Cosmos DB and does not name Microsoft. Azure is not Microsoft, and neither is FlyersSoft."
+    },
+    {
+      "kind": "organization",
+      "name": "H&M",
+      "earlier_video_id": null,
+      "bundle_or_drive_path": "https://github.com/divakar-kumar",
+      "reason": "The profile README names H&M. No ledger line is H&M for this person. It is not the conference affiliation on the speaker page."
+    },
+    {
+      "kind": "person",
+      "name": "Divakar Kumar",
+      "division": "DDD Europe",
+      "earlier_video_id": null,
+      "bundle_or_drive_path": "https://2026.dddeurope.com/program/agentic-event-driven-systems-when-events-talk-back/",
+      "reason": "Same speaker-page name and FlyersSoft, different conference and a different abstract. Not an earlier World's Fair ledger line."
+    },
+    {
+      "kind": "person",
+      "name": "Divakar Kumar",
+      "division": "Azure Cosmos DB Conf 2026",
+      "earlier_video_id": "2x4Gv4GX3Ao",
+      "bundle_or_drive_path": "https://developer.azurecosmosdb.com/conf/",
+      "reason": "The agenda lists a different YouTube id. That video is not in the World's Fair ledger."
+    }
+  ]
+}
