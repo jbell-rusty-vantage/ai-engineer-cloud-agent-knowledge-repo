@@ -1,0 +1,262 @@
+{
+  "video_id": "BInpv7lGp1o",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_queries": [
+      "Vinoth Govindarajan OpenAI",
+      "Ben OpenAI core data AI infrastructure The Agent Stack"
+    ],
+    "mcp_retried": false,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "Vinoth Govindarajan OpenAI",
+    "https_retried": false,
+    "https_result_file": "artifacts/runs/531a5e66-f9f4-4034-89a2-11de8a42e8a9/intake/tavily/vinoth-govindarajan-openai.json",
+    "https_queries_not_sent": [
+      "Ben OpenAI core data AI infrastructure The Agent Stack",
+      "OpenAI official website",
+      "OpenClaw personal AI assistant github",
+      "OpenAI Agents SDK official",
+      "The Agent Stack newsletter production agents",
+      "Hermes personal AI agent",
+      "OpenAI Codex coding agent",
+      "Cursor AI code editor",
+      "OpenCode AI coding agent",
+      "Claude Code Anthropic"
+    ],
+    "search_log": "artifacts/runs/531a5e66-f9f4-4034-89a2-11de8a42e8a9/intake/tavily/search-log.json"
+  },
+  "not_in_recording": [
+    "papers",
+    "models",
+    "protocols",
+    "benchmarks",
+    "named GitHub issue numbers"
+  ],
+  "entities": [
+    {
+      "id": "p-ben",
+      "kind": "person",
+      "name_as_heard": "Ben",
+      "name_as_printed": null,
+      "heard_phrase": "daughter of OpenClaw",
+      "organization": "OpenAI",
+      "division": "core data and AI infrastructure",
+      "previous_employers_as_heard": ["Apple", "Uber"],
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "MCP tavily_search query \"Ben OpenAI core data AI infrastructure The Agent Stack\" returned HTTP 432 and was not retried. The same query was not sent to the HTTPS API after the first HTTPS query returned HTTP 432. No page was opened. The heard name stays separate from the catalog printed name."
+    },
+    {
+      "id": "p-vinoth-govindarajan",
+      "kind": "person",
+      "name_as_heard": null,
+      "name_as_printed": "Vinoth Govindarajan",
+      "organization": "OpenAI",
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {
+          "url": "https://boston.qcon.ai/speakers/vinothgovindarajan",
+          "status": "lead",
+          "note": "August packet speaker page. Not opened. The recording does not say QCon or Member of Technical Staff."
+        }
+      ],
+      "search": "MCP tavily_search query \"Vinoth Govindarajan OpenAI\" returned HTTP 432 and was not retried. HTTPS POST https://api.tavily.com/search for the same query returned HTTP 432 and was not retried. Result file artifacts/runs/531a5e66-f9f4-4034-89a2-11de8a42e8a9/intake/tavily/vinoth-govindarajan-openai.json. No page was opened. This printed name is not equated to the heard name Ben."
+    },
+    {
+      "id": "o-openai",
+      "kind": "organization",
+      "name_as_heard": "OpenAI",
+      "name_as_printed": "OpenAI",
+      "organization": "OpenAI",
+      "division": "core data and AI infrastructure",
+      "division_basis": "The recording says Ben works on core data and AI infrastructure at OpenAI. That division is the heard speaker's work. It is not equated to Codex, the API platform, ChatGPT, or the Agents SDK.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://openai.com/", "status": "lead"},
+        {"url": "https://openai.com/about/", "status": "lead"}
+      ],
+      "search": "The planned HTTPS query \"OpenAI official website\" was not sent after HTTP 432. No page was opened. Packet URLs stay leads."
+    },
+    {
+      "id": "o-apple",
+      "kind": "organization",
+      "name_as_heard": "Apple",
+      "name_as_printed": null,
+      "organization": "Apple",
+      "division": null,
+      "heard_work": "distributed systems",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No Apple query was sent. MCP was already at HTTP 432, and the HTTPS batch stopped after the first HTTP 432. The recording names Apple only as earlier distributed-systems work."
+    },
+    {
+      "id": "o-uber",
+      "kind": "organization",
+      "name_as_heard": "Uber",
+      "name_as_printed": null,
+      "organization": "Uber",
+      "division": null,
+      "heard_work": "distributed systems",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No Uber query was sent. MCP was already at HTTP 432, and the HTTPS batch stopped after the first HTTP 432. The recording names Uber only as earlier distributed-systems work."
+    },
+    {
+      "id": "prod-open-claw",
+      "kind": "product",
+      "name_as_heard": "open claw",
+      "also_heard": ["open clause", "openclaw"],
+      "name_as_printed": null,
+      "packet_form": "OpenClaw",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://openclaw.ai/", "status": "lead"},
+        {"url": "https://github.com/openclaw/openclaw", "status": "lead"},
+        {"url": "https://docs.openclaw.ai/", "status": "lead"}
+      ],
+      "search": "The planned HTTPS query \"OpenClaw personal AI assistant github\" was not sent after HTTP 432. No page was opened. The heard forms were not equated to the packet name, to Peter Steinberger, to a foundation, to an MIT license, or to a star count. The recording does not say those."
+    },
+    {
+      "id": "repo-open-claw",
+      "kind": "repository",
+      "name_as_heard": null,
+      "name_as_printed": null,
+      "packet_form": "openclaw/openclaw",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://github.com/openclaw/openclaw", "status": "lead"}
+      ],
+      "search": "No repository query was sent after HTTP 432. The recording says the case study's issues, code, and docs are public. It does not say an owner, a repo name, or an issue number. No GitHub issue query was sent."
+    },
+    {
+      "id": "cs-open-claw-failures",
+      "kind": "case_study",
+      "name_as_heard": "open claw issues: state hole, overlapping writers, dangling tool call, approval drift, missing edge proof",
+      "name_as_printed": null,
+      "packet_form": "five OpenClaw production incidents",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "shapes_as_heard": [
+        "telegram reply succeeds while the router turn is not written",
+        "load modify save race; second save erases the first",
+        "tool call with no matching tool result",
+        "expired approved callback stated as retraable; battle click",
+        "message tool success on a web chat or TUI run without the message rendering"
+      ],
+      "search": "No issue-number query was sent. The recording does not say issue numbers or issue URLs. Packet prose describes the same five shapes and does not give issue URLs. Those descriptions stay leads."
+    },
+    {
+      "id": "prod-hermes",
+      "kind": "product",
+      "name_as_heard": "Hermes",
+      "name_as_printed": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "The planned HTTPS query \"Hermes personal AI agent\" was not sent after HTTP 432. The heard word was not equated to Nous Research, Hermes Agent, or catalog row OV56RddyFuU."
+    },
+    {
+      "id": "prod-codeex",
+      "kind": "product",
+      "name_as_heard": "codeex",
+      "name_as_printed": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "The planned HTTPS query \"OpenAI Codex coding agent\" was not sent after HTTP 432. The heard word codeex was not equated to OpenAI Codex. Codex is a different division from core data and AI infrastructure unless a source says they are the same. No such source was opened."
+    },
+    {
+      "id": "prod-cursor",
+      "kind": "product",
+      "name_as_heard": "cursor",
+      "name_as_printed": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "The planned HTTPS query \"Cursor AI code editor\" was not sent after HTTP 432. The heard word was not equated to the Cursor company in the catalog."
+    },
+    {
+      "id": "prod-open-code",
+      "kind": "product",
+      "name_as_heard": "open code",
+      "name_as_printed": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "The planned HTTPS query \"OpenCode AI coding agent\" was not sent after HTTP 432. The heard words open code were not equated to OpenCode or to catalog row o3gmwzo-Mik."
+    },
+    {
+      "id": "prod-cloud-code",
+      "kind": "product",
+      "name_as_heard": "cloud code",
+      "name_as_printed": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "The planned HTTPS query \"Claude Code Anthropic\" was not sent after HTTP 432. The heard words cloud code were not equated to Claude Code or to Anthropic."
+    },
+    {
+      "id": "prod-openai-agents-sdk",
+      "kind": "product",
+      "name_as_heard": "open AI agents SDK",
+      "name_as_printed": null,
+      "packet_form": "OpenAI Agents SDK",
+      "organization": "OpenAI",
+      "division": null,
+      "division_note": "The recording recommends the SDK as a place where harness pieces are already built. It does not say the SDK is the core data and AI infrastructure division, and it does not say the API platform.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://developers.openai.com/api/docs/guides/agents", "status": "lead"},
+        {"url": "https://github.com/openai/openai-agents-python", "status": "lead"},
+        {"url": "https://github.com/openai/openai-agents-js", "status": "lead"}
+      ],
+      "search": "The planned HTTPS query \"OpenAI Agents SDK official\" was not sent after HTTP 432. No page was opened. Packet URLs stay leads."
+    },
+    {
+      "id": "prod-agent-stack",
+      "kind": "product",
+      "name_as_heard": "the agent stack",
+      "name_as_printed": null,
+      "packet_form": "The Agent Stack",
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://theagentstack.substack.com/", "status": "lead"},
+        {"url": "https://github.com/vingov/the-agent-stack-labs", "status": "lead"}
+      ],
+      "search": "The planned HTTPS query \"The Agent Stack newsletter production agents\" was not sent after HTTP 432. The MCP query that included The Agent Stack returned HTTP 432. The recording says he writes the agent stack and that a QR points there. It does not say newsletter, Substack, or a GitHub username. Packet URLs stay leads and were not used to join Ben to the printed name."
+    },
+    {
+      "id": "prod-telegram",
+      "kind": "product",
+      "name_as_heard": "telegram",
+      "name_as_printed": null,
+      "organization": null,
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No Telegram query was sent after HTTP 432. The recording names telegram as the channel in the state-hole open claw issue. It does not say a product URL."
+    }
+  ]
+}

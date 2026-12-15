@@ -1,0 +1,41 @@
+{
+  "video_id": "BInpv7lGp1o",
+  "published_on": "2026-07-29",
+  "storage_created_at": "2026-08-16T23:01:55.217Z",
+  "date_basis": "catalog_published",
+  "taxonomy_version": "1.0.0",
+  "dropped": [
+    {
+      "category_code": "security_safety_identity_governance",
+      "reason": "Approval is a sub-theme. Taxonomy exclusion assigns generic reliability without a security-primary frame to observability, and the agent loop that uses tools stays in agent_architecture_harnesses. The approval object stays inside the harness direction."
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "Tool use is part of the harness blueprint. Exclusion says the agent loop that uses tools belongs in agent_architecture_harnesses."
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording lists coding agents as examples of the same blueprint. The talk is not a coding-agent product."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What public repository, paper, case study, and demonstration establish the harness contract the recording states — one state owner, one ordered commit path, and a receipt — and which OpenAI division or separate project owns the strategy, the framework, and the tools?",
+      "entity_ids": ["p-ben", "p-vinoth-govindarajan", "o-openai", "prod-open-claw", "repo-open-claw", "cs-open-claw-failures", "prod-openai-agents-sdk", "prod-hermes", "prod-codeex", "prod-cursor", "prod-open-code", "prod-cloud-code"],
+      "depends_on": []
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "question": "What public issue, document, or repository shows how a session ends a dangling tool call, serializes commits to one mutable state boundary, and expires an approval instead of retrying it?",
+      "entity_ids": ["cs-open-claw-failures", "prod-open-claw", "repo-open-claw", "prod-openai-agents-sdk"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What public tracing or receipt surface records the five audit questions — trigger, inherited state, authority, execution, and user-visible evidence — for one agent run?",
+      "entity_ids": ["prod-openai-agents-sdk", "prod-agent-stack", "cs-open-claw-failures"],
+      "depends_on": []
+    }
+  ]
+}

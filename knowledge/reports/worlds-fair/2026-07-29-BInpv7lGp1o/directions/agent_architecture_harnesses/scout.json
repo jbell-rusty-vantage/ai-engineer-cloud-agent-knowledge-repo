@@ -1,0 +1,78 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "queries": [
+    {
+      "query": "open claw open clause github repository public issues code docs",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "repository"
+    },
+    {
+      "query": "arxiv.org agent harness one state owner ordered commit path receipt",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "paper"
+    },
+    {
+      "query": "Your Agent Didn't Fail. Your Harness Did. arxiv",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "paper"
+    },
+    {
+      "query": "open claw open clause case study state hole overlapping writers dangling tool call approval drift missing edge proof",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "case_study"
+    },
+    {
+      "query": "open claw open clause demonstration notebook walkthrough harness receipt",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "demonstration"
+    },
+    {
+      "query": "OpenAI core data and AI infrastructure division agent harness strategy state owner ordered commit receipt",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "strategy"
+    },
+    {
+      "query": "the agent stack harness framework event session key throttle audit receipt",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "framework"
+    },
+    {
+      "query": "open AI agents SDK harness tools approvals policies tracing sessions",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "tools"
+    },
+    {
+      "query": "Hermes codeex cursor open code cloud code harness tools",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "hunt": "tools"
+    }
+  ],
+  "urls": [],
+  "insufficient_leads": {
+    "repository": "insufficient: tavily_search was not sent after HTTP 432 and returned no URLs",
+    "paper": "insufficient: tavily_search was not sent after HTTP 432 and returned no URLs",
+    "case_study": "insufficient: tavily_search was not sent after HTTP 432 and returned no URLs",
+    "demonstration": "insufficient: tavily_search was not sent after HTTP 432 and returned no URLs",
+    "strategy": "insufficient: tavily_search was not sent after HTTP 432 and returned no URLs",
+    "framework": "insufficient: tavily_search was not sent after HTTP 432 and returned no URLs",
+    "tools": "insufficient: tavily_search was not sent after HTTP 432 and returned no URLs"
+  }
+}

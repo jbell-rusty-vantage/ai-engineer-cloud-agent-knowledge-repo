@@ -1,0 +1,125 @@
+{
+  "category_code": "orchestration_durable_execution",
+  "video_id": "BInpv7lGp1o",
+  "question": "What public issue, document, or repository shows how a session ends a dangling tool call, serializes commits to one mutable state boundary, and expires an approval instead of retrying it?",
+  "entity_ids": ["cs-open-claw-failures", "prod-open-claw", "repo-open-claw", "prod-openai-agents-sdk"],
+  "organization": "OpenAI",
+  "division": "core data and AI infrastructure",
+  "case_study_as_heard": "open claw",
+  "queries": [
+    {
+      "query": "open claw github issue dangling tool call session end",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "open claw github serialize commits one mutable state boundary",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "open claw github expire approval instead of retry",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "dangling tool call durable execution agent session arxiv",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "open claw case study dangling tool call approval drift",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "open claw durable execution demonstration",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "OpenAI core data and AI infrastructure agent orchestration strategy",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "OpenAI core data and AI infrastructure durable execution framework",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "OpenAI core data and AI infrastructure agent orchestration tools",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    },
+    {
+      "query": "open AI agents SDK dangling tool call approval expiry",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from Tavily MCP tavily_search and from POST https://api.tavily.com/search. The query was not sent."
+    }
+  ],
+  "urls": [],
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "reason": "tavily_search was not sent after HTTP 432. No URL was returned."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "reason": "tavily_search was not sent after HTTP 432. No URL was returned."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "reason": "tavily_search was not sent after HTTP 432. No URL was returned."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "reason": "tavily_search was not sent after HTTP 432. No URL was returned."
+    },
+    {
+      "kind": "strategy",
+      "status": "insufficient",
+      "division": "core data and AI infrastructure",
+      "organization": "OpenAI",
+      "reason": "tavily_search was not sent after HTTP 432. No URL was returned."
+    },
+    {
+      "kind": "framework",
+      "status": "insufficient",
+      "division": "core data and AI infrastructure",
+      "organization": "OpenAI",
+      "reason": "tavily_search was not sent after HTTP 432. No URL was returned."
+    },
+    {
+      "kind": "tools",
+      "status": "insufficient",
+      "division": "core data and AI infrastructure",
+      "organization": "OpenAI",
+      "reason": "tavily_search was not sent after HTTP 432. No URL was returned."
+    }
+  ]
+}
