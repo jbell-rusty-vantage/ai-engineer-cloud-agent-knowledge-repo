@@ -1,0 +1,357 @@
+{
+  "video_id": "Tt2kX2sgQio",
+  "tavily": "MCP tavily_search returned HTTP 432. The HTTPS search API returned HTTP 432. tvly was not on PATH and was not installed. No page was opened. Packet URLs were not used as canonical URLs.",
+  "entities": [
+    {
+      "id": "p1",
+      "kind": "person",
+      "name": "Venu Ganesh",
+      "recording_form": "Venu Ganesh",
+      "packet_form": "Vinoo Ganesh",
+      "canonical_url": "https://ai.engineer/speakers/vinoo-ganesh",
+      "resolution": "Unresolved. The recording says he is Venu Ganesh, CEO and co-founder of Kepler. The catalog title prints Vinoo Ganesh. The August packet prints Vinoo Ganesh and a personal-site URL. That page was not opened. No source used here prints both given names for one person. The given names were not equated. Tavily returned HTTP 432. No canonical URL was settled. Opened after intake. The speaker page and the YouTube title for this video_id print Vinoo Ganesh, CEO and co-founder of Kepler. The recording says Venu Ganesh. No opened page prints both given names. The given names were not equated. The speaker page is the conference page for the printed name."
+    },
+    {
+      "id": "p2",
+      "kind": "person",
+      "name": "Susanna",
+      "recording_form": "Susanna",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording addresses Susanna and says they are both from Kepler. It gives no surname and no role. The packet does not name her. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "p3",
+      "kind": "person",
+      "name": "John McRaven",
+      "recording_form": null,
+      "packet_form": "John McRaven",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file names John McRaven as co-founder with Vinoo Ganesh. The recording does not name a co-founder. That page was not opened. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o1",
+      "kind": "organization",
+      "name": "Kepler",
+      "recording_form": "Kepler; Kepler platform",
+      "packet_form": "Kepler; Kepler Finance",
+      "canonical_url": "https://kepler.ai/",
+      "resolution": "Unresolved. The recording says he is CEO and co-founder of Kepler and describes the Kepler platform as the deterministic substrate around the model. The catalog organization cell prints Kepler. The packet prints https://kepler.ai/ and calls the product Kepler Finance. That page was not opened. Tavily returned HTTP 432. No canonical URL was settled. Opened after intake only as a link target. The Claude case study and the talk page link https://kepler.ai/. The homepage itself was not scraped. The recording says Kepler and the Kepler platform. The case study also says Kepler Finance."
+    },
+    {
+      "id": "o2",
+      "kind": "organization",
+      "name": "Palantir",
+      "recording_form": "Palantir",
+      "packet_form": "Palantir Technologies",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says he began at Palantir and led the compute platform and US government engagements. The packet prints a seven-year tenure and project names, plus https://www.palantir.com/. That page was not opened. This talk's Palantir division is the compute platform and US government work, as career background. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o3",
+      "kind": "organization",
+      "name": "Citadel",
+      "recording_form": "Citadel; TMT desk at Citadel",
+      "packet_form": "Citadel; Ashler",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says he was head of business engineering at Citadel, that Citadel colleagues are in the room, and that two TMT desks there can disagree under the same verification mechanisms. The packet adds Ashler and https://www.citadel.com/. Those pages were not opened. The recording does not say Ashler. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o4",
+      "kind": "organization",
+      "name": "Anthropic",
+      "recording_form": "Anthropic",
+      "packet_form": "Anthropic",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Anthropic published a case study of Kepler and that the talk is a shorter version of it. He also rejects a setup in which Anthropic checks another lab's model. The packet prints https://www.anthropic.com/ and a Claude blog URL for the case study. Those pages were not opened. This talk's Anthropic role is the case-study publisher. It is not Applied AI, Claude Code, or the certification exam. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o5",
+      "kind": "organization",
+      "name": "Bloomberg",
+      "recording_form": "Bloomberg",
+      "packet_form": "Bloomberg L.P.",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Bloomberg as a read-only product bought, in his account, to displace culpability. The packet prints https://www.bloomberg.com/ and does not attach a source list for that entry. That page was not opened. This talk's Bloomberg is the data product, not a Bloomberg AI engineering group. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o6",
+      "kind": "organization",
+      "name": "FactSet",
+      "recording_form": "FactSet",
+      "packet_form": "FactSet",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names FactSet beside Bloomberg as a read-only product bought, in his account, to displace culpability. The packet prints https://www.factset.com/. That page was not opened. This talk's FactSet is that data product. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o7",
+      "kind": "organization",
+      "name": "SEC",
+      "recording_form": "SEC; SEC filings",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the information in the data products is in SEC filings, and names the SEC among agencies that require a trading decision to be justifiable. It does not name a rule or a document. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o8",
+      "kind": "organization",
+      "name": "OCC",
+      "recording_form": "OCC",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names the OCC with the SEC as a regulator of justified trading decisions. It does not expand the initials or name a rule. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o9",
+      "kind": "organization",
+      "name": "Hugging Face",
+      "recording_form": "Hugging Face",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says GLM 52 can be downloaded from Hugging Face. It does not name a user, an organization slug, or a repository. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o10",
+      "kind": "organization",
+      "name": "OpenAI",
+      "recording_form": "OpenAI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names OpenAI only as a lab one might have check another lab's model, and says that is not the mechanism. ChatGPT is named separately as a search product. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o11",
+      "kind": "organization",
+      "name": "xAI",
+      "recording_form": "XAI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says having Anthropic check XAI is not the mechanism. It does not expand the name or name a model. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o12",
+      "kind": "organization",
+      "name": "Harvey",
+      "recording_form": "Harvey",
+      "packet_form": "Harvey",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Harvey as a legal product that could run the same extract-and-store pattern on court cases. The packet prints https://www.harvey.ai/ and usage figures. That page was not opened. The recording does not say those figures. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o13",
+      "kind": "organization",
+      "name": "Legora",
+      "recording_form": "Legora",
+      "packet_form": "Legora",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Legora beside Harvey as a legal product for the same pattern. The packet prints https://legora.com/ and fundraising and headcount figures. That page was not opened. The recording does not say those figures. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o14",
+      "kind": "organization",
+      "name": "NIH",
+      "recording_form": "NIH",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names NIH white papers as a place the same extract-and-store pattern could keep a drug-discovery compound from being missed. It does not name a paper or a dataset. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o15",
+      "kind": "organization",
+      "name": "CapIQ",
+      "recording_form": "CapIQ's",
+      "packet_form": "CapIQ",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names CapIQ among contractor shops that consolidate figures, and says that contractor step is no longer required for the work he is describing. The packet summary uses the same contrast and does not give a homepage in the organization file. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o16",
+      "kind": "organization",
+      "name": "Deloopa",
+      "recording_form": "Deloopa's",
+      "packet_form": "Daloopa",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Deloopa beside CapIQ as a contractor shop for the same consolidation work. The packet summary spells Daloopa. Those spellings were not settled as the same company. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o17",
+      "kind": "organization",
+      "name": "Snowflake",
+      "recording_form": "Snowflake; Snowflake Summit",
+      "packet_form": "Snowflake Inc.",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording uses Snowflake as the earlier cost-optimization comparison: buyers wanted ROI on the investment and then optimized spend so pipelines were used. The packet prints https://www.snowflake.com/. That page was not opened. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o18",
+      "kind": "organization",
+      "name": "Databricks",
+      "recording_form": "Databricks; Databricks Summit",
+      "packet_form": "Databricks",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording pairs Databricks with Snowflake in the same cost-optimization comparison. The packet prints https://www.databricks.com/. That page was not opened. This talk's Databricks is the data platform whose spend was optimized. It is not an agent-orchestration product group. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o19",
+      "kind": "organization",
+      "name": "Tegus",
+      "recording_form": "Tegus",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Tegus as a place where everyone can see the same information, as the example of alpha decay once models read everything. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o20",
+      "kind": "organization",
+      "name": "Seeking Alpha",
+      "recording_form": "Seeking Alpha",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Seeking Alpha among blogs and posts that are data points and not vetted sources for a trading decision. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o21",
+      "kind": "organization",
+      "name": "Polarys",
+      "recording_form": "Polarys",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says bonuses for token maxing are another Polarys thing. The packet does not print the word. It was not settled as a company, a product, or a mishearing. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "o22",
+      "kind": "organization",
+      "name": "Veraset",
+      "recording_form": null,
+      "packet_form": "Veraset",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file identifies the alt-data startup as Veraset and prints employment dates, volume, customers, and ARR. The recording says he built and sold an alt-data startup and does not name it. https://veraset.com/ was not opened. Veraset was not settled as that company. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod1",
+      "kind": "product",
+      "name": "Kepler platform",
+      "recording_form": "Kepler platform",
+      "packet_form": "Kepler Finance",
+      "canonical_url": "https://kepler.ai/",
+      "resolution": "Unresolved. The recording describes the Kepler platform as the place where numerical accuracy is a tenant, where deterministic tools extract and persist figures, and where the model does not compute. The packet calls the product Kepler Finance and prints https://kepler.ai/. That page was not opened. The heard platform name and the printed product name were not settled as the same product page. Tavily returned HTTP 432. No canonical URL was settled. Opened after intake only as a link. The case study calls the product Kepler Finance and links https://kepler.ai/. The recording says the Kepler platform. The homepage was not scraped."
+    },
+    {
+      "id": "prod2",
+      "kind": "product",
+      "name": "provenance ledger",
+      "recording_form": "provenance; Providence ledger",
+      "packet_form": "Provenance ledger",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says provenance is writing down where information came from, then later says a number must follow the deterministic check and the Providence ledger. The packet describes a ledger of document, page, line, and method. The recording does not say those fields. No product URL is in the recording. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod3",
+      "kind": "product",
+      "name": "Claude",
+      "recording_form": "Claude",
+      "packet_form": "Claude",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says searching the internet with Claude returns a list of sources. The packet says Claude is the reasoning layer in Kepler. The recording does not say that. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod4",
+      "kind": "product",
+      "name": "ChatGPT",
+      "recording_form": "ChatGPT",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording pairs ChatGPT with Claude as a search product that returns sources the user cannot easily curate. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod5",
+      "kind": "product",
+      "name": "Claude for science",
+      "recording_form": "Claude for science",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Claude for science is not a deterministic system and is still RAG-based. The packet does not give it a separate URL. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "prod6",
+      "kind": "product",
+      "name": "Parallel",
+      "recording_form": null,
+      "packet_form": "Parallel Search API",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organization file says Kepler integrates a Parallel search API and gives a Kepler blog URL. The recording does not say Parallel. That page was not opened. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "m1",
+      "kind": "model",
+      "name": "GLM 52",
+      "recording_form": "GLM 52",
+      "packet_form": "GLM-52",
+      "canonical_url": "https://huggingface.co/zai-org/GLM-5.2",
+      "resolution": "Unresolved. The recording says GLM 52 shows that intelligence is commoditized and that it can be downloaded from Hugging Face, compared with Opus 48. The packet hyphenates GLM-52. No model card or repository was named in the recording, and none was opened. Tavily returned HTTP 432. No canonical URL was settled. Opened after intake only as a link on the talk page. The talk page names GLM-5.2 and links that model card next to the remark the recording says as GLM 52. The model card was not scraped. The recording does not say GLM-5.2."
+    },
+    {
+      "id": "m2",
+      "kind": "model",
+      "name": "Opus 48",
+      "recording_form": "Opus 48",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says a download of GLM 52 leaves the listener with something as powerful as Opus 48. It does not say Claude, a version string, or a vendor page. The packet's Opus 4.7 string is a different entity. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "m3",
+      "kind": "model",
+      "name": "Claude Opus 4.7",
+      "recording_form": null,
+      "packet_form": "Claude Opus 4.7",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file and the temporal note say the talk uses Claude Opus 4.7 as a reasoning model. The recording says Opus 48 and does not say 4.7. Those strings were not equated. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "m4",
+      "kind": "model",
+      "name": "Claude Sonnet 4.6",
+      "recording_form": null,
+      "packet_form": "Claude Sonnet 4.6",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file says Sonnet 4.6 handles high-throughput stages. The recording does not say Sonnet. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "proto1",
+      "kind": "protocol",
+      "name": "XBRL",
+      "recording_form": "XBRL",
+      "packet_form": "XBRL",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the deterministic platform, not the model, parses XBRL behind a PDF extraction for a figure such as net margin. It does not name a specification version. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "proto2",
+      "kind": "protocol",
+      "name": "SSL",
+      "recording_form": "pre-SSL",
+      "packet_form": "pre-SSL",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording compares the current trust gap to e-commerce before SSL, when people would not put a card number on the network. It does not name a TLS or SSL specification. Tavily returned HTTP 432. No canonical URL was settled."
+    },
+    {
+      "id": "cs1",
+      "kind": "case_study",
+      "name": "Anthropic case study on Kepler",
+      "recording_form": "case study Anthropic did on Kepler",
+      "packet_form": "How Kepler built verifiable AI for financial services with Claude",
+      "canonical_url": "https://claude.com/blog/how-kepler-built-verifiable-ai-for-financial-services-with-claude",
+      "resolution": "Unresolved. The recording says the talk is a distilled version of an Anthropic case study on Kepler, points at a QR code, and says Kepler is the only company they have done a case study of. The packet prints a Claude blog URL and a BusinessWire URL. Those pages were not opened. Tavily returned HTTP 432. No canonical URL was settled. Opened after intake. The talk page resources and the page that returned HTTP 200 link this Claude blog URL and date it 2026-04-30. Page metadata publishedTime is 2026-04-30. The recording says an Anthropic case study and a QR code and does not say this URL."
+    },
+    {
+      "id": "cs2",
+      "kind": "case_study",
+      "name": "alt-data startup",
+      "recording_form": "alt data startup",
+      "packet_form": "Veraset",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says he built and sold an alt-data startup and does not name it. The packet names Veraset. That identity was not settled. Tavily returned HTTP 432. No canonical URL was settled."
+    }
+  ]
+}
