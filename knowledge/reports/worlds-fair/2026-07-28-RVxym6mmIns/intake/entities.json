@@ -1,0 +1,292 @@
+{
+  "video_id": "RVxym6mmIns",
+  "video_url": {
+    "url": "https://www.youtube.com/watch?v=RVxym6mmIns",
+    "basis": "The video_id is the YouTube id. The page was not opened.",
+    "tavily_query": "RVxym6mmIns Jia Wu Cognition",
+    "tavily_mcp_http_status": 432,
+    "tavily_https_http_status": 432
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_search_depth": "advanced",
+    "mcp_max_results": 8,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_body": {"max_results": 5, "search_depth": "advanced"},
+    "further_queries_sent": false,
+    "pages_opened": false,
+    "queries": [
+      {
+        "query": "Jia Wu Cognition Devin deployed engineering",
+        "mcp_http_status": 432,
+        "https_http_status": 432,
+        "urls_returned": false,
+        "mcp_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/mcp-01-jia-wu-cognition-devin-deployed-engineering.json",
+        "https_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/https-01-jia-wu-cognition-devin-deployed-engineering.json"
+      },
+      {
+        "query": "Gia Cognition Devin forward deployed",
+        "mcp_http_status": 432,
+        "https_http_status": 432,
+        "urls_returned": false,
+        "mcp_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/mcp-02-gia-cognition-devin-forward-deployed.json",
+        "https_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/https-02-gia-cognition-devin-forward-deployed.json"
+      },
+      {
+        "query": "Cognition Devin Windsurf",
+        "mcp_http_status": 432,
+        "https_http_status": 432,
+        "urls_returned": false,
+        "mcp_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/mcp-03-cognition-devin-windsurf.json",
+        "https_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/https-03-cognition-devin-windsurf.json"
+      },
+      {
+        "query": "Cognition Devin Nubank ETL case study",
+        "mcp_http_status": 432,
+        "https_http_status": 432,
+        "urls_returned": false,
+        "mcp_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/mcp-04-cognition-devin-nubank-etl-case-study.json",
+        "https_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/https-04-cognition-devin-nubank-etl-case-study.json"
+      },
+      {
+        "query": "Cognition Devin Built case study PR",
+        "mcp_http_status": 432,
+        "https_http_status": 432,
+        "urls_returned": false,
+        "mcp_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/mcp-05-cognition-devin-built-case-study-pr.json",
+        "https_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/https-05-cognition-devin-built-case-study-pr.json"
+      },
+      {
+        "query": "RVxym6mmIns Jia Wu Cognition",
+        "mcp_http_status": 432,
+        "https_http_status": 432,
+        "urls_returned": false,
+        "mcp_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/mcp-06-rvxym6mmins-jia-wu-cognition.json",
+        "https_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/https-06-rvxym6mmins-jia-wu-cognition.json"
+      },
+      {
+        "query": "Devin SWE-bench Cognition",
+        "mcp_http_status": 432,
+        "https_http_status": 432,
+        "urls_returned": false,
+        "mcp_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/mcp-07-devin-swe-bench-cognition.json",
+        "https_result_file": "artifacts/runs/95ec9cec-ea81-4ad8-ac70-18d49a28d8b2/intake/tavily/https-07-devin-swe-bench-cognition.json"
+      }
+    ]
+  },
+  "speaker_self_identification": {
+    "states_own_name": "Gia",
+    "states_role": "deployed engineering lead at Cognition",
+    "states_jia_wu": false,
+    "states_team_lead": false,
+    "states_surname": false,
+    "came_from": "the Windsurf side after the Windsurf acquisition",
+    "strings_equated": false
+  },
+  "heard_strings_not_equated": [
+    {"heard": "Gia", "not_equated_to": "Jia Wu", "reason": "The recording says Gia. The catalog and the August packet print Jia Wu. No Tavily page stated both strings."},
+    {"heard": "deployed engineering lead", "not_equated_to": "Team Lead", "reason": "The recording says deployed engineering lead at Cognition. The August summary prints Team Lead."},
+    {"heard": "SweepBench 13%", "not_equated_to": "SWE-bench or 13.86%", "reason": "The recording says SweepBench 13%. The packet prints SWE-bench 13.86%. No Tavily page stated both strings."},
+    {"heard": "Flood Code", "not_equated_to": "Claude Code", "reason": "The recording pairs Flood Code with a CLI. It does not say Claude Code. No Tavily page stated both strings."},
+    {"heard": "Cockroach Labs", "not_equated_to": "Cognition", "reason": "One sentence says forward deployed engineering at Cockroach Labs. The rest of the recording says Cognition. No Tavily page stated both strings."},
+    {"heard": "built card", "not_equated_to": "Built or Bilt", "reason": "The recording says built card, then that Built has great engineers. The summary prints Built. The organizations file prints Bilt. No Tavily page stated both strings."},
+    {"heard": "Cog", "not_equated_to": "a separate company", "reason": "One sentence says forward-deployed engineers at Cog. No separate page was settled."},
+    {"heard": "four deployed motion", "not_equated_to": "a separate program", "reason": "The opening says four deployed motion once. The rest of the talk says forward-deployed."}
+  ],
+  "absent_from_recording": ["library", "repository", "paper", "model", "protocol"],
+  "packet_urls_not_opened": [
+    {"url": "https://cognition.com/", "status": "lead"},
+    {"url": "https://cognition.ai/", "status": "lead"},
+    {"url": "https://cognition.ai/about", "status": "lead"},
+    {"url": "https://devin.ai/", "status": "lead"},
+    {"url": "https://devin.ai/government", "status": "lead"},
+    {"url": "https://devin.ai/customers/nubank", "status": "lead"},
+    {"url": "https://devin.ai/customers/bilt", "status": "lead"},
+    {"url": "https://devin.ai/blog/windsurf-rebrand-announcement/", "status": "lead"},
+    {"url": "https://en.wikipedia.org/wiki/Cognition_AI", "status": "lead"},
+    {"url": "https://nubank.com.br/", "status": "lead"},
+    {"url": "https://bilt.com/", "status": "lead"},
+    {"url": "https://windsurf.com/", "status": "lead"},
+    {"url": "https://www.swebench.com/", "status": "lead"},
+    {"url": "https://cursor.com/", "status": "lead"},
+    {"url": "https://anysphere.inc/", "status": "lead"}
+  ],
+  "entities": [
+    {
+      "id": "p-speaker",
+      "kind": "person",
+      "name_as_heard": "Gia",
+      "name_as_printed": null,
+      "organization": "Cognition",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Gia Cognition Devin forward deployed",
+      "note": "The speaker says their name is Gia and that they are a deployed engineering lead at Cognition. They say they came from the Windsurf side after the Windsurf acquisition. The catalog and the August packet print Jia Wu and Team Lead. Those strings are not equated. Queries for Gia and for Jia Wu both returned HTTP 432 on MCP and on HTTPS. No page stated both names."
+    },
+    {
+      "id": "o-cognition",
+      "kind": "organization",
+      "name_as_heard": "Cognition",
+      "name_as_printed": "Cognition",
+      "organization": "Cognition",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Jia Wu Cognition Devin deployed engineering",
+      "note": "The speaker says they are at Cognition and describes forward-deployed engineering there. The catalog organization cell is Cognition. The same string is on earlier Scott Wu catalog rows and on the later Walden Yan panel. No Tavily result returned a URL. Packet homepages were not opened. One sentence says Cockroach Labs and is not this organization. NeoCognition is not this organization."
+    },
+    {
+      "id": "o-windsurf",
+      "kind": "organization",
+      "name_as_heard": "Windsurf",
+      "name_as_printed": "Windsurf",
+      "organization": "Windsurf",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Windsurf",
+      "note": "The speaker asks who has used Windsurf and says they come from the Windsurf side after the Windsurf acquisition. Windsurf is also the IDE-style interface they pair with Cursor. The recording does not say Codeium, a close date, a price, or Devin Desktop. No Tavily result returned a URL. Windsurf is not equated to Cognition."
+    },
+    {
+      "id": "o-nubank",
+      "kind": "organization",
+      "name_as_heard": "Nubank",
+      "name_as_printed": "Nubank",
+      "organization": "Nubank",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Nubank ETL case study",
+      "note": "The speaker names Nubank as a partner and describes an ETL migration. The catalog organization cell Nubank is used by later talks with different speakers. No Tavily result returned a URL. The packet's customer-count and efficiency ratios were not opened and are not in the recording."
+    },
+    {
+      "id": "o-cockroach-labs",
+      "kind": "organization",
+      "name_as_heard": "Cockroach Labs",
+      "name_as_printed": null,
+      "organization": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Jia Wu Cognition Devin deployed engineering",
+      "note": "One sentence places forward deployed engineering at Cockroach Labs. No catalog row uses that organization. No Tavily result identified it. It is not equated to Cognition."
+    },
+    {
+      "id": "prod-devin",
+      "kind": "product",
+      "name_as_heard": "Devin",
+      "name_as_printed": "Devin",
+      "organization": "Cognition",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Jia Wu Cognition Devin deployed engineering",
+      "note": "Devin is the agent the talk deploys. The speaker distinguishes the 2024 release from later use, and later calls Devin an agent harness. No Tavily result returned a product URL."
+    },
+    {
+      "id": "prod-devin-cloud",
+      "kind": "product",
+      "name_as_heard": "Devin Cloud",
+      "name_as_printed": "Devin Cloud",
+      "organization": "Cognition",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Windsurf",
+      "note": "The speaker says what they are known for is Devin Cloud or the Devin Cloud agent. The recording does not say Devin Desktop. No Tavily result returned a URL."
+    },
+    {
+      "id": "prod-cli",
+      "kind": "product",
+      "name_as_heard": "a CLI",
+      "name_as_printed": null,
+      "organization": "Cognition",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Windsurf",
+      "note": "The speaker says that if you have used Flood Code, they also expose a CLI. They do not name that CLI Devin CLI. The packet name Devin CLI is not equated."
+    },
+    {
+      "id": "prod-ide",
+      "kind": "product",
+      "name_as_heard": "an IDE",
+      "name_as_printed": null,
+      "organization": "Cognition",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Windsurf",
+      "note": "The speaker says that if you have used Cursor or Windsurf, they also expose an interface such as an IDE. They do not name that interface Devin Desktop."
+    },
+    {
+      "id": "prod-flood-code",
+      "kind": "product",
+      "name_as_heard": "Flood Code",
+      "name_as_printed": null,
+      "organization": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Windsurf",
+      "note": "Heard once, as the comparison for the CLI surface. Not equated to Claude Code. No Tavily result identified it."
+    },
+    {
+      "id": "prod-cursor",
+      "kind": "product",
+      "name_as_heard": "Cursor",
+      "name_as_printed": "Cursor",
+      "organization": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Windsurf",
+      "note": "Heard as an interface people may have used, beside Windsurf, and later as the kind of single-point IDE that does not make a whole organization faster. The recording does not say Anysphere. No Tavily result returned a URL. Cursor is not Cognition."
+    },
+    {
+      "id": "bench-sweepbench",
+      "kind": "benchmark",
+      "name_as_heard": "SweepBench",
+      "name_as_printed": null,
+      "organization": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Devin SWE-bench Cognition",
+      "note": "The 2024 reaction the speaker reports is SweepBench 13%. The packet prints SWE-bench 13.86%. The SWE-bench query returned HTTP 432 and no URL. SweepBench is not equated to SWE-bench, and 13% is not equated to 13.86%."
+    },
+    {
+      "id": "case-nubank-etl",
+      "kind": "case_study",
+      "name_as_heard": "Nubank ETL migration",
+      "name_as_printed": null,
+      "organization": "Nubank",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Nubank ETL case study",
+      "note": "Heard as a public case: an ETL migration, 50 engineers, about one-third of the timeline, Devin autonomously. The packet adds ratios, a monolith age, and a customer count the recording does not say. No Tavily result returned a case-study URL."
+    },
+    {
+      "id": "case-latam-bank",
+      "kind": "case_study",
+      "name_as_heard": "one of the largest banks in Latin America",
+      "name_as_printed": null,
+      "organization": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Nubank ETL case study",
+      "note": "A second bank story, not given a proper name. The work heard is a tax identification system migration at about half the effort. COBOL and JCLs are the legacy languages named next. The packet calls this a COBOL/JCL migration. No customer name was settled."
+    },
+    {
+      "id": "case-built-card",
+      "kind": "case_study",
+      "name_as_heard": "built card",
+      "name_as_printed": null,
+      "organization": null,
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Cognition Devin Built case study PR",
+      "note": "Heard as the built card, with an order of magnitude more in pull-request acceptance rate, 10x of engineering talent every week, and weekly output of over 10 engineers. A following sentence says Built has great engineers. Not equated to Built or to Bilt. The Built query returned HTTP 432 and no URL. No catalog organization is Built or Bilt."
+    },
+    {
+      "id": "case-brazil",
+      "kind": "case_study",
+      "name_as_heard": "somebody in Brazil for about 10 months",
+      "name_as_printed": null,
+      "organization": "Cognition",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "tavily_query": "Jia Wu Cognition Devin deployed engineering",
+      "note": "The speaker says somebody was deployed in Brazil for about 10 months to live next to one of the customers and make them successful. The customer is not named. No page was opened."
+    }
+  ]
+}

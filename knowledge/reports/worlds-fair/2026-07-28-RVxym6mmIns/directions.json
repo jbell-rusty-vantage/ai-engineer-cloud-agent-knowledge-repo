@@ -1,0 +1,43 @@
+{
+  "video_id": "RVxym6mmIns",
+  "taxonomy_version": "1.0.0",
+  "directions": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What do Cognition's and Devin's public pages, repositories, and customer write-ups establish about deploying Devin through Cognition's deployed-engineering group: the CLI, IDE, and Devin Cloud surfaces, the Nubank ETL story, the unnamed Latin American bank story, and the built-card story?",
+      "entity_ids": ["p-speaker", "o-cognition", "o-windsurf", "o-nubank", "prod-devin", "prod-devin-cloud", "prod-cli", "prod-ide", "case-nubank-etl", "case-latam-bank", "case-built-card", "case-brazil"],
+      "depends_on": [],
+      "hunt": ["repository", "paper", "case_study", "demonstration"],
+      "orchestration": {
+        "required": true,
+        "reason": "The talk describes how Cognition's deployed engineers put an agent into large customer environments. Separate the strategy, the framework, and the tools. The division is Cognition deployed engineering, not a parent company.",
+        "strategy": "Maximize overlap between the product and customer problems, map Devin onto the highest-leverage work, and send field problems back to the roadmap.",
+        "framework": "The recording names intelligent orchestration and does not name a software framework. Find the framework the pages name, or mark this piece insufficient.",
+        "tools": "Devin, a CLI, an IDE-style interface, and Devin Cloud. Flood Code, Cursor, and Windsurf are comparison names, not Cognition's tools unless a page says so."
+      },
+      "do_not_equate": ["Gia/Jia Wu", "SweepBench/SWE-bench", "Flood Code/Claude Code", "Cockroach Labs/Cognition", "built card/Built/Bilt", "Windsurf/Cognition"]
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do the benchmark pages and the public case studies establish about the heard SweepBench 13% starting point, session-based engineering-hour metrics, the about-82% delivery reduction, the about-150% headcount figure, and the near-doubling of pull requests?",
+      "entity_ids": ["bench-sweepbench", "prod-devin", "case-nubank-etl", "case-latam-bank", "case-built-card"],
+      "depends_on": [],
+      "hunt": ["repository", "paper", "case_study", "demonstration"],
+      "note": "Secondary facet. A single score does not make this the primary category. Keep it because the talk's measurement method (sessions, before/after delivery, pull-request counts) can carry a benchmark paper and the case-study numbers. Do not copy packet ratios the recording does not say."
+    }
+  ],
+  "dropped": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "reason": "Taxonomy exclusion: a coding-agent product talk belongs in coding_agents_software_engineering. The speaker says they will not tour product components. The orchestration hunt stays inside the coding-agents direction."
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "reason": "Taxonomy exclusion: a single coding-agent product belongs in coding_agents_software_engineering. The CLI, IDE, and Devin Cloud are surfaces of Devin, not a substrate other teams build on."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "The T-shaped hiring story is how Cognition staffs deployed engineering. It is not a product-design or human-in-the-loop interface talk. Application domains coding_assistants and enterprise_operations stay facets, not teams."
+    }
+  ]
+}
