@@ -124,3 +124,4 @@
 | [matthew-berman/2026-12-15-yANg61GJlu8](matthew-berman/2026-12-15-yANg61GJlu8/) | `matthew-berman` | draft | 2026-12-15 | What yANg61GJlu8 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-29-7jjudsEhBtM](worlds-fair/2026-07-29-7jjudsEhBtM/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the conference pages, the Agent Skills documents, and skills-demo establish about 7jjudsEhBtM |
 | [matthew-berman/2026-12-15-DzRoYc2UGKI](matthew-berman/2026-12-15-DzRoYc2UGKI/) | `matthew-berman` | draft | 2026-12-15 | What DzRoYc2UGKI adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-29-kiqubc5b5Yo](worlds-fair/2026-07-29-kiqubc5b5Yo/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the YouTube page, arXiv 2604.08590, the project page, and morganstanley/MSML establish about kiqubc5b5Yo |

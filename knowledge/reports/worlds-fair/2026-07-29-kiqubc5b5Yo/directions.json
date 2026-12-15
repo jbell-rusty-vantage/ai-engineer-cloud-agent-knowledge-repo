@@ -1,0 +1,23 @@
+{
+  "video_id": "kiqubc5b5Yo",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What public repository, paper, and demonstration show how the Morgan Stanley group runs the Alpha Lab harness: the strategy, the framework, and the tools, with the research division kept distinct from the parent company?",
+      "entity_ids": ["prod1", "o1", "o2", "repo1", "repo2", "paper1", "proto2", "prod5", "prod2", "prod3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What public paper, competition page, or repository documents the eval-builder and critic loop, the Nvidia fine-tuning competition result, the academic comparisons, and the verifiable-environment setup the talk describes?",
+      "entity_ids": ["paper1", "case1", "case2", "case3", "case4", "case7", "proto5", "prod6", "model2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What public method note, paper, or repository documents the weight-update plan the recording calls GRPL or other on-policy distillation, without renaming that heard method unless an opened page uses a different name for the same plan?",
+      "entity_ids": ["proto1", "proto4", "model3", "model1"],
+      "depends_on": []
+    }
+  ]
+}
