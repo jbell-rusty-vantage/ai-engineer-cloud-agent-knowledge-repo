@@ -1,0 +1,28 @@
+{
+  "video_id": "tJFjeMBKbIY",
+  "taxonomy_version": "1.0.0",
+  "directions": [
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "question": "What acceptance checks does the talk require before an AI system is used on a live investment memo, and which public incidents do the opened pages attach to the stories the recording does not name?",
+      "entity_ids": ["p1", "o1", "o3", "o4", "prod1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do the Mata sanctions opinion and the Moffatt tribunal decision establish about who remains responsible when a chatbot supplies a citation or a fare instruction?",
+      "entity_ids": ["case1", "case2", "o5"],
+      "depends_on": []
+    }
+  ],
+  "dropped": [
+    {
+      "category_code": "retrieval_search_knowledge",
+      "reason": "Inclusion requires retrieval, embeddings, or RAG architecture as the subject. The recording requires a trust label and a click-through. It does not describe chunking, ranking, or a knowledge base. That requirement stays inside the product spec."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "Automatic numerical agreement is a product acceptance check. The talk does not describe tracing, incident response, or an LLMOps system."
+    }
+  ]
+}
