@@ -1,0 +1,526 @@
+{
+  "video_id": "9HbwG4_aKgs",
+  "oldest_first_index": 54,
+  "published_on": "2023-05-17",
+  "published_on_basis": "Watch-page metadata fields datePublished and uploadDate are both 2023-05-17T17:48:53-07:00. published_on is the calendar date in that timestamp. The visible Published at line is empty. The visible Uploaded at line is 2023-05-18, which is the UTC date of the same instant (2023-05-18T00:48:53Z). The timestamp offset printed on the page is -07:00. The scrape metadata timezone field is America/New_York. Storage created_at is not used.",
+  "watch_title": "Dangerous AI: OpenAI CEO Sam Altman Testifies To Senate Intelligence",
+  "title_matches_order_file": true,
+  "channel": "Matthew Berman",
+  "length_visible": "57:23",
+  "duration_metadata": "PT57M24S",
+  "length_note": "Visible length is 57:23. Metadata duration is PT57M24S, 57 minutes 24 seconds. Those strings differ by one second.",
+  "category": "Science & Technology",
+  "views": "2190",
+  "likes": "86",
+  "counts_note": "View count and like count are from this retrieval.",
+  "queries": [
+    "Sam Altman Christina Montgomery Gary Marcus Senate subcommittee hearing official"
+  ],
+  "search_count": 1,
+  "tavily_error": {
+    "http_status": 432,
+    "error": "Search failed",
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "final_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "role": "watch_page",
+      "capture_path": "artifacts/runs/3686f21d-ef48-414d-b7d1-1e11c51773b4/captures/youtube-watch-9HbwG4_aKgs.md",
+      "sha256": "8584c489b71da14b7dbe3e6ac13b8c60d7244a1cccafcee67f70a91f9aebbf4a",
+      "capture_note": "HTTP 200. Transcript section removed before save. Description kept in full.",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "final_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "role": "official-hearing",
+      "capture_path": "artifacts/runs/3686f21d-ef48-414d-b7d1-1e11c51773b4/captures/senate-hearing-oversight-of-ai.md",
+      "sha256": "dd3db9e699dbe18b64a7e886b1d5ef3a17471360b023493dd78d336030236bc5",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "final_url": "https://www.judiciary.senate.gov/imo/media/doc/2023-05-16%20-%20Bio%20&%20Testimony%20-%20Altman.pdf",
+      "role": "altman-testimony",
+      "capture_path": "artifacts/runs/3686f21d-ef48-414d-b7d1-1e11c51773b4/captures/altman-written-testimony.md",
+      "sha256": "05653c9c3d9491066af58dfe1334158381f178ae4e8a41bb9671ce9d183bf9c7",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "printed_on": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence"
+    },
+    {
+      "url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "final_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "role": "pause-letter",
+      "capture_path": "artifacts/runs/3686f21d-ef48-414d-b7d1-1e11c51773b4/captures/future-of-life-pause-letter.md",
+      "sha256": "0c922608d92e5a563271d02a5365fd46232b747cc33bc47bbc9c789a076a5d82",
+      "http_status": 200,
+      "page_published": "22 March, 2023",
+      "article_modified_time": "2025-06-04T12:34:02+00:00"
+    },
+    {
+      "url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "final_url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "role": "gpt4-system-card",
+      "capture_path": "artifacts/runs/3686f21d-ef48-414d-b7d1-1e11c51773b4/captures/gpt-4-system-card.md",
+      "sha256": "c93e51df38d49c75484fe91dab2b894122b28e72fe8955382b75341b858fd02e",
+      "http_status": 200,
+      "content_type": "application/pdf",
+      "printed_on": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman"
+    }
+  ],
+  "open_count": 5,
+  "open_note": "Tavily returned HTTP 432 on the first search, so no further searches were sent. The description links are a newsletter, the channel, Twitter, Discord, Patreon, and a sponsorship short link. None is the official hearing page, an OpenAI or written-testimony page, the six-month pause letter, or the media-diets paper. No URL from memory was opened. Four later opens, in order, were the Senate hearing page, the Altman written-testimony PDF linked from that page, the Future of Life pause letter, and the GPT-4 system card PDF printed in the testimony footnotes. No fifth new URL was opened. search_count stays 1.",
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "page_facts": [
+    {
+      "fact": "The watch-page title is Dangerous AI: OpenAI CEO Sam Altman Testifies To Senate Intelligence, and the channel is Matthew Berman.",
+      "source_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "locator": "og:title and the page heading",
+      "claim_ids": [
+        "c148"
+      ],
+      "effect": "leaves_open",
+      "note": "The title string contains Dangerous AI, CEO, Testifies, and Senate Intelligence. c148 is a caption-file absence claim. The caption file was not kept in this capture, so the title does not settle c148."
+    },
+    {
+      "fact": "datePublished and uploadDate are 2023-05-17T17:48:53-07:00. The visible Published at line is empty. The visible Uploaded at line is 2023-05-18. The page does not state a hearing calendar date or that the testimony was yesterday.",
+      "source_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "locator": "datePublished, uploadDate, and the visible Uploaded at and Published at lines",
+      "claim_ids": [
+        "c2"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The description says this is a reaction to parts of the testimony that Sam Altman, the CEO of OpenAI, gave the Senate about the risks of artificial intelligence.",
+      "source_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "locator": "Description",
+      "claim_ids": [
+        "c1"
+      ],
+      "effect": "supports"
+    },
+    {
+      "fact": "The description contents include a section labeled Altman's (OpenAI) Opening Remarks.",
+      "source_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "locator": "Description contents",
+      "claim_ids": [
+        "c24"
+      ],
+      "effect": "supports"
+    },
+    {
+      "fact": "The description contents list Altman's (OpenAI) Opening Remarks, Montgomery's (IBM) Opening Remarks, Marcus' (AI Prof) Opening Remarks, and a section titled The Open Letter (Pausing AI For 6 Months). The page does not print Christina, a chief privacy and security officer title, NYU, professor emeritus, signer names, a signer count, or the letter text.",
+      "source_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "locator": "Description contents",
+      "claim_ids": [
+        "c3",
+        "c4",
+        "c35",
+        "c39",
+        "c131",
+        "c132"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The description does not contain an official hearing URL, an OpenAI or written-testimony URL, a pause-letter URL, or a paper URL, and it does not print an evaluation period, a licensing sentence, the goes quite wrong sentence, an Iceland partnership, an API retention rule, or whether a next model was in training.",
+      "source_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "locator": "Description",
+      "claim_ids": [
+        "c25",
+        "c31",
+        "c32",
+        "c33",
+        "c66",
+        "c68",
+        "c76",
+        "c114",
+        "c125",
+        "c136",
+        "c149",
+        "c150"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "Visible length is 57:23 and metadata duration is PT57M24S. Category is Science & Technology. This retrieval shows 2190 views and 86 likes. The page does not state the hearing length.",
+      "source_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "locator": "Length, duration, Category, Views, and Likes",
+      "claim_ids": [
+        "c10"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The hearing title is Oversight of A.I.: Rules for Artificial Intelligence. The page prints Date: Tuesday, May 16th, 2023. Metadata date is 2023-05-16. The body Time line is 10:00am. The description line is Meeting for Subcommittee on Privacy, Technology, and the Law on May 16, 2023 at 6:00 AM. Location is Dirksen Senate Office Building Room 226. No end time or duration is printed.",
+      "source_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "locator": "Heading, Date, Time, and the page description",
+      "claim_ids": [
+        "c2"
+      ],
+      "effect": "supports",
+      "note": "Tuesday, May 16th, 2023 is the calendar day before published_on 2023-05-17, so the printed hearing date supports yesterday relative to that published_on. The visible Uploaded at line on the watch page is 2023-05-18. The page does not state a hearing length, so c10 stays unresolved on duration. The 10:00am body time and the 6:00 AM description time are both printed."
+    },
+    {
+      "fact": "The hearing page prints a start time and does not print a duration or the phrase nearly three hours.",
+      "source_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "locator": "Time",
+      "claim_ids": [
+        "c10"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The page names the United States Senate Committee on the Judiciary and the Subcommittee on Privacy, Technology, and the Law. Type is Subcommittee Hearing. Presiding is Chair Blumenthal. The page does not print a ranking member, the name Kennedy, a recorded opening, voice cloning, or a statement that a year ago the hearing could not have happened.",
+      "source_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "locator": "Logo text, subcommittee line, Type, and Presiding",
+      "claim_ids": [
+        "c6",
+        "c8",
+        "c19",
+        "c148",
+        "c149"
+      ],
+      "effect": "leaves_open",
+      "note": "c148 and c149 are claims about the caption file. This page does not read that file. It does print Judiciary and Chair Blumenthal, and it does not print Senate Intelligence, ranking member, or Kennedy."
+    },
+    {
+      "fact": "Witnesses, as printed: Samuel Altman, CEO, OpenAI, San Francisco, CA; Christina Montgomery, Chief Privacy & Trust Officer, IBM, Cortlandt Manor, NY; Gary Marcus, Professor Emeritus, New York University, Vancouver, BC, Canada.",
+      "source_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "locator": "Witnesses",
+      "claim_ids": [
+        "c1",
+        "c3",
+        "c4",
+        "c24",
+        "c25"
+      ],
+      "effect": "supports",
+      "note": "Samuel Altman, CEO, OpenAI supports the CEO identification and contradicts the caption name Sam Walton. Christina Montgomery of IBM supports her presence. The printed title is Chief Privacy & Trust Officer, which does not match Chief privacy and security officer. Gary Marcus is printed as Professor Emeritus, New York University. The witness list does not say he signed the pause letter."
+    },
+    {
+      "fact": "Christina Montgomery's printed title is Chief Privacy & Trust Officer at IBM.",
+      "source_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "locator": "Witnesses, Christina Montgomery",
+      "claim_ids": [
+        "c3"
+      ],
+      "effect": "contradicts",
+      "note": "The name and IBM affiliation match. The title words do not. The page prints Chief Privacy & Trust Officer, not Chief privacy and security officer."
+    },
+    {
+      "fact": "The witness list prints Samuel Altman, CEO, OpenAI, and a Download Testimony link. It does not print the name Sam Walton.",
+      "source_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "locator": "Witnesses, Samuel Altman",
+      "claim_ids": [
+        "c25"
+      ],
+      "effect": "contradicts",
+      "note": "This contradicts the caption rendering Sam Walton. The same line supports Chief Executive Officer / CEO of OpenAI, recorded in the witness-list fact."
+    },
+    {
+      "fact": "Document links printed on the hearing page: Published Hearing Record https://www.govinfo.gov/app/details/CHRG-118shrg52706/CHRG-118shrg52706; Samuel Altman testimony https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman; Altman questions-for-the-record responses https://www.judiciary.senate.gov/download/2023-05-16-qfr-responses-altman; Altman addendum https://www.judiciary.senate.gov/download/2023-05-16-qfr-responses-altman-addendum; Christina Montgomery testimony https://www.judiciary.senate.gov/download/2023-05-16-testimony-montgomery; Montgomery questions-for-the-record responses https://www.judiciary.senate.gov/download/2023-05-16-qfr-responses-montgomery; Gary Marcus testimony https://www.judiciary.senate.gov/download/2023-05-16-testimony-marcus; Marcus questions-for-the-record responses https://www.judiciary.senate.gov/download/2023-05-16-qfr-responses-marcus.",
+      "source_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "locator": "Published Hearing Record and Witnesses download links",
+      "claim_ids": [
+        "c24"
+      ],
+      "effect": "supports"
+    },
+    {
+      "fact": "The PDF heading is Written Testimony of Sam Altman, Chief Executive Officer, OpenAI, Before the U.S. Senate Committee on the Judiciary, Subcommittee on Privacy, Technology, & the Law. The greeting is Chairman Blumenthal, Senator Hawley, and members of the Judiciary Committee. The sentence I am Sam Altman, Chief Executive Officer of OpenAI is printed. The biography line says Sam Altman is the co-founder and CEO of OpenAI.",
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "locator": "Opening heading, greeting, and Biography",
+      "claim_ids": [
+        "c24",
+        "c25"
+      ],
+      "effect": "supports",
+      "note": "It names Senator Hawley beside Chairman Blumenthal and does not print the label ranking member."
+    },
+    {
+      "fact": "The written testimony prints the name Sam Altman. It does not print the name Sam Walton.",
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "locator": "Opening heading and the sentence I am Sam Altman, Chief Executive Officer of OpenAI",
+      "claim_ids": ["c25"],
+      "effect": "contradicts"
+    },
+    {
+      "fact": "The written testimony prints: After we developed GPT-4, we spent more than 6 months evaluating, testing, and improving the system before making it publicly available. It also prints that OpenAI engaged external AI safety experts in red teaming on inaccurate information, hateful content, disinformation, and information related to the proliferation of conventional and unconventional weapons.",
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "locator": "Safety section, GPT-4 release example",
+      "claim_ids": [
+        "c31"
+      ],
+      "effect": "supports",
+      "note": "The page does not print the phrase dangerous capability testing. The PDF metadata title includes Senate Hearing 5_16_23 and 15 May."
+    },
+    {
+      "fact": "The written testimony prints that GPT-4 is 40% more likely to produce factual content than GPT-3.5, that when asked to generate disallowed content GPT-4 refuses more than 99% of the time, and that GPT-4 is 82% less likely to respond to requests for disallowed content compared to GPT-3.5. It does not print hopefully, truthfully, or any other widely deployed model of similar capability.",
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "locator": "Safety mitigations and Accuracy",
+      "claim_ids": [
+        "c32"
+      ],
+      "effect": "supports",
+      "note": "The comparisons on this page are to GPT-3.5, not to any other widely deployed model of similar capability."
+    },
+    {
+      "fact": "The written testimony prints: the U.S. government should consider a combination of licensing or registration requirements for development and release of AI models above a crucial threshold of capabilities. The preceding sentence says safety requirements should include internal and external testing prior to release and publication of evaluation results.",
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "locator": "Working with Governments",
+      "claim_ids": [
+        "c33"
+      ],
+      "effect": "supports"
+    },
+    {
+      "fact": "The written testimony prints: The government of Iceland is using GPT-4 in its preservation efforts for the Icelandic language, and other countries have expressed interest in using this same model to preserve under-resourced languages. It does not print a speaker-count comparison or a sentence that GPT-4 is pretty good at a large number of languages.",
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "locator": "AI Continues to Improve People's Lives",
+      "claim_ids": [
+        "c114"
+      ],
+      "effect": "supports"
+    },
+    {
+      "fact": "The Privacy section prints: We also do not use data submitted by customers via our API to train or improve our models, unless customers explicitly ask us to do this. It also prints: Any ChatGPT user can opt-out of having their conversations be used to improve our models. It does not print a 30-day retention sentence.",
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "locator": "Privacy",
+      "claim_ids": [
+        "c125"
+      ],
+      "effect": "supports",
+      "note": "The API rule includes the exception unless customers explicitly ask. The 30-day trust-and-safety retention sentence is not in this PDF."
+    },
+    {
+      "fact": "The written testimony does not print the sentence if this technology goes wrong it can go quite wrong, does not name GPT-5 or say a next model is not in training, and does not state a 30-day API retention period.",
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "locator": "Full PDF text",
+      "claim_ids": [
+        "c66",
+        "c101",
+        "c125",
+        "c136"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The page title is Pause Giant AI Experiments: An Open Letter. The Published line is 22 March, 2023. The ask, printed twice, is: We call on all AI labs to immediately pause for at least 6 months the training of AI systems more powerful than GPT-4. It also prints: This pause should be public and verifiable, and include all key actors. If such a pause cannot be enacted quickly, governments should step in and institute a moratorium.",
+      "source_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "locator": "Title, Published, and the bold ask",
+      "claim_ids": [
+        "c4",
+        "c35",
+        "c133"
+      ],
+      "effect": "supports",
+      "note": "The letter date 22 March, 2023 is not the video published_on 2023-05-17. article:modified_time on this retrieval is 2025-06-04T12:34:02+00:00. The ask is at least 6 months, and the systems are those more powerful than GPT-4. The page does not print the word gpt5."
+    },
+    {
+      "fact": "The letter prints: This does not mean a pause on AI development in general, merely a stepping back from the dangerous race to ever-larger unpredictable black-box models with emergent capabilities. It also prints that AI research and development should be refocused on making today's systems more accurate, safe, interpretable, transparent, robust, aligned, trustworthy, and loyal.",
+      "source_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "locator": "Body paragraphs after the ask",
+      "claim_ids": [
+        "c131"
+      ],
+      "effect": "contradicts",
+      "note": "This contradicts a moratorium on any further AI development. The printed ask is a pause on training AI systems more powerful than GPT-4, and the page says this does not mean a pause on AI development in general."
+    },
+    {
+      "fact": "The letter prints that this does not mean a pause on AI development in general, and that research should be refocused on making today's systems more accurate, safe, interpretable, transparent, robust, aligned, trustworthy, and loyal. The printed target is AI systems more powerful than GPT-4. The word gpt5 is not on the page.",
+      "source_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "locator": "Body paragraphs after the ask",
+      "claim_ids": [
+        "c132"
+      ],
+      "effect": "supports"
+    },
+    {
+      "fact": "The signatory lines include Elon Musk, CEO of SpaceX, Tesla & Twitter; Andrew Yang; and Gary Marcus followed by New York University, AI researcher, Professor Emeritus.",
+      "source_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "locator": "Signatories",
+      "claim_ids": [
+        "c4",
+        "c35",
+        "c131",
+        "c132"
+      ],
+      "effect": "supports",
+      "note": "Andrew Yang and Elon Musk are printed signatories. Gary Marcus is listed as a signatory and as Professor Emeritus at New York University. The signer count is a separate figure."
+    },
+    {
+      "fact": "The Signatures figure printed on this retrieval is 33705. The page does not print about a thousand.",
+      "source_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "locator": "Signatures",
+      "claim_ids": [
+        "c131"
+      ],
+      "effect": "contradicts",
+      "note": "The figure is not labeled with the hearing date. article:modified_time is 2025-06-04T12:34:02+00:00. Published remains 22 March, 2023."
+    },
+    {
+      "fact": "The letter page does not print the number 27000, the word gpt5, or a sentence that a signer took the letter spiritually rather than literally.",
+      "source_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "locator": "Letter text and Signatures",
+      "claim_ids": [
+        "c132",
+        "c133"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "fact": "The system card title is GPT-4 System Card, OpenAI. It prints: Since it finished training in August of 2022, we have been evaluating, adversarially testing, and iteratively improving the model and the system-level mitigations around it. It also prints that internal adversarial testing of GPT-4-launch was conducted on March 10, 2023.",
+      "source_url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "locator": "1 Introduction and the adversarial-testing sentence",
+      "claim_ids": [
+        "c31"
+      ],
+      "effect": "supports",
+      "note": "The card does not print more than 6 months as the evaluation length and does not print the phrase dangerous capability testing. The only six months sentence on the card is a forecaster prediction that delaying deployment of GPT-4 by a further six months would reduce acceleration risk. That sentence is not the evaluation-duration claim."
+    },
+    {
+      "fact": "The system card prints: We've decreased the models tendency to respond to requests for disallowed content by 82% compared to GPT-3.5. On disallowed prompts, the incorrect behavior rate is 1 for gpt-4, 4.5 for gpt-3.5-turbo, and 22.5 for text-davinci-003. On TruthfulQA, gpt-4 RLHF accuracy is 59.6 and gpt-3.5-turbo RLHF accuracy is 47.3.",
+      "source_url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "locator": "Model mitigations, Figure 7, and the TruthfulQA table",
+      "claim_ids": [
+        "c32"
+      ],
+      "effect": "supports",
+      "note": "The card does not print hopefully or any other widely deployed model of similar capability. The comparisons are to earlier OpenAI models, including GPT-3.5."
+    },
+    {
+      "fact": "The system card does not print goes quite wrong, a statement that a next model is or is not in training, the Iceland partnership, a 30-day API retention rule, or a ChatGPT training opt-out.",
+      "source_url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "locator": "Full PDF text",
+      "claim_ids": [
+        "c66",
+        "c101",
+        "c114",
+        "c125",
+        "c136"
+      ],
+      "effect": "leaves_open"
+    }
+  ],
+  "claim_effects": [
+    {
+      "source_url": "https://www.youtube.com/watch?v=9HbwG4_aKgs",
+      "supports": [
+        "c1",
+        "c24"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c2",
+        "c3",
+        "c4",
+        "c10",
+        "c25",
+        "c31",
+        "c32",
+        "c33",
+        "c35",
+        "c39",
+        "c66",
+        "c68",
+        "c76",
+        "c114",
+        "c125",
+        "c131",
+        "c132",
+        "c136",
+        "c148",
+        "c149",
+        "c150"
+      ]
+    },
+    {
+      "source_url": "https://www.judiciary.senate.gov/committee-activity/hearings/oversight-of-ai-rules-for-artificial-intelligence",
+      "supports": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c24",
+        "c25"
+      ],
+      "contradicts": [
+        "c3",
+        "c25"
+      ],
+      "leaves_open": [
+        "c6",
+        "c8",
+        "c10",
+        "c19",
+        "c148",
+        "c149"
+      ]
+    },
+    {
+      "source_url": "https://www.judiciary.senate.gov/download/2023-05-16-testimony-altman",
+      "supports": [
+        "c24",
+        "c25",
+        "c31",
+        "c32",
+        "c33",
+        "c114",
+        "c125"
+      ],
+      "contradicts": [
+        "c25"
+      ],
+      "leaves_open": [
+        "c66",
+        "c101",
+        "c125",
+        "c136"
+      ]
+    },
+    {
+      "source_url": "https://futureoflife.org/open-letter/pause-giant-ai-experiments/",
+      "supports": [
+        "c4",
+        "c35",
+        "c131",
+        "c132",
+        "c133"
+      ],
+      "contradicts": [
+        "c131"
+      ],
+      "leaves_open": [
+        "c132",
+        "c133"
+      ]
+    },
+    {
+      "source_url": "https://cdn.openai.com/papers/gpt-4-system-card.pdf",
+      "supports": [
+        "c31",
+        "c32"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c66",
+        "c101",
+        "c114",
+        "c125",
+        "c136"
+      ]
+    }
+  ]
+}
