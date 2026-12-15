@@ -1,0 +1,200 @@
+{
+  "video_id": "jxSPx1bfl2M",
+  "oldest_first_index": 52,
+  "published_on": "2023-05-15",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-05-15T09:51:55-07:00. The visible Uploaded at line is 2023-05-15. The visible Published at line is empty. Storage created_at was not used.",
+  "watch_title": "How To Install PrivateGPT - Chat With PDF, TXT, and CSV Files Privately! (Quick Setup Guide)",
+  "title_matches_order_file": true,
+  "channel": "Matthew Berman",
+  "length_visible": "05:11",
+  "duration_metadata": "PT5M12S",
+  "length_note": "The visible Length line is 05:11. Schema.org duration on the same page is PT5M12S. Category is Science & Technology, also the genre metadata. At retrieval the page showed 466520 views and 13720 likes. Those counts are the page at retrieval, not the counts on 2023-05-15. No chapters section appeared before the transcript heading. The transcript block was omitted from the capture.",
+  "queries": [
+    "ggml-gpt4all-j-v1.3-groovy.bin privateGPT source_documents example.env"
+  ],
+  "search_count": 1,
+  "tavily_error": {
+    "http_status": 432,
+    "message": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "on_query": "ggml-gpt4all-j-v1.3-groovy.bin privateGPT source_documents example.env"
+  },
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=jxSPx1bfl2M",
+      "final_url": "https://www.youtube.com/watch?v=jxSPx1bfl2M",
+      "role": "watch_page",
+      "capture": "captures/youtube-jxSPx1bfl2M.md",
+      "sha256": "c6bc304658d4ce41842d21151c22bdf993b78c7989ee439961d814376f57a643",
+      "capture_note": "HTTP 200. Title, channel, Uploaded at, empty Published at, length, category, views, likes, and description kept. No chapters section. Transcript block removed before save.",
+      "http_status": 200
+    },
+    {
+      "url": "https://github.com/imartinez/privateGPT",
+      "final_url": "https://github.com/zylon-ai/private-gpt",
+      "role": "repository_readme",
+      "capture": "captures/github-zylon-ai-private-gpt-readme.md",
+      "sha256": "10c17ad3d47cf40fad0bf57b2a5ed7fa5fa1f7fb1ed87682d9f457588948ba86",
+      "capture_note": "HTTP 200. Description link redirected from imartinez/privateGPT to zylon-ai/private-gpt. Main content is the live README, which describes a rebuilt product rather than the 2023 install.",
+      "http_status": 200
+    },
+    {
+      "url": "https://colab.research.google.com/drive/1S8J-Rj4CwYkG-eQecu-a1KK-sBOevdmh",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https://colab.research.google.com/drive/1S8J-Rj4CwYkG-eQecu-a1KK-sBOevdmh&hl=en&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S991577937:1797308550000468",
+      "role": "description_colab_notebook",
+      "capture": "captures/colab-privategpt-signin.md",
+      "sha256": "d7ec320357ca0cb10583f2b685838f34ebc47459c5e50a47372e56a7edb96f75",
+      "capture_note": "HTTP 200 on a Google account sign-in page. The Colab notebook body was not returned.",
+      "http_status": 200
+    },
+    {
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "final_url": "https://github.com/nomic-ai/gpt4all",
+      "role": "model_repository_readme",
+      "capture": "captures/github-nomic-ai-gpt4all-readme.md",
+      "sha256": "86a1f5f82826691036c7d0f88796d2757a1d844f33114828d2f299cf170fcbea",
+      "capture_note": "HTTP 200. Live GPT4All README linked from the watch-page description. Release history on the page starts 2023-06-28, after the upload.",
+      "http_status": 200
+    },
+    {
+      "url": "https://github.com/nomic-ai/gpt4all/tree/cef74c2be20f5b697055d5b8b506861c7b997fab/gpt4all-api",
+      "final_url": "https://github.com/nomic-ai/gpt4all/tree/cef74c2be20f5b697055d5b8b506861c7b997fab/gpt4all-api",
+      "role": "model_api_snapshot",
+      "capture": "captures/github-nomic-ai-gpt4all-api-cef74c2.md",
+      "sha256": "e244a7ad9c0a928d0d4577aaeb5eeab1a5a5dd13753bd4f87a8ec6bd68e4b2bd",
+      "capture_note": "HTTP 200. Exact tree URL linked from the live GPT4All README, which dates that API launch to 2023-06-28.",
+      "http_status": 200
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [
+    {
+      "url": "https://colab.research.google.com/drive/1S8J-Rj4CwYkG-eQecu-a1KK-sBOevdmh",
+      "final_url": "https://accounts.google.com/v3/signin/identifier?authuser=0&continue=https://colab.research.google.com/drive/1S8J-Rj4CwYkG-eQecu-a1KK-sBOevdmh&hl=en&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S991577937:1797308550000468",
+      "http_status": 200,
+      "reason": "The description links this Colab notebook. The scrape redirected to a Google sign-in page and did not return the notebook."
+    }
+  ],
+  "not_opened": [
+    {
+      "url": "https://forwardfuture.ai/",
+      "why": "Description newsletter link. Not an install primary page."
+    },
+    {
+      "url": "https://www.youtube.com/@matthew_berman",
+      "why": "Channel link. Not opened."
+    },
+    {
+      "url": "https://twitter.com/matthewberman",
+      "why": "Description social link. Not opened."
+    },
+    {
+      "url": "https://discord.gg/xxysSXBxFW",
+      "why": "Description Discord link. Not opened."
+    },
+    {
+      "url": "https://patreon.com/MatthewBerman",
+      "why": "Description Patreon link. Not opened."
+    },
+    {
+      "url": "https://bit.ly/44TC45V",
+      "why": "Description sponsorship link. Not opened."
+    }
+  ],
+  "discovery_note": "The watch-page description links https://github.com/imartinez/privateGPT, https://github.com/nomic-ai/gpt4all, and a Colab notebook. The first open was the watch page. The repository URL redirected to https://github.com/zylon-ai/private-gpt. That live README says the 2023 project was an offline document-chat script and that PrivateGPT 1.0 was rebuilt. It does not name the two captioned model files, a license identifier, an ingest database product, or a State of the Union sample. The Colab link returned a Google sign-in page. One Tavily search for the historical model filename returned HTTP 432, so no further searches were sent and no search snippet was used as a fact. The GPT4All README was opened because the description links it. It does not name version 1.3 groovy. It does link a tree the same page dates to 2023-06-28, and that tree was the fifth open. That snapshot uses the model id gpt4all-j-v1.3-groovy. It does not give a ggml .bin filename or a Q4_0.bin filename. No opened page is a GitHub trending leaderboard for 2023-05-15. Docs pages linked from the live READMEs were left unopened so the fifth open could be that dated model snapshot.",
+  "claim_support": {
+    "supports": [
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "c8",
+      "c9",
+      "c10",
+      "c26",
+      "c32",
+      "c47",
+      "c51"
+    ],
+    "contradicts": [
+      "c20",
+      "c22",
+      "c25",
+      "c29",
+      "c30",
+      "c34",
+      "c40"
+    ],
+    "leaves_open": [
+      "c1",
+      "c2",
+      "c11",
+      "c12",
+      "c13",
+      "c14",
+      "c15",
+      "c16",
+      "c17",
+      "c18",
+      "c19",
+      "c21",
+      "c23",
+      "c24",
+      "c27",
+      "c28",
+      "c31",
+      "c33",
+      "c35",
+      "c36",
+      "c37",
+      "c38",
+      "c39",
+      "c41",
+      "c42",
+      "c43",
+      "c44",
+      "c45",
+      "c46",
+      "c48",
+      "c49",
+      "c50",
+      "c52",
+      "c53"
+    ],
+    "contradicts_note": "c20, c22, c25, c29, c30, c34, and c40 differ from the live zylon-ai/private-gpt README retrieved for this pass. That page says the 2023 script was rebuilt. It is not a snapshot dated 2023-05-15, so these mismatches do not by themselves falsify the install he described on the upload date. No May 2023 privateGPT README was opened.",
+    "supports_note": "c26 is supported only as the model id gpt4all-j-v1.3-groovy on a GPT4All page the live README dates to 2023-06-28. That page does not contain the caption's ggml prefix or a .bin filename. c6 is the word open-source, not a license identifier. c47 is the description Discord link, not the claim that it had just launched. c51 settles the watch title and published_on; the caption file itself still has no date."
+  },
+  "page_facts": [
+    {
+      "id": "pf1",
+      "source": "https://www.youtube.com/watch?v=jxSPx1bfl2M",
+      "fact": "Title is How To Install PrivateGPT - Chat With PDF, TXT, and CSV Files Privately! (Quick Setup Guide), which matches the order-file title, including the spellings PrivateGPT and TXT. Channel is Matthew Berman. datePublished and uploadDate are 2023-05-15T09:51:55-07:00. Visible Uploaded at is 2023-05-15 and the Published at line is empty. Visible length is 05:11; duration metadata is PT5M12S. Category is Science & Technology. Retrieval-time counts are 466520 views and 13720 likes. No chapters were in the scrape."
+    },
+    {
+      "id": "pf2",
+      "source": "https://www.youtube.com/watch?v=jxSPx1bfl2M",
+      "fact": "The description says the video shows how to install PrivateGPT to chat with documents (PDF, TXT, and CSV) completely locally, securely, privately, and open-source. It says PrivateGPT is the top trending github repo right now and that it uses GPT4All to power the chat. Page spelling is PrivateGPT, TXT, and GPT4All. The caption spelling private GPT and the split phrase GPT for all are not the description's spelling. The description links https://github.com/imartinez/privateGPT, https://github.com/nomic-ai/gpt4all, a Colab notebook, and https://discord.gg/xxysSXBxFW. It does not state a license identifier, a price, an API key, a database product, or model filenames. The trending sentence is the uploader's description, not a GitHub trending leaderboard."
+    },
+    {
+      "id": "pf3",
+      "source": "https://github.com/zylon-ai/private-gpt",
+      "fact": "Requested URL https://github.com/imartinez/privateGPT resolved to https://github.com/zylon-ai/private-gpt. The live README title describes a complete API layer for private AI applications on local models. It says PrivateGPT started as a 2023 proof of concept, a script to chat with documents fully offline with no data leaving the machine, that it went viral, crossed 50K stars, and was one of the most-watched AI repos of that year, and that PrivateGPT 1.0 was rebuilt from the ground up. It does not say the project was the number one trending repo on 2023-05-15, and it gives no star count for that date. The 50K figure is on this later page. The page does not give a last-updated date. Its install is brew install private-gpt or a uv install of private-gpt[core], then private-gpt serve with OPENAI_API_BASE and OPENAI_EMBEDDING_API_BASE. The models it names are qwen3.5:35b (about 24 GB) and mxbai-embed-large (about 670 MB). It does not name ggml, version 1.3 groovy, Q4_0.bin, GPT4All, example.env, requirements.txt, ingest.py, privateGPT.py, a models folder, Source documents, or a State of the Union file. It says open-source and does not state a license identifier, a dollar price, or the string API key. It names database access and built-in database querying without naming Chroma, FAISS, or LanceDB. It says the project is maintained by Zylon. A Book a demo link has no price. Its Discord invite is https://discord.gg/F8KCFeZbkx, a different invite from the watch-page description. Sidebar license badges would not be in this main-content capture."
+    },
+    {
+      "id": "pf4",
+      "source": "https://github.com/nomic-ai/gpt4all",
+      "fact": "The README says GPT4All runs large language models privately on everyday desktops and laptops, and that no API calls or GPUs are required. The opened markdown does not contain the word commercial and does not state a license identifier or a price. The Python example loads Meta-Llama-3-8B-Instruct.Q4_0.gguf and the comment says that file is 4.66GB. That filename uses Q4_0 and the extension gguf. The page does not contain Q4_0.bin, ggml, groovy, v1.3, or gpt4all-j. Release lines are dated 2024-07-02, 2023-10-19, 2023-09-18, July 2023, and 2023-06-28, all after 2023-05-15, and the page mentions DeepSeek R1. The 2023-06-28 line links the gpt4all-api tree at commit cef74c2. A citation names Yuvanesh Anand, Zach Nussbaum, Brandon Duderstadt, Benjamin Schmidt, and Andriy Mulyar, title GPT4All: Training an Assistant-style Chatbot with Large Scale Data Distillation from GPT-3.5-Turbo, year 2023, publisher GitHub. Weaviate is listed as an integration, not as the privateGPT ingest database. The Python install line is pip install gpt4all."
+    },
+    {
+      "id": "pf5",
+      "source": "https://github.com/nomic-ai/gpt4all/tree/cef74c2be20f5b697055d5b8b506861c7b997fab/gpt4all-api",
+      "fact": "This is the tree the live GPT4All README dates to the 2023-06-28 API launch, after 2023-05-15. The inference example sets model to the string gpt4all-j-v1.3-groovy. Page spelling is gpt4all-j-v1.3-groovy. The page does not contain ggml, a .bin suffix, or Q4_0. It says to edit the .env file and mentions requirements.txt as the dependency file for that API image. Those are this API snapshot's files, not a privateGPT example.nf rename and not a privateGPT pip line. It sets openai.api_key to the phrase not needed for a local LLM. It states no license identifier, no price, and no State of the Union file. It does not show the Russia, Ukraine, or NATO passage."
+    },
+    {
+      "id": "pf6",
+      "source": "opened pages collectively",
+      "fact": "Still unresolved from primary pages: the exact on-disk names and byte sizes of the two downloads, including whether the first file name begins with ggml and ends in .bin and whether the second file is Q4_0.bin; the privateGPT license identifier; any dollar price; the ingest database product; the sample filename and whether that file contains the passage he reads; whether the project was the number one GitHub trending repo on 2023-05-15; and a personal name for the privateGPT author. The description URL owner slug is imartinez, and the live README says Zylon maintains the project. The caption forms example.nf, Dash R, ingest.pi, privategpt.pi, Source documents, and State of the Union dot text do not appear on the opened pages. The Colab notebook was not read."
+    }
+  ],
+  "parent_note": "The context pass recorded a commercial-use sentence for the GPT4All title. The saved markdown does not contain the word commercial, so that sentence is not a page fact in this bundle."
+}
