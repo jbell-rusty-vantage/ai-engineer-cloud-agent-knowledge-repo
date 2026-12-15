@@ -1,0 +1,31 @@
+{
+  "video_id": "tJFjeMBKbIY",
+  "match_count": 0,
+  "searched": [
+    "knowledge/ledger/videos.jsonl on origin/main at 1b1788b, latest line per video_id. No speakers or organizations entry is Shawn Chan, China Resources Holdings, China Resources, or A.S. Watson. This video_id is absent.",
+    "knowledge/reports/worlds-fair/ committed bundles. No bundle is this speaker or this company.",
+    "Drive catalog.md in artifacts/runs/8be297ae-eb12-46a3-a2a9-1af2b026cc77/catalog.md. The only Shawn Chan and China Resources row is tJFjeMBKbIY, published_on 2026-07-30.",
+    "This video's packet 03-organizations.json. It names China Resources (Holdings) Co., Ltd., Alphabet, Air Canada, and OpenAI. It does not name an earlier video_id. Alphabet, Air Canada, and OpenAI are mentioned-only leads in that packet. The recording does not say those names.",
+    "Google Drive agent-research-bundles, folder id 1EFuPLZd8eokrfXQDczJVDgcMV6BEIzxE. A title search for tJFjeMBKbIY returned the pre-research packet folder 1Etrt30z7A0bL1OAr3qKNGMSuKj9EwZLa, not a transmitted bundle folder.",
+    "Tavily MCP tavily_search and the HTTPS search API. Both returned HTTP 432, with no result URLs."
+  ],
+  "matches": [],
+  "non_matches": [
+    {
+      "kind": "organization",
+      "name": "OpenAI",
+      "division": null,
+      "earlier_video_id": null,
+      "bundle_or_drive_path": "August packet 03-organizations.json",
+      "reason": "The packet lists OpenAI as mentioned-only. The recording does not say OpenAI. A later sanctions opinion names ChatGPT. That is not an earlier World's Fair speaker or company match."
+    },
+    {
+      "kind": "person",
+      "name": "A.S. Watson Group prior role",
+      "division": null,
+      "earlier_video_id": null,
+      "bundle_or_drive_path": "https://ai.engineer/speakers/shawn-chan",
+      "reason": "The speaker page names a previous employer. No ledger line is A.S. Watson or CK Hutchison, and the recording does not mention that role."
+    }
+  ]
+}

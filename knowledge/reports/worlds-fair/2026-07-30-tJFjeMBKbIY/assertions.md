@@ -1,0 +1,27 @@
+# Assertions
+
+- `c1` is `asserted` from `s2` and `s3`. Catalog publication and the YouTube upload date are both 2026-07-30.
+- `c2` is `asserted` from `s1`. Storage time is not `published_on`.
+- `c3` is `asserted` from `s1`. The named companies and the term RAG are absent from the recording.
+- `c4` is `asserted` from `s1`, the biography and the not-a-builder sentence.
+- `c5` is `asserted` from `s4`, the affiliation line and the fund sentence.
+- `c6` is `asserted` from `s3`, the description's speaker-info line. The LinkedIn page was not opened.
+- `c7` is `asserted` from `s5` and `s3`. The durations differ by one second.
+- `c8` is `asserted` from `s1`, the five demands.
+- `c9` is `asserted` from `s5`, Five requirements before a live deal.
+- `c10` is `asserted` as what the recording says. It is not a finding that the sentence was the sole cause.
+- `c11` is `asserted` from `s8`, with the talk page's link on `s5`.
+- `c12` is `asserted` from `s7`. Nine percent and the VLT date are Reuters, not the recording.
+- `c13` is `asserted` from `s1`. Zillow is not spoken.
+- `c14` is `asserted` from `s9`.
+- `c15` is `asserted` from `s10`. $405 million is not the spoken half billion.
+- `c16` is `asserted` from `s1`.
+- `c17` is `asserted` from `s11`, finding 36 and the penalty order.
+- `c18` is `contested`. The recording and finding 47 do not place the reality-check prompt at the same time.
+- `c19` is `asserted` from `s1`. The recording says the bereavement policy did not exist. The tribunal's different finding is `c20`.
+- `c20` is `asserted` from `s12`. Bereavement fares exist on that page. The ordered payment is $812.02.
+- `c21` is `insufficient`. The resources list and the developer-index search did not yield a repository or an arXiv id.
+- `c22` is `insufficient`. No package was named, so Context7 was not called.
+- `c23` is `asserted` from `s1` and `s5`.
+- `c24` is `asserted` from `s6`, `s4`, and `s1`. The fund is the division. The holding company's other operations are not the talk.
+- `c25` is `asserted` from `s1`, the click-through sentence and the sign-off.
