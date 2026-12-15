@@ -1,0 +1,407 @@
+{
+  "video_id": "PnMkZGf-ZYk",
+  "oldest_first_index": 53,
+  "published_on": "2023-05-16",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-05-16T08:40:05-07:00. The scraped body shows Uploaded at 2023-05-16 and an empty Published at line. published_on is the date portion of datePublished. The announcement's visible date May 5, 2023 and article:published_time Fri, 05/05/2023 - 11:57 are the post date, not the video publication date. Storage created_at was not used.",
+  "watch_title": "MPT-7B - The New KING of Open-Source LLMs",
+  "title_matches_order_file": true,
+  "channel": "Matthew Berman",
+  "length_visible": "11:07",
+  "duration_metadata": "PT11M8S",
+  "length_note": "The scraped body shows Length 11:07. Page metadata duration is PT11M8S. Those readings differ by one second.",
+  "queries": [
+    "MosaicML MPT-7B announcement blog mosaicml.com/blog/mpt-7b"
+  ],
+  "search_count": 1,
+  "tavily_error": {
+    "http_status": 432,
+    "query": "MosaicML MPT-7B announcement blog mosaicml.com/blog/mpt-7b",
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search"
+  },
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=PnMkZGf-ZYk",
+      "final_url": "https://www.youtube.com/watch?v=PnMkZGf-ZYk",
+      "role": "watch-page",
+      "capture_path": "captures/youtube-watch-PnMkZGf-ZYk.md",
+      "sha256": "bacfca6324ff09941f89f733ea6eef795bfaae9a67498e7a51dc6760a8915c3f",
+      "capture_note": "HTTP 200. Transcript section removed. Kept title, channel, Uploaded at, empty Published at, length, metadata duration, category, views, likes, and description.",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.mosaicml.com/blog/mpt-7b",
+      "final_url": "https://www.databricks.com/blog/mpt-7b",
+      "role": "announcement",
+      "capture_path": "captures/databricks-blog-mpt-7b.md",
+      "sha256": "5e05917f09e4c8b3e18e52eee2d52607a8827d7cd5d4f0567c314577641845c9",
+      "capture_note": "HTTP 200. Description link https://www.mosaicml.com/blog/mpt-7b resolved to https://www.databricks.com/blog/mpt-7b. Visible date May 5, 2023. article:published_time Fri, 05/05/2023 - 11:57. Base64 images removed from the capture.",
+      "http_status": 200
+    },
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-7b",
+      "final_url": "https://huggingface.co/mosaicml/mpt-7b",
+      "role": "model-card",
+      "capture_path": "captures/huggingface-mpt-7b.md",
+      "sha256": "36c009f018312f2f6e9522008fdc4e1fe0df0fa855c07158abf05a41905b1fe4",
+      "capture_note": "Failed open. HTTP 401 Unauthorized. Body title is 404 \u2013 Hugging Face and the text says the page cannot be found. Not replaced.",
+      "http_status": 401
+    },
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-7b-storywriter",
+      "final_url": "https://huggingface.co/mosaicml/mpt-7b-storywriter",
+      "role": "storywriter-model-card",
+      "capture_path": "captures/huggingface-mpt-7b-storywriter.md",
+      "sha256": "c16b401fe0878d8f5f6b96024ce0355c38ae0e3d5eb002c2c84c9470ac507449",
+      "capture_note": "Failed open. HTTP 401 Unauthorized. Body title is 404 \u2013 Hugging Face and the text says the page cannot be found. Not replaced. License and 65k for this checkpoint were read from the announcement, not from this card.",
+      "http_status": 401
+    },
+    {
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "final_url": "https://github.com/nomic-ai/gpt4all",
+      "role": "gpt4all-repository",
+      "capture_path": "captures/github-nomic-ai-gpt4all.md",
+      "sha256": "cbf1dec137f804f6ccee74c3f5de69d954f5d74dd4153552f234beb0592d84f6",
+      "capture_note": "HTTP 200. Current README does not list MPT-7B chat or mpt-7b instruct. It states a 4.66GB download for Meta-Llama-3-8B-Instruct.Q4_0.gguf.",
+      "http_status": 200
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-7b",
+      "http_status": 401,
+      "reason": "Unauthorized response whose body is a Hugging Face 404 page."
+    },
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-7b-storywriter",
+      "http_status": 401,
+      "reason": "Unauthorized response whose body is a Hugging Face 404 page."
+    }
+  ],
+  "not_opened": [
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-7b-instruct",
+      "why": "Linked from the watch description and the announcement. Open budget was already used on the base card, the story-writer card, and the GPT4All repository."
+    },
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-7b-chat",
+      "why": "Linked from the watch description and the announcement. Not opened. The announcement already states its license as CC-By-NC-SA-4.0 (non-commercial use only)."
+    },
+    {
+      "url": "https://huggingface.co/spaces/mosaicml/mpt-7b-instruct",
+      "why": "Announcement online-demo link. It is the instruct Space, not a story-writer Space. Not opened."
+    },
+    {
+      "url": "https://huggingface.co/spaces/mosaicml/mpt-7b-chat",
+      "why": "Announcement online-demo link. It is the chat Space, not a story-writer Space. Not opened."
+    },
+    {
+      "url": "https://huggingface.co/mosaicml#spaces",
+      "why": "Linked from the announcement. Not a story-writer Space URL. Not opened."
+    },
+    {
+      "url": "https://github.com/mosaicml/llm-foundry",
+      "why": "Linked from the announcement as training code. Outside the remaining open slots."
+    }
+  ],
+  "support": {
+    "supports": [
+      {
+        "id": "watch-description",
+        "claim_ids": [
+          "c3",
+          "c5"
+        ],
+        "urls": [
+          "https://www.youtube.com/watch?v=PnMkZGf-ZYk"
+        ],
+        "note": "Description says: 'Many people are calling this the best open-source model out there currently.' Links include 'Blog Announcement - https://www.mosaicml.com/blog/mpt-7b'. The description spells the lab 'MosiacML'."
+      },
+      {
+        "id": "four-models",
+        "claim_ids": [
+          "c2",
+          "c16",
+          "c17",
+          "c18"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Page: 'For inspiration, we are also releasing three finetuned models in addition to the base MPT-7B: MPT-7B-Instruct, MPT-7B-Chat, and MPT-7B-StoryWriter-65k+' and 'our four new models.' Instruct is 'a model for short-form instruction following' built by finetuning MPT-7B. Chat is 'a chatbot-like model for dialogue generation.' The page does not use the phrase 'performs really well.'"
+      },
+      {
+        "id": "training-cost",
+        "claim_ids": [
+          "c8",
+          "c12",
+          "c15"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Lead: 'MPT-7B is a transformer trained from scratch on 1T tokens of text and code.' Later: '1 trillion tokens.' Lead: 'trained on the MosaicML platform in 9.5 days with zero human intervention at a cost of ~$200k.' Base card on the page: 'a decoder-style transformer with 6.7B parameters.' Release line: 'Now you can train, finetune, and deploy your own private MPT models, either starting from one of our checkpoints or training from scratch.' The page writes MosaicML and 6.7B parameters; the model name on the page is MPT-7B."
+      },
+      {
+        "id": "commercial-lead",
+        "claim_ids": [
+          "c9",
+          "c10"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Lead: 'It is open source, available for commercial use.' Series bullet: 'Licensed for commercial use (unlike LLaMA).' Base and StoryWriter licenses on the page: Apache-2.0. Instruct: 'License: CC-By-SA-3.0' and 'MPT-7B-Instruct, which is commercially usable.' The page writes LLaMA, not Llama. See contradicts for the chat license."
+      },
+      {
+        "id": "storywriter-65k-gatsby",
+        "claim_ids": [
+          "c19",
+          "c21",
+          "c35",
+          "c36",
+          "c97",
+          "c108"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Page name: MPT-7B-StoryWriter-65k+. 'a context length of 65k tokens.' 'designed to read and write stories with super long context lengths.' Finetuned 'on 65k-token excerpts of fiction books contained in the books3 corpus.' Figure 2: 'providing the entire text of The Great Gatsby (about 68k tokens) as input to the model followed by the word \"Epilogue\".' The page does not print 65000 or 65,000, does not say the model answers prompts about ingested stories, and does not say it was trained on articles. It does not judge the epilogue as good."
+      },
+      {
+        "id": "benchmarks-context-chart",
+        "claim_ids": [
+          "c29",
+          "c30",
+          "c32"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Table 1 caption: 'MPT-7B and LLaMA-7B have similar quality across all tasks, and each model scores highest (indicated in red) on 6 out of 12 tasks.' Also: 'matches the quality of LLaMA-7B.' Figure 1 caption: 'The longest context length of any other open-source model is 4k. GPT-4 has a context length of 8k, and another variant of the model has a context length of 32k.' The page does not use 'on par' or 'wipes the floor.'"
+      },
+      {
+        "id": "hf-spaces-demos",
+        "claim_ids": [
+          "c25"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Page releases an 'online demo' for MPT-7B-Instruct at https://huggingface.co/spaces/mosaicml/mpt-7b-instruct and an 'online demo' for MPT-7B-Chat at https://huggingface.co/spaces/mosaicml/mpt-7b-chat. It writes Hugging Face and HuggingFace. It does not say 'in the browser' and it does not link a story-writer Space."
+      },
+      {
+        "id": "gpt4-32k-on-chart",
+        "claim_ids": [
+          "c33"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Figure 1 caption states a GPT-4 context length of 8k and another variant at 32k. That is the chart comparison. The page does not write gpt432k and does not say who has access."
+      }
+    ],
+    "contradicts": [
+      {
+        "id": "chat-not-commercial",
+        "claim_ids": [
+          "c9"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "The same page states for MPT-7B-Chat: 'License: CC-By-NC-SA-4.0 (non-commercial use only).' That contradicts a blanket claim that the models, including the chat model, include commercial use. The lead sentence and the series bullet still say the series is available for commercial use."
+      },
+      {
+        "id": "gpt432k-name",
+        "claim_ids": [
+          "c33"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "The chart caption writes 'GPT-4' and '32k' as separate text, plus an 8k GPT-4 length. It does not write the contiguous name gpt432k."
+      },
+      {
+        "id": "instruct-example-yaml-json",
+        "claim_ids": [
+          "c38"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Figure 3 caption: 'The model properly converts content formatted as YAML into the same content formatted as JSON.' The page does not state the prompt 'convert the following to Json.'"
+      },
+      {
+        "id": "name-forms",
+        "claim_ids": [
+          "c1",
+          "c10",
+          "c25",
+          "c30",
+          "c33",
+          "c99"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b",
+          "https://www.youtube.com/watch?v=PnMkZGf-ZYk"
+        ],
+        "note": "Written forms differ from the caption spellings. Blog and watch metadata use MosaicML; the description spells MosiacML; the caption form is Mosaic ml. The blog writes LLaMA and LLaMA-7B, Hugging Face or HuggingFace, and GPT-4 with 32k. The caption forms are Llama, llama 7B, hugging face, hugging faces, and gpt432k. These are name-form disagreements. Where a support group cites the same sentence, the factual reading is in that support group."
+      }
+    ],
+    "open": [
+      {
+        "id": "caption-file-limits",
+        "claim_ids": [
+          "c4",
+          "c6",
+          "c7",
+          "c11",
+          "c14",
+          "c20",
+          "c24",
+          "c27",
+          "c31",
+          "c34",
+          "c37",
+          "c39",
+          "c41",
+          "c46",
+          "c50",
+          "c57",
+          "c61",
+          "c66",
+          "c77",
+          "c83",
+          "c93",
+          "c101",
+          "c104",
+          "c111",
+          "c113",
+          "c114",
+          "c115",
+          "c116",
+          "c117"
+        ],
+        "urls": [],
+        "note": "These claims are about what the caption file contains or does not contain. None of the opened pages is the caption file. Related page facts, not used as verdicts on these claims: the watch title contains KING; metadata datePublished is 2023-05-16 and the channel name is Matthew Berman; the description contains the blog URL and https://discord.gg/xxysSXBxFW; the blog states Apache-2.0, CC-By-SA-3.0, and CC-By-NC-SA-4.0, states 6.7B parameters for the base, and states '6 out of 12 tasks' plus appendix task names including MMLU and HellaSwag. The blog does not contain ChatGPT or OpenAI."
+      },
+      {
+        "id": "benchmark-names-in-image",
+        "claim_ids": [
+          "c28"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Table 1 is an image. Its caption names LLaMA-7B and 'other open source models.' The extracted text does not name GPT-J, Cerebras, OPT, or StableLM as benchmark rows. StableLM appears in a data-size comparison: '800B for StableLM.' OPT appears as the OPT-175B training logbook, not as a benchmark row. The image was not read, so the named list stays open."
+      },
+      {
+        "id": "chat-demo-prompts",
+        "claim_ids": [
+          "c40",
+          "c42"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "Figure 4 caption: 'using AI to protect endangered wildlife' and 'an implementation of one of them in Python using Keras.' The extracted text does not state migration patterns, 'in real time,' a convolutional network, or animal behavior from video. The screenshot text was not read."
+      },
+      {
+        "id": "gpt4all-sizes",
+        "claim_ids": [
+          "c26",
+          "c44",
+          "c47",
+          "c48",
+          "c51",
+          "c98",
+          "c109"
+        ],
+        "urls": [
+          "https://github.com/nomic-ai/gpt4all"
+        ],
+        "note": "The opened GPT4All README does not name MPT-7B chat, mpt-7b instruct, or a 4.5 GB file. The size it states is 'downloads / loads a 4.66GB LLM' for Meta-Llama-3-8B-Instruct.Q4_0.gguf. The page title says GPT4All is 'Open-source and available for commercial use,' which is about GPT4All, not about MPT. Release history on the page starts at June 28, 2023. That does not establish or refute the May 2023 download list."
+      },
+      {
+        "id": "one-a100-space",
+        "claim_ids": [
+          "c100"
+        ],
+        "urls": [
+          "https://www.databricks.com/blog/mpt-7b"
+        ],
+        "note": "No story-writer Space URL is on the watch page or the announcement. The announcement's A100 lines are training and generation hardware, not a Space running on one A100: '440xA100-40GB,' 'a single node of 8xA100-80GB,' and 'generations as long as 84k tokens on a single node of A100-80GB GPUs.' The two model-card opens failed, so a model card did not settle this."
+      },
+      {
+        "id": "not-on-opened-pages",
+        "claim_ids": [
+          "c1",
+          "c13",
+          "c22",
+          "c23",
+          "c43",
+          "c45",
+          "c49",
+          "c52",
+          "c53",
+          "c54",
+          "c55",
+          "c56",
+          "c58",
+          "c59",
+          "c60",
+          "c62",
+          "c63",
+          "c64",
+          "c65",
+          "c67",
+          "c68",
+          "c69",
+          "c70",
+          "c71",
+          "c72",
+          "c73",
+          "c74",
+          "c75",
+          "c76",
+          "c78",
+          "c79",
+          "c80",
+          "c81",
+          "c82",
+          "c84",
+          "c85",
+          "c86",
+          "c87",
+          "c88",
+          "c89",
+          "c90",
+          "c91",
+          "c92",
+          "c94",
+          "c95",
+          "c96",
+          "c99",
+          "c102",
+          "c103",
+          "c105",
+          "c106",
+          "c107",
+          "c110",
+          "c112"
+        ],
+        "urls": [],
+        "note": "On-camera welcome, rubric results, and local-install steps are not stated by the opened pages. The blog does not compare the ~$200k figure to a ChatGPT training cost; its 'much cheaper' line is the finetunes, 'a few hundred and few thousand dollars,' against the base. The blog says train, finetune, and deploy, and does not say the checkpoints run locally or that StoryWriter is too large for a local machine while the other two are not. The description does not name a GPT4All install video."
+      }
+    ]
+  },
+  "notes": [
+    "Tavily search 1 returned HTTP 432, a plan usage limit. The same query was not retried. Searches 2 through 4 were not sent because a different query could not name a URL under that limit. Search 5 was not sent. The announcement does not name a story-writer Space; it names instruct and chat Spaces.",
+    "Watch page: title matches the order-file title. Uploaded by Matthew Berman (https://www.youtube.com/@matthew_berman). Views 46545. Likes 1265. Category Science & Technology. Description chapters include 0:17 Blog Announcement, 3:21 How To Install MPT-7B Chat & Instruct, and 9:44 MPT-7b StoryWriter 65k+ Test.",
+    "Announcement licenses stated on the opened blog: base Apache-2.0, StoryWriter Apache-2.0, Instruct CC-By-SA-3.0, Chat CC-By-NC-SA-4.0 (non-commercial use only). Base parameter count stated on the blog: 6.7B. Those figures were not confirmed on a Hugging Face model card because both card opens failed.",
+    "Announcement cost line is ~$200k for the base over 9.5 days, with a later pricing note of $2/A100-40GB/hr and $2.50/A100-80GB/hr. Finetunes are described as a few hundred to a few thousand dollars. No ChatGPT training dollar amount is on the page.",
+    "Blog event date May 5, 2023 is earlier than the watch-page publication date 2023-05-16. They are different dates."
+  ]
+}
