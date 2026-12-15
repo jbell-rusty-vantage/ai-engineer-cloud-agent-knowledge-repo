@@ -1,0 +1,146 @@
+{
+  "video_id": "KMR_RBoCa4M",
+  "run_id": "0abff105-6316-43c5-aac0-4b2d02e4106e",
+  "direction": "ai_platforms_developer_tooling",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. These pages do not establish a paper, a case study, revenue, or what the speaker said.",
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded for snowglobe, snowglobe-sdk, and gepa. Search and the gepa context call used the HTTPS API in knowledge/README.md. The key was not written.",
+  "packages": [
+    {
+      "name": "snowglobe",
+      "named_by": "ai_platforms_developer_tooling captures",
+      "pypi_version_named_by_capture": "1.3.1",
+      "install_named_by_capture": "pip install snowglobe",
+      "imports_named_by_capture": "from snowglobe.client import CompletionRequest, CompletionFunctionOutputs",
+      "library_id": null,
+      "library_id_found": false,
+      "query": "Python SDK setup pip install snowglobe CompletionRequest CompletionFunctionOutputs",
+      "version": null,
+      "section": null,
+      "setup_section_found": false,
+      "query_docs_called": false,
+      "note": "HTTPS search for libraryName snowglobe returned HTTP 200 and one result, /guardrails-ai/snowglobe-skills. That id is a Claude Code plugin, not the PyPI project snowglobe 1.3.1. No library id for snowglobe exists in the search response. query-docs was not called. No section was invented. The Guardrails overview URL in the capture returned HTTP 404 and was not used as a Context7 source."
+    },
+    {
+      "name": "snowglobe-sdk",
+      "named_by": "ai_platforms_developer_tooling captures",
+      "pypi_version_named_by_capture": "0.2.6",
+      "install_named_by_capture": "pip install snowglobe-sdk",
+      "library_id": null,
+      "library_id_found": false,
+      "query": "Python SDK setup pip install snowglobe-sdk",
+      "version": null,
+      "section": null,
+      "setup_section_found": false,
+      "query_docs_called": false,
+      "note": "HTTPS search for libraryName snowglobe-sdk returned HTTP 200. No result id is snowglobe-sdk or guardrails-ai/snowglobe-sdk. query-docs was not called. No section was invented. The GitHub URL guardrails-ai/snowglobe-sdk in the capture returned HTTP 404 and was not used as a Context7 source."
+    },
+    {
+      "name": "gepa",
+      "named_by": "agent_architecture_harnesses captures",
+      "repository": "gepa-ai/gepa",
+      "install_named_by_capture": "pip install gepa",
+      "talk_claim": false,
+      "library_id": "/gepa-ai/gepa",
+      "library_id_found": true,
+      "query": "pip install gepa setup and configuration for simple prompt optimization",
+      "version": "main",
+      "version_note": "The context response cites blob/main on every source URL and does not name a release. Search listed indexed versions v0.1.4 and v0.0.27. Those tags were not requested and were not served. The capture does not name a gepa release.",
+      "section": "Install GEPA via pip",
+      "locator": "https://github.com/gepa-ai/gepa/blob/main/README.md",
+      "setup_section_found": true,
+      "setup_excerpt": "Install the gepa package from PyPI. For the latest main branch, use the git+https URL.\n\n```bash\npip install gepa\n```",
+      "setup_excerpt_limit": "The install section names a git+https URL and does not print that URL. The only command in the section is pip install gepa.",
+      "configuration_section": "Quick Start > Simple Prompt Optimization",
+      "configuration_locator": "https://github.com/gepa-ai/gepa/blob/main/README.md",
+      "configuration_excerpt": "Optimize a system prompt for math problems from the AIME benchmark in a few lines of code ([full tutorial](https://dspy.ai/tutorials/gepa_aime/)):\n\n```python\nimport gepa\n\ntrainset, valset, _ = gepa.examples.aime.init_dataset()\n\nseed_prompt = {\n    \"system_prompt\": \"You are a helpful assistant. Answer the question. \"\n                     \"Put your final answer in the format '### <answer>'\"\n}\n\nresult = gepa.optimize(\n    seed_candidate=seed_prompt,\n    trainset=trainset,\n    valset=valset,\n    task_lm=\"openai/gpt-4.1-mini\",\n    max_metric_calls=150,\n    reflection_lm=\"openai/gpt-5\",\n)\n\nprint(\"Optimized prompt:\", result.best_candidate['system_prompt'])\n```\n\n**Result:** GPT-4.1 Mini goes from 46.6% → 56.6% on AIME 2025 (+10 percentage points).",
+      "configuration_note": "Configuration text is from Quick Start > Simple Prompt Optimization, a different heading in the same response. It is not part of Install GEPA via pip. The AIME percentage is documentation text in that section. Context7 does not establish it as a paper, a case study, revenue, or what the speaker said. GEPA is the harness direction's named library. This lookup does not claim the talk said GEPA.",
+      "query_docs_called": true,
+      "also_returned": [
+        {
+          "section": "Simple Prompt Optimization with GEPA",
+          "locator": "https://github.com/gepa-ai/gepa/blob/main/README.md",
+          "note": "Same optimize example as Quick Start > Simple Prompt Optimization. Not the section a snippet should copy."
+        },
+        {
+          "section": "Optimize with DefaultAdapter",
+          "locator": "https://github.com/gepa-ai/gepa/blob/main/docs/docs/guides/quickstart.md",
+          "note": "A different quickstart file. Not the section a snippet should copy."
+        },
+        {
+          "section": "Conclusion & Getting Started",
+          "locator": "https://github.com/gepa-ai/gepa/blob/main/docs/docs/blog/posts/2026-02-18-introducing-optimize-anything/index.md",
+          "note": "A blog post that also contains pip install gepa. Not the section a snippet should copy."
+        }
+      ]
+    }
+  ],
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraries": ["snowglobe", "snowglobe-sdk", "gepa"],
+      "result": "Monthly quota exceeded",
+      "query_docs_called": false
+    },
+    "https": {
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "context_endpoint": "https://context7.com/api/v2/context",
+      "type": "txt",
+      "tokens": 2500,
+      "search_http_status": 200,
+      "context_http_status": 200,
+      "context_library_id": "/gepa-ai/gepa",
+      "version_parameter": null
+    }
+  },
+  "not_selected": [
+    {
+      "searched_as": "snowglobe",
+      "library_id": "/guardrails-ai/snowglobe-skills",
+      "title": "Snowglobe Skills",
+      "reason": "Claude Code plugin. Not the PyPI project snowglobe. Not queried."
+    },
+    {
+      "searched_as": "snowglobe-sdk",
+      "library_id": "/guardrails-ai/snowglobe-skills",
+      "title": "Snowglobe Skills",
+      "reason": "Not the PyPI project snowglobe-sdk. Not queried."
+    },
+    {
+      "searched_as": "snowglobe-sdk",
+      "library_id": "/websites/ai-sdk_dev",
+      "title": "AI SDK",
+      "reason": "Unrelated SDK. Not queried."
+    },
+    {
+      "searched_as": "snowglobe-sdk",
+      "library_id": "/dotnet/sdk",
+      "title": ".NET SDK",
+      "reason": "Unrelated SDK. Not queried."
+    },
+    {
+      "searched_as": "snowglobe-sdk",
+      "library_id": "/vercel/sdk",
+      "title": "Vercel SDK",
+      "reason": "Unrelated SDK. Not queried."
+    },
+    {
+      "searched_as": "snowglobe-sdk",
+      "library_id": "/microsoft/teams-sdk",
+      "title": "Teams SDK",
+      "reason": "Unrelated SDK. Not queried."
+    },
+    {
+      "searched_as": "gepa",
+      "library_id": "/websites/gepa-ai_github_io_gepa",
+      "title": "GEPA",
+      "reason": "Docs site for the same project. The capture names repo gepa-ai/gepa, which resolved and was queried."
+    },
+    {
+      "searched_as": "gepa",
+      "library_id": "/websites/gepa-ai_github_io_gepa_guides",
+      "title": "GEPA",
+      "reason": "Guides site. Not queried. The repository id was queried instead."
+    }
+  ]
+}
