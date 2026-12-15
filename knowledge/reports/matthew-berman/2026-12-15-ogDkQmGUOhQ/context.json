@@ -1,0 +1,74 @@
+{
+  "video_id": "ogDkQmGUOhQ",
+  "oldest_first_index": 49,
+  "published_on": "2023-05-09",
+  "published_on_basis": "Watch-page datePublished and uploadDate are 2023-05-09T07:35:49-07:00, which is 2023-05-09T14:35:49Z. The UTC calendar date matches 2023-05-09. The visible Uploaded at line is 2023-05-09. The visible Published at line is blank.",
+  "watch_title": "NEW GPT4All \"Snoozy\" - Don't Sleep On The Best Local LLM",
+  "channel": "Matthew Berman",
+  "queries": [
+    "GPT4All Snoozy Nomic model announcement",
+    "GPT4All Snoozy model card size license base model",
+    "GPT4All optional share conversation history chat logs RLHF",
+    "GPT4All models Vicuna WizardLM StableVicuna GPT4All-J download list",
+    "GPT4All-J Nomic AI Apache-2 release date"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=ogDkQmGUOhQ",
+      "role": "watch page: title, channel, publish date, description",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "98c112edfdf89356e15bce2df05887cda83e33d12784ddddc8ce0e57c155393a",
+      "capture_note": "Saved capture stops before the watch-page transcript block and keeps the scrape metadata fields used for published_on and duration."
+    },
+    {
+      "url": "https://github.com/nomic-ai/gpt4all",
+      "role": "GPT4All repository linked from the description",
+      "capture": "captures/gpt4all-readme.md",
+      "sha256": "d2b6a91da37cc7e0f3e5c404d87f32d06db73d1a46a16622c465e03b9bd287f9",
+      "capture_note": "Retrieved README includes a DeepSeek R1 line and a release history that starts on June 28th, 2023. It does not name Snoozy."
+    },
+    {
+      "url": "https://www.nomic.ai/blog/tag/gpt4all",
+      "role": "blog tag linked from the README",
+      "capture": "captures/nomic-blog.md",
+      "sha256": "abb60212c4d21f31f3c33e38a824149167bf14d3c71ad66371ebf43bd90ef669",
+      "capture_note": "HTTP 404. The returned page does not mention GPT4All or Snoozy."
+    },
+    {
+      "url": "https://huggingface.co/nomic-ai/gpt4all-13b-snoozy",
+      "role": "Nomic model card for the Snoozy name in the summary",
+      "capture": "captures/snoozy-card.md",
+      "sha256": "03e1f6995e85e3b5beb2229223df25c53655d0446658c12b4ec6cd33919837ac",
+      "capture_note": "Saved capture keeps the model-card heading through the results table. The page also showed Hugging Face jobs prompts that were not used as claims."
+    },
+    {
+      "url": "https://gpt4all.io/models/models2.json",
+      "role": "current GPT4All model manifest for a Snoozy file size and the model list",
+      "capture": "captures/models2.json",
+      "sha256": "c134590e1672a8a6a96fd3ff6389f3a17cd1dd89cb53d9d60f888c146335b599",
+      "capture_note": "The Snoozy entry requires 2.5.0. The README dates GGUF support to October 19th, 2023, after published_on."
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [],
+  "not_opened": [
+    "https://docs.gpt4all.io/",
+    "https://github.com/facebookresearch/llama",
+    "https://gpt4all.io/",
+    "https://www.youtube.com/watch?v=scEMax2r4ts",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "discovery_note": "Tavily returned no leads. The watch page was opened first. Its description supplied the GPT4All repository and the install video scEMax2r4ts, which was not opened again. The README linked the Nomic blog tag. That URL was the third open and returned 404. The fourth open was the Nomic Hugging Face card whose slug is gpt4all-13b-snoozy. The fifth open was the current models2.json manifest, which still contains an entry named Snoozy. Facts are taken from the five opened pages.",
+  "claim_support": {
+    "supports": ["c100", "c110", "c112", "c130", "c132", "c133", "c136", "c140"],
+    "contradicts": ["c116", "c144", "c146", "c153"],
+    "leaves_open": ["c148", "c149", "c154", "c156"]
+  }
+}
