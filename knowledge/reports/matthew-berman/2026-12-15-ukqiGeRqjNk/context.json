@@ -1,0 +1,401 @@
+{
+  "video_id": "ukqiGeRqjNk",
+  "oldest_first_index": 56,
+  "published_on": "2023-05-20",
+  "published_on_basis": "The saved watch-page capture shows Uploaded at 2023-05-20 and an empty Published at line. That capture does not contain datePublished, uploadDate, or a duration metadata field. published_on is the calendar date on the Uploaded at line. Storage created_at is not used.",
+  "watch_title": "ChatGPT + Google Docs All-In-One - Introducing, Cohesive!",
+  "title_matches_order_file": true,
+  "channel": "Matthew Berman",
+  "length_visible": "06:32",
+  "duration_metadata": null,
+  "length_note": "Visible length is 06:32. The saved capture does not contain a duration metadata field, so no PT duration was compared.",
+  "category": "Science & Technology",
+  "views": "4349",
+  "likes": "178",
+  "counts_note": "View count and like count are from this retrieval. LikeAction count is 178. WatchAction count is 4349.",
+  "queries": [
+    {
+      "query": "Cohesive.so AI editor Product Hunt launch pricing signup",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 8,
+      "topic": "general",
+      "http_status": 432,
+      "error": "Search failed",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    }
+  ],
+  "search_count": 1,
+  "tavily_succeeded": false,
+  "tavily_error": {
+    "http_status": 432,
+    "error": "Search failed",
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=ukqiGeRqjNk",
+      "final_url": "https://www.youtube.com/watch?v=ukqiGeRqjNk",
+      "role": "watch_page",
+      "capture_path": "artifacts/runs/b83bd571-c871-414d-adc9-f932880b80ba/captures/youtube-watch-ukqiGeRqjNk.md",
+      "sha256": "d659ed19a32e05d834e7ac72520ad41a6c3436349fb9a43a86ffaea2658f967f",
+      "capture_note": "HTTP 200. Transcript section removed before save. Description kept in full.",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.cohesive.so",
+      "final_url": "https://cohesive.so/",
+      "role": "product-page",
+      "capture_path": "artifacts/runs/b83bd571-c871-414d-adc9-f932880b80ba/captures/cohesive-homepage.md",
+      "sha256": "6a056ddc4094f2cd24f8265cf7108d96af4cda9ae8a83f56ed83e64c0a1644f9",
+      "http_status": 200,
+      "og_url": "https://cohesive.so",
+      "printed_on": "https://www.youtube.com/watch?v=ukqiGeRqjNk description Links, written as www.cohesive.so",
+      "page_date_note": "No datePublished. Footer says © 2023 Cohesive. Several image URLs are on web.archive.org snapshot 20250108222754 (2025-01-08). This retrieval is not dated to 2023-05-20."
+    },
+    {
+      "url": "https://cohesive.so/pricing",
+      "final_url": "http://cohesive.so/pricing/",
+      "role": "pricing",
+      "capture_path": "artifacts/runs/b83bd571-c871-414d-adc9-f932880b80ba/captures/cohesive-pricing.md",
+      "sha256": "398191ae84b90964e7c2edc213ae41ac08091a56b90028964e52a09aad4ae91b",
+      "http_status": 200,
+      "og_url": "https://cohesive.so/pricing/",
+      "printed_on": "https://cohesive.so/ homepage navigation Pricing",
+      "page_date_note": "No datePublished. This retrieval is not dated to 2023-05-20."
+    },
+    {
+      "url": "https://cohesive.so/ai-image-generator",
+      "final_url": "http://cohesive.so/ai-image-generator/",
+      "role": "image-generator",
+      "capture_path": "artifacts/runs/b83bd571-c871-414d-adc9-f932880b80ba/captures/cohesive-ai-image-generator.md",
+      "sha256": "652f1774785b1568a407c65547c1ef8a910acb283fbf90e7905d86d25fb1e989",
+      "http_status": 200,
+      "og_url": "https://cohesive.so/ai-image-generator",
+      "printed_on": "https://cohesive.so/ homepage footer AI Image Generator",
+      "page_date_note": "No datePublished. Footer says © 2023 Cohesive. This retrieval is not dated to 2023-05-20. The page names no image model."
+    },
+    {
+      "url": "https://cohesive.so/templates",
+      "final_url": "http://cohesive.so/templates/",
+      "role": "templates",
+      "capture_path": "artifacts/runs/b83bd571-c871-414d-adc9-f932880b80ba/captures/cohesive-templates.md",
+      "sha256": "c00c92491b43ba96a3181219af8638182027be8422abde57f2b841c1ad242ca4",
+      "http_status": 200,
+      "og_url": "https://cohesive.so/templates/",
+      "printed_on": "https://cohesive.so/ homepage footer 200+ Templates",
+      "page_date_note": "No datePublished. Card images load from web.archive.org snapshot 20250108222754 (2025-01-08). This retrieval is not dated to 2023-05-20."
+    }
+  ],
+  "open_count": 5,
+  "open_note": "Tavily returned HTTP 432 on the first search, so no further searches were sent. The description links the product as www.cohesive.so and does not link Product Hunt, a pricing page, or an image-model page. The homepage was opened from that description link. Pricing, the AI image generator, and templates were opened from links on that homepage. No producthunt.com launch record was opened. The templates page has a card named Product Hunt Launch. That card is a writing template, not a launch rank. No URL was guessed. https://cohesive.so/signup is linked from the image page and was not opened. The homepage already prints the no-credit-card sentence.",
+  "description_links": [
+    "www.cohesive.so",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "description_text": "In this video, I review Cohesive.so, an incredible content editor that combines ChatGPT with a dead-simple text editor. With tons of templates to help you write content from blog posts to YouTube scripts, Cohesive will save you a ton of time. You can also create generative AI images and insert them into any content. Check it out!\n\nEnjoy :)\n\nLinks:\nCohesive - www.cohesive.so\n\nJoin My Newsletter for Regular AI Updates\nhttps://forwardfuture.ai/\n\nMy Links\nSubscribe: https://www.youtube.com/@matthew_berman\nTwitter: https://twitter.com/matthewberman\nDiscord: https://discord.gg/xxysSXBxFW\nPatreon: https://patreon.com/MatthewBerman\n\nMedia/Sponsorship Inquiries\nhttps://bit.ly/44TC45V\n\n* Sponsored Video *",
+  "page_facts": [
+    {
+      "fact": "The watch-page title is ChatGPT + Google Docs All-In-One - Introducing, Cohesive!, and the channel is Matthew Berman. That title string matches the order-file title, including ChatGPT, Google Docs, and Cohesive.",
+      "source_url": "https://www.youtube.com/watch?v=ukqiGeRqjNk",
+      "locator": "og:title and the page heading",
+      "claim_ids": [
+        "c50",
+        "c51",
+        "c64"
+      ],
+      "effect": "leaves_open",
+      "note": "The title matches the order file. c50, c51, and c64 are about the caption file. This page does not show the caption file."
+    },
+    {
+      "fact": "The visible Uploaded at line is 2023-05-20. The visible Published at line is empty. Visible length is 06:32. Category is Science & Technology. This retrieval shows 4349 views and 178 likes. The saved capture does not contain datePublished, uploadDate, or a duration metadata field.",
+      "source_url": "https://www.youtube.com/watch?v=ukqiGeRqjNk",
+      "locator": "Uploaded at; Published at; Length; Category; Views; Likes",
+      "claim_ids": [
+        "c56"
+      ],
+      "effect": "leaves_open",
+      "note": "c56 says the caption file states no publication date. The watch page supplies Uploaded at 2023-05-20. It does not show the caption file. datePublished and a PT duration are not in this capture."
+    },
+    {
+      "fact": "The description says the video reviews Cohesive.so, an editor that combines ChatGPT with a text editor, with templates from blog posts to YouTube scripts, and that you can create generative AI images and insert them into content. The Links line is Cohesive - www.cohesive.so. The description ends with * Sponsored Video *. A separate line is Media/Sponsorship Inquiries linking https://bit.ly/44TC45V. The description does not say cohesive is paying him, does not name stable diffusion or mid-journey, and does not link Product Hunt or a pricing page.",
+      "source_url": "https://www.youtube.com/watch?v=ukqiGeRqjNk",
+      "locator": "Description",
+      "claim_ids": [
+        "c4",
+        "c48"
+      ],
+      "effect": "supports",
+      "note": "Supports the sponsored marker in c4 and the description link in c48. The payment sentence in c4 is not on the page. The ChatGPT sentence is description text, not a caption sentence, so c65 stays open as a caption claim. The description does not identify an image model, so c66 stays unsupported as an identity."
+    },
+    {
+      "fact": "The homepage heading is Create magical content with the most powerful AI editor. The next line is End ChatGPT prompt struggles. Create, refine, edit, and publish seamlessly with Cohesive. Buttons read Sign up for free and No credit card required. Another control reads Sign up it's free. A section title is The AI editor for everyone. A feature line says Effortlessly edit text, images, and language translations. The page also says Collaborate with your team and Collaborate in real-time.",
+      "source_url": "https://cohesive.so/",
+      "locator": "homepage heading, signup block, and feature cards",
+      "claim_ids": [
+        "c2",
+        "c3",
+        "c6",
+        "c7",
+        "c10",
+        "c33"
+      ],
+      "effect": "supports",
+      "note": "c6 matches the heading aside from the initial capital and extra space. c3 uses the same four verbs in a different order. c2 is supported by for everyone; the page does not say non-technical. c10 is stated as Sign up for free and No credit card required. The page does not say the templates fill a couple of fields."
+    },
+    {
+      "fact": "The same homepage says Explore 200+ templates and, later, create with our 150+ templates. The footer links AI Editor, AI Image Generator, AI Voices, and 200+ Templates. A banner says Now powered by the most advanced AI model – GPT 4. The page spells Cohesive. It does not list Full Blog Generator, five mid Journey prompts, or a non-disclosure agreement, and it does not name stable diffusion or mid-journey.",
+      "source_url": "https://cohesive.so/",
+      "locator": "template counts, footer, and GPT 4 banner",
+      "claim_ids": [
+        "c8",
+        "c13",
+        "c35",
+        "c37",
+        "c51",
+        "c60",
+        "c65",
+        "c66"
+      ],
+      "effect": "leaves_open",
+      "note": "The 200+ and 150+ counts disagree on this page. The GPT 4 banner is undated. Archive image URLs use snapshot 2025-01-08. Neither count nor the banner establishes the 2023-05-20 product."
+    },
+    {
+      "fact": "The pricing page Basic plan is labeled Free and Forever, with Unlimited Words, Access to 200+ Cohesive Templates, Up to 0 Template Runs, Powered by GPT 3.5, 0 AI Images included, 0 mins of AI Voice Generation, and 0 Integrations. Creator is $25/mo per editor, billed Monthly, Powered by GPT 4, Up to 150 Template Runs, and 1000 AI Images included. Agency is $45/mo per editor, billed Monthly, Powered by GPT 4, Up to 300 Template Runs, and 2000 AI Images included. Creator and Agency list Unlimited PDF & Audio Downloads without watermark. The page also prints $2.0833333333333335/mo per editor, billed Yearly and $3.75/mo per editor, billed Yearly. A line says Limits renew every month, for all plans. The page does not say no credit card required. The same GPT 4 banner appears.",
+      "source_url": "http://cohesive.so/pricing/",
+      "locator": "Basic, Creator, and Agency plan blocks",
+      "claim_ids": [
+        "c10",
+        "c44"
+      ],
+      "effect": "supports",
+      "note": "Supports Free Forever for c10 and PDF downloads on Creator and Agency for c44. The credit-card sentence is not on this page. Dollar amounts are on this retrieval and are not in the caption file, so c55 and c67 stay open as caption claims. The printed 0 Template Runs and 0 AI Images are the digits in the markdown. They are not dated to 2023-05-20."
+    },
+    {
+      "fact": "The image-generator page title is Cohesive AI Image Generator - Text to Image Instantly. The heading is No detailed prompts, just stunning visuals with our AI image generator. It says No design experience needed. An FAQ answer says Yes, it's free to use, with no subscription required for the starter plan. Another answer says the free plan offers 20 AI images and links the pricing page. The page does not contain stable diffusion, mid-journey, Midjourney, DALL-E, SDXL, Imagen, Flux, or the word model. Two image alts read Credit card mockups. Those alts are not a no-credit-card sentence. Footer says © 2023 Cohesive.",
+      "source_url": "http://cohesive.so/ai-image-generator/",
+      "locator": "heading and FAQs Is Cohesive's AI Image Generator free? and Are there any limits",
+      "claim_ids": [
+        "c2",
+        "c66"
+      ],
+      "effect": "supports",
+      "note": "Supports c2 by No design experience needed and supports c66 because the page does not name stable diffusion or mid-journey. c26's likeness sentence is not on the page. The 20-image free allowance conflicts with the pricing page's 0 AI Images on Basic. Neither figure is dated to 2023-05-20."
+    },
+    {
+      "fact": "The templates page says Choose from 200+ templates. It lists a card Full Blog Generator, Fabulously easy - whip up an SEO-friendly blog for traffic, at http://cohesive.so/templates/writing-assistant/blog-generator. It lists Tweet Generator, Write tweets that break the internet!, at http://cohesive.so/templates/social-media/tweet-generator. It lists Non Disclosure Agreements, Create effective NDAs for any situation, at http://cohesive.so/templates/legal/non-disclosure-agreements. It lists Product Hunt Launch, Launch your product on Product Hunt with ease, at http://cohesive.so/templates/marketing/product-hunt-launch. It does not list a template named five mid Journey prompts, and it does not contain midjourney, mid-journey, or stable diffusion. The Product Hunt card states no day rank and no launch date for Cohesive.",
+      "source_url": "http://cohesive.so/templates/",
+      "locator": "template cards Full Blog Generator, Tweet Generator, Non Disclosure Agreements, and Product Hunt Launch",
+      "claim_ids": [
+        "c13",
+        "c37"
+      ],
+      "effect": "supports",
+      "note": "Supports the Full Blog Generator name in c13 and a non-disclosure template in c37. The card spells Non Disclosure Agreements, without hyphens, and does not say the draft is legally valid. c35 stays open: the spoken template name is absent here, and this page is not dated to 2023-05-20, so the absence is not a contradiction. c45 and c68 stay open because this card is a writing template, not a Product Hunt launch record."
+    }
+  ],
+  "page_conflicts": [
+    {
+      "topic": "free image allowance",
+      "pricing_page": "Basic prints 0 AI Images included.",
+      "image_page": "The FAQ says the free plan offers 20 AI images.",
+      "claim_ids": [
+        "c67"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "topic": "template count on one homepage",
+      "homepage": "The homepage says 200+ templates and also 150+ templates.",
+      "templates_page": "The templates page says 200+ templates.",
+      "claim_ids": [
+        "c8"
+      ],
+      "effect": "leaves_open"
+    },
+    {
+      "topic": "named text model on this retrieval",
+      "pages": "The homepage, pricing page, and templates page show a banner, Now powered by the most advanced AI model – GPT 4. Pricing Basic says Powered by GPT 3.5. Creator and Agency say Powered by GPT 4. The video description says the editor combines ChatGPT. No opened page dates these model lines to 2023-05-20.",
+      "claim_ids": [
+        "c60",
+        "c65"
+      ],
+      "effect": "leaves_open"
+    }
+  ],
+  "claim_effects": [
+    {
+      "source_url": "https://www.youtube.com/watch?v=ukqiGeRqjNk",
+      "supports": [
+        "c4",
+        "c48"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c26",
+        "c43",
+        "c45",
+        "c50",
+        "c51",
+        "c52",
+        "c56",
+        "c64",
+        "c65",
+        "c66",
+        "c68"
+      ]
+    },
+    {
+      "source_url": "https://cohesive.so/",
+      "supports": [
+        "c2",
+        "c3",
+        "c6",
+        "c7",
+        "c10",
+        "c33"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c8",
+        "c13",
+        "c26",
+        "c35",
+        "c37",
+        "c41",
+        "c43",
+        "c51",
+        "c60",
+        "c65",
+        "c66",
+        "c67"
+      ]
+    },
+    {
+      "source_url": "http://cohesive.so/pricing/",
+      "supports": [
+        "c10",
+        "c44"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c26",
+        "c55",
+        "c60",
+        "c65",
+        "c67"
+      ]
+    },
+    {
+      "source_url": "http://cohesive.so/ai-image-generator/",
+      "supports": [
+        "c2",
+        "c66"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c10",
+        "c26",
+        "c60",
+        "c65",
+        "c67"
+      ]
+    },
+    {
+      "source_url": "http://cohesive.so/templates/",
+      "supports": [
+        "c13",
+        "c37"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c35",
+        "c45",
+        "c51",
+        "c63",
+        "c68"
+      ]
+    }
+  ],
+  "claims_supported": [
+    "c2",
+    "c3",
+    "c4",
+    "c6",
+    "c7",
+    "c10",
+    "c13",
+    "c33",
+    "c37",
+    "c44",
+    "c48",
+    "c66"
+  ],
+  "claims_contradicted": [],
+  "claims_left_open": [
+    "c1",
+    "c5",
+    "c8",
+    "c9",
+    "c11",
+    "c12",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18",
+    "c19",
+    "c20",
+    "c21",
+    "c22",
+    "c23",
+    "c24",
+    "c25",
+    "c26",
+    "c27",
+    "c28",
+    "c29",
+    "c30",
+    "c31",
+    "c32",
+    "c34",
+    "c35",
+    "c36",
+    "c38",
+    "c39",
+    "c40",
+    "c41",
+    "c42",
+    "c43",
+    "c45",
+    "c46",
+    "c47",
+    "c49",
+    "c50",
+    "c51",
+    "c52",
+    "c53",
+    "c54",
+    "c55",
+    "c56",
+    "c57",
+    "c58",
+    "c59",
+    "c60",
+    "c61",
+    "c62",
+    "c63",
+    "c64",
+    "c65",
+    "c67",
+    "c68",
+    "c69",
+    "c70"
+  ],
+  "metadata_note": "Parent synthesis corrected published_on_basis. The context pass recorded datePublished, uploadDate, and PT6M32S. Those strings are not in the saved capture, so they are not claims."
+}
