@@ -1,0 +1,29 @@
+{
+  "video_id": "YnNF55QV0zs",
+  "directions": [
+    {
+      "category_code": "prompting_llm_programming",
+      "question": "What do the recording's Argyle-style I-am completion, the four persona constructions on the voting slide, and the text-to-anchor purchase scale establish as persona prompting, and which paper, repository, case study, and demonstration exist for those methods?",
+      "entity_ids": ["p1", "o1", "paper1", "m1", "cs5", "cs6"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What measurement procedure does the recording state for synthetic personas, including the thousand-person alignment figure, the two-week human consistency figure, correlation plus shape, and the split-half noise floor, and which paper or demonstration states those quantities?",
+      "entity_ids": ["cs1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What does the recording's Subpop fine-tuning method do to shown groups and unseen groups, and which paper, code repository, and demonstration implement that method?",
+      "entity_ids": ["paper2"],
+      "depends_on": []
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "question": "What do the recording's three failure modes establish about model behavior when a prompt simulates a person, including invented confounders, choice-order bias, and survey attitudes versus field behavior, and which papers or demonstrations state those results?",
+      "entity_ids": ["cs2", "cs3", "cs4", "o2", "p2"],
+      "depends_on": []
+    }
+  ]
+}
