@@ -1,0 +1,110 @@
+{
+  "video_id": "2mjL2RymRGw",
+  "oldest_first_index": 51,
+  "published_on": "2023-05-12",
+  "published_on_basis": "The visible Uploaded at line is 2023-05-12. The visible Published at line is blank. The scrape metadata includes timezone America/New_York and does not include datePublished, uploadDate, or duration. published_on follows the visible Uploaded at date. Storage created_at was not used.",
+  "watch_title": "Google Launched A Counter Attack! 💥 GoogleIO Breakdown",
+  "channel": "Matthew Berman",
+  "queries": [
+    "Google I/O 2023 Bard dark mode plugins Gmail help me write",
+    "Google PaLM 2 gecko otter bison unicorn announcement",
+    "Google Gemini multimodal model Bard will transition announcement 2023",
+    "Adobe Firefly Google Bard partnership Google I/O 2023",
+    "Google I/O 2023 Photos Magic Editor Maps immersive view"
+  ],
+  "search_count": 5,
+  "tavily_error": "Each of the five Tavily searches returned HTTP 432, plan usage limit, and no snippets.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=2mjL2RymRGw",
+      "role": "watch page: title, channel, publish date, description",
+      "capture": "captures/youtube-watch.md",
+      "sha256": "8f643e6308ebeb1f26d39ec25f5d5e9f8fe4d3e5e9d2faf78f444de167d7f9c5",
+      "capture_note": "Saved capture stops before the watch-page transcript block and keeps the Uploaded at line used for published_on. datePublished was not in the scrape metadata."
+    },
+    {
+      "url": "https://blog.google/technology/ai/google-palm-2-ai-large-language-model/",
+      "final_url": "https://blog.google/innovation-and-ai/products/google-palm-2-ai-large-language-model/",
+      "role": "PaLM 2 announcement for sizes, languages, developer access, and the Gemini paragraph",
+      "capture": "captures/palm2.md",
+      "sha256": "e075e932ecdfdec6f0df626ca7a0e10306a48399313e3be29cb8f1ec34436fdd",
+      "capture_note": "HTTP 200 after redirect. Byline May 10, 2023. Updated September 12, 2023 is on the retrieved page."
+    },
+    {
+      "url": "https://blog.google/technology/ai/google-io-2023-making-ai-more-helpful-for-everyone/",
+      "role": "guessed I/O hub",
+      "capture": "captures/io-hub-404.md",
+      "sha256": "6b1fb38a6313843abc981363a92f659eea4032657f41e7c9c3ee36d13127810d",
+      "capture_note": "HTTP 404. The page states no announcement."
+    },
+    {
+      "url": "https://blog.google/technology/ai/google-bard-updates-io-2023/",
+      "final_url": "https://blog.google/innovation-and-ai/products/google-bard-updates-io-2023/",
+      "role": "Bard I/O update linked from the PaLM 2 post",
+      "capture": "captures/bard.md",
+      "sha256": "58a3eaf32e8396c1bc401ab2e569c2fe06590aa674c4e6a2942afdf0b58873cc",
+      "capture_note": "HTTP 200 after redirect. Dated May 10, 2023. States Dark theme, 40 languages soon, Gmail export, and Firefly in the coming months."
+    },
+    {
+      "url": "https://workspace.google.com/blog/product-announcements/duet-ai",
+      "role": "Workspace writing announcement linked from the PaLM 2 post",
+      "capture": "captures/duet.md",
+      "sha256": "096e301b5472f08f9cf52e746d3adb660ce4b6558b039dc2ce7b56814c6b61b4",
+      "capture_note": "HTTP 200. Dated May 10, 2023. Does not contain the phrase help me write and states no price."
+    }
+  ],
+  "open_count": 5,
+  "failed_opens": [
+    {
+      "url": "https://blog.google/technology/ai/google-io-2023-making-ai-more-helpful-for-everyone/",
+      "status": 404
+    }
+  ],
+  "not_opened": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://ai.google/static/documents/palm2techreport.pdf",
+    "https://blog.google/technology/ai/code-with-bard/",
+    "https://www.adobe.com/sensei/generative-ai/firefly.html",
+    "https://www.adobe.com/express/"
+  ],
+  "discovery_note": "Tavily returned no leads. The watch page was opened first. Its description does not link a Google or Adobe post. The second open was the PaLM 2 post. The third open was a guessed I/O hub URL, which returned 404. The fourth open was the Bard updates URL linked from the PaLM 2 post. The fifth open was the Duet AI URL linked from the PaLM 2 post. Facts are taken from the five opened pages.",
+  "claim_support": {
+    "supports": [
+      "c100",
+      "c104",
+      "c110",
+      "c122",
+      "c124",
+      "c127",
+      "c141",
+      "c146",
+      "c149",
+      "c162"
+    ],
+    "contradicts": [
+      "c180",
+      "c181",
+      "c182",
+      "c183",
+      "c184",
+      "c185",
+      "c190",
+      "c191",
+      "c192"
+    ],
+    "leaves_open": [
+      "c132",
+      "c195",
+      "c196",
+      "c197",
+      "c198",
+      "c199",
+      "c200"
+    ]
+  }
+}
