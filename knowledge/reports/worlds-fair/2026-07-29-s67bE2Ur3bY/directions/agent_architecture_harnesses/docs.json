@@ -1,0 +1,66 @@
+{
+  "video_id": "s67bE2Ur3bY",
+  "category_code": "agent_architecture_harnesses",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "package": null,
+  "matching_library_id_found": false,
+  "library_id": null,
+  "library_name": null,
+  "query": "Judith personal assistant",
+  "version": null,
+  "section": null,
+  "setup_excerpt": null,
+  "configuration_excerpt": null,
+  "absent": true,
+  "match": "non-match",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "judith",
+      "query": "Judith personal assistant",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "called": true,
+      "search_endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "judith",
+      "query": "Judith personal assistant",
+      "http_status": 200,
+      "searchFilterApplied": false,
+      "context_endpoint_called": false,
+      "reason": "Search hits are Juditha, a canonical-name lookup library. That is a different project from this personal assistant, so the context endpoint was not called."
+    },
+    "query_docs_called": false,
+    "query_docs_reason": "No matching library id. The captures do not name an installable Judith package. jataayu was not queried because the security direction owns that package. LangChain, LlamaIndex, and other agent frameworks were not queried."
+  },
+  "non_matches": [
+    {
+      "id": "/websites/investigraph_dev_lib_juditha",
+      "title": "Juditha",
+      "description": "Juditha is a fast in-process lookup service for canonical names backed by Tantivy, designed to validate and canonicalize named entity recognition spans against a corpus of known names.",
+      "versions": [],
+      "reason": "non-match. Juditha is a named-entity canonical-name lookup service, not the personal assistant Judith."
+    },
+    {
+      "id": "/dataresearchcenter/juditha",
+      "title": "Juditha",
+      "description": "Juditha is a fast in-process canonical name lookup service that matches and normalizes named entity recognition spans against known entity databases.",
+      "versions": [],
+      "reason": "non-match. Same Juditha project under dataresearchcenter, not the personal assistant Judith."
+    }
+  ],
+  "strategy_framework_tools": {
+    "source": "companion page and talk page",
+    "context7_library": false,
+    "note": "Strategy, framework, and tools for the personal deployment are the companion page and the talk page, not a Context7 library. The Judith companion page names plugins (jataayu, smriti, sakshi, and others) and does not name an installable Judith package. The only installable package the captures name for this harness is jataayu, which the security direction owns. The recording does not name LangChain, LlamaIndex, or another agent framework."
+  },
+  "fidelity": {
+    "printed_employer": "Fidelity Investments",
+    "printed_role": "Director, Data Science",
+    "division_that_operates_judith": "family-and-friends personal deployment",
+    "fidelity_is_the_division": false,
+    "note": "Fidelity is the printed employer, not the division that operates Judith."
+  },
+  "note": "Context7 MCP resolve-library-id for judith returned Monthly quota exceeded. The HTTPS search was used and the key was not written. It returned /websites/investigraph_dev_lib_juditha and /dataresearchcenter/juditha, both titled Juditha, a canonical-name lookup service. Both are recorded as non-matches. No matching library id was found for this personal assistant. query-docs was not called. Strategy, framework, and tools for the personal deployment are the companion page and the talk page, not a Context7 library. Fidelity is the printed employer, not the division that operates Judith. Context7 does not establish a paper, a case study, revenue, or what the speaker said."
+}

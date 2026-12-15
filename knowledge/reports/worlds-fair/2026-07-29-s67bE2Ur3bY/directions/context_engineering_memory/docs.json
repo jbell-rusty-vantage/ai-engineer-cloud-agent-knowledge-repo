@@ -1,0 +1,103 @@
+{
+  "video_id": "s67bE2Ur3bY",
+  "category_code": "context_engineering_memory",
+  "package_named_by_capture": {
+    "repository": "https://github.com/NusRAT-LiA/LRE",
+    "owner_repo": "NusRAT-LiA/LRE",
+    "name": "LRE",
+    "kind": "local_repository",
+    "setup_from_readme": "pip install -e \".[experiments]\" inside a venv",
+    "note": "The paper HTML page names this repository. It is a local repository, not a published package name."
+  },
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded for libraryName LRE and libraryName NusRAT-LiA/LRE. Search calls used the HTTPS API in knowledge/README.md and returned HTTP 200. query-docs was not called.",
+  "queries": [
+    {
+      "library_name": "LRE",
+      "query": "LRE local repository setup pip install -e experiments",
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "http_status": 200,
+      "search_filter_applied": false,
+      "library_id": null,
+      "version": null,
+      "section": null,
+      "matched": false
+    },
+    {
+      "library_name": "NusRAT-LiA/LRE",
+      "query": "NusRAT-LiA/LRE GitHub repository setup pip install -e experiments",
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "http_status": 200,
+      "search_filter_applied": false,
+      "library_id": null,
+      "version": null,
+      "section": null,
+      "matched": false
+    }
+  ],
+  "library_id": null,
+  "library_id_found": false,
+  "unmatched_results": [
+    {
+      "library_name": "LRE",
+      "library_id": "/websites/reportlab",
+      "title": "ReportLab Docs",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    },
+    {
+      "library_name": "LRE",
+      "library_id": "/tauri-apps/plugins-workspace",
+      "title": "Tauri Plugins",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    },
+    {
+      "library_name": "LRE",
+      "library_id": "/microsoft/windows-rs",
+      "title": "Rust for Windows",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    },
+    {
+      "library_name": "LRE",
+      "library_id": "/mozilla/pdfjs-dist",
+      "title": "PDF.js Dist",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    },
+    {
+      "library_name": "LRE",
+      "library_id": "/websites/langchain_oss_python_langchain",
+      "title": "LangChain",
+      "reason": "A different library. Not queried."
+    },
+    {
+      "library_name": "NusRAT-LiA/LRE",
+      "library_id": "/hopding/pdf-lib",
+      "title": "PDF-Lib",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    },
+    {
+      "library_name": "NusRAT-LiA/LRE",
+      "library_id": "/websites/reportlab",
+      "title": "ReportLab Docs",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    },
+    {
+      "library_name": "NusRAT-LiA/LRE",
+      "library_id": "/lima-vm/lima",
+      "title": "Lima",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    },
+    {
+      "library_name": "NusRAT-LiA/LRE",
+      "library_id": "/websites/typo3_p_lia_lia_multicolumnwizard_main_en-us",
+      "title": "LiaMultiColumnWizard",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    },
+    {
+      "library_name": "NusRAT-LiA/LRE",
+      "library_id": "/tauri-apps/plugins-workspace",
+      "title": "Tauri Plugins",
+      "reason": "Not NusRAT-LiA/LRE. Not queried."
+    }
+  ],
+  "snippet_note": "Any setup snippet must be copied from the LRE README, not from Context7. The README setup is pip install -e \".[experiments]\" inside a venv. Context7 returned no library id for LRE or NusRAT-LiA/LRE, so it names no version and no section to copy.",
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said."
+}
