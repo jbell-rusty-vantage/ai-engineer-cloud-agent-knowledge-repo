@@ -1,0 +1,21 @@
+{
+  "video_id": "pWXUkLP9uWM",
+  "direction": "retrieval_search_knowledge",
+  "context7_mcp": "Monthly quota exceeded",
+  "context7_https": true,
+  "package": "You.com Python SDK",
+  "named_as": "you.search() on https://you.com/docs/guides/search, Python SDK 3.6.0",
+  "library_id": "/websites/you",
+  "version": null,
+  "version_note": "Search listed no versions for /websites/you. The served pages do not state Python SDK 3.6.0.",
+  "query": "Python SDK you.search install and configuration",
+  "section": "Python SDK > Quickstart",
+  "source": "https://you.com/docs/sdks/python-sdk",
+  "excerpt": "1. Get an API Key. Get one for free on the You.com platform.\n2. Install the SDK.\n\npip install youdotcom\n\n3. Run a Search. Perform a simple search to retrieve results from general web and news sources.\n\nfrom youdotcom import You\n# Initialize the SDK — it reads your key from YDC_API_KEY\nyou = You()\n# Perform a search\nresults = you.search(\n    query=\"latest AI developments\"\n)\n# Access the results\nprint(results)\n\nThat's it. You now have a comprehensive set of search results combining web and news sources.",
+  "insufficient": false,
+  "also_found": {
+    "library_id": "/youdotcom-oss/youdotcom-python-sdk",
+    "title": "You.com Python SDK",
+    "not_copied": "Its examples call you.search_post. The migration section says pip install \"youdotcom>=2.3.0\". That method is not you.search()."
+  }
+}
