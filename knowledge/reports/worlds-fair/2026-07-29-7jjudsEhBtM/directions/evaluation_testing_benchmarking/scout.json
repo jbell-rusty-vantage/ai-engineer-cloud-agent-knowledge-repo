@@ -1,0 +1,40 @@
+{
+  "video_id": "7jjudsEhBtM",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What public eval harness, paper, or write-up shows a skill failing after a model change because a critical instruction sat at the end, and what that source requires when a skill is treated as a contract versioned to a model?",
+  "entity_ids": ["m1", "proto1", "prod1"],
+  "status": "empty",
+  "reason": "tvly returned a plan usage limit. One HTTPS fallback returned HTTP 432 with the same plan-limit error. Remaining queries were not sent.",
+  "queries": [
+    {
+      "query": "FactSet skill evals model upgrade instruction at the end",
+      "tool": "tvly",
+      "status": "plan-limit",
+      "urls": []
+    },
+    {
+      "query": "FactSet skill evals model upgrade instruction at the end",
+      "tool": "https",
+      "http_status": 432,
+      "file": "tavily/https-fallback.json",
+      "status": "plan-limit",
+      "urls": []
+    },
+    {
+      "query": "agent skills eval harness model version contract",
+      "status": "not-sent",
+      "urls": []
+    },
+    {
+      "query": "\"skills without evals\" agent skills arxiv",
+      "status": "not-sent",
+      "urls": []
+    },
+    {
+      "query": "Yogendra Miraje skill evaluation",
+      "status": "not-sent",
+      "urls": []
+    }
+  ],
+  "shortlist": []
+}

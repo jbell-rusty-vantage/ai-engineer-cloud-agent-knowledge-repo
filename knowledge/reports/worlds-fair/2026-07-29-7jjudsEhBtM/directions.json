@@ -1,0 +1,29 @@
+{
+  "video_id": "7jjudsEhBtM",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What public repository, paper, or demonstration shows a product harness that keeps a skill registry of name, description, and path, places only that metadata in the system prompt, reads the skill body on demand, and changes the shortlist mechanism past about ten skills and again at hundreds, and what strategy, framework, and tools does the speaker's financial-data company use to run those skills?",
+      "entity_ids": ["p1", "o1", "prod1", "prod2", "prod3", "prod4", "proto1", "repo1", "cs2", "cs3"],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What official specification and repository define the open skill format the recording says was shipped last October and then adopted, including SKILL.md front matter, body, referenced files, and scripts?",
+      "entity_ids": ["proto1", "o2", "cs6"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What public eval harness, paper, or write-up shows a skill failing after a model change because a critical instruction sat at the end, and what that source requires when a skill is treated as a contract versioned to a model?",
+      "entity_ids": ["m1", "proto1", "prod1"],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What public policy, repository, or company document specifies skill-library admission, named owners, semantic versions with deprecation, periodic audits, and tool allow-lists as access control?",
+      "entity_ids": ["cs5", "o1", "prod1"],
+      "depends_on": []
+    }
+  ]
+}

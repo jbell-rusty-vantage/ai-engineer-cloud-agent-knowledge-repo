@@ -1,0 +1,78 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "queries": [
+    {
+      "query": "Yogendra Miraje skills harness GitHub",
+      "tool": "tvly",
+      "status": "plan_limit",
+      "exit_code": 3,
+      "result_file": "artifacts/runs/3244fa3e-2e34-4109-9627-c8caee85149d/directions/agent_architecture_harnesses/tavily/q1-tvly.json"
+    },
+    {
+      "query": "Yogendra Miraje skills harness GitHub",
+      "tool": "tavily_https",
+      "status": "plan_limit",
+      "http_status": 432,
+      "result_file": "artifacts/runs/3244fa3e-2e34-4109-9627-c8caee85149d/directions/agent_architecture_harnesses/tavily/q1-https.json"
+    },
+    {
+      "query": "FactSet agent skills registry progressive disclosure",
+      "tool": "tvly",
+      "status": "not_sent",
+      "result_file": null
+    },
+    {
+      "query": "agentskills.io specification skill registry",
+      "tool": "tvly",
+      "status": "not_sent",
+      "result_file": null
+    },
+    {
+      "query": "yogi-miraje skills-demo",
+      "tool": "tvly",
+      "status": "not_sent",
+      "result_file": null
+    },
+    {
+      "query": "FactSet equity research agent skills",
+      "tool": "tvly",
+      "status": "not_sent",
+      "result_file": null
+    }
+  ],
+  "shortlist": [],
+  "insufficient": [
+    {
+      "kind": "repository",
+      "reason": "search returned no results; stopped after plan limit"
+    },
+    {
+      "kind": "paper",
+      "reason": "search returned no results; stopped after plan limit"
+    },
+    {
+      "kind": "case_study",
+      "reason": "search returned no results; stopped after plan limit"
+    },
+    {
+      "kind": "demonstration",
+      "reason": "search returned no results; stopped after plan limit"
+    },
+    {
+      "kind": "docs",
+      "reason": "search returned no results; stopped after plan limit"
+    },
+    {
+      "piece": "strategy",
+      "reason": "search returned no results; stopped after plan limit"
+    },
+    {
+      "piece": "framework",
+      "reason": "search returned no results; stopped after plan limit"
+    },
+    {
+      "piece": "tools",
+      "reason": "search returned no results; stopped after plan limit"
+    }
+  ]
+}
