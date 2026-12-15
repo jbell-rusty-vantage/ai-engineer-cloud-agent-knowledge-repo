@@ -1,0 +1,45 @@
+{
+  "video_id": "l0FLhNqBOic",
+  "category_code": "agent_architecture_harnesses",
+  "library_id": null,
+  "queried": false,
+  "query": null,
+  "version": null,
+  "section": null,
+  "snippet_allowed": false,
+  "context7_called": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No capture names an installable package whose setup this direction needs. Context7 resolve-library-id and query-docs were not called.",
+  "named_but_not_queried": [
+    {
+      "name": "Postgres",
+      "where": "youtube-description.md; ai-engineer-talk.md storage-engine sentence",
+      "why": "Not documented as Varick's configuration. The talk page SQL block is an essay illustration and says the table names are not Varick's disclosed schema."
+    },
+    {
+      "name": "Temporal",
+      "where": "not named in these captures",
+      "why": "Not documented as Varick's configuration."
+    },
+    {
+      "name": "Model Context Protocol",
+      "where": "ai-engineer-talk.md execution sentence; fde-in-30-days.md learning-project list",
+      "why": "Not documented as Varick's configuration. The captures do not name an installable MCP package or a setup section for this harness."
+    },
+    {
+      "name": "Kimi K2.6",
+      "where": "ai-engineer-talk.md resources",
+      "why": "Model weights on Hugging Face. Not an installable library whose setup documents this harness. Scout assigns that model to post_training_continual_learning."
+    },
+    {
+      "name": "Claude, Claude Code, Codex, Cursor, Factory, Granola",
+      "where": "ai-engineer-talk.md",
+      "why": "Named products. No installable package and version whose setup documents the three-stage harness."
+    },
+    {
+      "name": "grpc-java and Postgres JDBC",
+      "where": "varick-home.md illustrative pull-request list",
+      "why": "The page labels that panel an illustrative reconstruction with simulated data and no client systems connected."
+    }
+  ]
+}

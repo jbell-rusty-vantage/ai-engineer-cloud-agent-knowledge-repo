@@ -1,0 +1,136 @@
+{
+  "video_id": "l0FLhNqBOic",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What three-stage forward-deployed agent, dependency-graph representation, and control loop do the speakers describe, and which repository, paper, named-customer case study, or demonstration documents that harness?",
+  "entity_ids": ["p-first-speaker", "p-jd", "o-varick-agents", "prod-varick-os", "prod-fd-agent"],
+  "company_as_heard": "Varick Agents",
+  "division": "platform team",
+  "division_basis": "JD says he leads the platform team. The first speaker introduces him as JD Pruitt, head of engineering. Those two role sentences stay separate. The platform team is a team inside the company the first speaker calls Varick Agents. It is not a separate company. Heard Verkada, Verity, Verek, and Verica are not equated to Varick Agents.",
+  "non_match": {
+    "video_id": "wpOA-UXynoM",
+    "reason": "Factory talk. Same conference theme, a different company, and a different speaker."
+  },
+  "other_direction": "Kimiko 26 is post_training_continual_learning, not this harness.",
+  "queries": [
+    {
+      "query": "Varick Agents FD agent dependency graph",
+      "tool": "tavily_search",
+      "channel": "mcp",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "result_urls": [],
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Varick Agents FD agent dependency graph",
+      "tool": "https://api.tavily.com/search",
+      "channel": "https_post",
+      "authorization": "Bearer TAVILY_API_KEY",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "sent": true,
+      "http_status": 432,
+      "result_urls": [],
+      "body_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/directions/agent_architecture_harnesses/tavily-https.body.json",
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "stopped_searching": true
+    }
+  ],
+  "tavily": {
+    "mcp_query": "Varick Agents FD agent dependency graph",
+    "mcp_http_status": 432,
+    "https_query": "Varick Agents FD agent dependency graph",
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "further_queries_sent": false,
+    "shortlist_urls_from_tavily": []
+  },
+  "not_equated": [
+    "Heard Varick, Voss, Vass, Petey, Verkada, Verity, Verek, and Verica are not equated with printed Vasuman Moza.",
+    "The recording says the store does not matter and they use a dependency graph. The YouTube description says the source of truth can live in Postgres. Those are not the same claim.",
+    "The recording says NetSuite for the five-million-dollar quote. The YouTube description says a customer migrated to SAP. Those are not the same claim.",
+    "ServiceNow, Workday, Qwen, ZenML, SolidCart, and Postgres-as-the-store were not added."
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=l0FLhNqBOic",
+      "origin": "opened_page_lead",
+      "layer": "demonstration",
+      "evidence": false,
+      "bears_on_question": "The opened YouTube description is this talk. Its timestamps include a demo of tools for forward deployed engineers. It is the recording, not a repository, paper, or named-customer case study.",
+      "do_not_equate": "Description text that the source of truth can live in Postgres, and that a customer migrated to SAP, is not the recording's dependency graph and is not the NetSuite quote."
+    },
+    {
+      "url": "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-for-forward-deployed-engineering",
+      "origin": "opened_page_lead",
+      "layer": "demonstration",
+      "evidence": false,
+      "bears_on_question": "The opened YouTube description prints this URL as the official talk page for the corrected transcript, summary, timestamps, and resources. It was not fetched. It is not a repository, paper, or named-customer case study."
+    },
+    {
+      "url": "https://www.varickagents.com/",
+      "origin": "packet_lead",
+      "layer": "strategy",
+      "evidence": false,
+      "company": "Varick Agents",
+      "division": null,
+      "bears_on_question": "Company homepage lead for the organization the first speaker names. It is not the platform team, and it was not opened."
+    },
+    {
+      "url": "https://learn.varickagents.com/fde-in-30-days",
+      "origin": "packet_lead",
+      "layer": "strategy",
+      "evidence": false,
+      "company": "Varick Agents",
+      "division": null,
+      "bears_on_question": "Packet lead for a forward-deployed program page. It is not JD's three-stage agent, not the dependency graph, and not the platform team's control loop. It was not opened."
+    },
+    {
+      "url": "https://www.varickagents.com/case-studies-finance",
+      "origin": "packet_lead",
+      "layer": "case_study",
+      "evidence": false,
+      "bears_on_question": "Packet lead shaped like a finance case study. The recording's client quote is unnamed and is a NetSuite migration. This URL is not that quote and was not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "note": "Tavily found no repository. MCP tavily_search and the one HTTPS POST for \"Varick Agents FD agent dependency graph\" both returned HTTP 432 and no URLs. The recording names no repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "note": "Tavily found no paper. No arXiv query was sent after HTTP 432. The recording names no paper for the three-stage agent, the dependency graph, or the control loop."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "note": "Tavily found no named-customer case study. https://www.varickagents.com/case-studies-finance is a packet lead, not evidence, and is not the unnamed NetSuite quote."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "note": "Tavily found no demonstration page, notebook, or walk-through repository. The YouTube and AI Engineer talk URLs are opened-page leads for this recording. They are not a separate published demonstration of the harness."
+    },
+    "strategy": {
+      "status": "insufficient",
+      "company": "Varick Agents",
+      "division": "platform team",
+      "note": "No sourced strategy page. The homepage and the 30-day FDE page are packet leads for the company, not the platform team, and were not opened. Tavily returned no strategy URL."
+    },
+    "framework": {
+      "status": "insufficient",
+      "company": "Varick Agents",
+      "division": "platform team",
+      "note": "No sourced framework page for the three-stage forward-deployed agent, the dependency-graph representation, or the control loop. The 30-day page is not that framework. Tavily returned no framework URL."
+    },
+    "tools": {
+      "status": "insufficient",
+      "company": "Varick Agents",
+      "division": "platform team",
+      "note": "No sourced tools page for the engagement stage, the workflow stage beside the model, the unfinished third stage, or the graph-traversal checks. Tavily returned no tools URL. Postgres was not added as the store."
+    }
+  }
+}

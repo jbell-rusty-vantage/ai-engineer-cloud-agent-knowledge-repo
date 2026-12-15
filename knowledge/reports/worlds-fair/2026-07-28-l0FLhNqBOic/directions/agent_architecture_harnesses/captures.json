@@ -1,0 +1,201 @@
+{
+  "video_id": "l0FLhNqBOic",
+  "category_code": "agent_architecture_harnesses",
+  "company_as_heard": "Varick Agents",
+  "division": "platform team",
+  "division_basis": "The recording separates two role sentences: the introduction of JD Pruitt as head of engineering, and JD's own sentence that he leads the platform team. The platform team is a team inside the company the first speaker calls Varick Agents.",
+  "retrieved_at": "2026-12-15T15:49:39Z",
+  "conversation_id": "16dc8745-95d5-4658-b01b-6955e76e16f1",
+  "youtube_not_rescraped": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/inputs/youtube.md",
+  "youtube_public_section": "captures/youtube-description.md",
+  "transcript_text_copied": false,
+  "arxiv_id": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "failures": [],
+  "fetch_note": "Four Firecrawl scrapes used formats markdown, onlyMainContent true, maxAge 0. Each returned statusCode 200. None was a 404 or a login wall. The YouTube watch page was not scraped again.",
+  "paper": {
+    "status": "insufficient",
+    "arxiv_id": null,
+    "pdf_url": null,
+    "code_repository": null,
+    "note": "No opened page shows an arXiv id. The talk page lists a mirrored PDF, The GenAI Divide: State of AI in Business 2025, and that URL was not on the scout shortlist, so it was not fetched. The page does not present that PDF as the method paper for the three-stage agent."
+  },
+  "repository": {
+    "status": "insufficient",
+    "owner_repo": null,
+    "commit_sha": null,
+    "note": "No opened page shows an owner/repo and commit for the FD agent or Varick OS. The homepage string github.com/orvella/payments-api and the commit string 8f3c2e1 sit inside a panel the page labels as simulated data. The talk page's Repository label points at a Hugging Face model card, with no commit SHA."
+  },
+  "case_study": {
+    "status": "insufficient",
+    "named_customer": null,
+    "note": "https://www.varickagents.com/case-studies-finance resolved to https://www.varickagents.com/case-studies. The index uses descriptors such as Fortune 500 B2B Software Company. It does not name a legal customer for the recording's migration quote. The homepage Halden Group pilot is labeled illustrative sample data."
+  },
+  "demonstration": {
+    "status": "insufficient",
+    "note": "The YouTube description has a chapter label, Demo: tools for forward deployed engineers. The talk page is a write-up with slide chapters and an SQL block the page says is not Varick's disclosed schema. No notebook, runnable example, or repository walk-through was on the opened pages."
+  },
+  "agent_orchestration": {
+    "division": "platform team",
+    "strategy": {
+      "status": "opened_company_page",
+      "platform_team_page": "insufficient",
+      "capture": "captures/varick-home.md",
+      "claim_group": "strategy",
+      "separate_capture": "captures/fde-in-30-days.md",
+      "note": "The homepage is company-level strategy and does not name the platform team. The 30-day page is a separate capture, a learning path, and is not the three-stage FD agent."
+    },
+    "framework": {
+      "status": "essay_only",
+      "package": "insufficient",
+      "capture": "captures/ai-engineer-talk.md",
+      "locator": "From document analysis to workflow assistance; Represent the company as dependencies",
+      "claim_group": "framework",
+      "note": "The talk page describes three stages and a dependency graph. It does not name a control-loop product. No framework repository was opened."
+    },
+    "tools": {
+      "status": "essay_only",
+      "repository": "insufficient",
+      "capture": "captures/ai-engineer-talk.md",
+      "locator": "From document analysis to workflow assistance; Train the model to find the right context",
+      "claim_group": "tools",
+      "not_this_capture": "captures/varick-home.md",
+      "note": "Tool names on the talk page stay in the tools claim group. The homepage GitHub and Slack panels are a different capture and are labeled simulated."
+    }
+  },
+  "conflicts_kept_separate": [
+    "description SAP migration sentence, talk-page NetSuite sentence, recording NetSuite quote",
+    "description Postgres source of truth, talk-page storage-engine sentence, recording store-does-not-matter sentence",
+    "description autonomous-run sentence, talk-page third stage not reached, recording third stage still in development",
+    "printed Vasuman Moza, heard self-name Varick",
+    "heard Verkada, Verity, Verek, and Verica, unequated",
+    "introduction JD Pruitt head of engineering, JD's platform-team sentence"
+  ],
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=l0FLhNqBOic",
+      "status": "already_captured",
+      "rescraped": false,
+      "output_file": "captures/youtube-description.md",
+      "source_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/inputs/youtube.md",
+      "sha256": "9c20d2f85e1464d23abb9f0b63cbf71fea4876bd687618f686fe2266fd870c8b",
+      "title": "AI tools for Forward Deployed Engineering \u2014 Vasuman Moza, Varick Agents",
+      "publication_date": "2026-07-28",
+      "event_date": "2026-07-28",
+      "layer": "description",
+      "claim_group": "description",
+      "locator_headings": [
+        "Title",
+        "Description",
+        "Speaker info",
+        "Timestamps"
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "arxiv_id": null,
+      "note": "Public description section only. The transcript section of inputs/youtube.md was not copied into this capture."
+    },
+    {
+      "url": "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-for-forward-deployed-engineering",
+      "status": 200,
+      "output_file": "captures/ai-engineer-talk.md",
+      "sha256": "dcc6ad9283084057ac7bf0f86d15caae8830ec4221d61110aabdf1017899ff57",
+      "title": "AI tools for Forward Deployed Engineering | AI Engineer",
+      "publication_date": null,
+      "event_date": "2026-07-28",
+      "layer": "talk_page",
+      "claim_groups": [
+        "framework",
+        "tools",
+        "strategy"
+      ],
+      "scrape_id": "01a27a62-a292-721c-8890-107d81fabdb0",
+      "final_url": "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-for-forward-deployed-engineering",
+      "og_url": "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-forward-deployed-engineering",
+      "locator_headings": [
+        "Slide chapters",
+        "Ideas worth remembering",
+        "How deep can you go into a customer?",
+        "Deploy on the systems the enterprise already uses",
+        "From document analysis to workflow assistance",
+        "Represent the company as dependencies",
+        "Train for the details the client actually needs",
+        "Train the model to find the right context",
+        "Resources"
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "arxiv_id": null,
+      "note": "HTTP 200. Essay and slide chapters, distinct from the recording and from the YouTube description. og:url drops the word for; the scrape metadata url is the requested URL. The on-page transcript widget scrape ends at Loading transcript. No publication date is on the page. The SQL block is an essay illustration."
+    },
+    {
+      "url": "https://www.varickagents.com/",
+      "status": 200,
+      "output_file": "captures/varick-home.md",
+      "sha256": "516cda53e605c31a3da735da5c17c7587f4354c2217841e6b2eea0ea2390d521",
+      "title": "Varick: Custom AI Agents for Enterprise Departments",
+      "publication_date": null,
+      "layer": "strategy",
+      "claim_group": "strategy",
+      "scrape_id": "01a27a62-b360-7502-be7f-0adcc0579608",
+      "final_url": "https://www.varickagents.com/",
+      "locator_headings": [
+        "AI Transformation for the Global 2000",
+        "The Varick Process",
+        "Agents for every department, in your systems of record",
+        "Results measured in production"
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "arxiv_id": null,
+      "note": "HTTP 200. Company homepage. Does not name the platform team. GitHub and Slack panels are labeled illustrative reconstructions with simulated data."
+    },
+    {
+      "url": "https://learn.varickagents.com/fde-in-30-days",
+      "status": 200,
+      "output_file": "captures/fde-in-30-days.md",
+      "sha256": "8037d517f68f82215ade52b54193c3bd17e696fe0520476dfbf1dbefadf1d11d",
+      "title": "Varick \u2014 Forward Deployed Engineering",
+      "publication_date": null,
+      "layer": "strategy",
+      "claim_group": "strategy",
+      "scrape_id": "01a27a62-b982-7609-a030-dd855efebb6e",
+      "final_url": "https://learn.varickagents.com/fde-in-30-days",
+      "locator_headings": [
+        "AI Forward Deployed Engineering",
+        "The job has three parts.",
+        "Audit: Find the workflow worth rebuilding.",
+        "Evals: Turn non-determinism into evidence.",
+        "Deployment: Make it work inside the business.",
+        "How to become an FDE in 30 days."
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "arxiv_id": null,
+      "note": "HTTP 200. A 30-day learning page. Its Audit, Evals, and Deployment parts are not the talk page's engagement, workflow, and development agents."
+    },
+    {
+      "url": "https://www.varickagents.com/case-studies-finance",
+      "status": 200,
+      "output_file": "captures/case-studies-finance.md",
+      "sha256": "e64ed3544b5f0a995e5cca9b020b81ce979bc7515a3ef0df32ba12d18634e1e0",
+      "title": "Case studies | Varick Agents",
+      "publication_date": null,
+      "layer": "case_study",
+      "claim_group": "case_study",
+      "scrape_id": "01a27a62-bfe7-7178-a3b9-6ca81f3f2709",
+      "final_url": "https://www.varickagents.com/case-studies",
+      "locator_headings": [
+        "Real impact for real clients.",
+        "Find a study for your industry or department",
+        "Financial Services",
+        "Professional Services"
+      ],
+      "owner_repo": null,
+      "commit_sha": null,
+      "arxiv_id": null,
+      "note": "HTTP 200. Requested finance path; scrape metadata url is the case-studies index. Not a login wall. Not the recording's unnamed migration quote."
+    }
+  ]
+}

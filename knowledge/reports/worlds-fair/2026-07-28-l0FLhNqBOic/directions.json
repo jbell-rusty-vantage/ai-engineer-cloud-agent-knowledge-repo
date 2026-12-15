@@ -1,0 +1,24 @@
+{
+  "video_id": "l0FLhNqBOic",
+  "taxonomy_version": "1.0.0",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What three-stage forward-deployed agent, dependency-graph representation, and control loop do the speakers describe, and which repository, paper, named-customer case study, or demonstration documents that harness?",
+      "entity_ids": ["p-first-speaker", "p-jd", "o-varick-agents", "prod-varick-os", "prod-fd-agent"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "Which open-source model and which post-training or RL procedure do the speakers name for process-flow writing and graph traversal, and which paper, model card, or repository documents that procedure?",
+      "entity_ids": ["p-jd", "m-kimiko-26", "prod-claude"],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What does the recording establish about the Varick OS platform the engineers use to spin up, monitor, and govern agents on existing systems of record, and which official page, repository, or demonstration shows that platform?",
+      "entity_ids": ["o-varick-agents", "prod-varick-os", "prod-netsuite", "prod-dynamics", "prod-sap", "prod-salesforce"],
+      "depends_on": []
+    }
+  ]
+}

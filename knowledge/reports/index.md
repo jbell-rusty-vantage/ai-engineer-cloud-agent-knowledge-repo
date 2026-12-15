@@ -130,3 +130,4 @@
 | [matthew-berman/2026-12-15-qhJCbxui8SA](matthew-berman/2026-12-15-qhJCbxui8SA/) | `matthew-berman` | draft | 2026-12-15 | What qhJCbxui8SA adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-28-wpOA-UXynoM](worlds-fair/2026-07-28-wpOA-UXynoM/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the YouTube page, the talk page, and Factory's current docs and repositories establish about wpOA-UXynoM |
 | [matthew-berman/2026-12-15-dzOJL7KVkkM](matthew-berman/2026-12-15-dzOJL7KVkkM/) | `matthew-berman` | draft | 2026-12-15 | What dzOJL7KVkkM adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-28-l0FLhNqBOic](worlds-fair/2026-07-28-l0FLhNqBOic/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the YouTube page, the talk page, and the July 2025 report establish about l0FLhNqBOic |
