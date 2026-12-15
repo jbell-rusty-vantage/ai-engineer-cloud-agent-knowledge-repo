@@ -1,0 +1,97 @@
+{
+  "video_id": "l0FLhNqBOic",
+  "category_code": "post_training_continual_learning",
+  "question": "Which open-source model and which post-training or RL procedure do the speakers name for process-flow writing and graph traversal, and which paper, model card, or repository documents that procedure?",
+  "entity_ids": ["p-jd", "m-kimiko-26", "prod-claude"],
+  "tavily": {
+    "intake_prior_query": "Vasuman Moza Varick Agents CEO",
+    "intake_prior_status": 432,
+    "this_direction_query": "Kimiko 26 model",
+    "further_queries_sent": false,
+    "stopped_because": "MCP tavily_search and the one HTTPS POST both returned HTTP 432. No retry. No further query."
+  },
+  "queries": [
+    {
+      "query": "Kimiko 26 model",
+      "tool": "tavily_search",
+      "channel": "mcp",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "retried": false,
+      "urls": [],
+      "result_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/directions/post_training_continual_learning/tavily/mcp-kimiko-26-model.json",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Kimiko 26 model",
+      "tool": "https_post",
+      "endpoint": "https://api.tavily.com/search",
+      "authorization": "Bearer TAVILY_API_KEY",
+      "request": {
+        "query": "Kimiko 26 model",
+        "search_depth": "advanced",
+        "max_results": 5
+      },
+      "sent": true,
+      "http_status": 432,
+      "retried": false,
+      "urls": [],
+      "result_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/directions/post_training_continual_learning/tavily/https-kimiko-26-model.body.json",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    }
+  ],
+  "urls_from_search": [],
+  "name_resolution": {
+    "model_as_heard": "Kimiko 26",
+    "equated_to_another_name": false,
+    "page_title_that_equates_it": null,
+    "qwen_or_zenml_url_added": false,
+    "claude_verbosity_treated_as_anthropic_paper": false,
+    "arxiv_id_spoken": false
+  },
+  "shortlist": [
+    {
+      "url": "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-for-forward-deployed-engineering",
+      "origin": "opened_page_lead",
+      "query": null,
+      "query_sent": false,
+      "http_status": null,
+      "kind": null,
+      "documents_named_procedure": false,
+      "why": "The parent already captured the YouTube description for l0FLhNqBOic, and that description links this talk page. This scout did not open the page. It is not a Tavily result. The failed query Kimiko 26 model returned no URL, so this page is not a repository, paper, model card, or demonstration for the named procedure."
+    }
+  ],
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "query": "Kimiko 26 model",
+      "http_status": 432,
+      "reason": "MCP tavily_search and POST https://api.tavily.com/search for Kimiko 26 model both returned HTTP 432 and no URLs. The recording names no repository. No repository URL was invented."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "query": "Kimiko 26 model",
+      "http_status": 432,
+      "reason": "No arXiv id was spoken. The same query returned HTTP 432 and no paper URL. No paper URL was invented. Claude verbosity is not recorded as an Anthropic paper."
+    },
+    {
+      "kind": "model_card",
+      "status": "insufficient",
+      "query": "Kimiko 26 model",
+      "http_status": 432,
+      "reason": "The recording names Kimiko 26 as an open-source model the speakers are a fan of, and says a lot of other models would do fine. The query returned HTTP 432 and no model-card URL. No result page title equated Kimiko 26 with Qwen, Kimi, or any other name. No model-card URL was invented."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "query": "Kimiko 26 model",
+      "http_status": 432,
+      "reason": "The same query returned HTTP 432 and no demonstration URL. No demonstration URL was invented."
+    }
+  ]
+}

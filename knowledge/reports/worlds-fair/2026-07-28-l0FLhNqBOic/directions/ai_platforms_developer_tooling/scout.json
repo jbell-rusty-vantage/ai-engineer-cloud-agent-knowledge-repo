@@ -1,0 +1,197 @@
+{
+  "video_id": "l0FLhNqBOic",
+  "run_id": "50a93afe-a0e1-490d-8147-a3c0a5d7fc4f",
+  "category_code": "ai_platforms_developer_tooling",
+  "question": "What does the recording establish about the Varick OS platform the engineers use to spin up, monitor, and govern agents on existing systems of record, and which official page, repository, or demonstration shows that platform?",
+  "entity_ids": [
+    "o-varick-agents",
+    "prod-varick-os",
+    "prod-netsuite",
+    "prod-dynamics",
+    "prod-sap",
+    "prod-salesforce"
+  ],
+  "company": "Varick Agents",
+  "division": null,
+  "division_note": "The first speaker says he is the CEO of Varick Agents. JD says he leads the platform team. That team is inside Varick Agents. Dynamics is not Microsoft. Verkada, Verity, Verek, and Verica are heard spellings and are not equated with Varick Agents.",
+  "tavily": {
+    "status": "http_432",
+    "mcp_tool": "tavily_search",
+    "mcp_query": "Varick OS platform Varick Agents",
+    "mcp_search_depth": "advanced",
+    "mcp_max_results": 5,
+    "mcp_topic": "general",
+    "mcp_http_status": 432,
+    "mcp_retried": false,
+    "mcp_result_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/directions/ai_platforms_developer_tooling/tavily/mcp-varick-os-platform-varick-agents.json",
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query": "Varick OS platform Varick Agents",
+    "https_search_depth": "advanced",
+    "https_max_results": 5,
+    "https_http_status": 432,
+    "https_retried": false,
+    "https_result_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/directions/ai_platforms_developer_tooling/tavily/varick-os-platform-varick-agents.json",
+    "urls_returned": [],
+    "further_queries_sent": false,
+    "stopped": true,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "queries": [
+    {
+      "query": "Varick OS platform Varick Agents",
+      "hunt": "platform_page_repository_paper_case_study_demonstration",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "Varick OS platform Varick Agents",
+      "hunt": "platform_page_repository_paper_case_study_demonstration",
+      "tool": "https://api.tavily.com/search",
+      "method": "POST",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "sent": true,
+      "http_status": 432,
+      "urls": []
+    }
+  ],
+  "recording": {
+    "source": "intake/summary.md",
+    "establishes": "The first speaker names their own Varick OS platform for spinning agents up, monitoring them, and a governance and eval suite. He says the agents live on the systems of record the customer already uses, and he names Salesforce, NetSuite, Dynamics, and SAP. He says the belief at Varick is to build agents on top of those systems.",
+    "five_million_five_year": {
+      "recording": "NetSuite",
+      "youtube_description": "SAP",
+      "equated": false,
+      "customer_named": false
+    },
+    "dynamics_is_microsoft": false,
+    "customer_named": false,
+    "servicenow_or_workday_named": false,
+    "repository_paper_or_demonstration_named": false
+  },
+  "not_equated": [
+    "Heard spellings Verkada, Verity, Verek, and Verica are not Varick Agents.",
+    "The recording's five-million-dollar, five-year quote is a migration to NetSuite. The YouTube description states those figures for a migration to SAP. Those sentences are not the same claim.",
+    "Dynamics is not Microsoft.",
+    "No customer is named in the recording."
+  ],
+  "not_added": [
+    "ServiceNow",
+    "Workday",
+    "https://www.varickagents.com/case-studies-finance"
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.varickagents.com/",
+      "origin": "packet_lead",
+      "query": null,
+      "evidence": false,
+      "named_in_recording": false,
+      "note": "August packet homepage lead for Varick Agents. Not opened. Not returned by the query Varick OS platform Varick Agents. Not evidence that this page shows Varick OS."
+    },
+    {
+      "url": "https://www.varickagents.com/careers",
+      "origin": "packet_lead",
+      "query": null,
+      "evidence": false,
+      "named_in_recording": false,
+      "note": "August packet careers lead. Not opened. Not returned by search. The recording says they are hiring and does not name this page."
+    },
+    {
+      "url": "https://jobs.ashbyhq.com/varick-agents/b85922b5-485f-4c04-9800-fb50f1e5660a",
+      "origin": "packet_lead",
+      "query": null,
+      "evidence": false,
+      "named_in_recording": false,
+      "note": "August packet job-posting lead. Not opened. Not returned by search. Not a repository, paper, case study, or demonstration."
+    },
+    {
+      "url": "https://learn.varickagents.com/fde-in-30-days",
+      "origin": "packet_lead",
+      "query": null,
+      "evidence": false,
+      "named_in_recording": false,
+      "note": "August packet learning-page lead. Not opened. Not returned by search. The recording does not name a 30-day page."
+    },
+    {
+      "url": "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-for-forward-deployed-engineering",
+      "origin": "opened_page",
+      "query": null,
+      "evidence": false,
+      "named_in_recording": false,
+      "note": "Talk page linked from the YouTube description the parent already captured. It is the page for this recording. It is not a Varick OS product page, repository, or demonstration. The description's five-million-dollar, five-year sentence names SAP. The recording's matching sentence names NetSuite. Those are not equated."
+    },
+    {
+      "url": "https://x.com/vasuman",
+      "origin": "opened_page",
+      "query": null,
+      "evidence": false,
+      "named_in_recording": false,
+      "note": "Speaker link in the YouTube description the parent already captured. The recording's first speaker says his name is Varick. That heard name is not equated with the handle on this URL. Not a platform page."
+    },
+    {
+      "url": "https://www.linkedin.com/in/vasumanmoza/",
+      "origin": "opened_page",
+      "query": null,
+      "evidence": false,
+      "named_in_recording": false,
+      "note": "Speaker link in the YouTube description the parent already captured. Vasuman Moza is the catalog and description name. The recording does not say that name. Not a platform page."
+    }
+  ],
+  "urls": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "The query Varick OS platform Varick Agents was sent once to MCP tavily_search and once to POST https://api.tavily.com/search. Both returned HTTP 432 and no URLs. No GitHub repository was returned. The recording names no repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "note": "No arXiv abstract URL was returned. A separate arxiv.org query was not sent after HTTP 432. The recording names no paper for Varick OS."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "Search returned no case study. No customer is named in the recording. The finance case-study packet URL was not added. The five-million-dollar, five-year quote stays an unnamed-client sentence: NetSuite in the recording, SAP in the YouTube description, not equated."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "Search returned no demonstration, notebook, or official product page. Packet and description URLs on the shortlist are leads, not search results, and were not opened by this scout."
+    },
+    "official_page": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "Search returned no official Varick OS page. https://www.varickagents.com/ remains a packet lead, not evidence."
+    }
+  },
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "reason": "Query Varick OS platform Varick Agents returned HTTP 432 from MCP tavily_search and from POST https://api.tavily.com/search. urls is empty."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "reason": "The same query returned HTTP 432 and no arXiv URL. No further query was sent."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "reason": "The same query returned HTTP 432 and no case-study URL. No customer is named in the recording."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "reason": "The same query returned HTTP 432 and no demonstration URL."
+    }
+  ]
+}

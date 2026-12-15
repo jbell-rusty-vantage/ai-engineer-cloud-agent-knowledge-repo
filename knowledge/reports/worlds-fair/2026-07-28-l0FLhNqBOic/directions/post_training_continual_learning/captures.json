@@ -1,0 +1,92 @@
+{
+  "video_id": "l0FLhNqBOic",
+  "category_code": "post_training_continual_learning",
+  "retrieved_at": "2026-12-15T15:47:48Z",
+  "shortlist": [
+    "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-for-forward-deployed-engineering"
+  ],
+  "reuse": {
+    "sibling_dir": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/directions/agent_architecture_harnesses/captures/",
+    "present_when_extraction_started": false,
+    "used_sibling_file": false,
+    "later_sibling_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/directions/agent_architecture_harnesses/captures/ai-engineer-talk.md",
+    "later_sibling_sha256": "dcc6ad9283084057ac7bf0f86d15caae8830ec4221d61110aabdf1017899ff57",
+    "note": "The harnesses captures directory was absent when this extractor listed the run, so this direction scraped the shortlist URL. A file written later at that sibling path is byte-identical to this capture."
+  },
+  "captures": [
+    {
+      "capture_id": "cap1",
+      "source_id": "s1",
+      "url": "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-for-forward-deployed-engineering",
+      "title": "AI tools for Forward Deployed Engineering | AI Engineer",
+      "publisher": "AI Engineer",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/directions/post_training_continual_learning/captures/ai-engineer-talk.md",
+      "sha256": "dcc6ad9283084057ac7bf0f86d15caae8830ec4221d61110aabdf1017899ff57",
+      "bytes": 27910,
+      "status_code": 200,
+      "scrape_id": "01a27a62-39d9-750a-925f-c0340dc4cbf8",
+      "conversation_id": "16dc8745-95d5-4658-b01b-6955e76e16f1",
+      "formats": [
+        "markdown"
+      ],
+      "only_main_content": true,
+      "max_age": 0,
+      "og_url_printed_on_page": "https://ai.engineer/talks/l0FLhNqBOic-ai-tools-forward-deployed-engineering",
+      "og_url_fetched": false,
+      "arxiv_id": null,
+      "pdf_url": null,
+      "owner_repo": null,
+      "commit": null,
+      "transcript_loaded": false,
+      "transcript_widget": "Loading transcript\u2026",
+      "named_on_page_not_fetched": [
+        {
+          "kind": "model_card",
+          "url": "https://huggingface.co/moonshotai/Kimi-K2.6",
+          "page_label": "Kimi K2.6 model card and weights",
+          "page_kind_label": "Repository"
+        },
+        {
+          "kind": "paper",
+          "url": "https://mirro.ai/wp-content/uploads/2026/01/MIT_v0.1_State_of_AI_in_Business_2025_Report.pdf",
+          "page_label": "The GenAI Divide: State of AI in Business 2025",
+          "page_kind_label": "Paper",
+          "documents_post_training_or_rl_procedure": false
+        }
+      ],
+      "locators": [
+        {
+          "locator_id": "analysis-training",
+          "heading": "Train for the details the client actually needs",
+          "anchor": "analysis-training-heading",
+          "capture_lines": "222-226"
+        },
+        {
+          "locator_id": "retrieval-training",
+          "heading": "Train the model to find the right context",
+          "anchor": "retrieval-training-heading",
+          "capture_lines": "232-245"
+        },
+        {
+          "locator_id": "takeaways",
+          "heading": "Ideas worth remembering",
+          "anchor": "essay-takeaways-heading",
+          "capture_lines": "93"
+        },
+        {
+          "locator_id": "slide-chapter-building",
+          "heading": "Slide chapters, Building the Agent",
+          "anchor": "slide-chapters",
+          "capture_lines": "55-59"
+        },
+        {
+          "locator_id": "resources",
+          "heading": "Resources, From the talk",
+          "anchor": "talk-resources-heading",
+          "capture_lines": "259-273"
+        }
+      ]
+    }
+  ]
+}

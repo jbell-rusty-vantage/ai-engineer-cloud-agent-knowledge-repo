@@ -1,0 +1,334 @@
+{
+  "video_id": "l0FLhNqBOic",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query": "Vasuman Moza Varick Agents CEO",
+    "mcp_http_status": 432,
+    "mcp_retried": false,
+    "mcp_result_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/intake/tavily/mcp-vasuman-moza-varick-agents.json",
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_sent": "Vasuman Moza Varick Agents CEO",
+    "https_body": {
+      "query": "Vasuman Moza Varick Agents CEO",
+      "max_results": 5,
+      "search_depth": "advanced"
+    },
+    "https_http_status": 432,
+    "https_retried": false,
+    "https_result_file": "artifacts/runs/50a93afe-a0e1-490d-8147-a3c0a5d7fc4f/intake/tavily/vasuman-moza-varick-agents.json",
+    "further_queries_sent": false
+  },
+  "speaker_self_identification": {
+    "first_speaker_states_own_name": "Varick",
+    "first_speaker_states_title": "CEO of Varick Agents",
+    "first_speaker_states_vasuman_moza": false,
+    "company_strings_also_heard": ["Verkada", "Verity", "Verek", "Verica"],
+    "jd_addresses_first_speaker_as": ["Voss", "Vass"],
+    "handback_says": "Petey",
+    "strings_equated": false,
+    "jd_introduced_as": "JD Pruitt, head of engineering",
+    "jd_states_own_name": false,
+    "jd_states_role": "I lead the platform team"
+  },
+  "not_in_recording": [
+    "Vasuman Moza",
+    "SolidCart",
+    "Work-bench",
+    "ServiceNow",
+    "Workday",
+    "Fortune 500",
+    "Qwen",
+    "Qwen 2.5",
+    "ZenML",
+    "a named customer",
+    "a repository",
+    "a paper",
+    "a package",
+    "a graph database product name"
+  ],
+  "heard_strings_not_equated": [
+    {"heard": "Varick", "not_equated_to": "Vasuman Moza"},
+    {"heard": "Verkada", "not_equated_to": "Varick Agents or the company Verkada"},
+    {"heard": "Verity", "not_equated_to": "Varick Agents"},
+    {"heard": "Verek", "not_equated_to": "Varick Agents"},
+    {"heard": "Verica", "not_equated_to": "Varick Agents"},
+    {"heard": "Voss", "not_equated_to": "Varick or Vasuman Moza"},
+    {"heard": "Vass", "not_equated_to": "Varick or Vasuman Moza"},
+    {"heard": "Petey", "not_equated_to": "JD Pruitt or Varick"},
+    {"heard": "Kimiko 26", "not_equated_to": "Qwen 2.5 or any other model name"},
+    {"heard": "gold loops", "not_equated_to": "a library or product"},
+    {"heard": "FTE", "not_equated_to": "FDE"},
+    {"heard": "FDA", "not_equated_to": "FDE"},
+    {"heard": "cursor and throttle of the open eye", "not_equated_to": "Cursor, Anthropic, or OpenAI"}
+  ],
+  "packet_urls_not_opened": [
+    {"url": "https://www.varickagents.com/", "status": "lead"},
+    {"url": "https://learn.varickagents.com/fde-in-30-days", "status": "lead"},
+    {"url": "https://jobs.ashbyhq.com/varick-agents/b85922b5-485f-4c04-9800-fb50f1e5660a", "status": "lead"},
+    {"url": "https://www.varickagents.com/careers", "status": "lead"},
+    {"url": "https://www.varickagents.com/case-studies-finance", "status": "lead"},
+    {"url": "https://www.anthropic.com/", "status": "lead"},
+    {"url": "https://claude.com/solutions/enterprise", "status": "lead"},
+    {"url": "https://www.ai.engineer/", "status": "lead"},
+    {"url": "https://www.ai.engineer/worldsfair/schedule", "status": "lead"},
+    {"url": "https://www.postgresql.org/", "status": "lead"}
+  ],
+  "entities": [
+    {
+      "id": "p-first-speaker",
+      "kind": "person",
+      "name_as_heard": "Varick",
+      "title_as_heard": "CEO of Varick Agents",
+      "name_as_printed": "Vasuman Moza",
+      "name_basis": "The first speaker says his name is Varick and that he is the CEO of Varick Agents. The catalog title and the August packet print Vasuman Moza. Those strings are not equated. JD addresses him as Voss and as Vass. The handback says Petey. Those strings are not equated either.",
+      "also_heard_not_equated": ["Voss", "Vass", "Petey"],
+      "organization_as_heard": "Varick Agents",
+      "division": null,
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "MCP tavily_search for \"Vasuman Moza Varick Agents CEO\" returned HTTP 432 and was not retried. HTTPS POST https://api.tavily.com/search for the same query returned HTTP 432 and was not retried. No further query was sent. No page was opened."
+    },
+    {
+      "id": "p-jd",
+      "kind": "person",
+      "name_as_heard": null,
+      "name_as_introduced": "JD Pruitt",
+      "title_as_introduced": "head of engineering",
+      "role_as_said_by_jd": "I lead the platform team",
+      "name_basis": "The first speaker introduces his head of engineering as JD Pruitt. JD does not say that name. JD says he leads the platform team. The handback says Petey. Petey is not equated to JD Pruitt.",
+      "organization_as_heard": "the company the first speaker calls Varick Agents",
+      "division": "platform team, as JD states it",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432. JD Pruitt has no settled page."
+    },
+    {
+      "id": "o-varick-agents",
+      "kind": "organization",
+      "name_as_heard": "Varick Agents",
+      "name_as_printed": "Varick Agents",
+      "also_heard_not_equated": ["Verkada", "Verity", "Verek", "Verica"],
+      "division": null,
+      "division_basis": "The first speaker says he is the CEO of Varick Agents. No mega-company division is named. JD says he leads the platform team. That is a team inside the company, not a separate company. Verkada, Verity, Verek, and Verica are heard later and are not equated to Varick Agents. The recording's Verkada spelling is an unresolved hearing.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://www.varickagents.com/", "status": "lead"},
+        {"url": "https://learn.varickagents.com/fde-in-30-days", "status": "lead"},
+        {"url": "https://www.varickagents.com/careers", "status": "lead"},
+        {"url": "https://www.varickagents.com/case-studies-finance", "status": "lead"}
+      ],
+      "search": "No second Tavily query was sent after HTTP 432. Packet URLs stay leads. They were not opened. The recording does not say SolidCart, Work-bench, a founding year, a headquarters, Fortune 500, or a headcount."
+    },
+    {
+      "id": "prod-varick-os",
+      "kind": "product",
+      "name_as_heard": "Varick OS",
+      "name_basis": "The first speaker says they have their own Varick OS platform to spin up agents, monitor them, and include a governance and eval suite, on top of the customer's systems of record.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432. No product page was opened."
+    },
+    {
+      "id": "prod-fd-agent",
+      "kind": "product",
+      "name_as_heard": "FD agent",
+      "also_heard": ["FDE agent", "forward deployed agent", "engagement agent", "workflow agent", "AIFDE"],
+      "name_basis": "JD calls it an FD agent and the Codex for their FDEs. He names three stages: the engagement agent, the workflow agent, and a final autonomous stage still in development. The first speaker later says AIFDE. AIFDE is not equated to a printed product name.",
+      "stages": [
+        {"name_as_heard": "engagement agent", "status_as_heard": "in use as the FDE assistant"},
+        {"name_as_heard": "workflow agent", "status_as_heard": "embedded in the platform, beside Claude or Codex"},
+        {"name_as_heard": "autonomous assistant", "status_as_heard": "still in development; he says they are not at that stage yet"}
+      ],
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432. No repository was named in the recording."
+    },
+    {
+      "id": "m-kimiko-26",
+      "kind": "model",
+      "name_as_heard": "Kimiko 26",
+      "name_basis": "JD says they are a fan of Kimiko 26, and that a lot of other open-source models would do fine. The technologies packet reports Qwen 2.5 from a secondary ZenML case study. Kimiko 26 and Qwen 2.5 are not equated.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432. No model card was opened."
+    },
+    {
+      "id": "prod-claude",
+      "kind": "product",
+      "name_as_heard": "Claude",
+      "name_basis": "JD says FDEs upload about 150 pages to Claude, wait like 2 minutes, and get verbose and incorrect analysis. He says the workflow agent works next to Claude or Codex. He says Claude is verbose and confuses people who share a name. The recording does not say Anthropic makes Claude.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://claude.com/solutions/enterprise", "status": "lead"}
+      ],
+      "search": "No second Tavily query was sent after HTTP 432. The packet Claude URL was not opened."
+    },
+    {
+      "id": "prod-claude-code",
+      "kind": "product",
+      "name_as_heard": "Claude Code",
+      "name_basis": "The first speaker lists Claude Code among AI tools, beside a cursor, Codex, and a factory. He does not demonstrate it.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "prod-codex",
+      "kind": "product",
+      "name_as_heard": "Codex",
+      "name_basis": "The first speaker lists Codex among AI tools. JD says the platform team is hanging out with Codex and Claude, and that the workflow agent works next to Claude or Codex. He also calls the FD agent the Codex for their FDEs. The recording does not say OpenAI.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "o-cursor",
+      "kind": "organization",
+      "name_as_heard": "Cursor",
+      "name_basis": "The first speaker names Cursor as an industry giant in the room, and later says a cursor as an example of AI tooling. This talk is not a Cursor talk.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "o-factory",
+      "kind": "organization",
+      "name_as_heard": "Factory",
+      "name_basis": "The first speaker names Factory as an industry giant in the room, and later says a factory as an example of AI tooling. This talk is not a Factory talk. Continuity records wpOA-UXynoM as a non-match.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "o-anthropic",
+      "kind": "organization",
+      "name_as_heard": "Anthropic",
+      "name_basis": "The first speaker names Anthropic as an industry giant in the room. He does not say Anthropic makes Claude. The packet connects them. That connection was not opened.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://www.anthropic.com/", "status": "lead"}
+      ],
+      "search": "No second Tavily query was sent after HTTP 432. The packet URL was not opened."
+    },
+    {
+      "id": "prod-netsuite",
+      "kind": "product",
+      "name_as_heard": "NetSuite",
+      "name_basis": "The first speaker names NetSuite as a system of record enterprises have migrated to. The unnamed client quote is $5,000,000 and 5 years migrating to NetSuite. He does not say Oracle.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "prod-dynamics",
+      "kind": "product",
+      "name_as_heard": "Dynamics",
+      "name_basis": "The first speaker names Dynamics with NetSuite, SAP, and Salesforce as systems of record they will not ask a customer to leave. He does not say Microsoft. Dynamics is not recorded as Microsoft.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "prod-sap",
+      "kind": "product",
+      "name_as_heard": "SAP",
+      "name_basis": "Named as a system of record in the same list as NetSuite, Dynamics, and Salesforce.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "prod-salesforce",
+      "kind": "product",
+      "name_as_heard": "Salesforce",
+      "name_basis": "Named as a system of record in the same list. This talk is not a Salesforce talk.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "prod-postgres",
+      "kind": "product",
+      "name_as_heard": "Postgres",
+      "name_basis": "JD says you can just use Postgres, or a graph DB from the booths, and that it does not really matter what you use. He says they use a dependency graph. The packet stores that graph in Postgres. The recording does not.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "packet_leads": [
+        {"url": "https://www.postgresql.org/", "status": "lead"}
+      ],
+      "search": "No second Tavily query was sent after HTTP 432. The packet URL was not opened."
+    },
+    {
+      "id": "prod-granola",
+      "kind": "product",
+      "name_as_heard": "granola",
+      "name_basis": "JD says the engagement agent pulls in their granola notes. He does not name a company or a product URL.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "prod-powerpoint",
+      "kind": "product",
+      "name_as_heard": "PowerPoint",
+      "name_basis": "JD says the engagement agent reads PowerPoint slides. He does not say Microsoft.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "prod-slack",
+      "kind": "product",
+      "name_as_heard": "Slack",
+      "name_basis": "JD's entity example is an email spelling of Sarah and a Slack message with a different spelling. He does not name a Slack company or plan.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "proto-mcp",
+      "kind": "protocol",
+      "name_as_heard": "MCPs",
+      "name_basis": "The first speaker says robust MCPs let them execute work with near perfection, beside browser-use tooling and API tooling. He does not name a specification version or a repository.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432."
+    },
+    {
+      "id": "b-mit-review-95",
+      "kind": "benchmark",
+      "name_as_heard": "the MIT review",
+      "figure_as_heard": "95 percent of generative AI pilots fail to reach production",
+      "name_basis": "The first speaker calls this a semi-outdated but still relevant statistic like the MIT review. He names no paper, author, or year.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "paper_invented": false,
+      "search": "No second Tavily query was sent after HTTP 432. No paper was opened."
+    },
+    {
+      "id": "b-other-statistic-87",
+      "kind": "benchmark",
+      "name_as_heard": "the other statistic",
+      "figure_as_heard": "87 percent; most AI pilots do not produce measurable ROI or do not ship to production",
+      "name_basis": "He separates this from the MIT review sentence and calls it the other statistic, a very similar thing. He does not assign it to the MIT review by name. No paper was invented.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "paper_invented": false,
+      "search": "No second Tavily query was sent after HTTP 432. No paper was opened."
+    },
+    {
+      "id": "c-netsuite-quote",
+      "kind": "case_study",
+      "name_as_heard": "unnamed client quote",
+      "customer_name_spoken": false,
+      "quote_as_heard": "$5,000,000 and 5 years migrating to NetSuite",
+      "name_basis": "The first speaker says this is one of the quotes from our clients. No customer name is spoken. No case study was invented.",
+      "canonical_url": null,
+      "url_status": "unresolved",
+      "search": "No second Tavily query was sent after HTTP 432. The packet finance case-study URL was not opened and was not matched to this quote."
+    }
+  ]
+}
