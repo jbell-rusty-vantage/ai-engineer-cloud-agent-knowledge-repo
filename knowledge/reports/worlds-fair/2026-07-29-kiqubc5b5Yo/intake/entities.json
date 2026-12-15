@@ -1,0 +1,337 @@
+{
+  "video_id": "kiqubc5b5Yo",
+  "tavily": {
+    "tool": "tavily_search",
+    "query": "Brendan Rappazzo Morgan Stanley AlphaLab",
+    "http_status": 432,
+    "detail": "This request exceeds your plan's set usage limit.",
+    "retried": false,
+    "urls_settled": false
+  },
+  "entities": [
+    {
+      "id": "p1",
+      "kind": "person",
+      "name": "unnamed speaker",
+      "recording_form": null,
+      "packet_form": "Brendan Rappazzo Hogan; catalog title Brendan Rappazzo",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording does not say the speaker's name, Brendan, Rappazzo, or Hogan. The catalog title prints Brendan Rappazzo. The August packet prints Brendan Rappazzo Hogan and lists Brendan R. Hogan among eight Morgan Stanley authors. Those pages were not opened. Tavily returned HTTP 432 and was not retried. The heard silence and the printed names were not equated. Will Brown, Brendan O'Leary, and Brendan O'Donoghue are different people."
+    },
+    {
+      "id": "o1",
+      "kind": "organization",
+      "name": "Morgan Stanley",
+      "recording_form": "Morgan Stanley; about 30 PhD AI researchers; sell side",
+      "packet_form": "Morgan Stanley, parent of Morgan Stanley Machine Learning Research",
+      "canonical_url": null,
+      "resolution": "Unresolved as a URL. The recording says the work is at Morgan Stanley, in a group of about 30 PhD AI researchers, half academic and half applied, on the sell side. It does not say the division name Machine Learning Research. The packet parent URL https://www.morganstanley.com/ was not opened. Tavily returned HTTP 432 and was not retried. Morgan Stanley the parent was not equated with the catalog division."
+    },
+    {
+      "id": "o2",
+      "kind": "organization",
+      "name": "Morgan Stanley Machine Learning Research",
+      "recording_form": null,
+      "packet_form": "Morgan Stanley Machine Learning Research; MLR",
+      "canonical_url": null,
+      "resolution": "Unresolved. Catalog organization cell and the August organizations file print this division, with a team page URL. The recording does not say Machine Learning Research. That page was not opened. Tavily returned HTTP 432 and was not retried. This division was not equated with the spoken Morgan Stanley group, and it was not equated with Will Brown's catalog title mention of Morgan Stanley."
+    },
+    {
+      "id": "o3",
+      "kind": "organization",
+      "name": "Prime Intellect",
+      "recording_form": null,
+      "packet_form": "Prime Intellect, later employer",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organizations file says the presenter joined Prime Intellect in August 2026 after Morgan Stanley. The recording does not say Prime Intellect. The packet URL https://primeintellect.ai/ was not opened. Tavily returned HTTP 432 and was not retried. Prime Intellect was not recorded as this speaker's organization."
+    },
+    {
+      "id": "o4",
+      "kind": "organization",
+      "name": "Nvidia",
+      "recording_form": "Nvidia; hosted the Kaggle competition",
+      "packet_form": "NVIDIA",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Nvidia hosted a Kaggle competition to fine-tune NeMo Tron as a reasoning model. The packet prints NVIDIA and https://www.nvidia.com/. That page was not opened. Tavily returned HTTP 432 and was not retried. Nvidia was not equated with NVIDIA, and NeMo Tron was not equated with the ledger division NVIDIA Nemotron."
+    },
+    {
+      "id": "o5",
+      "kind": "organization",
+      "name": "OpenAI",
+      "recording_form": "OpenAI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names OpenAI as one provider the functional tool calling can target. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "o6",
+      "kind": "organization",
+      "name": "Anthropic",
+      "recording_form": "Anthropic",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Anthropic as one provider the functional tool calling can target. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled. Opus 4.5 and Claude Code are separate entities."
+    },
+    {
+      "id": "prod1",
+      "kind": "product",
+      "name": "Alpha Lab",
+      "recording_form": "Alpha Lab; Alpha Lab 1.0; Alpha Lab 2.0",
+      "packet_form": "AlphaLab; catalog ALPHALAB",
+      "canonical_url": null,
+      "resolution": "Unresolved. The heard form for this intake is Alpha Lab, with versions 1.0 and 2.0. The transcript file also renders the name without a space in some later sentences. The catalog prints ALPHALAB. The packet prints AlphaLab. Those forms were not equated. No GitHub, paper, or project URL was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "prod2",
+      "kind": "product",
+      "name": "Claude Code",
+      "recording_form": "Claude Code",
+      "packet_form": "Claude Code",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Claude Code, with Codex, as a harness that made long-horizon tasks feel possible in December 2025, and says Claude wrote the Alpha Lab harness. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "prod3",
+      "kind": "product",
+      "name": "Codex",
+      "recording_form": "Codex",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording pairs Codex with Claude Code as a harness available by December 2025. The August summary does not name Codex. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "prod4",
+      "kind": "product",
+      "name": "Jira",
+      "recording_form": "Jira board or Kanban board",
+      "packet_form": "Kanban board",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the experiment queue is formulated as a Jira board or a Kanban board, with cancel, add, and a strategist chat. The packet summary says Kanban and does not say Jira. No page was opened. Tavily returned HTTP 432 and was not retried. Jira the product and the Kanban shape were not given a canonical URL."
+    },
+    {
+      "id": "prod5",
+      "kind": "product",
+      "name": "Slurm",
+      "recording_form": "Slurm; 4 H100s",
+      "packet_form": "Slurm-based GPU cluster job submission",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Slurm manages the GPU cluster and that a model can request 4 H100s and a CPU count and submit a job. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "prod6",
+      "kind": "product",
+      "name": "Kaggle",
+      "recording_form": "Kaggle; Kaggle-shaped time series; Kaggle competition",
+      "packet_form": "Kaggle competition infrastructure",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording uses Kaggle as the shape of internal prediction problems and as the host form of the Nvidia fine-tuning competition and of the 2.0 eval. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "model1",
+      "kind": "model",
+      "name": "Opus 4.5",
+      "recording_form": "Opus 4.5",
+      "packet_form": "Opus 4.5",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says long-horizon work first felt possible in December 2025 with Opus 4.5. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled. The packet's Claude Opus 4.6 is a different printed name and was not equated."
+    },
+    {
+      "id": "model2",
+      "kind": "model",
+      "name": "NeMo Tron",
+      "recording_form": "NeMo Tron",
+      "packet_form": "Nemotron",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Nvidia's competition was to fine-tune NeMo Tron into a reasoning model. The packet prints Nemotron. Those spellings were not equated. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "model3",
+      "kind": "model",
+      "name": "GLM 5.2",
+      "recording_form": "GLM 5.2",
+      "packet_form": "GLM 5.2",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says general auto-research is already showing up with GLM 5.2. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "model4",
+      "kind": "model",
+      "name": "GPT-5.2",
+      "recording_form": null,
+      "packet_form": "GPT-5.2",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file says the paper shows GPT-5.2 and Claude Opus 4.6 with complementary search coverage. The recording does not say GPT-5.2. No page was opened. Tavily returned HTTP 432 and was not retried."
+    },
+    {
+      "id": "model5",
+      "kind": "model",
+      "name": "Claude Opus 4.6",
+      "recording_form": null,
+      "packet_form": "Claude Opus 4.6",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The technologies file pairs Claude Opus 4.6 with GPT-5.2. The recording says Opus 4.5. It does not say Claude Opus 4.6. Those versions were not equated. No page was opened. Tavily returned HTTP 432 and was not retried."
+    },
+    {
+      "id": "lib1",
+      "kind": "library",
+      "name": "XGBoost",
+      "recording_form": "XGBoost; tree methods",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording uses XGBoost as the method that worked in a strategist example, against transformer variants, leading toward more tree methods. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "lib2",
+      "kind": "library",
+      "name": "transformers",
+      "recording_form": "transformers; three variants of transformers",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says three transformer variants did not work well in the strategist example. It does not name a library package or a model id. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "repo1",
+      "kind": "repository",
+      "name": "GitHub code release",
+      "recording_form": "open-sourced all the code on GitHub",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the early-April release open-sourced the code on GitHub and does not say an owner, a repository name, a license, or a star count. Tavily returned HTTP 432 and was not retried. This heard release was not equated with the packet repository."
+    },
+    {
+      "id": "repo2",
+      "kind": "repository",
+      "name": "morganstanley/MSML",
+      "recording_form": null,
+      "packet_form": "github.com/morganstanley/MSML",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organizations and technologies files print https://github.com/morganstanley/MSML, Apache 2.0, and a star count. The recording does not say that repository, that license, or a star count. That page was not opened. Tavily returned HTTP 432 and was not retried. It was not equated with the heard GitHub release."
+    },
+    {
+      "id": "paper1",
+      "kind": "paper",
+      "name": "40-page tech report",
+      "recording_form": "40-page tech report; project page; personal site",
+      "packet_form": "arXiv 2604.08590; brendanhogan.github.io/alphalab-paper; ICLR 2026",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says a 40-page tech report went out with the early-April release, mentions a personal site and a project page, and does not read a URL. It does not say an arXiv id, ICLR, Apache 2.0, or author names. The packet prints arXiv 2604.08590, the Hogan project page, ICLR 2026, and authors Brendan R. Hogan, Xiwen Chen, James T. Wilson, Kashif Rasul, Adel Boyarsky, Thomas Kamei, Anderson Schneider, and Yuriy Nevmyvaka. Those pages were not opened. Tavily returned HTTP 432 and was not retried. The heard report and the printed id were not equated. The printed authors were not equated with the unnamed speaker."
+    },
+    {
+      "id": "proto1",
+      "kind": "protocol",
+      "name": "GRPL",
+      "recording_form": "GRPL; other on-policy distillation methods",
+      "packet_form": "GRPO; GRPO/on-policy distillation",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says they touch weights and do GRPL or other on-policy distillation on traces from open-source models. The packet prints GRPO. GRPL and GRPO were not equated. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "proto2",
+      "kind": "protocol",
+      "name": "functional tool calling",
+      "recording_form": "functional tool calling; provider agnostic",
+      "packet_form": "functional tool calling for provider agnosticism",
+      "canonical_url": null,
+      "resolution": "Unresolved as a specification. The recording says tool calls use functional tool calling so the harness can target OpenAI, Anthropic, or open-source providers. No spec page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "proto3",
+      "kind": "protocol",
+      "name": "meta harness optimization",
+      "recording_form": "meta harness optimization",
+      "packet_form": "meta-harness optimization",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the model reads traces and results and improves the harness. The packet hyphenates the name. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled. The spaced and hyphenated forms were not given separate identities, and neither was given a URL."
+    },
+    {
+      "id": "proto4",
+      "kind": "protocol",
+      "name": "on-policy distillation",
+      "recording_form": "on policy distillation; good traces from open source models; touching weights",
+      "packet_form": "on-policy distillation from open-source model traces",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names on-policy distillation beside GRPL. No paper or library page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled. It was not equated with GRPO."
+    },
+    {
+      "id": "proto5",
+      "kind": "protocol",
+      "name": "qualitative rubrics",
+      "recording_form": "qualitative rubrics; what makes a good researcher",
+      "packet_form": "qualitative rubrics grading research process quality",
+      "canonical_url": null,
+      "resolution": "Unresolved as a published rubric. The recording says rubrics grade traces for research-process quality and become a learning signal. No rubric document was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "case1",
+      "kind": "case_study",
+      "name": "Nvidia Kaggle fine-tune",
+      "recording_form": "Kaggle competition hosted by Nvidia; fine-tune NeMo Tron as a reasoning model; top 12 percent; 10 iterations; joined late",
+      "packet_form": "NVIDIA-hosted Kaggle competition; Nemotron; top 12%; 10 iterations",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording states the host, the model task, a top 12 percent result, about 10 iterations, and a late join. It does not name the competition slug. No competition page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled. NeMo Tron was not equated with Nemotron."
+    },
+    {
+      "id": "case2",
+      "kind": "case_study",
+      "name": "Karpathy-style LM speed running",
+      "recording_form": "Karpathy-style LM speed running; single agent in a loop; better training config for training an LLM",
+      "packet_form": "LLM pretraining; 22% lower loss",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the paper included Karpathy-style language-model speed running and that, versus a single agent in a loop, Alpha Lab found a better training config for training an LLM. It does not say 22 percent lower loss. The given name Karpathy is not expanded. No page was opened. Tavily returned HTTP 432 and was not retried. The heard result and the packet loss figure were not equated."
+    },
+    {
+      "id": "case3",
+      "kind": "case_study",
+      "name": "CUDA kernels",
+      "recording_form": "CUDA kernels",
+      "packet_form": "CUDA 4.4x speedup",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the paper looked at CUDA kernels. It does not say a 4.4x speedup. No page was opened. Tavily returned HTTP 432 and was not retried. The heard task and the packet speedup were not equated."
+    },
+    {
+      "id": "case4",
+      "kind": "case_study",
+      "name": "academic traffic time series",
+      "recording_form": "academic traffic time series data set",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the paper looked at an academic traffic time series. It does not name the dataset or a score. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "case5",
+      "kind": "case_study",
+      "name": "internal models through risk",
+      "recording_form": "a handful of internal models; meaningful improvements; through risk into production",
+      "packet_form": "production-grade improvements now going through risk",
+      "canonical_url": null,
+      "resolution": "Unresolved as a named deployment. The recording says a handful of already decent internal models were given to the system, which found meaningful improvements now going through risk into production. It names no desk, model, or metric. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "case6",
+      "kind": "case_study",
+      "name": "credit bonds to muni bonds",
+      "recording_form": "credit bonds could transfer to muni bonds",
+      "packet_form": "transferring solutions across trading desks",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording gives credit bonds to muni bonds as a transfer the agents should automate. It does not report a finished transfer or a measured result. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "case7",
+      "kind": "case_study",
+      "name": "10 to 20 environments",
+      "recording_form": "on the order of 10 to 20 careful environments; reinforcement learning signal; containerized models; public leaderboard; private leaderboard",
+      "packet_form": "10-20 carefully built environments as RL signal",
+      "canonical_url": null,
+      "resolution": "Unresolved as a published benchmark suite. The recording says about 10 to 20 environments are the reinforcement-learning signal for Alpha Lab 2.0, with containerized submissions and a public score plus a private leaderboard. It does not name the environments. No page was opened. Tavily returned HTTP 432 and was not retried. No canonical URL was settled."
+    },
+    {
+      "id": "bench1",
+      "kind": "benchmark",
+      "name": "packet CUDA and pretraining figures",
+      "recording_form": null,
+      "packet_form": "CUDA 4.4x speedup; LLM pretraining 22% lower loss",
+      "canonical_url": null,
+      "resolution": "Unresolved. Packet-only. The organizations file attributes a CUDA 4.4x speedup and 22 percent lower LLM-pretraining loss to the paper page. The recording does not say those figures. That page was not opened. Tavily returned HTTP 432 and was not retried. These figures were not merged into the spoken CUDA-kernel task or the spoken better training config."
+    }
+  ]
+}

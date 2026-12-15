@@ -1,0 +1,37 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "queries": [
+    {
+      "query": "Morgan Stanley Alpha Lab GitHub harness",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from MCP and HTTPS so the query was not sent"
+    },
+    {
+      "query": "AlphaLab autonomous multi-agent research arxiv",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from MCP and HTTPS so the query was not sent"
+    },
+    {
+      "query": "Morgan Stanley Machine Learning Research AlphaLab repository",
+      "tool": "tavily_search",
+      "sent": false,
+      "http_status": 432,
+      "reason": "This session already received HTTP 432 from MCP and HTTPS so the query was not sent"
+    }
+  ],
+  "urls": [],
+  "insufficient_leads": {
+    "note": "repository, paper, case study, and demonstration were not discoverable because Tavily returned no URLs. Strategy, framework, and tools for the Morgan Stanley division stay unmarked until a page is opened.",
+    "repository": "not discoverable because Tavily returned no URLs",
+    "paper": "not discoverable because Tavily returned no URLs",
+    "case_study": "not discoverable because Tavily returned no URLs",
+    "demonstration": "not discoverable because Tavily returned no URLs",
+    "strategy": "unmarked until a page is opened",
+    "framework": "unmarked until a page is opened",
+    "tools": "unmarked until a page is opened"
+  }
+}
