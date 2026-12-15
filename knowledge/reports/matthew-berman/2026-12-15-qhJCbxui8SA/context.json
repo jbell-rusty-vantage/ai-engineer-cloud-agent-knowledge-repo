@@ -1,0 +1,258 @@
+{
+  "video_id": "qhJCbxui8SA",
+  "oldest_first_index": 62,
+  "published_on": "2023-05-27",
+  "published_on_basis": "datePublished and uploadDate are both 2023-05-27T07:30:57-07:00, which is 2023-05-27T14:30:57Z. The visible Uploaded at line is 2023-05-27 and the visible Published at line is empty. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "Insane AI News You Missed This Week (Microsoft, OpenAI, Nvidia, Robots, Adobe, and more)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Insane AI News You Missed This Week (Microsoft, OpenAI, Nvidia, Robots, Adobe, and more)",
+  "channel": "Matthew Berman",
+  "length_visible": "11:25",
+  "duration_metadata": "PT11M25S",
+  "length_note": "The visible Length line is 11:25 and the duration metadata is PT11M25S. Those strings state the same eleven minutes and twenty-five seconds.",
+  "category": "Science & Technology",
+  "views": 9827,
+  "likes": 463,
+  "counts_note": "Views and likes are this retrieval on 2026-12-15. The watch-page lines read Views 9827 and Likes 463. userInteractionCount lists 463 then 9827.",
+  "queries": [
+    {
+      "query": "OpenAI governance of superintelligence capability threshold licenses audits",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "topic": "general",
+      "include_domains": [
+        "openai.com"
+      ],
+      "include_raw_content": false,
+      "error": "Search failed",
+      "detail": "Non-JSON response returned, please try again",
+      "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "capture_path": "artifacts/runs/d19f0db5-1e41-4d1e-b037-a10e41e0b84d/captures/tavily-openai-governance-domains.json",
+      "sha256": "6597981fa5701ea7b4ce402d49477a7ff7b4f33fad8dcb521a1e709a67ce6d6b"
+    },
+    {
+      "query": "OpenAI governance of superintelligence blog",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 5,
+      "topic": "general",
+      "include_raw_content": false,
+      "error": "Search failed",
+      "detail": "Non-JSON response returned, please try again",
+      "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "capture_path": "artifacts/runs/d19f0db5-1e41-4d1e-b037-a10e41e0b84d/captures/tavily-openai-governance.json",
+      "sha256": "7a62d6ba7e0283db36a18e9bc36892d6adde92548113267e74fe1b1850b39199"
+    }
+  ],
+  "search_count": 2,
+  "search_limit_note": "Both Tavily searches returned a non-JSON error and no snippets. This is not the HTTP 432 plan-limit response from earlier sessions. The tvly binary was not on PATH, so it was not used as another search. No further Tavily search was sent. The later opens used URLs printed in the watch-page description.",
+  "open_count": 5,
+  "open_limit_note": "Five opens were used. One is the watch page. The other four are description links: the OpenAI post, the LIMA abstract, the DragGAN project page, and the Anthropic Series C post. The watch-page markdown also contained a Transcript section. That section was not saved and was not used for what he says. Microsoft Build, the Adobe generative-fill page, the Wccftech article, and the Firstpost robots article were description links and were not opened.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=qhJCbxui8SA",
+      "final_url": "https://www.youtube.com/watch?v=qhJCbxui8SA",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/d19f0db5-1e41-4d1e-b037-a10e41e0b84d/captures/youtube-watch-qhJCbxui8SA.json",
+      "sha256": "be65959d1f2ce295c561c73b10be3d79d9254e31ff3c6619f7d01697dd742c53",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-05-27T07:30:57-07:00. Visible Uploaded at is 2023-05-27. Visible Published at is empty. Duration is PT11M25S. Visible length is 11:25."
+    },
+    {
+      "url": "https://openai.com/blog/governance-of-superintelligence",
+      "final_url": "https://openai.com/index/governance-of-superintelligence/",
+      "role": "OpenAI post linked from the description",
+      "capture_path": "artifacts/runs/d19f0db5-1e41-4d1e-b037-a10e41e0b84d/captures/openai-governance.md",
+      "sha256": "f432ea6e1f14aab7e96e662762e377b3d4d0354c0d251c9da24f9b1f58a8aaeb",
+      "http_status": 200,
+      "page_date_note": "The page date line is May 22, 2023."
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.11206",
+      "final_url": "https://arxiv.org/abs/2305.11206",
+      "role": "abstract page linked from the description",
+      "capture_path": "artifacts/runs/d19f0db5-1e41-4d1e-b037-a10e41e0b84d/captures/arxiv-abs-2305.11206.json",
+      "sha256": "fab5eda08305c665041111254c54fa913f1a60077482205fb2e76af56a7cf541",
+      "http_status": 200,
+      "page_date_note": "Submitted on 18 May 2023. v1 timestamp Thu, 18 May 2023 17:45:22 UTC. No later version is listed."
+    },
+    {
+      "url": "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+      "final_url": "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+      "role": "DragGAN project page linked from the description",
+      "capture_path": "artifacts/runs/d19f0db5-1e41-4d1e-b037-a10e41e0b84d/captures/draggan-project.json",
+      "sha256": "41b57bbe7084c754b566962f823b833741f9a78c6e5d43067d059c90124fce98",
+      "http_status": 200,
+      "page_date_note": "The footer says last updated 05/21/2023."
+    },
+    {
+      "url": "https://www.anthropic.com/index/anthropic-series-c",
+      "final_url": "https://www.anthropic.com/news/anthropic-series-c",
+      "role": "Anthropic Series C post linked from the description",
+      "capture_path": "artifacts/runs/d19f0db5-1e41-4d1e-b037-a10e41e0b84d/captures/anthropic-series-c.json",
+      "sha256": "768b647b067fabd5bbe75195f06d3f9e96dba56209d8e1db9323afcf35f53fbd",
+      "http_status": 200,
+      "page_date_note": "The page says Published May 23, 2023."
+    }
+  ],
+  "description_links": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://wccftech.com/intel-aurora-genai-chatgpt-competitor-generative-ai-model-with-1-trillion-parameters/",
+    "https://www.adobe.com/products/photoshop/generative-fill.html",
+    "https://www.firstpost.com/world/openai-backed-startup-beats-elon-musk-tesla-deploys-ai-enabled-robots-in-real-world-12629212.html",
+    "https://www.anthropic.com/index/anthropic-series-c",
+    "https://build.microsoft.com/",
+    "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+    "https://openai.com/blog/governance-of-superintelligence",
+    "https://arxiv.org/abs/2305.11206"
+  ],
+  "not_opened": [
+    "https://build.microsoft.com/",
+    "https://www.adobe.com/products/photoshop/generative-fill.html",
+    "https://wccftech.com/intel-aurora-genai-chatgpt-competitor-generative-ai-model-with-1-trillion-parameters/",
+    "https://www.firstpost.com/world/openai-backed-startup-beats-elon-musk-tesla-deploys-ai-enabled-robots-in-real-world-12629212.html",
+    "https://github.com/XingangPan/DragGAN",
+    "https://www.anthropic.com/news/100k-context-windows",
+    "https://openai.com/index/our-approach-to-alignment-research/",
+    "https://arxiv.org/pdf/2305.11206"
+  ],
+  "pages": [
+    {
+      "url": "https://www.youtube.com/watch?v=qhJCbxui8SA",
+      "facts": [
+        "Title matches the order file. Channel: Matthew Berman.",
+        "Uploaded at 2023-05-27. Published at is empty. datePublished and uploadDate are 2023-05-27T07:30:57-07:00. Length 11:25. Duration PT11M25S. Views 9827. Likes 463. Category Science & Technology.",
+        "Description says robots are live. The chapter list names Tree of Thoughts and Lima: Less is More For Training.",
+        "Eight story links are printed. The Tree of Thoughts paper is not one of them."
+      ],
+      "supports": [
+        "c110",
+        "c111",
+        "c112",
+        "c113",
+        "c114",
+        "c115",
+        "c116",
+        "c117",
+        "c118",
+        "c119",
+        "c120"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c230",
+        "c231",
+        "c232",
+        "c233",
+        "c234",
+        "c235"
+      ]
+    },
+    {
+      "url": "https://openai.com/index/governance-of-superintelligence/",
+      "facts": [
+        "May 22, 2023. Authors Sam Altman, Greg Brockman, and Ilya Sutskever.",
+        "Good time, ten years, largest corporations, and a definition that names AGI.",
+        "Three ideas. The coordination paragraph does not name Google, Anthropic, or GPT-4.",
+        "The threshold sentence names licenses and audits. The page does not contain regulatory capture."
+      ],
+      "supports": [
+        "c130",
+        "c131",
+        "c132",
+        "c133",
+        "c134",
+        "c135",
+        "c136",
+        "c137",
+        "c138",
+        "c139",
+        "c140"
+      ],
+      "contradicts": [
+        "c200",
+        "c201",
+        "c202",
+        "c203",
+        "c204",
+        "c214"
+      ],
+      "leaves_open": [
+        "c138"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2305.11206",
+      "facts": [
+        "LIMA: Less Is More for Alignment. Submitted 18 May 2023, v1 only.",
+        "65B parameter LLaMa, 1,000 curated prompts and responses, no reinforcement learning.",
+        "43% equivalent or preferred to GPT-4, 58% versus Bard, 65% versus DaVinci003.",
+        "The abstract does not contain open source, GPT-3, or barred."
+      ],
+      "supports": [
+        "c150",
+        "c151",
+        "c152",
+        "c153",
+        "c154"
+      ],
+      "contradicts": [
+        "c205",
+        "c206",
+        "c211"
+      ],
+      "leaves_open": []
+    },
+    {
+      "url": "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+      "facts": [
+        "Title Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold.",
+        "Last updated 05/21/2023. A Code link points at the GitHub repository. The repository was not opened.",
+        "The page does not say the code is unreleased and does not name Photoshop."
+      ],
+      "supports": [
+        "c170",
+        "c171",
+        "c172",
+        "c173",
+        "c174",
+        "c175"
+      ],
+      "contradicts": [
+        "c207",
+        "c208"
+      ],
+      "leaves_open": [
+        "c236"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/anthropic-series-c",
+      "facts": [
+        "Published May 23, 2023. $450 million Series C led by Spark Capital.",
+        "Participants include Google, Salesforce Ventures, Sound Ventures, Zoom Ventures, and others.",
+        "Claude is named as an AI assistant. 100K context windows are described as a feature being built. The linked article was not opened."
+      ],
+      "supports": [
+        "c190",
+        "c191",
+        "c192",
+        "c193",
+        "c194"
+      ],
+      "contradicts": [
+        "c209",
+        "c210"
+      ],
+      "leaves_open": [
+        "c237"
+      ]
+    }
+  ]
+}
