@@ -1,0 +1,71 @@
+{
+  "video_id": "pWXUkLP9uWM",
+  "taxonomy_version": "1.0.0",
+  "date_basis": "catalog_published",
+  "published_on": "2026-07-30",
+  "storage_created_at": "2026-08-21T02:58:20.001Z",
+  "dropped": [
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "August packet secondary. The recording describes an agent loop with access to pre-training, RL, and harnesses. It does not teach SFT, RLHF, DPO, or continual learning. Exclusion assigns the agent loop to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "The three scores are proof points of the harness. Exclusion says a system talk that reports scores is not primarily this category. Benchmark definitions are hunted inside the model and inference directions."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What does Recursive publish about the Eureka machine and the automated research loop of ideation, implementation, and validation, including any repository or paper, and how are strategy, framework, and tools separated?",
+      "entity_ids": [
+        "p1",
+        "p2",
+        "o1",
+        "o2",
+        "prod1",
+        "cs1"
+      ],
+      "depends_on": [],
+      "orchestration": {
+        "required": true,
+        "division": "Recursive Superintelligence, Inc. The recording says Recursive.com. Do not treat Sakana AI or its Recursive Self-Improvement Lab as this division."
+      }
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "question": "What do the NanoChat and nanoGPT speedrun primary pages state, and which training or architecture changes does Recursive's write-up attribute to the automated run?",
+      "entity_ids": [
+        "repo1",
+        "repo2",
+        "m1",
+        "m2",
+        "bench1",
+        "bench2",
+        "cs1",
+        "cs2"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "inference_model_systems",
+      "question": "What does NVIDIA's kernel benchmark state, and what kernel result and reward-hack check does Recursive publish?",
+      "entity_ids": [
+        "o4",
+        "lib1",
+        "bench3",
+        "cs3"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "retrieval_search_knowledge",
+      "question": "What does You.com document for web search used by LLMs and agents, and which of those facts does this talk actually state?",
+      "entity_ids": [
+        "o3",
+        "prod2"
+      ],
+      "depends_on": []
+    }
+  ]
+}

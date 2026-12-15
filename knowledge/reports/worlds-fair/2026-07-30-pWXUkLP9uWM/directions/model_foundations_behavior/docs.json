@@ -1,0 +1,27 @@
+{
+  "video_id": "pWXUkLP9uWM",
+  "direction": "model_foundations_behavior",
+  "context7_mcp": "Monthly quota exceeded",
+  "context7_https": true,
+  "packages_named": ["Triton", "PyTorch"],
+  "library_id": "/triton-lang/triton",
+  "version": "v3.7.1",
+  "version_note": "Version note: /triton-lang/triton has no indexed documentation for version 3.6.0; v3.7.1, the closest indexed release of that line, is served instead.",
+  "query": "Quick Installation pip install triton",
+  "section": "Quick Installation",
+  "source": "https://github.com/triton-lang/triton/blob/v3.7.1/README.md",
+  "excerpt": "You can install the latest stable release of Triton from pip:\n\npip install triton\n\nBinary wheels are available for CPython 3.10-3.14.",
+  "insufficient": false,
+  "pytorch": {
+    "package": "PyTorch",
+    "named_as": "PyTorch 2.10.0+cu128",
+    "library_id": "/pytorch/pytorch",
+    "version": "v2.10.0",
+    "version_note": "The source URL is blob/v2.10.0. The section text does not state 2.10.0+cu128 or a CUDA wheel index. A query of /websites/pytorch with version 2.10 returned the Intel GPU install page at https://docs.pytorch.org/docs/2.10/notes/get_start_xpu.html. That XPU section was not copied.",
+    "query": "How to install PyTorch with pip",
+    "section": "Set up benchmark environment and verify PyTorch installation",
+    "source": "https://github.com/pytorch/pytorch/blob/v2.10.0/benchmarks/README.md",
+    "excerpt": "Installs torchvision alongside PyTorch binaries, builds PyTorch master from source to supersede the release binary, and verifies the active PyTorch version.\n\n# Install torchvision. It comes with the pytorch stable release binary\npython -m pip install torch torchvision\n\n# Install the latest pytorch master from source.\n# It should supersede the installation from the release binary.\ncd $PYTORCH_HOME\npython -m pip install --no-build-isolation -v -e .\n\n# Check the pytorch installation version\npython -c \"import torch; print(torch.__version__)\"",
+    "insufficient": false
+  }
+}
