@@ -1,0 +1,153 @@
+{
+  "video_id": "Unj5NLNTkLY",
+  "oldest_first_index": 70,
+  "published_on": "2023-06-05",
+  "published_on_basis": "datePublished and uploadDate are both 2023-06-05T09:43:22-07:00, which is 2023-06-05T16:43:22Z. The visible Uploaded at line is 2023-06-05 and the visible Published at line is empty. A timezone field reads America/New_York. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "How To Install SuperAGI - Multiple Agents, GUI, Tools, and more!",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How To Install SuperAGI - Multiple Agents, GUI, Tools, and more!",
+  "channel": "Matthew Berman",
+  "length_visible": "08:02",
+  "duration_metadata": "PT8M2S",
+  "jsonld_duration": null,
+  "length_note": "08:02 and PT8M2S are both 482 seconds. The saved metadata has no separate JSON-LD duration field.",
+  "category": "Science & Technology",
+  "views": 110110,
+  "likes": 3814,
+  "counts_note": "Views 110110 and likes 3814 are the visible lines on this retrieval.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/TransformerOptimus/SuperAGI",
+    "https://www.openai.com",
+    "https://www.pinecone.io",
+    "https://cloud.google.com/",
+    "https://programmablesearchengine.google.com/about/"
+  ],
+  "queries": [
+    {
+      "query": "TransformerOptimus SuperAGI GitHub repository",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit.",
+      "snippets_used": false
+    },
+    {
+      "query": "SuperAGI config_template.yaml docker-compose localhost:3000",
+      "include_domains": [
+        "github.com"
+      ],
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit.",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": 3,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=Unj5NLNTkLY",
+      "role": "watch page",
+      "supports": [
+        "c100",
+        "c101",
+        "c102",
+        "c103",
+        "c104",
+        "c105",
+        "c106",
+        "c107"
+      ],
+      "contradicts": [
+        "c170",
+        "c176"
+      ],
+      "leaves_open": [
+        "c177"
+      ]
+    },
+    {
+      "url": "https://github.com/TransformerOptimus/SuperAGI",
+      "role": "repository README from the description",
+      "supports": [
+        "c120",
+        "c121",
+        "c122",
+        "c123",
+        "c124",
+        "c125",
+        "c126",
+        "c127",
+        "c128",
+        "c129",
+        "c130",
+        "c131",
+        "c180"
+      ],
+      "contradicts": [
+        "c170",
+        "c171",
+        "c172",
+        "c173",
+        "c174",
+        "c176"
+      ],
+      "leaves_open": [
+        "c177"
+      ]
+    },
+    {
+      "url": "https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml",
+      "role": "config template",
+      "supports": [
+        "c140",
+        "c141",
+        "c142",
+        "c143",
+        "c144",
+        "c145",
+        "c180",
+        "c181"
+      ],
+      "contradicts": [
+        "c174",
+        "c175"
+      ],
+      "leaves_open": [
+        "c178"
+      ]
+    },
+    {
+      "url": "https://github.com/TransformerOptimus/SuperAGI/blob/main/docker-compose.yaml",
+      "role": "compose file",
+      "supports": [
+        "c150",
+        "c151",
+        "c180"
+      ],
+      "contradicts": [],
+      "leaves_open": []
+    },
+    {
+      "url": "https://github.com/TransformerOptimus/SuperAGI/commits/main/README.md",
+      "role": "README history",
+      "supports": [
+        "c130"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c130"
+      ]
+    }
+  ],
+  "not_opened": [
+    "https://www.openai.com",
+    "https://www.pinecone.io",
+    "https://cloud.google.com/",
+    "https://programmablesearchengine.google.com/about/",
+    "https://docker.com",
+    "https://docs.docker.com/get-docker/"
+  ]
+}
