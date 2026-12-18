@@ -133,3 +133,4 @@
 | [worlds-fair/2026-07-28-l0FLhNqBOic](worlds-fair/2026-07-28-l0FLhNqBOic/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the YouTube page, the talk page, and the July 2025 report establish about l0FLhNqBOic |
 | [matthew-berman/2026-12-15-_59AsSyMERQ](matthew-berman/2026-12-15-_59AsSyMERQ/) | `matthew-berman` | draft | 2026-12-15 | What _59AsSyMERQ adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-28-RVxym6mmIns](worlds-fair/2026-07-28-RVxym6mmIns/) | `worlds-fair` | draft | 2026-12-15 | What the recording, the YouTube page, the talk page, and the opened Devin pages establish about RVxym6mmIns |
+| [matthew-berman/2026-12-18-bLTUDrtdQSE](matthew-berman/2026-12-18-bLTUDrtdQSE/) | `matthew-berman` | draft | 2026-12-18 | What bLTUDrtdQSE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
