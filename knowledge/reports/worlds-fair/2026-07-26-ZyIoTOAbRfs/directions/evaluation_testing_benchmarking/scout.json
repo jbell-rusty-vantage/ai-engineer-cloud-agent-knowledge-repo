@@ -1,0 +1,66 @@
+{
+  "video_id": "ZyIoTOAbRfs",
+  "run_id": "45df3d96-4568-469a-be59-a1a3b9407a1e",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do Jason Wei's Verifier's Law page and any opened benchmark, model, or product pages establish about the three verifiability axes, the three finance tasks, and the claim that one scaffold score is a single unmeasured sample?",
+  "entity_ids": [
+    "p-jason-wei",
+    "paper-verifiers-law",
+    "paper-arxiv-2509-17995",
+    "paper-goodhart",
+    "b-gpqa",
+    "b-frontier-squeezes",
+    "b-deep-squeezes",
+    "b-finance-tasks",
+    "case-finance",
+    "case-anthropic-spend",
+    "case-glm",
+    "m-opus-48",
+    "m-opus-47",
+    "m-gpt-55",
+    "m-glm-52",
+    "prod-metis",
+    "prod-cybor",
+    "prod-claude-bio",
+    "o-vals"
+  ],
+  "queries": [
+    {
+      "query": "Jason Wei Verifier's Law arxiv",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "stopped": true,
+      "further_queries_sent": false
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "MCP tavily_search for Jason Wei Verifier's Law arxiv returned HTTP 432 and no URLs. No repository URL was returned. No further query was sent."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "note": "The same query returned HTTP 432 and no arXiv abstract URL. No further query was sent."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "The same query returned HTTP 432 and no case-study URL. No further query was sent."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "The same query returned HTTP 432 and no demonstration URL. No further query was sent."
+    }
+  }
+}
