@@ -152,3 +152,4 @@
 | [matthew-berman/2026-12-18-KoI6G7oWYvM](matthew-berman/2026-12-18-KoI6G7oWYvM/) | `matthew-berman` | draft | 2026-12-18 | What KoI6G7oWYvM adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-26-ZyIoTOAbRfs](worlds-fair/2026-07-26-ZyIoTOAbRfs/) | `worlds-fair` | draft | 2026-12-18 | What the storage transcript, the YouTube page, the talk page, Wei's verifier’s rule, GPQA, and the UMI page establish about ZyIoTOAbRfs |
 | [matthew-berman/2026-12-18-JuSU7VTlmII](matthew-berman/2026-12-18-JuSU7VTlmII/) | `matthew-berman` | draft | 2026-12-18 | What JuSU7VTlmII adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-26-KhYifX22yhE](worlds-fair/2026-07-26-KhYifX22yhE/) | `worlds-fair` | draft | 2026-12-18 | What the storage transcript, the YouTube page, arXiv 2605.27605, the 2026-04-28 Poolside post, and BeyondWeb establish about KhYifX22yhE |

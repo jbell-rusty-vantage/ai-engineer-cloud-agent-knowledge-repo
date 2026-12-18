@@ -1,0 +1,53 @@
+{
+  "video_id": "KhYifX22yhE",
+  "category_code": "ai_data_engineering",
+  "question": "What do primary sources establish about the synthetic-data practice the recording describes: synthetic data complementing organic data, a 13 percent pre-training mix, six pipeline components, four shapes, the Hive queue of agents, and the rephrasing example heard as Beyond Web, without equating heard strings to packet titles?",
+  "entity_ids": [
+    "p-mara",
+    "o-pulsar",
+    "m-xs-point-two",
+    "prod-hive",
+    "prod-auto-mixer",
+    "paper-beyond-web",
+    "case-rephrase"
+  ],
+  "queries": [
+    {
+      "query": "Beyond Web rephrasing synthetic data",
+      "tool": "tavily_search",
+      "http_status": 432
+    },
+    {
+      "query": "\"Beyond Web\" rephrasing synthetic data arxiv",
+      "tool": "https://api.tavily.com/search",
+      "http_status": 432
+    }
+  ],
+  "shortlist": [],
+  "hunts": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "query": "\"Beyond Web\" rephrasing synthetic data arxiv",
+      "url": null
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "query": "\"Beyond Web\" rephrasing synthetic data arxiv",
+      "url": null
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "query": "\"Beyond Web\" rephrasing synthetic data arxiv",
+      "url": null
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "query": "\"Beyond Web\" rephrasing synthetic data arxiv",
+      "url": null
+    }
+  ]
+}
