@@ -1,0 +1,66 @@
+{
+  "video_id": "Byv311hdoHE",
+  "run_id": "78312d95-1acc-4e3e-a4c0-5f50bcf319a0",
+  "category_code": "ai_platforms_developer_tooling",
+  "question": "What do Palantir's public Foundry pages establish about Slate, the ontology, Foundry, and the AI FDE documentation the talk page links, including any setup or configuration those pages actually show?",
+  "entity_ids": [
+    "o-palantir",
+    "prod-slate",
+    "prod-foundry",
+    "prod-ontology",
+    "prod-aip",
+    "prod-aifte",
+    "prod-ai-fde",
+    "case-airbus-skywise",
+    "lib-java-swing",
+    "prod-ec2"
+  ],
+  "queries": [
+    {
+      "query": "Palantir Foundry AI FDE Slate ontology documentation",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "retried": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "urls": []
+    }
+  ],
+  "tavily_urls": [],
+  "parent_leads": [
+    "https://www.palantir.com/docs/foundry/ai-fde/overview"
+  ],
+  "insufficient_if_unopened": [
+    "public GitHub repository",
+    "arXiv paper",
+    "Slate docs URL",
+    "ontology docs URL",
+    "Airbus Skywise primary page"
+  ],
+  "do_not_equate": [
+    "heard AIFTE / printed AI FDE",
+    "Do not repeat catalog video KwhgfwOSToQ"
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": []
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": []
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": []
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": []
+    }
+  }
+}

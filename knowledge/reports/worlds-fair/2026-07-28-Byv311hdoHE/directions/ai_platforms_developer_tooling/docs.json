@@ -1,0 +1,105 @@
+{
+  "video_id": "Byv311hdoHE",
+  "run_id": "78312d95-1acc-4e3e-a4c0-5f50bcf319a0",
+  "category_code": "ai_platforms_developer_tooling",
+  "package": "Palantir Foundry",
+  "named_by": "captures/ai-fde-overview.md",
+  "captured_page": "https://www.palantir.com/docs/foundry/ai-fde/overview",
+  "library_id": "/websites/palantir_foundry",
+  "query": "Palantir Foundry AI FDE setup and configuration",
+  "version": null,
+  "version_note": "The Context7 search result for /websites/palantir_foundry lists versions as an empty array. The Requirements section states no product version. The index branch _contextdev_ and lastUpdateDate 2026-11-18T16:13:12.241Z are index metadata, not a Foundry release.",
+  "section": "AI FDE > Requirements",
+  "section_url": "https://www.palantir.com/docs/foundry/ai-fde/overview#requirements",
+  "section_source": "The Context7 context response cites https://www.palantir.com/docs/foundry/ai-fde/overview under the heading AI FDE > Requirements. That is the already captured page. Setup text is copied from that captured section.",
+  "setup_text": "AI FDE requires Artificial Intelligence Platform (AIP) to be enabled on your enrollment. It is also recommended that Global Branching be enabled to support Ontology edits from AI FDE. Contact your Palantir administrator to enable AIP and Global Branching for your enrollment.",
+  "setup_text_locator": {
+    "file": "artifacts/runs/78312d95-1acc-4e3e-a4c0-5f50bcf319a0/directions/ai_platforms_developer_tooling/captures/ai-fde-overview.md",
+    "file_lines": "209-211",
+    "anchor": "https://www.palantir.com/docs/foundry/ai-fde/overview#requirements"
+  },
+  "snippet_copied": false,
+  "snippets": [],
+  "snippet_note": "No code snippet was copied. The Requirements section is prose. Later blocks in the same Context7 response name pages and packages the capture does not name. Those blocks were not copied.",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "retrieved_at": "2026-12-18T15:49:59Z",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "Palantir Foundry",
+      "query": "Palantir Foundry AI FDE setup and configuration",
+      "result": "Monthly quota exceeded"
+    },
+    "https_search": {
+      "called": true,
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "Palantir Foundry",
+      "query": "Palantir Foundry AI FDE setup and configuration",
+      "http_status": 200,
+      "searchFilterApplied": false,
+      "selected": {
+        "id": "/websites/palantir_foundry",
+        "title": "Palantir Foundry",
+        "description": "Palantir Foundry is a data integration and application platform featuring the Foundry CLI, Functions CLI, Workshop, and Slate.",
+        "versions": [],
+        "reason": "Title is Palantir Foundry. This is the library the resolve query named."
+      },
+      "results_not_selected": [
+        {
+          "id": "/palantir/foundry-platform-python",
+          "title": "Foundry Platform SDK",
+          "reason": "Python SDK. The captured page names no npm, PyPI, or GitHub package. query-docs was not called for this id."
+        },
+        {
+          "id": "/websites/deepwiki_palantir_osdk-ts",
+          "title": "Palantir OSDK TS (DeepWiki)",
+          "reason": "A different documentation set. query-docs was not called for this id."
+        },
+        {
+          "id": "/emdgroup/foundry-dev-tools",
+          "title": "Foundry Dev Tools",
+          "reason": "A third-party library. Not Palantir Foundry. query-docs was not called for this id."
+        },
+        {
+          "id": "/websites/palantir",
+          "title": "Palantir Platform Documentation",
+          "reason": "Broader Palantir platform docs, including Gotham. A different library id. query-docs was not called for this id."
+        }
+      ]
+    },
+    "query_docs": {
+      "called": true,
+      "tool": "https://context7.com/api/v2/context",
+      "libraryId": "/websites/palantir_foundry",
+      "query": "AI FDE requirements setup enable AIP and Global Branching",
+      "type": "txt",
+      "tokens": 1200,
+      "http_status": 200,
+      "version_returned": null,
+      "section_used": "AI FDE > Requirements",
+      "same_library_blocks_not_copied": [
+        {
+          "heading": "Introducing the AI forward deployed engineer > Getting started",
+          "source": "https://www.palantir.com/docs/foundry/announcements/2025-11",
+          "reason": "Not the captured page. That block says Foundry Branching. The captured Requirements section says Global Branching. The block was not copied."
+        },
+        {
+          "heading": "November 11, 2026 > Enhancements > AI Platform (AIP) / AI FDE",
+          "source": "https://www.palantir.com/docs/foundry/release-notes/2026/",
+          "reason": "Not the captured page. Not copied."
+        },
+        {
+          "heading": "Initialize OAuth client with useHistory: false",
+          "source": "https://www.palantir.com/docs/foundry/developer-console/branching-integration",
+          "reason": "Not the captured page. It names @osdk/client. The capture names no package. The snippet was not copied."
+        },
+        {
+          "heading": "Register branchPlugin in vite.config.ts",
+          "source": "https://www.palantir.com/docs/foundry/developer-console/branching-integration",
+          "reason": "Not the captured page. It names @osdk/vite-plugin-branch. The capture names no package. The snippet was not copied."
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "video_id": "Byv311hdoHE",
+  "taxonomy_version": "1.0.0",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do the recording, the talk page, Sierra's July 2024 agent-engineer article, Elliot Greenwald's Outcomemaxxing post, and Emergence Capital's pricing article establish about agent engineering as an outcome-accountable flavor of forward-deployed engineering, including the strategy, the framework, and the tools?",
+      "entity_ids": ["p-speaker-heard", "p-natalie-meurer-printed", "p-elliot-greenwald", "o-sierra", "o-openai", "o-anthropic", "prod-coding-agent"],
+      "depends_on": [],
+      "hunt": ["repository", "paper", "case_study", "demonstration"],
+      "orchestration": {
+        "required": true,
+        "reason": "The category is agent_architecture_harnesses. The talk describes how Palantir's forward-deployed work accumulated and how Sierra's agent engineering is accountable for outcomes. Separate the strategy, the framework, and the tools. The division of this talk is head of agent engineering at Sierra. She says she joined the deployment team. Palantir is the former employer and the historical subject, not Sierra. GCP is not the company of this talk.",
+        "strategy": "Customer accountability across stacked jobs, with outcome-based pricing as the commercial expression. Find the sentence the opened pages actually use.",
+        "framework": "The 2024 nesting of agent engineering inside AI engineering, later called incomplete. Find the framework the article names, or mark this piece insufficient.",
+        "tools": "A background coding agent is unnamed. Slate, Foundry, and the heard AIFTE string belong to the platform direction. Do not fill a Sierra harness from the August packet."
+      },
+      "do_not_equate": [
+        "Natalie Mier/Natalie Meurer/Nat Meurer",
+        "AIFTE/AI FDE",
+        "seat-based/Goal based",
+        "massive investment/$4 billion",
+        "new unit/OpenAI Deployment Company",
+        "Stanford/Stanford GSB"
+      ],
+      "continuity_do_not_repeat": ["0vBKv9yAQi4", "C3geUfBR2js"]
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do Palantir's public Foundry pages establish about Slate, the ontology, Foundry, and the AI FDE documentation the talk page links, including any setup or configuration those pages actually show?",
+      "entity_ids": ["o-palantir", "prod-slate", "prod-foundry", "prod-ontology", "prod-aip", "prod-aifte", "prod-ai-fde", "case-airbus-skywise", "lib-java-swing", "prod-ec2"],
+      "depends_on": [],
+      "hunt": ["repository", "paper", "case_study", "demonstration"],
+      "orchestration": {
+        "required": false,
+        "reason": "Platform substrate for the historical vintages. The harness direction owns Sierra's agent-engineering strategy. Do not restate that strategy here."
+      },
+      "do_not_equate": ["AIFTE/AI FDE", "ontology/a field-mapping example the recording does not say"],
+      "continuity_do_not_repeat": ["KwhgfwOSToQ"]
+    }
+  ],
+  "dropped": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "Taxonomy exclusion: general agent architecture without a coding product belongs in agent_architecture_harnesses. The recording says a background coding agent and does not name a product, repository, or benchmark."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "Pricing and the product-versus-customer diagram are the commercial expression of the harness direction. They are not a UX or human-in-the-loop setup. Enterprise operations and developer platforms stay domain facets."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "Taxonomy exclusion: the talk does not describe workflows, queues, retries, or a durable runtime. The 2 a.m. unplug email is an illustration of platform stability, not a workflow engine."
+    }
+  ]
+}

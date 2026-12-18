@@ -1,0 +1,83 @@
+{
+  "video_id": "Byv311hdoHE",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "78312d95-1acc-4e3e-a4c0-5f50bcf319a0",
+  "library_id": null,
+  "query": "Sierra Agent SDK",
+  "version": null,
+  "section": null,
+  "snippet_may_copy": false,
+  "status": "insufficient",
+  "context7_mcp": "Monthly quota exceeded. The HTTPS search API was used. query-docs was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "named_package": "Sierra Agent SDK",
+  "fallback_query": "Agent OS",
+  "fallback_reason": "The Sierra Agent SDK search returned no library id for Sierra's framework. The capture of https://sierra.ai/blog/meet-the-ai-agent-engineer names Agent OS as Sierra's platform.",
+  "not_queried": ["LangChain", "Flowise"],
+  "searches": [
+    {
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "Sierra Agent SDK",
+      "query": "Sierra Agent SDK setup and configuration",
+      "http_status": 200,
+      "searchFilterApplied": false,
+      "selected_library_id": null,
+      "results": [
+        {
+          "id": "/brushesm/sierra-agi-docs",
+          "title": "Sierra AGI",
+          "reason": "Adventure Game Interpreter from Sierra On-Line. Not Sierra's Agent SDK."
+        },
+        {
+          "id": "/websites/sierrachart_index_php",
+          "title": "Sierra Chart",
+          "reason": "Financial charting platform. Not Sierra's Agent SDK."
+        },
+        {
+          "id": "/websites/code_claude_en_agent-sdk",
+          "title": "Claude Agent SDK",
+          "reason": "Claude Code agent library. Not Sierra's Agent SDK."
+        },
+        {
+          "id": "/software-mansion/universal-sierra-compiler",
+          "title": "Universal Sierra Compiler",
+          "reason": "Sierra-to-CASM compiler. Not Sierra's Agent SDK."
+        },
+        {
+          "id": "/websites/openrouter_ai_agent-sdk",
+          "title": "OpenRouter Agent SDK",
+          "reason": "OpenRouter agent primitives. Not Sierra's Agent SDK."
+        }
+      ]
+    },
+    {
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "Agent OS",
+      "query": "Sierra Agent OS platform setup",
+      "http_status": 200,
+      "searchFilterApplied": false,
+      "selected_library_id": null,
+      "results": [
+        {
+          "id": "/rivet-dev/agentos",
+          "title": "Agent OS",
+          "versions": ["v0.4.9"],
+          "reason": "Rivet portable agent operating system. Not Sierra's Agent OS."
+        },
+        {
+          "id": "/buildermethods/agent-os",
+          "title": "Agent OS",
+          "versions": [],
+          "reason": "Builder Methods spec-driven coding system. Not Sierra's Agent OS."
+        },
+        {
+          "id": "/websites/buildermethods_agent-os",
+          "title": "Agent OS",
+          "versions": [],
+          "reason": "Docs mirror of Builder Methods Agent OS. Not Sierra's Agent OS."
+        }
+      ]
+    }
+  ],
+  "reason": "Insufficient. Context7 returned no library id for Sierra's Agent SDK or Sierra's Agent OS. No setup section was retrieved. No snippet may be copied."
+}

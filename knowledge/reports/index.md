@@ -136,3 +136,4 @@
 | [matthew-berman/2026-12-18-bLTUDrtdQSE](matthew-berman/2026-12-18-bLTUDrtdQSE/) | `matthew-berman` | draft | 2026-12-18 | What bLTUDrtdQSE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-28-ITMXwI6QL6A](worlds-fair/2026-07-28-ITMXwI6QL6A/) | `worlds-fair` | draft | 2026-12-18 | What the recording, the YouTube page, the talk page, and Notion's agent pages establish about ITMXwI6QL6A |
 | [matthew-berman/2026-12-18-70cuXvYl4nA](matthew-berman/2026-12-18-70cuXvYl4nA/) | `matthew-berman` | draft | 2026-12-18 | What 70cuXvYl4nA adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-28-Byv311hdoHE](worlds-fair/2026-07-28-Byv311hdoHE/) | `worlds-fair` | draft | 2026-12-18 | What the recording, the conference pages, the July 2024 Sierra article, and the AI FDE page establish about Byv311hdoHE |

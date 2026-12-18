@@ -1,0 +1,224 @@
+{
+  "video_id": "Byv311hdoHE",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-18T15:47:20Z",
+  "tool": "firecrawl",
+  "scout_tavily_urls": [],
+  "parent_lead_count": 5,
+  "fetched_count": 5,
+  "failed_count": 0,
+  "captures": [
+    {
+      "url": "https://sierra.ai/blog/meet-the-ai-agent-engineer",
+      "file": "captures/sierra-meet-the-ai-agent-engineer.md",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Meet the AI agent engineer",
+      "publication_date": "2024-07-11",
+      "date_modified": "2026-10-26",
+      "locator": "Agent engineering in practice / Interacting with systems: “How can my agent know where a customer’s package is?”",
+      "piece": "framework",
+      "repository": {
+        "named": false,
+        "owner_repo": null,
+        "commit_or_tag": null
+      },
+      "arxiv": {
+        "named": true,
+        "id": "2303.11366",
+        "pdf_url": "https://arxiv.org/pdf/2303.11366",
+        "abs_url_on_page": false,
+        "code_repository_on_page": null,
+        "locator": "Meet the agent engineer / Agent Architecture",
+        "role": "citation for Reflexion, attributed on the page to Noah Shinn. Abstract not opened."
+      },
+      "framework": {
+        "named": true,
+        "names": ["Agent OS", "Sierra Agent SDK"],
+        "locator": "Interacting with systems: “How can my agent know where a customer’s package is?”",
+        "harness_word": false
+      },
+      "tools": {
+        "named": true,
+        "names": ["GPT-4o", "Claude 3.5 Sonnet", "Gemini", "vector databases", "LangChain", "Flowise", "Sierra Agent SDK", "Toolformer", "Reflexion", "built-in supervisors"],
+        "locator": "Meet the agent engineer"
+      },
+      "setup_code": {
+        "named": false
+      }
+    },
+    {
+      "url": "https://sierra.ai/blog/outcomemaxxing",
+      "file": "captures/sierra-outcomemaxxing.md",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Outcomemaxxing",
+      "publication_date": "2026-06-03",
+      "date_modified": "2026-10-26",
+      "locator": "How enterprise technology is priced",
+      "piece": "strategy",
+      "repository": {
+        "named": false,
+        "owner_repo": null,
+        "commit_or_tag": null
+      },
+      "arxiv": {
+        "named": false,
+        "id": null
+      },
+      "framework": {
+        "named": false,
+        "names": []
+      },
+      "tools": {
+        "named": false,
+        "names": [],
+        "pricing_examples_only": ["OpenAI", "AWS", "Cursor"]
+      },
+      "setup_code": {
+        "named": false
+      },
+      "pricing_labels_on_page": ["seat-based", "usage-based", "consumption", "hybrid", "outcome-based"]
+    },
+    {
+      "url": "https://www.emcap.com/thoughts/charging-for-intelligence-how-to-price-ai-software",
+      "file": "captures/emcap-charging-for-intelligence.md",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Charging for Intelligence: How to Price AI Software",
+      "publication_date": "2025-06-19",
+      "locator": "Determining the Right AI Pricing Model for You",
+      "piece": "strategy",
+      "repository": {
+        "named": false,
+        "owner_repo": null,
+        "commit_or_tag": null
+      },
+      "arxiv": {
+        "named": false,
+        "id": null
+      },
+      "framework": {
+        "named": false,
+        "names": []
+      },
+      "tools": {
+        "named": false,
+        "names": []
+      },
+      "setup_code": {
+        "named": false
+      },
+      "pricing_labels_on_page": ["Seat-Based Pricing", "Hybrid Pricing", "Usage-Based Pricing", "Outcome-Based Pricing"]
+    },
+    {
+      "url": "https://openai.com/index/openai-launches-the-deployment-company/",
+      "file": "captures/openai-deployment-company.md",
+      "status": "ok",
+      "http_status": 200,
+      "title": "OpenAI launches the OpenAI Deployment Company to help businesses build around intelligence",
+      "publication_date": "2026-05-11",
+      "locator": "opening paragraphs before Why deployment matters",
+      "piece": "strategy",
+      "scope": "OpenAI Deployment Company industry announcement. Not Sierra's framework and not Sierra's tools.",
+      "repository": {
+        "named": false,
+        "owner_repo": null,
+        "commit_or_tag": null
+      },
+      "arxiv": {
+        "named": false,
+        "id": null
+      },
+      "framework": {
+        "named": false,
+        "names": []
+      },
+      "tools": {
+        "named": false,
+        "names": []
+      },
+      "setup_code": {
+        "named": false
+      },
+      "investment_sentence": {
+        "text": "more than $4 billion of initial investment",
+        "medium": "written page text",
+        "spoken": false,
+        "locator": "opening paragraphs before Why deployment matters"
+      }
+    },
+    {
+      "url": "https://ai.engineer/speakers/natalie-meurer",
+      "file": "captures/ai-engineer-natalie-meurer.md",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Natalie Meurer",
+      "publication_date": null,
+      "locator": "Natalie Meurer / Related work and projects",
+      "piece": "entity",
+      "name_on_page": "Natalie Meurer",
+      "repository": {
+        "named": true,
+        "sierra_harness_or_sdk": false,
+        "commit_or_tag": null,
+        "owner_repos": [
+          "nataliemeurer/AssociationRuleMining",
+          "nataliemeurer/Buckshot-Clustering",
+          "nataliemeurer/GhostAzureSetup",
+          "nataliemeurer/Java-Toy-Problems",
+          "nataliemeurer/Naive-Bayes",
+          "nataliemeurer/Schedulize"
+        ],
+        "locator": "Related work and projects"
+      },
+      "arxiv": {
+        "named": false,
+        "id": null
+      },
+      "framework": {
+        "named": false,
+        "names": [],
+        "page_labels": ["FDE vintages", "Customer accountability when code becomes cheap", "Production agent supervision", "Outcome-based pricing"]
+      },
+      "tools": {
+        "named": false,
+        "named_coding_agent_product": null,
+        "generic_phrase": "Coding agents",
+        "locator": "Customer accountability when code becomes cheap"
+      },
+      "setup_code": {
+        "named": false
+      }
+    }
+  ],
+  "orchestration": {
+    "division_on_speaker_page": {
+      "text": "Head of Agent Engineering · Sierra · 2026",
+      "locator": "affiliation line under Natalie Meurer",
+      "file": "captures/ai-engineer-natalie-meurer.md"
+    },
+    "strategy": {
+      "status": "captured",
+      "files": [
+        "captures/sierra-outcomemaxxing.md",
+        "captures/emcap-charging-for-intelligence.md",
+        "captures/openai-deployment-company.md"
+      ],
+      "note": "Outcomemaxxing and the Emergence Capital article are the pricing strategy pages. The OpenAI page is a separate deployment-company announcement."
+    },
+    "framework": {
+      "status": "captured",
+      "file": "captures/sierra-meet-the-ai-agent-engineer.md",
+      "names": ["Agent OS", "Sierra Agent SDK"],
+      "locator": "Interacting with systems: “How can my agent know where a customer’s package is?”"
+    },
+    "tools": {
+      "status": "captured_on_framework_page",
+      "file": "captures/sierra-meet-the-ai-agent-engineer.md",
+      "locator": "Meet the agent engineer",
+      "sierra_harness_sdk": null,
+      "named_coding_agent_product": null
+    }
+  }
+}
