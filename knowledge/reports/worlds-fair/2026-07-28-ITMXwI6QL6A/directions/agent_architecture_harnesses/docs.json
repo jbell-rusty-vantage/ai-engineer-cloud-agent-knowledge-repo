@@ -1,0 +1,76 @@
+{
+  "video_id": "ITMXwI6QL6A",
+  "category_code": "agent_architecture_harnesses",
+  "package": "Notion Agents",
+  "named_by": "captures/notion-customers-ramp.md",
+  "product_url_in_capture": "https://www.notion.com/product/agents",
+  "library_id": null,
+  "query": "Notion Agents setup and configuration",
+  "version": null,
+  "section": null,
+  "setup_section": "No setup section. Context7 has no Notion Agents library, so no documentation section was returned and no snippet was copied.",
+  "excerpt": null,
+  "snippet_allowed": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "Notion Agents",
+      "query": "Notion Agents setup and configuration",
+      "result": "Monthly quota exceeded"
+    },
+    "https": {
+      "called": true,
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "Notion Agents",
+      "query": "Notion Agents setup and configuration",
+      "http_status": 200,
+      "searchFilterApplied": false,
+      "library_id": null,
+      "results_not_selected": [
+        {
+          "id": "/umair-ds92/notion-mcp-agent",
+          "title": "Notion MCP Agent",
+          "reason": "Third-party AutoGen and MCP project. Not Notion Agents."
+        },
+        {
+          "id": "/makenotion/workers-template",
+          "title": "Notion Workers",
+          "reason": "Notion Workers, a framework for Custom Agent tool integrations. A different product from Notion Agents."
+        },
+        {
+          "id": "/websites/developers_notion_guides_mcp",
+          "title": "Notion MCP",
+          "reason": "Notion MCP. A different product from Notion Agents."
+        },
+        {
+          "id": "/llmstxt/developers_notion_llms_txt",
+          "title": "Notion API",
+          "reason": "Notion API. A different product from Notion Agents."
+        },
+        {
+          "id": "/websites/developers_notion_guides",
+          "title": "Notion API",
+          "reason": "Notion API. A different product from Notion Agents."
+        }
+      ]
+    },
+    "query_docs_called": false,
+    "query_docs_reason": "Context7 has no Notion Agents library. query-docs was not called. No version was recorded. No setup section was copied."
+  },
+  "not_queried": [
+    "Cursor and Claude Code appear on the builders post as tools the forward-deployed team uses. The recording does not name them as this direction's package. They were not queried."
+  ],
+  "parent_followup": {
+    "note": "After docs-specialist, the parent captured pages a captured page had named. Context7 still has no Notion Agents library id. The help page is current documentation the talk page labels as an update since the talk. It is not a setup section Context7 returned.",
+    "urls": [
+      "https://ai.engineer/talks/ITMXwI6QL6A-how-forward-deployed-engineering-is-done-at-ramp-leo-mehr",
+      "https://ai.engineer/speakers/leo-mehr",
+      "https://leomehr.com/",
+      "https://engineering.ramp.com/post/forward-deployed-engineering",
+      "https://www.notion.com/product/agents",
+      "https://www.notion.com/help/custom-agents"
+    ]
+  }
+}

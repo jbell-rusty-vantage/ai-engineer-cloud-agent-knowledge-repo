@@ -1,0 +1,149 @@
+{
+  "video_id": "ITMXwI6QL6A",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do Ramp's and Notion's public pages establish about the forward-deployed engineering pipeline at Ramp: the strategy of scoping plus token scaling, the Notion agent that questions an FDE-requests submitter until it writes a spec, and the tools around that harness?",
+  "entity_ids": ["p-speaker", "o-ramp", "o-notion", "prod-notion-agents", "prod-slack-fde-requests", "prod-agent-harness", "cs-fde-requests-notion-agent", "cs-friday-night-sap", "cs-mobile-reimbursement"],
+  "division": "forward deployed engineering inside Ramp's engineering organization",
+  "division_note": "Strategy, framework, and tools stay separate. Ramp is the company. Forward deployed engineering is the division inside Ramp's engineering organization.",
+  "do_not_equate": [
+    "The unnamed speaker is not the printed name Leo Mehr."
+  ],
+  "talk_page_note": "This scout did not invent an ai.engineer slug. The YouTube description, once captured by the extractor, is the place a talk-page URL would be named.",
+  "tavily": {
+    "tool": "tvly",
+    "binary": "/home/ubuntu/.local/bin/tvly",
+    "path_lookup": {
+      "command": "tvly",
+      "exit_code": 127,
+      "request_sent": false,
+      "note": "`tvly` was not on PATH. That lookup sent no Tavily request."
+    },
+    "searches_sent": 2,
+    "further_calls_stopped": true,
+    "stop_reason": "Both tvly searches failed. No further Tavily calls.",
+    "urls_returned": [],
+    "official_repository_returned": false,
+    "arxiv_abs_url_returned": false
+  },
+  "queries": [
+    {
+      "query": "Ramp forward deployed engineering Notion agent",
+      "tool": "tvly",
+      "binary": "/home/ubuntu/.local/bin/tvly",
+      "sent": true,
+      "exit_code": 3,
+      "http_status": null,
+      "status": "plan_limit",
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "urls_returned": [],
+      "no_url_returned": true,
+      "result_file": "artifacts/runs/ece3da39-06e4-4383-aef2-16671d63194e/directions/agent_architecture_harnesses/tavily/ramp-forward-deployed-engineering-notion-agent.json"
+    },
+    {
+      "query": "Notion AI agents documentation custom agent",
+      "tool": "tvly",
+      "binary": "/home/ubuntu/.local/bin/tvly",
+      "sent": true,
+      "exit_code": 3,
+      "http_status": null,
+      "status": "plan_limit",
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "urls_returned": [],
+      "no_url_returned": true,
+      "result_file": "artifacts/runs/ece3da39-06e4-4383-aef2-16671d63194e/directions/agent_architecture_harnesses/tavily/notion-ai-agents-documentation-custom-agent.json"
+    }
+  ],
+  "github_parent_search": {
+    "date": "2026-12-18",
+    "query_result": "gh search repos returned []",
+    "official_repository": null,
+    "excluded_third_party": "feigaobox10/fde-reader is a third-party retelling, not an official repository, and is not on this shortlist."
+  },
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=ITMXwI6QL6A",
+      "origin": "packet_lead",
+      "tavily_returned": false,
+      "piece": "demonstration",
+      "evidence": false,
+      "bears_on_question": "Packet lead for this recording. Tavily did not return this URL. The description, once captured, is where a talk-page URL would be named. This scout did not invent an ai.engineer slug."
+    },
+    {
+      "url": "https://builders.ramp.com/post/forward-deployed-engineering",
+      "origin": "packet_lead",
+      "tavily_returned": false,
+      "piece": "strategy",
+      "company": "Ramp",
+      "division": "forward deployed engineering inside Ramp's engineering organization",
+      "evidence": false,
+      "bears_on_question": "Packet lead for a Ramp public page on forward-deployed engineering. Tavily did not return this URL. It is a strategy lead, separate from the Notion agents framework and from the Slack and Notion workflow tools."
+    },
+    {
+      "url": "https://www.notion.com/customers/ramp",
+      "origin": "packet_lead",
+      "tavily_returned": false,
+      "piece": "framework",
+      "company": "Notion",
+      "framework_named_by_recording": "Notion agents",
+      "evidence": false,
+      "bears_on_question": "Packet lead for a Notion public page about Ramp. Tavily did not return this URL. It stays on the framework side the recording names as Notion agents, separate from Ramp's scoping-plus-token-scaling strategy and from the Slack channel."
+    },
+    {
+      "url": "https://ramp.com/ai-solutions",
+      "origin": "packet_lead",
+      "tavily_returned": false,
+      "piece": "strategy",
+      "company": "Ramp",
+      "division": "forward deployed engineering inside Ramp's engineering organization",
+      "evidence": false,
+      "bears_on_question": "Packet lead for a Ramp public page. Tavily did not return this URL. It stays with Ramp's strategy pages, separate from Notion agents and from the named tools."
+    },
+    {
+      "url": "https://www.zenml.io/llmops-database/automating-field-development-engineering-workflows-with-agentic-ai",
+      "origin": "packet_lead",
+      "tavily_returned": false,
+      "piece": "case_study",
+      "evidence": false,
+      "bears_on_question": "Packet lead for a third-party writeup. Tavily did not return this URL. It is not an official Ramp or Notion page, and it is not an official repository."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "official_repository": null,
+      "reason": "Tavily returned no URL and no official repository. Parent GitHub search on 2026-12-18 found no repository whose name or description is Ramp forward-deployed engineering. gh search repos returned []. feigaobox10/fde-reader is a third-party retelling and is not on the shortlist."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "reason": "The recording names no arXiv id. Tavily returned no arXiv abs URL. No further paper search was sent after the two tvly failures."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "reason": "Tavily returned no case-study URL. The Notion customer URL and the ZenML URL are packet leads only. Tavily did not return them."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "reason": "Tavily returned no demonstration URL. The YouTube URL is a packet lead for this recording. Tavily did not return it. No talk-page slug was invented."
+    }
+  },
+  "orchestration": {
+    "division": "forward deployed engineering inside Ramp's engineering organization",
+    "strategy": {
+      "status": "insufficient",
+      "named_by_recording": "scoping plus token scaling",
+      "reason": "Tavily returned no URL for this strategy. The Ramp packet leads are not Tavily results and are not the Notion agents framework or the named tools."
+    },
+    "framework": {
+      "status": "insufficient",
+      "named_by_recording": "Notion agents",
+      "reason": "The recording names Notion agents. Tavily returned no documentation URL for that framework. The query \"Notion AI agents documentation custom agent\" exited 3 with no URL. The Notion customer packet lead is not a Tavily result and is not Ramp's strategy."
+    },
+    "tools": {
+      "status": "insufficient",
+      "named_by_recording": ["Slack channel FDE requests", "Notion workflow"],
+      "reason": "Tavily returned no URL for the Slack channel FDE requests or the Notion workflow. Those tools stay separate from the scoping-plus-token-scaling strategy and from the Notion agents framework."
+    }
+  }
+}
