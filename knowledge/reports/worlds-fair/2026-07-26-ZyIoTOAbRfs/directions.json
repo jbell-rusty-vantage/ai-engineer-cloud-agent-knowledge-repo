@@ -1,0 +1,25 @@
+{
+  "video_id": "ZyIoTOAbRfs",
+  "taxonomy_version": "1.0.0",
+  "dropped": [
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "The August packet lists this as a secondary facet. The recording mentions RL datasets, an automatic post-training rerun when the base model changes, and RL as a service. It does not give an SFT, RLHF, DPO, LoRA, or continual-learning recipe, and it has no setup, configuration, code, paper, or demonstration of a trainer. Inclusion wants fine-tuning as the primary subject. Those sentences stay inside the data-engineering direction as the announcement, with an insufficient mark where no implementation page exists."
+    }
+  ],
+  "domains_not_teams": ["finance_trading", "general_purpose"],
+  "directions": [
+    {
+      "category_code": "ai_data_engineering",
+      "question": "What do opened primary pages establish about the recording's split of process data into type one and type two, the unbundled data supply chain, and the unnamed live-pipeline announcement, without equating heard names to printed catalog strings?",
+      "entity_ids": ["p-speaker", "o-remarque", "o-handshake", "o-mercari", "o-surge", "o-scale", "o-github", "o-announced-venture", "prod-antikythera", "prod-ticket-through", "prod-rlaas", "paper-tam", "case-robotics"],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do Jason Wei's Verifier's Law page and any opened benchmark, model, or product pages establish about the three verifiability axes, the three finance tasks, and the claim that one scaffold score is a single unmeasured sample?",
+      "entity_ids": ["p-jason-wei", "paper-verifiers-law", "paper-arxiv-2509-17995", "paper-goodhart", "b-gpqa", "b-frontier-squeezes", "b-deep-squeezes", "b-finance-tasks", "case-finance", "case-anthropic-spend", "case-glm", "m-opus-48", "m-opus-47", "m-gpt-55", "m-glm-52", "prod-metis", "prod-cybor", "prod-claude-bio", "o-vals"],
+      "depends_on": []
+    }
+  ]
+}

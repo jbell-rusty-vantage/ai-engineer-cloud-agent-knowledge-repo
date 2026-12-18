@@ -1,0 +1,424 @@
+{
+  "video_id": "ZyIoTOAbRfs",
+  "tavily": {
+    "queries": 1,
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked",
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query": "Jason Wei Verifier's Law",
+    "https_called": false,
+    "https_http_status": null,
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit. HTTPS was not called because the failure was quota. No further Tavily queries were sent. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Per-entity queries were not sent."
+  },
+  "named_case_study": false,
+  "entities": [
+    {
+      "id": "p-speaker",
+      "kind": "person",
+      "name": "unnamed speaker",
+      "recording_form": null,
+      "packet_form": "Sean Cai",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording does not say the speaker's name. He says he is not delivering an agenda on any company's behalf, and he announces unnamed new work. The catalog title and the August packet print Sean Cai. Those strings were not equated. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-jason-wei",
+      "kind": "person",
+      "name": "Jason Wei",
+      "recording_form": "Jason Wei",
+      "packet_form": "Jason Wei",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording names Jason Wei as a researcher online, recommends his blog, and attributes Verifier's Law to him. It does not say an employer or a page. The packet prints a jasonwei.net blog URL. That page was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-remarque",
+      "kind": "organization",
+      "name": "Remarque",
+      "recording_form": "Remarque; a Remarque or Surge or Scale AI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard data-market name, once beside handshake and once beside Surge and Scale AI as a vertically integrated giant. Remarque was not equated to Mercor. No page printed both forms. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-handshake",
+      "kind": "organization",
+      "name": "handshake",
+      "recording_form": "Remarque handshake; I'm recording a handshake",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard twice: in the opening list of folks who produce data, and later in the enterprise-revenue sentence. handshake was not equated to Handshake. The two hearings were not collapsed by a page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-mercari",
+      "kind": "organization",
+      "name": "Mercari",
+      "recording_form": "Mercari",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as the party that may have approached listeners to buy Slack logs or Jira logs. Mercari was not equated to Mercor or to Remarque. No page printed both forms. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-surge",
+      "kind": "organization",
+      "name": "Surge",
+      "recording_form": "Surge",
+      "packet_form": "Surge AI",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard beside Remarque and Scale AI as a vertically integrated data giant. The technologies file prints Surge AI and a homepage. Surge was not equated to Surge AI. That homepage was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-scale",
+      "kind": "organization",
+      "name": "Scale AI",
+      "recording_form": "scale around 2019; Scale got acquired; Scale AI",
+      "packet_form": "Scale AI",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says scale around 2019, Scale got acquired, and Scale AI as a data company. The technologies file prints Scale AI, a homepage, and a refutation of the acquisition sentence. That homepage was not opened. The refutation was not used as identity. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-github",
+      "kind": "organization",
+      "name": "GitHub",
+      "recording_form": "GitHub commits; something called GitHub",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording credits GitHub with solving the three verifiability axes for coding, and uses GitHub commits as a type one example. GitHub is not the speaker's employer. GitHub was not treated as GitHub Next. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-vals",
+      "kind": "organization",
+      "name": "Val's AI",
+      "recording_form": "an internal version of Val's AI and a lot of private benchmarks",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as something he has an internal version of, next to private benchmarks. Val's AI was not equated to Vals AI. No page printed both forms. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-anthropic",
+      "kind": "organization",
+      "name": "Anthropic",
+      "recording_form": "Anthropic blog posts; Anthropic was spending; I'm not saying that this applies to Anthropic; OpenAI and Anthropic",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording discusses Anthropic blog posts, Anthropic data spending, a caveat that the 10% line is not applied to Anthropic, and Anthropic beside OpenAI as a lab carving fiefdoms. Anthropic is not the speaker's employer. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-aws",
+      "kind": "organization",
+      "name": "AWS",
+      "recording_form": "AWS and Google",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as an infrastructure consolidator that did not capture the application layer. AWS was not treated as Amazon. This talk is not an AWS talk. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-google",
+      "kind": "organization",
+      "name": "Google",
+      "recording_form": "AWS and Google",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard beside AWS as an infrastructure consolidator. Google in that sentence was not treated as DeepMind. This talk is not a Google talk. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-openai",
+      "kind": "organization",
+      "name": "OpenAI",
+      "recording_form": "OpenAI and Anthropic",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard beside Anthropic as a lab carving fiefdoms. OpenAI is not the speaker's employer. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-announced-venture",
+      "kind": "organization",
+      "name": "unnamed new venture",
+      "recording_form": "something new; a ticket through mechanisms; RL as a service",
+      "packet_form": "Data and Benchmarking Co (Stealth)",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says this is the first public announcement of something new, heard as ticket through mechanisms, monetizing companies' data assets, and RL as a service. It does not say a company name. The catalog cell and the organizations file print Data and Benchmarking Co (Stealth). Those strings were not equated. The packet URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-prime-intellect",
+      "kind": "organization",
+      "name": "Prime Intellect",
+      "recording_form": null,
+      "packet_form": "Prime Intellect",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet organization. The organizations file and the technologies file name Prime Intellect and a homepage. The recording does not say Prime Intellect. The homepage was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-costanoa",
+      "kind": "organization",
+      "name": "Costanoa Ventures",
+      "recording_form": null,
+      "packet_form": "Costanoa Ventures",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet organization. The organizations file names Costanoa Ventures as a prior employer and prints a homepage. The recording does not say Costanoa. The homepage was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-verifiers-law",
+      "kind": "paper",
+      "name": "Verifier's Law",
+      "recording_form": "Verifier's Law",
+      "packet_form": "Verifier's Law; Verifier's rule",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording names the law and attributes it to Jason Wei: ease of training is proportional to how verifiable the task is. It does not say a post URL. The packet prints a jasonwei.net blog URL. That page was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-arxiv-2509-17995",
+      "kind": "paper",
+      "name": "Variation in Verification",
+      "recording_form": null,
+      "packet_form": "Variation in Verification (arXiv:2509.17995)",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet paper. The technologies file names this title and arXiv 2509.17995. The recording does not say that title or that id. The DOI URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-tam",
+      "kind": "paper",
+      "name": "the TAM is in a vertical it's all of labor",
+      "recording_form": "the TAM is in a vertical it's all of labor",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as a piece the speaker says he has. No outlet, date, or URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-goodhart",
+      "kind": "paper",
+      "name": "Goodhart's law",
+      "recording_form": "Goodhart's law with a profit motive",
+      "packet_form": "Goodhart's law",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording invokes Goodhart's law for contrived benchmarks that become the thing vendors sell data to hill-climb. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-gpqa",
+      "kind": "benchmark",
+      "name": "GPQA",
+      "recording_form": "GPQA data sets; GPQA cell playbook",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as datasets they were spamming when Scale got acquired, and as a 2024 acquisition playbook that falls apart on long-horizon unverifiable work. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-frontier-squeezes",
+      "kind": "benchmark",
+      "name": "frontier squeezes",
+      "recording_form": "the frontier squeezes of the world",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard benchmark name, grouped with deep squeezes, with high false positive and false negative rates hidden by head stats. Not equated to another benchmark title. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-deep-squeezes",
+      "kind": "benchmark",
+      "name": "deep squeezes",
+      "recording_form": "the deep squeezes of the world",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard benchmark name beside frontier squeezes. Not equated to Deep Suite, DeepSWE, or another title. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-finance-tasks",
+      "kind": "benchmark",
+      "name": "three finance tasks",
+      "recording_form": "ARR waterfall reconciliation; LBO valuation memo; long short pair trade",
+      "packet_form": "ARR waterfall reconciliation, LBO valuation memo, long-short pair trade",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard demonstration from three unnamed real-world vendors, with deterministic verifiers and LLM as a judge. No public benchmark name, vendor name, or URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-opus-48",
+      "kind": "model",
+      "name": "Opus 4.8",
+      "recording_form": "Opus 4.8; Opus 4.08",
+      "packet_form": "Opus 4.8",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says Opus 4.8 is worse than 4.7 on the finance rubrics, and later says Opus 4.08 scores within three points of GPT 5.5. Opus 4.08 was not rewritten to Opus 4.8. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-opus-47",
+      "kind": "model",
+      "name": "Opus 4.7",
+      "recording_form": "4.7; the 4.7 to 4.8 sub",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as the prior Opus point release that the 4.8 step is worse than, with over-engineered self-reflection on the step between them. The family name Opus is in the prior sentence. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt-55",
+      "kind": "model",
+      "name": "GPT 5.5",
+      "recording_form": "GPT 5.5",
+      "packet_form": "GPT 5.5",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard on the finance tasks, within three points of Opus 4.08, nailing arithmetic and missing the methodology side. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt",
+      "kind": "model",
+      "name": "GPT",
+      "recording_form": "surpassing GPT",
+      "packet_form": "surpassing GPT",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as the comparison target GLM 5.2 surpasses on real-world rubrics. The recording does not give that GPT a version in that sentence. Not equated to GPT 5.5. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-glm-52",
+      "kind": "model",
+      "name": "GLM 5.2",
+      "recording_form": "GLM 5.2",
+      "packet_form": "GLM 5.2",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as surpassing GPT on a lot of real-world rubrics, used as proof that app-layer companies can decouple from the model layer. Not equated to another GLM version. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-metis",
+      "kind": "product",
+      "name": "Metis",
+      "recording_form": "Metis",
+      "packet_form": "Metis",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as a launch 2 to 3 months after Anthropic's January cybersecurity data spending, beside Cybor and Claude bio / life sciences. Not rewritten to another product name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-cybor",
+      "kind": "product",
+      "name": "Cybor",
+      "recording_form": "Cybor",
+      "packet_form": "Cybor",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard in the same launch list as Metis and Claude bio / life sciences. Not rewritten to another product name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-claude-bio",
+      "kind": "product",
+      "name": "Claude bio / life sciences",
+      "recording_form": "Claude bio / life sciences",
+      "packet_form": "Claude bio/life sciences",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as today's launch in that same 2 to 3 month sequence. The recording ties the biological-data spend to this name. No product page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-slack",
+      "kind": "product",
+      "name": "Slack",
+      "recording_form": "Slack logs",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as logs Mercari may have offered to buy. Not the subject of the talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-jira",
+      "kind": "product",
+      "name": "Jira",
+      "recording_form": "Jira logs",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard beside Slack logs in the same sentence. Not the subject of the talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-twitter",
+      "kind": "product",
+      "name": "Twitter",
+      "recording_form": "I'm on Twitter; I always write a lot on Twitter",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says he is on Twitter and writes there. It does not say a handle. A packet handle was not opened and was not attached. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-substack",
+      "kind": "product",
+      "name": "Substack",
+      "recording_form": "Twitter and Substack",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as a place he writes, beside Twitter. No publication name or URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-umi",
+      "kind": "product",
+      "name": "UMI",
+      "recording_form": "ego versus teleop versus UMI",
+      "packet_form": "ego vs teleop vs UMI",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard robotics modality beside ego and teleop. UMI was not expanded. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-antikythera",
+      "kind": "product",
+      "name": "Antikythera mechanisms",
+      "recording_form": "Antikythera mechanisms",
+      "packet_form": "Antikythera mechanisms",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as his name for bespoke systems that translate messy business context into evals, and again as one job of the enterprise abstraction layer. The announcement sentence says ticket through mechanisms. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-ticket-through",
+      "kind": "product",
+      "name": "ticket through mechanisms",
+      "recording_form": "a ticket through mechanisms",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard only in the announcement sentence. Not equated to Antikythera mechanisms. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-rlaas",
+      "kind": "product",
+      "name": "RL as a service",
+      "recording_form": "RL as a service",
+      "packet_form": "RL as a service",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as what the new work helps enterprises implement. No product page or company name is spoken with it. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-cloud-science",
+      "kind": "product",
+      "name": "cloud science",
+      "recording_form": "cloud science",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard once as something that came out after models got good and before other application-layer advances. Not rewritten to a product name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-finance",
+      "kind": "case_study",
+      "name": "three finance tasks from three real-world vendors",
+      "recording_form": "three finance tasks from three real-world vendors",
+      "packet_form": "Finance benchmark demonstration (ARR waterfall, LBO valuation, long-short pair trade)",
+      "canonical_url": null,
+      "resolution": "Unresolved. The vendors are unnamed. The task types are an ARR waterfall reconciliation, an LBO valuation memo, and a long-short pair trade. No customer page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-anthropic-spend",
+      "kind": "case_study",
+      "name": "Anthropic data spending before Metis, Cybor, and Claude bio / life sciences",
+      "recording_form": "January cybersecurity data; March and April biological data; Metis and Cybor and Claude bio / life sciences",
+      "packet_form": "Anthropic's cybersecurity spending in January and biological data spending in March/April preceded Metis, Cybor, and Claude bio/life sciences launches by 2-3 months",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard sequence with a 2 to 3 month lag. No spending source, vendor name, or launch page is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-robotics",
+      "kind": "case_study",
+      "name": "robotics data vendors",
+      "recording_form": "robotics data vendors; 100,000 hours of iPhone video",
+      "packet_form": "robotics",
+      "canonical_url": null,
+      "resolution": "Unresolved unnamed vendors. Heard counterexample: unsettled modality and an offer of iPhone video as ego data. No company name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-glm",
+      "kind": "case_study",
+      "name": "GLM 5.2 surpassing GPT on real-world rubrics",
+      "recording_form": "GLM 5.2 surpassing GPT on a lot of real-world rubrics",
+      "packet_form": "GLM 5.2 surpassing GPT on real-world rubrics",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard result used as proof of app-layer decoupling. The rubric set is unnamed. Tavily returned HTTP 432."
+    }
+  ]
+}
