@@ -1,0 +1,112 @@
+{
+  "video_id": "bLTUDrtdQSE",
+  "oldest_first_index": 65,
+  "published_on": "2023-05-31",
+  "published_on_basis": "Watch-page datePublished and uploadDate are both 2023-05-31T06:40:18-07:00. The visible Uploaded at line is 2023-05-31. The visible Published at line is empty. That instant is 2023-05-31T13:40:18Z, so the calendar date is 2023-05-31 in the stated offset and in UTC. A timezone field on the scrape reads America/New_York. published_on follows datePublished.",
+  "watch_title": "How To Build ENTIRE Websites In 1-Click with AI",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How To Build ENTIRE Websites In 1-Click with AI",
+  "channel": "Matthew Berman",
+  "length_visible": "06:25",
+  "duration_metadata": "PT6M25S",
+  "duration_jsonld": "PT385S",
+  "length_note": "Visible length 06:25, duration metadata PT6M25S, and JSON-LD PT385S state the same six minutes and twenty-five seconds.",
+  "category": "Science & Technology",
+  "views": 7413,
+  "likes": 246,
+  "counts_note": "Views 7413 and likes 246 are this retrieval from the watch page.",
+  "description_urls": [
+    "https://10web.io/ai-website-builder/",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "queries": [
+    {
+      "query": "10web.io AI website builder WordPress generate entire website",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit.",
+      "snippets_used": false
+    },
+    {
+      "query": "10Web hosting Cloudflare WordPress.com where generated websites are hosted",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit.",
+      "snippets_used": false
+    },
+    {
+      "query": "10Web AI generated images copyright website builder",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit.",
+      "snippets_used": false
+    }
+  ],
+  "search_count": 3,
+  "open_count": 5,
+  "limit_note": "Three Tavily searches returned HTTP 432 and no snippets. Two further searches were not sent. The description linked the AI Website Builder page. The builder page linked the hosting page, the WordPress AI Builder page, and the pricing page. Those four opens plus the watch page filled the open limit.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=bLTUDrtdQSE",
+      "final_url": "https://www.youtube.com/watch?v=bLTUDrtdQSE",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/fdf4c064-9de3-4d4c-89af-d6c3c6bd1fe2/captures/watch.json",
+      "sha256": "934b968974e107e8761c459e3e5c40da85ef62d43514bd4f350501210669e9d3",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-05-31T06:40:18-07:00. Visible Uploaded at is 2023-05-31. Visible Published at is empty. og:url is the watch URL. The transcript section was removed before saving.",
+      "supports": ["c100", "c101", "c102", "c103", "c104", "c105", "c106", "c107", "c108", "c110"],
+      "contradicts_wording": [],
+      "leaves_open": ["c49", "c109", "c208"]
+    },
+    {
+      "url": "https://10web.io/ai-website-builder/",
+      "final_url": "https://10web.io/ai-website-builder/",
+      "role": "official AI Website Builder page linked from the description",
+      "capture_path": "artifacts/runs/fdf4c064-9de3-4d4c-89af-d6c3c6bd1fe2/captures/builder.json",
+      "sha256": "1a561bbda38da0e4047b3914ad46175de4328721d62a75b815114c6275d48687",
+      "http_status": 200,
+      "page_date_note": "Footer Copyright © 2026 TenWeb. og:image path includes 2025/03. Not a 2023-05-31 snapshot.",
+      "supports": ["c120", "c121", "c122", "c123", "c124", "c125", "c126", "c127", "c128", "c129", "c131", "c132"],
+      "contradicts_wording": [],
+      "leaves_open": ["c7", "c23", "c25", "c28", "c31", "c130", "c204", "c205", "c206"]
+    },
+    {
+      "url": "https://10web.io/hosting/managed-wordpress-hosting/",
+      "final_url": "https://10web.io/hosting/managed-wordpress-hosting/",
+      "role": "managed WordPress hosting page linked from the builder footer",
+      "capture_path": "artifacts/runs/fdf4c064-9de3-4d4c-89af-d6c3c6bd1fe2/captures/hosting.json",
+      "sha256": "6918d8d220531826df9c1029ac756a970448f5f157378224d0510d3bbdb4b165",
+      "http_status": 200,
+      "page_date_note": "No publication date on the opened page. This retrieval is not dated 2023-05-31.",
+      "supports": ["c140", "c141", "c142", "c143", "c144", "c145"],
+      "contradicts_wording": [],
+      "leaves_open": ["c28", "c46", "c146", "c203", "c212"]
+    },
+    {
+      "url": "https://10web.io/wordpress-ai-builder/",
+      "final_url": "https://10web.io/wordpress-ai-builder/",
+      "role": "WordPress AI Builder page linked from the builder footer",
+      "capture_path": "artifacts/runs/fdf4c064-9de3-4d4c-89af-d6c3c6bd1fe2/captures/wordpress.json",
+      "sha256": "18cd8f4e0990f19a9b30087bf39374ac1ecb40b5e3ca32e5a98247910fece1a6",
+      "http_status": 200,
+      "page_date_note": "A heading asks whether WordPress is still worth it in 2026. Not a 2023-05-31 snapshot.",
+      "supports": ["c160", "c161", "c162", "c163", "c164"],
+      "contradicts_wording": ["c28"],
+      "leaves_open": ["c202"]
+    },
+    {
+      "url": "https://10web.io/pricing-platform/",
+      "final_url": "https://10web.io/pricing-platform/",
+      "role": "pricing page linked from the builder FAQ",
+      "capture_path": "artifacts/runs/fdf4c064-9de3-4d4c-89af-d6c3c6bd1fe2/captures/pricing.json",
+      "sha256": "b8d9cadd4595489fe3717fdf3b1c38e38ea353d3cedc501e6de0ca3745caf371",
+      "http_status": 200,
+      "page_date_note": "No publication date. Prices are this retrieval and are not dated 2023-05-31.",
+      "supports": ["c180", "c181", "c182", "c183", "c184", "c185"],
+      "contradicts_wording": [],
+      "leaves_open": ["c50", "c186", "c203", "c209", "c212"]
+    }
+  ]
+}
