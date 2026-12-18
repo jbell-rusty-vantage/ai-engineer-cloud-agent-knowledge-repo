@@ -1,0 +1,107 @@
+{
+  "video_id": "KenORQDCXV0",
+  "oldest_first_index": 68,
+  "published_on": "2023-06-02",
+  "published_on_basis": "Watch-page datePublished and uploadDate are both 2023-06-02T07:00:35-07:00. That instant is 2023-06-02T14:00:35Z, so the UTC calendar date is also 2023-06-02. The visible Uploaded at line is 2023-06-02. The visible Published at line is empty. The scrape metadata timezone field is America/New_York. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "🤯 Falcon 40B is #1 on LLM Leaderboards - Does It Deserve It?",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "🤯 Falcon 40B is #1 on LLM Leaderboards - Does It Deserve It?",
+  "channel": "Matthew Berman",
+  "length_visible": "08:51",
+  "duration_metadata": "PT8M52S",
+  "jsonld_duration": "PT532S",
+  "length_note": "Visible length 08:51 is 531 seconds. Duration metadata PT8M52S and JSON-LD PT532S are 532 seconds. The visible length and the duration metadata do not state the same span. JSON-LD matches the metadata duration.",
+  "category": "Science & Technology",
+  "views": 28471,
+  "likes": 946,
+  "counts_note": "Views 28471 and likes 946 are this retrieval. Both appear in the visible watch lines and in userInteractionCount.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://www.youtube.com/watch?v=_59AsSyMERQ",
+    "https://runpod.io?ref=54s0k2f8",
+    "https://runpod.io/gsc?template=qk29nkmbfr&ref=54s0k2f8",
+    "https://www.huggingface.com",
+    "https://huggingface.co/TheBloke/falcon-40b-instruct-GPTQ",
+    "https://github.com/oobabooga/text-generation-webui",
+    "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard"
+  ],
+  "description_note": "The description says Falcon 40B is trained from the UAE and has taken the #1 spot. It labels the index 64 watch URL as Runpod Tutorial and TheBloke/falcon-40b-instruct-GPTQ as Falcon 40B. It does not link tiiuae/falcon-40b, the Hugging Face Falcon blog, or a Falcon-7B card, and it does not say number two.",
+  "queries": [
+    {
+      "query": "Falcon 40B one trillion tokens 384 GPUs AWS Apache 2.0 license",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "search_count": 1,
+  "open_count": 5,
+  "limit_note": "One Tavily search returned HTTP 432 and no snippets. Four searches were not sent. Five Firecrawl opens: the watch page, the TheBloke GPTQ card the description names as Falcon 40B, the tiiuae/falcon-40b card for the training and license claims, the Open LLM Leaderboard URL the description names, and the Hugging Face Falcon blog linked from the tiiuae card after the compute sentence was not on that card. The RunPod affiliate URL, the template URL, and the text-generation-webui URL were not opened.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=KenORQDCXV0",
+      "final_url": "https://www.youtube.com/watch?v=KenORQDCXV0",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/ca08d30c-5468-45a5-b9b3-7db7294a3e10/captures/watch.md",
+      "sha256": "2c8e2fd7813a20599841c3a0f1b87edbc7cbd27623be5b2ed2f24583118a20f7",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-06-02T07:00:35-07:00. Visible Uploaded at is 2023-06-02. Visible Published at is empty. The markdown transcript section was removed before saving.",
+      "supports": ["c100", "c101", "c102", "c103", "c104", "c105", "c106", "c107", "c108"],
+      "contradicts_wording": ["c4", "c187"],
+      "leaves_open": ["c6", "c66"]
+    },
+    {
+      "url": "https://huggingface.co/tiiuae/falcon-40b",
+      "final_url": "https://huggingface.co/tiiuae/falcon-40b",
+      "role": "Falcon-40B model card",
+      "capture_path": "artifacts/runs/ca08d30c-5468-45a5-b9b3-7db7294a3e10/captures/card.md",
+      "sha256": "7663a67ace3029b1a6ec026a2c1f21b0674227812f84d63a3b02ed9d8e67256a",
+      "http_status": 200,
+      "page_date_note": "No card publication date. Training started in December 2022 and took two months. The citation year is 2023.",
+      "supports": ["c18", "c19", "c120", "c122", "c123", "c125"],
+      "contradicts_wording": ["c6", "c9", "c17", "c22", "c32", "c181", "c182", "c183", "c189"],
+      "leaves_open": ["c16", "c29", "c190"]
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/falcon-40b-instruct-GPTQ",
+      "final_url": "https://huggingface.co/TheBloke/falcon-40b-instruct-GPTQ",
+      "role": "GPTQ card named in the description",
+      "capture_path": "artifacts/runs/ca08d30c-5468-45a5-b9b3-7db7294a3e10/captures/gptq.md",
+      "sha256": "0f87ce7099d2a7c81fc32058da3f04aa4cb6f8e8f08f9c89908ecfe9db035779",
+      "http_status": 200,
+      "page_date_note": "No card publication date. The sidebar says apache-2.0. The embedded instruct license is the TII Falcon LLM License.",
+      "supports": ["c44", "c53", "c140", "c141", "c146"],
+      "contradicts_wording": ["c20", "c36", "c38", "c43", "c184", "c188", "c191"],
+      "leaves_open": ["c41", "c57", "c185"]
+    },
+    {
+      "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard",
+      "final_url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard",
+      "role": "leaderboard linked from the description",
+      "capture_path": "artifacts/runs/ca08d30c-5468-45a5-b9b3-7db7294a3e10/captures/lb.md",
+      "sha256": "052365ad6e2c6b4954777947913521627a79dae0a1044dc6df1a80f713392cc4",
+      "http_status": 200,
+      "page_date_note": "The heading says the leaderboard is archived. The page does not date a June 2023 ranking.",
+      "supports": ["c160", "c161"],
+      "contradicts_wording": ["c4", "c187"],
+      "leaves_open": ["c58"]
+    },
+    {
+      "url": "https://huggingface.co/blog/falcon",
+      "final_url": "https://huggingface.co/blog/falcon",
+      "role": "Hugging Face Falcon post linked from the model card",
+      "capture_path": "artifacts/runs/ca08d30c-5468-45a5-b9b3-7db7294a3e10/captures/blog.md",
+      "sha256": "73e61a32c50b8eb27265f20a8d4d390b251123926254a18c1c836522db968427",
+      "http_status": 200,
+      "page_date_note": "Displayed publication date is June 5, 2023. The retrieved page also contains a September 2023 Falcon 180B note.",
+      "supports": ["c5", "c14", "c36", "c150", "c151", "c152"],
+      "contradicts_wording": ["c6", "c22", "c181", "c187"],
+      "leaves_open": ["c16", "c19", "c190"]
+    }
+  ]
+}
