@@ -1,0 +1,170 @@
+{
+  "video_id": "6sD8d7B4DQ4",
+  "oldest_first_index": 72,
+  "published_on": "2023-06-07",
+  "published_on_basis": "datePublished and uploadDate are both 2023-06-07T09:45:24-07:00. The visible Uploaded at line is 2023-06-07. The visible Published at line is empty. The offset -07:00 puts the UTC instant at 2023-06-07T16:45:24Z. The scrape metadata timezone field is America/New_York and is not the video offset.",
+  "watch_title": "100% Uncensored 😈 That You Can Actually Run On Your Computer...",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "100% Uncensored 😈 That You Can Actually Run On Your Computer...",
+  "channel": "Matthew Berman",
+  "length_visible": "10:40",
+  "duration_metadata": "PT10M40S",
+  "jsonld_duration": "PT640S",
+  "length_note": "The visible length 10:40, the metadata duration PT10M40S, and the JSON-LD duration PT640S are the same length, 640 seconds.",
+  "category": "Science & Technology",
+  "views": "39037",
+  "likes": "1088",
+  "counts_note": "Views and likes are the WatchAction and LikeAction counts on the watch page at retrieval on 2026-12-18, not a 2023 snapshot.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://huggingface.co/NousResearch/Nous-Hermes-13b",
+    "https://runpod.io?ref=54s0k2f8",
+    "https://www.youtube.com/watch?v=_59AsSyMERQ",
+    "https://runpod.io/gsc?template=qk29nkmbfr&ref=eexqfacd&ref=54s0k2f8",
+    "https://huggingface.co/TheBloke/Wizard-Vicuna-30B-Uncensored-GPTQ",
+    "https://github.com/oobabooga/text-generation-webui"
+  ],
+  "queries": [
+    {
+      "query": "naus Hermes model card 13B",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": 4,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=6sD8d7B4DQ4",
+      "role": "watch",
+      "supports": ["c20", "c56"],
+      "contradicts": [],
+      "leaves_open": ["c14", "c16", "c17", "c18", "c19", "c21", "c22", "c24", "c25", "c26", "c63", "c64", "c68"]
+    },
+    {
+      "url": "https://huggingface.co/NousResearch/Nous-Hermes-13b",
+      "role": "model_card",
+      "supports": ["c16", "c17", "c18", "c19", "c21", "c22", "c25"],
+      "contradicts": [],
+      "leaves_open": ["c14", "c20", "c24", "c26", "c56", "c63", "c64", "c68"]
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/Nous-Hermes-13B-GPTQ",
+      "role": "quantized_release",
+      "supports": ["c16", "c17", "c18", "c19", "c21", "c22", "c25", "c26", "c68"],
+      "contradicts": [],
+      "leaves_open": ["c14", "c20", "c24", "c56", "c63", "c64"]
+    },
+    {
+      "url": "https://github.com/facebookresearch/llama/blob/main/MODEL_CARD.md",
+      "role": "llama_model_card",
+      "supports": [],
+      "contradicts": [],
+      "leaves_open": ["c17", "c24", "c64"]
+    },
+    {
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "role": "text_generation_webui",
+      "supports": ["c56"],
+      "contradicts": [],
+      "leaves_open": ["c63", "c64"]
+    }
+  ],
+  "page_facts": [
+    {
+      "id": "pf1",
+      "url": "https://www.youtube.com/watch?v=6sD8d7B4DQ4",
+      "text": "The watch page title is 100% Uncensored 😈 That You Can Actually Run On Your Computer..., the channel is Matthew Berman, and that title matches the order-file title."
+    },
+    {
+      "id": "pf2",
+      "url": "https://www.youtube.com/watch?v=6sD8d7B4DQ4",
+      "text": "datePublished and uploadDate are 2023-06-07T09:45:24-07:00, the visible Uploaded at line is 2023-06-07, the visible Published at line is empty, and the scrape timezone field is America/New_York."
+    },
+    {
+      "id": "pf3",
+      "url": "https://www.youtube.com/watch?v=6sD8d7B4DQ4",
+      "text": "The visible length is 10:40, metadata duration is PT10M40S, JSON-LD duration is PT640S, the category is Science & Technology, and this retrieval shows 39037 views and 1088 likes."
+    },
+    {
+      "id": "pf4",
+      "url": "https://www.youtube.com/watch?v=6sD8d7B4DQ4",
+      "text": "The description links a Nous Page, a Runpod tutorial, a Runpod The Bloke template, an Uncensored Model page, and a TextGen WebUI page, and the description does not contain a procedure."
+    },
+    {
+      "id": "pf5",
+      "url": "https://www.youtube.com/watch?v=6sD8d7B4DQ4",
+      "text": "The description spells the model Nous Hermes 13b Uncensored, says all censorship has been removed, and says the model is small enough to run on a local computer and does not require an internet connection."
+    },
+    {
+      "id": "pf6",
+      "url": "https://www.youtube.com/watch?v=6sD8d7B4DQ4",
+      "text": "The description does not link a Llama 13B model card or a 4-bit release of the Nous page model; the Uncensored Model label points at TheBloke/Wizard-Vicuna-30B-Uncensored-GPTQ."
+    },
+    {
+      "id": "pf7",
+      "url": "https://huggingface.co/NousResearch/Nous-Hermes-13b",
+      "text": "The card spells the model Nous-Hermes-13b and says it is a state-of-the-art language model fine-tuned on over 300,000 instructions, an enhanced Llama 13b model that rivals GPT-3.5-turbo across a variety of tasks."
+    },
+    {
+      "id": "pf8",
+      "url": "https://huggingface.co/NousResearch/Nous-Hermes-13b",
+      "text": "The card says the model stands out for long responses, a low hallucination rate, and an absence of OpenAI censorship mechanisms, and that fine-tuning ran for over 50 hours on an 8x A100 80GB DGX machine."
+    },
+    {
+      "id": "pf9",
+      "url": "https://huggingface.co/NousResearch/Nous-Hermes-13b",
+      "text": "The card says the model was trained almost entirely on synthetic GPT-4 outputs and does not say that human-provided responses were absent from the training set."
+    },
+    {
+      "id": "pf10",
+      "url": "https://huggingface.co/NousResearch/Nous-Hermes-13b",
+      "text": "The card says the prompt format is the Alpaca format, with an Instruction block and a Response block."
+    },
+    {
+      "id": "pf11",
+      "url": "https://huggingface.co/NousResearch/Nous-Hermes-13b",
+      "text": "On this 2026 retrieval the card still says there are plans to convert the model to GGML and GPTQ 4bit, names no license and no dollar price, does not say the model is the most popular, and shows downloads last month as 931, with no card date."
+    },
+    {
+      "id": "pf12",
+      "url": "https://huggingface.co/TheBloke/Nous-Hermes-13B-GPTQ",
+      "text": "The page, which the description did not link, spells the release TheBloke/Nous-Hermes-13B-GPTQ and says the files are GPTQ 4bit quantizations of NousResearch's Nous-Hermes-13B made with GPTQ-for-LLaMa."
+    },
+    {
+      "id": "pf13",
+      "url": "https://huggingface.co/TheBloke/Nous-Hermes-13B-GPTQ",
+      "text": "The page names the file nous-hermes-13b-GPTQ-4bit-128g.no-act.order.safetensors, states group size 128 and desc_act false, states model size 13B params, and does not state a file size in bytes."
+    },
+    {
+      "id": "pf14",
+      "url": "https://huggingface.co/TheBloke/Nous-Hermes-13B-GPTQ",
+      "text": "The page does not say the model is the most popular, does not name QLoRA or a license or a dollar price, and its downloads-last-month figure of 197 is from this 2026 retrieval; the embedded original card still says benchmark results are coming soon."
+    },
+    {
+      "id": "pf15",
+      "url": "https://github.com/facebookresearch/llama/blob/main/MODEL_CARD.md",
+      "text": "The requested facebookresearch/llama model card resolved, at status 200, to meta-llama/llama MODEL_CARD.md, which describes the Llama 2 family, including a 13B model, trained between January 2023 and July 2023, under a custom commercial license intended for commercial and research use."
+    },
+    {
+      "id": "pf16",
+      "url": "https://github.com/facebookresearch/llama/blob/main/MODEL_CARD.md",
+      "text": "That resolved card also has an evaluation row labeled Llama 1 13B, and it does not say a Nous model is based on Llama 13B; this 2026 page is not a snapshot of an original LLaMA 13B model card."
+    },
+    {
+      "id": "pf17",
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "text": "The description link resolved to https://github.com/oobabooga/textgen, whose README calls the project an open-source desktop app for local LLMs that is 100% offline with zero telemetry, and the README body does not name a license."
+    },
+    {
+      "id": "pf18",
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "text": "The same README includes an August 2023 grant sentence and a flag described as the legacy colors from before the December/2024 update, so this 2026 retrieval is not a 2023 snapshot of the web UI."
+    }
+  ]
+}
