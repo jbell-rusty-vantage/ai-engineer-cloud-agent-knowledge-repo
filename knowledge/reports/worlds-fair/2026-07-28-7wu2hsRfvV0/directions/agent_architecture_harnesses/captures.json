@@ -1,0 +1,81 @@
+{
+  "video_id": "7wu2hsRfvV0",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-18T16:50:00Z",
+  "tool": "firecrawl",
+  "tavily_http_status": 432,
+  "fetched_count": 4,
+  "orchestration": {
+    "division": "Forward Deployed Engineering",
+    "strategy": "c6,c9",
+    "framework": "c6,c7",
+    "tools": "c7,c8",
+    "repository": "insufficient c15"
+  },
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=7wu2hsRfvV0",
+      "status": "ok",
+      "http_status": 200,
+      "title": "YouTube page",
+      "piece": "identity",
+      "locator": "Title, datePublished, duration, description.",
+      "repository": {
+        "named": false,
+        "owner_repo": null,
+        "commit_or_tag": null
+      },
+      "arxiv": {
+        "named": false
+      }
+    },
+    {
+      "url": "https://ai.engineer/talks/7wu2hsRfvV0-how-forward-deployed-engineering-is-done-at-decagon",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Talk page",
+      "piece": "strategy",
+      "locator": "Header, slide captions, essay, resources.",
+      "repository": {
+        "named": false,
+        "owner_repo": null,
+        "commit_or_tag": null
+      },
+      "arxiv": {
+        "named": false
+      }
+    },
+    {
+      "url": "https://ai.engineer/speakers/sunny-rekhi",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Speaker page",
+      "piece": "identity",
+      "locator": "Affiliation line only is used.",
+      "repository": {
+        "named": false,
+        "owner_repo": null,
+        "commit_or_tag": null
+      },
+      "arxiv": {
+        "named": false
+      }
+    },
+    {
+      "url": "https://decagon.ai/case-studies/hertz-proactive-outbound",
+      "status": "ok",
+      "http_status": 200,
+      "title": "Hertz case page",
+      "piece": "case_study",
+      "locator": "Heading only. Body does not say lease or rental.",
+      "repository": {
+        "named": false,
+        "owner_repo": null,
+        "commit_or_tag": null
+      },
+      "arxiv": {
+        "named": false
+      }
+    }
+  ]
+}

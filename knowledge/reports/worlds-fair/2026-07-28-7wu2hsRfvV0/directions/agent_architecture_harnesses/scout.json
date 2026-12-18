@@ -1,0 +1,43 @@
+{
+  "video_id": "7wu2hsRfvV0",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "0a2fda56-5418-4e9b-ab31-392bc24f2172",
+  "tavily": {
+    "mcp_http_status": 432,
+    "https_http_status": 432,
+    "tvly_on_path": false,
+    "results_returned": false,
+    "queries": [
+      "Sunny Rekhi Decagon CTO forward deployed engineering",
+      "How Forward Deployed Engineering is done at Decagon Sunny Rekhi AI Engineer World's Fair",
+      "Hertz Decagon AI customer support lease renewal"
+    ]
+  },
+  "urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=7wu2hsRfvV0",
+      "why": "Video id from the queue. YouTube is the description source.",
+      "from": "queue"
+    },
+    {
+      "url": "https://ai.engineer/talks/7wu2hsRfvV0-how-forward-deployed-engineering-is-done-at-decagon",
+      "why": "Same talk-page pattern as earlier World's Fair bundles, fetched after YouTube did not link a talk page.",
+      "from": "parent-pattern"
+    },
+    {
+      "url": "https://ai.engineer/speakers/sunny-rekhi",
+      "why": "Speaker slug printed by the talk page once that page returned.",
+      "from": "talk-page"
+    },
+    {
+      "url": "https://decagon.ai/case-studies/hertz-proactive-outbound",
+      "why": "Homepage logo link and talk-page Hertz link.",
+      "from": "homepage"
+    },
+    {
+      "url": "https://github.com/search?q=decagon&type=repositories",
+      "why": "Repository hunt. No Tavily URL was available.",
+      "from": "github-search"
+    }
+  ]
+}
