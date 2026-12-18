@@ -1,0 +1,30 @@
+{
+  "video_id": "KwhgfwOSToQ",
+  "category_code": "ai_product_ux_human_factors",
+  "shortlist_count": 0,
+  "captures": [],
+  "firecrawl_called": false,
+  "note": "Scout shortlist was empty. MCP tavily_search returned HTTP 432 and no URLs. One HTTPS POST to https://api.tavily.com/search also returned HTTP 432 and no URLs. No page was opened. No captures were invented.",
+  "hunt": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "reason": "Tavily returned no URL. HTTP 432 on MCP tavily_search. No GitHub repository URL was on the shortlist."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "reason": "Tavily returned no URL. HTTP 432 on MCP tavily_search. No arXiv abstract URL was on the shortlist."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "reason": "Tavily returned no URL. HTTP 432 on MCP tavily_search. No case-study page was on the shortlist."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "reason": "Tavily returned no URL. HTTP 432 on MCP tavily_search. No demonstration, notebook, or talk-page URL was on the shortlist."
+    }
+  ]
+}

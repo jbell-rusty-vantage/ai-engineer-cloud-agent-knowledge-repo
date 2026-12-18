@@ -1,0 +1,95 @@
+{
+  "video_id": "KwhgfwOSToQ",
+  "run_id": "0a0d7d34-a08e-4758-9759-22214b396a2d",
+  "category_code": "ai_platforms_developer_tooling",
+  "package": "foundry-platform-sdk",
+  "repository": "palantir/foundry-platform-python",
+  "named_by": "parent capture of the palantir/foundry-platform-python README",
+  "readme_commit": "00689d4ef4b067438694b2f273ed33927012b357",
+  "readme_commit_note": "The named README is on develop, committer date 2026-12-14, after the 2026-07-28 talk. Context7 lastUpdateDate for /palantir/foundry-platform-python is 2026-10-06T18:45:42.773Z, also after the talk and before that README commit. The context response cites blob/develop/README.md and does not cite commit 00689d4ef4b067438694b2f273ed33927012b357.",
+  "library_id": "/palantir/foundry-platform-python",
+  "version": null,
+  "version_note": "The context response does not name an SDK package version. Search metadata lists indexed versions 1.111.0 and 1.116.0 on branch develop. Those are index metadata, not a version stated in the returned sections. The API Versioning section says the latest major version of the Foundry API that this SDK exposes is v2, via FoundryClient. That v2 is an API major version, not a package version.",
+  "query": "pip install foundry-platform-sdk FoundryClient",
+  "pip_install_line_in_docs": true,
+  "install_lines_in_docs_result": {
+    "pip install foundry-platform-sdk": true,
+    "from foundry_sdk import FoundryClient": true
+  },
+  "section": "Installation",
+  "section_source": "https://github.com/palantir/foundry-platform-python/blob/develop/README.md",
+  "sections_a_snippet_may_copy": [
+    {
+      "heading": "Install foundry-platform-sdk with pip",
+      "source": "https://github.com/palantir/foundry-platform-python/blob/develop/README.md",
+      "kind": "setup",
+      "lines": [
+        "pip install foundry-platform-sdk"
+      ]
+    },
+    {
+      "heading": "Installation",
+      "source": "https://github.com/palantir/foundry-platform-python/blob/develop/README.md",
+      "kind": "setup",
+      "lines": [
+        "pip install foundry-platform-sdk"
+      ]
+    },
+    {
+      "heading": "API Versioning",
+      "source": "https://github.com/palantir/foundry-platform-python/blob/develop/README.md",
+      "kind": "code",
+      "lines": [
+        "from foundry_sdk import FoundryClient"
+      ]
+    }
+  ],
+  "snippet_may_copy": true,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "retrieved_at": "2026-12-18T18:46:30Z",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "foundry-platform-sdk",
+      "query": "install FoundryClient",
+      "result": "Monthly quota exceeded"
+    },
+    "https_search": {
+      "called": true,
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "foundry-platform-sdk",
+      "query": "install FoundryClient",
+      "http_status": 200,
+      "searchFilterApplied": false,
+      "selected": {
+        "id": "/palantir/foundry-platform-python",
+        "title": "Foundry Platform SDK",
+        "description": "The Foundry Platform SDK is a Python SDK built on top of the Foundry API, designed to interact with the Foundry platform and its ontological resources.",
+        "branch": "develop",
+        "lastUpdateDate": "2026-10-06T18:45:42.773Z",
+        "versions": ["1.111.0", "1.116.0"],
+        "reason": "Title is Foundry Platform SDK and the id is the named repository palantir/foundry-platform-python."
+      },
+      "results_not_selected": [
+        {
+          "id": "/websites/palantir_foundry",
+          "title": "Palantir Foundry",
+          "reason": "A different library. Product docs for Foundry CLI, Functions CLI, Workshop, and Slate. query-docs was not called for this id."
+        }
+      ]
+    },
+    "query_docs": {
+      "called": true,
+      "tool": "https://context7.com/api/v2/context",
+      "libraryId": "/palantir/foundry-platform-python",
+      "query": "pip install foundry-platform-sdk FoundryClient",
+      "type": "txt",
+      "tokens": 800,
+      "http_status": 200,
+      "version_returned": null,
+      "pip_install_line_found": true,
+      "section_used": "Installation"
+    }
+  }
+}

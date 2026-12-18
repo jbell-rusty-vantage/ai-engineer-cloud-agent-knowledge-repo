@@ -1,0 +1,114 @@
+{
+  "video_id": "KwhgfwOSToQ",
+  "category_code": "ai_product_ux_human_factors",
+  "question": "What do primary pages establish about the recording's product motion for selling a technical platform to a non-technical buyer, including the heard ACV ranking, the Ripling team of about 25, and the customer-facing engineer profile?",
+  "entity_ids": [
+    "p-kevin",
+    "p-kevin-bai-printed",
+    "o-anthropic-applied-ai",
+    "o-ripling",
+    "o-rippling-printed",
+    "o-rippling-example",
+    "case-acv",
+    "case-ripling-team",
+    "o-balance",
+    "o-service-now",
+    "o-workday",
+    "practice-fte"
+  ],
+  "tvly_on_path": false,
+  "tvly_installed": false,
+  "stopped_after_plan_limit": true,
+  "queries": [
+    {
+      "query": "Kevin Bai Anthropic applied AI Rippling Palantir",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "public SaaS companies average contract value Balance 4 million ServiceNow 1.2 million Workday 600K",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "Rippling forward deployed engineer FTE team of 25 customer facing",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "forward deployed engineering selling technical platform non-technical buyer github arxiv case study",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "Kevin Bai Anthropic applied AI Rippling Palantir",
+      "tool": "https://api.tavily.com/search",
+      "method": "POST",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "http_status": 432,
+      "urls": [],
+      "body_file": "artifacts/runs/0a0d7d34-a08e-4758-9759-22214b396a2d/directions/ai_product_ux_human_factors/tavily/https-kevin-bai-anthropic-applied-ai-rippling-palantir.json"
+    }
+  ],
+  "queries_not_sent": [
+    "Ripling FTE team around 25",
+    "Kevin member of technical staff Anthropic applied AI",
+    "KwhgfwOSToQ Kevin AI Engineer",
+    "forward deployed engineering arxiv.org",
+    "forward deployed engineering site:github.com"
+  ],
+  "shortlist": [],
+  "hunt": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "query": "forward deployed engineering selling technical platform non-technical buyer github arxiv case study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "note": "MCP tavily_search returned HTTP 432 and no URLs. No GitHub repository URL was returned. No further repository query was sent after the plan limit."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "query": "forward deployed engineering selling technical platform non-technical buyer github arxiv case study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "note": "MCP tavily_search returned HTTP 432 and no URLs. No arXiv abstract URL was returned. No separate arxiv.org query was sent after the plan limit."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "query": "public SaaS companies average contract value Balance 4 million ServiceNow 1.2 million Workday 600K",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "note": "The heard ACV query and the Rippling team query both returned HTTP 432 and no URLs. No case-study page was returned for Balance, Service Now, workday, or the Ripling team of about 25."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "query": "forward deployed engineering selling technical platform non-technical buyer github arxiv case study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "note": "MCP tavily_search returned HTTP 432 and no URLs. No demonstration, notebook, or talk-page URL was returned. No further demonstration query was sent after the plan limit."
+    }
+  ],
+  "hunt_notes": "Search stopped after HTTP 432 on MCP tavily_search for four queries and one HTTPS POST to https://api.tavily.com/search. No URL was returned. Kevin, Kevin Bai, Ripling, Rippling, and Palantir were not equated. The heard ACV ranking (public SAS companies, Balance first at 4 million, Service Now 1.2, workday 600K) and the customer-facing engineer profile have no primary page from this search. No page was opened. August packet URLs were not added."
+}
