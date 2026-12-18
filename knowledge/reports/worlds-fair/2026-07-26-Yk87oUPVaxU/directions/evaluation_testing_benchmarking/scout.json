@@ -1,0 +1,38 @@
+{
+  "video_id": "Yk87oUPVaxU",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do the opened benchmark site, the methodology post, and any arXiv abstract or method section state about task count, repository criteria, verifier design, and a dated leaderboard, set next to the recording's 113 tasks, 91 repositories, July 1 ranking, and separated verifier runtime?",
+  "entity_ids": [
+    "b-deep-suite",
+    "b-sweetbench-pro",
+    "paper-blog",
+    "o-data-curve",
+    "o-artificial-analysis",
+    "m-fable-5"
+  ],
+  "do_not_equate": [
+    "The recording says Deep Suite, deepsweet.datacurve.ai, SweetBench Pro, Data Curve, and a blog. The catalog prints DeepSWE, James Shi, and Datacurve. Those strings were not equated."
+  ],
+  "tool": "tavily_search",
+  "query": "deepsweet.datacurve.ai Deep Suite SweetBench Pro tasks repositories verifier leaderboard arxiv github",
+  "http_status": 432,
+  "status": "plan_limit",
+  "searches_sent": 1,
+  "further_calls_stopped": true,
+  "stop_reason": "Tavily MCP tavily_search returned HTTP 432 and a plan usage limit. No further queries were sent.",
+  "queries": [
+    {
+      "query": "deepsweet.datacurve.ai Deep Suite SweetBench Pro tasks repositories verifier leaderboard arxiv github",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general"
+    }
+  ],
+  "urls": [],
+  "shortlist": []
+}

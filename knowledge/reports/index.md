@@ -148,3 +148,4 @@
 | [matthew-berman/2026-12-18-dIyhokGVggI](matthew-berman/2026-12-18-dIyhokGVggI/) | `matthew-berman` | draft | 2026-12-18 | What dIyhokGVggI adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-28-CgsWxRUY5Eo](worlds-fair/2026-07-28-CgsWxRUY5Eo/) | `worlds-fair` | draft | 2026-12-18 | What the storage transcript, the YouTube page, the talk page, TorchFix, the Abseil hints page, and Spectator establish about CgsWxRUY5Eo |
 | [matthew-berman/2026-12-18-6sD8d7B4DQ4](matthew-berman/2026-12-18-6sD8d7B4DQ4/) | `matthew-berman` | draft | 2026-12-18 | What 6sD8d7B4DQ4 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-26-Yk87oUPVaxU](worlds-fair/2026-07-26-Yk87oUPVaxU/) | `worlds-fair` | draft | 2026-12-18 | What the storage transcript, the talk page, the DeepSWE posts, and the cited repository files establish about Yk87oUPVaxU |

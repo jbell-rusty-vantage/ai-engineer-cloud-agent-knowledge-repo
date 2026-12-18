@@ -1,0 +1,317 @@
+{
+  "video_id": "Yk87oUPVaxU",
+  "tavily": {
+    "queries": 1,
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly not on PATH",
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query": "James Shi Datacurve DeepSWE founding engineer",
+    "https_called": false,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit. HTTPS was not called because the failure was quota. No further Tavily queries were sent. tvly was not on PATH and was not invoked. No URL was returned. No page was opened. The YouTube watch URL was not returned and was not opened. Packet URLs were not opened. canonical_url is null on every entity. Per-entity queries were not sent."
+  },
+  "named_case_study": false,
+  "entities": [
+    {
+      "id": "p-james",
+      "kind": "person",
+      "name": "James",
+      "recording_form": "James",
+      "packet_form": "James Shi",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says his name is James, one of the founding engineers at Data Curve, filling in for Serena. He says he works on research and engineering and on Deep Suite. The catalog title prints James Shi. The packet prints James Shi. The surname was not equated. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-serena",
+      "kind": "person",
+      "name": "Serena",
+      "recording_form": "Serena",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Serena was supposed to give the talk and has been out with a fever. It does not say a surname, an employer, or a role title. The August packet does not name her. No catalog row is Serena. She was not merged with another person. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-data-curve",
+      "kind": "organization",
+      "name": "Data Curve",
+      "recording_form": "Data Curve; data curve",
+      "packet_form": "Datacurve",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording uses Data Curve as the employer and says it builds training data for high-ceiling domains, including coding. The catalog organization cell prints Datacurve. The packet prints Datacurve and a homepage, a YC batch, a founding year, a city, and funding. Those pages were not opened. The spoken employer was not equated to the catalog cell. Heard hosts datacurve.ai and deepsweet.datacurve.ai stay on their own entities. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-artificial-analysis",
+      "kind": "organization",
+      "name": "artificial analysis",
+      "recording_form": "artificial analysis coding agent index",
+      "packet_form": "Artificial Analysis",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Deep Suite replaced SweetBench Pro in the artificial analysis coding agent index. It does not say a company page, an index version, a task total, or a date. The packet prints Artificial Analysis, an index methodology URL, v1.1, v1.4, and 326 tasks. That page was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-frontier-model-labs",
+      "kind": "organization",
+      "name": "Frontier model labs",
+      "recording_form": "numerous Frontier model labs",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved unnamed group. The recording says numerous Frontier model labs cited the benchmark and that Data Curve helps them track models. It names no lab. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-github",
+      "kind": "organization",
+      "name": "GitHub",
+      "recording_form": "GitHub; more than 500 stars on GitHub",
+      "packet_form": "GitHub",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says the shipped platform's software-engineering version takes a lot after code forces or GitHub, and that repository criteria include more than 500 stars on GitHub. No GitHub page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-scale-ai",
+      "kind": "organization",
+      "name": "Scale AI",
+      "recording_form": null,
+      "packet_form": "Scale AI",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet organization. The packet says Scale AI maintains the benchmark it prints as SWE-Bench Pro. The recording does not say Scale. The packet leaderboard URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-deep-suite",
+      "kind": "benchmark",
+      "name": "Deep Suite",
+      "recording_form": "Deep Suite; deepu; deepsweet; deep site; deep suite 1.1; deep suite v 1.1",
+      "packet_form": "DeepSWE",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording's benchmark name is Deep Suite, also heard as deepu, deepsweet, and deep site. He says 113 original tasks, a July 1 leaderboard, and a v 1.1 release. The catalog title and the packet print DeepSWE. Those strings were not equated. The packet's site, repository, dataset, and arXiv URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-sweetbench-pro",
+      "kind": "benchmark",
+      "name": "SweetBench Pro",
+      "recording_form": "sweet bench pro; Swebench; Swebench Pro; SweetBench Pro; Sweetbench Pro; sweepbench pro; Sweepbench Pros",
+      "packet_form": "SWE-Bench Pro",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard comparison benchmark. The recording says it pulls thousands of tasks from only 40 repositories, clusters top models, is mined from public pull requests, and is where claude recovered golden patches. The packet prints SWE-Bench Pro. SweetBench was not equated to SWE-bench. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-shipped",
+      "kind": "product",
+      "name": "shipped",
+      "recording_form": "shipped",
+      "packet_form": "Shipped (Shipd); shipd.ai",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the task platform is called shipped, with a version for every domain, and that the software-engineering version takes a lot after code forces or GitHub. The packet prints Shipped (Shipd) and shipd.ai. Those forms were not equated. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-code-forces",
+      "kind": "product",
+      "name": "code forces",
+      "recording_form": "code forces",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard comparison. The recording says the software-engineering version of shipped takes a lot after code forces or GitHub. code forces was not rewritten. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-mini-suite",
+      "kind": "product",
+      "name": "mini suite agent",
+      "recording_form": "mini suite agent; mini suite",
+      "packet_form": "MiniSWE-agent; mini-swe-agent",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says mini suite agent is an agent-agnostic harness used to focus on base model performance, with rollouts compared to each model's native harness. The packet prints mini-swe-agent. mini suite was not equated to mini-swe-agent. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-deepsweet-host",
+      "kind": "product",
+      "name": "deepsweet.datacurve.ai",
+      "recording_form": "deepsweet.datacurve.ai; deep site",
+      "packet_form": "https://deepswe.datacurve.ai/",
+      "canonical_url": null,
+      "resolution": "Unresolved heard host. The recording says the July 1 leaderboard details, token efficiency, cost, token usage, context window, and peak context are on deepsweet.datacurve.ai, which he also calls the deep site. The packet prints a deepswe host. Those hosts were not equated. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-careers",
+      "kind": "product",
+      "name": "datacurve.ai/careers",
+      "recording_form": "datacurve.ai/careers",
+      "packet_form": "https://datacurve.ai/",
+      "canonical_url": null,
+      "resolution": "Unresolved heard career path. The recording closes by saying to reach out at datacurve.ai/careers for researcher and engineer hiring. The packet homepage is a different path. The pages were not opened. The path was not used to rename Data Curve. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-ctrf",
+      "kind": "product",
+      "name": "CTRF",
+      "recording_form": null,
+      "packet_form": "CTRF",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet format. The recording says test reports are in a more standardized format. It does not say CTRF. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-pier",
+      "kind": "product",
+      "name": "Pier",
+      "recording_form": null,
+      "packet_form": "Pier",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet runner. The technologies file says Pier runs the tasks and is Harbor-compatible. The recording does not say Pier or Harbor. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-modal",
+      "kind": "product",
+      "name": "Modal",
+      "recording_form": null,
+      "packet_form": "Modal",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet host. The technologies file says the harness runs on Modal. The recording does not say Modal. Tavily returned HTTP 432."
+    },
+    {
+      "id": "repo-deep-swe",
+      "kind": "repository",
+      "name": "datacurve-ai/deep-swe",
+      "recording_form": null,
+      "packet_form": "https://github.com/datacurve-ai/deep-swe",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet repository. The recording names no repository. It says 91 repositories and nearly 100 repositories without naming one. The packet URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "repo-hf-deep-swe",
+      "kind": "repository",
+      "name": "datacurve/deep-swe",
+      "recording_form": null,
+      "packet_form": "https://huggingface.co/datasets/datacurve/deep-swe",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet dataset. The recording does not say Hugging Face or a dataset id. The packet URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-blog",
+      "kind": "paper",
+      "name": "our blog",
+      "recording_form": "our blog",
+      "packet_form": "DeepSWE: Measuring Frontier Coding Agents on Original, Long-Horizon Engineering Tasks",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the mini suite choice is outlined in our blog. It gives no title, date, or arXiv id. The packet prints an arXiv HTML URL and the title in packet_form. That page was not opened. The blog was not equated to the preprint. Tavily returned HTTP 432."
+    },
+    {
+      "id": "protocol-llm-judge",
+      "kind": "protocol",
+      "name": "LLM as judge",
+      "recording_form": "LLM as judge; LLM as a judges",
+      "packet_form": "LLM-as-judge",
+      "canonical_url": null,
+      "resolution": "Unresolved method name. The recording says human experts and LLM as judge checked the verifier rates, and that hybrid verification could use LLM as judge so prompts can stay higher level. It does not name a product or a paper for the judge. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-fable-5",
+      "kind": "model",
+      "name": "Fable 5",
+      "recording_form": "Fable 5",
+      "packet_form": "Fable 5",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Fable 5 is retaining the top spot on the July 1 leaderboard. It does not say a lab or a score. The packet contextualized line says GPT-5.5 leads at 70% pass@1. That sentence is not the recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gemini-31-pro",
+      "kind": "model",
+      "name": "Gemini 3.1 Pro",
+      "recording_form": "Gemini 3.1 Pro",
+      "packet_form": "Gemini 3.1 Pro",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Gemini 3.1 Pro is in 10th place on the July 1 leaderboard. A later sentence says 3.1 pro is far less willing to test its own work, without the Gemini prefix in that sentence. The short form was not given the prefix. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-three-flash",
+      "kind": "model",
+      "name": "three flash",
+      "recording_form": "three flash",
+      "packet_form": "Gemini 3-flash",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says three flash, with 3.1 pro, is far less frequently willing to test its own work. The packet prints Gemini 3-flash. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-claude",
+      "kind": "model",
+      "name": "claude",
+      "recording_form": "claude; Claude",
+      "packet_form": "Claude",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says claude is thorough, goes through git logs, drops part of a multi-art prompt, and recovers golden patches on sweepbench pro. A separate heard string is cloud. cloud was not equated to claude. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-cloud",
+      "kind": "model",
+      "name": "cloud",
+      "recording_form": "cloud; cloud rollouts",
+      "packet_form": "Claude",
+      "canonical_url": null,
+      "resolution": "Unresolved heard string. The recording says roughly two out of three cloud rollouts drop the asynchronous part, and it says separation within the cloud and the GPT models. The packet prints Claude. cloud was not equated to Claude. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-opus-46",
+      "kind": "model",
+      "name": "opus 4.6",
+      "recording_form": "opus 4.6",
+      "packet_form": "Opus 4.6; Claude Opus 4.6",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says opus 4.6, with the 6 repeated once, recovered golden patches 25% of the time, paired with 4.7 at 18%. The packet adds Claude. That family name was not added here. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-opus-47",
+      "kind": "model",
+      "name": "opus 4.7",
+      "recording_form": "4.7",
+      "packet_form": "Opus 4.7",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording pairs 4.7 with opus 4.6 at 18% on git-history recovery. A later sentence says 4.7 tests its own work the majority of the time, without a family prefix in that sentence. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-opus-48",
+      "kind": "model",
+      "name": "Opus 4.8",
+      "recording_form": "Opus 4.8",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the SweetBench Pro template line prevents even 5.5 and Opus 4.8 from verifying their own work during the rollout. The August summary's qualitative list does not keep this pair. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gbt",
+      "kind": "model",
+      "name": "GBT",
+      "recording_form": "GBT",
+      "packet_form": "GPT",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says GBT is very good at implementing exactly what it is asked and was the least likely to miss requirements. The packet prints GPT. GBT was not equated to GPT. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt",
+      "kind": "model",
+      "name": "GPT",
+      "recording_form": "GPT",
+      "packet_form": "GPT",
+      "canonical_url": null,
+      "resolution": "Unresolved family name. The recording says zero git-history recoveries for the GPT models, and that the literal patch behavior was the favorable behavior exhibited by GPT. GBT is a separate heard string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt-54",
+      "kind": "model",
+      "name": "GPT 5.4",
+      "recording_form": "GPT 5.4; 5.4",
+      "packet_form": "GPT-5.4",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says GPT 5.4 was the second best model at not missing requirements, behind GPT 5.5. A later sentence says 5.4 tests its own work the majority of the time, without a family prefix in that sentence. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt-55",
+      "kind": "model",
+      "name": "GPT 5.5",
+      "recording_form": "GPT 5.5; 5.5",
+      "packet_form": "GPT-5.5",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says GPT 5.5 ranks ahead of GPT 5.4 at not missing requirements, and that a SweetBench Pro template line prevents even 5.5 and Opus 4.8 from self-verifying. It does not say GPT 5.5 leads the July 1 leaderboard or a 70% pass@1. Tavily returned HTTP 432."
+    }
+  ]
+}

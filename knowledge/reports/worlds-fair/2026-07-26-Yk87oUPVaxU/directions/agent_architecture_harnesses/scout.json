@@ -1,0 +1,30 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "question": "What install line, harness name, and native-harness comparison do the harness docs and the benchmark repository state, kept separate from the recording's heard phrase mini suite agent? Name the strategy, the framework, and the tools as three pieces.",
+  "entity_ids": ["prod-mini-suite", "repo-deep-swe"],
+  "queries": [
+    {
+      "query": "datacurve-ai deep-swe harness install native harness comparison",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "url_count": 0,
+      "reason": "This request exceeds your plan's set usage limit."
+    }
+  ],
+  "urls": [],
+  "strategy": "insufficient",
+  "framework": "insufficient",
+  "tools": "insufficient",
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "note": "MCP tavily_search returned HTTP 432, a plan usage limit. No second query was sent. The heard phrase was not used as a package name. No URL was returned. No arXiv abs URL was returned. Strategy, framework, and tools stay insufficient."
+}
