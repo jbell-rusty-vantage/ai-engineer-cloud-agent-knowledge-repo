@@ -1,0 +1,180 @@
+{
+  "video_id": "BntGOaMrB90",
+  "oldest_first_index": 67,
+  "published_on": "2023-06-01",
+  "published_on_basis": "Watch-page datePublished and uploadDate are both 2023-06-01T07:22:40-07:00. That instant is 2023-06-01T14:22:40Z, so the UTC calendar date is also 2023-06-01. The visible Uploaded at line is 2023-06-01. The visible Published at line is empty. The scrape metadata timezone field is America/New_York. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "Fully Uncensored GPT Is Here 🚨 Use With EXTREME Caution",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Fully Uncensored GPT Is Here 🚨 Use With EXTREME Caution",
+  "channel": "Matthew Berman",
+  "length_visible": "11:49",
+  "duration_metadata": "PT11M49S",
+  "length_note": "Visible length 11:49 and duration metadata PT11M49S are the same span, 709 seconds.",
+  "category": "Science & Technology",
+  "views": 800139,
+  "likes": 17243,
+  "counts_note": "Views 800139 and likes 17243 are this retrieval. Both appear in the visible watch lines and in userInteractionCount.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://bit.ly/3OtbnQx",
+    "https://www.youtube.com/watch?v=_59AsSyMERQ",
+    "https://runpod.io/gsc?template=qk29nkmbfr&ref=54s0k2f8",
+    "https://www.huggingface.com",
+    "https://huggingface.co/TheBloke/Wizard-Vicuna-30B-Uncensored-GPTQ",
+    "https://github.com/oobabooga/text-generation-webui"
+  ],
+  "description_note": "The description says the video reviews Wizard Vicuna 30B Uncensored and that all censorship has been removed. It labels Runpod Tutorial as the index 64 watch URL, Uncensored Model as the TheBloke GPTQ card, and TextGen WebUI as the oobabooga GitHub URL. It does not link an ehartford card or a junelee card.",
+  "queries": [
+    {
+      "query": "Eric Hartford Wizard-Vicuna-30B-Uncensored alignment moralizing",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    },
+    {
+      "query": "TheBloke Wizard-Vicuna-30B-Uncensored-GPTQ huggingface",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    },
+    {
+      "query": "ehartford \"knife\" \"gun\" \"lighter\" uncensored model responsible",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "search_count": 3,
+  "open_count": 5,
+  "limit_note": "Three Tavily searches returned HTTP 432 and no snippets. Two searches were not sent. Five Firecrawl opens: the watch page, the TheBloke GPTQ card the description names, the ehartford URL that card names as the original model, the junelee/wizard-vicuna-13b card that training sentence names, and the text-generation-webui URL the description names. The RunPod affiliate URL and the template URL were not opened.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=BntGOaMrB90",
+      "final_url": "https://www.youtube.com/watch?v=BntGOaMrB90",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/51332dd8-33f0-4e31-a3ff-8c64a0b3408d/captures/watch.md",
+      "sha256": "fb22f546118b96bea9b6cdd9f66b9a953b7d36e625d6f4f11e476ed0a06da72b",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-06-01T07:22:40-07:00. Visible Uploaded at is 2023-06-01. Visible Published at is empty. The markdown transcript section was removed before saving.",
+      "supports": [
+        "c14",
+        "c19",
+        "c21",
+        "c24"
+      ],
+      "contradicts_wording": [
+        "c10"
+      ],
+      "leaves_open": [
+        "c20",
+        "c61"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/Wizard-Vicuna-30B-Uncensored-GPTQ",
+      "final_url": "https://huggingface.co/TheBloke/Wizard-Vicuna-30B-Uncensored-GPTQ",
+      "role": "TheBloke GPTQ model card",
+      "capture_path": "artifacts/runs/51332dd8-33f0-4e31-a3ff-8c64a0b3408d/captures/gptq.md",
+      "sha256": "678bca19be4a5a758ea1eaa25204e5e8fc63a391b38748e122a6e060ccdbdf18",
+      "http_status": 200,
+      "page_date_note": "No card publication date. The main-branch note says files uploaded before August 2023 were made with GPTQ-for-LLaMa. That line is not 2023-06-01.",
+      "supports": [
+        "c4",
+        "c6",
+        "c15",
+        "c16",
+        "c25"
+      ],
+      "contradicts_wording": [
+        "c9",
+        "c10",
+        "c27"
+      ],
+      "leaves_open": [
+        "c20",
+        "c61"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/ehartford/Wizard-Vicuna-30B-Uncensored",
+      "final_url": "https://huggingface.co/QuixiAI/Wizard-Vicuna-30B-Uncensored",
+      "role": "original model card named by the GPTQ page",
+      "capture_path": "artifacts/runs/51332dd8-33f0-4e31-a3ff-8c64a0b3408d/captures/ehartford.md",
+      "sha256": "4260c80f23e3bb8beb48208affa7d0011da6cbe2f7fec739bf37ebbdcc3cb65c",
+      "http_status": 200,
+      "page_date_note": "The requested URL returned 200 and the rendered page URL is the QuixiAI card. No publication date is on the page.",
+      "supports": [
+        "c6",
+        "c15",
+        "c16"
+      ],
+      "contradicts_wording": [
+        "c9",
+        "c10"
+      ],
+      "leaves_open": [
+        "c4",
+        "c5",
+        "c61"
+      ]
+    },
+    {
+      "url": "https://huggingface.co/junelee/wizard-vicuna-13b",
+      "final_url": "https://huggingface.co/junelee/wizard-vicuna-13b",
+      "role": "base model named in the training sentence",
+      "capture_path": "artifacts/runs/51332dd8-33f0-4e31-a3ff-8c64a0b3408d/captures/junelee.md",
+      "sha256": "fe664e953859bb2d315087a2f0c94bab136ed27913bb418b25eb4b6b418c1cc4",
+      "http_status": 200,
+      "page_date_note": "No publication date. The card body does not state a parameter count.",
+      "supports": [],
+      "contradicts_wording": [
+        "c5"
+      ],
+      "leaves_open": [
+        "c5",
+        "c6"
+      ]
+    },
+    {
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "final_url": "https://github.com/oobabooga/textgen",
+      "role": "text generation web UI repository named in the description",
+      "capture_path": "artifacts/runs/51332dd8-33f0-4e31-a3ff-8c64a0b3408d/captures/textgen.md",
+      "sha256": "428ec8a4b785cf527a0076799e0b12afbbbfec206cd7f84478855a06d9863931",
+      "http_status": 200,
+      "page_date_note": "The current README heading is TextGen. It is not a 2023-06-01 snapshot. An August 2023 grant sentence is on the page.",
+      "supports": [
+        "c23"
+      ],
+      "contradicts_wording": [],
+      "leaves_open": [
+        "c25",
+        "c27"
+      ]
+    }
+  ],
+  "claim_notes": {
+    "supported": [
+      "c4",
+      "c6",
+      "c15",
+      "c16",
+      "c25"
+    ],
+    "wording_conflict": [
+      "c5",
+      "c9",
+      "c10",
+      "c27"
+    ],
+    "left_open": [
+      "c20",
+      "c61"
+    ]
+  }
+}
