@@ -1,0 +1,227 @@
+{
+  "video_id": "CgsWxRUY5Eo",
+  "tavily": {
+    "queries": 1,
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly not on PATH",
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query": "Rajat Shah Netflix staff software engineer AI platform",
+    "https_called": false,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit. HTTPS was not called because the failure was quota. No further Tavily queries were sent. tvly was not on PATH and was not invoked. No URL was returned. No page was opened. The YouTube watch URL was not returned and was not opened. Packet URLs were not opened. canonical_url is null on every entity."
+  },
+  "named_case_study": false,
+  "entities": [
+    {
+      "id": "p-rajat-shah",
+      "kind": "person",
+      "name": "Rajat Shah",
+      "recording_form": "Rajat Shah",
+      "packet_form": "Rajat Shah",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording's opening name is Rajat Shah. He says he is a staff software engineer at Netflix in the AI platform organization, building large-scale distributed systems for machine learning model hosting. That role is the division, not a second employer. The catalog title uses the same spelling. The packet also prints Staff Software Engineer, Model Inference Platform, and a claim that he leads global ML Model Serving Infrastructure. The recording does not say Model Inference Platform or serving. The heard personal site is shaharrajat.com. The packet prints shahrajat.com. Those hosts were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-shaharrajat",
+      "kind": "product",
+      "name": "shaharrajat.com",
+      "recording_form": "shaharrajat.com",
+      "packet_form": "shahrajat.com",
+      "canonical_url": null,
+      "resolution": "Unresolved heard personal site. The recording says a longer blog post might go on shaharrajat.com. The packet prints https://shahrajat.com/. Those hosts were not equated. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-jeff-dean",
+      "kind": "person",
+      "name": "Jeff Dean",
+      "recording_form": "Jeff Dean",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Jeff Dean as the author of a blog post on C++ optimization opportunities, used as one public way to bootstrap a pattern catalog. It does not give the post title, a date, or an employer. The August summary does not name him. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-jeff-dean-cpp",
+      "kind": "paper",
+      "name": "Jeff Dean C++ optimization blog post",
+      "recording_form": "Jeff Dean had this wonderful blog post around how to look for certain optimization opportunities in your C++ code",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard blog post. The recording gives no title. It is a bootstrap source for the catalog, not a paper the agent is said to implement. The August packet does not name it. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-netflix",
+      "kind": "organization",
+      "name": "Netflix",
+      "recording_form": "Netflix",
+      "packet_form": "Netflix",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording uses Netflix as the employer. The division is the AI platform organization and the machine-learning model hosting systems he says he builds. That is not all of Netflix. The packet prints https://www.netflix.com/ and adds company facts, a Model Inference Platform team, and a request-rate figure. Those pages were not opened. Those extra facts are not in the recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-model-inference-platform",
+      "kind": "organization",
+      "name": "Model Inference Platform",
+      "recording_form": null,
+      "packet_form": "Model Inference Platform",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The packet says the speaker is on the Model Inference Platform team within the AI Platform org and uses model serving. The recording says AI platform organization and machine learning model hosting. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ai-engineer-worlds-fair",
+      "kind": "organization",
+      "name": "AI Engineer World's Fair 2026",
+      "recording_form": "AI Engineer World's Fair 2026",
+      "packet_form": "AI Engineer",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording opens by welcoming the audience to AI Engineer World's Fair 2026. The packet prints AI Engineer and https://www.ai.engineer/. The event string was not equated to that homepage. The page was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-wearedevelopers",
+      "kind": "organization",
+      "name": "WeAreDevelopers",
+      "recording_form": null,
+      "packet_form": "WeAreDevelopers",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet organization. The recording does not say WeAreDevelopers. The packet uses it for a later conference session. That page was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-git",
+      "kind": "product",
+      "name": "Git",
+      "recording_form": "Git repo; centralized Git repo",
+      "packet_form": "Git repo",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says the pattern catalog is markdown files in a centralized Git repo, and that the agent checks out the Git repo at the production commit. No Git page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-pytorch",
+      "kind": "library",
+      "name": "PyTorch",
+      "recording_form": "PyTorch",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording names PyTorch as the owner of a torch fix code repo of anti-patterns for kernels and the model graph. The August summary does not name PyTorch. PyTorch was not equated to Meta. Tavily returned HTTP 432."
+    },
+    {
+      "id": "repo-torch-fix",
+      "kind": "repository",
+      "name": "torch fix",
+      "recording_form": "torch fix code repo",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard repository. The recording says PyTorch has a torch fix code repo that catalogs anti-patterns for kernels and the model graph of a PyTorch model. No other spelling was spoken. The packet does not name it. It was not rewritten. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-spectator-metrics",
+      "kind": "library",
+      "name": "spectator metrics",
+      "recording_form": "spectator metrics; counter object",
+      "packet_form": "spectator-metrics; counter allocation",
+      "canonical_url": null,
+      "resolution": "Unresolved heard metrics counters. The recording says a counter object for spectator metrics is created on every iteration of a hot path. The packet prints spectator-metrics and counter allocation. Those forms were not equated. No library page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-pattern-catalog",
+      "kind": "product",
+      "name": "pattern catalog",
+      "recording_form": "catalog; patterns, anti-patterns; markdown files in a centralized Git repo",
+      "packet_form": "centralized pattern catalog; Netflix performance pattern catalog",
+      "canonical_url": null,
+      "resolution": "Unresolved internal catalog. The recording describes markdown in one Git repo, with hints, symbols, confirmed services, a confidence level, and both an anti-pattern and a good pattern. He says it is not fancy vector search or a vector database. He does not give the catalog a product name. The packet name Netflix performance pattern catalog was not equated to a spoken product name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-coding-agent",
+      "kind": "product",
+      "name": "coding agent",
+      "recording_form": "coding agents; LLM coding agent; reviewer agent",
+      "packet_form": "coding agents",
+      "canonical_url": null,
+      "resolution": "Unresolved generic agent. The recording does not name a vendor, a model, or a product for the coding agent or the reviewer agent. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-llm",
+      "kind": "product",
+      "name": "LLM",
+      "recording_form": "LLM; LLM agent",
+      "packet_form": "LLM",
+      "canonical_url": null,
+      "resolution": "Unresolved generic model class. The recording does not name a model. He says LLMs have compact memory and that level two uses a fixed workflow rather than an LLM that plans. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-profiler",
+      "kind": "product",
+      "name": "profiler",
+      "recording_form": "profiler; profiling data; visualizer; flame graphs",
+      "packet_form": "profiling; flamegraphs",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says every profiler captures call stack, self CPU, and inclusive CPU, and that a visualizer is used because raw JSON is hard to read. He later says flame graphs. He names no profiler product. The packet prints flamegraphs. No profiler page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-canary",
+      "kind": "product",
+      "name": "canary",
+      "recording_form": "canary; canary deployment; canary automation; shadow traffic or real traffic",
+      "packet_form": "canary deployment; A/B validation",
+      "canonical_url": null,
+      "resolution": "Unresolved practice. The recording describes two machines, the same traffic, a period given as let's say 10 minutes, and a comparison of CPU, latency, and error rate. He also says shadow traffic or real traffic. He does not say A/B. The packet prints A/B. Those labels were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-kayenta",
+      "kind": "product",
+      "name": "Kayenta",
+      "recording_form": null,
+      "packet_form": "Kayenta",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet product. The recording does not say Kayenta. The technology file pairs it with canary analysis. It was not equated to the heard canary. The packet URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-spinnaker",
+      "kind": "product",
+      "name": "Spinnaker",
+      "recording_form": null,
+      "packet_form": "Spinnaker",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet product. The recording does not say Spinnaker. It was not equated to the heard canary. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-vector-database",
+      "kind": "product",
+      "name": "vector database",
+      "recording_form": "vector search; vector database",
+      "packet_form": "vector database",
+      "canonical_url": null,
+      "resolution": "Unresolved rejected alternative. The recording says the catalog is not fancy vector search or a vector database. He names no vendor. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-autonomous-performance-agent",
+      "kind": "product",
+      "name": "Autonomous Performance Agent",
+      "recording_form": null,
+      "packet_form": "Autonomous Performance Agent; Netflix Autonomous Performance Agent",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet name. The recording says AI agents, an LLM coding agent, and a reviewer agent. It does not say Autonomous Performance Agent. Those names were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-tensor-merge",
+      "kind": "case_study",
+      "name": "tensor merge immutable map copy",
+      "recording_form": "immutable map copy; tensor merge method; quadratic; 8.8% of the CPU time; less than 5 minutes",
+      "packet_form": "immutable map copy inside a tensor merge method; O(N²); 8.8% CPU; under 5 minutes",
+      "canonical_url": null,
+      "resolution": "Unnamed internal finding. The recording describes an immutable map copy inside a tensor merge method, identified as quadratic from the call stack, at 8.8% of CPU in the profile window, with a code review in less than 5 minutes. No service name is spoken. The packet O(N²) notation and under 5 minutes wording were not equated to the heard strings. He says production savings were shown and does not speak -6.5% CPU or -3% p90. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-spectator-seven-services",
+      "kind": "case_study",
+      "name": "spectator metrics counter across seven services",
+      "recording_form": "counter object; spectator metrics; seven different services; 0.5 to 4.6% of CPU cycles",
+      "packet_form": "spectator-metrics counter allocation; 7 services; 0.5–4.6% CPU",
+      "canonical_url": null,
+      "resolution": "Unnamed internal finding. The recording says the same counter-object pattern was found in seven services by cross-repo search, with savings of 0.5 to 4.6% of CPU cycles if fixed in all of those repos. No service names are spoken. The packet allocation wording was not equated to the heard counter object. Tavily returned HTTP 432."
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "category_code": "agent_architecture_harnesses",
+  "question": "What public sources describe the strategy, the framework, and the tools Netflix's AI platform organization uses for a level-two performance agent on machine-learning model hosting, kept distinct from all of Netflix and from product names the recording did not say?",
+  "entity_ids": [
+    "o-netflix",
+    "p-rajat-shah",
+    "prod-coding-agent",
+    "prod-pattern-catalog",
+    "prod-profiler",
+    "prod-canary",
+    "cs-tensor-merge",
+    "cs-spectator-seven-services"
+  ],
+  "queries": [
+    {
+      "query": "Rajat Shah Netflix AI platform organization machine learning model hosting level two agent harness catalog torch fix github arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "url_count": 0
+    }
+  ],
+  "urls": [],
+  "strategy": "insufficient",
+  "framework": "insufficient",
+  "tools": "insufficient",
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "note": "MCP tavily_search returned HTTP 432, a plan usage limit. No second query was sent. The HTTPS API was not called. No URL was returned. No arXiv abs URL was returned. Strategy, framework, and tools for the Netflix AI platform organization and machine-learning model hosting stay insufficient."
+}

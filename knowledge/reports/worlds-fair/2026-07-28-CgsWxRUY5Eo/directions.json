@@ -1,0 +1,23 @@
+{
+  "video_id": "CgsWxRUY5Eo",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What public sources describe the strategy, the framework, and the tools Netflix's AI platform organization uses for a level-two performance agent on machine-learning model hosting, kept distinct from all of Netflix and from product names the recording did not say?",
+      "entity_ids": ["o-netflix", "p-rajat-shah", "prod-coding-agent", "prod-pattern-catalog", "prod-profiler", "prod-canary", "cs-tensor-merge", "cs-spectator-seven-services"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What public repository, paper, or demonstration matches the heard PyTorch torch fix catalog and the Jeff Dean C++ optimization post the recording names as bootstrap sources for a performance pattern catalog, including owner, commit or tag, and example path?",
+      "entity_ids": ["prod-coding-agent", "repo-torch-fix", "lib-pytorch", "p-jeff-dean", "paper-jeff-dean-cpp", "prod-git"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What do primary pages establish about storing agent performance patterns as markdown in a Git repository rather than a vector database, including any public catalog entry shape a later snippet could copy?",
+      "entity_ids": ["prod-pattern-catalog", "prod-git", "prod-llm", "prod-vector-database", "repo-torch-fix"],
+      "depends_on": []
+    }
+  ]
+}
