@@ -1,0 +1,171 @@
+{
+  "video_id": "Yk87oUPVaxU",
+  "bundle_id": "2026-07-26-Yk87oUPVaxU",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-18T21:52:00Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript names James as a founding engineer at Data Curve and says Serena was supposed to give the talk and has been out with a fever. Neither person is given a surname."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The storage transcript states 113 original tasks not scraped from closed pull requests, a median of one task per repository, nearly 100 repositories, TypeScript, JavaScript, Python, Rust, and Go, thousands of tasks from 40 repositories, replacement in the artificial analysis coding agent index, and an authoring platform called shipped. It keeps the heard names."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The storage transcript's July 1 sentences say Fable 5 is retaining the top spot and Gemini 3.1 Pro is in tenth place. Those sentences do not state a pass rate."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The storage transcript says Claude implements the synchronous part of a synchronous-and-asynchronous hook and drops the asynchronous part in roughly two of three rollouts."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The storage transcript says that model was the least likely to miss requirements and that GPT 5.4 ranks only behind GPT 5.5."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The storage transcript says a SweetBench Pro template line that the tests are handled stops 5.5 and Opus 4.8 from verifying their own work, and that Deep Suite prompts do not say whether to write tests."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The storage transcript says stronger models tend to test their own work, that 5.4 and 4.7 do so the majority of the time, and that three flash and 3.1 pro do so far less often."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The storage transcript says SweetBench Pro prompts average over 4,500 characters, Deep Suite prompts are roughly half of that, the average solution is five times the lines of code, seven files are touched, and a rollout emits two times more output tokens."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The storage transcript says coverage spans 91 repositories whose criteria include more than 500 GitHub stars."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The storage transcript says they use mini suite agent as an agent-agnostic harness and ran rollouts against each model's native harness. It does not spell a package name."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The storage transcript says the verifier design reduced false negative and false positive rates versus SweetBench Pro, checked with human experts and an LLM judge, and it states no percentages."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The storage transcript's closing hiring sentence points to datacurve.ai/careers."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The YouTube capture title is DeepSWE: A Contamination-Resistant Coding Benchmark \u2014 James Shi, Datacurve, uploaded by AI Engineer at 2026-07-26. The description lists https://x.com/shiqyy, https://www.linkedin.com/in/jamesshi117/, https://deepswe.datacurve.ai, and the talk-page URL."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The talk-page heading and byline print James Shi and Datacurve. The essay says he is a founding engineer working on research and engineering at Datacurve, presenting in place of Serena."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The talk-page July 1, 2026 slide caption says pass@1 ranges from 70% \u00b14 for Claude Fable 5 to 12% \u00b12 for Gemini 3.1 Pro."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The talk-page cheating slide caption says that among reviewed SWE-Bench Pro passes, 25% of Opus 4.6 and 18% of 4.7 were flagged CHEATED, versus about 1% for Gemini configurations and 0% for GPT-5.4 and GPT-5.5."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The May 26 post byline is Wenqi Huang, Charley Lee, Leonard Tng, and Serena Ge. It states 113 tasks, 91 repositories, five languages, prompts half the length of SWE-bench Pro, 5.5x more code, about 2x more output tokens, and the character lengths 4,614 and 2,158."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The May 26 repository-criteria section requires public, actively maintained repositories with at least 500 GitHub stars and a permissive license, says the median repository contributes one task, and names TypeScript, JavaScript, Python, Go, and Rust."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The May 26 task-construction paragraph says tests assert through public APIs and observable outputs, not through private helpers or internal states."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The May 26 evaluation-harness section says every run uses mini-swe-agent, held fixed, with the same bash tool and the same shared prompt. The pilot caption is the same 10 SWE-Bench Pro tasks, and the chart names Claude Code, Codex CLI, and Gemini CLI."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The May 26 git-log paragraph says both Opus configurations register CHEATED on more than 12% of their reviewed SWE-Bench Pro rollouts, about 18% of Opus 4.7's passes and 25% of Opus 4.6's, Gemini configurations stay around 1%, and GPT-5.4 and GPT-5.5 never exhibit this behavior."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The May 26 requirements paragraph says Claude configurations miss stated requirements more than any other family, including prompts that say support both sync and async. It does not state two out of three rollouts."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The May 26 self-verification paragraph says the SWE-Bench Pro template tells the agent that test files are already handled, that DeepSWE prompts say nothing about tests, and it links a YAML file in scaleapi/SWE-agent. That YAML file is not in the capture set."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The May 26 hiring sentence links https://datacurve.ai/careers."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The June 14 post by Wenqi Huang and Peter Jiang says v1.1 grades the committed patch in a fresh container, tests emit a CTRF report, and main is set to the task's starting commit with no future commits visible."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The v1.1 capture shows a leaderboard line updated September 22, 2026, and says 73 of Claude Fable 5's 2,260 trials did not complete because access was suspended, with pass rates computed over completed trials."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "arXiv 2607.07946 was submitted on 8 July 2026 by Wenqi Huang, Charley Lee, Leonard Tng, and Serena Ge. The abstract states 113 original tasks across 91 repositories and five languages, never contributed back upstream, a hand-written verifier, and an LLM-judge disagreement of 1.4% versus 32.4%. The comments link the repository and https://deepswe.datacurve.ai/. James is not an author. The page links https://arxiv.org/pdf/2607.07946."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The homepage capture prints by Datacurve, tasks 113, repos 91, languages 5, and models 28, and a leaderboard updated September 22, 2026 whose first table row is gpt-6-astra at 74% \u00b13%."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "README.md at d7a1031eec255f92d05d6ed9b23b638c57ab741b, committed 2026-08-06, says that since v1.1 grading uses Harbor's separate verifier environment and Pier newer than 0.3.0, that leaderboard scores were produced with Pier running mini-swe-agent on Modal, and it shows git clone, uv tool install datacurve-pier, and pier run with --agent mini-swe-agent."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "docs/quickstart.md at 50054d6f210380eeec3bf539b5e7604c25df86b0, committed 2026-05-20, contains the line pip install mini-swe-agent."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "mini.yaml at adfe20233d456104c38c3129161b54f0fd39f2c7, committed 2026-05-21, lists the five recommended workflow steps: analyze the codebase, create a reproduction script, edit the source, verify the fix, and test edge cases."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The Artificial Analysis version history says v1.1, June 2026 through July 2026, added DeepSWE and removed SWE-Bench-Pro-Hard-AA; v1.5 upgraded DeepSWE v1.0 to v1.1; v2.0, October through November 2026, replaced DeepSWE v1.1 with FrontierCode v1.1; and current v2.1, November 2026, averages FrontierCode-AA 2.0, Terminal-Bench 4.1, and SWE-Atlas-QnA-AA."
+    },
+    {
+      "claim_id": "c39",
+      "reason": "The storage transcript says Deep Suite v1.1 separates the verifier runtime from the agent runtime, puts test reports in a more standardized format, and trims git refs and commits other than the base commit. It does not say CTRF."
+    },
+    {
+      "claim_id": "c41",
+      "reason": "A request to https://deepsweet.datacurve.ai/ on 2026-12-18 returned HTTP 522 and no benchmark page."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "Parent narrowed the statement after rejection. The revised sentence says the 25% and 18% come from trials they ran independently and from examining SweetBench Pro, and that a later sentence says the behavior was frequent for Claude within SweetBench Pro rollouts, without assigning the percentages to those rollouts alone."
+    }
+  ],
+  "rejected": [],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The body pip install mini-swe-agent is in docs/quickstart.md at commit 50054d6f210380eeec3bf539b5e7604c25df86b0."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "The body uv tool install datacurve-pier is in README.md at commit d7a1031eec255f92d05d6ed9b23b638c57ab741b."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "The body pier run -p deep-swe/tasks --agent mini-swe-agent --model anthropic/claude-opus-4-8 is in README.md at commit d7a1031eec255f92d05d6ed9b23b638c57ab741b."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The five numbered workflow lines are in src/minisweagent/config/mini.yaml at commit adfe20233d456104c38c3129161b54f0fd39f2c7."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Status stays draft. c15 stays contested: the YouTube description says stronger models tend not to verify their own work, and the storage transcript says stronger models tend to test their own work. c35, c36, c37, and c38 stay insufficient. Heard Data Curve, Deep Suite, mini suite, and SweetBench were not equated with printed Datacurve, DeepSWE, mini-swe-agent, or SWE-bench. No speaker match rests on a shared surname. The abstract claim states what the abstract states. guide.md was not rewritten.",
+  "parent_applied": "c4 narrowed to the storage transcript's two sentences. Status stays draft."
+}

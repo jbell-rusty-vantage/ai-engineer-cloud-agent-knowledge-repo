@@ -1,0 +1,31 @@
+{
+  "video_id": "Yk87oUPVaxU",
+  "category_code": "coding_agents_software_engineering",
+  "question": "Which commit and example path in an official repository, and which paper section, document original tasks, a SWE-bench Pro comparison, and a verifier that checks observable behavior rather than a private helper name?",
+  "entity_ids": [
+    "repo-deep-swe",
+    "b-sweetbench-pro",
+    "b-deep-suite",
+    "m-claude",
+    "m-gbt"
+  ],
+  "queries": [
+    {
+      "query": "DeepSWE SWE-bench Pro verifier observable behavior original tasks arxiv github",
+      "tool": "tavily_search",
+      "mcp_status": 432,
+      "http_status": 432,
+      "status": "plan_limit",
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "urls_returned": []
+    }
+  ],
+  "http_status": 432,
+  "shortlist": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ]
+}

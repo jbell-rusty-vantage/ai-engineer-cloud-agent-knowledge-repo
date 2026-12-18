@@ -1,0 +1,67 @@
+{
+  "parent_follow_up": true,
+  "reason": "Each direction scout returned HTTP 432 and an empty shortlist. The parent then opened the pages the recording's subject depends on.",
+  "tavily_http_status": 432,
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=Yk87oUPVaxU",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/yt.md",
+      "sha256": "49e0355afc998f4eecc99865033edff96ad5dd9dc714232000f7696c71624ef4"
+    },
+    {
+      "url": "https://ai.engineer/talks/Yk87oUPVaxU-deepswe-a-contamination-resistant-coding-benchmark-james-shi-datacurve",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/talk.md",
+      "sha256": "471fddbf061748afe2d1170ed4efb28649cffa836ce88d26aec530bd47f3acd0"
+    },
+    {
+      "url": "https://deepswe.datacurve.ai/blog/deepswe",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/blog.md",
+      "sha256": "726c81644a5bd781f049662a784e9a0d0d2d6f55b4d003907f46b60f1aa7b40e"
+    },
+    {
+      "url": "https://deepswe.datacurve.ai/blog/deepswe-v1-1",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/v11.md",
+      "sha256": "4799a5ecdcb712fa5528387de39df3afb34e8c472b481add2017a9dd98d55147"
+    },
+    {
+      "url": "https://arxiv.org/abs/2607.07946",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/arxiv.md",
+      "sha256": "d0216fe4c673a2e485e0d1c9b52ae9aecb9d49fd86014818f09084f62a021066"
+    },
+    {
+      "url": "https://deepswe.datacurve.ai/",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/home.md",
+      "sha256": "a0d682f6dae337f6e83a883458de88b5673f3f1df7656fe3044af1a36330079d"
+    },
+    {
+      "url": "https://artificialanalysis.ai/methodology/coding-agents-benchmarking",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/aa.md",
+      "sha256": "8fa0ce4d42acbade98f96046bb227754fab5b804748aac1db363f839a24205cb"
+    },
+    {
+      "url": "https://github.com/datacurve-ai/deep-swe/blob/d7a1031eec255f92d05d6ed9b23b638c57ab741b/README.md",
+      "tool": "github",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/readme.md",
+      "sha256": "87ac640023163ef48aa6c59b2e1806d34b68c4e1c3cf7d61597236c8c159f95f"
+    },
+    {
+      "url": "https://github.com/SWE-agent/mini-swe-agent/blob/50054d6f210380eeec3bf539b5e7604c25df86b0/docs/quickstart.md",
+      "tool": "github",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/quickstart.md",
+      "sha256": "f6cc3418758aa50d427fe8eac348654868e9b3c9e27bf6969bc543ea753f3a5a"
+    },
+    {
+      "url": "https://github.com/SWE-agent/mini-swe-agent/blob/adfe20233d456104c38c3129161b54f0fd39f2c7/src/minisweagent/config/mini.yaml",
+      "tool": "github",
+      "path": "artifacts/runs/1ab79668-6239-4c01-8d96-668481d4797e/captures/mini.yaml",
+      "sha256": "c1cc62228fa6a12a2f4a806d83b0c0bd390cc7d5c4c64425a1dc3393763c6b9f"
+    }
+  ]
+}

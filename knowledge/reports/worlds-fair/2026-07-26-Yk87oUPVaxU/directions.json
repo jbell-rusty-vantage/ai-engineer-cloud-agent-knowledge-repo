@@ -1,0 +1,23 @@
+{
+  "video_id": "Yk87oUPVaxU",
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do the opened benchmark site, the methodology post, and any arXiv abstract or method section state about task count, repository criteria, verifier design, and a dated leaderboard, set next to the recording's 113 tasks, 91 repositories, July 1 ranking, and separated verifier runtime?",
+      "entity_ids": ["b-deep-suite", "b-sweetbench-pro", "paper-blog", "o-data-curve", "o-artificial-analysis", "m-fable-5"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "Which commit and example path in an official repository, and which paper section, document original tasks, a SWE-bench Pro comparison, and a verifier that checks observable behavior rather than a private helper name?",
+      "entity_ids": ["repo-deep-swe", "b-sweetbench-pro", "b-deep-suite", "m-claude", "m-gbt"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What install line, harness name, and native-harness comparison do the harness docs and the benchmark repository state, kept separate from the recording's heard phrase mini suite agent? Name the strategy, the framework, and the tools as three pieces.",
+      "entity_ids": ["prod-mini-suite", "repo-deep-swe"],
+      "depends_on": []
+    }
+  ]
+}
