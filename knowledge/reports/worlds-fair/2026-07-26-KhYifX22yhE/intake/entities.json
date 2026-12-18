@@ -1,0 +1,343 @@
+{
+  "video_id": "KhYifX22yhE",
+  "tavily": {
+    "queries": 1,
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked",
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query": "Mara Abden Pulsar Laguna models",
+    "https_called": false,
+    "https_http_status": null,
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit. HTTPS was not called because the failure was quota. No further Tavily queries were sent. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Per-entity queries were not sent."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-mara",
+      "kind": "person",
+      "name": "Mara Abden",
+      "recording_form": "Mara Abden; I'm from Pulsar; thank you, Mara",
+      "packet_form": "Marah Abdin",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says her name is Mara Abden and that she is from Pulsar, on the data team. She presents the synthetic-data section. The catalog title and the August packet print Marah Abdin. Those strings were not equated. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-robert",
+      "kind": "person",
+      "name": "Robert",
+      "recording_form": "my colleague Robert; thank you, Mara; handing over to Robert",
+      "packet_form": "Robert McHardy",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording gives the given name Robert and does not say a surname. He presents pre-training, architecture, and distributed training, and he says the learnings are from his team. The catalog title and the August packet print Robert McHardy. That surname was not added. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-previous",
+      "kind": "person",
+      "name": "unnamed previous speaker",
+      "recording_form": "the previous talk; the speaker made a point",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Robert refers to a previous talk whose speaker said different data mixes and training stages should be treated holistically. No name is spoken. No earlier video_id was attached. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-jason-warner",
+      "kind": "person",
+      "name": "Jason Warner",
+      "recording_form": null,
+      "packet_form": "Jason Warner",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet person. The organizations file and the README name Jason Warner as a Poolside co-founder. The recording does not say Jason Warner. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-eiso-kant",
+      "kind": "person",
+      "name": "Eiso Kant",
+      "recording_form": null,
+      "packet_form": "Eiso Kant",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet person. The organizations file and the README name Eiso Kant as a Poolside co-founder. The recording does not say Eiso Kant. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-pulsar",
+      "kind": "organization",
+      "name": "Pulsar",
+      "recording_form": "I'm from Pulsar; at least at Pulsar",
+      "packet_form": "Poolside, Inc.",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Mara Abden is from Pulsar and that the synthetic-data stance is at least at Pulsar. The catalog organization cell prints Poolside, Inc. Other catalog rows print Poolside, and one title prints Poolside AI. Pulsar was not equated to those strings. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-huggingface",
+      "kind": "organization",
+      "name": "Hugging Face",
+      "recording_form": "They're on Hugging Face",
+      "packet_form": "Hugging Face",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says the two open-weight models are on Hugging Face. Hugging Face is the place the weights were put, not the speaker's employer. The packet prints a homepage and a Transformers documentation URL. Those pages were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-laguna-m",
+      "kind": "model",
+      "name": "Laguna M point one",
+      "recording_form": "Laguna M; Laguna M point one; Laguna m.1; Laguna M 1; M dot one; Luganem",
+      "packet_form": "Laguna M.1",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says they released Laguna M, points at Laguna M point one, and later describes training Laguna m.1, Laguna M 1, and M dot one. Luganem was not rewritten. The packet's 225B and 23B counts were not spoken. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-xs-point-two",
+      "kind": "model",
+      "name": "XS point two",
+      "recording_form": "Laguna XS; XS point two; access point two; access to two; treated XS as a test bed",
+      "packet_form": "Laguna XS.2",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says they released Laguna XS, points at XS point two, gives 13% of the pre-training mix for access point two, calls access to two the previous smaller model, and says they treated XS as a test bed. Those heard strings were not collapsed into Laguna XS.2. The packet's 33B/3B counts were not spoken for this name. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-xgen-2",
+      "kind": "model",
+      "name": "XGen-2",
+      "recording_form": "XGen-2; a new generation model; 33 billion parameters",
+      "packet_form": "XGen-2 (XS .2)",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says insights from M 1 were turned into XGen-2, that this is why they call it a new generation model, and that the model with 33 billion parameters is open weights and small. XGen-2 was not equated to XS point two, access point two, or Laguna XS. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-laguna-s",
+      "kind": "model",
+      "name": "Laguna S",
+      "recording_form": "Laguna S; not public yet; 118 billion total parameters and 8B active",
+      "packet_form": "Laguna S 2.1",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording previews Laguna S as not public yet, 118 billion total parameters and 8 billion active, trained on 30 trillion tokens on 4,000 GPUs. It does not say a 2.1 suffix. The packet name Laguna S 2.1 was not equated. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-xs-21",
+      "kind": "model",
+      "name": "Laguna XS 2.1",
+      "recording_form": null,
+      "packet_form": "Laguna XS 2.1",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet model. The technologies file and the README name Laguna XS 2.1. The recording does not say XS 2.1. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-glm",
+      "kind": "model",
+      "name": "GLM 4.5 air",
+      "recording_form": "GLM 4.5 air",
+      "packet_form": "GLM 4.5 Air",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as a bit older open-weight comparison on the coding evals. Not equated to another GLM version. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-we-turn",
+      "kind": "model",
+      "name": "we turn 360",
+      "recording_form": "we turn 360",
+      "packet_form": "Qwen 360",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as a quite recent comparison model beside GLM 4.5 air and deep seek V4 flash max. we turn 360 was not equated to Qwen. The recording does not say Qwen. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-deepseek",
+      "kind": "model",
+      "name": "deep seek V4 flash max",
+      "recording_form": "deep seek V4 flash max; deep seek",
+      "packet_form": "DeepSeek V4 Flash Max",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as a quite recent and fair bit larger comparison on the coding evals, and again beside Nema tron on MMLU pro. The packet spelling was not substituted. No model card was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-nema",
+      "kind": "model",
+      "name": "Nema tron",
+      "recording_form": "Nema tron",
+      "packet_form": "Nemotron",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard beside deep seek as much stronger on MMLU pro. Nema tron was not equated to Nemotron or to NVIDIA. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-hive",
+      "kind": "product",
+      "name": "Hive",
+      "recording_form": "Hive",
+      "packet_form": "Hive",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as their configurable generation infrastructure: a queue of agents, orchestrators, and a supervisor. No product page is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-auto-mixer",
+      "kind": "product",
+      "name": "auto mixer",
+      "recording_form": "auto mixer",
+      "packet_form": "Auto mixer for cluster sweeps",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as the cheaper cluster sweep they run before more expensive experiments. Not given another product name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-careers",
+      "kind": "product",
+      "name": "careers page",
+      "recording_form": "a link to our careers page",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Robert says he added a link to their careers page. No URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-twitter",
+      "kind": "product",
+      "name": "Twitter page",
+      "recording_form": "our Twitter page",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Robert says he added a link to their Twitter page. No handle is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-model-factory",
+      "kind": "product",
+      "name": "Model Factory",
+      "recording_form": null,
+      "packet_form": "Model Factory",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet product. The organizations file names an internal Model Factory. The recording does not say Model Factory. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-deep-chem",
+      "kind": "library",
+      "name": "Deep Chem",
+      "recording_form": "Deep Chem FP8 kernels; not been merged to Deep Chem yet",
+      "packet_form": "DeepChem; deepchem/deepchem",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as open-source FP8 kernels that introduced a race condition, with a public pull request not yet merged. The packet prints a deepchem/deepchem GitHub path and says that repository is a chemistry library. That path was not opened. Deep Chem was not equated to it, or to DeepEP, or to DeepSpeed. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-transformers",
+      "kind": "library",
+      "name": "Hugging Face Transformers",
+      "recording_form": null,
+      "packet_form": "Hugging Face Transformers",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet library. The organizations file names Transformers support for a Laguna architecture. The recording does not say Transformers. The documentation URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-tech-report",
+      "kind": "paper",
+      "name": "a tech report",
+      "recording_form": "a tech report which has a ton of detail",
+      "packet_form": "Laguna M.1/XS.2 Technical Report (arXiv:2605.27605)",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says they put out a tech report. It does not say a title or an arXiv id. The packet title and arXiv 2605.27605 were not equated. That URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-beyond-web",
+      "kind": "paper",
+      "name": "Beyond Web",
+      "recording_form": "like Beyond Web for example",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as an example people may have heard of for rephrasing. No author, outlet, or URL is spoken. Not equated to a paper title. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-multiple-e",
+      "kind": "benchmark",
+      "name": "multiple E love code bench",
+      "recording_form": "multiple E love code bench",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as one coding eval, beside big code bench. Not equated to E valve plus or to another benchmark title. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-big-code",
+      "kind": "benchmark",
+      "name": "big code bench",
+      "recording_form": "big code bench",
+      "packet_form": "BigCodeBench",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard beside multiple E love code bench as a coding eval where Laguna S is stronger than access to two and M dot one. The packet spelling was not substituted. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-big-bench-hard",
+      "kind": "benchmark",
+      "name": "big bench hard",
+      "recording_form": "big bench hard",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as a result where Laguna S is competitive and does not take the top score against the models on the chart. Not equated to another benchmark title. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-e-valve-plus",
+      "kind": "benchmark",
+      "name": "E valve plus",
+      "recording_form": "E valve plus",
+      "packet_form": "EvalPlus",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as a result where Laguna S is quite close. E valve plus was not equated to multiple E love code bench. The packet spelling was not substituted. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-sweep",
+      "kind": "benchmark",
+      "name": "sweep bench agent less multilingual",
+      "recording_form": "sweep bench agent less multilingual",
+      "packet_form": "SweepBench agentless multilingual",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as their proxy for agentic performance during pre-training, where Laguna S does much better than the other models tested. sweep bench was not equated to DeepSWE. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-mmlu",
+      "kind": "benchmark",
+      "name": "MMLU pro",
+      "recording_form": "MMLU pro",
+      "packet_form": "MMLU Pro",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. Heard as a knowledge benchmark they care about less than coding. Nema tron and deep seek do much better, and he calls the gap data they could plug. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-gpu",
+      "kind": "case_study",
+      "name": "broken GPU on an otherwise identical Laguna training run",
+      "recording_form": "broken GPU; silent data corruption; two loss curves and gradient norms",
+      "packet_form": "broken GPU silent data corruption",
+      "canonical_url": null,
+      "resolution": "Unresolved internal run. No customer is named. The hash comparison is the check that can see it. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-bf16",
+      "kind": "case_study",
+      "name": "Laguna M 1 BF16 unembedding accumulation",
+      "recording_form": "Laguna M 1; around 50,000 steps; BF16; moved that accumulation into FP32",
+      "packet_form": "BF16 accumulation in tensor parallel for the unembedding",
+      "canonical_url": null,
+      "resolution": "Unresolved internal run. The recording places this on the initial Laguna M 1 training run and says the FP32 change was applied from that checkpoint. No writeup URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-fp8",
+      "kind": "case_study",
+      "name": "Laguna S Deep Chem FP8 race",
+      "recording_form": "FP8 training; Deep Chem FP8 kernels; about 0.5% of the gradient; a PR; a QR code",
+      "packet_form": "FP8 race condition silently corrupting ~0.5% of gradients",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says this happened on the Laguna S run, that it is not about scale, and that the fix is a public pull request not merged to Deep Chem. The pull request is not named beyond a QR code. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-base-evals",
+      "kind": "case_study",
+      "name": "early base-model evals of Laguna S",
+      "recording_form": "base model evals; coding evals; sweep bench; MMLU pro",
+      "packet_form": "Early base-model evals of Laguna S",
+      "canonical_url": null,
+      "resolution": "Unresolved chart. The recording says these are base-model results while post-training is still happening. No leaderboard URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-rephrase",
+      "kind": "case_study",
+      "name": "rephrasing ablation and specialized pipelines",
+      "recording_form": "seeds with repetition versus replacing repeated tokens; Morocco to code and text; scan data; stem documents",
+      "packet_form": "rephrasing pipelines; consistently positive ablation results",
+      "canonical_url": null,
+      "resolution": "Unresolved internal ablation. The recording says to take the numbers with a grain of salt and that the difference persists. Morocco and scan data were not rewritten. Tavily returned HTTP 432."
+    }
+  ]
+}
