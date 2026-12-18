@@ -1,0 +1,187 @@
+{
+  "video_id": "KoI6G7oWYvM",
+  "oldest_first_index": 73,
+  "published_on": "2023-06-09",
+  "published_on_basis": "datePublished and uploadDate are both 2023-06-09T07:16:30-07:00. The visible Uploaded at line is 2023-06-09. The visible Published at line is empty. The offset -07:00 puts the UTC instant at 2023-06-09T14:16:30Z. The scrape metadata timezone field is America/New_York and is not the video offset.",
+  "watch_title": "NEW \"Orca\" 🐳 Open-Source Model Surprised Everyone.",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "NEW \"Orca\" 🐳 Open-Source Model Surprised Everyone.",
+  "channel": "Matthew Berman",
+  "length_visible": "19:38",
+  "duration_metadata": "PT19M38S",
+  "jsonld_duration": "PT1178S",
+  "length_note": "The visible length 19:38, the metadata duration PT19M38S, and the JSON-LD duration PT1178S are the same length, 1178 seconds.",
+  "category": "Science & Technology",
+  "views": "145462",
+  "likes": "4684",
+  "counts_note": "Views and likes are the WatchAction and LikeAction counts on the watch page at retrieval on 2026-12-18, not a 2023 snapshot.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://chat.lmsys.org/?leaderboard",
+    "https://arxiv.org/pdf/2304.06364.pdf",
+    "https://arxiv.org/pdf/2210.09261.pdf",
+    "https://arxiv.org/pdf/2306.02707.pdf",
+    "https://arxiv.org/pdf/2305.15717.pdf",
+    "https://arxiv.org/pdf/2301.13688.pdf"
+  ],
+  "queries": [
+    {
+      "query": "Orca Progressive Learning from Complex Explanation Traces of GPT-4 Microsoft Research",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": 4,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=KoI6G7oWYvM",
+      "role": "watch",
+      "supports": [
+        "c7",
+        "c8",
+        "c29"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c9",
+        "c23",
+        "c31",
+        "c86",
+        "c88"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2306.02707.pdf",
+      "role": "orca_paper",
+      "supports": [
+        "c7",
+        "c8",
+        "c23",
+        "c29",
+        "c36",
+        "c37",
+        "c39",
+        "c40",
+        "c44",
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c55",
+        "c58",
+        "c64",
+        "c71",
+        "c75",
+        "c77",
+        "c79",
+        "c80"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c9",
+        "c30",
+        "c31",
+        "c86",
+        "c88"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2305.15717.pdf",
+      "role": "false_promise_paper",
+      "supports": [
+        "c16",
+        "c17",
+        "c18",
+        "c47"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c5"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/pdf/2301.13688.pdf",
+      "role": "flan_collection",
+      "supports": [],
+      "contradicts": [
+        "c57"
+      ],
+      "leaves_open": [
+        "c57"
+      ]
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.02707",
+      "role": "orca_abs",
+      "supports": [
+        "c7",
+        "c8",
+        "c88"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c86"
+      ]
+    }
+  ],
+  "page_facts": [
+    {
+      "id": "pf1",
+      "fact": "published_on is 2023-06-09 from datePublished and uploadDate 2023-06-09T07:16:30-07:00."
+    },
+    {
+      "id": "pf2",
+      "fact": "The Orca abstract page is v1, submitted 5 Jun 2023, [v1] Mon, 5 Jun 2023 08:58:39 UTC. The article license link is CC BY 4.0."
+    },
+    {
+      "id": "pf3",
+      "fact": "The PDF is titled Orca: Progressive Learning from Complex Explanation Traces of GPT-4, authors Subhabrata Mukherjee, Arindam Mitra, Ganesh Jawahar, Sahaj Agarwal, Hamid Palangi, and Ahmed Awadallah, Microsoft Research."
+    },
+    {
+      "id": "pf4",
+      "fact": "The abstract says a 13-billion parameter model, more than 100% over Vicuna-13B on Big-Bench Hard, 42% on AGIEval, parity with ChatGPT on BBH, a 4 point gap with an optimized system message on the exams, trailing GPT-4."
+    },
+    {
+      "id": "pf5",
+      "fact": "Section 6.2 says Orca performs marginally better than ChatGPT on BBH aggregate, lags GPT-4, and outperforms Vicuna by 113%. Figure 3 lists Vicuna-13B 23.3, ChatGPT 48.9, Orca-13B 49.7. The same paragraph says Orca's average is 49.7% and lags GPT-4 by 26%."
+    },
+    {
+      "id": "pf6",
+      "fact": "The paper collects 5 million ChatGPT responses and samples 1 million of them for GPT-4 responses, from FLAN-v2. Table 1 lists Alpaca 52K text-da-vinci-003, Vicuna 70K ChatGPT, Dolly 15K Human, WizardLM 250K ChatGPT, Orca 5M ChatGPT (5M) intersect GPT-4 (1M)."
+    },
+    {
+      "id": "pf7",
+      "fact": "Table 10 average is 41.7 for Orca trained on FLAN-5M ChatGPT and FLAN-1M GPT-4, and 37.18 for Orca-FLAN-1M GPT-4 only. The table caption in the extract prints FLAM-5M."
+    },
+    {
+      "id": "pf8",
+      "fact": "Table 4 lists ChatGPT at $0.002 per 1000 tokens, 300 requests per minute, 120,000 tokens per minute, and GPT-4 (8K) at $0.03 prompt and $0.06 token completion, 18 requests per minute, 10,000 tokens per minute, on Azure OpenAI."
+    },
+    {
+      "id": "pf9",
+      "fact": "The false-promise PDF is titled The False Promise of Imitating Proprietary LLMs. The header lists UC Berkeley. It says model imitation is a false promise and states the two conditions he paraphrases."
+    },
+    {
+      "id": "pf10",
+      "fact": "The FLAN PDF is titled The Flan Collection and says Flan 2022. The opened extract does not contain the word million and does not say flan 2020."
+    },
+    {
+      "id": "pf11",
+      "fact": "The weight sentence says they are working with their legal team to publicly release a diff of the model weights under LLaMA's release policy at https://aka.ms/orca-lm. It does not say the code and data set are not yet released."
+    }
+  ],
+  "not_opened": [
+    "https://arxiv.org/pdf/2304.06364.pdf",
+    "https://arxiv.org/pdf/2210.09261.pdf",
+    "https://chat.lmsys.org/?leaderboard",
+    "https://aka.ms/orca-lm",
+    "the SemiAnalysis no-moat memo",
+    "an OpenAI post about an open-source model"
+  ]
+}
