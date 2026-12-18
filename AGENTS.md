@@ -1,5 +1,9 @@
 # AI Engineer cloud agent knowledge repository
 
+Use [private BellLabs GitHub Issues](https://github.com/jbell-rusty-vantage/belllabs-design/issues) for internal work. Search by `aiengineer/ai-engineer-cloud-agent-knowledge-repo` or use a known issue number in `jbell-rusty-vantage/belllabs-design`. Keep private issue text out of public repositories.
+
+**Direction (2026-12-15).** This is becoming the repository that coding cloud agents (Codex, Claude Code and Cursor) use for knowledge work for missions, for Knowledge Services. The Mission Control and Knowledge Services connections are not built yet; until they are, follow the current procedure below. See [direction](README.md#direction).
+
 A cloud agent opens this repository to research the frontier AI model ecosystem and the developer tooling around it. The work seeds a course platform and a market-research platform. The AI Engineer World's Fair video path remains available. Until Mission Control ingests this work, the durable output is a source-attributed report bundle in `knowledge/reports/`. Read `knowledge/README.md` before a report run and `docs/OPERATING-GUIDE.md` before a World's Fair video mission.
 
 - Run `npm run verify:environment` before research. Run `npm run verify:secrets` when the research CLI needs authenticated database or CLI-key access. Tavily, Firecrawl, and Context7 may also be reached through their MCP servers; see `knowledge/README.md`. Run the authenticated three-tool CLI smoke proof only when explicitly requested.
