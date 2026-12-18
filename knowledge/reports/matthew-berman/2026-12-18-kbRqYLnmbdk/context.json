@@ -1,0 +1,254 @@
+{
+  "video_id": "kbRqYLnmbdk",
+  "oldest_first_index": 69,
+  "published_on": "2023-06-03",
+  "published_on_basis": "The visible Uploaded at line is 2023-06-03. The visible Published at line is empty. The saved watch capture does not contain datePublished, uploadDate, a duration string, or a timezone field. published_on follows the Uploaded at line. Storage created_at was not used.",
+  "watch_title": "AI Memory, Rocket Ship Growth, ChatGPT, AutoGPT, Vector DBs, and more!",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "AI Memory, Rocket Ship Growth, ChatGPT, AutoGPT, Vector DBs, and more!",
+  "channel": "Matthew Berman",
+  "length_visible": "52:10",
+  "duration_metadata": null,
+  "jsonld_duration": null,
+  "length_note": "The visible Length line is 52:10. The saved capture does not contain a duration string or a JSON-LD duration, so there is no second span to compare.",
+  "category": "Science & Technology",
+  "views": 6216,
+  "likes": 216,
+  "counts_note": "Views 6216 and likes 216 are the visible lines on this retrieval. The saved capture does not contain a separate JSON-LD userInteractionCount.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://www.youtube.com/@jamesbriggs",
+    "https://www.pinecone.io"
+  ],
+  "description_note": "The description says James Briggs is from Pinecone, that Pinecone has seen explosive growth since ChatGPT, and that vector databases give AI memory at scale. It links https://www.pinecone.io and https://www.youtube.com/@jamesbriggs. It does not link an OpenAI embeddings page, an AutoGPT repository, or an Anthropic page.",
+  "queries": [
+    {
+      "query": "OpenAI embeddings API documentation create embeddings endpoint",
+      "include_domains": "platform.openai.com",
+      "http_status": null,
+      "error": "exit 3; CLI printed {\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}; no HTTP status was printed",
+      "snippets_used": false
+    },
+    {
+      "query": "Significant-Gravitas AutoGPT README Pinecone memory default",
+      "include_domains": "github.com",
+      "http_status": null,
+      "error": "exit 3; CLI printed {\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}; no HTTP status was printed",
+      "snippets_used": false
+    },
+    {
+      "query": "Anthropic Claude 100K context window 100,000 tokens",
+      "include_domains": "www.anthropic.com",
+      "http_status": null,
+      "error": "exit 3; CLI printed {\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}; no HTTP status was printed",
+      "snippets_used": false
+    },
+    {
+      "query": "Pinecone documentation caller creates embeddings Pinecone stores retrieves",
+      "include_domains": "docs.pinecone.io,www.pinecone.io",
+      "http_status": null,
+      "error": "exit 3; CLI printed {\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}; no HTTP status was printed",
+      "snippets_used": false
+    }
+  ],
+  "search_count": 4,
+  "open_count": 5,
+  "limit_note": "Four Tavily searches each returned the plan usage-limit message and exit code 3. No HTTP status was printed. Those queries were not retried. A fifth search was not sent. Five Firecrawl opens were used. Not opened: sentence-transformers, Cohere, NumPy, Elasticsearch, Netflix, Amazon, Spotify, the unnamed million-token paper, the AutoGPT classic README, and any Pinecone docs page beyond the homepage.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=kbRqYLnmbdk",
+      "final_url": "https://www.youtube.com/watch?v=kbRqYLnmbdk",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/ffe61e5c-37ac-4d03-b115-a6e741658b49/captures/youtube-watch-kbRqYLnmbdk.md",
+      "sha256": "bb99adb15f404f92f587da8c22c3f63c0154c92bfe3c5884c0abbeddda62bf26",
+      "http_status": 200,
+      "page_date_note": "Visible Uploaded at is 2023-06-03. Visible Published at is empty. The saved capture does not contain datePublished, uploadDate, a duration string, or a timezone field. The transcript section was removed before saving.",
+      "supports": [
+        "c300",
+        "c301",
+        "c302",
+        "c303",
+        "c304",
+        "c305",
+        "c306",
+        "c307",
+        "c308"
+      ],
+      "contradicts_wording": [
+        "c382"
+      ],
+      "leaves_open": [
+        "c227"
+      ]
+    },
+    {
+      "url": "https://www.pinecone.io",
+      "final_url": "https://www.pinecone.io/",
+      "role": "Pinecone product homepage named in the description",
+      "capture_path": "artifacts/runs/ffe61e5c-37ac-4d03-b115-a6e741658b49/captures/pinecone-home.md",
+      "sha256": "7bbefd9db697e724efbf32f13e61123d9b3872d12a280bbab2fb3b8d09ddc705",
+      "http_status": 200,
+      "page_date_note": "No publication date. A console widget says Updated less than a minute ago. This retrieval is not a 2023-06-03 snapshot.",
+      "supports": [
+        "c320",
+        "c322"
+      ],
+      "contradicts_wording": [
+        "c9",
+        "c370"
+      ],
+      "leaves_open": [
+        "c36",
+        "c37",
+        "c46",
+        "c47",
+        "c178",
+        "c187",
+        "c188",
+        "c372"
+      ]
+    },
+    {
+      "url": "https://platform.openai.com/docs/guides/embeddings",
+      "final_url": "https://developers.openai.com/api/docs/guides/embeddings",
+      "role": "OpenAI embeddings guide",
+      "capture_path": "artifacts/runs/ffe61e5c-37ac-4d03-b115-a6e741658b49/captures/openai-embeddings.md",
+      "sha256": "3bd039e226e9ae06f498c22ee8f3e299b7e3a5d5fff3715f21fdca84987b798d",
+      "http_status": 200,
+      "page_date_note": "No date on the page. The example model is text-embedding-3-small. This is not dated to 2023-06-03.",
+      "supports": [
+        "c330"
+      ],
+      "contradicts_wording": [
+        "c47",
+        "c371"
+      ],
+      "leaves_open": [
+        "c46",
+        "c227"
+      ]
+    },
+    {
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "final_url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "role": "AutoGPT repository README",
+      "capture_path": "artifacts/runs/ffe61e5c-37ac-4d03-b115-a6e741658b49/captures/autogpt-readme.md",
+      "sha256": "09f50870ca40f9b5b28ebaf3a7859f62a309bbb63dd40ee20c9576c6badef65b",
+      "http_status": 200,
+      "page_date_note": "README.md row prints 3 days ago Dec 15, 2026. A commit line prints 20 minutes ago Dec 18, 2026. This README is not a 2023-06-03 snapshot. classic/README.md was not opened.",
+      "supports": [
+        "c340",
+        "c341"
+      ],
+      "contradicts_wording": [],
+      "leaves_open": [
+        "c136",
+        "c148",
+        "c152",
+        "c156",
+        "c373"
+      ]
+    },
+    {
+      "url": "https://www.anthropic.com/news/100k-context-windows",
+      "final_url": "https://www.anthropic.com/news/100k-context-windows",
+      "role": "Anthropic post stating the 100K context window",
+      "capture_path": "artifacts/runs/ffe61e5c-37ac-4d03-b115-a6e741658b49/captures/anthropic-100k.md",
+      "sha256": "362b9f9351fb5cdf8afa0021d21c47e58cf0887fed67528e51d98e9ff217b69e",
+      "http_status": 200,
+      "page_date_note": "Visible published line is May 11, 2023. The saved capture does not contain article:modified_time. The footer copyright is 2026 and a related article is dated Sep 28, 2026.",
+      "supports": [
+        "c170",
+        "c176",
+        "c350",
+        "c374"
+      ],
+      "contradicts_wording": [],
+      "leaves_open": [
+        "c171",
+        "c172",
+        "c351"
+      ]
+    }
+  ],
+  "page_facts": [
+    {
+      "fact": "The watch-page heading is AI Memory, Rocket Ship Growth, ChatGPT, AutoGPT, Vector DBs, and more! The visible Uploaded by line is Matthew Berman.",
+      "claim_ids": [
+        "c300"
+      ]
+    },
+    {
+      "fact": "The visible Uploaded at line is 2023-06-03 and the visible Published at line is empty. The saved capture does not contain datePublished, uploadDate, or a timezone field.",
+      "claim_ids": [
+        "c301"
+      ]
+    },
+    {
+      "fact": "The visible Length line is 52:10. The saved capture does not contain a duration string.",
+      "claim_ids": [
+        "c302"
+      ]
+    },
+    {
+      "fact": "The visible Views line is 6216 and the visible Likes line is 216. The visible Category line is Science & Technology.",
+      "claim_ids": [
+        "c303",
+        "c304"
+      ]
+    },
+    {
+      "fact": "The description says James Briggs is from Pinecone and links https://www.pinecone.io and https://www.youtube.com/@jamesbriggs. It does not link OpenAI embeddings, AutoGPT, or Anthropic.",
+      "claim_ids": [
+        "c305",
+        "c306",
+        "c307"
+      ]
+    },
+    {
+      "fact": "The Pinecone homepage says Pinecone is a fully managed vector database built for AI, that queries stay fast at any scale, and that you search, upsert, and rerank from the same index. It does not say manufactured database and does not state a million, a hundred thousand, 50 million, or a billion embeddings.",
+      "claim_ids": [
+        "c320",
+        "c321",
+        "c370",
+        "c372"
+      ]
+    },
+    {
+      "fact": "The homepage says Start for free and pay as you go, prints no dollar amount, and a widget says Updated less than a minute ago.",
+      "claim_ids": [
+        "c322",
+        "c375"
+      ]
+    },
+    {
+      "fact": "The OpenAI embeddings guide shows https://api.openai.com/v1/embeddings and says to save the embedding vector in a vector database. The example model is text-embedding-3-small. The page does not name Pinecone and has no date.",
+      "claim_ids": [
+        "c330",
+        "c331",
+        "c371"
+      ]
+    },
+    {
+      "fact": "The AutoGPT README does not contain Pinecone, a default, an embedding count, or most popular. It points at classic/README.md, which was not opened. The README.md row prints Dec 15, 2026. The sidebar prints 188.6k stars.",
+      "claim_ids": [
+        "c340",
+        "c341",
+        "c373"
+      ]
+    },
+    {
+      "fact": "The Anthropic post is titled Introducing 100K context windows and the visible published line is May 11, 2023. The body says the window expanded from 9K to 100K tokens and also says 100,000 tokens. It also says this is likely to work substantially better than vector search. The capture has no article:modified_time.",
+      "claim_ids": [
+        "c350",
+        "c351",
+        "c374"
+      ]
+    }
+  ]
+}
