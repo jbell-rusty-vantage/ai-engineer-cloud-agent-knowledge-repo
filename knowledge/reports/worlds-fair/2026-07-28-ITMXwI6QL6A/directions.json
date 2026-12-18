@@ -1,0 +1,51 @@
+{
+  "video_id": "ITMXwI6QL6A",
+  "taxonomy_version": "1.0.0",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do Ramp's and Notion's public pages establish about the forward-deployed engineering pipeline at Ramp: the strategy of scoping plus token scaling, the Notion agent that questions an FDE-requests submitter until it writes a spec, and the tools around that harness?",
+      "entity_ids": ["p-speaker", "o-ramp", "o-notion", "prod-notion-agents", "prod-slack-fde-requests", "prod-agent-harness", "cs-fde-requests-notion-agent", "cs-friday-night-sap", "cs-mobile-reimbursement"],
+      "depends_on": [],
+      "hunt": ["repository", "paper", "case_study", "demonstration"],
+      "orchestration": {
+        "required": true,
+        "reason": "The talk describes how Ramp's forward-deployed group runs an agent across the request lifecycle. Separate the strategy, the framework, and the tools. The division is forward deployed engineering inside Ramp's engineering organization. Ramp is not a mega-company parent of another division in this talk.",
+        "strategy": "Always be scoping, and scale with tokens. The group lives in engineering so the core product and the new agentic features work for the largest enterprise customers.",
+        "framework": "The recording names Notion agents. It does not name another software framework. Find the framework the pages name, or mark this piece insufficient.",
+        "tools": "An internal Slack channel the recording calls FDE requests, a Notion workflow, and a later iteration with a little penguin. Skills, memories, and tools are named as context pieces and are not named products. SAP S/4HANA is the Friday-night request, not a tool the recording says they shipped."
+      },
+      "do_not_equate": [
+        "unnamed speaker/Leo Mehr",
+        "FDE/FTE/FD",
+        "heard org span/three named teams",
+        "little penguin/intake-to-spec product name",
+        "uncertain 20 percent/measured saving",
+        "alarm call/a rewritten context term"
+      ],
+      "continuity_do_not_repeat": ["-rsTkYgnNzM"]
+    }
+  ],
+  "dropped": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "Taxonomy exclusion: a system talk that merely names evaluation is not primarily this category. The recording lists evals, rubrics, and human feedback as later investment and states no score, judge, or test suite. The harness direction records the search for that eval system."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "Taste and judgment, and the little penguin as a friendliness device, are not a product-design or human-in-the-loop interface with setup. They stay inside the harness direction. Enterprise operations is a domain facet, not a team."
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "Taxonomy exclusion: the agent loop that uses Notion and Slack belongs in agent_architecture_harnesses. The recording does not make MCP, function calling, or a connector contract the subject."
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "reason": "Taxonomy exclusion: the agent loop belongs in agent_architecture_harnesses. The recording names skills, memories, and product-manager knowledge as the hard context problem and names no memory system."
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "Taxonomy exclusion: general agent architecture without a coding product belongs in agent_architecture_harnesses. One sentence says frontier models can one-shot medium-size features. The recording names no coding agent, repository, or benchmark."
+    }
+  ]
+}
