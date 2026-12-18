@@ -1,0 +1,82 @@
+{
+  "video_id": "1OMHGsUZiqA",
+  "category_code": "ai_platforms_developer_tooling",
+  "run_id": "8f3c1a27-6b14-4e91-9c4d-2d7e5a91b0c4",
+  "question": "What do official Foundry pages establish about nouns and verbs as the platform layer this talk says came from field work, including any repository, paper, case study, or demonstration, kept distinct from the later Kepler verifiable-finance talk Tt2kX2sgQio?",
+  "entity_ids": [
+    "prod-foundry",
+    "prod-ontology",
+    "prod-phoenix",
+    "lib-cassandra",
+    "lib-parquet",
+    "o-palantir-printed",
+    "o-palanteer"
+  ],
+  "kept_distinct_from": "Tt2kX2sgQio",
+  "tavily": {
+    "mcp_status": 432,
+    "https_status": 432,
+    "tvly_on_path": false,
+    "results_returned": false,
+    "queries": [
+      "Palantir Foundry ontology object types nouns action types verbs site:palantir.com/docs"
+    ],
+    "mcp_tool": "tavily_search",
+    "mcp_search_depth": "advanced",
+    "mcp_max_results": 10,
+    "mcp_include_domains": ["palantir.com"],
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_search_depth": "advanced",
+    "https_max_results": 10,
+    "https_include_domains": ["palantir.com"],
+    "note": "MCP tavily_search returned HTTP 432. One HTTPS POST with the same query returned HTTP 432. tvly was not on PATH and was not installed. No further queries were sent. No page was opened. No URL was invented. Palanteer was not equated with Palantir. Phoenix was not equated with any other product of that name. Kepler verifiable finance was not searched."
+  },
+  "urls": [],
+  "insufficient": [
+    {
+      "hunt": "official Foundry ontology documentation for object types as nouns and action types as verbs",
+      "status": "insufficient",
+      "reason": "The only query sent returned HTTP 432 from Tavily MCP and from one HTTPS search. No URL was returned."
+    },
+    {
+      "hunt": "repository for the Foundry ontology",
+      "status": "insufficient",
+      "reason": "Not queried. Search stopped after HTTP 432. No repository URL was returned."
+    },
+    {
+      "hunt": "paper, arXiv first, for the Foundry ontology",
+      "status": "insufficient",
+      "reason": "Not queried. Search stopped after HTTP 432. No arXiv abstract URL was returned."
+    },
+    {
+      "hunt": "case study of the Foundry ontology",
+      "status": "insufficient",
+      "reason": "Not queried. Search stopped after HTTP 432. No case-study URL was returned."
+    },
+    {
+      "hunt": "demonstration or documentation walk-through of the Foundry ontology",
+      "status": "insufficient",
+      "reason": "Not queried. Search stopped after HTTP 432. No demonstration URL was returned."
+    },
+    {
+      "hunt": "public page for the 2013 Phoenix storage system",
+      "status": "insufficient",
+      "reason": "Not queried. Search stopped after HTTP 432. No URL was returned. Phoenix was not equated with any other product of that name."
+    },
+    {
+      "hunt": "public page for Cassandra file-handle memory",
+      "status": "insufficient",
+      "reason": "Not queried. Search stopped after HTTP 432. No URL was returned."
+    },
+    {
+      "hunt": "public page for a Parquet viewer built for a data-quality workflow",
+      "status": "insufficient",
+      "reason": "Not queried. Search stopped after HTTP 432. No URL was returned."
+    },
+    {
+      "hunt": "code repository named by an official Foundry page",
+      "status": "insufficient",
+      "reason": "Not queried. Search stopped after HTTP 432. No official-page repository URL was returned."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "video_id": "1OMHGsUZiqA",
+  "run_id": "8f3c1a27-6b14-4e91-9c4d-2d7e5a91b0c4",
+  "category_code": "ai_platforms_developer_tooling",
+  "package": "Palantir Foundry",
+  "named_by": "official Foundry documentation captures; not a package install and no Foundry SDK version",
+  "library_id": "/websites/palantir_foundry",
+  "version": null,
+  "version_note": "The Context7 search result for /websites/palantir_foundry lists versions as an empty array. The context response states no Foundry product version. The index branch _contextdev_ and lastUpdateDate 2026-11-18T16:13:12.241Z are index metadata, not a Foundry release. Optional sdkVersion on an action-type API parameter is not a named SDK version.",
+  "query": "Foundry ontology object types and action types",
+  "section": null,
+  "section_note": "No returned section is Foundry ontology setup. A snippet may not be copied. The official captured pages remain the docs source.",
+  "setup_or_configuration_text_copied": false,
+  "snippet_may_copy": false,
+  "snippets": [],
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. Context7 does not replace the official pages already captured.",
+  "retrieved_at": "2026-12-18T17:48:00Z",
+  "returned_sections_not_copied": [
+    {
+      "heading": "GET /api/v2/ontologies/{ontology}/actionTypes",
+      "source": "https://www.palantir.com/docs/foundry/api/v2/ontologies-v2-resources/action-types/list-action-types",
+      "reason": "API reference for listing action types. Not ontology setup. Request and response examples were not copied."
+    },
+    {
+      "heading": "Core concepts > Ontology",
+      "source": "https://www.palantir.com/docs/foundry/ontology/core-concepts",
+      "reason": "Concept definitions for object types, properties, link types, and action types. Not a setup or configuration procedure. Not copied."
+    },
+    {
+      "heading": "Types reference > Ontology resources > Action type",
+      "source": "https://www.palantir.com/docs/foundry/object-link-types/type-reference",
+      "reason": "Schema definition of an action type. Not ontology setup. Not copied."
+    },
+    {
+      "heading": "Action types",
+      "source": "https://www.palantir.com/docs/foundry/action-types/overview",
+      "reason": "Overview definition already covered by the captured action-types page. Not a setup procedure. Not copied."
+    },
+    {
+      "heading": "GET /api/v2/ontologies/{ontology}/actionTypes/{actionType}",
+      "source": "https://www.palantir.com/docs/foundry/api/v2/ontologies-v2-resources/action-types/get-action-type",
+      "reason": "API reference for one action type. Not ontology setup. Not copied."
+    }
+  ],
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "Palantir Foundry",
+      "query": "Foundry ontology object types and action types",
+      "result": "Monthly quota exceeded"
+    },
+    "https_search": {
+      "called": true,
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "Palantir Foundry",
+      "query": "Foundry ontology object types and action types",
+      "http_status": 200,
+      "searchFilterApplied": false,
+      "selected": {
+        "id": "/websites/palantir_foundry",
+        "title": "Palantir Foundry",
+        "description": "Palantir Foundry is a data integration and application platform featuring the Foundry CLI, Functions CLI, Workshop, and Slate.",
+        "versions": [],
+        "reason": "Title is Palantir Foundry. This is the library the resolve query named."
+      },
+      "results_not_selected": [
+        {
+          "id": "/palantir/foundry-platform-python",
+          "title": "Foundry Platform SDK",
+          "reason": "Python SDK with versions 1.111.0 and 1.116.0. The captures name official Foundry docs and do not name a Foundry SDK version. query-docs was not called for this id."
+        },
+        {
+          "id": "/websites/deepwiki_palantir_osdk-ts",
+          "title": "Palantir OSDK TS (DeepWiki)",
+          "reason": "A different documentation set. query-docs was not called for this id."
+        },
+        {
+          "id": "/emdgroup/foundry-dev-tools",
+          "title": "Foundry Dev Tools",
+          "reason": "A third-party library. Not Palantir Foundry. query-docs was not called for this id."
+        },
+        {
+          "id": "/websites/palantir",
+          "title": "Palantir Platform Documentation",
+          "reason": "Broader Palantir platform docs, including Gotham. A different library id. query-docs was not called for this id."
+        }
+      ]
+    },
+    "query_docs": {
+      "called": true,
+      "tool": "https://context7.com/api/v2/context",
+      "libraryId": "/websites/palantir_foundry",
+      "query": "Foundry ontology object types and action types",
+      "type": "txt",
+      "tokens": 2500,
+      "http_status": 200,
+      "version_returned": null,
+      "section_used": null
+    }
+  }
+}
