@@ -1,0 +1,106 @@
+{
+  "video_id": "KwhgfwOSToQ",
+  "run_id": "0a0d7d34-a08e-4758-9759-22214b396a2d",
+  "category_code": "ai_platforms_developer_tooling",
+  "question": "What do primary pages, a public repository, a paper, and a demonstration establish about the software platform the recording calls Foundry, including an ontology of proper nouns and shared primitives that forward-deployed engineers assemble on rather than writing from scratch?",
+  "entity_ids": [
+    "prod-foundry",
+    "prod-ontology",
+    "o-palunteer",
+    "o-palantir-printed",
+    "prod-dynamob",
+    "o-aws"
+  ],
+  "tavily": {
+    "status": "http_432",
+    "mcp_tool": "tavily_search",
+    "mcp_query": "Foundry software platform ontology proper nouns",
+    "mcp_search_depth": "advanced",
+    "mcp_max_results": 10,
+    "mcp_topic": "general",
+    "mcp_http_status": 432,
+    "mcp_retried": false,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query": "Foundry software platform ontology proper nouns",
+    "https_search_depth": "advanced",
+    "https_max_results": 10,
+    "https_http_status": 432,
+    "https_retried": false,
+    "https_result_file": "artifacts/runs/0a0d7d34-a08e-4758-9759-22214b396a2d/directions/ai_platforms_developer_tooling/tavily/foundry-software-platform-ontology-proper-nouns.json",
+    "urls_returned": [],
+    "further_queries_sent": false,
+    "stopped": true,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "queries": [
+    {
+      "query": "Foundry software platform ontology proper nouns",
+      "hunt": "platform_page_repository_paper_case_study_demonstration",
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "Foundry software platform ontology proper nouns",
+      "hunt": "platform_page_repository_paper_case_study_demonstration",
+      "tool": "https://api.tavily.com/search",
+      "method": "POST",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "sent": true,
+      "http_status": 432,
+      "urls": []
+    }
+  ],
+  "shortlist": [],
+  "urls": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "The query Foundry software platform ontology proper nouns was sent once to MCP tavily_search and once to POST https://api.tavily.com/search. Both returned HTTP 432 and no URLs. No public repository was returned. No further query was sent."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "note": "No arXiv abstract URL was returned. A separate arxiv.org query was not sent after HTTP 432."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "Search returned no case study. No further query was sent after HTTP 432."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "Search returned no demonstration, notebook, or technical showcase. No further query was sent after HTTP 432."
+    }
+  },
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "reason": "Query Foundry software platform ontology proper nouns returned HTTP 432 from MCP tavily_search and from POST https://api.tavily.com/search. urls is empty."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "reason": "The same query returned HTTP 432 and no arXiv URL. No further query was sent."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "reason": "The same query returned HTTP 432 and no case-study URL. No further query was sent."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "reason": "The same query returned HTTP 432 and no demonstration URL. No further query was sent."
+    }
+  ]
+}

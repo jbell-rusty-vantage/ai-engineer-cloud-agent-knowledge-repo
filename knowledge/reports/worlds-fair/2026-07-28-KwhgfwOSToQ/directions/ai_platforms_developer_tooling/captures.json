@@ -1,0 +1,41 @@
+{
+  "video_id": "KwhgfwOSToQ",
+  "run_id": "0a0d7d34-a08e-4758-9759-22214b396a2d",
+  "category_code": "ai_platforms_developer_tooling",
+  "shortlist_count": 0,
+  "captures": [],
+  "firecrawl_called": false,
+  "scout_http_432": {
+    "mcp_tool": "tavily_search",
+    "mcp_query": "Foundry software platform ontology proper nouns",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "urls_returned": []
+  },
+  "note": "Tavily returned no URL. Scout HTTP 432: MCP tavily_search and POST https://api.tavily.com/search both returned HTTP 432 for query \"Foundry software platform ontology proper nouns\". Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. urls_returned is empty. Firecrawl was not called because the shortlist is empty.",
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "reason": "Tavily returned no URL. Scout HTTP 432 from MCP tavily_search and from POST https://api.tavily.com/search. No public repository was returned."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "reason": "Tavily returned no URL. Scout HTTP 432. No arXiv abstract URL was returned."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "reason": "Tavily returned no URL. Scout HTTP 432. Search returned no case study."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "reason": "Tavily returned no URL. Scout HTTP 432. Search returned no demonstration, notebook, or technical showcase."
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "video_id": "KwhgfwOSToQ",
+  "tavily": {
+    "cli": "tvly not on PATH",
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query": "Kevin Bai Anthropic Applied AI Palantir Rippling",
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query": "Kevin Bai Anthropic Applied AI",
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "speaker_page_returned": false,
+    "note": "Both the MCP search and the HTTPS search returned HTTP 432, a plan usage limit. No further queries were sent. No canonical URL was returned. No page was opened. Packet URLs below are unopened leads."
+  },
+  "entities": [
+    {
+      "id": "p-kevin",
+      "kind": "person",
+      "name": "Kevin",
+      "recording_form": "Kevin",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says his name is Kevin and gives no surname. He says he is a member of technical staff at Anthropic on the applied AI team, that he was the first person on an FTE function at Ripling, and that before that he did a bunch of stuff at Palunteer. Two later uses of Kevin are the name in imagined objections. He puts current work off the table. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-kevin-bai-printed",
+      "kind": "person",
+      "name": "Kevin Bai",
+      "recording_form": null,
+      "packet_form": "Kevin Bai",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August summary print Kevin Bai. The recording does not say that surname. No page opened here prints Kevin and Kevin Bai together. They were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-basil",
+      "kind": "person",
+      "name": "Basil",
+      "recording_form": "Basil",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Basil is the introducer. The recording gives no surname. The August summary does not name Basil. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-anthropic-applied-ai",
+      "kind": "organization",
+      "name": "Anthropic",
+      "recording_form": "Anthropic; applied AI team",
+      "packet_form": "Anthropic",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says he is a member of technical staff at Anthropic working on the applied AI team, and that questions about current work are off the table. The division this talk states is the applied AI team. The August organization file prints Anthropic and https://www.anthropic.com/ and https://www.anthropic.com/company. Those pages were not opened. The file also prints Claude and Claude Code, which the recording does not say. Applied AI is not all of Anthropic. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ripling",
+      "kind": "organization",
+      "name": "Ripling",
+      "recording_form": "Ripling",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard employer. The recording says he joined Ripling to build their FTE function, that he was the first person on that team, and that it grew to around 25 in a year. Ripling was not equated to the later example Rippling or to the packet's Rippling. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-rippling-example",
+      "kind": "organization",
+      "name": "Rippling",
+      "recording_form": "Rippling",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard example. The recording lists Rippling with Jira and Slack as configurable tools that can be sold to a non-technical buyer. This sentence is not the employer sentence. It was not equated to Ripling. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-rippling-printed",
+      "kind": "organization",
+      "name": "Rippling",
+      "recording_form": null,
+      "packet_form": "Rippling",
+      "canonical_url": null,
+      "resolution": "Unresolved packet-only employer spelling. The August organization file prints Rippling as a former employer, with a 2016 founding, a raised amount, investors, and https://www.rippling.com/ and https://www.rippling.com/company/about. Those pages were not opened. The recording's employer string is Ripling. Rippling is not Palantir. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-palunteer",
+      "kind": "organization",
+      "name": "Palunteer",
+      "recording_form": "Palunteer; Palanteer; Palunteer's",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard company. The recording says Palunteer, Palanteer, and Palunteer's for the company whose software platform is Foundry and whose go-to-market motion he mostly calls FTE. He says that company came onto the market like 2004 or 2005, is at some ridiculous valuation, and has only a few thousand people. Those heard forms were not equated to Palantir or Palantir Technologies. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-palantir-printed",
+      "kind": "organization",
+      "name": "Palantir Technologies",
+      "recording_form": null,
+      "packet_form": "Palantir Technologies",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet name. The catalog organization cell is Palantir Technologies. The August organization file prints Palantir Technologies, employment years 2021-2025, NYSE: PLTR, and https://www.palantir.com/ plus Foundry documentation URLs. Those pages were not opened. The recording does not say Palantir. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-balance",
+      "kind": "organization",
+      "name": "Balance",
+      "recording_form": "Balance",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Balance is first at 4 million, last he checked, in a ranking of public SAS companies in the Fortune 500 by average contract value. Balance was not equated to Palunteer or to the printed name Palantir. The August summary assigns that rank to Palantir. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-service-now",
+      "kind": "organization",
+      "name": "Service Now",
+      "recording_form": "Service Now",
+      "packet_form": "ServiceNow",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the next biggest after Balance is Service Now at 1.2, and it does not restate a million unit on that figure. The August summary prints ServiceNow at ~$1.2M and at $1.2M. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-workday",
+      "kind": "organization",
+      "name": "workday",
+      "recording_form": "workday",
+      "packet_form": "Workday",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says he wants to say workday is next at 600K. The August summary prints Workday at ~$600K and at $600K. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-google",
+      "kind": "organization",
+      "name": "Google",
+      "recording_form": "Google",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording names Google, with Meta and the labs, as organizations that have software engineers and can build their own apps, so an app-building platform is less interesting to them. Google is not the employer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-meta",
+      "kind": "organization",
+      "name": "Meta",
+      "recording_form": "Meta",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording names Meta beside Google and the labs as organizations with their own software engineers. Meta is not the employer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-labs",
+      "kind": "organization",
+      "name": "the labs",
+      "recording_form": "the labs",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the labs, beside Google and Meta, have great software engineers. It names no lab. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-aws",
+      "kind": "organization",
+      "name": "AWS",
+      "recording_form": "AWS",
+      "packet_form": "AWS",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording offers AWS as a familiar platform of shared primitives, and names DynamoB inside it. AWS is an example in the question period. AWS is not Amazon, and it is not the employer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-github",
+      "kind": "organization",
+      "name": "GitHub",
+      "recording_form": "GitHub",
+      "packet_form": "GitHub",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording uses GitHub as an example of a very technical product whose buyers and users are technical. GitHub is not the employer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-data-dog",
+      "kind": "organization",
+      "name": "data dog",
+      "recording_form": "data dog",
+      "packet_form": "Datadog",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says data dog beside GitHub as a very technical product. The August summary prints Datadog. data dog was not equated to Datadog. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-jira",
+      "kind": "organization",
+      "name": "Jira",
+      "recording_form": "Jira",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording lists Jira with Rippling and Slack as configurable tools. The August summary omits Jira. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-slack",
+      "kind": "organization",
+      "name": "Slack",
+      "recording_form": "Slack",
+      "packet_form": "Slack",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording lists Slack with Rippling and Jira as a configurable tool. Slack is not the employer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-foundry",
+      "kind": "product",
+      "name": "Foundry",
+      "recording_form": "Foundry",
+      "packet_form": "Palantir Foundry",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says Foundry is the software platform of the heard company. It centralizes data, supports an ontology, and is what the loaned engineers build on. Foundry is a product, not a company. The packet prints Palantir Foundry and documentation URLs, including https://www.palantir.com/platforms/foundry/ and https://palantir.com/docs/foundry/architecture-center/overview/. Those pages were not opened. Foundry was not equated to Azure AI Foundry or Foundry Local. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-ontology",
+      "kind": "product",
+      "name": "ontology",
+      "recording_form": "ontology",
+      "packet_form": "Ontology system",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says Foundry creates an ontology, explained as proper nouns out of the data, such as one source-of-truth table for warehouses. The packet prints an Ontology system and a quoted label, data proper nouns, plus https://palantir.com/docs/foundry/architecture-center/ontology-system/ and https://www.palantir.com/explore/platforms/foundry/ontology. Those pages were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-dynamob",
+      "kind": "product",
+      "name": "DynamoB",
+      "recording_form": "DynamoB",
+      "packet_form": "DynamoDB",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says DynamoB is a shared primitive inside AWS so a customer does not invent a database. The August summary and the technologies file print DynamoDB. DynamoB was not equated to DynamoDB. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "practice-fte",
+      "kind": "product",
+      "name": "FTE",
+      "recording_form": "forward deployed engineering; FTE; FTEing; FTEEs; FDES; FDs; FD; FDE",
+      "packet_form": "FDE",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says forward deployed engineering once, then mostly FTE, and also FTEing, FTEEs, FDES, FDs, and FD. It says FDE in two places: the design partnership scaled into the enterprise, and FDE 101 for the two gating questions. The August summary prints FDE as the only abbreviation. The heard FTE forms were not collapsed into that printed abbreviation. The function in this talk is a go-to-market motion that assembles on a platform. It is not a software product with a page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "practice-devril",
+      "kind": "product",
+      "name": "Devril",
+      "recording_form": "Devril",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Devril, with a developer-engagement team, is the alternative when the go-to-market motion is technical. The August summary does not print Devril or DevRel. Devril was not equated to DevRel. Tavily returned HTTP 432."
+    },
+    {
+      "id": "practice-slg",
+      "kind": "product",
+      "name": "SLG salesled",
+      "recording_form": "SLG salesled",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says an SLG sales-led motion is the alternative for more traditional SAS. The August summary does not name it. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-acv",
+      "kind": "case_study",
+      "name": "public SAS ACV ranking",
+      "recording_form": "public SAS; ACV; Balance; Service Now; workday",
+      "packet_form": "public SaaS; Palantir; ServiceNow; Workday",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording ranks public SAS companies in the Fortune 500 by average contract value. Balance is first at 4 million, last he checked. Service Now is next at 1.2. He wants to say workday is next at 600K. No other public SAS company cracks half a million. The August summary prints public SaaS and assigns the lead to Palantir at ~$4M, with ServiceNow and Workday at the dollar amounts in the correction list. SAS was not equated to SaaS. No filing or rankings page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-ripling-team",
+      "kind": "case_study",
+      "name": "Ripling FTE function",
+      "recording_form": "Ripling; FTE; around 25 in a year",
+      "packet_form": "Rippling Forward Deployed Engineering function",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says he was the first person on the FTE function at Ripling and that the team grew to around 25 in a year. The packet prints a founding title, a growth from 1, and the spelled employer Rippling. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-design-partnership",
+      "kind": "case_study",
+      "name": "design partnership",
+      "recording_form": "design partnership",
+      "packet_form": "Design partnership at enterprise scale",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording describes a design partnership as the early way a business-to-business startup learns the customer's problem, and it calls scaling that pattern into the enterprise the core assertion of Palanteer. One sentence in that passage says FDE. No named customer and no page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-oil-gas",
+      "kind": "case_study",
+      "name": "Fortune 500 oil and gas buyer",
+      "recording_form": "Fortune 500; oil and gas; fluorocarbons",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording uses an unnamed Fortune 500 oil-and-gas client, and the phrase global Fortune 500, as the non-technical buyer. It glosses their pipelines as fluorocarbons. No customer is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-cpg",
+      "kind": "case_study",
+      "name": "CPG outcome example",
+      "recording_form": "CPG",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording uses an unnamed CPG leader who cares about shelf placement or sales throughput as the person who wants an outcome rather than organized data. No customer is named. Tavily returned HTTP 432."
+    }
+  ]
+}
