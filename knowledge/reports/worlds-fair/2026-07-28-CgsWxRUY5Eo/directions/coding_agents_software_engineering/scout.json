@@ -1,0 +1,30 @@
+{
+  "category_code": "coding_agents_software_engineering",
+  "question": "What public repository, paper, or demonstration matches the heard PyTorch torch fix catalog and the Jeff Dean C++ optimization post the recording names as bootstrap sources for a performance pattern catalog, including owner, commit or tag, and example path?",
+  "entity_ids": [
+    "prod-coding-agent",
+    "repo-torch-fix",
+    "lib-pytorch",
+    "p-jeff-dean",
+    "paper-jeff-dean-cpp",
+    "prod-git"
+  ],
+  "queries": [
+    {
+      "query": "PyTorch torch fix github Jeff Dean C++ optimization opportunities arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "url_count": 0
+    }
+  ],
+  "urls": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "note": "MCP tavily_search returned HTTP 432 (plan usage limit). No second query was sent. The HTTPS API was not called. No arXiv abs URL was returned. urls is empty."
+}

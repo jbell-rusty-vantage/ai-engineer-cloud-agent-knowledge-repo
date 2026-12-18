@@ -1,0 +1,42 @@
+{
+  "video_id": "CgsWxRUY5Eo",
+  "bundle_id": "2026-07-28-CgsWxRUY5Eo",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "accepted_claim_ids": [
+    "c1",
+    "c2",
+    "c3",
+    "c4",
+    "c5",
+    "c6",
+    "c8",
+    "c9",
+    "c10",
+    "c11",
+    "c12",
+    "c13",
+    "c14",
+    "c15",
+    "c16",
+    "c17",
+    "c18"
+  ],
+  "rejected": [
+    {
+      "claim_id": "c7",
+      "reason": "The talk-page captions support the 8.8 percent CPU-time figure, the under-five-minute draft, the single-service 6.5 percent EC2 CPU and 3.0 percent p90 canary, the three-service 6.5 percent EC2 drop, and the seven-service 0.5–4.6 percent self CPU line. The last sentence is not supported. The storage recording does say self CPU, next to inclusive CPU, while describing what a profiler shows on a call stack. It does not say EC2 or p90. source_ids lists only the talk page, which cannot establish what the recording omits."
+    }
+  ],
+  "accepted_snippet_ids": [
+    "sn1",
+    "sn2",
+    "sn3",
+    "sn4",
+    "sn5",
+    "sn6"
+  ],
+  "rejected_snippets": [],
+  "parent_action": "The rejected last sentence of c7 was removed. c7 now states only the slide captions the verifier found on the talk page. The storage self-CPU and 0.5 to 4.6 percent sentences stay on c6.",
+  "notes": "YouTube description only: title, uploaded by AI Engineer at 2026-07-28, length 33:38, speaker links, the canary and seven-other-services paragraphs, and the talk-page link. The description does not print 6.5, 3.0, or 8.8. The transcript section was not used. Talk page length is 33:39. Abseil https://abseil.io/fast/hints.html byline is Jeff Dean and Sanjay Ghemawat, with the line Original version: 2023/07/27, last updated: 2025/12/16. The opening defines change lists as CLs and says most concrete suggestions reference C++ types and CLs, with general principles for other languages. It does not say blog post and does not name Netflix. TorchFix README at 0d9c3fe9e041dbe38a92b2c83b0c119048f43709, committed 2025-08-23, does not contain the words kernels, model graph, model-graph, or graph. It does contain the API names sdp_kernel and sdpa_kernel. It does not catalog kernel or model-graph anti-patterns. The four pinned shell lines are verbatim in that README. Spectator README at ddd7316f77d7463d9546c7b953a879b7abca3cf2, committed 2025-09-09, contains registry.counter(cntId).increment(); after the comment that a registry lookup is more expensive than a local variable set to the counter. The registry overview contains registry.counter(reqId).increment(); and the handleRequestError comment that it is better for performance to batch modifications using withTags. GitHub search torchfix in:name returns meta-pytorch/torchfix archived true, default_branch main, pushed_at 2025-08-23T15:50:24Z, and no archive-set date. org:pytorch torchfix returns total_count 0. c3 and c5 stay contested. c16 stays insufficient. No snippet failed. The bundle stays draft."
+}
