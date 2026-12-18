@@ -1,0 +1,77 @@
+{
+  "video_id": "1OMHGsUZiqA",
+  "category_code": "ai_product_ux_human_factors",
+  "run_id": "8f3c1a27-6b14-4e91-9c4d-2d7e5a91b0c4",
+  "tavily": {
+    "mcp_http_status": 432,
+    "https_http_status": 432,
+    "tvly_on_path": false,
+    "results_returned": false,
+    "queries": [
+      "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer"
+    ]
+  },
+  "urls": [],
+  "insufficient": [
+    {
+      "hunt": "YouTube page, AI Engineer talk page, and speaker page for 1OMHGsUZiqA",
+      "kind": "primary_page",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "MCP tavily_search and POST https://api.tavily.com/search both returned HTTP 432 and no URLs. Search stopped. No page was opened."
+    },
+    {
+      "hunt": "repository for project frontline",
+      "kind": "repository",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No repository URL was returned."
+    },
+    {
+      "hunt": "paper for project frontline",
+      "kind": "paper",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No paper or arXiv URL was returned."
+    },
+    {
+      "hunt": "case study for project frontline",
+      "kind": "case_study",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No case-study URL was returned."
+    },
+    {
+      "hunt": "demonstration for project frontline",
+      "kind": "demonstration",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No demonstration URL was returned."
+    },
+    {
+      "hunt": "repository, paper, case study, or demonstration for the dispatch Slack-alert story",
+      "kind": "case_study",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No URL was returned for this story."
+    },
+    {
+      "hunt": "repository, paper, case study, or demonstration for the Maria viewer story",
+      "kind": "case_study",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No URL was returned for this story."
+    },
+    {
+      "hunt": "repository, paper, case study, or demonstration for the Groovy retention script",
+      "kind": "case_study",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No URL was returned for this story."
+    },
+    {
+      "hunt": "primary page for the claim that the person who named the practice said it is a product strategy, not a role",
+      "kind": "primary_page",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No surname was assumed. No primary page was returned."
+    },
+    {
+      "hunt": "Citadel field program described in the recording",
+      "kind": "primary_page",
+      "query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler AI Engineer",
+      "note": "No dedicated query was sent. Search stopped after HTTP 432 on both endpoints. No Citadel field-program page was returned. The Kepler verifiable-finance platform was not searched."
+    }
+  ]
+}

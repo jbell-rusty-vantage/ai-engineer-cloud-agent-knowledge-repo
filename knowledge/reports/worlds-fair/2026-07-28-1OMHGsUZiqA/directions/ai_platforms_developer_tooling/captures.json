@@ -1,0 +1,38 @@
+{
+  "video_id": "1OMHGsUZiqA",
+  "note": "Tavily MCP and the HTTPS API returned HTTP 432 and the scout shortlist was empty. The parent then opened these URLs with Firecrawl or the GitHub API. Search snippets were not used as evidence.",
+  "category_code": "ai_platforms_developer_tooling",
+  "captures": [
+    {
+      "url": "https://www.palantir.com/docs/foundry/ontology/overview",
+      "source_id": "s5",
+      "tool": "firecrawl"
+    },
+    {
+      "url": "https://www.palantir.com/docs/foundry/object-link-types/object-types-overview/",
+      "source_id": "s6",
+      "tool": "firecrawl"
+    },
+    {
+      "url": "https://www.palantir.com/docs/foundry/action-types/overview/",
+      "source_id": "s7",
+      "tool": "firecrawl"
+    },
+    {
+      "url": "https://www.palantir.com/docs/foundry/architecture-center/overview",
+      "source_id": "s8",
+      "tool": "firecrawl"
+    },
+    {
+      "url": "https://github.com/palantir/ontology-starter-react-app",
+      "source_id": "s11",
+      "tool": "github",
+      "commit_sha": "7b31d4be74d4e584370afa795ae8520aaa2793db"
+    },
+    {
+      "url": "https://github.com/apache/parquet-format/commit/c71c5eff3c6c9a1ce9352b83693bc589cf299b74",
+      "source_id": "s12",
+      "tool": "github"
+    }
+  ]
+}

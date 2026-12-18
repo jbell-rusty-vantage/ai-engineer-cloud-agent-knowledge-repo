@@ -140,3 +140,4 @@
 | [matthew-berman/2026-12-18-BntGOaMrB90](matthew-berman/2026-12-18-BntGOaMrB90/) | `matthew-berman` | draft | 2026-12-18 | What BntGOaMrB90 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-28-7wu2hsRfvV0](worlds-fair/2026-07-28-7wu2hsRfvV0/) | `worlds-fair` | draft | 2026-12-18 | What the recording, the YouTube page, the talk page, the June 22 post, and the AOP and integrations pages establish about 7wu2hsRfvV0 |
 | [matthew-berman/2026-12-18-KenORQDCXV0](matthew-berman/2026-12-18-KenORQDCXV0/) | `matthew-berman` | draft | 2026-12-18 | What KenORQDCXV0 adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-28-1OMHGsUZiqA](worlds-fair/2026-07-28-1OMHGsUZiqA/) | `worlds-fair` | draft | 2026-12-18 | What the recording, the YouTube page, the talk page, and the Foundry docs establish about 1OMHGsUZiqA |

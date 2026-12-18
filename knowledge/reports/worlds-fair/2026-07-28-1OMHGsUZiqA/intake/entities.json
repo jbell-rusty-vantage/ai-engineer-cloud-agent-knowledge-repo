@@ -1,0 +1,297 @@
+{
+  "video_id": "1OMHGsUZiqA",
+  "tavily": {
+    "cli": "tvly not on PATH",
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query": "1OMHGsUZiqA How Forward Deployed Engineering is done at Kepler Vinoo Ganesh",
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query": "1OMHGsUZiqA How Forward Deployed Engineering Kepler AI Engineer",
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "speaker_page_returned": false,
+    "note": "Both the MCP search and the HTTPS search returned HTTP 432, a plan usage limit. No further queries were sent. No YouTube URL and no AI Engineer speaker page were returned. No page was opened. Packet URLs are recorded below only as unopened leads."
+  },
+  "entities": [
+    {
+      "id": "p-venue-groovy",
+      "kind": "person",
+      "name": "venue.groovy",
+      "recording_form": "venue.groovy",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says this nickname came from a Groovy retention script and appeared on wedding shirts. It does not say the speaker's full name. The catalog title prints Vinoo Ganesh. The August summary prints Vinoo Ganesh. No page opened here prints both strings. They were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-vinoo-ganesh-printed",
+      "kind": "person",
+      "name": "Vinoo Ganesh",
+      "recording_form": null,
+      "packet_form": "Vinoo Ganesh",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog string. The catalog title of this video and of Tt2kX2sgQio prints Vinoo Ganesh with organization Kepler. The August summary also prints CEO and co-founder. The recording of this video does not say that name. Packet lead not opened: https://vinoo.io/about/. Tavily did not return a YouTube URL or an AI Engineer speaker page. The earlier Kepler bundle's intake records a speaker page for the printed name on the other video. That page was not opened here and was not used as a canonical URL."
+    },
+    {
+      "id": "p-susanna",
+      "kind": "person",
+      "name": "Susanna",
+      "recording_form": "Susanna",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Susanna is a founding engineer at Kepler and is present. No surname. The August summary does not name her. The earlier Kepler bundle's intake says that recording also addresses a Susanna from Kepler with no surname. The two were not merged. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-sham",
+      "kind": "person",
+      "name": "Sham",
+      "recording_form": "Sham",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Sham is the CTO of the heard company and is the person who named forward-deployed engineering, and cites a remark from a couple of days earlier. No surname. Sham was not equated to the packet's Shyam. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-shyam-packet",
+      "kind": "person",
+      "name": "Shyam",
+      "recording_form": null,
+      "packet_form": "Shyam",
+      "canonical_url": null,
+      "resolution": "Unresolved packet-only name. The August summary prints Palantir CTO Shyam. The recording says Sham. No page opened here prints both. They were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-nat",
+      "kind": "person",
+      "name": "Nat",
+      "recording_form": "Nat",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Nat is not here anymore but can attest to the venue.groovy nickname. It also says Kevin Nat among the people who built on the data platform. No surname was assigned. Nat was not merged with Kevin and was not matched to any catalog surname. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-kevin",
+      "kind": "person",
+      "name": "Kevin",
+      "recording_form": "Kevin",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Kevin Nat and other people built on the data platform. No comma and no surname are in that phrase. Kevin was not merged with Nat and was not matched to Kevin Bai. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-maria",
+      "kind": "person",
+      "name": "Maria",
+      "recording_form": "Maria",
+      "packet_form": "Maria",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording calls the data-quality engineer Maria and gives no surname. The August summary uses the same given name. No page supplies a surname. Maria stays Maria. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-john-mcraven",
+      "kind": "person",
+      "name": "John McRaven",
+      "recording_form": null,
+      "packet_form": "John McRaven",
+      "canonical_url": null,
+      "resolution": "Unresolved packet-only name. The organization packet names John McRaven as a co-founder. The recording does not say the name. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-palanteer",
+      "kind": "organization",
+      "name": "Palanteer",
+      "recording_form": "Palanteer",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard company. The recording also says Palenter, Palin, Palunteer, and palunteer. Those heard forms were kept and were not equated to Palantir or Palantir Technologies. The stories are the speaker's earlier field work and the product strategy behind Foundry and project frontline. This is not Kepler and not Citadel. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-palantir-printed",
+      "kind": "organization",
+      "name": "Palantir Technologies",
+      "recording_form": null,
+      "packet_form": "Palantir Technologies",
+      "canonical_url": null,
+      "resolution": "Unresolved packet-only printed name. The August organization file prints Palantir Technologies and https://www.palantir.com/. That page was not opened and is not a canonical URL. The heard company strings were not equated to this printed name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-kepler",
+      "kind": "organization",
+      "name": "Kepler",
+      "recording_form": "Kepler",
+      "packet_form": "kepler.ai",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording and the catalog both say Kepler. In this recording Kepler is the current employer of the field function being built with Susanna. The recording does not describe a verifiable-finance platform and does not say kepler.ai. Packet leads not opened: https://kepler.ai/ and https://kepler.ai/about/ and https://kepler.ai/blog/2026/01/30/introducing-kepler/. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-citadel",
+      "kind": "organization",
+      "name": "Citadel",
+      "recording_form": "Citadel",
+      "packet_form": "Citadel",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the same kind of program was built at Citadel across the hedge fund so portfolio managers could generate alpha, and later that product leverage backs portfolio managers there trading hundreds of millions of dollars. It does not say Ashler, a title, or dates. Packet lead not opened: https://www.citadel.com/. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ashler",
+      "kind": "organization",
+      "name": "Ashler",
+      "recording_form": null,
+      "packet_form": "Ashler",
+      "canonical_url": null,
+      "resolution": "Unresolved packet-only name. The August organization file says Ashler Capital as a Citadel division and gives dates and a title. The recording does not say Ashler. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-openai",
+      "kind": "organization",
+      "name": "OpenAI",
+      "recording_form": "OpenAI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names OpenAI as a place where field people who went through the training are now seen. It is not the employer of this talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-anthropic",
+      "kind": "organization",
+      "name": "Anthropic",
+      "recording_form": "Anthropic",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Anthropic as a place where field people who went through the training are now seen, and later as one side of an integration example with SAP. It is not the employer of this talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-xai",
+      "kind": "organization",
+      "name": "XAI",
+      "recording_form": "XAI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says XAI beside OpenAI and Anthropic as a place where field people who went through the training are now seen. The heard spelling was not equated to a printed xAI form. It is not the employer of this talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-foundry",
+      "kind": "product",
+      "name": "Foundry",
+      "recording_form": "Foundry",
+      "packet_form": "Palantir Foundry",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Foundry is the general product that came from the field work and that it enabled the ontology. It calls Foundry a product, not a company. The packet prints Palantir Foundry and documentation URLs. Those pages were not opened. Foundry was not equated to Azure AI Foundry or Foundry Local. Packet leads not opened: https://www.palantir.com/platforms/foundry and https://www.palantir.com/docs/foundry/ontology/overview. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-phoenix",
+      "kind": "product",
+      "name": "Phoenix",
+      "recording_form": "Phoenix",
+      "packet_form": "Phoenix",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Phoenix was the 2013 storage system for transaction information, built in isolation, that failed when blank values became the epoch and the retention plan created 2.3 million key spaces. No product page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-slack",
+      "kind": "product",
+      "name": "Slack",
+      "recording_form": "Slack",
+      "packet_form": "Slack",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the dispatch problem was reduced to a Slack alert built in four hours. No product page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-s3",
+      "kind": "product",
+      "name": "S3",
+      "recording_form": "S3",
+      "packet_form": "S3",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says about a terabyte of CSVs was dropped into someone's S3 bucket and that Maria downloaded those CSVs from S3. S3 was not equated to a printed AWS product page. AWS is not Amazon in this talk, and neither parent is the employer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-parquet",
+      "kind": "library",
+      "name": "parquet",
+      "recording_form": "parquet",
+      "packet_form": "Apache Parquet",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says parquet, and also says Park and Paret, for the format Maria could not double-click and for the viewer built that night. Those heard forms were not equated to the packet's Apache Parquet. No format page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-cassandra",
+      "kind": "library",
+      "name": "Cassandra",
+      "recording_form": "Cassandra",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Cassandra requires 5 megabytes per file handle in the Phoenix failure. The August summary does not name Cassandra. No project page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-groovy",
+      "kind": "library",
+      "name": "Groovy",
+      "recording_form": "Groovy",
+      "packet_form": "Groovy",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the temporary retention script was in Groovy and that the nickname became venue.groovy. No language page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-cobalt",
+      "kind": "library",
+      "name": "cobalt",
+      "recording_form": "cobalt",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says 40-year-old cobalt code is still running on an IBM mainframe. Cobalt was not equated to COBOL. The August summary does not use either spelling. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-ontology",
+      "kind": "product",
+      "name": "ontology",
+      "recording_form": "ontology",
+      "packet_form": "Palantir Foundry Ontology",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the ontology was accidental, built from nouns and verbs, and that Foundry enabled it. The packet prints a Foundry ontology and documentation URLs. Those pages were not opened. Packet lead not opened: https://www.palantir.com/docs/foundry/ontology/overview. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-fde",
+      "kind": "product",
+      "name": "forward deployed engineering",
+      "recording_form": "forward deployed; forward deploy engineering; FDE; FTE; FD",
+      "packet_form": "FDE",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording uses the words forward deployed and forward deploy engineering, and the acronyms FDE, FTE, and FD. It says the practice is a product strategy, not a role and not the go-to-market function. The acronyms were not collapsed into one printed expansion beyond those spoken words. Packet lead not opened: https://vinoo.io/writing/2026-02-05-forward-deployed-engineering. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-frontline",
+      "kind": "case_study",
+      "name": "project frontline",
+      "recording_form": "project frontline",
+      "packet_form": "Project Frontline",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says project frontline was the rotation that made software engineers into forward-deployed engineers, and that about 350 field people now seen at OpenAI, Anthropic, and XAI went through the training. No program page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-dispatch",
+      "kind": "case_study",
+      "name": "dispatching and shipping company",
+      "recording_form": "large-scale dispatching and shipping company",
+      "packet_form": "dispatch company",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording does not name the customer. The story is a 47-page requirements document, four months of scoping, and a Slack alert built in four hours after a Monday-morning question about late trucks. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-maria-parquet",
+      "kind": "case_study",
+      "name": "Maria parquet viewer",
+      "recording_form": "Maria; parquet viewer",
+      "packet_form": "Maria; CSV-to-Parquet",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording's case is the on-site discovery that Maria spot-checked CSVs from S3 by double-clicking them on Windows, the overnight viewer, approval within two days, and pipeline time from 17 hours to about two. No customer is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "case-groovy-retention",
+      "kind": "case_study",
+      "name": "Groovy retention script",
+      "recording_form": "Groovy; venue.groovy",
+      "packet_form": "venue.groovy",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording's case is a temporary Groovy retention script that spread within 12 months at a customer of almost 100,000 people and was supported for years without being productized. The nickname venue.groovy is this story. It was not equated to the printed catalog name. Tavily returned HTTP 432."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "video_id": "1OMHGsUZiqA",
+  "run_id": "8f3c1a27-6b14-4e91-9c4d-2d7e5a91b0c4",
+  "category_code": "ai_product_ux_human_factors",
+  "package": "Apache Parquet",
+  "named_by": "captures/parquet.md",
+  "captured_page": "https://parquet.apache.org/docs/overview/",
+  "library_id": "/apache/parquet-site",
+  "query": "Parquet file format overview column oriented",
+  "version": null,
+  "version_note": "The Context7 search result for /apache/parquet-site lists versions as an empty array. The returned Parquet sections state no package version. The index branch production and lastUpdateDate 2026-12-07T11:26:45.702Z are index metadata, not a Parquet release.",
+  "section": "Overview > parquet-format (Specification)",
+  "section_url": "https://github.com/apache/parquet-site/blob/production/content/en/docs/Overview/_index.md",
+  "section_source": "The Context7 context response cites that file under the heading Overview > parquet-format (Specification). That heading is the parquet-format section of the captured overview page. The section has no install or configuration line.",
+  "snippet_copied": false,
+  "snippets": [],
+  "snippet_note": "No snippet was copied. The overview section is prose and names the parquet-format repository. It does not give an install command. The same response also returned Parquet (site index), File Format, and two FileMetaData diagram headings. The File Format block is a layout diagram, not an install or configuration line, so it was not copied. A later context query on the same library id returned parquet-site README headings for building the documentation site. Those headings are not the Parquet format section, and their command lines were not copied.",
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "retrieved_at": "2026-12-18T17:48:55Z",
+  "lookup": {
+    "mcp": {
+      "tool": "resolve-library-id",
+      "libraryName": "Apache Parquet",
+      "query": "Parquet file format overview column oriented",
+      "result": "Monthly quota exceeded"
+    },
+    "https_search": {
+      "called": true,
+      "endpoint": "https://context7.com/api/v2/libs/search",
+      "libraryName": "Apache Parquet",
+      "query": "Parquet file format overview column oriented",
+      "http_status": 200,
+      "searchFilterApplied": false,
+      "selected": {
+        "id": "/apache/parquet-site",
+        "title": "Apache Parquet",
+        "description": "Apache Parquet is an open source, column-oriented data file format designed for efficient data storage and retrieval with high performance compression and encoding schemes.",
+        "versions": [],
+        "reason": "Title is Apache Parquet. The description is the column-oriented file format the captured overview names."
+      },
+      "results_not_selected": [
+        {
+          "id": "/apache/parquet-java",
+          "title": "Apache Parquet Java",
+          "reason": "Java implementation. Not the Apache Parquet format match. query-docs was not called for this id."
+        },
+        {
+          "id": "/websites/deepwiki_apache_parquet-java",
+          "title": "Apache Parquet Java (DeepWiki)",
+          "reason": "A different documentation set for the Java implementation. query-docs was not called for this id."
+        },
+        {
+          "id": "/aloneguid/parquet-dotnet",
+          "title": "Parquet Net",
+          "reason": "A .NET library. Not Apache Parquet. query-docs was not called for this id."
+        },
+        {
+          "id": "/parquet-go/parquet-go",
+          "title": "Parquet Go",
+          "reason": "A Go library. Not Apache Parquet. Its listed versions were not used. query-docs was not called for this id."
+        }
+      ]
+    },
+    "query_docs": {
+      "called": true,
+      "tool": "https://context7.com/api/v2/context",
+      "libraryId": "/apache/parquet-site",
+      "query": "Parquet file format overview column oriented install configuration",
+      "type": "txt",
+      "tokens": 1500,
+      "http_status": 200,
+      "version_returned": null,
+      "section_used": "Overview > parquet-format (Specification)",
+      "same_library_blocks_not_copied": [
+        {
+          "heading": "Parquet",
+          "source": "https://github.com/apache/parquet-site/blob/production/content/en/_index.md",
+          "reason": "Site index prose for the column-oriented format. No install or configuration line. Not copied."
+        },
+        {
+          "heading": "File Format",
+          "source": "https://github.com/apache/parquet-site/blob/production/content/en/docs/File Format/_index.md",
+          "reason": "On-disk layout diagram. Not an install or configuration line. Not copied."
+        },
+        {
+          "heading": "Physical storage types and logical annotation enums from parquet.thrift metadata diagram",
+          "source": "https://github.com/apache/parquet-site/blob/production/static/images/FileMetaData.mermaid",
+          "reason": "Metadata diagram. Not an install or configuration line. Not copied."
+        },
+        {
+          "heading": "Parquet FileMetaData schema: per-row-group min/max statistics, page index offsets, sorting columns",
+          "source": "https://github.com/apache/parquet-site/blob/production/static/images/FileMetaData.mermaid",
+          "reason": "Metadata diagram. Not an install or configuration line. Not copied."
+        }
+      ],
+      "install_query_not_used": {
+        "query": "install configuration setup command",
+        "type": "txt",
+        "tokens": 800,
+        "http_status": 200,
+        "reason": "Returned parquet-site README headings for building the documentation website. Those are not the Parquet format overview section. Command lines were not copied.",
+        "headings": [
+          "Install dependencies and run Hugo server in Docker",
+          "Install PostCSS dependencies",
+          "Clone and initialize parquet-site repository",
+          "Parquet Website > Building and Running in Docker",
+          "Install mermaid-cli"
+        ],
+        "source": "https://github.com/apache/parquet-site/blob/production/README.md"
+      }
+    }
+  }
+}
