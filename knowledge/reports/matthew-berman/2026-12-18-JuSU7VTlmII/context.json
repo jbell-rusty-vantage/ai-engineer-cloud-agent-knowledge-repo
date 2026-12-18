@@ -1,0 +1,88 @@
+{
+  "video_id": "JuSU7VTlmII",
+  "oldest_first_index": 74,
+  "published_on": "2023-06-12",
+  "published_on_basis": "datePublished and uploadDate are both 2023-06-12T08:03:40-07:00. The visible Uploaded at line is 2023-06-12. The visible Published at line is empty. The offset -07:00 puts the UTC instant at 2023-06-12T15:03:40Z. The scrape metadata timezone field is America/New_York and is not the video offset.",
+  "watch_title": "FREE and Unlimited Text-To-Video AI is Here! 🙏 Full Tutorials (Easy/Med/Hard)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "FREE and Unlimited Text-To-Video AI is Here! 🙏 Full Tutorials (Easy/Med/Hard)",
+  "channel": "Matthew Berman",
+  "length_visible": "08:09",
+  "duration_metadata": "PT8M9S",
+  "jsonld_duration": "PT489S",
+  "length_note": "The visible length 08:09, the metadata duration PT8M9S, and the JSON-LD duration PT489S are the same length, 489 seconds.",
+  "category": "Science & Technology",
+  "views": "74570",
+  "likes": "1210",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-18, not a 2023 snapshot.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://colab.research.google.com/github/camenduru/text-to-video-synthesis-colab/blob/main/zeroscope_v1_1_320s_text_to_video_colab.ipynb#scrollTo=n2ibl97e2yM4",
+    "https://research.runwayml.com/gen2",
+    "https://github.com/camenduru/text-to-video-synthesis-colab",
+    "https://gist.github.com/mberman84/abbe218942ad67b8adfb8f8f76d4abff",
+    "https://gist.github.com/mberman84/7029a8c3bc57c143c1e1b546e9cd0ed0",
+    "https://developer.nvidia.com/cuda-downloads"
+  ],
+  "queries": [
+    {
+      "query": "zeroscope v1.1 text to video huggingface",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": 4,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=JuSU7VTlmII",
+      "role": "watch",
+      "supports": ["c100", "c101", "c102", "c103", "c104", "c105"],
+      "contradicts": ["c180", "c188"],
+      "leaves_open": ["c12", "c13", "c14", "c16", "c51"]
+    },
+    {
+      "url": "https://runway.com/research/gen-2",
+      "requested_url": "https://research.runwayml.com/gen2",
+      "role": "gen2_research",
+      "supports": ["c110", "c111", "c112", "c113"],
+      "contradicts": ["c189"],
+      "leaves_open": ["c4", "c5", "c8", "c13", "c14", "c193"]
+    },
+    {
+      "url": "https://github.com/camenduru/text-to-video-synthesis-colab",
+      "role": "open_source_repo",
+      "supports": ["c120", "c121", "c122", "c123"],
+      "contradicts": ["c181"],
+      "leaves_open": ["c47", "c194"]
+    },
+    {
+      "url": "https://colab.research.google.com/github/camenduru/text-to-video-synthesis-colab/blob/main/zeroscope_v1_1_320s_text_to_video_colab.ipynb",
+      "role": "zeroscope_notebook",
+      "supports": ["c20", "c21", "c23", "c25", "c130", "c131", "c132"],
+      "contradicts": ["c182", "c185", "c187"],
+      "leaves_open": ["c24"]
+    },
+    {
+      "url": "https://gist.github.com/mberman84/7029a8c3bc57c143c1e1b546e9cd0ed0",
+      "role": "local_install",
+      "supports": ["c40", "c41", "c140", "c142", "c143"],
+      "contradicts": ["c183", "c184", "c185", "c186", "c190"],
+      "leaves_open": ["c35", "c42", "c195"]
+    }
+  ],
+  "not_opened": [
+    "https://gist.github.com/mberman84/abbe218942ad67b8adfb8f8f76d4abff",
+    "https://developer.nvidia.com/cuda-downloads",
+    "https://huggingface.co/cerspense/zeroscope_v1-1_320s",
+    "https://huggingface.co/camenduru/potat1",
+    "https://huggingface.co/kabachuha/potat1-with-text-encoder-original-format",
+    "https://discord.gg/k5BwmmvJJU",
+    "https://arxiv.org/abs/2308.06571"
+  ]
+}
