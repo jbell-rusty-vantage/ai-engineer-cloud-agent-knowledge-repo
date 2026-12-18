@@ -1,0 +1,227 @@
+{
+  "video_id": "lyL5QhgIOxc",
+  "tavily": {
+    "queries": 1,
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly not on PATH",
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query": "Ar Borutki Hugging Face Hub machine learning platform database engineer",
+    "https_called": false,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit. HTTPS was not called because the failure was quota. No further Tavily queries were sent. tvly was not on PATH and was not invoked. No URL was returned. No page was opened. The YouTube watch URL was not returned and was not opened. Packet URLs were not opened. canonical_url is null on every entity."
+  },
+  "named_case_study": false,
+  "entities": [
+    {
+      "id": "p-ar-borutki",
+      "kind": "person",
+      "name": "Ar Borutki",
+      "recording_form": "Ar Borutki",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording's opening name is Ar Borutki. He says he works as machine learning platform and database engineer at hugging face. That role is the division, not a second employer. Tavily returned HTTP 432. No page was opened that prints this opening together with another spelling."
+    },
+    {
+      "id": "p-arek-borucki-printed",
+      "kind": "person",
+      "name": "Arek Borucki",
+      "recording_form": null,
+      "packet_form": "Arek Borucki",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August summary print Arek Borucki. The recording does not say that spelling. No page opened here prints Ar Borutki and Arek Borucki together. They were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-hugging-face",
+      "kind": "organization",
+      "name": "hugging face",
+      "recording_form": "hugging face; Hugging Face",
+      "packet_form": "Hugging Face",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording uses hugging face and Hugging Face for the employer and the community. The division the speaker states is machine learning platform and database engineer, and the system in the talk is the hub. That is not all of Hugging Face. The packet prints a 2016 founding, Paris, headcount, a Series C, Lux Capital, and https://huggingface.co/. Those pages were not opened. Those company facts are not in the recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-hub",
+      "kind": "product",
+      "name": "hugging face hub",
+      "recording_form": "hugging face hub; the hub; hub API",
+      "packet_form": "Hugging Face Hub",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording describes the hub as the system being scaled: front end, hub API, search, metadata, and Kubernetes. A later string DHA was not equated to the hub API. The packet prints Hugging Face Hub and a docs URL. That page was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-mongodb-atlas",
+      "kind": "product",
+      "name": "MongoDB Atlas",
+      "recording_form": "MongoDB Atlas; Atlas search",
+      "packet_form": "MongoDB Atlas; Atlas Search",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording calls MongoDB Atlas the source of truth for metadata and describes Atlas search as the full text search feature. Atlas search is not all of MongoDB. Packet product URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-mongodb",
+      "kind": "organization",
+      "name": "MongoDB",
+      "recording_form": "MongoDB",
+      "packet_form": "MongoDB",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording uses MongoDB for the database, the cluster, the driver, documents, and the balancer. It does not describe the company beyond that. The packet prints https://www.mongodb.com/ and a William Zola award page. Those pages were not opened. The award is not in the recording. MongoDB Atlas is the product in this talk, not those other MongoDB talks. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-apache-lucine",
+      "kind": "library",
+      "name": "Apache lucine",
+      "recording_form": "Apache lucine; Apache Lucin",
+      "packet_form": "Apache Lucene",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says full text search based on Apache lucine, and also Apache Lucin, under Atlas search. The packet prints Apache Lucene. No page opened here prints the heard strings and Apache Lucene together. They were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-mongodbt",
+      "kind": "product",
+      "name": "MongoDBT",
+      "recording_form": "MongoD; MongoDBT process",
+      "packet_form": "mongot",
+      "canonical_url": null,
+      "resolution": "Unresolved heard process. The recording says an additional process, MongoD, then MongoDBT, wraps Apache lucine, and that core MongoDB server does not provide that full text search. The packet prints mongot. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-dollar-search",
+      "kind": "protocol",
+      "name": "dollar search operator",
+      "recording_form": "dollar search operator",
+      "packet_form": "$search aggregation operator",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says an aggregation pipeline with a dollar search operator hits the Apache Lucin index. The packet prints $search. Those forms were not equated. The heard index name is model search autocomplete. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-reax",
+      "kind": "protocol",
+      "name": "reax operator",
+      "recording_form": "reax operator",
+      "packet_form": "regex",
+      "canonical_url": null,
+      "resolution": "Unresolved heard query operator. The recording says the older path was a classical MongoDB find with a reax operator on search token arrays, and that reax does not scale. The packet prints regex. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-premputee-tokens",
+      "kind": "product",
+      "name": "premputee tokens",
+      "recording_form": "premputee tokens; tokenize model names on insert time",
+      "packet_form": "pre-tokenization; pre-tokenized",
+      "canonical_url": null,
+      "resolution": "Unresolved heard technique. The recording names premputee tokens and says model names are tokenized on insert into an array on a denormalized read collection. The packet prints pre-tokenization. Those spellings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-kubernetes",
+      "kind": "product",
+      "name": "Kubernetes",
+      "recording_form": "Kubernetes",
+      "packet_form": "Kubernetes",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says the hub runs on Kubernetes and describes autoscaling there. No Kubernetes page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-horizontal-autoscaler",
+      "kind": "product",
+      "name": "horizontal pot autoscaler",
+      "recording_form": "horizontal pot autoscaler; horizontal port autoscaler",
+      "packet_form": "HPA; Kubernetes Horizontal Pod Autoscaler",
+      "canonical_url": null,
+      "resolution": "Unresolved heard horizontal autoscaler. The recording says the hub uses a horizontal pot autoscaler and later a horizontal port autoscaler, on CPU or memory, from 10 to 500 bots. It also says pods once, in the pending-pods sentence. The close uses the word HPA for the CPU-and-memory scaler. It does not say Horizontal Pod Autoscaler. The packet strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-node-autoscaler",
+      "kind": "product",
+      "name": "cast AI",
+      "recording_form": "cast AI; Cast AAI; castai; Kubernetes note autoscaling",
+      "packet_form": "Cast AI; CastAI",
+      "canonical_url": null,
+      "resolution": "Unresolved heard node autoscaler. The recording says cast AI is used for Kubernetes note autoscaling when pods are pending, that Cast AAI adds nodes, and that the infrastructure layer is via castai. The packet prints Cast AI and https://cast.ai/. That page was not opened. The heard strings were not equated to the packet spelling. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-event-autoscaler",
+      "kind": "product",
+      "name": "keta",
+      "recording_form": "keta; KDA; kubernetes eventdriven autoscaling",
+      "packet_form": "KEDA",
+      "canonical_url": null,
+      "resolution": "Unresolved heard event-driven autoscaler. The recording says they are going to migrate the horizontal port autoscaler to keta, kubernetes eventdriven autoscaling, and that KDA scales on request per second or event loop utilization, including low CPU with a high request Q. The packet prints KEDA and CNCF. The recording does not say KEDA or CNCF. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-awss3",
+      "kind": "product",
+      "name": "AWSS3",
+      "recording_form": "cloud object storage such as AWSS3",
+      "packet_form": "Amazon S3",
+      "canonical_url": null,
+      "resolution": "Unresolved heard object storage. The recording says tokenizer files, cart assets, and configuration files are stored in cloud object storage such as AWSS3. The packet prints Amazon S3. AWS is not Amazon. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-aws",
+      "kind": "organization",
+      "name": "AWS",
+      "recording_form": "AWS",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names AWS together with Red Shift as an example of another data store that change streams can sync to. It does not say Amazon. AWS is not Amazon. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-red-shift",
+      "kind": "product",
+      "name": "Red Shift",
+      "recording_form": "Red Shift",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard store. The recording's example is AWS, Red Shift, beside eventdriven workloads, as a change-stream sync target. The August summary does not name it. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-sharding",
+      "kind": "protocol",
+      "name": "database sharding",
+      "recording_form": "database sharding; sharding; chart; shard key; short key",
+      "packet_form": "MongoDB sharding",
+      "canonical_url": null,
+      "resolution": "Unresolved planned step. The recording says soon database sharding, and that a single replica set will not be enough. Each piece goes on a separate chart, each shard has its own primary and secondaries, and the balancer moves data. A shard key must be selected. The speaker says this talk is not about choosing the short key. Sharding is not described as already cut over. Tavily returned HTTP 432."
+    },
+    {
+      "id": "model-example-id",
+      "kind": "model",
+      "name": "meta minus llama/ llama 3.18b",
+      "recording_form": "meta minus llama/ llama 3.18b; meta lama 3.18b; meta minus llama/lama 3.1; metal lama; metal lama 3.1",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard example model id. The recording uses these strings for one publish example and one find-one projection. The August summary does not print a model id. No page was opened that prints a canonical model id together with these heard strings. They were not rewritten. Tavily returned HTTP 432."
+    },
+    {
+      "id": "model-llama",
+      "kind": "model",
+      "name": "llama",
+      "recording_form": "llama",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard release name. The recording says a big release like llama generates thousands of new models, and uses llama as the search example. It is not a named customer case study. Tavily returned HTTP 432."
+    },
+    {
+      "id": "model-deepseek",
+      "kind": "model",
+      "name": "deepseek",
+      "recording_form": "deepseek",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard release name. The recording pairs deepseek with llama as a big release that generates thousands of models. It is not a named customer case study. Tavily returned HTTP 432."
+    },
+    {
+      "id": "bench-trending-score",
+      "kind": "benchmark",
+      "name": "trending score",
+      "recording_form": "trending score",
+      "packet_form": "trending score",
+      "canonical_url": null,
+      "resolution": "Unresolved ranking value, not a published benchmark suite. The recording says results are sorted by trending score, calculated every five minutes from downloads and likes, as far as the speaker remembers from the last seven days. Example scores on the sample query are 33 and 14. No page was opened. Tavily returned HTTP 432."
+    }
+  ]
+}

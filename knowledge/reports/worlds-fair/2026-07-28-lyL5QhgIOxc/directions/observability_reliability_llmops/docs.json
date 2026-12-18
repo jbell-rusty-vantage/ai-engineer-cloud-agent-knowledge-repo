@@ -1,0 +1,34 @@
+{
+  "category_code": "observability_reliability_llmops",
+  "video_id": "lyL5QhgIOxc",
+  "quota_status": "MCP Monthly quota exceeded; HTTPS API HTTP 200",
+  "entries": [
+    {
+      "library_id": "/websites/kubernetes_io",
+      "version": "no version",
+      "query": "horizontal pod autoscaler average CPU utilization average memory utilization custom metrics",
+      "section": "Define a resource metric source for Horizontal Pod Autoscaler",
+      "source": "https://kubernetes.io/docs/concepts/workloads/autoscaling/horizontal-pod-autoscale/",
+      "excerpt": "Use this metric source to scale based on the average resource utilization of pods. The pod specification must include resource requests for the resource (e.g., cpu, memory). The HPA controller keeps the average utilization at the specified percentage.\n\ntype: Resource\nresource:\n  name: cpu\n  target:\n    type: Utilization\n    averageUtilization: 60",
+      "quota_status": "MCP Monthly quota exceeded; HTTPS API HTTP 200"
+    },
+    {
+      "library_id": "/websites/keda_sh",
+      "version": "2.22",
+      "query": "event-driven scaling deploy with Horizontal Pod Autoscaler",
+      "section": "Amazon Managed Service for Prometheus (AMP) with AWS EKS Pod Identity",
+      "source": "https://keda.sh/docs/2.22/scalers/prometheus/",
+      "excerpt": "apiVersion: keda.sh/v1alpha1\nkind: ScaledObject\nmetadata:\n  name: keda-so\n  labels:\n    app: keda-deploy\nspec:\n  scaleTargetRef:\n    name: keda-deploy\n  maxReplicaCount: 2\n  minReplicaCount: 0\n  cooldownPeriod: 1\n  advanced:\n    horizontalPodAutoscalerConfig:\n      behavior:\n        scaleDown:\n          stabilizationWindowSeconds: 15\n  triggers:\n    - type: prometheus\n      authenticationRef:\n        name: keda-trigger-auth-aws-credentials\n      metadata:\n        awsRegion: {{.AwsRegion}}\n        serverAddress: \"https://aps-workspaces.{{.AwsRegion}}.amazonaws.com/workspaces/{{.WorkspaceID}}\"\n        query: \"vector(100)\"\n        threshold: \"50.0\"\n        identityOwner: operator",
+      "quota_status": "MCP Monthly quota exceeded; HTTPS API HTTP 200"
+    },
+    {
+      "library_id": "/websites/cast_ai",
+      "version": "no version",
+      "query": "autoscaler cluster upscaling downscaling setup",
+      "section": "Install Cluster Controller on Anywhere clusters",
+      "source": "https://docs.cast.ai/docs/cluster-controller",
+      "excerpt": "For Anywhere clusters, use the 'autoscaler-anywhere' prefix instead of 'autoscaler' when setting configuration values.\n\nhelm upgrade castai castai-helm/castai -n castai-agent \\\n  --reset-then-reuse-values \\\n  --set autoscaler-anywhere.castai-cluster-controller.castai.apiKey=<your-api-token> \\\n  --set autoscaler-anywhere.castai-cluster-controller.castai.clusterID=<your-cluster-id>",
+      "quota_status": "MCP Monthly quota exceeded; HTTPS API HTTP 200"
+    }
+  ]
+}
