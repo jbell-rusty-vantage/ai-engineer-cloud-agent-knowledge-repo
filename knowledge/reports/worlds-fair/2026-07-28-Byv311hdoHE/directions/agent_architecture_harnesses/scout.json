@@ -1,0 +1,110 @@
+{
+  "video_id": "Byv311hdoHE",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do the recording, the talk page, Sierra's July 2024 agent-engineer article, Elliot Greenwald's Outcomemaxxing post, and Emergence Capital's pricing article establish about agent engineering as an outcome-accountable flavor of forward-deployed engineering, including the strategy, the framework, and the tools?",
+  "division": "Head of Agent Engineering at Sierra",
+  "division_note": "Sierra is the company of this talk. Agent engineering is the division. Palantir is the former employer and the historical subject. OpenAI's deployment announcement is an industry example the talk page links. GCP is not the company of this talk.",
+  "queries": [
+    {
+      "query": "Sierra meet the AI agent engineer Outcomemaxxing",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "retried": false,
+      "urls_returned": []
+    }
+  ],
+  "tavily_urls": [],
+  "parent_leads": [
+    "https://sierra.ai/blog/meet-the-ai-agent-engineer",
+    "https://sierra.ai/blog/outcomemaxxing",
+    "https://www.emcap.com/thoughts/charging-for-intelligence-how-to-price-ai-software",
+    "https://openai.com/index/openai-launches-the-deployment-company/",
+    "https://ai.engineer/speakers/natalie-meurer"
+  ],
+  "parent_lead_roles": [
+    {
+      "url": "https://sierra.ai/blog/meet-the-ai-agent-engineer",
+      "piece": "framework",
+      "note": "July 2024 Sierra article the talk page names. Framework lead for the 2024 nesting of agent engineering, if that article names one. Unopened."
+    },
+    {
+      "url": "https://sierra.ai/blog/outcomemaxxing",
+      "piece": "strategy",
+      "note": "Elliot Greenwald Outcomemaxxing post the talk page names. Strategy lead for outcome pricing. Unopened."
+    },
+    {
+      "url": "https://www.emcap.com/thoughts/charging-for-intelligence-how-to-price-ai-software",
+      "piece": "strategy",
+      "note": "Emergence Capital pricing article the talk page names. Strategy lead for outcome pricing. Unopened."
+    },
+    {
+      "url": "https://openai.com/index/openai-launches-the-deployment-company/",
+      "piece": "strategy",
+      "note": "OpenAI deployment announcement the talk page names as an industry example. It is not Sierra's framework and not Sierra's tools. Unopened."
+    },
+    {
+      "url": "https://ai.engineer/speakers/natalie-meurer",
+      "piece": "entity",
+      "note": "Speaker page the talk page prints for Natalie Meurer. Unopened."
+    }
+  ],
+  "insufficient_if_unopened": [
+    "repository",
+    "arXiv paper",
+    "Sierra harness SDK",
+    "named coding-agent product"
+  ],
+  "do_not_equate": [
+    "Natalie Mier/Natalie Meurer",
+    "seat-based/Goal based",
+    "massive investment/$4 billion"
+  ],
+  "continuity_do_not_repeat": [
+    "0vBKv9yAQi4",
+    "C3geUfBR2js"
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "reason": "The one Tavily search returned HTTP 432 and no URL. No official repository is on the shortlist. No Sierra harness SDK was named."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_abs_url": null,
+      "reason": "The one Tavily search returned HTTP 432 and no arXiv abs URL. No further arXiv query was sent."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "reason": "Tavily returned no case-study URL. Parent leads are unopened articles and a speaker page."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "reason": "Tavily returned no demonstration URL. No catalog video 0vBKv9yAQi4 or C3geUfBR2js was added."
+    }
+  },
+  "orchestration": {
+    "division": "Head of Agent Engineering at Sierra",
+    "strategy": {
+      "status": "lead_unopened",
+      "target": "Customer accountability and outcome pricing.",
+      "leads": [
+        "https://sierra.ai/blog/outcomemaxxing",
+        "https://www.emcap.com/thoughts/charging-for-intelligence-how-to-price-ai-software"
+      ]
+    },
+    "framework": {
+      "status": "insufficient_until_article_opened",
+      "target": "The 2024 nesting of agent engineering, if the article names one.",
+      "lead": "https://sierra.ai/blog/meet-the-ai-agent-engineer",
+      "named_framework": null
+    },
+    "tools": {
+      "status": "insufficient",
+      "sierra_harness_sdk": null,
+      "named_coding_agent_product": null,
+      "reason": "No Sierra harness and no coding-agent product name was returned or invented. Slate, Foundry, and the heard AIFTE string belong to the platform direction."
+    }
+  }
+}
