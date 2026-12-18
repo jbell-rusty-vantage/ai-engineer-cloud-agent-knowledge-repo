@@ -1,0 +1,163 @@
+{
+  "video_id": "7wu2hsRfvV0",
+  "tavily": {
+    "cli": "tvly not on PATH",
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "results_returned": false,
+    "queries": [
+      "Sunny Rekhi Decagon CTO forward deployed engineering",
+      "How Forward Deployed Engineering is done at Decagon Sunny Rekhi AI Engineer World's Fair",
+      "Decagon forward deployed engineering agent builder self-serve integrations",
+      "Hertz Decagon AI customer support lease renewal"
+    ]
+  },
+  "speaker_strings_not_equated": [
+    {
+      "heard": "Sunny",
+      "printed": "Sunny Rekhi",
+      "equated": false
+    },
+    {
+      "heard": "Cloud Code",
+      "printed_on_talk_page": "Claude Code",
+      "equated": false
+    },
+    {
+      "heard": "car lease",
+      "essay": "renew or extend a car lease",
+      "slide_caption": "rental renewals",
+      "hertz_page_heading": "outbound agents to resolve issues before they arise",
+      "equated": false
+    },
+    {
+      "heard_emails": ["sunny@degagon.ai", "sunny@deciagon.ai"],
+      "equated": false
+    }
+  ],
+  "absent_from_recording": [
+    "surname Rekhi",
+    "AOP",
+    "Duet",
+    "MCP",
+    "Agent Development",
+    "ADM",
+    "80 percent",
+    "Chime figures",
+    "Claude Code",
+    "Git",
+    "SDK",
+    "valuation",
+    "funding total",
+    "founder names"
+  ],
+  "unresolved_entity_ids": [
+    "p-sunny-heard",
+    "p-katherine-xiao",
+    "prod-codex",
+    "prod-cloud-code",
+    "prod-claude-code-printed"
+  ],
+  "entities": [
+    {
+      "id": "p-sunny-heard",
+      "kind": "person",
+      "name_as_spoken": "Sunny",
+      "name_as_printed": null,
+      "organization": "Decagon",
+      "division": "CTO of Forward Deployed Engineering",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "url_source": null,
+      "tavily_unconfirmed": true,
+      "note": "The recording says Sunny, CTO of Forward Deployed Engineering at Decagon. Tavily returned HTTP 432. The printed name is a separate entity."
+    },
+    {
+      "id": "p-sunny-rekhi-printed",
+      "kind": "person",
+      "name_as_spoken": null,
+      "name_as_printed": "Sunny Rekhi",
+      "organization": "Decagon",
+      "division": "FDE CTO",
+      "canonical_url": "https://ai.engineer/speakers/sunny-rekhi",
+      "resolution": "printed-on-opened-page",
+      "url_source": "speaker page and YouTube title",
+      "tavily_unconfirmed": true,
+      "note": "YouTube also links https://www.linkedin.com/in/sunny-rekhi/. That profile was not opened. The speaker-page biography beyond the affiliation line was not asserted."
+    },
+    {
+      "id": "p-katherine-xiao",
+      "kind": "person",
+      "name_as_spoken": null,
+      "name_as_printed": "Katherine Xiao",
+      "organization": "Decagon",
+      "division": "Director of Implementations",
+      "canonical_url": "https://decagon.ai/blog/how-decagon-is-redefining-forward-deployment",
+      "resolution": "printed-on-opened-page",
+      "url_source": "blog byline",
+      "tavily_unconfirmed": true,
+      "note": "Not named in the recording."
+    },
+    {
+      "id": "o-decagon",
+      "kind": "organization",
+      "name": "Decagon",
+      "division": "Forward Deployed Engineering",
+      "parent": null,
+      "canonical_url": "https://decagon.ai/",
+      "resolution": "printed-on-opened-page",
+      "url_source": "homepage, opened after the packet named it",
+      "tavily_unconfirmed": true
+    },
+    {
+      "id": "case-hertz",
+      "kind": "case_study",
+      "name_as_spoken": "Hertz, car lease renewal or extension",
+      "canonical_url": "https://decagon.ai/case-studies/hertz-proactive-outbound",
+      "resolution": "opened-page-does-not-restate-the-spoken-workflow",
+      "tavily_unconfirmed": true
+    },
+    {
+      "id": "prod-aop",
+      "kind": "product",
+      "name": "Agent Operating Procedures",
+      "canonical_url": "https://decagon.ai/product/aop",
+      "resolution": "opened-page",
+      "note": "Not named in the recording. The page says natural language instead of complex SDKs and shows no install command."
+    },
+    {
+      "id": "prod-integrations",
+      "kind": "product",
+      "name": "Decagon integrations",
+      "canonical_url": "https://decagon.ai/product/integrations",
+      "resolution": "opened-page",
+      "note": "Names MCP and several vendors. The recording does not."
+    },
+    {
+      "id": "prod-codex",
+      "kind": "product",
+      "name_as_spoken": "Codex",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "note": "Named in the recording and printed on the talk page. No product page was opened."
+    },
+    {
+      "id": "prod-cloud-code",
+      "kind": "product",
+      "name_as_spoken": "Cloud Code",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "note": "Heard string. Not equated to Claude Code."
+    },
+    {
+      "id": "prod-claude-code-printed",
+      "kind": "product",
+      "name_as_printed": "Claude Code",
+      "canonical_url": null,
+      "resolution": "unresolved",
+      "note": "Talk-page essay only. No Claude Code docs page was opened."
+    }
+  ]
+}
