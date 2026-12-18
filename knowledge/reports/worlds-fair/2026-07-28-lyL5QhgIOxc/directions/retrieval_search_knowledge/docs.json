@@ -1,0 +1,8 @@
+{
+  "library_id": "/websites/mongodb_atlas",
+  "version": "no version",
+  "query": "Atlas Search $search aggregation stage index name operator setup",
+  "section": "Run a Search Query with $search",
+  "excerpt": "db.movies.aggregate([\n  {\n    $search: {\n      \"index\": \"searchIndex\",\n      \"text\": {\n        \"query\": \"baseball\",\n        \"path\": \"plot\"\n      }\n    }\n  },\n  {\n    $limit: 5\n  },\n  {\n    $project: {\n      \"_id\": 0,\n      \"title\": 1,\n      \"plot\": 1\n    }\n  }\n])",
+  "quota_status": "Context7 MCP returned Monthly quota exceeded. HTTPS API search and context calls returned HTTP 200."
+}

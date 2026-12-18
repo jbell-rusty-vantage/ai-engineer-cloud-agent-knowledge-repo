@@ -1,0 +1,23 @@
+{
+  "video_id": "lyL5QhgIOxc",
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do primary Hugging Face Hub pages establish about where Hub metadata and model files live, and which public scale figures they print, kept distinct from the recording's spoken counts and from the printed catalog title?",
+      "entity_ids": ["o-hugging-face", "prod-hub", "prod-awss3", "prod-mongodb-atlas"],
+      "depends_on": []
+    },
+    {
+      "category_code": "retrieval_search_knowledge",
+      "question": "What do MongoDB Atlas Search and Apache Lucene primary pages establish about autocomplete, the search operator, and insert-time tokens, kept distinct from the recording's heard strings reax, lucine, Lucin, premputee, and model search autocomplete?",
+      "entity_ids": ["prod-mongodb-atlas", "lib-apache-lucine", "proto-dollar-search", "proto-reax", "prod-premputee-tokens", "bench-trending-score", "model-example-id"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do Kubernetes, KEDA, Cast AI, and MongoDB replica-set primary pages establish about horizontal pod autoscaling, event-driven autoscaling, node autoscaling, and a hidden replica-set member, kept distinct from the recording's heard strings pot, port, keta, KDA, cast AI, and Cast AAI?",
+      "entity_ids": ["prod-kubernetes", "prod-horizontal-autoscaler", "prod-node-autoscaler", "prod-event-autoscaler", "proto-sharding", "prod-red-shift"],
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "category_code": "ai_platforms_developer_tooling",
+  "question": "What do primary Hugging Face Hub pages establish about where Hub metadata and model files live, and which public scale figures they print, kept distinct from the recording's spoken counts and from the printed catalog title?",
+  "entity_ids": [
+    "o-hugging-face",
+    "prod-hub",
+    "prod-awss3",
+    "prod-mongodb-atlas"
+  ],
+  "queries": [
+    {
+      "query": "Hugging Face Hub model files S3 MongoDB metadata documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "url_count": 0
+    }
+  ],
+  "urls": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "note": "MCP tavily_search returned HTTP 432 (plan usage limit). No second query was sent. The HTTPS API was not called. No arXiv abs URL was returned."
+}

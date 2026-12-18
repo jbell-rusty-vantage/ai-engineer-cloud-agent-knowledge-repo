@@ -1,0 +1,23 @@
+{
+  "library_id": "/huggingface/hub-docs",
+  "version": "no version",
+  "query": "Xet storage backend setup and configuration for large model and dataset pointer files",
+  "section": "Initialize git-xet for large files",
+  "setup_excerpt": "Run git xet install to enable tracking of files larger than 10MB. Hugging Face automatically provides common large file extensions in .gitattributes, but you may need to add new extensions with git xet track.\n\ngit xet install",
+  "snippet_copied": true,
+  "quota_status": "Context7 MCP resolve-library-id returned Monthly quota exceeded. HTTPS search and context returned HTTP 200.",
+  "section_source": "https://github.com/huggingface/hub-docs/blob/main/docs/hub/repositories-getting-started.md",
+  "version_note": "Search listed no versions for /huggingface/hub-docs. The context response cites blob/main and does not name a release. It does not cite commit a649185580761fb4790cc05b8886567a7f73d86b.",
+  "also_returned_not_copied": {
+    "section": "Xet: our Storage Backend",
+    "source": "https://github.com/huggingface/hub-docs/blob/main/docs/hub/xet/index.md"
+  },
+  "not_queried": [
+    "/huggingface/huggingface_hub",
+    "/huggingface/xet-core",
+    "/huggingface/hf-hub",
+    "/websites/deepwiki_huggingface_hub-docs",
+    "/websites/huggingface_co_huggingface_hub"
+  ],
+  "limit": "The copied excerpt is the git xet install setup from Initialize git-xet for large files. Context7 was not used to claim a Hub metadata store."
+}
