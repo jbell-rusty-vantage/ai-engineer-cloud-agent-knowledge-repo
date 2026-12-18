@@ -1,0 +1,158 @@
+{
+  "video_id": "dIyhokGVggI",
+  "oldest_first_index": 71,
+  "published_on": "2023-06-06",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-06-06T06:51:53-07:00. JSON-LD uploadDate is the same timestamp. The visible Uploaded at line is 2023-06-06. The visible Published at line is empty. A timezone field reads America/New_York. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "How To Use Warp Fusion ☢️ - Insane AI Text-To-Video",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How To Use Warp Fusion ☢️ - Insane AI Text-To-Video",
+  "channel": "Matthew Berman",
+  "length_visible": "06:52",
+  "duration_metadata": "PT6M53S",
+  "jsonld_duration": "PT413S",
+  "length_note": "Visible length is 06:52. Metadata duration PT6M53S and JSON-LD duration PT413S are both 413 seconds, one second longer than the visible length.",
+  "category": "Science & Technology",
+  "views": 25681,
+  "likes": 697,
+  "counts_note": "Views 25681 and likes 697 are this retrieval. JSON-LD WatchAction userInteractionCount is 25681 and LikeAction userInteractionCount is 697.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/Sxela/WarpFusion",
+    "https://www.patreon.com/sxela/posts",
+    "https://huggingface.co/CompVis/stable-diffusion-v-1-4-original"
+  ],
+  "queries": [
+    {
+      "query": "Sxela stable warp fusion notebook",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": 4,
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=dIyhokGVggI",
+      "role": "watch page",
+      "supports": [],
+      "contradicts": [],
+      "leaves_open": ["c21", "c29", "c113", "c114", "n1", "n4", "n5"]
+    },
+    {
+      "url": "https://github.com/Sxela/WarpFusion",
+      "role": "repository named in the description",
+      "supports": ["c44"],
+      "contradicts": ["c20"],
+      "leaves_open": ["c21", "c28", "c29", "c31", "n2", "n3", "n5"]
+    },
+    {
+      "url": "https://github.com/Sxela/WarpFusion/blob/v0.24-AGPL/stable_warpfusion.ipynb",
+      "role": "public notebook linked from the repository README",
+      "supports": ["c44", "c81", "c85", "c110", "c118", "c119", "c120", "c124", "c125", "c127", "c130", "c132", "c139"],
+      "contradicts": [],
+      "leaves_open": ["c111", "c112", "c113", "c128", "c29", "c31", "n2", "n4"]
+    },
+    {
+      "url": "https://www.patreon.com/sxela/posts",
+      "role": "Patreon posts page named in the description",
+      "supports": ["c20", "c37"],
+      "contradicts": [],
+      "leaves_open": ["c21", "c36", "n3"]
+    },
+    {
+      "url": "https://huggingface.co/CompVis/stable-diffusion-v-1-4-original",
+      "role": "model card named in the description as Model Download",
+      "supports": ["c85"],
+      "contradicts": [],
+      "leaves_open": ["c80", "c113", "n6"]
+    }
+  ],
+  "page_facts": [
+    {
+      "id": "n1",
+      "url": "https://www.youtube.com/watch?v=dIyhokGVggI",
+      "text": "The description labels https://github.com/Sxela/WarpFusion as Warp Fusion Github, https://www.patreon.com/sxela/posts as Sxela Patreon, and https://huggingface.co/CompVis/stable-diffusion-v-1-4-original as Model Download. The opened pages print Sxela and do not print the caption spelling s x e l a."
+    },
+    {
+      "id": "n4",
+      "url": "https://www.youtube.com/watch?v=dIyhokGVggI",
+      "text": "The description URL list does not include civet.ai or a civitai URL. The v0.24 notebook scrape also does not contain civet.ai or civitai."
+    },
+    {
+      "id": "n5",
+      "url": "https://github.com/Sxela/WarpFusion",
+      "text": "Neither the description nor the repository page links a Google Colab Pro pricing page. The README local-install sections tell the reader to open https://colab.research.google.com, upload an ipynb, and connect to a local runtime. They do not state a Colab Pro price."
+    },
+    {
+      "id": "n2",
+      "url": "https://github.com/Sxela/WarpFusion",
+      "text": "This repository page is not a June 2023 snapshot. It shows a README.md update dated Oct 6, 2024, a latest commit dated Apr 27, 2025, release v0.24 dated Oct 6, 2024, and a footer dated 2026. The citation block names Spirin, Alex, title warpfusion, year 2022."
+    },
+    {
+      "id": "n2-notebook",
+      "url": "https://github.com/Sxela/WarpFusion/blob/v0.24-AGPL/stable_warpfusion.ipynb",
+      "text": "The public notebook is titled WarpFusion v0.24 by Alex Spirin. Its changelog dates v0.24 at 20.10.2023, after the watch-page date 2023-06-06. The GitHub file header says 13393 lines and 757 KB. It links a local install guide on the repository README and a Patreon URL https://www.patreon.com/sxela."
+    },
+    {
+      "id": "n-weights",
+      "url": "https://github.com/Sxela/WarpFusion/blob/v0.24-AGPL/stable_warpfusion.ipynb",
+      "text": "Under the heading Load up a stable, the notebook says to log on to huggingface.co and get checkpoints at CompVis/stable-diffusion-v-1-4-original. The first checkpoint URL is sd-v1-4.ckpt and the next, after the word or, is sd-v1-4-full-ema.ckpt. It also says you can pick 1.2 or 1.3 in the original flavor. The model_path form default on the same notebook is /content/drive/MyDrive/models/revAnimated_v122.safetensors."
+    },
+    {
+      "id": "n-gui",
+      "url": "https://github.com/Sxela/WarpFusion/blob/v0.24-AGPL/stable_warpfusion.ipynb",
+      "text": "The notebook builds a settings tab whose diffusion controls include a field described Prompt, a field described Negative Prompt, and a field described steps_schedule whose tooltip begins Total diffusion steps schedule. ControlGUI has an Enable column per controlnet model. A Load settings button takes a path to a settings file. The changelog mentions settings.txt, the line make preview persistent dated 11.10.2022, and intermediate previews. A later heading is 5. Create the video, and a cell title is Create video."
+    },
+    {
+      "id": "n3",
+      "url": "https://www.patreon.com/sxela/posts",
+      "text": "The posts page names the creator Sxela and lists locked files including stable_warpfusion_v0_37_0.ipynb, stable_warpfusion_v0_36_0.ipynb, stable_warpfusion_v0_35_1.ipynb, and stable_warpfusion_v0_34_0.ipynb, with the sentence To access this whole post, join Patreon today. Visible join text is Join for free. The page does not state a ten-dollar price. A footer currency control reads $USD. The page is not a 2023 snapshot: the footer is © 2026 Patreon and a popular post is titled Disco WarpFusion v0.9.1 (2026). It links https://www.patreon.com/cw/sxela/membership, which was not opened."
+    },
+    {
+      "id": "n6",
+      "url": "https://huggingface.co/CompVis/stable-diffusion-v-1-4-original",
+      "text": "The model card heading is Download the weights. The first listed file is sd-v1-4.ckpt and the second is sd-v1-4-full-ema.ckpt. The card says the Stable-Diffusion-v-1-4 checkpoint was initialized from Stable-Diffusion-v-1-2 and was developed by Robin Rombach and Patrick Esser. The scrape does not display a model-card revision date, so this open is not identified as a 2023 snapshot."
+    },
+    {
+      "id": "n-public-notebook",
+      "url": "https://github.com/Sxela/WarpFusion",
+      "text": "The README calls v0.24-AGPL the latest public version and links stable_warpfusion.ipynb on that branch, a Colab run badge for that notebook, and release notes at releases/tag/v0.24. It also links patreon.com/sxela. It does not state a Patreon price. User-guide dates on the README run from 05.05.2023 through 17.01.2024."
+    }
+  ],
+  "not_opened": [
+    "https://www.patreon.com/cw/sxela/membership",
+    "https://colab.research.google.com/github/Sxela/WarpFusion/blob/v0.24-AGPL/stable_warpfusion.ipynb"
+  ],
+  "captures": [
+    {
+      "path": "artifacts/runs/d3cf9c7c-6d91-474a-b224-30c8bac4c057/captures/youtube-watch.json",
+      "sha256": "70f0b4eae6e74ca938f8c419567c0c5ede93380dbb6a21ae8ed0a0c69cb2b50b",
+      "note": "Transcript section removed from the markdown before use. The HTML did not contain the opening caption sentence."
+    },
+    {
+      "path": "artifacts/runs/d3cf9c7c-6d91-474a-b224-30c8bac4c057/captures/tavily-sxela-stable-warp-fusion-notebook.json",
+      "sha256": "e16b544c94a859c4c1edcd74d9f7627b5838cb860b83541d462945ce98161827"
+    },
+    {
+      "path": "artifacts/runs/d3cf9c7c-6d91-474a-b224-30c8bac4c057/captures/github-sxela-warpfusion.md",
+      "sha256": "938e60f77e8569f5ca217e1fa11b35130614a8ccd3c292f7e3ffebf11a177b70"
+    },
+    {
+      "path": "artifacts/runs/d3cf9c7c-6d91-474a-b224-30c8bac4c057/captures/stable-warpfusion-v024-ipynb.md",
+      "sha256": "65d0680ccb9f2fb245985af5ae19c621105cd4a72c526d7b877a5658a81acbfe"
+    },
+    {
+      "path": "artifacts/runs/d3cf9c7c-6d91-474a-b224-30c8bac4c057/captures/patreon-sxela-posts.md",
+      "sha256": "54afc628ec9a8fa121b692f7014dad492d969fdb85e191e8f6cfc068ef2a7198"
+    },
+    {
+      "path": "artifacts/runs/d3cf9c7c-6d91-474a-b224-30c8bac4c057/captures/hf-stable-diffusion-v-1-4-original.md",
+      "sha256": "5c2855ae1e7df02cee962d0879b02a13bd73a54d21f97385df6d9e674f23710f"
+    }
+  ]
+}
