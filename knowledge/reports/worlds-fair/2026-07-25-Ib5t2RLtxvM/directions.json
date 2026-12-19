@@ -1,0 +1,40 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "taxonomy_version": "1.0.0",
+  "application_domains": ["general_purpose", "developer_platforms", "enterprise_operations"],
+  "continuity_gate": "intake/continuity.json exists; match_count 5; person_match_count 0. Company matches are earlier Snorkel catalog rows LJa1SjCkYas, YYH0DMQr30A, iNkFlCiij0U, TNwJ1LMiENk, and committed bundle iqloyWCGYQQ where Snorkel AI is a collaborator and the speaker is Parth Asawa. Heard Rustam was not equated to printed Rustem Feyzkhanov.",
+  "dropped_facets": [
+    {
+      "category_code": "ai_data_engineering",
+      "reason": "The recording treats the private benchmark as an evaluation dataset inside the agent lifecycle. Taxonomy exclusion assigns a one-off benchmark mention away from data engineering as a standalone discipline. The 80/20 split and coverage rules stay inside evaluation_testing_benchmarking."
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "MCP tools are named as environment contents and sidecar contents. The talk does not specify a tool protocol, connector, or integration contract. Exclusion assigns the agent loop that uses tools to agent_architecture_harnesses, and measurement of those runs to evaluation_testing_benchmarking."
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "The recording says error training and a promised website example of fine-tuning a small plan model to match a large plan model. It does not describe a training recipe, adapter, or continual-learning system. Those phrases stay as evaluation-to-training uses inside evaluation_testing_benchmarking, with heard error training kept separate from fine-tuning."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened primary pages establish about private agent benchmarks in Ib5t2RLtxvM: production traces rebuilt as offline simulations, Harbor format with instruction.md and Dockerfile or Docker Compose, Oracle solutions, multi-mode verifiers, public boards heard as SweepBench, TerminalBench or Terminal Bench, and Co- Bench, difficulty tags, CI for the benchmark, and an 80/20 train-validation split, without equating heard names to printed packet spellings unless a captured page does so?",
+      "entity_ids": ["e1", "e4", "e7", "e9", "e10", "e11", "e14", "e15", "e16", "e17", "e20", "e24"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do opened primary pages establish about the production loops in Ib5t2RLtxvM: observability traces expanding the benchmark, a simulation runner as a release gate, recording experiments with something like Arize, and the later hearing a rise, without equating a rise to Arize unless a captured page does so?",
+      "entity_ids": ["e4", "e6", "e12", "e17"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened primary pages establish about the simulation harness in Ib5t2RLtxvM: mini-production environments, mocked APIs, sidecar containers, a simulated-user LLM, long-horizon intermediate steps, and fix placement across prompt, heard hardness, skills, and structured output, naming the strategy, the framework, and the tools with the AI platform team at Snorkel kept distinct, without equating heard hardness to harness unless a captured page does so?",
+      "entity_ids": ["e4", "e5", "e9", "e11", "e13", "e18", "e19", "e21"],
+      "depends_on": []
+    }
+  ]
+}

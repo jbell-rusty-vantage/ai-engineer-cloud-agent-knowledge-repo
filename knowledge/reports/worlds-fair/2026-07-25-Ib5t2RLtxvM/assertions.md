@@ -1,0 +1,40 @@
+# Assertions
+
+- `c1` is `asserted` from `s1`, storage object `ai-dot-engineer/Ib5t2RLtxvM.txt`. Transcript text is not copied.
+- `c2` is `asserted` from `s3`, YouTube title, Uploaded at, and Length.
+- `c3` is `asserted` from `s4`, talk-page speaker line.
+- `c4` is `asserted` from `s5`, speaker-page heading and affiliation.
+- `c5` is `asserted` because `s1` says Rustam and `s3`, `s4`, and `s5` print Rustem Feyzkhanov. Those strings were not equated.
+- `c6` is `asserted` from `s2` and the queue record. Storage time is not a publication date.
+- `c7` is `asserted` from `s6`, session date July 1, 2026.
+- `c8` is `asserted` from `s1` and `s4` for the millions-of-simulations figure.
+- `c9` is `asserted` from `s1` for the heard public-benchmark names.
+- `c10` is `asserted` from `s4` essay section Benchmark the system you need to ship.
+- `c11` is `asserted` from `s3` description, which prints WebArena.
+- `c12` is `asserted` from `s3` transcript-section spellings SweepBench and TerminalBench.
+- `c13` is `asserted` from `s1` for Harbor format and the files the recording names.
+- `c14` is `asserted` from `s4` Harbor file table.
+- `c15` is `asserted` from `s8` task overview.
+- `c16` is `asserted` from `s18` verifier docs.
+- `c17` is `asserted` from `s9` and `s10` for both install lines. `s17` prints only `uv tool install harbor`.
+- `c18` is `asserted` from `s11`, talk-day README at `ff69e554fac1c751aa608e03de027db9043a2eac`.
+- `c19` is `asserted` from `s10`, current README model string.
+- `c20` is `asserted` from `s17` and `s10`.
+- `c21` is `asserted` from `s14` abstract. The abstract supports existence and the 89-task and 65 percent figures. It does not explain a training method.
+- `c22` is `asserted` from `s13` heading TERMINAL-BENCH 4.1 versus `s14` Terminal-Bench 2.0.
+- `c23` is `asserted` from `s12` contributors, data partners, and hosted-by sentence.
+- `c24` is `asserted` from `s1` and `s4`. Heard a rise was not equated to Arize by the recording alone.
+- `c25` is `asserted` from `s15`.
+- `c26` is `contested` because the recording says 80/20 percent and a standout dataset, while the talk-page essay prints an 80/20 training-validation split and a holdout.
+- `c27` is `contested` because the recording says error training and a small plan model, while the talk-page essay says reinforcement learning and Qwen.
+- `c28` is `contested` because the recording says hardness in two sentences and harness as a judge in another, while the talk page prints harness.
+- `c29` is `asserted` from `s16`.
+- `c30` is `insufficient` because no captured page prints a computer-use benchmark named Co-Bench. The talk-page essay says computer-use benchmarks and does not print that name.
+- `c31` is `asserted` from the intake Tavily record and empty scout shortlists.
+- `c32` is `asserted` from `intake/continuity.json`.
+- `c33` is `insufficient` because no named external customer page was opened.
+- `c34` is `asserted` from `s1`, `s4`, and `s14`.
+- `c35` is `asserted` from GitHub repository metadata.
+- `c36` is `asserted` from `s7`. The heading is We build the data that pushes the frontier. The specialized training-data sentence is the next paragraph.
+- `c37` is `asserted` from `s3` description.
+- `c38` is `insufficient` because no Snorkel harness repository was opened.

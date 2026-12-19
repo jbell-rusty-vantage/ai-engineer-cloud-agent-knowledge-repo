@@ -1,0 +1,119 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "run_id": "283d95cd-bfdb-4602-a902-69226bc4e08f",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-19T03:39:27Z",
+  "question": "What do opened primary pages establish about the simulation harness in Ib5t2RLtxvM: mini-production environments, mocked APIs, sidecar containers, a simulated-user LLM, long-horizon intermediate steps, and fix placement across prompt, heard hardness, skills, and structured output, naming the strategy, the framework, and the tools with the AI platform team at Snorkel kept distinct, without equating heard hardness to harness unless a captured page does so?",
+  "scout_path": "directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "807c6dc1d2969724ca907f5eb806c457c2ad1ecf56c09a93f6af4df0d5ab7f1b",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "tavily_http_status": 432,
+  "firecrawl_called": false,
+  "new_urls_opened": false,
+  "packet_urls_opened": false,
+  "search_called": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "fetched": [],
+  "urls_fetched": [],
+  "division": "AI platform team at Snorkel",
+  "division_note": "Intake records that the recording says the speaker is leading the AI platform team at Snorkel, and later says Snorkel AI. Those strings were kept distinct. No scout URL was available, so no page settled the division or the parent company. Heard Snorkel was not equated to printed Snorkel AI except where the recording itself says Snorkel AI.",
+  "name_separation": {
+    "hardness_not_equated_to_harness": "Heard hardness and printed harness stay separate. No scout URL was available, so no captured page equated them.",
+    "harbor_format_not_equated_to_github": "Harbor format was not equated to a named GitHub repository. No scout URL was available. Packet repository URLs were not added.",
+    "ai_platform_team_kept_distinct_from_snorkel_ai": "The AI platform team at Snorkel and Snorkel AI stay distinct strings. No scout URL was available, so those strings were not equated.",
+    "plan_model_not_equated": "Heard small plan model and large plan model were not equated to a printed planning-model name. No scout URL was available."
+  },
+  "note": "No scout URL was available. The scout shortlist is empty after Tavily HTTP 432. This extractor fetched no URL, did not Firecrawl packet URLs, and did not search. Strategy, framework, and tools stay separate insufficient pieces. None was filled from memory or from the August packet.",
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Harbor format GitHub repository",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; query Harbor format GitHub repository; MCP tavily_search HTTP 432; urls []; shortlist empty; no scout URL was available"
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv agent simulation mini production environment sidecar containers",
+      "related_query": "arxiv simulated user LLM agent evaluation environment",
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; query arxiv agent simulation mini production environment sidecar containers; related query arxiv simulated user LLM agent evaluation environment; MCP tavily_search HTTP 432; arxiv_abs_url null; no scout URL was available"
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Snorkel AI millions of agent simulations per month",
+      "related_query": "Snorkel simulation environments fine-tune small plan model large plan model",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; query Snorkel AI millions of agent simulations per month; related query Snorkel simulation environments fine-tune small plan model large plan model; MCP tavily_search HTTP 432; urls []; no scout URL was available"
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Ib5t2RLtxvM From Agent Traces to Agent Simulations",
+      "related_query": "Snorkel simulation environments fine-tune small plan model website",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; query Ib5t2RLtxvM From Agent Traces to Agent Simulations; related query Snorkel simulation environments fine-tune small plan model website; MCP tavily_search HTTP 432; urls []; no scout URL was available"
+    }
+  },
+  "orchestration": {
+    "division": "AI platform team at Snorkel",
+    "parent_company_string": "Snorkel AI",
+    "division_note": "The heard division is the AI platform team at Snorkel. The recording later says Snorkel AI. Those strings stay distinct. Strategy, framework, and tools stay separate hunts. No scout URL was available for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "AI platform team at Snorkel agent simulation strategy private benchmark",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json orchestration.strategy; query AI platform team at Snorkel agent simulation strategy private benchmark; MCP tavily_search HTTP 432; urls []; no scout URL was available"
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Harbor format framework agent simulation environment",
+      "http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "locator": "scout.json orchestration.framework; query Harbor format framework agent simulation environment; MCP tavily_search HTTP 432; named_framework null; urls []; no scout URL was available"
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Docker Compose sidecar containers mocked APIs MCP tools agent simulation",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json orchestration.tools; query Docker Compose sidecar containers mocked APIs MCP tools agent simulation; MCP tavily_search HTTP 432; urls []; no scout URL was available"
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false,
+  "captures": []
+}

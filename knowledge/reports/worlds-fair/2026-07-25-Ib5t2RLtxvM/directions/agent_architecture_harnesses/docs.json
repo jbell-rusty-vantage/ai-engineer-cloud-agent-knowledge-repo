@@ -1,0 +1,62 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "283d95cd-bfdb-4602-a902-69226bc4e08f",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. captures.json records captures [], fetched [], scout_shortlist [], and scout_shortlist_empty true after Tavily HTTP 432. No opened page named a package, library, or SDK.",
+  "named_but_not_queried": [
+    {
+      "name": "Harbor format",
+      "where": "scout.json hunts.framework and queries Harbor format framework agent simulation environment; captures.json name_separation.harbor_format_not_equated_to_github",
+      "why": "Heard format string. Harbor format was not equated to a named GitHub repository. No capture named an installable package. A scout query string is not a captured package."
+    },
+    {
+      "name": "Docker Compose",
+      "where": "scout.json orchestration.tools query Docker Compose sidecar containers mocked APIs MCP tools agent simulation; captures.json orchestration.tools",
+      "why": "Heard tools-hunt string. The tools capture opened no page. No captured page named a Docker Compose package, library, or SDK."
+    },
+    {
+      "name": "Docker",
+      "where": "scout.json query Dockerfile Docker Compose agent benchmark environment packaging; captures.json entity_ids include e11",
+      "why": "Heard packaging string. No captured page named an installable Docker package."
+    },
+    {
+      "name": "MCP tools",
+      "where": "scout.json query MCP tools sidecar containers agent simulation environment; captures.json name_separation",
+      "why": "Heard tools string. The recording does not say Model Context Protocol. No captured page named an MCP package, library, or SDK."
+    },
+    {
+      "name": "hardness",
+      "where": "scout.json heard_hardness queries; captures.json name_separation.hardness_not_equated_to_harness",
+      "why": "Heard hardness was not equated to printed harness. No captured page named a package for either string."
+    },
+    {
+      "name": "harness",
+      "where": "scout.json printed_harness queries; captures.json name_separation.hardness_not_equated_to_harness",
+      "why": "Printed harness wording kept separate from heard hardness. No captured page named a harness package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/scout.json"
+  ],
+  "transcript_text_copied": false
+}

@@ -1,0 +1,93 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "283d95cd-bfdb-4602-a902-69226bc4e08f",
+  "retrieved_at": "2026-12-19T03:42:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. The extractor recorded an empty shortlist. captures.json captures is []. No captured page named a package, library, or SDK.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Harbor format",
+      "where": "intake entity e9; scout.json query Harbor format instruction.md Dockerfile Docker Compose; captures.json name_separation.harbor_format",
+      "why": "Heard format string. Heard Harbor format was not equated to a Laude Institute repository. No capture named a Harbor package. A scout query string is not a captured package."
+    },
+    {
+      "name": "Harbor",
+      "where": "intake entity e9 names_printed; packet URLs harborframework.com and laude-institute/harbor in scout.json do_not_equate",
+      "why": "Packet and intake printed spelling. Packet URLs were leads only and were not fetched. No capture named this package."
+    },
+    {
+      "name": "instruction.md",
+      "where": "intake entity e10; scout.json demonstration queries",
+      "why": "Heard file name in Harbor format. No capture named a package."
+    },
+    {
+      "name": "Dockerfile and Docker Compose",
+      "where": "intake entity e11; scout.json queries Harbor format instruction.md Dockerfile Docker Compose and Harbor format Docker Compose agent benchmark environment",
+      "why": "Heard environment packaging. No capture named a Docker package, library, or SDK."
+    },
+    {
+      "name": "Oracle solution",
+      "where": "intake entity e24; scout.json query Oracle solution Harbor format agent benchmark verifiers",
+      "why": "Heard authored-solution string. No capture named a package."
+    },
+    {
+      "name": "SweepBench",
+      "where": "intake entity e14; scout.json queries SweepBench GitHub issues agent benchmark and site:github.com SweepBench",
+      "why": "Heard benchmark name. Heard SweepBench was not equated to SWE-bench. No capture named a package."
+    },
+    {
+      "name": "TerminalBench and Terminal Bench",
+      "where": "intake entity e15 names_heard; scout.json queries TerminalBench terminal agent benchmark and site:github.com Terminal Bench",
+      "why": "Heard benchmark strings. Heard TerminalBench and Terminal Bench were not equated to printed Terminal-Bench. No capture named a package."
+    },
+    {
+      "name": "Terminal-Bench",
+      "where": "intake entity e15 names_printed; scout.json queries Terminal-Bench official and harbor-framework terminal-bench GitHub; packet repository harbor-framework/terminal-bench",
+      "why": "Printed packet spelling kept separate from the heard strings. Packet URLs were not fetched. No capture named this package."
+    },
+    {
+      "name": "Co- Bench",
+      "where": "intake entity e16 names_heard; scout.json queries Co- Bench computer use agent benchmark and site:github.com Co- Bench",
+      "why": "Heard benchmark string. Heard Co- Bench was not equated to printed Co-Bench or to OSWorld. No capture named a package."
+    },
+    {
+      "name": "Co-Bench",
+      "where": "intake entity e16 names_printed; scout.json queries Co-Bench computer use agent and site:github.com Co-Bench",
+      "why": "Printed spelling kept separate from heard Co- Bench. No capture named a package."
+    },
+    {
+      "name": "laude-institute/harbor, harbor-framework/benchmark-template, and harbor-framework/terminal-bench",
+      "where": "intake entity e22; captures.json hunts.repository.reason",
+      "why": "Packet-only repositories. They were not on the shortlist and were not fetched. No capture named these packages."
+    }
+  ],
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/scout.json"
+  ],
+  "note": "captures.json captures is empty and fetched is empty. scout.json shortlist is empty. Tavily MCP returned HTTP 432 and no URL. No captured page named a package, so resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered.",
+  "transcript_text_copied": false
+}

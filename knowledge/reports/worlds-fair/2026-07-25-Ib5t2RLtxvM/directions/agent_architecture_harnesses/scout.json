@@ -1,0 +1,293 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened primary pages establish about the simulation harness in Ib5t2RLtxvM: mini-production environments, mocked APIs, sidecar containers, a simulated-user LLM, long-horizon intermediate steps, and fix placement across prompt, heard hardness, skills, and structured output, naming the strategy, the framework, and the tools with the AI platform team at Snorkel kept distinct, without equating heard hardness to harness unless a captured page does so?",
+  "entity_ids": ["e4", "e5", "e9", "e11", "e13", "e18", "e19", "e21"],
+  "division": "AI platform team at Snorkel",
+  "division_note": "Intake records that the recording says the speaker is leading the AI platform team at Snorkel, and later says Snorkel AI. Those strings were kept distinct. Snorkel AI is not a mega-company. The division this direction hunts is the heard AI platform team at Snorkel. Heard Snorkel was not equated to printed Snorkel AI except where the recording itself says Snorkel AI. No Tavily URL returned, so no page settled the division or the parent company.",
+  "name_separation": {
+    "hardness_not_equated_to_harness": "Heard hardness and printed harness were searched as separate queries. No Tavily URL returned, so those strings were not equated.",
+    "harbor_format_not_equated_to_github": "Harbor format was searched without assuming a GitHub owner or repository. No Tavily result printed a repository, so Harbor format was not equated to a named GitHub repository. Packet repository URLs were not added.",
+    "ai_platform_team_kept_distinct_from_snorkel_ai": "Queries used AI platform team at Snorkel and Snorkel AI as separate strings. No Tavily URL returned, so those strings were not equated.",
+    "plan_model_not_equated": "Heard small plan model and large plan model were not equated to a printed planning-model name. No Tavily URL returned."
+  },
+  "queries": [
+    {
+      "query": "AI platform team at Snorkel agent simulation mini production environment",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard division string. Not equated to Snorkel AI."
+    },
+    {
+      "query": "Snorkel AI official site snorkel.ai",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e4",
+      "note": "Parent-company string kept distinct from the AI platform team at Snorkel. Packet URL https://snorkel.ai/ was not added."
+    },
+    {
+      "query": "Harbor format instruction.md Dockerfile Docker Compose agent benchmark",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard Harbor format. Not equated to a named GitHub repository."
+    },
+    {
+      "query": "agent simulation fix placement prompt hardness skills structured output",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_hardness",
+      "note": "Heard hardness. Printed harness was not substituted."
+    },
+    {
+      "query": "agent simulation fix placement prompt harness skills structured output",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_harness",
+      "note": "Printed harness kept separate from heard hardness. No captured page equated them."
+    },
+    {
+      "query": "AI platform team at Snorkel agent simulation strategy private benchmark",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for the heard division. Not equated to Snorkel AI."
+    },
+    {
+      "query": "Harbor format framework agent simulation environment",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt. Harbor format was not equated to a named GitHub repository."
+    },
+    {
+      "query": "Docker Compose sidecar containers mocked APIs MCP tools agent simulation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for Docker Compose, sidecar containers, mocked APIs, and MCP tools."
+    },
+    {
+      "query": "Harbor format GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt. No Tavily result printed a repository. Packet Harbor GitHub URLs were not added."
+    },
+    {
+      "query": "arxiv agent simulation mini production environment sidecar containers",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "Snorkel AI millions of agent simulations per month",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard Snorkel AI operating claim. Kept distinct from the AI platform team at Snorkel."
+    },
+    {
+      "query": "Snorkel simulation environments fine-tune small plan model large plan model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard small plan model and large plan model. No model card or vendor was assumed."
+    },
+    {
+      "query": "Ib5t2RLtxvM From Agent Traces to Agent Simulations",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk demonstration hunt. The YouTube watch URL was not returned by Tavily and was not added."
+    },
+    {
+      "query": "simulated user LLM agent simulation prompt extra context",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e19",
+      "note": "Heard simulated-user LLM. No model version was named."
+    },
+    {
+      "query": "long-horizon agent simulation intermediate steps separate prompt verifiers",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction"
+    },
+    {
+      "query": "MCP tools sidecar containers agent simulation environment",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e13",
+      "note": "Heard MCP tools. The recording does not say Model Context Protocol."
+    },
+    {
+      "query": "Dockerfile Docker Compose agent benchmark environment packaging",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e11"
+    },
+    {
+      "query": "agent simulation iterate on hardness context overload",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_hardness",
+      "note": "Second heard-hardness query. Printed harness was not substituted."
+    },
+    {
+      "query": "harness as a judge agent simulation verifiers",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_harness",
+      "note": "Printed harness wording kept separate from heard hardness."
+    },
+    {
+      "query": "AI platform team at Snorkel",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e5",
+      "note": "Heard division. Not equated to Snorkel AI."
+    },
+    {
+      "query": "Snorkel simulation environments fine-tune small plan model website",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Promised website example. No URL was spoken. No URL was invented."
+    },
+    {
+      "query": "arxiv simulated user LLM agent evaluation environment",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper"
+    },
+    {
+      "query": "mini production agent environment mocked APIs database snapshot sidecar",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction"
+    }
+  ],
+  "query_count": {
+    "unique_queries": 23,
+    "mcp_calls": 23,
+    "https_calls": 1,
+    "total_tavily_calls": 24
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Harbor format GitHub repository",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. No Tavily result printed a GitHub repository, so Harbor format was not equated to a named GitHub repository. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv agent simulation mini production environment sidecar containers",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query arxiv simulated user LLM agent evaluation environment also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Snorkel AI millions of agent simulations per month",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Query Snorkel simulation environments fine-tune small plan model large plan model also returned HTTP 432 and no URL. Snorkel AI was kept distinct from the AI platform team at Snorkel. Heard plan model was not equated to a printed planning-model name."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Ib5t2RLtxvM From Agent Traces to Agent Simulations",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Query Snorkel simulation environments fine-tune small plan model website also returned HTTP 432 and no URL. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "division": "AI platform team at Snorkel",
+    "parent_company_string": "Snorkel AI",
+    "division_note": "The heard division is the AI platform team at Snorkel. The recording later says Snorkel AI. Those strings stay distinct. Strategy, framework, and tools stay separate hunts. No source was returned for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "query": "AI platform team at Snorkel agent simulation strategy private benchmark",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. The strategy hunt used the heard division string AI platform team at Snorkel and was not filled from Snorkel AI memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "query": "Harbor format framework agent simulation environment",
+      "http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Harbor format was not equated to a named GitHub repository. No framework was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "query": "Docker Compose sidecar containers mocked APIs MCP tools agent simulation",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Heard tools Docker, Docker Compose, MCP tools, and a simulated-user LLM were searched. No tools page was returned."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 23,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "https_query_sent": "AI platform team at Snorkel agent simulation mini production environment",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH. The HTTPS API returned HTTP 432 on the first query. No URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Heard hardness was not equated to printed harness. Harbor format was not equated to a named GitHub repository. The AI platform team at Snorkel was kept distinct from Snorkel AI. Firecrawl was not called. No snippets were written."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ]
+}
