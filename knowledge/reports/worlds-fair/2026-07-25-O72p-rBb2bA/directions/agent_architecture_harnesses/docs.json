@@ -1,0 +1,51 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "071cb263-1e1c-41ef-8ee0-926ea820969c",
+  "libraries": [],
+  "packages": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "section": null,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named. This direction's captures named no package, library, or SDK. Context7 was not called.",
+  "named_but_not_queried": [
+    {
+      "name": "Sonder Core",
+      "where": "captures/talk-page.md essay Separate the coach from its safety checks; captures/speaker-akele-reed.md Modular clinical guardrails; directions/agent_architecture_harnesses/captures/framework.md",
+      "why": "Internal component name for the coach inside the guardrails. Not a library, package, or SDK."
+    },
+    {
+      "name": "Supervisor/Executor/Evaluator",
+      "where": "captures/youtube-O72p-rBb2bA-description.md Description paragraph",
+      "why": "Role loop named in the YouTube description. Not a vendor framework name and not a package."
+    },
+    {
+      "name": "Anthropic and OpenAI",
+      "where": "captures/talk-page.md Q&A Provider refusals and the conservative margin",
+      "why": "Named by a listener as example providers whose safeguards can affect responses. The talk-page answer does not identify the deployed models or providers. Not an installable package named for this harness."
+    },
+    {
+      "name": "SonderMindOrg/sonder-guardrail-evals",
+      "where": "captures/talk-page.md Resources list; captures/blog-safety-tests.md datasets sentence; captures/speaker-akele-reed.md open-source datasets sentence",
+      "why": "Repository URL for guardrail calibration datasets. This direction's extractor did not re-open that repository. A repository is not a package named for Context7 on this direction."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "captures/talk-page.md",
+    "captures/sondermind-ai.md",
+    "captures/speaker-akele-reed.md",
+    "captures/blog-safety-tests.md",
+    "captures/youtube-O72p-rBb2bA-description.md"
+  ]
+}

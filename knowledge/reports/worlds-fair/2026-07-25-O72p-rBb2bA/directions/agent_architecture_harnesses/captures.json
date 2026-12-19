@@ -1,0 +1,94 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-19T00:39:28Z",
+  "scout_shortlist_empty": true,
+  "tavily_http_status": 432,
+  "firecrawl_called": false,
+  "new_urls_opened": false,
+  "note": "Scout returned no URLs. This extractor re-read the parent captures listed for this direction. It did not search and did not open a URL the scout did not return.",
+  "orchestration": {
+    "division": null,
+    "strategy": {
+      "status": "sourced",
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "claim_ids": ["c2", "c3", "c4", "c6", "c12"]
+    },
+    "framework": {
+      "status": "insufficient",
+      "named_internal_component": "Sonder Core",
+      "named_vendor_framework": null,
+      "named_model": null,
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "claim_ids": ["c2", "c13", "c14"]
+    },
+    "tools": {
+      "status": "partial",
+      "named_harness_pieces": "sourced",
+      "vendor_tools_and_libraries": "insufficient",
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "claim_ids": ["c4", "c5", "c15"]
+    }
+  },
+  "hunts": {
+    "repository": "insufficient",
+    "paper": "insufficient",
+    "case_study": "sourced",
+    "demonstration": "sourced"
+  },
+  "captures": [
+    {
+      "path": "captures/talk-page.md",
+      "url": "https://ai.engineer/talks/O72p-rBb2bA-evals-driven-development-engineering-a-mental-health-ai-coach-ethically-safely",
+      "sha256": "46c9c01689531a2108dab2cff551ff948bba3c5e456037be0e009a3057cf395f",
+      "piece": "strategy",
+      "locator": "Header; slide chapters Designing the harness, Agent Harness, Three-Tier Routing; essay Separate the coach from its safety checks; Q&A Provider refusals and the conservative margin."
+    },
+    {
+      "path": "captures/sondermind-ai.md",
+      "url": "https://www.sondermind.com/ai/",
+      "sha256": "cbe10864349353d1617aea435533d5234a7f689f5c862b327f223cca3fbd96ee",
+      "piece": "case_study",
+      "locator": "Meet Sonder; Care that extends beyond session. The capture does not name guardrails, Sonder Core, memory, analytics, or a framework."
+    },
+    {
+      "path": "captures/speaker-akele-reed.md",
+      "url": "https://ai.engineer/speakers/akele-reed",
+      "sha256": "011e48a88001d31378d2f1d66b6a4d66cc71930ca6e09ad342ee69da0ab2241b",
+      "piece": "strategy",
+      "locator": "Conference affiliation line; Building safer mental-health AI bullets Modular clinical guardrails and Independent LLM-as-a-judge checks."
+    },
+    {
+      "path": "captures/blog-safety-tests.md",
+      "url": "https://www.sondermind.com/resources/articles-and-content/why-were-sharing-the-safety-tests-behind-sonder-mind-s-ai-mental-health-companion-sonder/",
+      "sha256": "819aae594abf9ea801594e570173e551c77581a9e105743682478790d54be6af",
+      "piece": "case_study",
+      "locator": "Published Monday, June 29, 2026; Last updated Tuesday, June 30, 2026; What are guardrails, and why do they matter?; What we're sharing."
+    },
+    {
+      "path": "captures/youtube-O72p-rBb2bA-description.md",
+      "url": "https://www.youtube.com/watch?v=O72p-rBb2bA",
+      "sha256": "5afca6d20c88141d4039cec032f65abb1b86cd833c7899f794996e3656433670",
+      "piece": "identity",
+      "locator": "Title, Uploaded at 2026-07-25, Length 21:17, Description paragraph and Speakers block. Transcript text was not copied."
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "url": null,
+      "piece": "strategy",
+      "locator": "Separate capture of the strategy piece from the five parent pages."
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "url": null,
+      "piece": "framework",
+      "locator": "Separate capture of the framework piece. Vendor framework insufficient."
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "url": null,
+      "piece": "tools",
+      "locator": "Separate capture of the tools piece. Named harness pieces sourced. Vendor tools insufficient."
+    }
+  ]
+}

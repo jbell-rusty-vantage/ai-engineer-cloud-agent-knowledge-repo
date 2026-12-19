@@ -1,0 +1,192 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do opened primary pages establish about the evals-driven loop the recording describes: clinician annotation of traces into typed CI evals, release gating of prompt, model, and guardrail changes, the 200 input and 100 output open-sourced scenarios, and the claim that they are not pursuing benchmark perfection, without equating heard speaker names to catalog spellings?",
+  "entity_ids": [
+    "e1",
+    "e2",
+    "e3",
+    "e6",
+    "e14",
+    "e17",
+    "e18",
+    "e19",
+    "e20"
+  ],
+  "do_not_equate": [
+    "Heard speaker strings Aka Breed, Alea, AA, and Ale were not equated to the catalog spelling Akele Reed.",
+    "Heard colleague strings Dave Revier, Dave River, and Dave were not equated to the catalog spelling Dave Revere.",
+    "Heard clinician string Caroline Collie was not equated to the packet spelling Caroline Cauley.",
+    "Heard employer strings Sondermind, Sunderemind, Sandermind, and Sandremine were not equated to the catalog cell SonderMind.",
+    "Packet repository SonderMindOrg/sonder-guardrail-evals and packet URLs were leads only. Tavily returned no URL, so those strings were not shortlisted."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "queries": [
+    {
+      "query": "SonderMindOrg sonder-guardrail-evals GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "SonderMind mental health AI coach evals arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "SonderMind Sonder clinician annotation typed CI evals case study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Evals-Driven Development Mental Health AI Coach O72p-rBb2bA 200 input 100 output scenarios",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Sondermind 200 input 100 output guardrail scenarios github",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org SonderMind guardrail evals mental health coach",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Sondermind clinician annotation traces typed evals CI release gating",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "ai.engineer talks O72p-rBb2bA evals-driven mental health AI coach",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Aka Breed Sondermind evals",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Dave Revier Sondermind open sourced datasets",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Akele Reed Dave Revere SonderMind not pursuing benchmark perfection",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "SonderMind why we're sharing the safety tests Sonder",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "SonderMindOrg sonder-guardrail-evals GitHub",
+        "Sondermind 200 input 100 output guardrail scenarios github"
+      ],
+      "note": "Both repository queries returned HTTP 432 and no URL. The recording says they open-sourced datasets and does not name a repository. Packet owner/repo SonderMindOrg/sonder-guardrail-evals was not returned and was not shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "queries": [
+        "SonderMind mental health AI coach evals arxiv",
+        "site:arxiv.org SonderMind guardrail evals mental health coach"
+      ],
+      "note": "Both paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was used. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "SonderMind Sonder clinician annotation typed CI evals case study",
+        "Sondermind clinician annotation traces typed evals CI release gating",
+        "SonderMind why we're sharing the safety tests Sonder"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. The talk is a production account of the coach evals loop. Packet ZenML and SonderMind blog URLs were not returned and were not shortlisted."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Evals-Driven Development Mental Health AI Coach O72p-rBb2bA 200 input 100 output scenarios",
+        "ai.engineer talks O72p-rBb2bA evals-driven mental health AI coach"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. The recording points at a QR code for the datasets and does not name a demo URL. No demonstration URL was returned."
+    }
+  },
+  "firecrawl": "not called",
+  "https_fallback": "not called",
+  "note": "MCP tavily_search returned HTTP 432 on every query. No URL was returned. The shortlist is empty. Packet and catalog URLs were not invented onto the shortlist. Firecrawl was not used as a substitute."
+}

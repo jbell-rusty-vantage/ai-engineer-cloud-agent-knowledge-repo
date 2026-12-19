@@ -1,0 +1,55 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "security_safety_identity_governance",
+  "run_id": "071cb263-1e1c-41ef-8ee0-926ea820969c",
+  "packages": ["pyyaml"],
+  "library_id": "/yaml/pyyaml",
+  "query": "install PyYAML pip setup",
+  "version": "6.0.3",
+  "version_note": "HTTPS search listed versions 6.0.3, 6.0.2, 5.4, and 3.12. The versioned context call for 6.0.3 cited https://github.com/yaml/pyyaml/blob/6.0.3/README.md. The unversioned context call cited blob/main and setup.py VERSION 7.0.0.dev0. The SonderMind README capture names pyyaml and does not name a PyYAML version.",
+  "section": "Installation",
+  "section_source": "https://github.com/yaml/pyyaml/blob/6.0.3/README.md",
+  "snippet_may_copy": true,
+  "snippet_allowed": true,
+  "setup_text": "To install, type `python setup.py install`.",
+  "configuration_section": "Safe loading of untrusted YAML",
+  "configuration_text": "If you don't trust the input YAML stream, you should use: yaml.safe_load(stream)",
+  "status": "found",
+  "retrieved_at": "2026-12-19T00:41:42Z",
+  "tool": "context7-https",
+  "mcp": "Monthly quota exceeded",
+  "https_api": true,
+  "context7_called": true,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "named_by": {
+    "package": "pyyaml",
+    "capture": "captures/github-sonder-guardrail-evals.md",
+    "locator": "How we use them",
+    "sentence": "To get each input scenario's expected tier, run `python scripts/apply_tier_mapping.py --out input_scenarios_with_tiers.jsonl` (needs `pyyaml`)."
+  },
+  "https": {
+    "search": "https://context7.com/api/v2/libs/search?libraryName=pyyaml&query=install%20PyYAML%20safe_load",
+    "search_http": 200,
+    "selected_id": "/yaml/pyyaml",
+    "search_versions": ["6.0.3", "6.0.2", "5.4", "3.12"],
+    "context_install": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/docs/pyyaml-context-install.txt",
+    "context_6_0_3": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/docs/pyyaml-context-6.0.3.txt",
+    "context_safe_load": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/docs/pyyaml-context-safe-load.txt",
+    "context_pip": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/docs/pyyaml-context-pip.txt",
+    "parent_saved": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/docs/pyyaml-context7.txt"
+  },
+  "other_search_ids_not_used": [
+    "/websites/pyyaml_wiki_pyyamldocumentation",
+    "/websites/deepwiki_yaml_pyyaml"
+  ],
+  "note": "Context7 MCP returned Monthly quota exceeded. The HTTPS search selected /yaml/pyyaml. The Installation section on the 6.0.3 README says to install with python setup.py install, and documents --with-libyaml and --without-libyaml. The same Installation section says to use yaml.safe_load(stream) when the input YAML stream is not trusted. The pip-install query did not return a pip install PyYAML line from the official README. Context7 does not establish the talk, the datasets, or the apply_tier_mapping.py command.",
+  "captures_checked": [
+    "directions/security_safety_identity_governance/captures.json",
+    "captures/github-sonder-guardrail-evals.md",
+    "captures/github-readme-4a3c503e.md",
+    "captures/talk-page.md",
+    "captures/blog-safety-tests.md",
+    "captures/blog-open-sourcing.md"
+  ]
+}

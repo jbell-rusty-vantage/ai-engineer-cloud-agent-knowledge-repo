@@ -1,0 +1,92 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "security_safety_identity_governance",
+  "question": "What do opened primary pages establish about the modular input and output guardrails, the three representative response cases, correct triggers rather than more triggers, and turning off built-in provider guardrails, without treating packet labels as spoken facts?",
+  "entity_ids": ["e6", "e11", "e12", "e14", "e16", "e17", "e21"],
+  "queries": [
+    {
+      "query": "SonderMindOrg sonder-guardrail-evals GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "SonderMind mental health AI coach guardrails arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "SonderMind Sonder AI mental health coach modular input output guardrails",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "SonderMind open-sourcing guardrail calibration datasets 200 input 100 output",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "SonderMind Sonder correct triggers rather than more triggers guardrails",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "SonderMind built-in provider guardrails turned off Anthropic OpenAI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "arxiv mental health AI coach input output guardrails",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "sondermind.com Sonder AI mental health companion",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls": []
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "SonderMindOrg sonder-guardrail-evals GitHub",
+      "urls": [],
+      "note": "MCP tavily_search returned HTTP 432 and no URLs. No repository URL was returned. Packet repository strings were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "SonderMind mental health AI coach guardrails arxiv",
+      "urls": [],
+      "arxiv_id": null,
+      "note": "MCP tavily_search with include_domains arxiv.org returned HTTP 432 and no URLs. A later query arxiv mental health AI coach input output guardrails also returned HTTP 432 and no arXiv abstract URL. No arXiv MCP tool is connected. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "SonderMind Sonder AI mental health coach modular input output guardrails",
+      "urls": [],
+      "note": "MCP tavily_search returned HTTP 432 and no URLs. Queries for correct triggers and turning off built-in provider guardrails also returned HTTP 432. No case-study URL was returned. Packet blog and ZenML URLs were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "SonderMind open-sourcing guardrail calibration datasets 200 input 100 output",
+      "urls": [],
+      "note": "MCP tavily_search returned HTTP 432 and no URLs. No demonstration, dataset, or product-page URL was returned. Packet labels for a three-tier response model were not treated as spoken facts and were not used as URLs."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "http_status": 432,
+    "url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "firecrawl_called": false,
+    "https_called": false
+  }
+}

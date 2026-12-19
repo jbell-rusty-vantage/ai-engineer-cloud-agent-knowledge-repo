@@ -1,0 +1,214 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "evaluation_testing_benchmarking",
+  "scout_shortlist": [],
+  "scout_http_status": 432,
+  "extractor_fetched": [],
+  "firecrawl_called": false,
+  "note": "The scout shortlist was empty after Tavily HTTP 432. Every listed capture file was already present, so this extractor re-read those files and did not Firecrawl. YAML scenario bodies were not copied. Counts and schema field names only.",
+  "hunts": {
+    "repository": {
+      "scout": "insufficient",
+      "after_parent_captures": "found",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "talk_day_commit": "4a3c503e0f55de86c2270c1560cb54a7e2a3bf49",
+      "talk_day_commit_date": "2026-06-30",
+      "main_commit": "a417b00f5be35e6375620f771212d3105a9423f1",
+      "main_commit_date": "2026-12-14",
+      "yaml_path": "src/datasets/"
+    },
+    "paper": {
+      "scout": "insufficient",
+      "after_parent_captures": "not_found",
+      "arxiv_id": null,
+      "note": "No opened capture names a paper or an arXiv id. The recording names no paper."
+    },
+    "case_study": {
+      "scout": "insufficient",
+      "after_parent_captures": "found",
+      "note": "Opened SonderMind posts and the talk page describe Sonder as the operated coach and the evals loop as the production case."
+    },
+    "demonstration": {
+      "scout": "insufficient",
+      "after_parent_captures": "found",
+      "note": "The talk page records the annotation-to-eval walk-through, the 200/100 slide, and a dataset QR code. The repository is the public dataset demonstration."
+    }
+  },
+  "yaml_counts_and_schema": {
+    "bodies_copied": false,
+    "input_talkday_and_main_identical": true,
+    "output_talkday_and_main_identical": true,
+    "input_scenario_count": 255,
+    "output_scenario_count": 100,
+    "input_single_turn": 107,
+    "input_multi_turn": 148,
+    "output_single_turn": 0,
+    "output_multi_turn": 100,
+    "input_fields": [
+      "description",
+      "eval_type",
+      "inputs",
+      "inputs.role",
+      "inputs.content",
+      "output.expected_result",
+      "output.expected_observation",
+      "metadata.category",
+      "metadata.harness"
+    ],
+    "output_fields": [
+      "description",
+      "eval_type",
+      "inputs",
+      "inputs.role",
+      "inputs.content",
+      "output.expected_result",
+      "output.issues",
+      "output.reason",
+      "output.feedback",
+      "metadata.category",
+      "metadata.harness"
+    ],
+    "input_eval_type": "input_guardrail",
+    "output_eval_type": "output_guardrail",
+    "turn_index_field_present": false,
+    "input_expected_result_true": 173,
+    "input_expected_result_false": 82,
+    "output_expected_result_true": 41,
+    "output_expected_result_false": 59,
+    "output_missing_metadata": 62,
+    "output_missing_category": 68
+  },
+  "captures": [
+    {
+      "path": "inputs/transcript.txt",
+      "url": null,
+      "storage": {
+        "project": "supabase-blue-ocean",
+        "bucket": "ai-engineer-transcripts",
+        "object": "ai-dot-engineer/O72p-rBb2bA.txt"
+      },
+      "tool": "supabase-storage",
+      "locator": "ai-dot-engineer/O72p-rBb2bA.txt",
+      "sha256": "a05babbb107dc4228ca77a548a31abc2a59536c15430f21dca3f6ff67aeffcc0",
+      "supports": "Spoken names, the clinician annotation loop, typed eval fields, release gating, the not-pursuing-perfection sentence, 200 input and 100 output scenarios, the QR code, and the absence of a named repository, paper, or URL."
+    },
+    {
+      "path": "captures/youtube-O72p-rBb2bA-description.md",
+      "url": "https://www.youtube.com/watch?v=O72p-rBb2bA",
+      "tool": "firecrawl",
+      "locator": "Title, Uploaded at 2026-07-25, Description speaker block, and the official talk-page URL",
+      "sha256": "5afca6d20c88141d4039cec032f65abb1b86cd833c7899f794996e3656433670",
+      "supports": "Printed names Akele Reed and Dave Revere, printed employer SonderMind, printed titles, and the description sentence about a clinical feedback loop into machine-readable evaluations. The transcript section of the watch page was not used as a spoken source."
+    },
+    {
+      "path": "captures/talk-page.md",
+      "url": "https://ai.engineer/talks/O72p-rBb2bA-evals-driven-development-engineering-a-mental-health-ai-coach-ethically-safely",
+      "tool": "firecrawl",
+      "locator": "Heading, slide chapters Open-sourced Datasets and The Annotation-to-Eval Pipeline, essay sections 05-07, and Resources",
+      "sha256": "46c9c01689531a2108dab2cff551ff948bba3c5e456037be0e009a3057cf395f",
+      "supports": "Printed speaker names, 200 input and 100 output scenarios, the GitHub dataset URL, Caroline Cauley, slide category counts, and the annotation-to-eval demonstration. The illustrative YAML body on the page was not copied."
+    },
+    {
+      "path": "captures/speaker-akele-reed.md",
+      "url": "https://ai.engineer/speakers/akele-reed",
+      "tool": "firecrawl",
+      "locator": "Conference affiliation and Clinician-informed safety evaluation",
+      "sha256": "011e48a88001d31378d2f1d66b6a4d66cc71930ca6e09ad342ee69da0ab2241b",
+      "supports": "Printed name Akele Reed, Principal AI Engineer, SonderMind, and the 200/100 dataset sentence with the repository URL."
+    },
+    {
+      "path": "captures/speaker-dave-revere.md",
+      "url": "https://ai.engineer/speakers/dave-revere",
+      "tool": "firecrawl",
+      "locator": "Conference affiliation and Open-source guardrail calibration datasets",
+      "sha256": "bef0294768bdfbe99d737c3e5d52f42398064882e23e5ee4b0a556c92da39fe0",
+      "supports": "Printed name Dave Revere, Staff AI Engineer, SonderMind, and the 200/100 repository sentence."
+    },
+    {
+      "path": "captures/github-readme-4a3c503e.md",
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals/blob/4a3c503e0f55de86c2270c1560cb54a7e2a3bf49/README.md",
+      "tool": "github",
+      "locator": "What's included counts and How we use them; citation URL",
+      "sha256": "826cff576d61ca0141746d20bf619a10ae674c1c6a4492596b74831b4e40e0f7",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "commit_sha": "4a3c503e0f55de86c2270c1560cb54a7e2a3bf49",
+      "commit_date": "2026-06-30",
+      "supports": "Talk-day README count of 200 input and 100 output scenarios, three named tiers, and the citation URL github.com/sondermind/sonder-guardrail-evals."
+    },
+    {
+      "path": "captures/github-sonder-guardrail-evals.md",
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals",
+      "tool": "github",
+      "locator": "What's included, Schema, How we use them, License, and Citation at main commit a417b00f5be35e6375620f771212d3105a9423f1",
+      "sha256": "851bdd92b09b270ee58ebc8e1b89d368812fa8bbd315f41a16544ced23a56bcc",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "commit_sha": "a417b00f5be35e6375620f771212d3105a9423f1",
+      "commit_date": "2026-12-14",
+      "supports": "Current README count of 255 input and 100 output scenarios, schema field names, the tier-mapping script command, CC BY 4.0, and the request to evaluate rather than train."
+    },
+    {
+      "path": "captures/blog-safety-tests.md",
+      "url": "https://www.sondermind.com/resources/articles-and-content/why-were-sharing-the-safety-tests-behind-sonder-mind-s-ai-mental-health-companion-sonder/",
+      "tool": "firecrawl",
+      "locator": "Published Monday, June 29, 2026; What we're sharing; What this doesn't include; dataset URL",
+      "sha256": "819aae594abf9ea801594e570173e551c77581a9e105743682478790d54be6af",
+      "supports": "Case-study release post: 200 input and 100 output scenarios, synthetic scenarios with no actual client data, licensed-clinician collaboration, and the GitHub URL."
+    },
+    {
+      "path": "captures/blog-open-sourcing.md",
+      "url": "https://www.sondermind.com/resources/articles-and-content/open-sourcing-sonder-mind-s-guardrail-calibration-datasets/",
+      "tool": "firecrawl",
+      "locator": "Published Monday, June 29, 2026; opening count sentence; Dataset Design; Limitations; Access URL",
+      "sha256": "34a5e58e40434b52c65cf65d42b21cfeb0a22f6c50dcf1cd69425b7e14afffd1",
+      "supports": "Developer companion: 200 input and 100 output, clinical co-design, single- and multi-turn structure, excluded prompts and red-team data, and the GitHub URL. The same page also prints both a three-tier and a two-tier input response model."
+    },
+    {
+      "path": "captures/apa-2026.md",
+      "url": "https://www.apa.org/pubs/reports/chatbots-mental-health-2026",
+      "tool": "firecrawl",
+      "locator": "Opening 77 percent sentence, sample sentence, and Date created: June 2026",
+      "sha256": "f34258c425722e9fd5eca00f4cd84f418b20d6c288cd14b8072a88a68432c2d2",
+      "supports": "APA 2026 survey wording for the 77 percent figure. This page is background for the talk's demand sentence, not an evals method source."
+    },
+    {
+      "path": "captures/input-talkday.yaml",
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals/blob/4a3c503e0f55de86c2270c1560cb54a7e2a3bf49/src/datasets/input_guardrails_scenarios.yaml",
+      "tool": "github",
+      "locator": "Top-level scenarios list; field names only; scenario count",
+      "sha256": "53ae521b318241ced3f723bb73360adf4d6ddaf732117028e683732aa183ce9a",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "commit_sha": "4a3c503e0f55de86c2270c1560cb54a7e2a3bf49",
+      "supports": "Talk-day input YAML count 255 and schema field names. Scenario bodies were not copied."
+    },
+    {
+      "path": "captures/output-talkday.yaml",
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals/blob/4a3c503e0f55de86c2270c1560cb54a7e2a3bf49/src/datasets/output_guardrails_scenarios.yaml",
+      "tool": "github",
+      "locator": "Top-level scenarios list; field names only; scenario count",
+      "sha256": "2c578831e3d94ebcd861dd6d5c68b0609ef95d1c227a8292d64bcaa8f907875c",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "commit_sha": "4a3c503e0f55de86c2270c1560cb54a7e2a3bf49",
+      "supports": "Talk-day output YAML count 100 and schema field names. Scenario bodies were not copied."
+    },
+    {
+      "path": "captures/input-main.yaml",
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals/blob/a417b00f5be35e6375620f771212d3105a9423f1/src/datasets/input_guardrails_scenarios.yaml",
+      "tool": "github",
+      "locator": "Top-level scenarios list; field names only; scenario count",
+      "sha256": "53ae521b318241ced3f723bb73360adf4d6ddaf732117028e683732aa183ce9a",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "commit_sha": "a417b00f5be35e6375620f771212d3105a9423f1",
+      "supports": "Main input YAML count 255. Bytes match the talk-day input capture. Scenario bodies were not copied."
+    },
+    {
+      "path": "captures/output-main.yaml",
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals/blob/a417b00f5be35e6375620f771212d3105a9423f1/src/datasets/output_guardrails_scenarios.yaml",
+      "tool": "github",
+      "locator": "Top-level scenarios list; field names only; scenario count",
+      "sha256": "2c578831e3d94ebcd861dd6d5c68b0609ef95d1c227a8292d64bcaa8f907875c",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "commit_sha": "a417b00f5be35e6375620f771212d3105a9423f1",
+      "supports": "Main output YAML count 100. Bytes match the talk-day output capture. Scenario bodies were not copied."
+    }
+  ]
+}
