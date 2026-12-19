@@ -1,0 +1,108 @@
+{
+  "video_id": "QMXlL-CdNaE",
+  "oldest_first_index": 83,
+  "published_on": "2023-06-26",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-06-26T07:25:03-07:00. That instant is 2023-06-26T14:25:03Z, so the UTC calendar date is also 2023-06-26. The visible Uploaded at line is 2023-06-26 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "NEW Orca Mini 13b 🐳 First (Unofficial) Implementation of \"Orca\" Paper",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "NEW Orca Mini 13b 🐳 First (Unofficial) Implementation of \"Orca\" Paper",
+  "channel": "Matthew Berman",
+  "length_visible": "07:21",
+  "duration_metadata": "PT7M21S",
+  "jsonld_duration": "PT441S",
+  "length_note": "Visible length is 07:21, which is 441 seconds. Metadata duration PT7M21S and JSON-LD PT441S are also 441 seconds.",
+  "category": "Science & Technology",
+  "views": "19048",
+  "likes": "502",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-19, not a 2023 snapshot.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://arxiv.org/pdf/2306.02707.pdf",
+    "https://huggingface.co/psmathur/orca_mini_13b",
+    "https://huggingface.co/TheBloke/orca_mini_13B-GPTQ",
+    "https://github.com/oobabooga/text-generation-webui",
+    "bit.ly/3OtbnQx",
+    "https://runpod.io/gsc?template=qk29nkmbfr&ref=54s0k2f8"
+  ],
+  "description_note": "The description says the video reviews the new Orca Mini 13b model, an unofficial implementation of the Orca research paper from Microsoft research published a couple weeks ago. It says the model did not do well. Labeled links include Orca Research Paper https://arxiv.org/pdf/2306.02707.pdf, Orca Mini https://huggingface.co/psmathur/orca_mini_13b, Quantized Version https://huggingface.co/TheBloke/orca_mini_13B-GPTQ, and TextGen WebUI. Runpod is printed as bit.ly/3OtbnQx without a scheme. The retrieved description does not print a 3B or 7B card URL, a GGML URL, or a Cobalt URL.",
+  "queries": [
+    {
+      "query": "Orca Mini 13b unofficial Orca implementation Hugging Face",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "snippets_used": false
+    }
+  ],
+  "tavily_searches": 1,
+  "tavily_note": "One Tavily search returned HTTP 432. No snippet was used. Further Tavily searches were not sent after the usage-limit failure. Primary URLs came from the watch-page description and from the Orca Mini V1 collection link printed on the opened model card.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=QMXlL-CdNaE",
+      "final_url": "https://www.youtube.com/watch?v=QMXlL-CdNaE",
+      "role": "watch page",
+      "http_status": 200,
+      "capture_path": "captures/watch.md",
+      "sha256": "1143590dd53b2e5f93362304da4a2a35b9a4e370808f690e8ad6617daaeddd36",
+      "capture_note": "HTTP 200. Transcript section omitted from the saved capture. Title, channel, Uploaded at, empty Published at, length, duration metadata, and description were kept."
+    },
+    {
+      "url": "https://huggingface.co/psmathur/orca_mini_13b",
+      "final_url": "https://huggingface.co/pankajmathur/orca_mini_13b",
+      "role": "Orca Mini 13b model card",
+      "http_status": 200,
+      "capture_path": "captures/hf-orca-mini-13b.md",
+      "sha256": "707941df3a5467622057af9197744711e89882ba52e88a1c39be4b74f1773f38",
+      "capture_note": "Description URL resolved from psmathur to pankajmathur. Card names OpenLLaMa-13B, WizardLM ~70K, Alpaca ~52K, Dolly-V2 ~15K, teacher ChatGPT gpt-3.5-turbo-0301, 8x A100(80G), about 15 hours, and $180. Next goals still list providing a 4bit GGML/GPTQ model. No license identifier is printed. This retrieval is not dated to 2023-06-26."
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/orca_mini_13B-GPTQ",
+      "final_url": "https://huggingface.co/TheBloke/orca_mini_13B-GPTQ",
+      "role": "TheBloke Orca Mini 13B GPTQ card",
+      "http_status": 200,
+      "capture_path": "captures/hf-thebloke-orca-mini-13b-gptq.md",
+      "sha256": "52ae3bd3336cec5db87a3105cacbf5647624f9652ec2f0231e5101bf35eade9d",
+      "capture_note": "GPTQ 4bit files. Prompt template uses System, User, and Response. Download steps use the Model tab, refresh, and Text Generation tab. The provided file works with AutoGPTQ, ExLlama, and CUDA GPTQ-for-LLaMa. A GGML repository is linked and was not opened. The page does not name Cobalt or X llama."
+    },
+    {
+      "url": "https://huggingface.co/collections/pankajmathur/orca-mini-v1",
+      "final_url": "https://huggingface.co/collections/pankajmathur/orca-mini-v1",
+      "role": "Orca Mini V1 collection",
+      "http_status": 200,
+      "capture_path": "captures/hf-orca-mini-v1-collection.md",
+      "sha256": "ac47eb42d335d7beb86b05b5a8f77ad814b5745348916d19598f83540116cc8e",
+      "capture_note": "Opened from the 13b card collection link. Lists orca_mini_3b, orca_mini_7b, and orca_mini_13b. Updated dates are 2024 and 2025. The 3B and 7B cards were not opened."
+    },
+    {
+      "url": "https://arxiv.org/abs/2306.02707",
+      "final_url": "https://arxiv.org/abs/2306.02707",
+      "role": "Orca paper abstract",
+      "http_status": 200,
+      "capture_path": "captures/arxiv-2306.02707.md",
+      "sha256": "a36ccd449c411ce534e4eb3222212b37d757a399b4e2b1a888954b6e98f51e3f",
+      "capture_note": "Description links the PDF. The abstract page is v1 only, submitted 5 Jun 2023. The abstract says a 13-billion parameter model and that a weight diff is still being prepared at https://aka.ms/orca-lm. That URL was not opened. The abstract page does not print Microsoft."
+    }
+  ],
+  "firecrawl_opens": 5,
+  "not_opened": [
+    "https://arxiv.org/pdf/2306.02707.pdf",
+    "https://huggingface.co/TheBloke/orca_mini_13B-GGML",
+    "https://huggingface.co/pankajmathur/orca_mini_3b",
+    "https://huggingface.co/pankajmathur/orca_mini_7b",
+    "https://github.com/oobabooga/text-generation-webui",
+    "https://github.com/openlm-research/open_llama",
+    "https://aka.ms/orca-lm",
+    "https://runpod.io/gsc?template=qk29nkmbfr&ref=54s0k2f8"
+  ],
+  "claim_support": {
+    "supports": ["c7", "c9", "c13", "c15", "c2", "c5"],
+    "contradicts_or_differs": ["c6", "c9", "c11", "c14"],
+    "leaves_open": ["c8", "c10", "c12"]
+  }
+}
