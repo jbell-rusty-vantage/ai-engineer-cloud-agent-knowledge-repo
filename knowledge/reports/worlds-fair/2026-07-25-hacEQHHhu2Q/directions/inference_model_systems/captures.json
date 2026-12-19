@@ -1,0 +1,289 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "category_code": "inference_model_systems",
+  "retrieved_at": "2026-12-19T02:41:39Z",
+  "scout_path": "artifacts/runs/c0b19984-62b4-438f-80a8-de6c10bc4ec5/directions/inference_model_systems/scout.json",
+  "tool": "firecrawl_scrape",
+  "mcp": true,
+  "cli_fallback": false,
+  "cli_on_path": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "method_html_opened_because_abs_named_html": true,
+  "shortlist_urls": [
+    "https://ai.google.dev/edge",
+    "https://github.com/google-ai-edge/LiteRT-LM",
+    "https://github.com/google-ai-edge/LiteRT",
+    "https://github.com/google-ai-edge/mediapipe",
+    "https://github.com/google-ai-edge/gallery",
+    "https://developers.google.com/edge/litert-lm",
+    "https://github.com/google-ai-edge/ai-edge-quantizer",
+    "https://ai.google.dev/edge/litert-lm/models/gemma-4",
+    "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+    "https://arxiv.org/abs/2408.00118",
+    "https://arxiv.org/abs/2503.19786"
+  ],
+  "html_urls_named_on_abs_pages": [
+    "https://arxiv.org/html/2408.00118v3",
+    "https://arxiv.org/html/2503.19786v1"
+  ],
+  "pdf_locators_recorded_not_fetched": [
+    "https://arxiv.org/pdf/2408.00118",
+    "https://arxiv.org/pdf/2503.19786"
+  ],
+  "captures": [
+    {
+      "capture_id": "cap1",
+      "url": "https://ai.google.dev/edge",
+      "canonical_url": "https://developers.google.com/edge",
+      "kind": "docs",
+      "status_code": 200,
+      "title": "Google AI Edge | Google for Developers",
+      "path": "captures/ai-google-dev-edge.md",
+      "sha256": "d8d56bea6fbf76390801b4fa51e20727ea2dedc11abb4e468ee1b175d8f8db05",
+      "locator": "Heading Run AI on-device with Google AI Edge; ecosystem headings MediaPipe, LiteRT-LM, LiteRT, LiteRT Quantizer; heading Try it now in Google AI Edge Gallery"
+    },
+    {
+      "capture_id": "cap2",
+      "url": "https://github.com/google-ai-edge/LiteRT-LM",
+      "kind": "repository",
+      "status_code": 200,
+      "owner_repo": "google-ai-edge/LiteRT-LM",
+      "commit_sha": "79938c8c83b5375957100c4078da9b6a29692da6",
+      "commit_short": "79938c8",
+      "commit_date_on_page": "2026-12-19",
+      "latest_release_tag": "v0.21.0",
+      "readme_path": "README.md",
+      "path": "captures/github-LiteRT-LM.md",
+      "sha256": "3d275ead38d508d2d99124fd3e1c081ce3fe5faccdadfc442eae54436e1b0f72",
+      "locator": "Latest commit heading; README heading LiteRT-LM; Quick Start fenced block"
+    },
+    {
+      "capture_id": "cap3",
+      "url": "https://github.com/google-ai-edge/LiteRT",
+      "kind": "repository",
+      "status_code": 200,
+      "owner_repo": "google-ai-edge/LiteRT",
+      "commit_sha": "88931f4ceb49669f011dccb87ffd429c9d87c2db",
+      "commit_short": "88931f4",
+      "commit_date_on_page": "2026-12-18",
+      "latest_release_tag": "v2.5.0",
+      "readme_path": "README.md",
+      "path": "captures/github-LiteRT.md",
+      "sha256": "5a5955bab5f59e80807c74e5298fb95cf64d91f73b0438c962ef318b2ce9873e",
+      "locator": "Latest commit heading; README heading LiteRT; LiteRT-CLI setup fenced block"
+    },
+    {
+      "capture_id": "cap4",
+      "url": "https://github.com/google-ai-edge/mediapipe",
+      "kind": "repository",
+      "status_code": 200,
+      "owner_repo": "google-ai-edge/mediapipe",
+      "commit_sha": "e9957c0b93ea2f98182e7d885eef74f4cd03fd91",
+      "commit_short": "e9957c0",
+      "commit_date_on_page": "2026-12-18",
+      "latest_release_tag": "v1.5.0",
+      "default_branch_on_page": "master",
+      "readme_path": "README.md",
+      "path": "captures/github-mediapipe.md",
+      "sha256": "03360247bca44b8309c4d39e0f2ed20a1a1260b2cc646a6bc8a4149d3dadc0b7",
+      "locator": "Latest commit heading; README Get started heading"
+    },
+    {
+      "capture_id": "cap5",
+      "url": "https://github.com/google-ai-edge/gallery",
+      "kind": "demonstration",
+      "status_code": 200,
+      "owner_repo": "google-ai-edge/gallery",
+      "commit_sha": "8f9a716bf518fd67a0dc288293e71fbc55cdb625",
+      "commit_short": "8f9a716",
+      "commit_date_on_page": "2026-12-18",
+      "latest_release_tag": "1.0.25",
+      "readme_path": "README.md",
+      "path": "captures/github-gallery.md",
+      "sha256": "2d3741cf88d5fcab2e69ca81736d21427143e0f3ce9a39d01c2e099fa0f832bd",
+      "locator": "Latest commit heading; README heading Google AI Edge Gallery; Get Started in Minutes"
+    },
+    {
+      "capture_id": "cap6",
+      "url": "https://developers.google.com/edge/litert-lm",
+      "kind": "docs",
+      "status_code": 200,
+      "path": "captures/developers-litert-lm.md",
+      "sha256": "0f6b7cb9e0c599bcb1715d53920bd1941cce307b47a6d7e3d3f68bdaa642157a",
+      "locator": "Heading Run LLMs on-device with LiteRT-LM; What's New (v0.21.0); blog heading Supercharge Gemma 4 on-device inference with Multi-Token Prediction (MTP)"
+    },
+    {
+      "capture_id": "cap7",
+      "url": "https://github.com/google-ai-edge/ai-edge-quantizer",
+      "kind": "repository",
+      "status_code": 200,
+      "owner_repo": "google-ai-edge/ai-edge-quantizer",
+      "commit_sha": "0886c1af7d7d7dbd505a3e177f5f74e9bc0a5789",
+      "commit_short": "0886c1a",
+      "commit_date_on_page": "2026-10-30",
+      "latest_release_tag": "v0.10.1",
+      "readme_path": "README.md",
+      "path": "captures/github-ai-edge-quantizer.md",
+      "sha256": "d8109f65102676df9296197bd4b9a66ce8c6df87f1410c47d59dd727a09e04d6",
+      "locator": "Latest commit heading; README deprecation notice; Key Features Mixed-Precision Quantization"
+    },
+    {
+      "capture_id": "cap8",
+      "url": "https://ai.google.dev/edge/litert-lm/models/gemma-4",
+      "canonical_url": "https://developers.google.com/edge/litert-lm/models/gemma-4",
+      "kind": "docs",
+      "status_code": 200,
+      "path": "captures/ai-google-dev-gemma-4.md",
+      "sha256": "17d89b8eef73223147c77171ebca098f097f49589eee56f42f3f8e8af92eb120",
+      "locator": "Heading Multi-Token Prediction; Get Started fenced block; Performance Summary Gemma-4-E2B table"
+    },
+    {
+      "capture_id": "cap9",
+      "url": "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+      "kind": "demonstration",
+      "status_code": 200,
+      "path": "captures/youtube-hacEQHHhu2Q.md",
+      "sha256": "3c64899ca8df5a07e61c6f4357123518ea5ab2a3c677adffa972c3a94a5ed0be",
+      "locator": "Title heading; Uploaded at and Published at; Description fenced block; chapter timestamps. Transcript section was captured and is not quoted.",
+      "transcript_quoted": false
+    },
+    {
+      "capture_id": "cap10",
+      "url": "https://arxiv.org/abs/2408.00118",
+      "kind": "paper",
+      "status_code": 200,
+      "arxiv_id": "2408.00118",
+      "pdf_url": "https://arxiv.org/pdf/2408.00118",
+      "html_url": "https://arxiv.org/html/2408.00118v3",
+      "code_repository_named_by_paper": null,
+      "path": "captures/arxiv-2408.00118.md",
+      "sha256": "8ac06391e80540f85bcc1858a403f6b653f7f2859603df53a89ae3a158bc3cd1",
+      "locator": "Abstract page title, submission history, Abstract, View PDF"
+    },
+    {
+      "capture_id": "cap11",
+      "url": "https://arxiv.org/abs/2503.19786",
+      "kind": "paper",
+      "status_code": 200,
+      "arxiv_id": "2503.19786",
+      "pdf_url": "https://arxiv.org/pdf/2503.19786",
+      "html_url": "https://arxiv.org/html/2503.19786v1",
+      "code_repository_named_by_paper": null,
+      "path": "captures/arxiv-2503.19786.md",
+      "sha256": "1ff9a5146aaaabbdd2617e65a106301edb0f7f9804bfd9402e24107e296a67e6",
+      "locator": "Abstract page title, Submitted on 25 Mar 2025, Abstract, View PDF"
+    },
+    {
+      "capture_id": "cap12",
+      "url": "https://arxiv.org/html/2408.00118v3",
+      "kind": "paper_html",
+      "status_code": 200,
+      "arxiv_id": "2408.00118",
+      "named_by": "https://arxiv.org/abs/2408.00118",
+      "path": "captures/arxiv-html-2408.00118v3.md",
+      "sha256": "0f900cf3be950ff657d34a6f03c8b87cfd19d7b4c53de0aeaa320451fbc730ab",
+      "locator": "HTML title block Gemma Team Google DeepMind; Abstract; section 2 Model Architecture"
+    },
+    {
+      "capture_id": "cap13",
+      "url": "https://arxiv.org/html/2503.19786v1",
+      "kind": "paper_html",
+      "status_code": 200,
+      "arxiv_id": "2503.19786",
+      "named_by": "https://arxiv.org/abs/2503.19786",
+      "path": "captures/arxiv-html-2503.19786v1.md",
+      "sha256": "3f884501030cb5968e95362a766b6122d135cd691fdd1d42415a2da71de71147",
+      "locator": "HTML title block Gemma Team Google DeepMind; Abstract; section 2.3 Quantization Aware Training; Table 3"
+    }
+  ],
+  "urls_failed": [],
+  "name_separation": {
+    "google_ai_edge": "Printed Google AI Edge appears on the homepage, gallery README, and YouTube title/description. Heard AI edge team at Google was not equated by a captured page that uses the heard phrase.",
+    "google_deepmind": "Gemma 2 and Gemma 3 HTML title blocks print Google DeepMind. Google AI Edge pages do not print DeepMind. Google AI Edge was not equated to Google DeepMind.",
+    "lighter_tlm": "Printed LiteRT-LM appears on GitHub, docs, and the Google AI Edge homepage. No captured description or README prints lighter TLM. Heard lighter TLM was not equated.",
+    "lighter_t": "Printed LiteRT appears on GitHub and the homepage. Heard lighter t was not equated.",
+    "mediapipe": "Printed MediaPipe appears on GitHub and the homepage. Heard mediapipe was not equated by a page that uses the heard spelling.",
+    "ai_edge_gallery": "Printed Google AI Edge Gallery and AI Edge Gallery appear on the gallery README and homepage. Heard AI edge gallery was not equated by a page that uses the heard spelling.",
+    "e2b": "Printed Gemma-4-E2B and Gemma4-E2B appear on the Gemma 4 docs page. Heard E2B and two-billion-parameter model were not equated to printed Gemma 2B. The YouTube description prints 2 billion parameter Gemma.",
+    "mtp": "The Gemma 4 docs page prints Multi-Token Prediction (MTP). The LiteRT-LM README prints MTP drafter. The recording hearing of MTP was not independently expanded except by those printed pages using the acronym MTP.",
+    "dam_dram": "The YouTube chapter list prints DRAM cost. The YouTube description prints RAM. No captured page prints DAM. Heard DAM was not equated to printed DRAM.",
+    "raspberry_pi_capacity": "The YouTube description prints 6GB Raspberry Pi. The Gemma 4 table prints Raspberry Pi 5 16GB. Heard Raspberry Pi 36 gigabytes was not equated.",
+    "jetson": "The YouTube chapter list prints Jetson. No captured page prints Jetson RN Nano, Jets and Nano, or Jets Nano. Those hearings were not equated to Jetson Nano. No opened page prints Jetson Nano.",
+    "qualcomm": "The YouTube description prints Qualcomm NPU. Heard Qualcomm IoT board was not equated to printed Qualcomm IoT NPU."
+  },
+  "hunts": {
+    "repository": {
+      "status": "captured",
+      "owner_repos": [
+        "google-ai-edge/LiteRT-LM",
+        "google-ai-edge/LiteRT",
+        "google-ai-edge/mediapipe",
+        "google-ai-edge/gallery",
+        "google-ai-edge/ai-edge-quantizer"
+      ],
+      "commits": {
+        "google-ai-edge/LiteRT-LM": "79938c8c83b5375957100c4078da9b6a29692da6",
+        "google-ai-edge/LiteRT": "88931f4ceb49669f011dccb87ffd429c9d87c2db",
+        "google-ai-edge/mediapipe": "e9957c0b93ea2f98182e7d885eef74f4cd03fd91",
+        "google-ai-edge/gallery": "8f9a716bf518fd67a0dc288293e71fbc55cdb625",
+        "google-ai-edge/ai-edge-quantizer": "0886c1af7d7d7dbd505a3e177f5f74e9bc0a5789"
+      },
+      "reason": "Packet-lead GitHub URLs were opened. Heard lighter TLM, lighter t, and mediapipe were not equated to the printed repository names."
+    },
+    "paper": {
+      "status": "captured_existence",
+      "arxiv_ids": [
+        "2408.00118",
+        "2503.19786"
+      ],
+      "pdf_urls": [
+        "https://arxiv.org/pdf/2408.00118",
+        "https://arxiv.org/pdf/2503.19786"
+      ],
+      "code_repository_named_by_paper": null,
+      "reason": "Both packet abs pages were opened. Abstracts support existence. HTML method sections were read. Neither paper names a LiteRT or gallery code repository. Neither paper states mixed 2/4/8-bit quantization to about 2.9 bits per weight, 841 megabytes of weights, or the talk decode table."
+    },
+    "case_study": {
+      "status": "partial",
+      "supported": [
+        "LiteRT-LM README says the runtime powers on-device GenAI in Chrome, Chromebook Plus, and Pixel Watch.",
+        "Google AI Edge homepage names Live translation on Pixel, Dynamic backgrounds on Google Meet, and Creator effects on YouTube Shorts as on-device technology that powers Google's apps."
+      ],
+      "insufficient": [
+        "DAM or DRAM as the binding constraint on an opened docs or repository page",
+        "mixed 2/4/8-bit quantization to about 2.9 bits per weight",
+        "841 megabytes of weights",
+        "about two gigabytes of active RAM with KV cache",
+        "heard Raspberry Pi 36 gigabytes cost increase"
+      ]
+    },
+    "demonstration": {
+      "status": "partial",
+      "supported": [
+        "google-ai-edge/gallery README",
+        "YouTube watch page title, description, and chapters",
+        "Gemma 4 LiteRT-LM performance table including Raspberry Pi 5 16GB"
+      ],
+      "insufficient": [
+        "7.6 tokens per second decode on Raspberry Pi without MTP",
+        "Jetson-class maybe 24 tokens per second decode",
+        "Qualcomm IoT board almost 4,000 prefill and 31 decode"
+      ]
+    }
+  },
+  "insufficient": [
+    "heard_name_equation",
+    "dam_dram_binding_constraint_on_docs",
+    "mixed_2_4_8_bit_to_2_9_bits",
+    "841_megabytes_weights",
+    "two_gigabytes_active_ram_kv",
+    "raspberry_pi_7_6_decode",
+    "jetson_24_decode",
+    "qualcomm_4000_prefill_31_decode",
+    "paper_code_repository",
+    "talk_named_paper"
+  ]
+}

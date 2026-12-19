@@ -1,0 +1,42 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "taxonomy_version": "1.0.0",
+  "application_domains": ["robotics_embodied", "general_purpose"],
+  "continuity_gate": "intake/continuity.json exists; match_count 1; person_match_count 1; catalog-string match on printed Cormac Brick, Google against earlier row -TiET_K-E_g, organization cell Google, no ledger line and no committed bundle. This video's catalog cell is Google AI Edge. Those cells were not equated. Heard Corman was not equated to printed Cormac Brick.",
+  "dropped_facets": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "reason": "LiteRT, MediaPipe, and the gallery app are the runtime and trial surfaces for this inference talk. The primary category already covers serving and the tool stack. A separate platform team would repeat the same repositories."
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "reason": "The recording mentions function calling and agent skills as capabilities of small models. It does not describe an agent loop, planner, or harness. Exclusion assigns function-calling contracts to tools_protocols_integrations."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "inference_model_systems",
+      "question": "What do opened primary pages establish about serving small and tiny models on edge hardware in hacEQHHhu2Q: DRAM or DAM as the binding constraint, mixed 2/4/8-bit quantization to about 2.9 bits per weight, 841 megabytes of weights, about two gigabytes of active RAM with KV cache, decode speeds on Raspberry Pi, Jetson-class, and Qualcomm boards, MTP, and the heard lighter TLM / lighter t / mediapipe stack, without equating heard names to printed packet spellings unless a captured page does so?",
+      "entity_ids": ["e6", "e15", "e16", "e17", "e18", "e21", "e22", "e24", "e31", "e33", "e39", "e40", "e41"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do opened primary pages establish about the tiny-model playbook in hacEQHHhu2Q: Gemma 3 and function Gemma at 270 million parameters, synthetic data from 10,000 to 10 million samples, the mobile actions dataset, Laura adapters, and fine-tuning that can match a larger model on one task, without equating heard function Gemma or Laura to printed FunctionGemma or LoRA unless a captured page does so?",
+      "entity_ids": ["e7", "e21", "e23", "e25", "e27", "e30", "e32", "e34", "e38"],
+      "depends_on": []
+    },
+    {
+      "category_code": "multimodal_realtime_systems",
+      "question": "What do opened primary pages establish about voice, vision, and realtime edge interaction in hacEQHHhu2Q: ASR plus the mobile actions model for voice-to-function calling, Apple fast VLM at 0.5 billion parameters, Gemma 4 image token counts, the open doc mini v2 robot demo, and the iOS dictation app that uses two fine-tuned tiny Gemma models?",
+      "entity_ids": ["e2", "e26", "e27", "e28", "e35", "e36", "e37", "e42"],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What do opened primary pages establish about function calling on device in hacEQHHhu2Q: a mobile actions model that calls about 10 output functions at over 86 percent reliability, the open mobile actions dataset, and Chrome developer-preview summarization and proofreading APIs delivered with tiny models?",
+      "entity_ids": ["e13", "e14", "e25", "e27", "e32", "e37", "e38"],
+      "depends_on": []
+    }
+  ]
+}

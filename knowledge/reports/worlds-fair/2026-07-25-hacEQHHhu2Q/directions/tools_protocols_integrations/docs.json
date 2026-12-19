@@ -1,0 +1,561 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "category_code": "tools_protocols_integrations",
+  "run_id": "c0b19984-62b4-438f-80a8-de6c10bc4ec5",
+  "retrieved_at": "2026-12-19T02:46:00Z",
+  "quota_failed": true,
+  "quota_status": "Context7 MCP resolve-library-id returned Monthly quota exceeded for FunctionGemma, Chrome Summarizer API, and Chrome Proofreader API. CONTEXT7_API_KEY was set. The HTTPS API in knowledge/README.md was used. The key was not printed. HTTPS search and context returned HTTP 200 except FunctionGemma and functiongemma, which returned HTTP 404 no_libraries_found.",
+  "mcp": {
+    "resolve_library_id_called": true,
+    "query_docs_called": false,
+    "calls": [
+      {
+        "libraryName": "FunctionGemma",
+        "query": "FunctionGemma setup configuration and basic usage for function calling",
+        "result": "Monthly quota exceeded"
+      },
+      {
+        "libraryName": "Chrome Summarizer API",
+        "query": "Chrome Summarizer API get started setup and configuration",
+        "result": "Monthly quota exceeded"
+      },
+      {
+        "libraryName": "Chrome Proofreader API",
+        "query": "Chrome Proofreader API get started setup and configuration",
+        "result": "Monthly quota exceeded"
+      }
+    ]
+  },
+  "https_api_called": true,
+  "https_search_endpoint": "https://context7.com/api/v2/libs/search",
+  "https_context_endpoint": "https://context7.com/api/v2/context",
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. Context7 does not replace the official pages already captured.",
+  "library_ids": [
+    "/websites/developer_chrome_ai",
+    "/huggingface/transformers",
+    "/pytorch/pytorch",
+    "/websites/pytorch",
+    "/google-gemini/gemma-cookbook",
+    "/google-deepmind/gemma",
+    "/google-ai-edge/litert-lm",
+    "/unslothai/unsloth",
+    "/jax-ml/jax",
+    "/huggingface/transformers.js",
+    "/huggingface/trl",
+    "/vllm-project/vllm",
+    "/ollama/ollama",
+    "/keras-team/keras",
+    "/ml-explore/mlx",
+    "/ggml-org/llama.cpp",
+    "/lmstudio-ai/docs",
+    "/websites/developers_google_edge_litert",
+    "/websites/developers_google_edge_mediapipe",
+    "/huggingface/datasets",
+    "/safetensors/safetensors",
+    "/pandas-dev/pandas",
+    "/pola-rs/polars",
+    "/websites/nvidia_nemo-framework",
+    "/googleapis/python-aiplatform"
+  ],
+  "versions": {
+    "/websites/developer_chrome_ai": null,
+    "/huggingface/transformers": "blob/main; search listed v5.24.1 among versions; context did not name a release",
+    "/pytorch/pytorch": "blob/main; search listed v2.15.0 among versions; context did not name a release",
+    "/websites/pytorch": "2.14",
+    "/google-gemini/gemma-cookbook": null,
+    "/google-deepmind/gemma": null,
+    "/google-ai-edge/litert-lm": "blob/main; search listed v0.20.0 among versions; context did not name a release",
+    "/unslothai/unsloth": null,
+    "/jax-ml/jax": "blob/main; search listed jax-v0.12.1 among versions; context did not name a release",
+    "/huggingface/transformers.js": "blob/main; search listed 4.3.2 among versions; context did not name a release",
+    "/huggingface/trl": "blob/main; search listed v1.16.0 among versions; context did not name a release",
+    "/vllm-project/vllm": "blob/main; search listed v0.34.0 among versions; context did not name a release",
+    "/ollama/ollama": "blob/main; search listed v0.40.15 among versions; context did not name a release",
+    "/keras-team/keras": "blob/master; search listed v3.16.0 among versions; context did not name a release",
+    "/ml-explore/mlx": "blob/main; search listed v0.33.0 among versions; context did not name a release",
+    "/ggml-org/llama.cpp": "blob/master; search listed v1.1.0 among versions; context did not name a release",
+    "/lmstudio-ai/docs": null,
+    "/websites/developers_google_edge_litert": null,
+    "/websites/developers_google_edge_mediapipe": null,
+    "/huggingface/datasets": "blob/main; search listed 5.2.0 among versions; context did not name a release",
+    "/safetensors/safetensors": "blob/main; search listed v0.8.0 among versions; context did not name a release",
+    "/pandas-dev/pandas": "blob/main; search listed v3.0.6 among versions; context did not name a release",
+    "/pola-rs/polars": "blob/main; search listed py_1_32_3 among versions; context did not name a release",
+    "/websites/nvidia_nemo-framework": null,
+    "/googleapis/python-aiplatform": "blob/main; search listed v2.12.0 among versions; context did not name a release"
+  },
+  "libraries": [
+    {
+      "package": "FunctionGemma",
+      "named_by": "s4 FunctionGemma model card; s5 FunctionGemma blog; s3 collection FunctionGemma",
+      "library_id": null,
+      "query": "FunctionGemma setup configuration and basic usage for function calling",
+      "https_search_http_status": 404,
+      "https_search_error": "no_libraries_found",
+      "also_searched": ["functiongemma", "google/functiongemma-270m-it"],
+      "version": null,
+      "section": null,
+      "snippet_may_copy": false,
+      "note": "Context7 has no FunctionGemma library id. Search for google/functiongemma-270m-it returned unrelated libraries, which were not selected. Setup text stays on the captured model card Basic Usage section."
+    },
+    {
+      "package": "Chrome Summarizer API",
+      "named_by": "s6 Summarize with built-in AI; s8 Dive into the APIs Summarizer API",
+      "library_id": "/websites/developer_chrome_ai",
+      "library_title": "Chrome AI",
+      "query": "Summarizer API get started setup configuration Chrome 138",
+      "also_queried": "Summarizer API feature detection if Summarizer in self",
+      "version": null,
+      "version_note": "Search listed versions as an empty array. Context cites developer.chrome.com and does not name a Chrome AI docs release.",
+      "section": "Get started",
+      "section_source": "https://developer.chrome.com/docs/ai/summarizer-api",
+      "setup_excerpt": "The Summarizer API is available from Chrome 138 stable.\n\nRun feature detection to see if the browser supports the Summarizer API.",
+      "feature_detection_section": "Feature detection for Summarizer API",
+      "feature_detection_excerpt": "if ('Summarizer' in self) {\n  // The Summarizer API is supported.\n}",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup",
+      "also_returned_not_copied": [
+        {
+          "heading": "Summarizer.create()",
+          "reason": "API reference and options. Not the Get started setup section."
+        },
+        {
+          "heading": "Get or create a cached summarizer with speed preference",
+          "source": "https://developer.chrome.com/docs/ai/session-compacting",
+          "reason": "A different Chrome AI page. Not the captured Summarizer API Get started section."
+        }
+      ]
+    },
+    {
+      "package": "Chrome Proofreader API",
+      "named_by": "s7 The Proofreader API; s8 Dive into the APIs Proofreader API",
+      "library_id": "/websites/developer_chrome_ai",
+      "library_title": "Chrome AI",
+      "query": "Proofreader API get started origin trial localhost setup configuration",
+      "also_queried": "Proofreader API Get started Join the Proofreader API origin trial",
+      "version": null,
+      "version_note": "Search listed versions as an empty array. Context cites developer.chrome.com and does not name a Chrome AI docs release.",
+      "section": "Get started",
+      "section_source": "https://developer.chrome.com/docs/ai/proofreader-api",
+      "setup_excerpt": "Join the Proofreader API origin trial, running in Chrome 141 to 145.",
+      "localhost_section": "Get started > Add support to localhost",
+      "localhost_excerpt": "All of the built-in AI APIs are available on `localhost` in Chrome. Set the following flag to **Enabled**:\n\n- `chrome://flags/#proofreader-api`\n\nThen click **Relaunch** or restart Chrome.",
+      "origin_trial_section": "Get started > Sign up for the origin trial",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup",
+      "also_returned_not_copied": [
+        {
+          "heading": "Create a Proofreader object with create()",
+          "reason": "The returned console.log template is missing string quotes. Not treated as copyable setup text."
+        }
+      ],
+      "search_note": "HTTPS search for Chrome Proofreader API ranked Chrome Extensions API Reference first and did not list /websites/developer_chrome_ai. That Chrome AI id was selected from the Chrome Summarizer API and Chrome AI searches, which name built-in browser capabilities. Extensions library ids were not queried."
+    },
+    {
+      "package": "built-in AI",
+      "named_by": "s8 Built-in AI; s6 Summarize with built-in AI; s7 built-in AI",
+      "library_id": "/websites/developer_chrome_ai",
+      "library_title": "Chrome AI",
+      "query": "Built-in AI setup configuration Gemini Nano preview program origin trials",
+      "version": null,
+      "version_note": "Search listed versions as an empty array.",
+      "section": "Start building",
+      "section_source": "https://developer.chrome.com/docs/ai/get-started",
+      "setup_excerpt": "There are several built-in AI APIs available at different stages of development. Some are in Chrome stable, some are available participants of origin trials, and others are only available to Early Preview Program participants.\n\nEach API has its own set of instructions to get started and download the model, both for local prototyping and in production environments with the origin trials.",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup",
+      "not_selected": {
+        "id": "/websites/built-in-ai_dev",
+        "title": "Built-in AI",
+        "reason": "HTTPS search for libraryName built-in AI returned this id. The description is a unified library bridging Transformers.js, WebLLM, and the Prompt API. That is a different product from Chrome built-in AI. query-docs was not called for this id."
+      }
+    },
+    {
+      "package": "transformers",
+      "named_by": "s4 Basic Usage pip install transformers and Hugging Face Transformers library; s5 Hugging Face Transformers",
+      "library_id": "/huggingface/transformers",
+      "query": "pip install transformers setup configuration",
+      "also_queried": "Installation guide pip install transformers",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v5.24.1. Captures named no transformers version. Context cites blob/main and does not name a release.",
+      "section": "Install CPU-only PyTorch and Transformers",
+      "section_source": "https://github.com/huggingface/transformers/blob/main/docs/source/en/installation.md",
+      "setup_excerpt": "uv pip install torch --index-url https://download.pytorch.org/whl/cpu\nuv pip install transformers",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup",
+      "also_returned_not_copied": [
+        {
+          "heading": "Install transformers library",
+          "source": "https://github.com/huggingface/transformers/blob/main/docs/source/en/model_doc/bitnet.md",
+          "excerpt": "pip install transformers",
+          "reason": "BitNet model-doc prerequisite. The official Installation guide section is the cited setup locator."
+        }
+      ],
+      "search_note": "libraryName transformers selected /huggingface/transformers. libraryName Hugging Face Transformers did not return that id in the top results; those other ids were not queried."
+    },
+    {
+      "package": "torch",
+      "named_by": "s4 Basic Usage pip install torch",
+      "library_id": "/pytorch/pytorch",
+      "also_resolved": "/websites/pytorch",
+      "query": "pip install torch setup configuration",
+      "also_queried": "Get Started locally pip3 install torch",
+      "version": "blob/main",
+      "version_note": "Search for torch returned /torch/torch7, which is a different library and was not queried. Search for PyTorch selected /pytorch/pytorch. /websites/pytorch context cited docs 2.14. Captures named no torch version.",
+      "section": "Installation > Binaries",
+      "section_source": "https://github.com/pytorch/pytorch/blob/main/README.md",
+      "setup_excerpt": "Commands to install binaries via Conda or pip wheels are on our website: https://pytorch.org/get-started/locally/",
+      "snippet_may_copy": false,
+      "note": "Context7 did not return the captured pip install torch line. /pytorch/pytorch returned source-build editable installs. /websites/pytorch returned Intel GPU XPU wheels, not the generic get-started command. A snippet may not copy pip install torch from Context7."
+    },
+    {
+      "package": "Gemma Cookbook",
+      "named_by": "s4 and s5 named github.com/google-gemini/gemma-cookbook FunctionGemma notebook URL. The extractor did not open that URL.",
+      "library_id": "/google-gemini/gemma-cookbook",
+      "query": "FunctionGemma mobile actions fine-tune setup",
+      "also_queried": "Set up the Colab environment FunctionGemma install",
+      "version": null,
+      "version_note": "Search listed versions as an empty array. Context cites blob/main and does not name a commit.",
+      "section": "Install PyTorch and transformers libraries",
+      "section_source": "https://github.com/google-gemini/gemma-cookbook/blob/main/docs/functiongemma/function-calling-with-hf.ipynb",
+      "setup_excerpt": "!pip install torch\n\n!pip install transformers",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup",
+      "also_returned": [
+        {
+          "heading": "Fine-tune FunctionGemma 270M for Mobile Actions",
+          "source": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/[FunctionGemma]Finetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+          "reason": "Notebook overview naming TRL and .litertlm conversion. Not an install block."
+        },
+        {
+          "heading": "Setup",
+          "source": "https://github.com/google-gemini/gemma-cookbook/blob/main/docs/functiongemma/function-calling-with-hf.ipynb",
+          "reason": "License acknowledgement and Hugging Face access token steps. Token values were not copied."
+        }
+      ],
+      "note": "The capture named google-gemini/gemma-cookbook. Search also returned /google-gemma/cookbook. That other id was not queried. Context7 is a docs locator. It does not replace opening the named notebook."
+    },
+    {
+      "package": "Gemma",
+      "named_by": "s4 Built on the Gemma 3 270M model; s5 Gemma 3 270M",
+      "library_id": "/google-deepmind/gemma",
+      "query": "FunctionGemma setup configuration basic usage",
+      "version": null,
+      "section": null,
+      "snippet_may_copy": false,
+      "note": "Context returned T5Gemma Basic Usage and gemma package install for other Gemma work. No returned section is FunctionGemma setup. A snippet may not be copied for FunctionGemma from this library."
+    },
+    {
+      "package": "LiteRT-LM",
+      "named_by": "s5 deploy using LiteRT-LM",
+      "library_id": "/google-ai-edge/litert-lm",
+      "query": "LiteRT-LM install setup configuration",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v0.20.0. Captures named no LiteRT-LM version. One returned notebook pins litert-lm>=0.20.1. Another FunctionGemma notebook pins litert-lm>=0.1.3. Those pins were not equated.",
+      "section": "Install litert-lm CLI and dependencies",
+      "section_source": "https://github.com/google-ai-edge/litert-lm/blob/main/colabs/FunctionGemma_270M_TorchTPU_CLI_and_Web.ipynb",
+      "setup_excerpt": "!pip install -q --no-warn-conflicts \"litert-lm>=0.1.3\" huggingface_hub openai requests\n!litert-lm --version",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "Unsloth",
+      "named_by": "s5 fine-tune with Unsloth",
+      "library_id": "/unslothai/unsloth",
+      "query": "Unsloth install setup configuration",
+      "version": null,
+      "version_note": "Search listed versions as an empty array. Context cites blob/main.",
+      "section": "Install via curl script (macOS, Linux, WSL)",
+      "section_source": "https://github.com/unslothai/unsloth/blob/main/README.md",
+      "setup_excerpt": "curl -fsSL https://unsloth.ai/install.sh | sh",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "JAX",
+      "named_by": "s4 Training was done using JAX and github.com/jax-ml/jax",
+      "library_id": "/jax-ml/jax",
+      "query": "JAX install setup configuration",
+      "version": "blob/main",
+      "version_note": "Search listed versions including jax-v0.12.1. Captures named no JAX version. Context cites blob/main.",
+      "section": "Installation",
+      "section_source": "https://github.com/jax-ml/jax/blob/main/docs/installation.md",
+      "setup_excerpt": "CPU-only (Linux/macOS/Windows): pip install -U jax\nGPU (NVIDIA, CUDA 13): pip install -U \"jax[cuda13]\"",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "Transformers.js",
+      "named_by": "s5 FunctionGemma and Transformers.js; s8 libraries like MediaPipe, LiteRT, and Transformers.js",
+      "library_id": "/huggingface/transformers.js",
+      "query": "Transformers.js install setup configuration",
+      "version": "blob/main",
+      "version_note": "Search listed versions including 4.3.2. Captures named no Transformers.js version. Context cites blob/main.",
+      "section": "Install Transformers.js with npm",
+      "section_source": "https://github.com/huggingface/transformers.js/blob/main/packages/transformers/docs/source/tutorials/react.md",
+      "setup_excerpt": "npm install @huggingface/transformers",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "TRL",
+      "named_by": "s4 HF Jobs prompt Use HF Jobs and TRL to fine-tune",
+      "library_id": "/huggingface/trl",
+      "query": "TRL install setup configuration",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v1.16.0. Captures named no TRL version. Context cites blob/main.",
+      "section": "Installation",
+      "section_source": "https://github.com/huggingface/trl/blob/main/README.md",
+      "setup_excerpt": "pip install trl",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "vLLM",
+      "named_by": "s5 deploy using vLLM",
+      "library_id": "/vllm-project/vllm",
+      "query": "vLLM install setup configuration",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v0.34.0. Captures named no vLLM version. Context cites blob/main.",
+      "section": "Install vLLM with uv and download kernels",
+      "section_source": "https://github.com/vllm-project/vllm/blob/main/docs/getting_started/installation/gpu.cuda.inc.md",
+      "setup_excerpt": "uv pip install vllm --torch-backend=auto\nvllm download-kernels",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "Ollama",
+      "named_by": "s5 deploy using Ollama",
+      "library_id": "/ollama/ollama",
+      "query": "Ollama install setup configuration",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v0.40.15. Captures named no Ollama version. Context cites blob/main.",
+      "section": "Linux > Install",
+      "section_source": "https://github.com/ollama/ollama/blob/main/docs/linux.mdx",
+      "setup_excerpt": "curl -fsSL https://ollama.com/install.sh | sh",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "Keras",
+      "named_by": "s5 fine-tune with Keras",
+      "library_id": "/keras-team/keras",
+      "query": "Keras install setup configuration",
+      "version": "blob/master",
+      "version_note": "Search listed versions including v3.16.0. Captures named no Keras version. Context cites blob/master. KerasHub was not selected.",
+      "section": "Install Keras with pip",
+      "section_source": "https://github.com/keras-team/keras/blob/master/README.md",
+      "setup_excerpt": "pip install keras --upgrade",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "MLX",
+      "named_by": "s5 deploy using MLX",
+      "library_id": "/ml-explore/mlx",
+      "query": "MLX install setup configuration",
+      "also_queried": "pip install mlx setup",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v0.33.0. Captures named no MLX version. Context cites blob/main.",
+      "section": "MLX > Installation",
+      "section_source": "https://github.com/ml-explore/mlx/blob/main/README.md",
+      "setup_excerpt": "pip install mlx",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "Llama.cpp",
+      "named_by": "s5 Llama.cpp; s4 Use with llama.cpp",
+      "library_id": "/ggml-org/llama.cpp",
+      "query": "llama.cpp install setup configuration",
+      "version": "blob/master",
+      "version_note": "Search listed versions including v1.1.0. Captures named no llama.cpp version. Context cites blob/master.",
+      "section": "Install llama.cpp on macOS and Linux using Homebrew",
+      "section_source": "https://github.com/ggml-org/llama.cpp/blob/master/docs/install.md",
+      "setup_excerpt": "brew install llama.cpp",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "LM Studio",
+      "named_by": "s5 LM Studio; s4 Use with LM Studio",
+      "library_id": "/lmstudio-ai/docs",
+      "query": "LM Studio install setup configuration",
+      "version": null,
+      "version_note": "Search listed versions as an empty array. Context cites blob/main.",
+      "section": "Get started with LM Studio > Getting up and running",
+      "section_source": "https://github.com/lmstudio-ai/docs/blob/main/0_app/1_basics/index.mdx",
+      "setup_excerpt": "First, install the latest version of LM Studio.",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "LiteRT",
+      "named_by": "s4 LiteRT XNNPACK delegate; s8 LiteRT",
+      "library_id": "/websites/developers_google_edge_litert",
+      "query": "LiteRT install setup configuration",
+      "version": null,
+      "version_note": "Search listed versions as an empty array for the developers.google.com LiteRT docs. /google-ai-edge/litert listed versions including v2.5.0 and was not queried.",
+      "section": "Install LiteRT Runtime Python package",
+      "section_source": "https://developers.google.com/edge/litert",
+      "setup_excerpt": "pip install ai-edge-litert",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "MediaPipe",
+      "named_by": "s8 libraries like MediaPipe, LiteRT, and Transformers.js",
+      "library_id": "/websites/developers_google_edge_mediapipe",
+      "query": "MediaPipe install setup configuration",
+      "version": null,
+      "version_note": "Search listed versions as an empty array for the developers.google.com MediaPipe docs.",
+      "section": "Setup guide for Python > Developer environment setup",
+      "section_source": "https://developers.google.com/edge/mediapipe/solutions/setup_python",
+      "setup_excerpt": "python3 -m venv mp_env\nsource mp_env/bin/activate  # On Windows: mp_env\\Scripts\\activate\npython -m pip install --upgrade pip\npython -m pip install mediapipe",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "Datasets",
+      "named_by": "s3 Libraries: Datasets",
+      "library_id": "/huggingface/datasets",
+      "query": "Hugging Face Datasets install load_dataset setup",
+      "also_queried": "Installation pip install datasets",
+      "version": "blob/main",
+      "version_note": "Search listed versions including 5.2.0. Captures named no datasets version. Context cites blob/main.",
+      "section": "Installation > With pip",
+      "section_source": "https://github.com/huggingface/datasets/blob/main/README.md",
+      "setup_excerpt": "pip install datasets",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "Safetensors",
+      "named_by": "s4 model card library tag Safetensors",
+      "library_id": "/safetensors/safetensors",
+      "query": "safetensors install setup",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v0.8.0. Captures named no safetensors version.",
+      "section": "Install safetensors with pip",
+      "section_source": "https://github.com/safetensors/safetensors/blob/main/bindings/python/README.md",
+      "setup_excerpt": "pip install safetensors",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "pandas",
+      "named_by": "s3 Libraries: pandas",
+      "library_id": "/pandas-dev/pandas",
+      "query": "pandas install setup",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v3.0.6. Captures named no pandas version.",
+      "section": "Install pandas with pip",
+      "section_source": "https://github.com/pandas-dev/pandas/blob/main/doc/source/getting_started/index.rst",
+      "setup_excerpt": "pip install pandas",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "Polars",
+      "named_by": "s3 Libraries: Polars",
+      "library_id": "/pola-rs/polars",
+      "query": "Polars install setup",
+      "version": "blob/main",
+      "version_note": "Search listed versions including py_1_32_3. Captures named no Polars version.",
+      "section": "Install Polars for Python",
+      "section_source": "https://github.com/pola-rs/polars/blob/main/docs/source/user-guide/installation.md",
+      "setup_excerpt": "pip install polars",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "package": "NVIDIA NeMo",
+      "named_by": "s5 fine-tune with NVIDIA NeMo and NVIDIA-NeMo/Automodel",
+      "library_id": "/websites/nvidia_nemo-framework",
+      "query": "NVIDIA NeMo fine-tune setup configuration",
+      "version": null,
+      "section": null,
+      "snippet_may_copy": false,
+      "note": "Search for NVIDIA NeMo and NVIDIA NeMo Automodel did not return an Automodel library id. /websites/nvidia_nemo-framework was queried. Returned sections configure Llama 3 8B fine-tuning, not FunctionGemma or Automodel setup. A snippet may not be copied."
+    },
+    {
+      "package": "Vertex AI",
+      "named_by": "s4 FunctionGemma on Vertex Model Garden; s5 Vertex AI",
+      "library_id": "/googleapis/python-aiplatform",
+      "query": "Vertex AI setup configuration",
+      "version": "blob/main",
+      "version_note": "Search listed versions including v2.12.0. Captures named no Vertex AI SDK version.",
+      "section": null,
+      "snippet_may_copy": false,
+      "note": "Returned sections initialize the Vertex AI SDK. They are not FunctionGemma Model Garden setup. A snippet may not be copied for this direction."
+    }
+  ],
+  "no_library_found": [
+    {
+      "name": "FunctionGemma",
+      "http_status": 404,
+      "error": "no_libraries_found"
+    },
+    {
+      "name": "functiongemma",
+      "http_status": 404,
+      "error": "no_libraries_found"
+    },
+    {
+      "name": "google/mobile-actions",
+      "reason": "Search returned Gradle Actions and GitHub Actions. Those are different libraries and were not selected."
+    },
+    {
+      "name": "Gemini Nano",
+      "reason": "Search returned Nano Banana Gemini CLI and Veo quickstart libraries. Those are different products and were not selected."
+    },
+    {
+      "name": "Google AI Edge Gallery",
+      "reason": "Search returned unrelated Generative AI and Flutter Edge AI libraries. Those were not selected. s9 named github.com/google-ai-edge/gallery."
+    },
+    {
+      "name": "text-generation-inference",
+      "reason": "Search did not return a Text Generation Inference library id."
+    },
+    {
+      "name": "NVIDIA NeMo Automodel",
+      "reason": "Search returned NeMo Framework, NeMo, NeMo Microservices, Curator, and Agent Toolkit. No Automodel library id."
+    }
+  ],
+  "named_not_selected": [
+    {
+      "id": "/torch/torch7",
+      "reason": "Returned for libraryName torch. Different from pip install torch on the FunctionGemma model card."
+    },
+    {
+      "id": "/websites/built-in-ai_dev",
+      "reason": "Returned for libraryName built-in AI. Different from Chrome built-in AI."
+    },
+    {
+      "id": "/websites/developer_chrome_extensions_reference_api",
+      "reason": "Returned for Chrome Proofreader API. Extensions API reference, not the captured Proofreader API docs."
+    },
+    {
+      "id": "/keras-team/keras-hub",
+      "reason": "Returned for Keras. Captures named Keras, not KerasHub."
+    },
+    {
+      "id": "/google-gemma/cookbook",
+      "reason": "Returned for Gemma Cookbook. Captures named google-gemini/gemma-cookbook."
+    }
+  ],
+  "captures_checked": [
+    "directions/tools_protocols_integrations/captures.json",
+    "directions/tools_protocols_integrations/sources.jsonl",
+    "directions/tools_protocols_integrations/captures/hf-dataset-mobile-actions.md",
+    "directions/tools_protocols_integrations/captures/hf-model-functiongemma-270m-it.md",
+    "directions/tools_protocols_integrations/captures/blog-functiongemma.md",
+    "directions/tools_protocols_integrations/captures/chrome-summarizer-api.md",
+    "directions/tools_protocols_integrations/captures/chrome-proofreader-api.md",
+    "directions/tools_protocols_integrations/captures/chrome-built-in.md",
+    "directions/tools_protocols_integrations/captures/youtube-hacEQHHhu2Q.md"
+  ]
+}

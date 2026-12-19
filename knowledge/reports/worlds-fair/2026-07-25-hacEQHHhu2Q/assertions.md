@@ -1,0 +1,29 @@
+# Assertions — hacEQHHhu2Q
+
+- `c1` is `asserted` from the private transcript locator. Transcript text is not copied.
+- `c2` is `asserted` from the YouTube title and dates.
+- `c3` is `asserted` from the talk page and speaker page. Printed names were not equated to heard names.
+- `c4` is `asserted` from the catalog and queue. Storage time is not a publication date.
+- `c5` is `asserted` from continuity.json and the catalog.
+- `c6` and `c7` are `asserted` from the YouTube description and chapters.
+- `c8` is `provisional` because the 2.9-bit mix and 841 MB figure are on the talk-page essay and slides, not on a vendor docs page opened in this run.
+- `c9` is `provisional` because the decode table is a talk-page slide and essay, and the printed device names were not equated to heard names.
+- `c10` through `c19` are `asserted` from opened vendor, repository, model-card, and blog pages.
+- `c20` is `contested`: the YouTube description and recording say over 86 percent; the FunctionGemma card and blog say 85 percent after fine-tuning.
+- `c21` is `asserted` from the dataset card.
+- `c22` is `contested`: the recording and description say about 10 or ten actions; the dataset viewer shows tools list lengths of 7.
+- `c23` is `provisional` because the 10k–10M synthetic range is on the talk page, not on the dataset card.
+- `c24` is `provisional` because Eloquent is named on the talk page and speaker page, not in the YouTube description.
+- `c25` is `provisional` because Open Duck Mini v2 and Xavier are talk-page printings, and no robot repository was opened.
+- `c26` and `c27` are `asserted` from the FastVLM card, repository, and arXiv abstract. The Hub 0.8B size was not equated to the talk's 0.5B wording.
+- `c28` is `asserted` from the Chrome docs. Those pages do not establish the recording's tiny-model developer-preview claim.
+- `c29` and `c30` are `asserted` from the Gemma arXiv pages. The recording names no paper.
+- `c31` is `asserted` from the archived cookbook notebook and the redirected fine-tuning tutorial.
+- `c32` is `asserted` as a name-separation claim.
+- `c33` is `insufficient` for vendor-docs support of 2.9 bits and 841 MB.
+- `c34` is `provisional` because image token counts are on the talk page and not on the opened Gemma 4 product pages.
+- `c35` is `insufficient`: no customer case study was found.
+- `c36` is `asserted` from the earlier video's printed title and date.
+- `c37` is `asserted` as a tooling note.
+- `c38` and `c39` are `asserted` from copied setup blocks.
+- `c40` is `insufficient`: Genet remains unresolved.

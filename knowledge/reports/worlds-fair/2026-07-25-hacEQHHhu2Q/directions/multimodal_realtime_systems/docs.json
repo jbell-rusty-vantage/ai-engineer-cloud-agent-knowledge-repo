@@ -1,0 +1,415 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "category_code": "multimodal_realtime_systems",
+  "run_id": "c0b19984-62b4-438f-80a8-de6c10bc4ec5",
+  "retrieved_at": "2026-12-19T02:44:55Z",
+  "quota_failed": true,
+  "quota_mcp": "Monthly quota exceeded",
+  "https_api_called": true,
+  "https_api_key_present": true,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "captures_checked": [
+    "directions/multimodal_realtime_systems/captures.json",
+    "directions/multimodal_realtime_systems/sources.jsonl",
+    "directions/multimodal_realtime_systems/captures/youtube-hacEQHHhu2Q.json",
+    "directions/multimodal_realtime_systems/captures/huggingface-google-mobile-actions.md",
+    "directions/multimodal_realtime_systems/captures/github-google-ai-edge-gallery-readme.md",
+    "directions/multimodal_realtime_systems/captures/github-google-ai-edge-gallery-commit.json",
+    "directions/multimodal_realtime_systems/captures/chrome-summarizer-api.md",
+    "directions/multimodal_realtime_systems/captures/chrome-proofreader-api.md",
+    "directions/multimodal_realtime_systems/captures/deepmind-gemma-4.md",
+    "directions/multimodal_realtime_systems/captures/google-ai-edge-litert-lm-gemma-4.md"
+  ],
+  "packages_named_by_captures": [
+    "Chrome Summarizer API",
+    "Chrome Proofreader API",
+    "Chrome built-in AI",
+    "Google AI Edge Gallery",
+    "Gemma 4",
+    "LiteRT-LM",
+    "litert-lm",
+    "LiteRT",
+    "litert-torch-nightly",
+    "FunctionGemma 270M"
+  ],
+  "not_queried": [
+    {
+      "name": "Apple FastVLM",
+      "reason": "captures.json apple_fastvlm_url is null. No capture named Apple FastVLM. No library id was invented."
+    },
+    {
+      "name": "Hugging Face Datasets, pandas, Polars",
+      "reason": "The google/mobile-actions page lists those Hugging Face library tags. They are not the packages this direction's captures used for setup."
+    }
+  ],
+  "libraries": [
+    {
+      "package": "Chrome built-in AI",
+      "named_as": ["Summarizer API", "Proofreader API", "built-in AI"],
+      "library_id": "/websites/developer_chrome_ai",
+      "title": "Chrome AI",
+      "versions": [],
+      "version": null,
+      "version_described": "The docs-site library lists no versions. The Summarizer Get started section says the API is available from Chrome 138 stable. That is a browser version, not a Context7 library release.",
+      "branch": "_contextdev_",
+      "lastUpdateDate": "2026-12-09T12:57:13.364Z",
+      "queries": [
+        {
+          "query": "Summarizer API Get started Chrome 138 feature detection Summarizer.availability model download",
+          "section": "Get started",
+          "locator": "https://developer.chrome.com/docs/ai/summarizer-api",
+          "excerpt": "The Summarizer API is available from Chrome 138 stable.\n\nRun feature detection to see if the browser supports the Summarizer API.",
+          "snippet_may_copy": true,
+          "kind": "setup"
+        },
+        {
+          "query": "Summarizer API Get started Chrome 138 feature detection Summarizer.availability model download",
+          "section": "Feature detection for Summarizer API",
+          "locator": "https://developer.chrome.com/docs/ai/summarizer-api",
+          "excerpt": "if ('Summarizer' in self) {\n  // The Summarizer API is supported.\n}",
+          "snippet_may_copy": true,
+          "kind": "code"
+        },
+        {
+          "query": "Summarizer API Get started Chrome 138 feature detection Summarizer.availability model download",
+          "section": "Check Summarizer model availability",
+          "locator": "https://developer.chrome.com/docs/ai/summarizer-api",
+          "excerpt": "const availability = await Summarizer.availability();",
+          "snippet_may_copy": true,
+          "kind": "configuration"
+        },
+        {
+          "query": "Summarizer API get started Summarizer.create availability hardware requirements",
+          "section": "Initialize Summarizer with options and availability check",
+          "locator": "https://developer.chrome.com/docs/ai/summarizer-api",
+          "excerpt": "const options = {\n  sharedContext: 'This is a scientific article',\n  type: 'key-points',\n  format: 'markdown',\n  length: 'medium',\n  monitor(m) {\n    m.addEventListener('downloadprogress', (e) => {\n      console.log(`Downloaded ${e.loaded * 100}%`);\n    });\n  }\n};\n\nconst availability = await Summarizer.availability();\nif (availability === 'unavailable') {\n  // The Summarizer API isn't usable.\n  return;\n}\n\n// Check for user activation before creating the summarizer\nif (navigator.userActivation.isActive) {\n  const summarizer = await Summarizer.create(options);\n}",
+          "snippet_may_copy": true,
+          "kind": "configuration"
+        },
+        {
+          "query": "Summarizer API batch summarization summarizeStreaming",
+          "section": "Batch summarization with summarize()",
+          "locator": "https://developer.chrome.com/docs/ai/summarizer-api",
+          "excerpt": "const longText = document.querySelector('article').innerHTML;\nconst summary = await summarizer.summarize(longText, {\n  context: 'This article is intended for a tech-savvy audience.',\n});",
+          "snippet_may_copy": true,
+          "kind": "code"
+        },
+        {
+          "query": "Proofreader API localhost chrome://flags/#proofreader-api availability downloadable",
+          "section": "Get started > Add support to localhost",
+          "locator": "https://developer.chrome.com/docs/ai/proofreader-api",
+          "excerpt": "All of the built-in AI APIs are available on `localhost` in Chrome. Set the following flag to Enabled:\n\n- `chrome://flags/#proofreader-api`\n\nThen click Relaunch or restart Chrome.",
+          "snippet_may_copy": true,
+          "kind": "setup"
+        },
+        {
+          "query": "Proofreader API get started origin trial Proofreader.create proofread",
+          "section": "Get started > Sign up for the origin trial",
+          "locator": "https://developer.chrome.com/docs/ai/proofreader-api",
+          "excerpt": "To start using the Proofreader API, follow these steps:\n\n1. Go to the Proofreader API origin trial.\n2. Click Register and fill out the form. In the Web origin field, provide your origin or extension ID, `chrome-extension://YOUR_EXTENSION_ID`.\n3. To submit, click Register.\n4. Copy the token provided, and add it to every participating web page on your origin or include it in your Extension manifest.\n5. Start using the Proofreader API.",
+          "snippet_may_copy": true,
+          "kind": "setup"
+        },
+        {
+          "query": "Proofreader API get started origin trial Proofreader.create proofread",
+          "section": "Create a Proofreader object with create()",
+          "locator": "https://developer.chrome.com/docs/ai/proofreader-api",
+          "excerpt": "const proofreader = await Proofreader.create({\n  expectedInputLanguages: [\"en\"],\n  monitor(m) {\n    m.addEventListener(\"downloadprogress\", e => {\n      console.log(Downloaded ${e.loaded * 100}%);\n    });\n  }\n};",
+          "snippet_may_copy": true,
+          "kind": "configuration",
+          "note": "Copied as printed. The sample is missing a closing parenthesis and uses an unquoted template string."
+        },
+        {
+          "query": "Proofreader API get started origin trial Proofreader.create proofread",
+          "section": "Start proofreading user text with proofread()",
+          "locator": "https://developer.chrome.com/docs/ai/proofreader-api",
+          "excerpt": "const proofreadResult = await proofreader.proofread(\n  'I seen him yesterday at the store, and he bought two loafs of bread.',\n);",
+          "snippet_may_copy": true,
+          "kind": "code"
+        }
+      ],
+      "not_selected": [
+        {
+          "id": "/websites/developer_chrome_extensions",
+          "reason": "Chrome Extensions docs. The captures named the Summarizer API and the Proofreader API."
+        },
+        {
+          "id": "/websites/developer_chrome",
+          "reason": "General Chrome for Developers docs. The Chrome AI docs site was queried instead."
+        },
+        {
+          "id": "/websites/built-in-ai_dev",
+          "reason": "A different Built-in AI library that bridges Transformers.js, WebLLM, and the Prompt API. Not the Chrome developer docs named by the captures."
+        }
+      ]
+    },
+    {
+      "package": "Google AI Edge Gallery",
+      "named_as": ["Google AI Edge Gallery", "AI Edge Gallery", "google-ai-edge/gallery"],
+      "library_id": null,
+      "title": null,
+      "versions": [],
+      "version": null,
+      "version_described": "No Context7 library id matched Google AI Edge Gallery or google-ai-edge/gallery. The gallery capture printed tag 1.0.25. That tag is from the GitHub page, not from Context7.",
+      "queries": [
+        {
+          "query": "AI Edge Gallery install and get started",
+          "libraryName": "Google AI Edge Gallery",
+          "result": "no matching library id"
+        },
+        {
+          "query": "Google AI Edge Gallery get started Android iOS",
+          "libraryName": "google-ai-edge/gallery",
+          "result": "no matching library id"
+        },
+        {
+          "query": "Google AI Edge Gallery install get started",
+          "libraryName": "AI Edge Gallery",
+          "result": "no matching library id"
+        }
+      ],
+      "setup_section_found": false,
+      "snippet_may_copy": false,
+      "not_selected": [
+        {
+          "id": "/flutter-team-archive/gallery",
+          "reason": "Flutter Gallery. Not Google AI Edge Gallery."
+        },
+        {
+          "id": "/microsoft/ai-dev-gallery",
+          "reason": "Microsoft AI Dev Gallery. Not Google AI Edge Gallery."
+        },
+        {
+          "id": "/denisovav/flutter_edge_ai",
+          "reason": "Third-party Flutter Edge AI. The capture named Google AI Edge Gallery."
+        }
+      ],
+      "note": "Gemma docs at /websites/gemma_ai returned a Try Gemma on your phone with AI Edge Gallery section that names the gallery app and links https://github.com/google-ai-edge/gallery. That section has no install command. Gallery setup stays on the captured README."
+    },
+    {
+      "package": "Gemma 4",
+      "named_as": ["Gemma 4", "Gemma4-E2B", "Gemma-4-E2B"],
+      "library_id": "/websites/gemma_ai",
+      "title": "Gemma",
+      "versions": [],
+      "version": null,
+      "version_described": "The Gemma docs site lists no versions. Returned sections do not name a Gemma 4 release tag.",
+      "branch": "_contextdev_",
+      "lastUpdateDate": "2026-12-17T21:13:25.338Z",
+      "queries": [
+        {
+          "query": "Gemma 4 E2B LiteRT-LM or Google AI Edge Gallery setup",
+          "section": "Run Gemma model from Hugging Face with litert-lm",
+          "locator": "https://gemma.ai/deployment/litert/",
+          "excerpt": "litert-lm run \\\n  --from-huggingface-repo=litert-community/gemma-4-E2B-it-litert-lm \\\n  gemma-4-E2B-it.litertlm \\\n  --prompt=\"What is the capital of France?\"",
+          "snippet_may_copy": true,
+          "kind": "code"
+        },
+        {
+          "query": "Gemma 4 E2B LiteRT-LM or Google AI Edge Gallery setup",
+          "section": "Export fine-tuned model to .litertlm with litert-torch",
+          "locator": "https://gemma.ai/deployment/litert/",
+          "excerpt": "uv tool install litert-torch-nightly\n\nlitert-torch export_hf \\\n  --model=google/gemma-4-E2B-it \\\n  --output_dir=/tmp/gemma4 \\\n  --externalize_embedder \\\n  --jinja_chat_template_override=litert-community/gemma-4-E2B-it-litert-lm",
+          "snippet_may_copy": true,
+          "kind": "setup",
+          "note": "This section prints --output_dir=/tmp/gemma4. The captured LiteRT-LM Gemma 4 page prints --output_dir=/tmp/gemma4_2b. Those paths were kept separate."
+        },
+        {
+          "query": "Gemma 4 setup get started install and run",
+          "section": "Install Python packages for Gemma 4 with Transformers",
+          "locator": "https://gemma.ai/get-started/capabilities/mtp/",
+          "excerpt": "# Install PyTorch & other libraries\npip install torch accelerate\n\n# Install the transformers library\npip install transformers",
+          "snippet_may_copy": true,
+          "kind": "setup"
+        },
+        {
+          "query": "Gemma 4 E2B LiteRT-LM or Google AI Edge Gallery setup",
+          "section": "Try Gemma on your phone with AI Edge Gallery",
+          "locator": "https://gemma.ai/deployment/ai-edge-gallery/",
+          "excerpt": "AI Edge Gallery is Google AI Edge's app for running open models directly on a phone or laptop. Every inference happens on the device — no network, no account, nothing leaves the hardware — which makes it the fastest way to see what Gemma 4 actually feels like on the device you carry.",
+          "snippet_may_copy": false,
+          "kind": "setup",
+          "note": "Describes the gallery app. No install command in this section."
+        }
+      ],
+      "also_queried": [
+        {
+          "library_id": "/google-deepmind/gemma",
+          "title": "Gemma",
+          "versions": [],
+          "version": null,
+          "query": "Gemma 4 setup install and inference",
+          "section": "Gemma > Installation",
+          "locator": "https://github.com/google-deepmind/gemma/blob/main/README.md",
+          "excerpt": "1.  Install JAX for CPU, GPU or TPU. Follow the instructions on the JAX website.\n1.  Run\n\n    ```sh\n    pip install gemma\n    ```",
+          "snippet_may_copy": true,
+          "kind": "setup",
+          "note": "Official Gemma JAX repository. Versions list empty. Source is blob/main. A later section Load Gemma 4 model and run multi-turn chat uses gm.nn.Gemma4_E2B() and CheckpointPath.GEMMA4_E2B_IT."
+        }
+      ],
+      "not_selected": [
+        {
+          "id": "/kessler/gemma-gem",
+          "reason": "Third-party browser assistant that runs Gemma 4. Not the Gemma docs named by the captures."
+        },
+        {
+          "id": "/websites/pub_dev_flutter_gemma",
+          "reason": "Flutter Gemma plugin. The captures did not name Flutter."
+        },
+        {
+          "id": "/google-gemini/gemma-cookbook",
+          "reason": "Cookbook repository. The official Gemma docs site was queried for setup."
+        }
+      ]
+    },
+    {
+      "package": "litert-lm",
+      "named_as": ["LiteRT-LM", "litert-lm"],
+      "library_id": "/google-ai-edge/litert-lm",
+      "title": "LiteRT-LM",
+      "versions": ["v0.19.0", "v0.17.1", "v0.16.1", "v0.12.0", "v0.14.0", "v0.18.1", "v0.20.0"],
+      "version": null,
+      "version_described": "Search listed v0.20.0 as the newest indexed tag. Unversioned queries cited blob/main. A query that requested v0.20.0 cited blob/v0.20.0. The captures did not name a LiteRT-LM release, so the unversioned main sections are the ones recorded here. A BUILD comment in the unversioned return says the README states 0.20.0 is the last release supporting Python 3.10 and that 0.21.0 requires Python >= 3.11. That 0.21.0 string was not an indexed version.",
+      "branch": "main",
+      "lastUpdateDate": "2026-12-13T00:10:52.965Z",
+      "queries": [
+        {
+          "query": "uv tool install litert-lm and litert-lm run Gemma 4 get started",
+          "section": "Install and run LiteRT-LM with uv",
+          "locator": "https://github.com/google-ai-edge/litert-lm/blob/main/README.md",
+          "excerpt": "uv tool install litert-lm\n\nlitert-lm run \\\n  --from-huggingface-repo=google/gemma-3n-E2B-it-litert-lm \\\n  gemma-3n-E2B-it-int4 \\\n  --prompt=\"What is the capital of France?\"",
+          "snippet_may_copy": true,
+          "kind": "setup",
+          "note": "This README Quick Try block uses a Gemma 3n E2B repo. It is not the captured Gemma 4 E2B Get Started command."
+        },
+        {
+          "query": "uv tool install litert-lm and litert-lm run Gemma 4 get started",
+          "section": "Run Gemma4-E4B with MTP using LiteRT-LM CLI",
+          "locator": "https://github.com/google-ai-edge/litert-lm/blob/main/README.md",
+          "excerpt": "litert-lm run  \\\n   --from-huggingface-repo=litert-community/gemma-4-E4B-it-litert-lm \\\n   gemma-4-E4B-it.litertlm \\\n   --backend=gpu \\\n   --speculative-decoding=on \\\n   --prompt=\"What is the capital of France?\"",
+          "snippet_may_copy": true,
+          "kind": "code"
+        },
+        {
+          "query": "Gemma 4 E2B litert-community/gemma-4-E2B-it-litert-lm litert-lm run get started",
+          "section": "Download Gemma 4 E2B model with hf_hub_download",
+          "locator": "https://github.com/google-ai-edge/litert-lm/blob/main/python/colabs/Getting Started with LiteRT-LM Python API.ipynb",
+          "excerpt": "from huggingface_hub import hf_hub_download\n\n# Download the model file using your authenticated session\nmodel_path = hf_hub_download(\n    repo_id=\"litert-community/gemma-4-E2B-it-litert-lm\",\n    filename=\"gemma-4-E2B-it.litertlm\",\n    local_dir=\".\",\n    local_dir_use_symlinks=False,\n)",
+          "snippet_may_copy": true,
+          "kind": "setup"
+        }
+      ],
+      "docs_site": {
+        "library_id": "/websites/developers_google_edge_litert",
+        "title": "LiteRT",
+        "versions": [],
+        "version": null,
+        "version_described": "The LiteRT docs site lists no versions. Returned sections cite developers.google.com pages and do not name a LiteRT-LM release.",
+        "queries": [
+          {
+            "query": "Gemma 4 LiteRT-LM get started uv tool install litert-lm",
+            "section": "Install litert-lm with uv",
+            "locator": "https://developers.google.com/edge/litert-lm/cli/installation",
+            "excerpt": "# Install to a persistent environment, with the supported python version.\nexport UV_PYTHON=3.14   # Optional, set the uv python version.\nuv tool install litert-lm",
+            "snippet_may_copy": true,
+            "kind": "setup"
+          },
+          {
+            "query": "Gemma 4 models Get Started Chat with Gemma4-E2B litert-lm run from-huggingface-repo gemma-4-E2B-it.litertlm",
+            "section": "Gemma 4 models > Get Started",
+            "locator": "https://developers.google.com/edge/litert-lm/models/gemma-4",
+            "excerpt": "Chat with Gemma4-E2B, hosted on the Hugging Face LiteRT Community.",
+            "snippet_may_copy": false,
+            "kind": "setup",
+            "note": "Context7 returned the Get Started heading and the hosted-model sentence. It did not return the uv tool install or litert-lm run code block from that page."
+          },
+          {
+            "query": "Gemma 4 models Get Started Chat with Gemma4-E2B litert-lm run from-huggingface-repo gemma-4-E2B-it.litertlm",
+            "section": "Run Gemma4 E2B model from Hugging Face (Linux/MacOS)",
+            "locator": "https://developers.google.com/edge/litert-lm/cli/usage",
+            "excerpt": "litert-lm run  \\\n  --from-huggingface-repo=litert-community/gemma-4-E2B-it-litert-lm \\\n  gemma-4-E2B-it.litertlm \\\n  --prompt=\"What is the capital of France?\"",
+            "snippet_may_copy": true,
+            "kind": "code"
+          }
+        ]
+      },
+      "not_selected": [
+        {
+          "id": "/john-rocky/swift-litert-lm",
+          "reason": "Third-party Swift LiteRT LM. The captures named LiteRT-LM."
+        },
+        {
+          "id": "/hung-yueh/react-native-litert-lm",
+          "reason": "Third-party React Native LiteRT LM. The captures did not name React Native."
+        },
+        {
+          "id": "/websites/deepwiki_google-ai-edge_litert-lm",
+          "reason": "DeepWiki mirror. The official LiteRT-LM repository and the Google Edge docs site were queried."
+        }
+      ]
+    },
+    {
+      "package": "LiteRT",
+      "named_as": ["LiteRT"],
+      "library_id": "/google-ai-edge/litert",
+      "title": "LiteRT",
+      "versions": ["v2.4.0", "v2.2.0", "v2.3.2", "v2.1.6", "v1.4.1", "v2.5.0"],
+      "version": null,
+      "version_described": "Search listed v2.5.0 among indexed tags. The unversioned setup query cited blob/main and did not name a release. The gallery capture named LiteRT and did not name a LiteRT version.",
+      "branch": "main",
+      "lastUpdateDate": "2026-11-19T14:23:15.149Z",
+      "queries": [
+        {
+          "query": "LiteRT setup install get started",
+          "section": "Quick setup for LiteRT-CLI",
+          "locator": "https://github.com/google-ai-edge/litert/blob/main/README.md",
+          "excerpt": "# 1. Create a virtual environment with Python 3.13.\n# TIP: If you hit dependency resolution errors, try:\n#   export UV_INDEX_URL=https://pypi.org/simple\nuv venv --clear --python=3.13 --seed\nsource .venv/bin/activate\n\n# 2. Install the package into the active virtual environment\nuv pip install litert-cli-nightly\n\n# 3. Run help command\nlitert --help",
+          "snippet_may_copy": true,
+          "kind": "setup"
+        }
+      ],
+      "docs_site": {
+        "library_id": "/websites/developers_google_edge_litert",
+        "title": "LiteRT",
+        "versions": [],
+        "version": null,
+        "note": "Same docs-site id used for LiteRT-LM CLI pages. LiteRT setup was taken from the official LiteRT repository README."
+      }
+    },
+    {
+      "package": "FunctionGemma",
+      "named_as": ["FunctionGemma 270M", "FunctionGemma 270m"],
+      "library_id": null,
+      "title": null,
+      "versions": [],
+      "version": null,
+      "version_described": "HTTPS search for libraryName FunctionGemma returned no_libraries_found.",
+      "queries": [
+        {
+          "query": "FunctionGemma 270M mobile actions setup",
+          "libraryName": "FunctionGemma",
+          "result": "no_libraries_found"
+        }
+      ],
+      "setup_section_found": false,
+      "snippet_may_copy": false,
+      "note": "The gallery README and the google/mobile-actions card named FunctionGemma 270M as a model. No Context7 library id was found. LiteRT-LM v0.20.0 listed a FunctionGemma_270M notebook path; that notebook was not queried as a separate library."
+    }
+  ],
+  "library_ids_queried": [
+    "/websites/developer_chrome_ai",
+    "/websites/gemma_ai",
+    "/google-deepmind/gemma",
+    "/google-ai-edge/litert-lm",
+    "/websites/developers_google_edge_litert",
+    "/google-ai-edge/litert"
+  ],
+  "library_ids_unresolved": [
+    "Google AI Edge Gallery",
+    "FunctionGemma"
+  ],
+  "note": "Context7 MCP resolve-library-id returned Monthly quota exceeded. HTTPS search and context endpoints in knowledge/README.md were used. The API key was not printed. Apple FastVLM had no capture and was not searched. Context7 does not establish a paper, a case study, revenue, or what the speaker said."
+}

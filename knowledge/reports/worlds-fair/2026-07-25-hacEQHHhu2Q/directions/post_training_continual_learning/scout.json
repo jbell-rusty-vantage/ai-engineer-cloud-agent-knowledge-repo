@@ -1,0 +1,291 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "run_id": "c0b19984-62b4-438f-80a8-de6c10bc4ec5",
+  "category_code": "post_training_continual_learning",
+  "question": "What do opened primary pages establish about the tiny-model playbook in hacEQHHhu2Q: Gemma 3 and function Gemma at 270 million parameters, synthetic data from 10,000 to 10 million samples, the mobile actions dataset, Laura adapters, and fine-tuning that can match a larger model on one task, without equating heard function Gemma or Laura to printed FunctionGemma or LoRA unless a captured page does so?",
+  "entity_ids": ["e7", "e21", "e23", "e25", "e27", "e30", "e32", "e34", "e38"],
+  "company": "Google",
+  "division": "AI edge team at Google",
+  "division_note": "The recording says the speaker is a tech lead on the AI edge team at Google and that the team works with the Gemma team. The catalog organization cell prints Google AI Edge. Those strings were not equated by a page opened here. Google AI Edge was not equated to Google DeepMind. DeepMind is not Google. The earlier catalog row -TiET_K-E_g prints organization cell Google, not Google AI Edge. Those cells were not equated.",
+  "tavily": {
+    "status": "http_432",
+    "mcp_tool": "tavily_search",
+    "mcp_query": "FunctionGemma 270M Hugging Face google",
+    "mcp_search_depth": "advanced",
+    "mcp_max_results": 10,
+    "mcp_topic": "general",
+    "mcp_http_status": 432,
+    "mcp_retried": false,
+    "mcp_result_file": "artifacts/runs/c0b19984-62b4-438f-80a8-de6c10bc4ec5/directions/post_training_continual_learning/tavily/mcp-functiongemma-270m.json",
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query": "FunctionGemma 270M Hugging Face google",
+    "https_search_depth": "advanced",
+    "https_max_results": 10,
+    "https_http_status": 432,
+    "https_retried": false,
+    "https_result_file": "artifacts/runs/c0b19984-62b4-438f-80a8-de6c10bc4ec5/directions/post_training_continual_learning/tavily/https-functiongemma-270m.json",
+    "urls_returned": [],
+    "further_queries_sent": false,
+    "stopped": true,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "Parent already saw HTTP 432. This scout still sent MCP tavily_search. MCP returned HTTP 432. TAVILY_API_KEY was set, so one HTTPS POST was sent. HTTPS returned HTTP 432. tvly was not on PATH. No page was opened. Firecrawl was not used. No snippet was written."
+  },
+  "queries": [
+    {
+      "query": "FunctionGemma 270M Hugging Face google",
+      "hunt": "model_card_repository_paper_case_study_demonstration",
+      "tool": "tavily_search",
+      "channel": "mcp",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": []
+    },
+    {
+      "query": "FunctionGemma 270M Hugging Face google",
+      "hunt": "model_card_repository_paper_case_study_demonstration",
+      "tool": "https://api.tavily.com/search",
+      "method": "POST",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "sent": true,
+      "http_status": 432,
+      "urls": []
+    }
+  ],
+  "queries_not_sent": [
+    "Gemma 3 270M model card",
+    "google mobile-actions dataset Hugging Face",
+    "FunctionGemma fine-tuning guide synthetic data",
+    "Gemma 3 Technical Report arxiv 2503.19786",
+    "Gemma 2 arxiv 2408.00118",
+    "LoRA adapters Gemma fine-tuning",
+    "From 46% to 90% Fine-Tuning Tiny LLMs for On-Device Agents Cormac Brick",
+    "mobile actions function calling 86 percent"
+  ],
+  "recording": {
+    "source": "intake/summary.md",
+    "establishes": "When fine-tuning is needed, the cited Google models start at 270 million parameters: Gemma 3, a general-purpose model, and function Gemma, which has extra pre-training for function-calling patterns. A mobile actions model takes text in and function calls out, knows about 10 output functions, and calls them at over 86 percent reliability. A dataset heard as mobile actions is open sourced on hugging face so others can recreate the demo and fine-tune function Gemma from scratch. In the range of 10,000 to 10 million synthetic samples, a smaller model can be fine-tuned to high reliability. Summarization or proofreading that a two- or four-billion-parameter model can do reasonably well can match or beat that quality on a much smaller, more responsive model if the team invests in the synthetic set. The small-model playbook is mostly zero-shot prompting, plus Laura adapters.",
+    "names_no_paper": true,
+    "names_no_arxiv_id": true,
+    "names_no_github_owner": true,
+    "speaks_no_public_url": true
+  },
+  "not_equated": [
+    "Heard function Gemma was not equated to printed FunctionGemma or Function Gemma. No captured page equates them. Tavily returned no page title.",
+    "Heard Laura adapters was not equated to printed LoRA. No captured page equates them.",
+    "Heard hugging face was not equated to Hugging Face.",
+    "Heard mobile actions was not equated to packet id google/mobile-actions.",
+    "Heard Gemma team was not equated to printed Google DeepMind Gemma team.",
+    "Heard AI edge team at Google was not equated to catalog cell Google AI Edge.",
+    "Catalog printed Cormac Brick was not equated to heard Corman.",
+    "Packet arXiv URLs were not opened. The recording names no paper."
+  ],
+  "shortlist": [
+    {
+      "url": "https://huggingface.co/google/functiongemma-270m-it",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "model_card",
+      "entity_ids": ["e25", "e23"],
+      "named_in_recording": false,
+      "note": "August packet lead for a printed FunctionGemma 270M card. Not returned by search. Not opened. Heard function Gemma was not equated to FunctionGemma. Not evidence."
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/mobile-actions",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "dataset",
+      "entity_ids": ["e32", "e38", "e25"],
+      "named_in_recording": false,
+      "note": "August packet lead for printed google/mobile-actions. The recording says a dataset called mobile actions is on hugging face and does not speak this dataset id. Not returned by search. Not opened. Not evidence."
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "official_page",
+      "entity_ids": ["e25"],
+      "named_in_recording": false,
+      "note": "August packet lead from inputs/03-organizations.md. Printed FunctionGemma announcement URL. Heard function Gemma was not equated to FunctionGemma. Not returned by search. Not opened. Not evidence."
+    },
+    {
+      "url": "https://developers.googleblog.com/en/a-guide-to-fine-tuning-functiongemma",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "demonstration",
+      "entity_ids": ["e25", "e32", "e38"],
+      "named_in_recording": false,
+      "note": "August packet lead for a FunctionGemma fine-tuning guide. The recording describes synthetic-data fine-tuning of function Gemma from the mobile actions dataset and does not speak this URL. Heard function Gemma was not equated to FunctionGemma. Not returned by search. Not opened. Not evidence."
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.19786",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "paper",
+      "arxiv_id": "2503.19786",
+      "entity_ids": ["e34", "e23", "e7"],
+      "named_in_recording": false,
+      "note": "August packet lead for the Gemma 3 Technical Report. The recording names Gemma 3 and names no paper or arXiv id. Not returned by search. Not opened. An abstract URL is a lead, not a method reading. Not evidence."
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.00118",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "paper",
+      "arxiv_id": "2408.00118",
+      "entity_ids": ["e34", "e21"],
+      "named_in_recording": false,
+      "note": "August packet lead printed as Gemma 2. The recording names Gemma and does not name this paper. Packet entity e34 lists Gemma 2 and Gemma 3 Technical Report. Not returned by search. Not opened. Not evidence."
+    },
+    {
+      "url": "https://ai.google.dev/gemma",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "official_page",
+      "entity_ids": ["e21", "e23", "e7"],
+      "named_in_recording": false,
+      "note": "Parent packet-lead list for the Gemma family docs. The recording names Gemma and Gemma 3 and speaks no URL. Not returned by search. Not opened. Not evidence."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+      "origin": "packet_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "demonstration",
+      "entity_ids": ["e38"],
+      "named_in_recording": false,
+      "note": "This recording's watch page. Intake did not open it. Not returned by search. Not opened by this scout. Not a model card, dataset, or paper."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-TiET_K-E_g",
+      "origin": "catalog_lead",
+      "query": null,
+      "query_sent": false,
+      "evidence": false,
+      "opened": false,
+      "kind": "demonstration",
+      "entity_ids": [],
+      "named_in_recording": false,
+      "catalog_video_id": "-TiET_K-E_g",
+      "catalog_title": "From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents — Cormac Brick, Google",
+      "catalog_published_on": "2026-05-20",
+      "catalog_organization_cell": "Google",
+      "note": "Earlier same-speaker catalog row found in this run's catalog.md line 624. Continuity records a catalog-string match on printed Cormac Brick, Google. The earlier organization cell is Google, not Google AI Edge. Those cells were not equated. Heard Corman was not equated to printed Cormac Brick. The watch URL is constructed from the catalog video id. Tavily did not return it. Not opened. Not evidence."
+    }
+  ],
+  "urls": [],
+  "urls_from_search": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "MCP tavily_search and POST https://api.tavily.com/search for FunctionGemma 270M Hugging Face google both returned HTTP 432 and no URLs. The recording names no GitHub owner or repository path. Packet Hugging Face dataset and model URLs are leads, not GitHub repositories. No repository URL was invented."
+    },
+    "paper": {
+      "status": "lead",
+      "arxiv_ids": ["2503.19786", "2408.00118"],
+      "urls": [
+        "https://arxiv.org/abs/2503.19786",
+        "https://arxiv.org/abs/2408.00118"
+      ],
+      "note": "The recording names no paper and no arXiv id. Search returned HTTP 432 and no arXiv URL. The two abs URLs are packet leads for e34. They were not opened. No arXiv MCP tool is connected. A separate arxiv.org query was not sent after HTTP 432."
+    },
+    "case_study": {
+      "status": "lead",
+      "urls": [
+        "https://huggingface.co/datasets/google/mobile-actions",
+        "https://developers.googleblog.com/en/a-guide-to-fine-tuning-functiongemma"
+      ],
+      "note": "The recording names a team demo: mobile actions, about 10 functions, over 86 percent reliability, dataset offered for recreation. No customer is named. Search returned no case-study URL. The dataset and fine-tuning-guide URLs are packet leads, not opened pages."
+    },
+    "demonstration": {
+      "status": "lead",
+      "urls": [
+        "https://developers.googleblog.com/en/a-guide-to-fine-tuning-functiongemma",
+        "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+        "https://www.youtube.com/watch?v=-TiET_K-E_g"
+      ],
+      "note": "Search returned no demonstration URL. The fine-tuning guide is a packet lead. The two watch pages are this video and the earlier catalog row. None was opened by this scout."
+    },
+    "model_card": {
+      "status": "lead",
+      "urls": [
+        "https://huggingface.co/google/functiongemma-270m-it",
+        "https://ai.google.dev/gemma"
+      ],
+      "note": "Search returned no model-card URL. Heard function Gemma was not equated to FunctionGemma. No Gemma 3 270M card URL was in the parent packet-lead list, so none was invented."
+    },
+    "laura_adapters": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "The recording names Laura adapters as part of the small-model playbook. Heard Laura was not equated to LoRA. The packet prints LoRA and gives no LoRA URL. Search returned HTTP 432. No LoRA paper or library URL was invented."
+    },
+    "synthetic_data_range": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "The recording says 10,000 to 10 million synthetic samples. Search returned no page. Packet leads were not opened, so this scout does not claim any page states that range."
+    }
+  },
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "query": "FunctionGemma 270M Hugging Face google",
+      "http_status": 432,
+      "reason": "MCP tavily_search and POST https://api.tavily.com/search both returned HTTP 432 and no URLs. The recording names no repository. No GitHub URL was invented."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient_from_search",
+      "query": "FunctionGemma 270M Hugging Face google",
+      "http_status": 432,
+      "reason": "Search returned no arXiv URL. Packet abs URLs remain leads. The recording names no paper."
+    },
+    {
+      "kind": "laura_or_lora_source",
+      "status": "insufficient",
+      "query": "FunctionGemma 270M Hugging Face google",
+      "http_status": 432,
+      "reason": "No captured page equates Laura adapters to LoRA. No LoRA URL was in the packet-lead list. None was invented."
+    },
+    {
+      "kind": "opened_primary_page",
+      "status": "insufficient",
+      "reason": "This scout does not open pages. Tavily returned no URL. Every shortlist URL is a packet or catalog lead and is not evidence of what a page establishes."
+    }
+  ],
+  "not_added": [
+    "https://ai.google.dev/edge",
+    "https://deepmind.google/",
+    "https://deepmind.google/models/gemma/gemma-4",
+    "https://github.com/google-ai-edge/LiteRT-LM",
+    "LoRA arXiv URL from memory",
+    "Gemma 3 270M Hugging Face card URL from memory"
+  ]
+}

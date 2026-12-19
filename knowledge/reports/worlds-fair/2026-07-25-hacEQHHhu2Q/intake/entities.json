@@ -1,0 +1,404 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Cormac Brick Google AI Edge",
+      "Google AI Edge official site ai.google.dev/edge"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "Cormac Brick Google AI Edge",
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the first query and on a later query. tvly was not on PATH. The HTTPS API returned HTTP 432 on the first query. No page was opened. Packet URLs were not opened. The YouTube page was not opened. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id. Packet arXiv URLs were not opened.",
+    "benchmark": "The recording names no benchmark."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Corman"],
+      "names_printed": ["Cormac Brick"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording does not say the speaker's full name in the opening. It says he is a tech lead on the AI edge team at Google. A moderator later says Corman. The catalog title and the August packet print Cormac Brick. Those strings were not equated. The packet title Principal Engineer was not heard. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": ["Zavier"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says Zavier, one of the engineers in deep mind, built the open doc mini v2 robot as a hobby project. No surname is given. Heard deep mind was not equated to Google DeepMind. Zavier was not equated to Xavier. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e3",
+      "kind": "person",
+      "names_heard": ["Genet"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says Genet has done great work on low-footprint capable models. No surname or employer is given. Genet was not equated to a printed Gemma-team name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "An unnamed moderator closes the session and says Corman will stay after. No name is given for the moderator."
+    },
+    {
+      "id": "e5",
+      "kind": "organization",
+      "names_heard": ["Google"],
+      "names_printed": ["Google"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the speaker works on the AI edge team at Google and that the team delivers edge AI into Google's own products. The catalog title prints Google. Google is the mega-company parent. This talk is about the AI edge team, not Google as a whole. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e6",
+      "kind": "organization",
+      "names_heard": ["AI edge team at Google"],
+      "names_printed": ["Google AI Edge"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard employer division. The catalog organization cell and the August packet print Google AI Edge. Those strings were not equated by a page opened here. Packet URL https://ai.google.dev/edge was not opened. Google AI Edge was not equated to Google DeepMind. This is the division the talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "organization",
+      "names_heard": ["Gemma team"],
+      "names_printed": ["Google DeepMind Gemma team"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the AI edge team works with the Gemma team so those models run well on many devices. It does not say DeepMind in that sentence. The packet prints Google DeepMind Gemma team. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "organization",
+      "names_heard": ["deep mind", "Jeep mind"],
+      "names_printed": ["Google DeepMind"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says Zavier is an engineer in deep mind, and that the speaker will be at the Jeep mind booth. The packet prints Google DeepMind. Those hearings were not equated to Google DeepMind. DeepMind is not Google. Google AI Edge was not equated to Google DeepMind. Packet URL https://deepmind.google/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e9",
+      "kind": "organization",
+      "names_heard": ["Android"],
+      "names_printed": ["Android"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the OS that ships a small model on high-end phones with AI core, and as a target for the gallery app and Apple fast VLM. Android is a product line, not this talk's employer."
+    },
+    {
+      "id": "e10",
+      "kind": "organization",
+      "names_heard": ["Apple"],
+      "names_printed": ["Apple"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named for Apple intelligence and Apple fast VLM. Apple is not this talk's employer."
+    },
+    {
+      "id": "e11",
+      "kind": "organization",
+      "names_heard": ["Qualcomm"],
+      "names_printed": ["Qualcomm"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named for a Qualcomm IoT board used in higher-end robotics and IoT. Qualcomm is a hardware vendor in the talk, not the employer."
+    },
+    {
+      "id": "e12",
+      "kind": "organization",
+      "names_heard": ["Nvidia"],
+      "names_printed": ["NVIDIA"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says decode on the Jetson-class device can be faster with Nvidia's own tool chain. The packet and other catalog rows print NVIDIA. Those strings were not equated by a page opened here. Nvidia is not this talk's employer. AWS is not Amazon. NVIDIA is not this Google talk."
+    },
+    {
+      "id": "e13",
+      "kind": "organization",
+      "names_heard": ["hugging face"],
+      "names_printed": ["Hugging Face"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the mobile actions dataset is available on hugging face. The packet prints Hugging Face. Those strings were not equated. Hugging Face is a dataset host here, not the employer."
+    },
+    {
+      "id": "e14",
+      "kind": "organization",
+      "names_heard": ["Chrome"],
+      "names_printed": ["Chrome"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named for developer-preview summarization and proofreading APIs delivered with tiny models. Chrome is a Google product in the recording. It is not equated to the Chrome catalog organization cell of other speakers."
+    },
+    {
+      "id": "e15",
+      "kind": "product",
+      "names_heard": ["lighter TLM"],
+      "names_printed": ["LiteRT-LM"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as an open-source project the AI edge team develops to deploy AI to edge devices. The packet prints LiteRT-LM. Those strings were not equated. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e16",
+      "kind": "product",
+      "names_heard": ["lighter t"],
+      "names_printed": ["LiteRT"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as an open-source project beside lighter TLM and mediapipe. The packet prints LiteRT. Those strings were not equated. Packet URLs were not opened."
+    },
+    {
+      "id": "e17",
+      "kind": "product",
+      "names_heard": ["mediapipe"],
+      "names_printed": ["MediaPipe"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as an open-source project the team develops. The packet prints MediaPipe. Those strings were not equated. Packet URLs were not opened."
+    },
+    {
+      "id": "e18",
+      "kind": "product",
+      "names_heard": ["AI edge gallery"],
+      "names_printed": ["AI Edge Gallery"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says an iOS and Android app is available on AI edge gallery, and that the app is fully open source. The packet prints AI Edge Gallery. Those strings were not equated. No repository path is spoken."
+    },
+    {
+      "id": "e19",
+      "kind": "product",
+      "names_heard": ["AI core"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the Android high-end phone path that ships a small model. No URL is spoken."
+    },
+    {
+      "id": "e20",
+      "kind": "product",
+      "names_heard": ["Apple intelligence"],
+      "names_printed": ["Apple Intelligence"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the Apple path that ships a small model. The recording uses Apple intelligence. A printed Apple Intelligence spelling was not equated by a page opened here."
+    },
+    {
+      "id": "e21",
+      "kind": "model",
+      "names_heard": ["Gemma"],
+      "names_printed": ["Gemma"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The go-to model family in the recording, developed with the Gemma team. The recording also says tiny Gemma models and small Gemma-based models. No model-card URL is spoken. Packet Gemma URLs were not opened."
+    },
+    {
+      "id": "e22",
+      "kind": "model",
+      "names_heard": ["E2B", "two billion parameter model"],
+      "names_printed": ["Gemma 2B", "Gemma 4 E2B"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the E2B model is capable at reasoning, then refers to that two-billion-parameter model for quantization, 841 megabytes of weights, and about two gigs of active RAM. It does not say Gemma 2B. The packet prints Gemma 2B and later Gemma 4 E2B. Those printed names were not equated to heard E2B."
+    },
+    {
+      "id": "e23",
+      "kind": "model",
+      "names_heard": ["Gemma 3"],
+      "names_printed": ["Gemma 3", "Gemma 3 270M"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named first as a much larger Gemma 3 model from about 12 months ago, then as a general-purpose starting model at 270 million parameters. The packet 270M figure matches the later recording sentence. No model card was opened."
+    },
+    {
+      "id": "e24",
+      "kind": "model",
+      "names_heard": ["Gemma 4"],
+      "names_printed": ["Gemma 4"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named for image token counts: about 500 tokens for a medium-resolution image and 1,120 for a high-resolution image. The recording does not say Gemma 4 E2B in that sentence. Packet Gemma 4 URLs were not opened."
+    },
+    {
+      "id": "e25",
+      "kind": "model",
+      "names_heard": ["function Gemma"],
+      "names_printed": ["Function Gemma", "FunctionGemma"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a 270-million-parameter model with extra pre-training for function-calling patterns, and as the model to fine-tune from the mobile actions dataset. Packet printings Function Gemma and FunctionGemma were not equated to heard function Gemma. Packet model URLs were not opened."
+    },
+    {
+      "id": "e26",
+      "kind": "model",
+      "names_heard": ["Apple fast VLM"],
+      "names_printed": ["Apple fast VLM"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a 0.5-billion-parameter vision model running on an Android device with hardware acceleration. No model-card URL is spoken."
+    },
+    {
+      "id": "e27",
+      "kind": "model",
+      "names_heard": ["mobile actions model"],
+      "names_printed": ["mobile actions model"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "A fine-tuned text-in, function-calling-out model that knows about 10 output functions and calls them at over 86 percent reliability. An ASR model in front yields voice-to-function calling. No model-card URL is spoken."
+    },
+    {
+      "id": "e28",
+      "kind": "model",
+      "names_heard": ["ASR model", "ASR engine"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Stock ASR is named as an off-the-shelf tiny-model feature. An unnamed ASR model sits in front of the mobile actions model. The dictation app uses a fine-tuned tiny Gemma ASR engine. No ASR model name is spoken."
+    },
+    {
+      "id": "e29",
+      "kind": "model",
+      "names_heard": ["embedding models", "text embedding model"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as stock tiny-model features for text matching. No embedding model name is spoken."
+    },
+    {
+      "id": "e30",
+      "kind": "library",
+      "names_heard": ["Laura adapters"],
+      "names_printed": ["LoRA"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as part of the small-model playbook beside zero-shot prompting. The packet prints LoRA. Those strings were not equated."
+    },
+    {
+      "id": "e31",
+      "kind": "product",
+      "names_heard": ["MTP"],
+      "names_printed": ["MTP", "multi-token prediction"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the Raspberry Pi decode figure is without MTP, and that turning MTP on can be maybe twice as fast depending on the task. It does not expand the acronym. The packet prints multi-token prediction. That expansion was not equated by a page opened here."
+    },
+    {
+      "id": "e32",
+      "kind": "repository",
+      "names_heard": ["mobile actions"],
+      "names_printed": ["google/mobile-actions"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says a dataset called mobile actions is open sourced on hugging face for recreating the demo and fine-tuning function Gemma. It does not speak a Hugging Face dataset id. Packet id google/mobile-actions and its URL were not opened."
+    },
+    {
+      "id": "e33",
+      "kind": "repository",
+      "names_heard": [],
+      "names_printed": ["google-ai-edge/LiteRT-LM", "google-ai-edge/LiteRT", "google-ai-edge/mediapipe", "google-ai-edge/gallery", "google-ai-edge/ai-edge-quantizer"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only. The recording names lighter TLM, lighter t, mediapipe, and an open-source gallery app, and names no GitHub owner or repository path. Packet URLs were not opened."
+    },
+    {
+      "id": "e34",
+      "kind": "paper",
+      "names_heard": [],
+      "names_printed": ["Gemma 2", "Gemma 3 Technical Report"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only. The recording names no paper. Packet arXiv URLs https://arxiv.org/abs/2408.00118 and https://arxiv.org/abs/2503.19786 were not opened."
+    },
+    {
+      "id": "e35",
+      "kind": "case_study",
+      "names_heard": ["open doc mini v2 robot"],
+      "names_printed": ["Mini v2 robot"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Open-source robot demo built by Zavier. One unit uses the Jets Nano and one uses the Raspberry Pi. The robot reads signs, nods, and takes voice and image input. The Jets Nano unit is more responsive. The recording points at a YouTube video and does not speak the URL. Packet Mini v2 spelling was not equated to the heard open doc mini v2 name."
+    },
+    {
+      "id": "e36",
+      "kind": "case_study",
+      "names_heard": ["voice dictation app"],
+      "names_printed": ["offline iOS voice dictation app"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Production app from the team: local dictation without a subscription, cleanup of ums and ahs, and personalization. Backbone is two fine-tuned small Gemma-based models in the low single-digit hundreds of millions of parameters. The recording says it can be tried on iOS. No app name or store URL is spoken."
+    },
+    {
+      "id": "e37",
+      "kind": "case_study",
+      "names_heard": ["Chrome summarization and proofreading APIs"],
+      "names_printed": ["Chrome built-in summarization and proofreading APIs"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says these Chrome features are in developer preview and that tiny models let the Chrome team ship them to a wider set of users. The packet says Chrome ships built-in APIs. Those status phrases were kept distinct."
+    },
+    {
+      "id": "e38",
+      "kind": "case_study",
+      "names_heard": ["mobile actions", "voice to function calling"],
+      "names_printed": ["mobile-actions dataset"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Team demo: text or voice in, function calls out, about 10 mobile functions, over 86 percent reliability, with the mobile actions dataset offered for recreation. No customer is named."
+    },
+    {
+      "id": "e39",
+      "kind": "product",
+      "names_heard": ["Raspberry Pi", "Raspberry Pi 36 gigabytes"],
+      "names_printed": ["Raspberry Pi", "Raspberry Pi 5 6GB"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Hardware target for decode measurements, about 7.6 tokens per second for the two-billion-parameter model and 45 tokens per second for the 270-million-parameter class. The recording says Raspberry Pi 36 gigabytes for the 2.5x cost increase. The packet prints Raspberry Pi 5 6GB. Those capacity strings were not equated."
+    },
+    {
+      "id": "e40",
+      "kind": "product",
+      "names_heard": ["Jetson RN Nano", "Jets and Nano", "Jets Nano"],
+      "names_printed": ["Jetson Nano"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Hardware target for the small-model decode table, maybe 24 tokens per second on their tool chain, and for the more responsive robot unit. The packet prints Jetson Nano. Those hearings were not equated to Jetson Nano."
+    },
+    {
+      "id": "e41",
+      "kind": "product",
+      "names_heard": ["Qualcomm IoT board"],
+      "names_printed": ["Qualcomm IoT NPU"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a popular higher-end robotics and IoT board: almost 4,000 tokens per second prefill and 31 tokens per second decode. The packet prints Qualcomm IoT NPU. Those phrases were not equated."
+    },
+    {
+      "id": "e42",
+      "kind": "product",
+      "names_heard": ["iOS"],
+      "names_printed": ["iOS"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a gallery-app platform and as the platform where the dictation app can be tried."
+    }
+  ]
+}
