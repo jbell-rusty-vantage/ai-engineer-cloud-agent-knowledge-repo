@@ -1,0 +1,89 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "category_code": "observability_reliability_llmops",
+  "run_id": "4d9edf02-4b5a-44da-b3c2-dc0bf68a52a6",
+  "retrieved_at": "2026-12-19T06:41:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "no_package_named",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named. This direction's captures.json and the YouTube Description name no installable package, library, or SDK. Packet GroundEval, Arize, LangChain, MLflow, and ZenML are not captures. resolve-library-id and query-docs were not called. No new library was discovered.",
+  "captures_empty": false,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "LLM-as-judge",
+      "where": "captures/youtube.md Description; captures.json description_locator and name_separation.llm_raters",
+      "why": "Printed evaluation-habit string on the YouTube description. It is not an installable package, library, or SDK. Heard LLM raiders, auto raiders, LMS judges, and LLM as a judge were not equated to printed LLM-as-judge. Context7 was not called."
+    },
+    {
+      "name": "seed-asset agent",
+      "where": "captures/youtube.md Description; captures.json description_locator and name_separation.seed_asset",
+      "why": "Printed system name on the YouTube description. It is not a package, library, or SDK. Printed seed-asset was not equated to the recording."
+    },
+    {
+      "name": "agent trace logs",
+      "where": "captures/youtube.md Description; captures.json description_locator",
+      "why": "Printed description phrase. It is not a package, library, or SDK, and it names no observability product."
+    },
+    {
+      "name": "Google and Google/YouTube",
+      "where": "captures/youtube.md Description speaker block; captures.json name_separation.youtube_ads",
+      "why": "Printed organization strings. They are not packages. Heard YouTube ads was not equated to printed Google, Google/YouTube, or Google Ads."
+    },
+    {
+      "name": "GroundEval",
+      "where": "captures.json name_separation.packet_products, hunts.paper, and not_opened_packet_urls",
+      "why": "Packet name. Packet names are not captures. The GroundEval DOI and arXiv URLs were not shortlisted and were not opened. Context7 was not queried for GroundEval."
+    },
+    {
+      "name": "Arize",
+      "where": "captures.json name_separation.packet_products, hunts.demonstration, and not_opened_packet_urls",
+      "why": "Packet name. Packet names are not captures. The Arize URL was not shortlisted and was not opened. Context7 was not queried for Arize."
+    },
+    {
+      "name": "LangChain",
+      "where": "captures.json name_separation.packet_products, hunts.demonstration, and not_opened_packet_urls",
+      "why": "Packet name. Packet names are not captures. The LangChain URL was not shortlisted and was not opened. Context7 was not queried for LangChain."
+    },
+    {
+      "name": "MLflow",
+      "where": "captures.json name_separation.packet_products, hunts.demonstration, and not_opened_packet_urls",
+      "why": "Packet name. Packet names are not captures. The MLflow URL was not shortlisted and was not opened. Context7 was not queried for MLflow."
+    },
+    {
+      "name": "ZenML",
+      "where": "captures.json name_separation.packet_products, hunts.case_study, and not_opened_packet_urls",
+      "why": "Packet name. Packet names are not captures. The ZenML URL was not shortlisted and was not opened. Context7 was not queried for ZenML."
+    },
+    {
+      "name": "https://x.com/DanielJBump and https://www.linkedin.com/in/danielbump",
+      "where": "captures/youtube.md Description speaker block; captures.json note",
+      "why": "Printed speaker social URLs. They were not opened. They are not packages."
+    }
+  ],
+  "captures_checked": [
+    "directions/observability_reliability_llmops/captures.json",
+    "captures/youtube.md Description"
+  ],
+  "youtube_transcript_section_used": false,
+  "note": "The only capture listed for this direction is the reused YouTube page. The Description names no installable library. The auto-caption Transcript section was not used. Packet GroundEval, Arize, LangChain, MLflow, and ZenML were not queried. Firecrawl was not called. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

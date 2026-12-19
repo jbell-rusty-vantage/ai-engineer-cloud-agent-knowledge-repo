@@ -1,0 +1,454 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened primary pages establish about the agent foundation in xyL2Ltkh-SA: LLM friendly tools first, an independent critique agent with a remediation loop, capabilities plus guard rails plus evals, and image and video models for YouTube ads, naming the strategy, the framework, and the tools with the heard YouTube ads team kept distinct from printed Google, without equating heard seed-asset or Imagen 4 unless a captured page does so?",
+  "entity_ids": ["e4", "e9", "e10", "e11", "e14", "e15", "e20"],
+  "division": "YouTube ads team",
+  "division_note": "Intake records that the recording says they work on the YouTube ads team and do image and video models for YouTube ads. The recording does not say Google. The catalog title prints YouTube Ads. The catalog organization cell prints Google. The YouTube description prints Google and Google/YouTube. Heard YouTube ads was not rewritten as the catalog cell Google. Google is the mega-company parent. YouTube Ads is the division this talk is about. YouTube Ads is not Google DeepMind and is not the Google parent. DeepMind is not Google. No Tavily URL returned, so no searched page settled the division.",
+  "name_separation": {
+    "heard_youtube_ads_not_equated_to_printed_google": "Heard YouTube ads and heard YouTube ads team were searched separately from printed Google. No Tavily URL returned. Those strings were not equated.",
+    "heard_youtube_ads_not_equated_to_printed_google_ads": "Heard YouTube ads was searched separately from printed Google Ads. No Tavily URL returned. The recording does not say Google Ads.",
+    "printed_seed_asset_not_equated_to_heard_image_and_video_models": "Printed seed-asset was searched separately from heard image and video models. The recording does not say seed-asset. No Tavily URL returned, so those strings were not equated.",
+    "printed_imagen_4_not_equated_to_heard_image_and_video_models": "Printed Imagen 4 was searched separately. The recording does not say Imagen 4. No vendor or model id is spoken. No Tavily URL returned, so Imagen 4 was not equated to the heard image and video models.",
+    "printed_asset_studio_searched_separately": "Printed Asset Studio was searched separately from seed-asset, Imagen 4, Google Ads, and heard YouTube ads. The recording does not say Asset Studio. No Tavily URL returned.",
+    "deepmind_not_google": "Google DeepMind was searched as a distinct string. DeepMind is not Google. Google DeepMind is not YouTube Ads. No Tavily URL returned."
+  },
+  "queries": [
+    {
+      "query": "YouTube ads team LLM friendly tools critique agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard YouTube ads team with heard LLM friendly tools and critique agent. Printed Google was not added."
+    },
+    {
+      "query": "YouTube ads image and video models",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e4_e10",
+      "note": "Heard YouTube ads and heard image and video models. Printed Imagen 4 and printed seed-asset were not added."
+    },
+    {
+      "query": "independent critique agent remediation loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e15",
+      "note": "Heard independent critique agent and remediation loop. Packet title Critique Agent with Remediation Loop was not substituted."
+    },
+    {
+      "query": "seed-asset agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e9",
+      "note": "Printed seed-asset agent. Not equated to heard image and video models. Google, Asset Studio, and Imagen 4 were not added."
+    },
+    {
+      "query": "LLM friendly tools agent foundation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e14",
+      "note": "Heard LLM friendly tools. No tool name or repository is spoken."
+    },
+    {
+      "query": "capabilities guard rails evals agent reliability",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard capabilities, guard rails, and evals."
+    },
+    {
+      "query": "YouTube Ads agent evals image video",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e4",
+      "note": "Printed YouTube Ads. Not equated to printed Google. Heard YouTube ads spelling was kept on other queries."
+    },
+    {
+      "query": "Google agent architecture harnesses",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_parent",
+      "note": "Printed Google parent searched separately. Not equated to heard YouTube ads team. DeepMind was not substituted."
+    },
+    {
+      "query": "Google Ads",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_google_ads",
+      "note": "Printed Google Ads searched separately. Not equated to heard YouTube ads. Asset Studio and Imagen 4 were not added."
+    },
+    {
+      "query": "Asset Studio",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_asset_studio",
+      "note": "Printed Asset Studio searched separately. Not equated to seed-asset, Imagen 4, or heard image and video models."
+    },
+    {
+      "query": "Imagen 4",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_imagen_4",
+      "note": "Printed Imagen 4 searched separately. Not equated to heard image and video models. seed-asset and Asset Studio were not added."
+    },
+    {
+      "query": "YouTube ads agent GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard YouTube ads repository hunt. Printed Google was not added."
+    },
+    {
+      "query": "arxiv critique agent remediation loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "arxiv YouTube ads image video models agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Heard YouTube ads and heard image and video models. Printed Imagen 4 was not added."
+    },
+    {
+      "query": "YouTube ads image video models production agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard case-study strings. Printed seed-asset was not added."
+    },
+    {
+      "query": "xyL2Ltkh-SA",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "How Evals and Prompts Shape Agent Behavior YouTube Ads",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Printed catalog and YouTube title. Printed speaker names were not added."
+    },
+    {
+      "query": "YouTube ads team agent architecture strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for the heard division. Printed Google was not added."
+    },
+    {
+      "query": "YouTube ads agent framework critique remediation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for heard YouTube ads and heard critique remediation. No named public framework is spoken."
+    },
+    {
+      "query": "YouTube ads LLM friendly tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for heard YouTube ads and heard LLM friendly tools. No tool name is spoken."
+    },
+    {
+      "query": "Google/YouTube",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e4",
+      "note": "Printed YouTube description employer string. Not equated to heard YouTube ads team or printed Google parent."
+    },
+    {
+      "query": "seed-asset agent GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed seed-asset repository hunt. Not equated to heard YouTube ads."
+    },
+    {
+      "query": "arxiv seed-asset agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Printed seed-asset paper hunt. Imagen 4 was not added."
+    },
+    {
+      "query": "Asset Studio GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed Asset Studio repository hunt. seed-asset and Imagen 4 were not added."
+    },
+    {
+      "query": "arxiv Imagen 4",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Printed Imagen 4 paper hunt. Not equated to heard image and video models."
+    },
+    {
+      "query": "Google Ads GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed Google Ads repository hunt. Not equated to heard YouTube ads."
+    },
+    {
+      "query": "youtube ads creative analysis",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Packet developers.googleblog.com URL was a lead. Tavily returned no URL, so that packet URL was not shortlisted. Printed Google was not added to the query."
+    },
+    {
+      "query": "generate creative assets Asset Studio",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Packet blog.google Asset Studio URL was a lead. Tavily returned no URL, so that packet URL was not shortlisted. Imagen 4 was not added."
+    },
+    {
+      "query": "YouTube ads team",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e4",
+      "note": "Heard YouTube ads team. Printed Google was not added."
+    },
+    {
+      "query": "generative AI LLM agent tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e11",
+      "note": "Heard generative AI and LLM. No vendor or model id was assumed."
+    },
+    {
+      "query": "Google agent orchestration strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy_printed",
+      "note": "Printed Google parent strategy string kept separate from the heard YouTube ads team."
+    },
+    {
+      "query": "Google DeepMind",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "division_separation",
+      "note": "DeepMind is not Google. Google DeepMind is not YouTube Ads. This query kept that division distinct."
+    },
+    {
+      "query": "YouTube ads official docs agent framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard YouTube ads framework docs hunt. Printed Google was not added."
+    },
+    {
+      "query": "critique agent remediation loop GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard critique agent repository hunt. No repository is spoken."
+    },
+    {
+      "query": "ai.engineer How Evals and Prompts Shape Agent Behavior",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Packet schedule URL was a lead. Tavily returned no URL, so that packet URL was not shortlisted."
+    },
+    {
+      "query": "seed-asset agent advertising creatives",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e9_e20",
+      "note": "Printed seed-asset case-study hunt. Not equated to heard image and video models. Google, Asset Studio, and Imagen 4 were not added."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 36,
+    "mcp_calls": 36,
+    "https_calls": 1,
+    "total_tavily_calls": 37
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "already_captured_not_tavily": [
+    {
+      "url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "demonstration",
+      "note": "Already captured YouTube page and packet lead. Tavily did not return this URL. The printed title names Preetika Bhateja, Daniel Bump, and YouTube Ads. The printed description names a seed-asset agent, Google, and Google/YouTube. Those printed strings were not equated to heard YouTube ads, heard image and video models, or unspoken seed-asset."
+    }
+  ],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "reason": "Packet lead. Tavily did not return this URL. Already captured in the run directory. Not treated as a Tavily result."
+    },
+    {
+      "url": "https://developers.googleblog.com/en/youtube-ads-creative-analysis/",
+      "reason": "Packet lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://blog.google/products/ads-commerce/generate-creative-assets-google-ai-asset-studio/",
+      "reason": "Packet lead for printed Asset Studio. Tavily did not return this URL. Not shortlisted. Not opened. Asset Studio was not equated to heard image and video models or to printed Imagen 4."
+    },
+    {
+      "url": "https://www.ai.engineer/worldsfair/schedule?day=3&session=363",
+      "reason": "Packet lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "YouTube ads agent GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Follow-up queries seed-asset agent GitHub, Asset Studio GitHub, Google Ads GitHub, and critique agent remediation loop GitHub also returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv critique agent remediation loop",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up queries arxiv YouTube ads image video models agent, arxiv seed-asset agent, and arxiv Imagen 4 also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "YouTube ads image video models production agent",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Packet-lead queries youtube ads creative analysis, generate creative assets Asset Studio, and seed-asset agent advertising creatives also returned HTTP 432 and no URL. Those packet URLs were not shortlisted. The already captured YouTube page is listed as already captured, not as a Tavily case-study hit."
+    },
+    "demonstration": {
+      "status": "already_captured",
+      "query": "xyL2Ltkh-SA",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up queries How Evals and Prompts Shape Agent Behavior YouTube Ads and ai.engineer How Evals and Prompts Shape Agent Behavior also returned HTTP 432. The YouTube page was already captured in the run directory. Tavily did not return that URL. The packet schedule URL was not returned and was not shortlisted."
+    }
+  },
+  "orchestration": {
+    "division": "YouTube ads team",
+    "parent_company_printed": "Google",
+    "printed_division_not_equated": "Google Ads",
+    "division_note": "The heard division is the YouTube ads team. The catalog organization cell prints Google. The August packet prints Google Ads. Those strings stay distinct. DeepMind is not Google. Strategy, framework, and tools stay separate hunts. Tavily returned no URL for any of the three. The already captured YouTube URL is a candidate lead only. Packet blog URLs were not returned and were not filled in from memory.",
+    "strategy": {
+      "status": "candidate_already_captured",
+      "candidate_url": true,
+      "query": "YouTube ads team agent architecture strategy",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Query Google agent orchestration strategy also returned HTTP 432 and was kept separate from the heard YouTube ads team. The already captured YouTube page belongs to this hunt and is a candidate strategy URL. Heard YouTube ads was not equated to printed Google. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "YouTube ads agent framework critique remediation",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Query YouTube ads official docs agent framework also returned HTTP 432. No named public framework was returned. Intake records that the recording names no framework, library, or repository. The already captured YouTube description prints a seed-asset agent and does not name a framework. No framework name was filled from memory."
+    },
+    "tools": {
+      "status": "candidate_already_captured",
+      "candidate_url": true,
+      "query": "YouTube ads LLM friendly tools",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Heard tools named in intake are LLM friendly tools, an independent critique agent with a remediation loop, and unnamed image and video models. No vendor, model id, Asset Studio, or Imagen 4 is spoken. The already captured YouTube page is a candidate tools URL. Packet Asset Studio and Imagen 4 URLs were not returned and were not treated as tools for this direction."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 36,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "https_query_sent": "YouTube ads team LLM friendly tools critique agent",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "https_response_path": "directions/agent_architecture_harnesses/tavily/https-search.json",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH. The HTTPS API was called once and returned HTTP 432. The key was not printed. No Tavily URL was returned. The shortlist of Tavily URLs is empty. Packet leads that Tavily did not return were not shortlisted. The already captured YouTube URL was recorded separately. Heard YouTube ads was not equated to printed Google or printed Google Ads. Printed seed-asset and printed Imagen 4 were not equated to heard image and video models. DeepMind is not Google. Firecrawl was not called. No snippets were written. No page was opened."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "framework"
+  ],
+  "candidate_urls_present": {
+    "strategy": true,
+    "framework": false,
+    "tools": true
+  }
+}

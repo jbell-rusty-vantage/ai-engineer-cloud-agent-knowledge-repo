@@ -1,0 +1,141 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "bundle_id": "2026-07-24-xyL2Ltkh-SA",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-19T06:43:15Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript opening does not say the speakers' names. A later handoff says Daniel. The close attributes a ground-truth point to Daniel. A moderator at the end says Daniel and Pratika. The recording does not say the surnames Bhateja or Bump, and it does not say Chris Souza. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The YouTube capture and the re-fetched watch page title is How Evals and Prompts Shape Agent Behavior — Preetika Bhateja & Daniel Bump, YouTube Ads. Uploaded at is 2026-07-24. The description Speakers block prints Chris Souza — Google, Preetika Bhateja — Product Manager, Google/YouTube, and Daniel Bump — Engineer, Google. The Transcript section was not used."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The talk-page capture and the re-fetched page heading print How Evals and Prompts Shape Agent Behavior — Preetika Bhateja & Daniel Bump, YouTube Ads. The speaker line names Preetika Bhateja and Daniel Bump and does not print Chris Souza. The close caption says the host thanks Daniel and Preetika."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The storage transcript says Daniel and Pratika. The YouTube title, talk page, and speaker-page headings print Preetika Bhateja and Daniel Bump. Heard Daniel was not equated to printed Daniel Bump. Heard Pratika was not equated to printed Preetika Bhateja. The speaker URL chris-souza returned HTTP 404 in the capture and on the re-fetch."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The storage transcript says they work on the YouTube ads team and do image and video models for YouTube ads. It does not say Google. Catalog line 847 organization cell prints Google. YouTube Ads is the division this talk is about. YouTube Ads is not the Google parent. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "Catalog line 847 published_on is 2026-07-24. queue.json storage_created_at is 2026-08-22T20:33:47.438Z and date_basis is catalog_published. Storage time is recorded separately from the publication date."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The Day 3 schedule capture and the re-fetched schedule print Wed 7/1, 1:30pm Evals, Model Whisperers: How Evals and Prompts Shape Agent Behavior, Chris Souza - Google, Preetika Bhateja - Google, Product Manager, and Daniel Bump - Google, Engineer. The re-fetched sessions.json hit prints the same Model Whisperers title, those three speakers, Day 3, 1:30pm-1:50pm, Track 5, Evals. The YouTube title prints two speakers and YouTube Ads. Those printed titles disagree. The claim stays contested."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The YouTube description prints a seed-asset agent that turns messy advertising creatives into clean reusable assets. The re-fetched sessions.json description prints a seed asset agent. The storage transcript does not say seed-asset or seed asset. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The storage transcript says reliability is a function of capabilities, guard rails, and evals. It says to optimize a focused set of LLM friendly tools first, then add an independent critique agent with a remediation loop, then use evals to prove changes and run ablations. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The talk-page essay section Reliability starts with the agent's foundation says to start with a focused set of LLM-friendly tools, then an independent critique agent with a remediation loop, and that reliability depends on capabilities, guardrails, and evaluations together. The re-fetched talk page matches that capture."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The storage transcript says early vibing is an intuition-based look that is not scalable yet, that prompt tweaks can have large gains then, and that jumping to scaled raiders too early can cause large ups and downs. Heard raiders was not rewritten as raters. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The storage transcript says to start small with core tasks and negative tests, give scale raiders a clear rubric with examples, keep human human agreement strong, and collect explanations. Their ads case was multi output, including accuracy and brand safety. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The talk-page essay prints golden set, scaled raters, human-human agreement, and a three-row table of Accuracy, Brand safety, and Expected behavior. Those printed spellings were kept separate from the heard raiders and multi-output wording."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The storage transcript says LLM raiders, auto raiders, and LMS judges. An audience question says LLM as a judge. The YouTube description prints LLM-as-judge. Those strings were not equated. The recording says to monitor disagreements or agreements against a human or expert, look at traces, and spot-check reasoning. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The storage transcript says that for legal reasons disclaimers can never be removed, that edge cases still removed a disclaimer after the agent detected it, and that a categorical pass rate did not surface that. The public parks example uses the heard ad line and a bottom-right disclaimer line. Transcript text is not copied beyond those short anchors already in the claim."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The talk-page essay says the agent detected a disclaimer and then removed it. The slide caption shows America, We Can Do Better with a bottom disclaimer present on the left and absent on the right. ZenML prints America, we can do better and Paid by the community of parks keep parks clean. The recording's bottom-right line differs from the ZenML disclaimer string. The claim stays contested."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The storage transcript says to keep a test set, use it sparingly, refresh it with prod data, review the eval set for precision and recall while hill climbing, focus on patterns rather than isolated runs, invest in online evals, and choose launch gatekeeping early, including a precision recall number or another metric for a model eval. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The talk-page essay restates the test-set, hill-climbing, pattern, online-eval, and launch-gate points. The closing Q&A section says the audience answer did not disclose the detailed benchmarking setup or numerical calibration targets."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The YouTube description prints X https://x.com/DanielJBump and LinkedIn https://www.linkedin.com/in/danielbump for Daniel Bump. The X capture and re-fetch print Daniel Bump and Generative Video @ Google. The LinkedIn capture and re-fetch print Daniel Bump, Generative Video at Google, Software Engineer, and Google from 2021-06. Those printed profile strings were not equated to heard Daniel."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The LinkedIn About paragraph says 4th year computer science major at the georgia institute of technology. The same capture and re-fetch print Software Engineer and Google 2021-06. Those strings were not collapsed into one biography. The claim stays contested."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The storage transcript names no GitHub owner or repository. A re-check of GitHub repository search for YouTube Ads evals Preetika Bhateja OR Daniel Bump returned total_count 0. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The storage transcript names no paper and no arXiv id. The talk-page Resources section lists Gen AI evaluation at every stage and arXiv 2307.13702 as further reading. Those pages do not name this talk. The arXiv abstract page names no code repository. The claim stays insufficient for a talk paper."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The Google Cloud article capture and re-fetch are dated June 13, 2025 and describe autoraters, rubrics, and agent trajectory evaluation for the Gen AI evaluation service. The page does not name YouTube Ads, Preetika Bhateja, Daniel Bump, or this talk. It is not a setup record for the internal agent."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The arXiv 2307.13702 capture and re-fetch say submitted 17 Jul 2023 and that the paper studies whether chain-of-thought reasoning is a faithful explanation of a model's answer process. The abstract does not describe YouTube Ads evals, disclaimer removal, or an LLM judge calibration pipeline. The abstract was used for existence and topic, not as a method source for this talk."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "No capture named an installable package, library, or SDK. Context7 was not called. The talk-page TypeScript record is an editorial illustration of multi-dimension judgments. It was not copied as a runnable snippet. snippets.jsonl is empty."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The storage transcript describes a strategy of making YouTube ads image and video agents reliable with tools, a critique loop, and evals. No public framework name and no public tool repository were found. GitHub search total_count is 0. The division is the heard YouTube ads team, kept distinct from the printed Google parent. The claim stays insufficient for a public framework and tool repository."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The ZenML capture and re-fetch describe YouTube's ads team, LLM-friendly tools, a critique agent, vibing, scaled raters, LLM-as-judge, and the disclaimer trace example. It is secondary coverage. Packet names Asset Studio, Imagen 4, GroundEval, Arize, LangChain, and MLflow were not treated as the talk. The claim stays provisional."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "Direction scout files record Tavily MCP and HTTPS HTTP 432 and no returned Tavily URL. The run captures include the YouTube page, the talk page, speaker pages, the schedule, sessions.json, the Google org page, ZenML, the Google Cloud eval article, arXiv 2307.13702, and the printed X and LinkedIn URLs."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "intake/continuity.json records match_count 0 and person_match_count 0. No earlier ledger speaker is Daniel, Pratika, Preetika Bhateja, Daniel Bump, or Chris Souza at YouTube Ads. A shared given name or surname stem was not used as a person match."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The Google organization capture and re-fetch print heading Google and say its products include YouTube. The newest-talks excerpt does not print xyL2Ltkh-SA, Bhateja, or Bump. The parent name is not a substitute for YouTube Ads."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The storage transcript names no image or video model vendor or model id. Packet Imagen 4 and Asset Studio were not equated to the heard image and video models. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "The talk-page essay attributes early manual inspection to Bump and judge-calibration sampling to Bhateja. Those printed surnames were not equated to heard Daniel or Pratika."
+    }
+  ],
+  "rejected": [],
+  "accepted_snippets": [],
+  "rejected_snippets": [],
+  "notes": "Heard Daniel was not equated to printed Daniel Bump. Heard Pratika was not equated to printed Preetika Bhateja. YouTube Ads is not the Google parent. Continuity person_match_count is 0; no speaker match rests on a shared surname. arXiv 2307.13702 was used for existence and topic, not as a method the guide says it explains. snippets.jsonl is empty and no runnable snippet was claimed. Status stays draft. guide.md was not rewritten."
+}

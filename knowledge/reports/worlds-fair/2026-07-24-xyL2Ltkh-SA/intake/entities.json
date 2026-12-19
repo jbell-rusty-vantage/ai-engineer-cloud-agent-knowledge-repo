@@ -1,0 +1,240 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Preetika Bhateja Daniel Bump YouTube Ads AI Engineer World's Fair"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": false,
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the one canonical identity query. tvly was not on PATH. No page was scraped. Packet URLs were not opened. Speaker social URLs printed in the YouTube description were not opened. The YouTube capture prints names and those URLs. It does not settle a canonical person or organization page, because those linked pages were not opened. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id. Packet GroundEval and Springer URLs were not opened.",
+    "library": "The recording names no installable library.",
+    "repository": "The recording names no GitHub owner or repository.",
+    "protocol": "The recording names no protocol."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Daniel"],
+      "names_printed": ["Daniel Bump"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording does not say a speaker name in the opening. A later handoff says Daniel. The close says Daniel made a ground-truth point earlier. A moderator at the end says Daniel and Pratika. He does not say a surname, Engineer, image and video generation, or computer vision as a printed title. The catalog title, the YouTube title, and the YouTube description print Daniel Bump. The description prints Engineer, Google. Those strings were not equated. Printed social URLs https://x.com/DanielJBump and https://www.linkedin.com/in/danielbump were not opened. A shared given name Daniel is not a person match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": ["Pratika"],
+      "names_printed": ["Preetika Bhateja"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording does not say this speaker's name in the opening. A moderator at the close says Daniel and Pratika. The recording does not say a surname, Product Manager, Google/YouTube, ads, evaluations, agents, or LLM-as-judge as a printed bio. The catalog title, the YouTube title, and the YouTube description print Preetika Bhateja. The description prints Product Manager, Google/YouTube. Those strings were not equated. Heard Pratika was not equated to printed Preetika. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e3",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": ["Chris Souza"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "YouTube description only. Printed as Chris Souza — Google, working on the Google team behind the seed-asset agent and its evaluation workflow. The catalog title does not print Chris Souza. The recording does not say Chris Souza. The August packet prints Chris Souza. Those printed strings were not equated to a heard speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "organization",
+      "names_heard": ["YouTube ads", "YouTube ads team"],
+      "names_printed": ["YouTube Ads", "Google/YouTube"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard division. The recording says eval especially for YouTube ads, the YouTube ads team, and image and video models for YouTube ads. The catalog title prints YouTube Ads. The YouTube description prints Google/YouTube for Preetika Bhateja. Those printed strings were not used to rewrite the heard YouTube ads spelling. YouTube Ads is the division this talk is about. YouTube Ads is not Google DeepMind and is not the Google parent. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e5",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Google"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Printed catalog organization cell, YouTube description employer string, and August packet parent. The recording does not say Google. Google is a mega-company. The talk is about the heard YouTube ads team, not the parent. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Packet URL https://www.google.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e6",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Google Ads"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only. Printed as the division that encompasses YouTube Ads. The recording does not say Google Ads. Packet URL https://ads.google.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Alphabet Inc."],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet parent of Google. The recording does not say Alphabet. Packet URL https://abc.xyz/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "product",
+      "names_heard": ["YouTube ads"],
+      "names_printed": ["YouTube Ads"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the ads work the evals were built for. The catalog title prints YouTube Ads. Packet URL on developers.googleblog.com was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e9",
+      "kind": "product",
+      "names_heard": [],
+      "names_printed": ["seed-asset agent"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "YouTube description and August packet. Printed as the agent that turns messy advertising creatives into clean, reusable assets. The recording does not say seed-asset. It says image and video models for YouTube ads. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e10",
+      "kind": "model",
+      "names_heard": ["image and video models"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says they do image and video models for YouTube ads. No vendor or model id is spoken. Packet Imagen 4 was not equated to this heard string."
+    },
+    {
+      "id": "e11",
+      "kind": "model",
+      "names_heard": ["generative AI", "LLM"],
+      "names_printed": ["LLM"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the non-deterministic models and as LLM friendly tools, LLM raiders, and LMS judges. No vendor or model id is spoken."
+    },
+    {
+      "id": "e12",
+      "kind": "model",
+      "names_heard": [],
+      "names_printed": ["Imagen 4"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only. Printed as the model behind Asset Studio. The recording does not say Imagen 4. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e13",
+      "kind": "product",
+      "names_heard": [],
+      "names_printed": ["Asset Studio"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only. Printed as a Google Ads creative tool and as downstream of the seed-asset pipeline. The recording does not say Asset Studio. Packet blog.google URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e14",
+      "kind": "product",
+      "names_heard": ["LLM friendly tools"],
+      "names_printed": ["LLM-friendly tools"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard foundation step. Optimize a focused set of tools before larger agent evals. No tool name or repository is spoken."
+    },
+    {
+      "id": "e15",
+      "kind": "product",
+      "names_heard": ["independent critique agent", "critique agent", "remediation loop"],
+      "names_printed": ["Critique Agent with Remediation Loop"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard architecture step after tool optimization. Self-correction where the base tool set has limits. The packet title was not used to rewrite the hearing. No repository is spoken."
+    },
+    {
+      "id": "e16",
+      "kind": "product",
+      "names_heard": ["LLM raiders", "auto raiders", "LMS judges", "LLM as a judge"],
+      "names_printed": ["LLM-as-judge", "LLM-as-Judge"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard rater strings. The recording says LLM raiders, auto raiders, and LMS judges. An audience question says LLM as a judge. The YouTube description and the August packet print LLM-as-judge. Those printed strings were not used to rewrite the hearings. No vendor product is named."
+    },
+    {
+      "id": "e17",
+      "kind": "product",
+      "names_heard": ["scaled raiders", "scale raiders", "scale members"],
+      "names_printed": ["scale raters", "scaled raters"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard human-rater strings. The August packet prints scale raters. Those printed strings were not used to rewrite the hearings."
+    },
+    {
+      "id": "e18",
+      "kind": "benchmark",
+      "names_heard": ["precision and recall", "precision recall"],
+      "names_printed": ["precision/recall"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as numbers to find when reviewing the eval set, and as a possible launch gatekeeping metric. A model eval may use a different metric."
+    },
+    {
+      "id": "e19",
+      "kind": "benchmark",
+      "names_heard": ["pass rate", "pass or a fail", "disagreements", "agreements", "agreement rates"],
+      "names_printed": ["pass/fail", "agreement-rate"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Categorical pass rate is described as insufficient for the disclaimer failure. Disagreement or agreement monitoring compares a human or expert to an LLM rater. No numeric threshold is spoken."
+    },
+    {
+      "id": "e20",
+      "kind": "case_study",
+      "names_heard": ["YouTube ads", "image and video models"],
+      "names_printed": ["seed-asset agent", "YouTube Ads"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Internal production eval work for YouTube ads image and video models. The YouTube description prints a seed-asset agent. The recording does not say seed-asset. No public system URL is spoken. Packet ZenML and engineering-blog URLs were not opened."
+    },
+    {
+      "id": "e21",
+      "kind": "case_study",
+      "names_heard": ["public parks ad", "disclaimer"],
+      "names_printed": ["disclaimer-removal bug"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Trace example. The agent was told disclaimers can never be removed, detected a disclaimer on a public parks sample ad, and removed it. A categorical pass rate did not surface that. The packet prints a shorter disclaimer string. The recording's heard ad line and disclaimer were not rewritten from the packet."
+    },
+    {
+      "id": "e22",
+      "kind": "product",
+      "names_heard": ["eval", "evals", "EVO", "golden set", "online evals"],
+      "names_printed": ["evals", "Evals"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard topic strings. The catalog and YouTube titles print Evals. Heard EVO was kept as heard."
+    },
+    {
+      "id": "e23",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["AI Engineer"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "YouTube uploader. Printed URL https://www.youtube.com/watch?v=xyL2Ltkh-SA. AI Engineer is not the speaker employer."
+    },
+    {
+      "id": "e24",
+      "kind": "paper",
+      "names_heard": [],
+      "names_printed": ["GroundEval"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only. Printed with doi.org/10.48550/arxiv.2606.22737. The recording names no paper. Packet URLs were not opened. Tavily returned HTTP 432."
+    }
+  ]
+}

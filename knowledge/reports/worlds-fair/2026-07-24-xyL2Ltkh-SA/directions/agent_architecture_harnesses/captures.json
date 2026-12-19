@@ -1,0 +1,193 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "run_id": "4d9edf02-4b5a-44da-b3c2-dc0bf68a52a6",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-19T06:38:05Z",
+  "question": "What do opened primary pages establish about the agent foundation in xyL2Ltkh-SA: LLM friendly tools first, an independent critique agent with a remediation loop, capabilities plus guard rails plus evals, and image and video models for YouTube ads, naming the strategy, the framework, and the tools with the heard YouTube ads team kept distinct from printed Google, without equating heard seed-asset or Imagen 4 unless a captured page does so?",
+  "scout_path": "directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "f7a95685fb07ae5af91dd136a5d735fc8191d2b7595d33766536fe26843687cf",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "tavily_http_status": 432,
+  "url_returned": false,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "new_urls_beyond_shortlist": false,
+  "packet_urls_opened": false,
+  "packet_used_as_evidence": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "fetched": [],
+  "urls_fetched": [],
+  "transcript_text_copied": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "division": "YouTube ads team",
+  "division_note": "Intake records that the recording says they work on the YouTube ads team and do image and video models for YouTube ads. The recording does not say Google. The catalog title prints YouTube Ads. The catalog organization cell prints Google. The YouTube title prints YouTube Ads. The YouTube description prints Google and Google/YouTube. Heard YouTube ads was not rewritten as the catalog cell Google. Google is the mega-company parent. YouTube Ads is the division this talk is about. YouTube Ads is not Google DeepMind and is not the Google parent. DeepMind is not Google. No scout URL was available, so no searched page settled the division.",
+  "name_separation": {
+    "heard_youtube_ads_not_equated_to_printed_google": "Heard YouTube ads and heard YouTube ads team were not equated to printed Google. The reused YouTube description prints Google. No scout URL was available, so no searched page equated those strings.",
+    "heard_youtube_ads_not_equated_to_printed_google_ads": "Heard YouTube ads was not equated to printed Google Ads. The recording does not say Google Ads. Packet Google Ads leads were not opened.",
+    "printed_seed_asset_not_equated_to_heard_image_and_video_models": "The reused YouTube description prints seed-asset. The recording does not say seed-asset. Those strings were not equated.",
+    "printed_imagen_4_not_equated_to_heard_image_and_video_models": "Printed Imagen 4 was not equated to heard image and video models. The reused YouTube description does not print Imagen 4. No scout URL was available.",
+    "printed_asset_studio_kept_separate": "Printed Asset Studio was not equated to seed-asset, Imagen 4, or heard image and video models. The reused YouTube description does not print Asset Studio. Packet Asset Studio URL was not opened.",
+    "heard_pratika_not_equated_to_printed_preetika_bhateja": "Heard Pratika was not equated to printed Preetika Bhateja on the reused YouTube title and description.",
+    "heard_daniel_not_equated_to_printed_daniel_bump": "Heard Daniel was not equated to printed Daniel Bump on the reused YouTube title and description.",
+    "printed_chris_souza_not_heard": "The reused YouTube description prints Chris Souza. Intake records that the recording does not say Chris Souza.",
+    "deepmind_not_google": "DeepMind is not Google. Google DeepMind is not YouTube Ads. No scout URL was available."
+  },
+  "note": "No scout URL was available to fetch. The scout shortlist is empty because Tavily returned no URL after HTTP 432. This extractor fetched no URL, did not Firecrawl, did not search, and did not open packet leads the scout did not shortlist. The already captured YouTube page was reused as a demonstration without re-scraping. The auto-caption Transcript section was not treated as the storage transcript. Strategy, framework, and tools stay separate notes. Public sources for strategy, framework, and tools are insufficient. None was filled from memory or from the August packet.",
+  "urls_reused": [
+    "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+  ],
+  "packet_leads_not_opened": [
+    "https://developers.googleblog.com/en/youtube-ads-creative-analysis/",
+    "https://blog.google/products/ads-commerce/generate-creative-assets-google-ai-asset-studio/",
+    "https://www.ai.engineer/worldsfair/schedule?day=3&session=363"
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "YouTube ads agent GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; query YouTube ads agent GitHub; MCP tavily_search HTTP 432; urls []; shortlist empty; no scout URL was available"
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv critique agent remediation loop",
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; query arxiv critique agent remediation loop; MCP tavily_search HTTP 432; arxiv_abs_url null; no scout URL was available. No arXiv MCP tool is connected."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "YouTube ads image video models production agent",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; query YouTube ads image video models production agent; MCP tavily_search HTTP 432; urls []; packet case-study URLs were not shortlisted and were not opened"
+    },
+    "demonstration": {
+      "status": "already_captured",
+      "query": "xyL2Ltkh-SA",
+      "http_status": 432,
+      "tavily_urls": [],
+      "urls": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "reused": true,
+      "re_scraped": false,
+      "path": "captures/youtube.md",
+      "direction_extract": "directions/agent_architecture_harnesses/captures/youtube-description.md",
+      "sha256": "3e70de25cf63567d11461000aac37fb2e02bbd47b2c42cb77f13fb71716203ae",
+      "locator": "captures/youtube.md Title, Uploaded at 2026-07-24, and Description. The Transcript section is a YouTube auto-caption track and was not used as the storage transcript. Tavily did not return this URL."
+    }
+  },
+  "orchestration": {
+    "division": "YouTube ads team",
+    "parent_company_printed": "Google",
+    "printed_division_not_equated": "Google Ads",
+    "division_note": "The heard division is the YouTube ads team. The catalog organization cell prints Google. The August packet prints Google Ads. Those strings stay distinct. DeepMind is not Google. Strategy, framework, and tools stay separate notes. No scout URL was available for any of the three. Public sources are insufficient.",
+    "strategy": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "youtube_reused": true,
+      "query": "YouTube ads team agent architecture strategy",
+      "http_status": 432,
+      "urls": [],
+      "candidate_already_captured": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "9d3558650c75e7fdc696bd908007e7ccc1814c089e4f23a1182b7f703a122bdc",
+      "locator": "scout.json orchestration.strategy; query YouTube ads team agent architecture strategy; MCP tavily_search HTTP 432; urls []; no scout URL was available. Reused YouTube Title and Description only. Public strategy source insufficient."
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "youtube_reused": true,
+      "query": "YouTube ads agent framework critique remediation",
+      "http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "5d4e3c87b8fef62ce04930634ccddca9fece7a7a75086546dde47e7d863ff2ca",
+      "locator": "scout.json orchestration.framework; query YouTube ads agent framework critique remediation; MCP tavily_search HTTP 432; named_framework null; urls []; no scout URL was available. Reused YouTube Description does not name a framework. Public framework source insufficient."
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "youtube_reused": true,
+      "query": "YouTube ads LLM friendly tools",
+      "http_status": 432,
+      "urls": [],
+      "candidate_already_captured": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "748542b387b6f8e525d491d92cc11bb3196752612e5bd0ed032b8ac651b4ac06",
+      "locator": "scout.json orchestration.tools; query YouTube ads LLM friendly tools; MCP tavily_search HTTP 432; urls []; no scout URL was available. Reused YouTube Title and Description only. Public tools source insufficient. Packet Asset Studio and Imagen 4 URLs were not opened."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "tool": "reuse",
+      "reused": true,
+      "re_scraped": false,
+      "path": "captures/youtube.md",
+      "metadata_path": "captures/youtube-metadata.json",
+      "direction_extract": "directions/agent_architecture_harnesses/captures/youtube-description.md",
+      "sha256": "3e70de25cf63567d11461000aac37fb2e02bbd47b2c42cb77f13fb71716203ae",
+      "metadata_sha256": "de99f4f0f8d0b33075488e6ee39e57cbfcf338afb34280fd838addaa038f9c7c",
+      "extract_sha256": "dbc215f5d4e577434bff74668179a799f7b6c9e7e4d9a4c0394f2639a2b580e3",
+      "locator": "Title, Uploaded at 2026-07-24, Description. Transcript section not copied and not used as the storage transcript."
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "strategy",
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "9d3558650c75e7fdc696bd908007e7ccc1814c089e4f23a1182b7f703a122bdc",
+      "locator": "strategy.md; scout.json orchestration.strategy; no scout URL was available; public strategy source insufficient"
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "framework",
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "5d4e3c87b8fef62ce04930634ccddca9fece7a7a75086546dde47e7d863ff2ca",
+      "locator": "framework.md; scout.json orchestration.framework; named_framework null; no scout URL was available; public framework source insufficient"
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "tools",
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "748542b387b6f8e525d491d92cc11bb3196752612e5bd0ed032b8ac651b4ac06",
+      "locator": "tools.md; scout.json orchestration.tools; no scout URL was available; public tools source insufficient"
+    }
+  ]
+}

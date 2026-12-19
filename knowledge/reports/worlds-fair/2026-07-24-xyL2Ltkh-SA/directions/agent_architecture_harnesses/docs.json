@@ -1,0 +1,91 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "4d9edf02-4b5a-44da-b3c2-dc0bf68a52a6",
+  "retrieved_at": "2026-12-19T06:42:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No capture named an installable package, library, or SDK. captures.json orchestration.framework.named_framework is null. The scout shortlist is empty after Tavily HTTP 432. The reused YouTube Description prints a seed-asset agent, LLM-as-judge systems, and image and video generation. It does not print a framework name, a GitHub repository, an arXiv id, Asset Studio, or Imagen 4. Heard image and video models, LLM friendly tools, and a critique agent are not package names. Context7 was not called.",
+  "named_but_not_queried": [
+    {
+      "name": "image and video models",
+      "where": "captures.json question and orchestration.tools; captures/tools.md; captures/youtube.md Description was not used as a package locator",
+      "why": "Heard model-work string for the YouTube ads team. A capture did not name an installable library or SDK. Not equated to printed Imagen 4 or printed seed-asset."
+    },
+    {
+      "name": "LLM friendly tools",
+      "where": "captures.json question and orchestration.tools query YouTube ads LLM friendly tools; captures/tools.md",
+      "why": "Heard foundation phrase. The tools capture records that the reused Description does not print a tool repository or a vendor model id. Not a package name."
+    },
+    {
+      "name": "critique agent",
+      "where": "captures.json question and orchestration.framework query YouTube ads agent framework critique remediation; captures/framework.md",
+      "why": "Heard architecture phrase. named_framework is null. The reused Description does not name a framework. Not a package name."
+    },
+    {
+      "name": "seed-asset agent",
+      "where": "captures/youtube.md Description; captures/youtube-description.md; captures/strategy.md; captures/framework.md",
+      "why": "Printed YouTube-description product string. Not equated to heard image and video models. Not an installable package, library, or SDK."
+    },
+    {
+      "name": "LLM-as-judge systems",
+      "where": "captures/youtube.md Description; captures/youtube-description.md; captures/tools.md",
+      "why": "Printed speaker-bio string for Preetika Bhateja. Not equated to heard LLM friendly tools. Not a package name."
+    },
+    {
+      "name": "image and video generation and computer vision",
+      "where": "captures/youtube.md Description; captures/youtube-description.md; captures/tools.md",
+      "why": "Printed speaker-bio string for Daniel Bump. Not equated to heard image and video models. Not a package name."
+    },
+    {
+      "name": "Imagen 4",
+      "where": "captures.json name_separation.printed_imagen_4_not_equated_to_heard_image_and_video_models; captures/tools.md; scout.json name_separation",
+      "why": "Printed string kept separate. The reused YouTube Description does not print Imagen 4. Packet Imagen URLs were not opened. A capture did not name this as an installable package for Context7."
+    },
+    {
+      "name": "Asset Studio",
+      "where": "captures.json name_separation.printed_asset_studio_kept_separate; captures/strategy.md; captures/framework.md; captures/tools.md; packet_leads_not_opened",
+      "why": "Printed string kept separate. The reused YouTube Description does not print Asset Studio. Packet Asset Studio URL was not opened. A capture did not name this as an installable package for Context7."
+    },
+    {
+      "name": "Google Ads",
+      "where": "captures.json name_separation.heard_youtube_ads_not_equated_to_printed_google_ads; captures.json orchestration.printed_division_not_equated",
+      "why": "Printed division string kept distinct from heard YouTube ads. The recording does not say Google Ads. Packet Google Ads leads were not opened. Not a package named for Context7."
+    },
+    {
+      "name": "Google, Google/YouTube, YouTube Ads",
+      "where": "captures/youtube.md Title and Description; captures.json division_note",
+      "why": "Organization and division strings. Heard YouTube ads was not equated to printed Google. Not a package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "captures/youtube.md Description only",
+    "directions/agent_architecture_harnesses/captures/youtube-description.md",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "directions/agent_architecture_harnesses/scout.json"
+  ],
+  "note": "No capture named a package, library, or SDK, so resolve-library-id and query-docs were not called. Imagen, Asset Studio, and Google Ads were not queried. Firecrawl was not called. No new library was discovered. The YouTube auto-caption Transcript section was not used.",
+  "transcript_text_copied": false,
+  "youtube_auto_caption_used_as_storage_transcript": false
+}

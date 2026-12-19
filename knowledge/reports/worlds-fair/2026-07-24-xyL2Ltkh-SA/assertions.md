@@ -1,0 +1,34 @@
+# Assertions
+
+- `c1` is `asserted` from `s1`. Transcript text is not copied.
+- `c2` is `asserted` from `s3`, YouTube title, Uploaded at, and Speakers block.
+- `c3` is `asserted` from `s4`. The talk-page speaker line does not print Chris Souza.
+- `c4` is `asserted` because `s1` says Daniel and Pratika and `s3`, `s4`, `s5`, and `s6` print Preetika Bhateja and Daniel Bump. Those strings were not equated. `s7` is HTTP 404.
+- `c5` is `asserted` from `s1` and `s2`. The recording says YouTube ads and does not say Google.
+- `c6` is `asserted` from `s2`. Storage time is not a publication date.
+- `c7` is `contested` because the schedule and sessions.json print Model Whisperers and three Google speakers, while the YouTube title prints two speakers and YouTube Ads.
+- `c8` is `asserted` from `s1`, `s3`, and `s8`. The recording does not say seed-asset.
+- `c9` is `asserted` from `s1`.
+- `c10` is `asserted` from `s4`.
+- `c11` is `asserted` from `s1`. Heard raiders was kept.
+- `c12` is `asserted` from `s1`.
+- `c13` is `asserted` from `s4`.
+- `c14` is `asserted` from `s1` and `s3`. Heard LMS judges was not equated to printed LLM-as-judge.
+- `c15` is `asserted` from `s1`.
+- `c16` is `contested` because the recording, the talk page, and ZenML print overlapping but not identical disclaimer strings.
+- `c17` is `asserted` from `s1`.
+- `c18` is `asserted` from `s4`.
+- `c19` is `asserted` from `s3`, `s14`, and `s15`. Printed profile strings were not equated to heard Daniel.
+- `c20` is `contested` because the LinkedIn About paragraph and the Software Engineer lines disagree.
+- `c21` is `insufficient`. No public repository was found.
+- `c22` is `insufficient` for a talk paper. Further-reading pages were opened and do not name this talk.
+- `c23` is `asserted` from `s12`.
+- `c24` is `asserted` from `s13`.
+- `c25` is `asserted`. No package was named. The talk-page TypeScript block was not copied as a runnable snippet.
+- `c26` is `insufficient` for a public framework and tool repository. The strategy is in the recording.
+- `c27` is `provisional` from secondary `s11`.
+- `c28` is `asserted`. Tavily returned HTTP 432.
+- `c29` is `asserted` from continuity.
+- `c30` is `asserted` from `s10`.
+- `c31` is `insufficient`. No model id was named.
+- `c32` is `asserted` from `s4`. Printed surnames were not equated to heard given names.
