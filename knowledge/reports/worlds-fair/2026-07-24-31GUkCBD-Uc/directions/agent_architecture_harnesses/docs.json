@@ -1,0 +1,88 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "f8797c28-31ea-4c41-ac6e-f23fe6c2758e",
+  "retrieved_at": "2026-12-19T05:46:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named. This direction's captures named no package, library, or SDK. captures.json orchestration.framework.named_framework is null. claims.jsonl c10 and c29 say no opened page prints a public framework name. claims.jsonl c30 names pipeline components and prints no vendor or model id. findings.jsonl f5 says named tools have no vendor, model id, package, or commit. snippets.jsonl sn1 has package null. Context7 was not called.",
+  "named_but_not_queried": [
+    {
+      "name": "Arize",
+      "where": "captures/talk-page.md essay names Arize as Uber's observability platform; reused captures/talk-page.md essay section Route, edit, check and Resources links https://arize.com/docs/ax/instrument/what-are-traces and https://arize.com/docs/ax/concepts/evaluators/evaluating-agents; captures/tools.md",
+      "why": "Printed observability-platform name on the talk page. The tools capture kept Arize URLs outside this architecture hunt. This direction did not open those Arize docs. A platform name is not an installable package, library, or SDK named for Context7 on this direction."
+    },
+    {
+      "name": "multimodal LLM, router, editing agent, QA agent, diagnoser, Reflect, Synthesize, agent configuration store",
+      "where": "captures.json orchestration; captures/strategy.md; captures/framework.md; captures/tools.md; claims.jsonl c5, c6, c9, c10, c13, c15, c28, c29, c30",
+      "why": "Internal pipeline component names. named_framework remains null. These are not a public package, library, or SDK."
+    },
+    {
+      "name": "food enhancement agent",
+      "where": "captures/youtube-description.md Description; claims.jsonl c2 and c30",
+      "why": "Printed YouTube-description product string. It was not equated to the talk-page editing agent or QA agent. It is not a package."
+    },
+    {
+      "name": "LanceDB",
+      "where": "captures/speaker-jai-chopra.md biographical sentence",
+      "why": "Prior-employer product named on the speaker page. It is not named as a package used by this pipeline."
+    },
+    {
+      "name": "ZenML",
+      "where": "claims.jsonl c26; scout.json hunts.case_study",
+      "why": "Packet URL that was not shortlisted and was not opened. A packet lead is not a captured package."
+    },
+    {
+      "name": "github.com/guptasoumya, github.com/jaichopra, github.com/uber/submitqueue",
+      "where": "captures/linkedin-guptasoumya12.md Contact details; captures/linkedin-jaichopra.md Contact details; captures/org-uber.md outbound URLs; claims.jsonl c24",
+      "why": "Printed GitHub URLs that were not shortlisted and were not opened. A profile or outbound URL is not a package named for Context7."
+    },
+    {
+      "name": "LangGraph, CrewAI, AutoGen, Temporal",
+      "where": "captures/framework.md closing sentence",
+      "why": "The framework capture records that no opened page names those public agent frameworks. Absence is not a captured package."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/sources.jsonl",
+    "directions/agent_architecture_harnesses/claims.jsonl",
+    "directions/agent_architecture_harnesses/scout.json",
+    "directions/agent_architecture_harnesses/findings.jsonl",
+    "directions/agent_architecture_harnesses/snippets.jsonl",
+    "directions/agent_architecture_harnesses/demos.jsonl",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "directions/agent_architecture_harnesses/captures/talk-page.md",
+    "directions/agent_architecture_harnesses/captures/youtube-description.md",
+    "directions/agent_architecture_harnesses/captures/speaker-soumya-gupta.md",
+    "directions/agent_architecture_harnesses/captures/speaker-jai-chopra.md",
+    "directions/agent_architecture_harnesses/captures/org-uber.md",
+    "directions/agent_architecture_harnesses/captures/x-guptasoumya12.md",
+    "directions/agent_architecture_harnesses/captures/linkedin-guptasoumya12.md",
+    "directions/agent_architecture_harnesses/captures/x-jai-chopra.md",
+    "directions/agent_architecture_harnesses/captures/linkedin-jaichopra.md",
+    "captures/talk-page.md"
+  ],
+  "note": "No capture named a package, library, or SDK, so resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered.",
+  "transcript_text_copied": false
+}

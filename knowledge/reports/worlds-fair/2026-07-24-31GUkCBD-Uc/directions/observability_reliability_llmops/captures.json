@@ -1,0 +1,139 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "run_id": "f8797c28-31ea-4c41-ac6e-f23fe6c2758e",
+  "category_code": "observability_reliability_llmops",
+  "retrieved_at": "2026-12-19T05:45:00Z",
+  "question": "What do opened primary pages establish about production loops in 31GUkCBD-Uc: flat JSON logging, heard our eyes, production sampling and drift, dog-fooding feedback, marketplace conversion sliced by geo device and dish type, diagnoser routing, config-driven auto-tuning, observability on guardrails, and rollback, without equating heard our eyes to Arize unless a captured page does so?",
+  "scout_path": "artifacts/runs/f8797c28-31ea-4c41-ac6e-f23fe6c2758e/directions/observability_reliability_llmops/scout.json",
+  "scout_sha256": "0c0dc9a6e0d5c09f70e84edb55581eaa750ddb922cafc4f0819f5c45740ced1d",
+  "firecrawl_conversationId": "19d58a29-fcf0-427b-a0d7-374ecdeb4b6c",
+  "firecrawl_called": true,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "context7_called": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "transcript_text_copied": false,
+  "shortlist": [
+    "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+    "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+    "https://arize.com/docs/ax/instrument/what-are-traces",
+    "https://arize.com/docs/ax/concepts/evaluators/evaluating-agents"
+  ],
+  "fetched": [
+    "https://arize.com/docs/ax/instrument/what-are-traces",
+    "https://arize.com/docs/ax/concepts/evaluators/evaluating-agents"
+  ],
+  "reused": [
+    "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+    "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+  ],
+  "urls_failed": [],
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+      "origin": "already_captured",
+      "tool": "firecrawl",
+      "path": "captures/youtube.md",
+      "sha256": "4aeaad87296a037e1834de0baf4a482836882fd4df9e9fabb2d1895c92fed665",
+      "locator": "Title, Uploaded at 2026-07-24, Description. The Transcript section is a YouTube auto-caption track and was not used as the recording."
+    },
+    {
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "origin": "already_captured",
+      "tool": "firecrawl",
+      "path": "captures/talk-page.md",
+      "sha256": "066d3ada52e22729b746d96bb8ecab4281838612f2a748c2965751710528d391",
+      "locator": "Slide chapters, essay Route edit check, Turn production mismatches, Extend diagnosis, Evaluate what happens after deployment, Resources. Printed Arize is a talk-page spelling. It does not rewrite the recording."
+    },
+    {
+      "url": "https://arize.com/docs/ax/instrument/what-are-traces",
+      "origin": "shortlisted_talk_page_print",
+      "tool": "firecrawl",
+      "http_status": 200,
+      "path": "directions/observability_reliability_llmops/captures/arize-what-are-traces.md",
+      "sidecar": "directions/observability_reliability_llmops/captures/arize-what-are-traces.json",
+      "sha256": "9e74a4201d88d9fb64aaed7fc20a65cf982e6451cddf896cb7e47dadb3f9b28c",
+      "canonical_url": "https://arize.com/docs/ax/instrument/what-are-traces",
+      "title": "Tracing Concepts - Arize AX Docs",
+      "locator": "Heading Tracing Concepts; How Tracing Works; What's Inside a Trace; Last modified on December 16, 2026"
+    },
+    {
+      "url": "https://arize.com/docs/ax/concepts/evaluators/evaluating-agents",
+      "origin": "shortlisted_talk_page_print",
+      "tool": "firecrawl",
+      "http_status": 200,
+      "path": "directions/observability_reliability_llmops/captures/arize-evaluating-agents.md",
+      "sidecar": "directions/observability_reliability_llmops/captures/arize-evaluating-agents.json",
+      "sha256": "0ab56b7887869bcfb45d9e2bb842363734c9545dc225e4a36ad39e7d6e0a6d0f",
+      "requested_url": "https://arize.com/docs/ax/concepts/evaluators/evaluating-agents",
+      "resolved_url": "https://arize.com/docs/ax/evaluate/trace-and-session-evals#evaluating-agents",
+      "canonical_url": "https://arize.com/docs/ax/evaluate/trace-and-session-evals",
+      "title": "Trace and session evals - Arize AX Docs",
+      "locator": "Heading Trace and session evals; Evaluate agents component by component; Router; Last modified on December 16, 2026. The requested evaluating-agents URL resolved to this page."
+    }
+  ],
+  "name_separation": {
+    "our_eyes": "The recording says at Uber, we use our eyes. Heard our eyes was not equated to printed Arize. The talk-page essay names Arize. That printed sentence does not rewrite the recording.",
+    "arize": "Printed Arize appears on the talk page and on the opened Arize docs. Those pages do not establish what the recording said.",
+    "dog_feeding": "The recording says dog dog feeding and later dog fooding. The talk page prints dogfooding. Those strings were kept separate.",
+    "up_synthesize": "The recording says up synthesize agent and later synthesize agent. The talk page prints Synthesize. Heard up synthesize was not rewritten as the printed spelling.",
+    "aruba": "Heard Aruba and heard Rue Ba were not equated to printed Uber. Later recording sentences say Uber. Those later Uber hearings stay as heard Uber."
+  },
+  "package_names_found": [],
+  "named_standards_not_packages": [
+    "OpenTelemetry",
+    "OpenInference",
+    "OTLP"
+  ],
+  "docs_specialist_note": "The opened Arize pages name OpenTelemetry, OpenInference, OTLP, the Python enum OpenInferenceSpanKindValues, and the method client.spans.update_evaluations(). They print no pip install line, no npm install line, and no SDK package name. The traces page links https://github.com/Arize-ai/openinference. That GitHub URL was not on the shortlist and was not fetched. Context7 was not called.",
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "reason": "Scout repository queries returned HTTP 432 and no URL. No GitHub URL was shortlisted. The traces page links Arize-ai/openinference; that URL was not fetched. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "reason": "Scout paper queries returned HTTP 432 and no arXiv abs URL. No arXiv MCP tool was connected. No abstract was fetched. No PDF was saved. No method section was read."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ],
+      "reason": "The talk page and the recording describe an internal Uber Eats food-photo production system. No independent operator page, engineering blog, or ZenML case-study URL was shortlisted. Packet ZenML and Uber engineering-blog URLs were not fetched. Heard our eyes was not equated to printed Arize."
+    },
+    "demonstration": {
+      "status": "captured",
+      "urls": [
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+        "https://arize.com/docs/ax/instrument/what-are-traces",
+        "https://arize.com/docs/ax/concepts/evaluators/evaluating-agents"
+      ],
+      "reason": "The YouTube page and talk page were already captured. The two talk-page Arize doc URLs were fetched. No notebook or repository walk-through was shortlisted."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was shortlisted. Arize-ai/openinference was linked from the traces page and was not fetched.",
+    "paper": "No arXiv URL was shortlisted.",
+    "case_study": "Packet ZenML and Uber engineering-blog URLs were not shortlisted and were not fetched.",
+    "agent_orchestration": "This direction is observability_reliability_llmops. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study"
+  ],
+  "note": "Fetched only the two shortlisted Arize URLs that were not already captured. Reused the YouTube and talk-page captures. Did not search. Did not open packet URLs. Did not call Context7. Heard our eyes stays separate from printed Arize. A talk-page sentence that names Arize is a printed source. It does not rewrite the recording. Transcript text was not copied into these files."
+}

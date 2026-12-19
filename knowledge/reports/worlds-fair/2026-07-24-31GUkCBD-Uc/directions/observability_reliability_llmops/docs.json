@@ -1,0 +1,216 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "category_code": "observability_reliability_llmops",
+  "run_id": "f8797c28-31ea-4c41-ac6e-f23fe6c2758e",
+  "retrieved_at": "2026-12-19T05:47:09Z",
+  "quota_failed": true,
+  "quota_status": "Context7 MCP resolve-library-id returned Monthly quota exceeded for OpenTelemetry and OpenInference. CONTEXT7_API_KEY was set. The HTTPS API in knowledge/README.md was used. The key was not printed. HTTPS search and context returned HTTP 200.",
+  "mcp": {
+    "resolve_library_id_called": true,
+    "query_docs_called": false,
+    "calls": [
+      {
+        "libraryName": "OpenTelemetry",
+        "query": "OpenTelemetry Python setup configuration and OTLP exporter install",
+        "result": "Monthly quota exceeded"
+      },
+      {
+        "libraryName": "OpenInference",
+        "query": "OpenInference setup configuration span kind and Python instrumentation",
+        "result": "Monthly quota exceeded"
+      }
+    ]
+  },
+  "https_api_called": true,
+  "https_search_endpoint": "https://context7.com/api/v2/libs/search",
+  "https_context_endpoint": "https://context7.com/api/v2/context",
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. Context7 does not prove that Uber uses a package. Heard our eyes was not equated to printed Arize.",
+  "library_ids": [
+    "/websites/opentelemetry_io",
+    "/arize-ai/openinference"
+  ],
+  "library_id": "/websites/opentelemetry_io",
+  "query": "Python getting started setup install OpenTelemetry SDK and configure OTLP exporter",
+  "version": null,
+  "versions": {
+    "/websites/opentelemetry_io": null,
+    "/arize-ai/openinference": "blob/main"
+  },
+  "section": "Install opentelemetry-distro",
+  "setup_section_found": true,
+  "snippet_may_copy": true,
+  "snippet_allowed": true,
+  "status": "captured",
+  "context7_called": true,
+  "resolve_library_id_called": true,
+  "query_docs_called": true,
+  "libraries": [
+    {
+      "package": "OpenTelemetry",
+      "named_by": "s4 How Tracing Works names OpenTelemetry (OTel) and links https://opentelemetry.io/. captures.json named_standards_not_packages. Claim c22.",
+      "library_id": "/websites/opentelemetry_io",
+      "library_title": "OpenTelemetry",
+      "query": "Python getting started setup install OpenTelemetry SDK and configure OTLP exporter",
+      "https_search_http_status": 200,
+      "https_context_http_status": 200,
+      "version": null,
+      "version_note": "Search listed versions as an empty array. Context cites opentelemetry.io pages and does not name a docs release. The collector example output prints telemetry.sdk.version STRING(1.1.0); that string is example span output, not the docs version.",
+      "section": "Install opentelemetry-distro",
+      "section_source": "https://opentelemetry.io/docs/languages/python/getting-started/",
+      "setup_excerpt": "pip install opentelemetry-distro",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup",
+      "also_printed_setup": [
+        {
+          "section": "Install opentelemetry-distro with OTLP and instrumentation",
+          "section_source": "https://opentelemetry.io/docs/languages/python/distro/",
+          "setup_excerpt": "pip install opentelemetry-distro[otlp] opentelemetry-instrumentation"
+        },
+        {
+          "section": "Install OTLP exporter package",
+          "section_source": "https://opentelemetry.io/docs/languages/python/getting-started/",
+          "setup_excerpt": "pip install opentelemetry-exporter-otlp"
+        },
+        {
+          "section": "Install",
+          "section_source": "https://opentelemetry.io/docs/zero-code/python/logs-example/",
+          "setup_excerpt": "pip install opentelemetry-distro\npip install opentelemetry-exporter-otlp\npip install opentelemetry-instrumentation-logging"
+        }
+      ],
+      "search_results_not_queried": [
+        {
+          "id": "/open-telemetry/opentelemetry-python",
+          "title": "OpenTelemetry Python",
+          "versions_listed": ["v1.42.1", "v1.44.0", "v1.45.1", "v1.45.2", "v1.34.1", "v1.27.0", "v1.41.1"],
+          "reason": "Search ranked this Python SDK first. The capture named OpenTelemetry and linked opentelemetry.io. It did not name the opentelemetry-python package. That id was not queried."
+        },
+        {
+          "id": "/open-telemetry/opentelemetry.io",
+          "title": "OpenTelemetry",
+          "reason": "GitHub copy of the OpenTelemetry site. /websites/opentelemetry_io was selected as the official docs id matching the capture link."
+        },
+        {
+          "id": "/hyperdxio/opentelemetry.io",
+          "title": "OpenTelemetry",
+          "reason": "A different OpenTelemetry docs mirror. Not queried."
+        },
+        {
+          "id": "/open-telemetry/opentelemetry-collector",
+          "title": "OpenTelemetry Collector",
+          "versions_listed": ["v0.164.0", "v0.158.0", "v0.162.0", "v0.163.0", "v0.154.0", "v0.144.0", "v0.146.1"],
+          "reason": "The capture named OTLP export. It did not name the Collector package. That id was not queried."
+        }
+      ],
+      "note": "These setup lines are OpenTelemetry documentation. They do not establish that Uber installed OpenTelemetry. The opened Arize pages printed no pip or npm package."
+    },
+    {
+      "package": "OpenInference",
+      "named_by": "s4 How Tracing Works names OpenInference and links https://github.com/Arize-ai/openinference. s4 Setting the Span Kind names openinference.span.kind and OpenInferenceSpanKindValues. s5 names OpenInference context managers. captures.json named_standards_not_packages. Claims c22 and c23.",
+      "library_id": "/arize-ai/openinference",
+      "library_title": "OpenInference",
+      "query": "Python setup install OpenInference instrumentation and set span kind OpenInferenceSpanKindValues",
+      "also_queried": [
+        "Set OpenInference span kind with OpenInferenceSpanKindValues and openinference.span.kind",
+        "Python OpenInferenceSpanKindValues TOOL span kind attribute"
+      ],
+      "https_search_http_status": 200,
+      "https_context_http_status": 200,
+      "version": "blob/main",
+      "version_note": "Search listed versions as an empty array. Context cites github.com/arize-ai/openinference/blob/main and does not name a release or commit sha. The GitHub URL on the traces page was not fetched.",
+      "section": "Install openinference-instrumentation via pip",
+      "section_source": "https://github.com/arize-ai/openinference/blob/main/python/openinference-instrumentation/README.md",
+      "setup_excerpt": "pip install openinference-instrumentation",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup",
+      "span_kind_section": "Spans > Span Kind",
+      "span_kind_section_source": "https://github.com/arize-ai/openinference/blob/main/spec/general/traces.md",
+      "span_kind_excerpt": "OpenInference defines its own span kinds, such as `LLM`, `TOOL`, and `RETRIEVER`, that describe the role of the operation in an AI application. Because the names would conflict, the OpenInference span kind is stored in the `openinference.span.kind` attribute.",
+      "tool_span_section": "openinference.tool span",
+      "tool_span_section_source": "https://github.com/arize-ai/openinference/blob/main/semantic-conventions/docs/registry/spans/tool.md",
+      "tool_span_excerpt": "`openinference.span.kind` MUST be `TOOL`.",
+      "python_enum_returned": false,
+      "python_enum_note": "Context7 did not return the Python enum OpenInferenceSpanKindValues named on the Arize traces page. Returned span-kind examples used TypeScript OpenInferenceSpanKind, Java OpenInferenceSpanKind, and a Python notebook argument openinference_span_kind=\"tool\". Those examples are not the captured Python enum.",
+      "also_returned_not_copied": [
+        {
+          "heading": "Install openinference-instrumentation in editable mode",
+          "source": "https://github.com/arize-ai/openinference/blob/main/python/DEVELOPMENT.md",
+          "excerpt": "pip install -e ./python/openinference-instrumentation",
+          "reason": "Editable development install. Not the package README setup section."
+        },
+        {
+          "heading": "Python Workspace Guide > Essential Commands > Setup",
+          "source": "https://github.com/arize-ai/openinference/blob/main/python/AGENTS.md",
+          "reason": "Contributor workspace setup, including tox-uv==1.11.2. Not the published package install."
+        },
+        {
+          "heading": "OpenInference Microsoft Agent Framework Instrumentation > Usage > Basic Setup",
+          "source": "https://github.com/arize-ai/openinference/blob/main/python/instrumentation/openinference-instrumentation-agent-framework/README.md",
+          "reason": "A framework-specific instrumentation example. The capture did not name Microsoft Agent Framework as a package to document."
+        }
+      ],
+      "search_results_not_queried": [
+        {
+          "id": "/websites/deepwiki_arize-ai_coding-harness-tracing",
+          "title": "Arize Coding Harness Tracing (DeepWiki)",
+          "reason": "Unrelated library returned by the OpenInference search. The capture did not name it. Not queried."
+        },
+        {
+          "id": "/arize-ai/coding-harness-tracing",
+          "title": "Arize Coding Harness Tracing",
+          "reason": "Unrelated library returned by the OpenInference search. The capture did not name it. Not queried."
+        }
+      ],
+      "note": "pip install openinference-instrumentation is an OpenInference documentation setup line. It does not establish that Uber installed OpenInference. The opened Arize pages printed no pip or npm package. The traces page GitHub link was not fetched."
+    }
+  ],
+  "named_but_not_queried": [
+    {
+      "name": "OTLP",
+      "where": "s4 How Tracing Works step 2; captures.json named_standards_not_packages; claim c22",
+      "why": "Named protocol for span export. Not a pip or npm package. OpenTelemetry docs were queried for OTLP exporter setup. OTLP was not resolved as a separate library."
+    },
+    {
+      "name": "Arize and Arize AX",
+      "where": "s3 talk-page essay and Resources; s4 and s5 Arize AX docs headings; captures.json name_separation.arize",
+      "why": "Printed product and docs name. The opened pages print no Arize SDK package, pip install line, or npm install line. Heard our eyes was not equated to printed Arize. Arize was not resolved as a library."
+    },
+    {
+      "name": "OpenInferenceSpanKindValues",
+      "where": "s4 Setting the Span Kind; claim c23",
+      "why": "Python enum named on the traces page. Not a package. Context7 was queried on /arize-ai/openinference and did not return that enum."
+    },
+    {
+      "name": "client.spans.update_evaluations()",
+      "where": "s5 Log trace and session evals from code; claim c26",
+      "why": "Method name on the evals page. The page prints no package or SDK install name. Not resolved as a library."
+    },
+    {
+      "name": "Arize-ai/openinference",
+      "where": "s4 OpenInference link https://github.com/Arize-ai/openinference; claim c27",
+      "why": "GitHub URL linked from the traces page. Not shortlisted and not fetched. Context7 was called for OpenInference because the capture named OpenInference, not because that GitHub page was opened."
+    }
+  ],
+  "captures_checked": [
+    "directions/observability_reliability_llmops/captures.json",
+    "directions/observability_reliability_llmops/sources.jsonl",
+    "directions/observability_reliability_llmops/claims.jsonl",
+    "directions/observability_reliability_llmops/captures/arize-what-are-traces.md",
+    "directions/observability_reliability_llmops/captures/arize-evaluating-agents.md",
+    "captures/talk-page.md",
+    "captures/youtube.md"
+  ],
+  "claims_read": ["c4", "c7", "c22", "c23", "c24", "c26", "c27", "c30"],
+  "sources_read": ["s3", "s4", "s5"],
+  "package_names_found_on_captures": [],
+  "setup_lines_docs_print": [
+    "pip install opentelemetry-distro",
+    "pip install opentelemetry-distro[otlp] opentelemetry-instrumentation",
+    "pip install opentelemetry-exporter-otlp",
+    "pip install openinference-instrumentation"
+  ],
+  "note": "Opened Arize pages named OpenTelemetry, OpenInference, and OTLP and printed no pip or npm package. Context7 was called only for OpenTelemetry and OpenInference. MCP was over quota; the HTTPS API returned /websites/opentelemetry_io with no version and /arize-ai/openinference at blob/main. Setup lines above are printed by those docs. They are not evidence that Uber uses either library. Firecrawl was not called. No unrelated library was queried. Heard our eyes stays separate from printed Arize. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

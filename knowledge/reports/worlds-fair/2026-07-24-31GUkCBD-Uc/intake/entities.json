@@ -1,0 +1,252 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Soumya Gupta Jai Chopra Uber"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": false,
+    "https_http_status": 432,
+    "https_note": "The parent recorded that the Tavily HTTPS API returned HTTP 432 on this session. This intake did not call HTTPS again.",
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the one canonical identity query. tvly was not on PATH. No page was scraped. Packet URLs were not opened. The talk page URL printed in the YouTube description was not opened. Speaker social URLs printed in the YouTube description were not opened. The YouTube capture prints names and those URLs. It does not settle a canonical person or organization page, because those linked pages were not opened. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id. Packet pages were not opened.",
+    "library": "The recording names no installable library.",
+    "repository": "The recording names no GitHub owner or repository.",
+    "protocol": "The recording names no protocol.",
+    "model": "The recording says LLM, a lower latency smaller model, and frontier models used for image editing. It names no model vendor or model id."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Jay"],
+      "names_printed": ["Jai Chopra"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the first speaker's name is Jay. After a restart he says Jay again. The second speaker later says Jay. He does not say a surname, Product Manager, Product Lead, Applied AI, or Cruise. The catalog title, the YouTube title, and the YouTube description print Jai Chopra. The description prints Product Manager, Uber, Product Lead on Uber's Applied AI team, and prior work at Cruise and several startups. Those strings were not equated. Printed social URLs https://x.com/jai_chopra and https://linkedin.com/in/jaichopra were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": ["Sonya", "Somya"],
+      "names_printed": ["Soumya Gupta"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the first speaker is here with Sonya. Later the first speaker hands over to Somya. The second speaker does not say a surname, ML Engineer, Tech Lead, or Applied AI Engineer. The catalog title, the YouTube title, and the YouTube description print Soumya Gupta. The description prints ML Engineer, Uber, and Tech Lead and Applied AI Engineer. Those strings were not equated. Heard Sonya and heard Somya were not equated to each other as a settled spelling, and neither was equated to printed Soumya. Printed social URLs https://x.com/guptasoumya12 and https://www.linkedin.com/in/guptasoumya12/ were not opened. A shared surname Gupta is not a person match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e3",
+      "kind": "organization",
+      "names_heard": ["Aruba", "Rue Ba", "Uber"],
+      "names_printed": ["Uber", "Uber Technologies, Inc."],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard employer strings. The opening says computer vision team at Aruba. A later pairwise-comparison sentence says Rue Ba. Later sentences say Uber, including mobility side on Uber, logging at Uber, dog-fooding culture at Uber, and product teams at Uber. Heard Aruba and heard Rue Ba were not equated to Uber. The recording's later Uber hearings stay as heard Uber. The catalog title prints Uber. The catalog organization cell prints Uber Technologies, Inc. The YouTube title and description print Uber. Those printed strings were not equated to Aruba or Rue Ba. Uber is a mega-company. The talk is about the delivery marketplace, not only the parent. AWS is not Amazon. Packet URL https://www.uber.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "organization",
+      "names_heard": ["computer vision team"],
+      "names_printed": ["computer vision team", "Applied AI", "Applied AI team"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard division. The recording says they are part of the computer vision team. The August packet also prints computer vision team. The YouTube description prints Applied AI Engineer, Applied AI team, and Product Lead on Uber's Applied AI team. The recording does not say Applied AI. Heard computer vision team was not equated to printed Applied AI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e5",
+      "kind": "product",
+      "names_heard": ["Uber Eats", "Uber Eats app", "delivery marketplace"],
+      "names_printed": ["Uber Eats"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the delivery marketplace Uber Eats, the Uber Eats app, and more modalities on Uber Eats, especially video. The YouTube description prints Uber Eats merchants. Uber Eats is a product of Uber. The talk is actually about this delivery marketplace. Packet URL https://www.ubereats.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e6",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Cruise"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "YouTube description only. Printed as prior work of Jai Chopra. The recording does not say Cruise. No catalog row is Cruise. The printed URL was not a Cruise homepage. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "product",
+      "names_heard": ["our eyes"],
+      "names_printed": ["Arize", "Arize AI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says at Uber, we use our eyes, in the logging note. Heard our eyes was not equated to Arize. The August packet does not name Arize in the organizations file. Catalog Arize rows are other speakers. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "model",
+      "names_heard": ["LLM"],
+      "names_printed": ["LLM"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the model asked to describe what it sees in the photo. No vendor or model id is spoken."
+    },
+    {
+      "id": "e9",
+      "kind": "model",
+      "names_heard": ["lower latency smaller model"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a possible router branch that saves cost and improves user experience at a quality trade-off. No model name is spoken."
+    },
+    {
+      "id": "e10",
+      "kind": "model",
+      "names_heard": ["frontier models", "frontier teams"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the image-editing models whose object-coherence and physics-plausibility problems can leak into the applied use case. No vendor or model id is spoken."
+    },
+    {
+      "id": "e11",
+      "kind": "product",
+      "names_heard": ["image understanding and routing agents", "router"],
+      "names_printed": ["image understanding and routing"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "First pipeline stage. Describes the photo, builds structured output, grades a rubric, and decides enhance or skip."
+    },
+    {
+      "id": "e12",
+      "kind": "product",
+      "names_heard": ["image editing agent", "QA agent"],
+      "names_printed": ["food enhancement agent"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says image editing agent and QA agent. The YouTube description prints food enhancement agent. Those strings were not equated as a settled product name."
+    },
+    {
+      "id": "e13",
+      "kind": "product",
+      "names_heard": ["umbrella diagnosis agent", "diagnoser agent", "diagnoser"],
+      "names_printed": ["diagnoser"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Higher-level abstraction that takes feedback from several loops, localizes the agent to optimize, and can write config for auto-tuning."
+    },
+    {
+      "id": "e14",
+      "kind": "product",
+      "names_heard": ["prompt optimizer agent", "reflect agent", "up synthesize agent", "synthesize agent"],
+      "names_printed": ["reflect", "synthesize"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Auto-tuning sub-agents. Heard up synthesize agent was kept as heard. The August packet prints synthesize."
+    },
+    {
+      "id": "e15",
+      "kind": "product",
+      "names_heard": ["new agent store", "agent store"],
+      "names_printed": ["agent store"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the place a passing new agent version is registered for the next production run."
+    },
+    {
+      "id": "e16",
+      "kind": "benchmark",
+      "names_heard": ["confusion matrix", "precision recall", "recall"],
+      "names_printed": ["confusion matrix", "recall"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Router evaluation. Recall is the routing guardrail so a bad image does not slip through. An n by n matrix is named for multi-branch routing."
+    },
+    {
+      "id": "e17",
+      "kind": "benchmark",
+      "names_heard": ["pass at K"],
+      "names_printed": ["pass-at-K", "pass at K"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Enhancement metric: pass rate at the Kth iteration. Pairwise comparison is the judgment used for that pass."
+    },
+    {
+      "id": "e18",
+      "kind": "benchmark",
+      "names_heard": ["pairwise comparison"],
+      "names_printed": ["pairwise comparison"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Input image versus output image. Criteria named include faithful, complete, natural, and realistic. Output is yes, no, or unsure. The detailed definition is called proprietary."
+    },
+    {
+      "id": "e19",
+      "kind": "case_study",
+      "names_heard": ["Uber Eats food photo enhancement", "production use case"],
+      "names_printed": ["Uber Eats food enhancement agent"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Internal production system for smaller independent merchants on the delivery marketplace. No public system URL is spoken. Packet ZenML and engineering-blog URLs were not opened."
+    },
+    {
+      "id": "e20",
+      "kind": "case_study",
+      "names_heard": ["cheeseburger", "six chicken wings", "eight pieces chicken wings"],
+      "names_printed": ["routing false fail", "routing recall miss"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Routing failure examples. A high-quality cheeseburger was sent to enhancement. A six-wing photo whose dish name says eight pieces was approved."
+    },
+    {
+      "id": "e21",
+      "kind": "case_study",
+      "names_heard": ["sweet potato fries"],
+      "names_printed": ["sweet potato fries"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Enhancement example rejected on the first QA iteration for portion size and unrealistic plating, then passed on the second."
+    },
+    {
+      "id": "e22",
+      "kind": "case_study",
+      "names_heard": ["shrimp", "source at the bottom of the sushi", "ceramic bowl", "plate is covering the sauce", "wontons"],
+      "names_printed": ["faithfulness", "completeness", "reward hacking"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Pairwise failure modes. Heard source on the sushi example was not rewritten as sauce. A later example says sauce. The wonton count is unsure and rejected in production."
+    },
+    {
+      "id": "e23",
+      "kind": "product",
+      "names_heard": ["publish-ready QA", "Swiss cheese model"],
+      "names_printed": ["Swiss cheese model"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Final gate before publish. Policy checks and a more holistic quality check, with redundancy after the earlier QA loop."
+    },
+    {
+      "id": "e24",
+      "kind": "product",
+      "names_heard": ["e-bows", "e-bow loops", "generation of the vowels"],
+      "names_printed": ["evals", "Evals", "closed-loop evals"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard topic strings. The catalog and YouTube titles print Evals. Those printed strings were not used to rewrite the hearings."
+    },
+    {
+      "id": "e25",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["AI Engineer"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "YouTube uploader and talk-page host. Printed URLs https://www.youtube.com/watch?v=31GUkCBD-Uc and https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent. The talk page was not opened. AI Engineer is not the speaker employer."
+    }
+  ]
+}

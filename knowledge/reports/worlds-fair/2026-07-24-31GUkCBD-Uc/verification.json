@@ -1,0 +1,185 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "bundle_id": "2026-07-24-31GUkCBD-Uc",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-19T05:55:00Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript opening says the first speaker's name is Jay and that he is here with Sonya. Later the first speaker hands over to Somya. The recording does not say the surnames Gupta or Chopra. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The YouTube capture and the re-fetched watch page title is Building Closed-Loop Evals for a Multimodal Agent at Scale \u2014 Soumya Gupta & Jai Chopra, Uber. Uploaded at is 2026-07-24. The description Speakers block prints Soumya Gupta as ML Engineer, Uber, and Jai Chopra as Product Manager, Uber."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The talk-page heading prints Building Closed-Loop Evals for a Multimodal Agent at Uber Scale and names Soumya Gupta and Jai Chopra with Uber. The YouTube title prints at Scale. Those printed titles disagree. The claim stays contested."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The storage transcript says Jay, Sonya, and Somya. The YouTube title, talk page, and speaker-page headings print Soumya Gupta and Jai Chopra. Heard Jay was not equated to printed Jai Chopra. Heard Sonya and heard Somya were not equated to printed Soumya Gupta."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The storage transcript says the speakers are part of the computer vision team at Aruba. Later it says Uber Eats, the mobility side on Uber, logging at Uber, and product teams at Uber. Heard Aruba and heard Rue Ba were not equated to Uber. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "Catalog line 848 organization cell prints Uber Technologies, Inc. Catalog published_on is 2026-07-24. queue.json storage_created_at is 2026-08-22T20:33:35.505Z. Storage time is recorded separately from the publication date."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The YouTube description prints Uber's Applied AI team. The Jai Chopra speaker page prints Uber's computer-vision team. The Soumya Gupta speaker page prints applied AI technical lead at Uber building computer-vision and generative systems. Heard computer vision team was not equated to printed Applied AI."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The storage transcript says the delivery marketplace Uber Eats does about 90 billion run rate per year, adds millions of items each month, grows 20 percent year-on-year, and operates in 10,000 cities. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The storage transcript says smaller independent merchants lack photos that match what the eater will get, because of time, know-how, and photo-shoot cost. It says the system must stay faithful to the original image, preserve merchant brand, and avoid everything looking the same. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The storage transcript describes image understanding and routing, an image editing agent in a QA loop, then post-processing and QA before publishing to the menu. Skip keeps the original. After failed loops they do not publish. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The talk-page essay says a multimodal LLM describes the photograph and produces structured output, and a router chooses enhancement or skipping. Enhancement can revise in a loop with a QA agent. Within K iterations the system either passes or accepts a coverage hit."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The storage transcript treats router evaluation as a classifier with a confusion matrix, precision, and recall. It says the routing guardrail is recall, so a bad image does not slip through. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The talk-page slide chapter Routing Evals says a confusion matrix shows correct and false enhance and skip decisions, measured with precision and recall against human labels. The essay says recall is the routing guardrail."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The storage transcript says human labels are the golden source of truth. The talk-page essay says the team compares agent outputs with a golden dataset. Those printed and heard wordings were kept as each source states them. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The storage transcript says enhancement is generate an image-specific prompt, enhance the image, then a multi-dimensional QA gate on plating, faithfulness, and colors, up to K iterations. The metric is pass at K. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The talk-page essay prints pass at K as the pass rate at the Kth iteration and says the talk does not specify whether the aggregate rate is cumulative through K attempts or measured only at iteration K. The slide chapter prints pass@k. The recording says pass at K. Those printed and heard spellings were kept separate. The claim stays contested."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The storage transcript says pairwise comparison judges input versus output, with criteria including faithful, complete, natural, and realistic, and output yes, no, or unsure. It says the detailed definition is proprietary and that they align with product, design, policy, and legal. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The talk-page essay says pairwise comparison assesses whether the output is better, with disclosed dimensions including faithfulness, completeness, naturalness, and realism, and a judgment of yes, no, or unsure."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The storage transcript names added shrimp; removed source at the bottom of the sushi; a generic ceramic bowl after oversteer, called reward hacking; a plate covering the sauce; frontier-model object and physics leaks; and an unsure wonton count rejected in production. Heard source was not rewritten as sauce. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The talk-page slide chapters say the edit adds shrimp, removes sauce from beneath the sushi, moves ice cream to a generic ceramic bowl, leaves a ketchup cup under a plate, and cannot verify eight wontons. The essay says a plate covering the sauce. Those printed sauce and ketchup-cup wordings were kept separate from the recording's source hearing."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The storage transcript describes publish-ready QA as the last gate and a Swiss cheese model with redundant QA. The talk-page essay attributes the Swiss cheese explanation to Chopra. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The storage transcript says they log everything in a flat JSON of the end-to-end orchestration, that logging comes first, and that at Uber they use our eyes. Heard our eyes was not equated to Arize. The recording does not say Arize. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The talk-page essay says Chopra names Arize as Uber's observability platform and links the Arize AX tracing page. It says the flat JSON is Uber's execution representation, not a claim that Arize's general trace model is flat. That printed Arize spelling does not rewrite the recording."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The Arize tracing capture says Arize AX tracing uses OpenTelemetry and OpenInference, and that span kind is set via openinference.span.kind in ALL CAPS. It names OpenInferenceSpanKindValues. It does not say Uber uses that SDK."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The storage transcript says production data is sampled, sent to human labelers, and mismatches go to an umbrella diagnosis agent that triggers config-driven auto-tuning. It names a reflect agent and an up synthesize agent, an agent store, observability on guardrails, and quick rollback. Heard up synthesize was not rewritten as the talk-page Synthesize spelling. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The talk page says mismatches go to an umbrella diagnoser agent, the prompt optimizer divides work between Reflect and Synthesize, and a passing configuration is registered in the agent configuration store. It prints no public framework name."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The talk-page essay says internal testing collects thumbs-up and thumbs-down judgments and free-form feedback, and that production evaluation includes conversion, with slices by geography, device type, and dish type. It reports no numerical conversion lift."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The storage transcript names an LLM, a lower-latency smaller model, and frontier image-editing models. It names no model vendor or model id. The talk page also names no model vendor. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "Direction scout files record Tavily MCP and HTTPS HTTP 432 and no returned URL. github.com/guptasoumya lists unrelated public notebooks. github.com/jaichopra pins lancedb/lancedb and lance-format/lance, which the speaker page ties to earlier LanceDB work, not this agent. No public repository for the Uber Eats enhancement agent was found. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "The YouTube description and the talk-page Resources section print no arXiv id. No arXiv paper for this talk was found. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The 8 September 2022 Uber engineering post Deduping and Storing Images at Uber Eats describes content-addressable image storage. It does not describe the closed-loop enhancement agent."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The ZenML LLMOps page is a secondary case study of this Uber Eats image-enhancement system. It restates the 90 billion run rate, computer vision team, confusion matrices, recall guardrail, flat JSON, diagnoser, and Swiss cheese model. It says Uber uses an internal observability platform and does not name Arize on the opened page. The claim stays provisional."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "The OpenTelemetry Python getting-started capture and the re-fetched page print pip install opentelemetry-distro. The openinference-instrumentation README capture and the re-fetched blob/main page print pip install openinference-instrumentation. Those docs do not show that Uber installed either package."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "intake/continuity.json records match_count 0 and person_match_count 0. Shared surname Gupta is not a person match. CoEIs6Xm8m8 cites an Uber CTO story and is a different talk. Ledger search found no Uber, Soumya Gupta, or Jai Chopra speaker line."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "The Jai Chopra speaker page says that at Cruise he worked on machine-learning infrastructure, and that he later became head of product at LanceDB. The recording does not say Cruise or LanceDB. The YouTube description says he previously worked at Cruise and several startups. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "The storage transcript says a high-quality cheeseburger was sent to enhancement, and that a six-wing photo whose dish name says eight pieces was approved. The talk-page slide chapters Routing Failures: Precision Miss and Recall Miss describe those routing misses. Transcript text is not copied."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c9",
+      "reason": "The Q1 2026 capture and the re-fetched release say Gross Bookings grew 25 percent year over year to $53.7 billion, date the release May 06, 2026, and print Delivery 25,992 for the quarter ended March 31, 2026. The table header prints In millions, except percentages. Gross Bookings are defined as the total dollar value. The page does not print the phrase million dollars. The claim's 25,992 million dollars wording is not on the page."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The storage transcript summarizes the model loop, then says there are more feedback loops. It names internal dog-fooding with thumbs and free-form feedback, and production conversion sliced by geos, device type, and dish type. Those are two further loops after the model loop. The recording does not name three further loops. Heard dog dog feeding and dog fooding are present. Transcript text is not copied."
+    }
+  ],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The body pip install opentelemetry-distro is present in the OpenTelemetry Python getting-started capture Instrumentation block and on the re-fetched page. The cited path names Installation; the install line sits in the Instrumentation section of that same getting-started page. runnable true is supported for that copied line."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "The body pip install openinference-instrumentation is present in python/openinference-instrumentation/README.md Installation on blob/main, in the run capture and on the re-fetched page. runnable true is supported for that copied line."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Heard Jay, Sonya, and Somya were not equated to printed Jai Chopra or Soumya Gupta. Heard Aruba and Rue Ba were not equated to Uber. Heard source was not rewritten as talk-page sauce. Heard our eyes was not equated to Arize. Uber is a mega-company; the talk is about Uber Eats, and the catalog cell Uber Technologies, Inc. was kept as the printed parent. Continuity person_match_count is 0; no speaker match rests on a shared surname. No paper abstract was used as a method source. guide.md cites claim ids, including c9 and c28. Snippets sn1 and sn2 were found at the cited docs. Status stays draft. guide.md was not rewritten.",
+  "parent_applied": [
+    {
+      "claim_id": "c9",
+      "action": "narrowed to the printed Delivery 25,992 figure and the table header In millions, except percentages"
+    },
+    {
+      "claim_id": "c28",
+      "action": "narrowed to two further loops after the model loop"
+    }
+  ]
+}

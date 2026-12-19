@@ -1,0 +1,101 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "category_code": "multimodal_realtime_systems",
+  "run_id": "f8797c28-31ea-4c41-ac6e-f23fe6c2758e",
+  "retrieved_at": "2026-12-19T05:48:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No capture named a package, library, or SDK for this multimodal food-photo system. captures.json named_image_model is false. claims.jsonl c4, c6, c15, c16, and c23 record that opened pages name no model vendor or model id. Intake entities.json absent_kinds.library says the recording names no installable library. Context7 resolve-library-id and query-docs were not called. No model SDK was invented.",
+  "named_image_model": false,
+  "fetched": [
+    "https://ai.engineer/topics/generative-media",
+    "https://ai.engineer/topics/vision-and-video"
+  ],
+  "reused": [
+    "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+    "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+  ],
+  "named_but_not_queried": [
+    {
+      "name": "LLM",
+      "where": "intake entity e8; claims.jsonl c10; captures.json name_separation.heard_llm; talk-page.md essay Route, edit, check",
+      "why": "Heard and printed unnamed model. The talk page prints multimodal LLM. No vendor, model id, package, library, or SDK was named. No model SDK was invented."
+    },
+    {
+      "name": "lower latency smaller model",
+      "where": "intake entity e9; claims.jsonl c23; captures.json name_separation",
+      "why": "Heard unnamed router-branch model. No vendor, model id, or package was named."
+    },
+    {
+      "name": "frontier models, frontier teams, and underlying image-editing models",
+      "where": "intake entity e10; claims.jsonl c15 and c23; captures.json name_separation.heard_frontier; talk-page.md Hidden Ketchup Cup and Catch overcorrection",
+      "why": "Heard and printed unnamed image-editing models. No vendor, model id, package, library, or SDK was named. No model SDK was invented."
+    },
+    {
+      "name": "food enhancement agent",
+      "where": "claims.jsonl c2 and c24; youtube-description.md Description first paragraph",
+      "why": "Printed YouTube-description product string. Not equated to printed talk-page image editing agent. No package was named."
+    },
+    {
+      "name": "image editing agent",
+      "where": "claims.jsonl c12 and c24; talk-page.md essay Route, edit, check; captures.json name_separation.image_editing_agent",
+      "why": "Printed talk-page product string. Not equated to printed food enhancement agent. No package was named."
+    },
+    {
+      "name": "Uber Eats",
+      "where": "intake entity e5; claims.jsonl c2; youtube-description.md Description",
+      "why": "Named delivery-marketplace product. Not an installable package, library, or SDK."
+    },
+    {
+      "name": "JSON",
+      "where": "talk-page.md Before you start; talk-page.md flat JSON execution record",
+      "why": "Named data format. The talk page says the field names illustrate the flat arrangement rather than reproduce Uber's schema. Not an installable package."
+    },
+    {
+      "name": "Arize",
+      "where": "talk-page.md essay Logging precedes optimization; talk-page.md Resources Arize AX Tracing Concepts; captures.json not_fetched.arize",
+      "why": "Printed talk-page observability platform. This direction did not fetch the Arize resource URLs. captures.json records that heard our eyes was not equated to Arize. Observability of this system stays in observability_reliability_llmops. No Arize package, library, or SDK name was captured here. Context7 was not called for Arize."
+    },
+    {
+      "name": "Diffusers, Imagen, and Gemini",
+      "where": "captures/topic-generative-media.md general topic prose and references; captures.json cap3 note and name_separation.topic_page_models",
+      "why": "General names on the generative-media topic index. captures.json records that model names in general topic prose were not treated as models named by this recording. They are not packages this direction's food-photo captures named."
+    },
+    {
+      "name": "PyTorch and Torchvision",
+      "where": "captures/topic-vision-and-video.md general topic prose and references; captures.json cap4 note and name_separation.topic_page_models",
+      "why": "General library names on the vision-and-video topic index. captures.json records that those names were not treated as named by this recording. They are not packages this direction's food-photo captures named."
+    }
+  ],
+  "captures_checked": [
+    "directions/multimodal_realtime_systems/captures.json",
+    "directions/multimodal_realtime_systems/sources.jsonl",
+    "directions/multimodal_realtime_systems/claims.jsonl",
+    "directions/multimodal_realtime_systems/captures/youtube-description.md",
+    "directions/multimodal_realtime_systems/captures/talk-page.md",
+    "directions/multimodal_realtime_systems/captures/talk-page.json",
+    "directions/multimodal_realtime_systems/captures/topic-generative-media.md",
+    "directions/multimodal_realtime_systems/captures/topic-vision-and-video.md"
+  ],
+  "note": "No package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No model SDK was invented. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}
