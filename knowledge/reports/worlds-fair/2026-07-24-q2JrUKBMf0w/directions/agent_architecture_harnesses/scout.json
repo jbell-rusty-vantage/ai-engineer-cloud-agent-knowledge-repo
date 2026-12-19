@@ -1,0 +1,435 @@
+{
+  "video_id": "q2JrUKBMf0w",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What strategy, framework, and tools does this talk describe for agent as a judge and for Signal as a long-running agent, naming the employer division and keeping heard Alex separate from printed Alyx?",
+  "entity_ids": ["e17", "e18", "e20", "e24", "e25"],
+  "division": "Arize",
+  "division_note": "Intake records that the recording says the speaker is Aparna, one of the founders of Arize. The recording does not say Arize AI, Dhinakaran, CPO, or Dynatrace. The catalog title prints Aparna Dhinakaran, Arize AI. The catalog organization cell prints Arize AI. Heard Arize was not rewritten as printed Arize AI. Continuity records that Arize is not a mega-company division in the recording, and that no lab, platform group, or subsidiary was spoken. Dynatrace is packet parent only. Dynatrace is not Arize. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled the employer string or a division.",
+  "name_separation": {
+    "heard_arize_not_equated_to_printed_arize_ai": "Heard Arize and printed Arize AI were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_alex_not_equated_to_printed_alyx": "Heard Alex and printed Alyx were searched as separate queries. No Tavily URL returned. Heard Alex was not equated to printed Alyx. The recording does not say Alyx.",
+    "heard_agent_as_a_judge_not_equated_to_printed_agent_as_a_judge_hyphenated": "Heard agent as a judge and printed agent-as-a-judge were searched as separate queries. No Tavily URL returned. Those printed forms were not used to rewrite the hearing.",
+    "dynatrace_not_arize": "Dynatrace was searched separately. The recording does not say Dynatrace. Dynatrace is not Arize. Packet Dynatrace URLs were not added.",
+    "packet_arize_ax_not_spoken": "The recording does not say Arize AX, AX, Phoenix, or OpenInference. Those packet names were not treated as spoken tools. Packet URLs were not added."
+  },
+  "queries": [
+    {
+      "query": "Arize agent as a judge Signal long-running agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard employer string Arize with heard agent as a judge and heard Signal. Printed Arize AI was not added."
+    },
+    {
+      "query": "Arize agent as a judge strategy adaptive dynamic analysis",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for heard Arize. Printed Arize AI was not added."
+    },
+    {
+      "query": "Arize Signal long-running agent framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for heard Arize and heard Signal. Printed Arize AI was not added."
+    },
+    {
+      "query": "Arize Signal tools traces pull request",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for heard Arize Signal, traces, and a pull request. Printed Arize AI was not added."
+    },
+    {
+      "query": "Arize AI agent as a judge Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_printed_arize_ai",
+      "note": "Printed catalog organization cell Arize AI. Not equated to heard Arize."
+    },
+    {
+      "query": "Arize AI official site",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_printed_arize_ai",
+      "note": "Printed Arize AI official site hunt. Packet homepage URL was not added."
+    },
+    {
+      "query": "Arize official site",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_heard_arize",
+      "note": "Heard Arize official site hunt. Kept separate from printed Arize AI."
+    },
+    {
+      "query": "Alex in-product agent Arize",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e17",
+      "note": "Heard Alex. Printed Alyx was not added."
+    },
+    {
+      "query": "Alyx Arize AI agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_alyx",
+      "note": "Printed Alyx. Not equated to heard Alex."
+    },
+    {
+      "query": "agent as a judge Arize",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e20",
+      "note": "Heard agent as a judge with heard Arize. Printed hyphenated agent-as-a-judge was not added."
+    },
+    {
+      "query": "agent-as-a-judge Arize AI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_agent_as_a_judge",
+      "note": "Printed hyphenated agent-as-a-judge with printed Arize AI. Not equated to the hearing."
+    },
+    {
+      "query": "Arize AI Signal official docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Printed Arize AI Signal official docs hunt. Packet Signal URLs were not added."
+    },
+    {
+      "query": "Arize Signal GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard Arize Signal repository hunt. Intake records that the recording names no GitHub owner or repository."
+    },
+    {
+      "query": "Arize AI Signal GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed Arize AI Signal repository hunt. Kept separate from heard Arize."
+    },
+    {
+      "query": "arxiv agent as a judge",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Heard agent as a judge spelling was kept."
+    },
+    {
+      "query": "arxiv Arize Signal agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Heard Arize Signal paper hunt. Printed Arize AI was not added."
+    },
+    {
+      "query": "Alex Arize agent loops traces",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e24",
+      "note": "Heard Alex case study. Printed Alyx was not added."
+    },
+    {
+      "query": "Signal Arize traces loops repeated tool calls PR",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e25",
+      "note": "Heard Signal case study. No customer name is attached."
+    },
+    {
+      "query": "q2JrUKBMf0w",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "The Future of Evals From LLM as a Judge to Agent as a Judge",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Printed catalog title. Printed speaker name was not added."
+    },
+    {
+      "query": "Dynatrace Arize",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "dynatrace_not_arize",
+      "note": "Packet parent Dynatrace kept distinct from heard Arize. The recording does not say Dynatrace. Dynatrace is not Arize."
+    },
+    {
+      "query": "Dynatrace Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "dynatrace_not_arize",
+      "note": "Dynatrace kept distinct from Signal. Packet Dynatrace URLs were not added."
+    },
+    {
+      "query": "Arize AI agent as a judge strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy_printed",
+      "note": "Printed Arize AI strategy string kept separate from heard Arize."
+    },
+    {
+      "query": "Arize AI Signal long-running agent framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Printed Arize AI framework hunt. Heard Arize was not substituted."
+    },
+    {
+      "query": "Arize AI Signal tools traces PR",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Printed Arize AI tools hunt. Heard Arize was not substituted."
+    },
+    {
+      "query": "Alex official Arize agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e17",
+      "note": "Heard Alex official hunt. Printed Alyx was not added."
+    },
+    {
+      "query": "Alyx official Arize AI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_alyx",
+      "note": "Printed Alyx official hunt. Heard Alex was not added."
+    },
+    {
+      "query": "Aparna Arize agent as a judge",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard Aparna and heard Arize. Printed Aparna Dhinakaran and printed Arize AI were not added."
+    },
+    {
+      "query": "agent as a judge tools traces",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard agent as a judge tools hunt. Packet Arize AX was not added."
+    },
+    {
+      "query": "arxiv agent-as-a-judge",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Printed hyphenated agent-as-a-judge paper hunt. Not equated to heard agent as a judge."
+    },
+    {
+      "query": "Alyx Arize AI loops traces",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study_printed",
+      "note": "Printed Alyx case-study hunt. Not equated to heard Alex."
+    },
+    {
+      "query": "Signal long-running agent GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard Signal repository hunt. No GitHub owner is spoken."
+    },
+    {
+      "query": "Arize Signal official docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard Arize Signal official docs hunt. Printed Arize AI was not added. Packet Signal URLs were not added."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 33,
+    "mcp_calls": 33,
+    "https_calls": 1,
+    "total_tavily_calls": 34
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "already_captured_not_tavily": [],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://arize.com/blog/agent-as-a-judge-agentic-evaluation",
+      "reason": "Packet lead for printed agent-as-a-judge. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arize.com/nvidia-gtc-2025",
+      "reason": "Packet lead for Signal. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/arizeai_what-if-your-agents-got-better-every-time-activity-7488279411096723456-xxGE",
+      "reason": "Packet lead for a Signal launch announcement. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arize.com/",
+      "reason": "Packet lead for printed Arize AI homepage. Tavily did not return this URL. Not shortlisted. Not opened. Heard Arize was not equated to printed Arize AI."
+    },
+    {
+      "url": "https://arize.com/about/",
+      "reason": "Packet lead for printed Arize AI about page. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arize.com/products/ax",
+      "reason": "Packet lead for Arize AX. The recording does not say Arize AX. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arize.com/blog/a-new-chapter-with-dynatrace/",
+      "reason": "Packet lead dated after catalog publication. The recording does not say Dynatrace. Dynatrace is not Arize. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.dynatrace.com/",
+      "reason": "Packet lead for Dynatrace parent. The recording does not say Dynatrace. Dynatrace is not Arize. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/",
+      "reason": "Packet lead for a Dynatrace acquisition announcement. The recording does not say Dynatrace. Dynatrace is not Arize. Tavily did not return this URL. Not shortlisted. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Arize Signal GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Follow-up queries Arize AI Signal GitHub and Signal long-running agent GitHub also returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv agent as a judge",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up queries arxiv Arize Signal agent and arxiv agent-as-a-judge also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Alex Arize agent loops traces",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up queries Signal Arize traces loops repeated tool calls PR and Alyx Arize AI loops traces also returned HTTP 432 and no URL. Heard Alex was not equated to printed Alyx. No YouTube capture was saved in this run, so no already-captured demonstration URL was listed."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "q2JrUKBMf0w",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up query The Future of Evals From LLM as a Judge to Agent as a Judge also returned HTTP 432. No YouTube capture was saved in this run. The YouTube watch URL was not returned by Tavily and was not added. Packet Signal URLs were not returned and were not shortlisted."
+    }
+  },
+  "orchestration": {
+    "division": "Arize",
+    "printed_employer_cell": "Arize AI",
+    "packet_parent_not_spoken": "Dynatrace",
+    "division_note": "The heard employer string is Arize. The catalog title and organization cell print Arize AI. Those strings stay distinct. No lab or subsidiary was spoken. Dynatrace is not Arize. Strategy, framework, and tools stay separate hunts. Tavily returned no URL for any of the three. Packet Signal and agent-as-a-judge URLs were not returned and were not filled in from memory.",
+    "strategy": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Arize agent as a judge strategy adaptive dynamic analysis",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Query Arize AI agent as a judge strategy also returned HTTP 432 and was kept separate from heard Arize. Intake records that the recording positions agent as a judge as adaptive dynamic analysis beside deterministic evals and LLM as a judge, and that evaluating an agent with an agent is the proposed extra tool. No Tavily page confirmed that strategy. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Arize Signal long-running agent framework",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up queries Arize AI Signal long-running agent framework, Arize Signal official docs, and Arize AI Signal official docs also returned HTTP 432. Intake records that the recording names Signal as a long-running agent that reads traces, finds issue patterns, and can put up a PR. Heard Signal was not confirmed on an opened official page. No named public framework was returned. No framework name was filled from memory. Packet Arize AX was not treated as a spoken framework."
+    },
+    "tools": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Arize Signal tools traces pull request",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up queries Arize AI Signal tools traces PR and agent as a judge tools traces also returned HTTP 432. Heard tools named in intake are agent as a judge, Signal, traces, and a PR and a fix. Heard Alex is the in-product agent whose failures the talk describes. Printed Alyx was searched separately and was not equated to heard Alex. Packet Arize AX, Phoenix, and OpenInference were not treated as spoken tools. Packet URLs were not returned and were not treated as tools for this direction."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 33,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "https_query_sent": "Arize agent as a judge Signal long-running agent",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "https_response_path": "directions/agent_architecture_harnesses/tavily/https-search.json",
+    "mcp_response_dir": "directions/agent_architecture_harnesses/tavily/",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH and was not installed. The HTTPS API was called once and returned HTTP 432. The key was not printed. No Tavily URL was returned. The shortlist of Tavily URLs is empty. Packet leads that Tavily did not return were not shortlisted. No YouTube capture was saved in this run. Heard Arize was not equated to printed Arize AI. Heard Alex was not equated to printed Alyx. Dynatrace is not Arize. Firecrawl was not called. No snippets were written. No page was opened by this scout."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  }
+}

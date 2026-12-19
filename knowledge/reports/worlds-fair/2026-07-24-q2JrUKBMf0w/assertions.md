@@ -1,0 +1,35 @@
+# Assertions
+
+- `c1` is `asserted` from `s1`. Transcript text is not copied.
+- `c2` is `asserted` from `s2`.
+- `c3` is `asserted` from `s3`. The YouTube Transcript section was not used as the storage transcript.
+- `c4` is `asserted` because `s1` says Aparna and Arize, and `s2`, `s3`, and `s4` print Aparna Dhinakaran and Arize AI. Those strings were not equated.
+- `c5` is `asserted` from `s4`.
+- `c6` is `asserted` from queue metadata. Storage time is not a publication date.
+- `c7` is `asserted` because `s1` says Alex and later pages print Alyx. Those strings were not equated.
+- `c8` is `asserted` from `s1`.
+- `c9` is `contested` because the talk-page slide chapter prints 3,800+ eval jobs and 12.3, the talk-page essay prints about 12 evaluation jobs and over 3,800 evaluators, and the recording says about 12 eval jobs and over 3,800 evaluators.
+- `c10` through `c14` are `asserted` from `s1`.
+- `c15` is `asserted` from `s3`.
+- `c16` is `asserted` from `s4`.
+- `c17` is `asserted` from `s5`. Affiliation prints Arize. Biography prints Arize AI.
+- `c18` is `asserted` from `s6`. The recording does not say Dynatrace.
+- `c19` is `asserted` from `s11`. The docs date is after the talk.
+- `c20` is `asserted` from `s12`. The docs date is after the talk. The recording does not say Claude Code.
+- `c21` is `asserted` from `s5`, `s9`, and `s10`.
+- `c22` is `asserted` from `s8`.
+- `c23` is `asserted` from `s18`.
+- `c24` is `insufficient` because Tavily returned HTTP 432 and the scouts returned no URL. The parent pass opened the YouTube page from the video id.
+- `c25` is `insufficient` for a talk-named paper. The recording names none. arXiv 2306.05685 is named by later AX docs.
+- `c26` is `insufficient` because the Alyx 2.0 resource URL returned HTTP 404.
+- `c27` is `asserted` from the Context7 MCP quota error and the HTTPS Phoenix excerpt.
+- `c28` is `asserted` because the recording says GDB and Garry Tan and the talk-page essay prints Greg Brockman and Gary Tan. Those strings were not equated.
+- `c29` is `asserted` from `s1`. Heard Term Bench and Snorkel were kept.
+- `c30` is `provisional` because the Signal overview names Observe 2026 and does not print a calendar date on the captured page.
+- `c31` is `insufficient` because no public customer case study was found.
+- `c32` is `asserted` because the recording names no judge harness and later docs name Claude Code.
+- `c33` is `asserted` from `s11`. The recording does not name the `ag` CLI.
+- `c34` is `asserted` from `s18`.
+
+- `c11` was corrected after verification to the recording wording first-gen evals and answering a prompt.
+- `c14` was corrected after verification to the recording wording calling the same tool for a repeatedly long time.

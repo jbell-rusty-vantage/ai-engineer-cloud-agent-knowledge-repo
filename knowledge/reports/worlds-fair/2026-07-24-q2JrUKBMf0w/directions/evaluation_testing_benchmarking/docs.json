@@ -1,0 +1,117 @@
+{
+  "video_id": "q2JrUKBMf0w",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "01a04e16-b17a-4716-a232-3c6d7962a92f",
+  "retrieved_at": "2026-12-19T08:40:52Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. This direction's captures.json records capture_count 0, captures [], urls_fetched [], and shortlist []. Tavily MCP tavily_search and the Tavily HTTPS API returned HTTP 432 on all 61 scout queries and no URL. The extractor fetched no URL. No package, library, or SDK was named by a capture. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Aparna",
+      "where": "captures.json do_not_equate; scout.json queries Aparna Arize deterministic evals, Aparna Arize LLM as a judge, Aparna Arize agent as a judge, site:github.com Aparna Arize, site:arxiv.org Aparna Arize evals, and Aparna founders Arize evals",
+      "why": "Heard person string. Heard Aparna was not equated to printed Aparna Dhinakaran. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "Aparna Dhinakaran",
+      "where": "captures.json do_not_equate; scout.json queries Aparna Dhinakaran Arize AI deterministic evals, Aparna Dhinakaran LLM as a Judge, Aparna Dhinakaran Agent as a Judge, site:github.com Aparna Dhinakaran, and site:arxiv.org Aparna Dhinakaran",
+      "why": "Printed person string kept separate from heard Aparna. No capture named a package."
+    },
+    {
+      "name": "Arize",
+      "where": "captures.json do_not_equate; scout.json queries Arize LLM as a judge, Arize agent as a judge, Arize official site, Arize deterministic evals, and related case-study queries",
+      "why": "Heard organization string. Heard Arize was not equated to printed Arize AI. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "Arize AI",
+      "where": "captures.json do_not_equate; scout.json queries Arize AI LLM-as-a-judge, Arize AI agent-as-a-judge, Arize AI official site, Arize AI deterministic evals, and Arize AI evaluation case study",
+      "why": "Printed catalog organization string searched separately from heard Arize. No captured page named a package, library, or SDK."
+    },
+    {
+      "name": "LLM as a judge",
+      "where": "captures.json do_not_equate; scout.json queries LLM as a judge, classical LLM as a judge evals, site:github.com LLM as a judge, site:arxiv.org LLM as a judge, and LLM as a judge arxiv",
+      "why": "Heard evaluation-habit string. Heard LLM as a judge was not equated to printed LLM as a Judge or printed LLM-as-a-judge. No capture named a package."
+    },
+    {
+      "name": "LLM as a Judge and LLM-as-a-judge",
+      "where": "captures.json do_not_equate; scout.json queries LLM as a Judge, LLM-as-a-judge, site:github.com LLM-as-a-judge, and site:arxiv.org LLM-as-a-judge",
+      "why": "Printed spellings kept separate from heard LLM as a judge. No capture named a package."
+    },
+    {
+      "name": "agent as a judge and Agent as a judge",
+      "where": "captures.json do_not_equate; scout.json queries agent as a judge adaptive dynamic analysis, Agent as a judge, site:github.com agent as a judge, site:arxiv.org agent as a judge, and agent as a judge arxiv",
+      "why": "Heard evaluation-habit strings. Heard agent as a judge was not equated to printed Agent as a Judge or printed agent-as-a-judge. No capture named a package."
+    },
+    {
+      "name": "Agent as a Judge and agent-as-a-judge",
+      "where": "captures.json do_not_equate; scout.json queries Agent as a Judge, agent-as-a-judge, site:github.com Agent as a Judge, site:github.com Arize AI agent-as-a-judge, and site:arxiv.org agent-as-a-judge",
+      "why": "Printed spellings kept separate from the heard strings. No capture named a package."
+    },
+    {
+      "name": "Alex",
+      "where": "captures.json do_not_equate; scout.json queries Alex Arize forgot context loops, Arize Alex different trajectory, and Arize Alex evals case study",
+      "why": "Heard product or agent string. Heard Alex was not equated to printed Alyx. Alyx was not searched in this direction. No capture named a package."
+    },
+    {
+      "name": "Term Bench",
+      "where": "captures.json do_not_equate; scout.json do_not_equate",
+      "why": "Heard benchmark string. Heard Term Bench was not equated to printed Terminal-Bench. Terminal-Bench was not searched in this direction. No capture named a package."
+    },
+    {
+      "name": "deterministic evals and classic evals",
+      "where": "scout.json queries deterministic evals, classic evals, Arize deterministic evals, and Arize AI deterministic evals",
+      "why": "Heard evaluation-method strings. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "Arize AX",
+      "where": "captures.json not_opened https://arize.com/products/ax; scout.json not_shortlisted https://arize.com/products/ax",
+      "why": "Packet product lead. The recording does not say Arize AX. The packet URL was not shortlisted and was not fetched. Packet names are not captures."
+    },
+    {
+      "name": "Signal",
+      "where": "captures.json not_opened https://arize.com/nvidia-gtc-2025 and the LinkedIn Signal announcement URL; scout.json not_shortlisted those URLs",
+      "why": "Packet product lead. Signal belongs mainly to other directions. Packet URLs were not shortlisted and were not fetched. Not a package named by a capture."
+    },
+    {
+      "name": "https://arize.com/, https://arize.com/about/, https://arize.com/blog/agent-as-a-judge-agentic-evaluation",
+      "where": "captures.json not_opened; scout.json not_shortlisted",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunt.repository; scout.json site:github.com queries",
+      "why": "Repository hunt host. Intake recorded that the recording names no GitHub owner or repository. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/scout.json"
+  ],
+  "note": "captures.json captures is empty, urls_fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. The Tavily HTTPS API also returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard Aparna, heard Arize, heard LLM as a judge, heard agent as a judge, heard Alex, and heard Term Bench remain separate from printed Aparna Dhinakaran, printed Arize AI, printed LLM as a Judge, printed LLM-as-a-judge, printed Agent as a Judge, printed agent-as-a-judge, printed Alyx, and printed Terminal-Bench. Packet Arize AX and Signal were not queried. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

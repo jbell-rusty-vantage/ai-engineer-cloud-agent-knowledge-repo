@@ -1,0 +1,263 @@
+{
+  "video_id": "q2JrUKBMf0w",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Aparna Dhinakaran Arize AI",
+      "The Future of Evals From LLM as a Judge to Agent as a Judge Aparna Dhinakaran",
+      "Arize AI official site",
+      "Arize Signal agent as a judge",
+      "Aparna Dhinakaran Arize"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": false,
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the first four identity queries and on a retry of Aparna Dhinakaran Arize. HTTPS was not called because the failure was quota. tvly was not on PATH and was not installed. No page was scraped. Packet URLs were not opened. No YouTube capture was saved in this run, so the YouTube description was not read. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id.",
+    "library": "The recording names no installable library.",
+    "repository": "The recording names no GitHub owner or repository.",
+    "protocol": "The recording names no protocol. Packet OpenInference was not treated as a spoken name.",
+    "model": "The recording names frontier models as a class and names no specific model."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Aparna"],
+      "names_printed": ["Aparna Dhinakaran"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the speaker's name is Aparna, one of the founders of Arize. It does not say Dhinakaran or CPO. The catalog title prints Aparna Dhinakaran, Arize AI. The August packet prints Aparna Dhinakaran, co-founder and CPO of Arize AI. Those strings were not equated. Heard founders was not equated to printed co-founder. Catalog rows also print Aparna Dhinkaran. That spelling was not equated to Dhinakaran. A shared given name Aparna is not a person match without organization. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": ["GDB"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard beside CPOs of Anthropic and OpenAI and Garry Tan. The recording does not expand GDB. No catalog row prints GDB. Tavily returned HTTP 432, so the hearing stayed unresolved."
+    },
+    {
+      "id": "e3",
+      "kind": "person",
+      "names_heard": ["Garry Tan"],
+      "names_printed": ["Garry Tan"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as saying evals are everything. The recording does not name an organization for Garry Tan. Catalog line 782 prints Garry Tan, Y Combinator, video eBUyTS7SzV4. That catalog organization was not used to fill the hearing. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "person",
+      "names_heard": ["CPOs of Anthropic, OpenAI"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as unnamed CPOs. No personal names are spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e5",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": ["Jason Lopatecki"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Printed catalog speaker on previous transmitted video 9HbzAWnKbo4, title organization Arize, cell Arize AI. The August packet for this video prints Jason Lopatecki as co-founder and CEO of Arize AI. The recording does not say Jason Lopatecki. Different printed speaker from Aparna Dhinakaran. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e6",
+      "kind": "organization",
+      "names_heard": ["Arize"],
+      "names_printed": ["Arize", "Arize AI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard employer string. The recording says one of the founders of Arize. The catalog title and organization cell print Arize AI. Catalog cells Arize, Arize AI, and Arize) exist on other rows. Those printed cells stay separate until a source equates them. Heard Arize was not rewritten as Arize AI. Dynatrace is not Arize. Packet URL https://arize.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Arize AI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Printed catalog title organization, catalog organization cell, and August packet canonical name. The recording does not say Arize AI. Catalog cell Arize AI is not the same string as catalog cell Arize. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Arize"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Printed catalog organization cell on other rows, and printed title organization on 9HbzAWnKbo4. This recording says Arize. This catalog title and cell print Arize AI. Heard Arize and printed Arize AI were not equated. Catalog cell Arize was not equated to catalog cell Arize AI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e9",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Dynatrace"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet parent only, dated after catalog publication. The recording does not say Dynatrace. No captured source says this talk is about Dynatrace. Dynatrace is not Arize. Packet URL https://www.dynatrace.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e10",
+      "kind": "organization",
+      "names_heard": ["Term Bench"],
+      "names_printed": ["Terminal-Bench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a later evals-track speaker source. Catalog line 844 prints Terminal-Bench on jRCpXUjz4CI. Heard Term Bench was not equated to printed Terminal-Bench. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e11",
+      "kind": "organization",
+      "names_heard": ["Uber"],
+      "names_printed": ["Uber", "Uber Technologies, Inc."],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a later evals-track speaker source, not as the employer. Catalog line 848 prints Uber and organization cell Uber Technologies, Inc. Those printed strings were not used to rewrite heard Uber. Uber is not Arize. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e12",
+      "kind": "organization",
+      "names_heard": ["Snorkel"],
+      "names_printed": ["Snorkel", "Snorkel AI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a later evals-track speaker source, not as the employer. Catalog cells print Snorkel and Snorkel AI. Heard Snorkel was not equated to printed Snorkel AI. Snorkel is not Arize. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e13",
+      "kind": "organization",
+      "names_heard": ["Anthropic"],
+      "names_printed": ["Anthropic"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as one of the labs whose CPOs treat evals as central. Not the employer. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e14",
+      "kind": "organization",
+      "names_heard": ["OpenAI"],
+      "names_printed": ["OpenAI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as one of the labs whose CPOs treat evals as central, and as the booth beside theirs. Not the employer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e15",
+      "kind": "organization",
+      "names_heard": ["Luma"],
+      "names_printed": ["Luma AI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the registration place for a USA World Cup viewing party. Catalog line 362 prints Luma AI on EY4O9M6AsWI. Heard Luma was not equated to printed Luma AI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e16",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["AI Engineer"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet conference organization. The recording does not say AI Engineer. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e17",
+      "kind": "product",
+      "names_heard": ["Alex"],
+      "names_printed": ["Alex", "Alyx"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in-product agent that lives in the UI. The August packet for this video prints Alex. Later pages from the previous Arize-cell talk print Alyx. This recording does not say Alyx. Heard Alex was not equated to printed Alyx. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e18",
+      "kind": "product",
+      "names_heard": ["Signal", "signal"],
+      "names_printed": ["Signal"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard long-running agent that reads traces, discovers issue patterns, and can put up a PR and a fix. Packet launch date July 29, 2026, and packet URLs were not opened and were not used as recording facts. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e19",
+      "kind": "product",
+      "names_heard": ["LLM as a judge", "classical LLM as a judge evals"],
+      "names_printed": ["LLM as a Judge", "LLM-as-a-judge"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard eval method with a fixed rubric and fixed scores. Catalog title prints LLM as a Judge. The August packet prints LLM-as-a-judge. Those printed forms were not used to rewrite the hearings."
+    },
+    {
+      "id": "e20",
+      "kind": "product",
+      "names_heard": ["agent as a judge", "Agent as a judge"],
+      "names_printed": ["Agent as a Judge", "agent-as-a-judge"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard adaptive dynamic analysis, released as a tool beside deterministic evals and LLM as a judge. Catalog title prints Agent as a Judge. The August packet prints agent-as-a-judge. Those printed forms were not used to rewrite the hearings. Packet URL https://arize.com/blog/agent-as-a-judge-agentic-evaluation was not opened."
+    },
+    {
+      "id": "e21",
+      "kind": "product",
+      "names_heard": [],
+      "names_printed": ["Arize AX"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet platform only. The recording does not say Arize AX or AX. Packet URLs https://arize.com/ and https://arize.com/products/ax were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e22",
+      "kind": "product",
+      "names_heard": [],
+      "names_printed": ["Phoenix"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet product only. The recording does not say Phoenix. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e23",
+      "kind": "protocol",
+      "names_heard": [],
+      "names_printed": ["OpenInference"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only. The recording does not say OpenInference. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e24",
+      "kind": "case_study",
+      "names_heard": ["Alex"],
+      "names_printed": ["Alex"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Internal case. Alex gained longer memory, dynamic UIs, and trace search, then forgot context, missed completion, and stuck in loops. Classical LLM as a judge evals did not catch those failures. Each user interaction could create a new UI and a different trajectory. No public repository is spoken."
+    },
+    {
+      "id": "e25",
+      "kind": "case_study",
+      "names_heard": ["Signal"],
+      "names_printed": ["Signal"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Product case. Signal reads traces, finds loops, repeated tool calls, and inefficient trajectories, and can put up a PR and a fix. No customer name is attached. No public repository is spoken."
+    },
+    {
+      "id": "e26",
+      "kind": "benchmark",
+      "names_heard": ["100 million evals every month", "12 different eval jobs", "3,800 different evaluators"],
+      "names_printed": ["100 million evals", "12 eval jobs", "3,800 evaluators"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard quantitative claims about eval volume and team practice. No benchmark name or leaderboard is spoken."
+    }
+  ]
+}

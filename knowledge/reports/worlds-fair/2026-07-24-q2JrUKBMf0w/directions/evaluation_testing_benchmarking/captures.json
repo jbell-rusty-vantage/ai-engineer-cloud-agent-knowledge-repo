@@ -1,0 +1,92 @@
+{
+  "video_id": "q2JrUKBMf0w",
+  "run_id": "01a04e16-b17a-4716-a232-3c6d7962a92f",
+  "category_code": "evaluation_testing_benchmarking",
+  "role": "source-extractor",
+  "scout_path": "artifacts/runs/01a04e16-b17a-4716-a232-3c6d7962a92f/directions/evaluation_testing_benchmarking/scout.json",
+  "shortlist_count": 0,
+  "shortlist": [],
+  "capture_count": 0,
+  "captures": [],
+  "urls_fetched": [],
+  "url_fetched": false,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "packet_urls_opened": false,
+  "new_url_added": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "pdf_committed": false,
+  "arxiv_id": null,
+  "owner_repo": null,
+  "commit_or_tag": null,
+  "locators": [],
+  "hunt": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "note": "Scout shortlist named no GitHub URL. No repository page was fetched."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "note": "Scout shortlist named no arXiv abstract URL. No paper page was fetched. No PDF was committed."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "Scout shortlist named no case-study URL. No case-study page was fetched."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "Scout shortlist named no demonstration URL. No demonstration page was fetched."
+    }
+  },
+  "not_opened": [
+    {
+      "url": "https://arize.com/",
+      "reason": "Packet homepage lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://arize.com/about/",
+      "reason": "Packet about-page lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://arize.com/blog/agent-as-a-judge-agentic-evaluation",
+      "reason": "Packet agent-as-a-judge blog lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://arize.com/products/ax",
+      "reason": "Packet Arize AX lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://arize.com/nvidia-gtc-2025",
+      "reason": "Packet Signal product lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/arizeai_what-if-your-agents-got-better-every-time-activity-7488279411096723456-xxGE",
+      "reason": "Packet Signal launch lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=q2JrUKBMf0w",
+      "reason": "Scout did not shortlist this URL. Not invented. Not opened."
+    }
+  ],
+  "do_not_equate": [
+    "Heard Aparna was not equated to printed Aparna Dhinakaran.",
+    "Heard Arize was not equated to printed Arize AI.",
+    "Heard LLM as a judge was not equated to printed LLM as a Judge or printed LLM-as-a-judge.",
+    "Heard agent as a judge was not equated to printed Agent as a Judge or printed agent-as-a-judge.",
+    "Heard Alex was not equated to printed Alyx.",
+    "Heard Term Bench was not equated to printed Terminal-Bench."
+  ],
+  "note": "Scout shortlist was empty because Tavily returned HTTP 432 and no URL. No URL was fetched. Firecrawl was not called. Packet URLs were not opened. No new URL was added. No search was performed. No capture file was written besides this record. No transcript text is in this file."
+}

@@ -1,0 +1,112 @@
+{
+  "video_id": "q2JrUKBMf0w",
+  "category_code": "observability_reliability_llmops",
+  "run_id": "01a04e16-b17a-4716-a232-3c6d7962a92f",
+  "retrieved_at": "2026-12-19T08:40:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. This direction's captures.json records capture_count 0 and captures []. Tavily MCP tavily_search and the Tavily HTTPS API returned HTTP 432 on all 37 scout queries and no URL. The extractor fetched no URL. No package, library, or SDK was named by a capture. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. No new library was discovered. Packet Arize AX, Phoenix, OpenInference, and Dynatrace were leads only and were not queried.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Alex",
+      "where": "captures.json name_separation.alex; scout.json queries Alex in-product agent traces GitHub, Alex forgot context stuck in loops, and Alex lives in the UI",
+      "why": "Heard agent name. Heard Alex was not equated to printed Alyx. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "Alyx",
+      "where": "captures.json name_separation.alyx; scout.json queries Alyx GitHub and Alyx traces",
+      "why": "Printed packet or catalog string searched separately from heard Alex. This recording does not say Alyx. A scout query string is not a captured package."
+    },
+    {
+      "name": "Arize",
+      "where": "captures.json name_separation.arize; scout.json queries Arize Signal GitHub, Arize Signal, evals on traces Arize, and site:github.com Arize Signal",
+      "why": "Heard organization string. Heard Arize was not equated to printed Arize AI. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "Arize AI",
+      "where": "captures.json name_separation.arize_ai; scout.json queries Arize AI Signal GitHub, Arize AI Signal, evals on traces Arize AI, and site:github.com Arize AI Signal",
+      "why": "Printed organization string searched separately from heard Arize. No captured page named a package, library, or SDK."
+    },
+    {
+      "name": "Aparna",
+      "where": "captures.json name_separation.aparna; scout.json queries Aparna Signal traces",
+      "why": "Heard given name. Heard Aparna was not equated to printed Aparna Dhinakaran. A person name is not a package."
+    },
+    {
+      "name": "Aparna Dhinakaran",
+      "where": "captures.json name_separation.aparna; scout.json queries Aparna Dhinakaran Signal",
+      "why": "Printed speaker string searched separately from heard Aparna. A person name is not a package."
+    },
+    {
+      "name": "Signal",
+      "where": "captures.json name_separation.signal, question, hunts.case_study, and hunts.demonstration; scout.json queries Signal reads traces, Signal GitHub, and Signal put up a PR and a fix",
+      "why": "Heard product name. No capture attached a canonical URL or named an installable package. Packet Signal URLs were not shortlisted and were not fetched."
+    },
+    {
+      "name": "Arize AX",
+      "where": "captures.json name_separation.packet_product_names; scout.json not_shortlisted https://arize.com/products/ax",
+      "why": "Packet name. The recording does not say Arize AX. Packet Arize AX was not treated as a spoken name. Packet URLs were not shortlisted and were not fetched. Context7 was not queried for Arize AX."
+    },
+    {
+      "name": "Phoenix",
+      "where": "captures.json name_separation.packet_product_names",
+      "why": "Packet name. Packet Phoenix was not treated as a spoken name. Packet leads were not used to discover a library. Context7 was not queried for Phoenix."
+    },
+    {
+      "name": "OpenInference",
+      "where": "captures.json name_separation.packet_product_names",
+      "why": "Packet name. Packet OpenInference was not treated as a spoken name. Packet leads were not used to discover a library. Context7 was not queried for OpenInference."
+    },
+    {
+      "name": "Dynatrace",
+      "where": "captures.json name_separation.dynatrace; scout.json not_shortlisted https://www.dynatrace.com/ and https://arize.com/blog/a-new-chapter-with-dynatrace/",
+      "why": "Packet name. Dynatrace is not Arize. The recording does not say Dynatrace. Packet URLs were not shortlisted and were not fetched. Context7 was not queried for Dynatrace."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Signal reads traces GitHub, Signal GitHub, and site:github.com Signal traces PR",
+      "why": "Repository hunt string. No owner, repository, or package was named by a capture. Not an installable library or SDK for this direction."
+    },
+    {
+      "name": "https://arize.com/, https://arize.com/about/, https://arize.com/blog/agent-as-a-judge-agentic-evaluation, https://arize.com/nvidia-gtc-2025, https://arize.com/products/ax, https://arize.com/blog/a-new-chapter-with-dynatrace/, https://www.dynatrace.com/, https://www.dynatrace.com/news/press-release/dynatrace-to-acquire-arize/",
+      "where": "captures.json note and not_on_shortlist.packet; scout.json not_shortlisted",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures. No new library was discovered from packet leads."
+    },
+    {
+      "name": "Previous transmitted talk 9HbzAWnKbo4",
+      "where": "captures.json previous_talk_id and not_on_shortlist.previous_talk; scout.json do_not_equate",
+      "why": "That bundle's URLs were not copied into this shortlist and were not fetched. Previous-talk names are not captures for this direction."
+    }
+  ],
+  "captures_checked": [
+    "directions/observability_reliability_llmops/captures.json",
+    "directions/observability_reliability_llmops/scout.json"
+  ],
+  "note": "captures.json captures is empty, fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. The Tavily HTTPS API also returned HTTP 432 and no URL. No page was opened for this direction. The extractor did not fetch the YouTube page or the talk page. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Alex was not equated to printed Alyx. Heard Arize was not equated to printed Arize AI. Heard Aparna was not equated to printed Aparna Dhinakaran. Heard Signal was kept as the spoken product name. Packet Arize AX, Phoenix, OpenInference, and Dynatrace were not queried. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}
