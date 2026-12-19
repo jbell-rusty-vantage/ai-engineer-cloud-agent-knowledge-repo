@@ -1,0 +1,252 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "category_code": "tools_protocols_integrations",
+  "retrieved_at": "2026-12-19T02:41:00Z",
+  "question": "What do opened primary pages establish about function calling on device in hacEQHHhu2Q: a mobile actions model that calls about 10 output functions at over 86 percent reliability, the open mobile actions dataset, and Chrome developer-preview summarization and proofreading APIs delivered with tiny models?",
+  "scout_path": "directions/tools_protocols_integrations/scout.json",
+  "scout_sha256": "0bf0ff329eea5bef3a871999ef7962ee4b0e10b9cec5fa26fa03586ca3efd17f",
+  "scout_shortlist": [
+    "https://huggingface.co/datasets/google/mobile-actions",
+    "https://huggingface.co/google/functiongemma-270m-it",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/",
+    "https://developer.chrome.com/docs/ai/summarizer-api",
+    "https://developer.chrome.com/docs/ai/proofreader-api",
+    "https://developer.chrome.com/docs/ai/built-in",
+    "https://www.youtube.com/watch?v=hacEQHHhu2Q"
+  ],
+  "scout_url_count": 7,
+  "tavily_http_status": 432,
+  "firecrawl_called": true,
+  "firecrawl_tool": "mcp firecrawl_scrape",
+  "firecrawl_cli_used": false,
+  "new_urls_opened": false,
+  "search_called": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "youtube_transcript_section_copied_into_claims": false,
+  "name_separation": {
+    "function_gemma": "Heard function Gemma stays separate from printed FunctionGemma. The model card body prints FunctionGemma and the benchmark table header prints Function Gemma 270m. No captured page equates heard function Gemma to FunctionGemma.",
+    "hugging_face": "Heard hugging face stays separate from printed Hugging Face. Captured Hub pages and the FunctionGemma blog print Hugging Face. No captured page equates heard hugging face to Hugging Face. The YouTube description does not print Hugging Face or hugging face.",
+    "mobile_actions": "Heard mobile actions stays separate from printed google/mobile-actions. The Hub dataset page prints google/mobile-actions and the heading Mobile Actions. No captured page equates heard mobile actions to google/mobile-actions. The YouTube description does not print mobile actions or google/mobile-actions.",
+    "chrome_apis": "Heard Chrome developer-preview summarization and proofreading APIs stay separate from printed Summarizer API, Proofreader API, built-in AI, Developer trial, origin trial, and Chrome 138 stable. No captured page equates heard developer preview to those printed status phrases."
+  },
+  "captures": [
+    {
+      "source_id": "s3",
+      "url": "https://huggingface.co/datasets/google/mobile-actions",
+      "statusCode": 200,
+      "title": "google/mobile-actions \u00b7 Datasets at Hugging Face",
+      "tool": "firecrawl",
+      "markdown_path": "captures/hf-dataset-mobile-actions.md",
+      "markdown_sha256": "1868399b36a7fc78a64cb8c7faaee67d8d20ac2ee792a3223f58c66a8d0ae1e9",
+      "scrape_json_path": "captures/hf-dataset-mobile-actions.scrape.json",
+      "scrape_json_sha256": "0cece82b84326c707171f8aeecf3c7bafa5acdc8429a0b3d03d16a0adf764b98",
+      "scrapeId": "01a28c2b-27b5-71a2-9d6e-8b43c1424df9",
+      "locator": "Heading Mobile Actions: A Dataset for On-Device Function Calling; Dataset Format; Dataset Viewer tools list lengths 7; Number of rows 9,654; Collection FunctionGemma",
+      "hub_id": "google/mobile-actions",
+      "revision_on_page": "main",
+      "commit_sha": null,
+      "github_named": [],
+      "arxiv_named": []
+    },
+    {
+      "source_id": "s4",
+      "url": "https://huggingface.co/google/functiongemma-270m-it",
+      "statusCode": 200,
+      "title": "google/functiongemma-270m-it \u00b7 Hugging Face",
+      "tool": "firecrawl",
+      "markdown_path": "captures/hf-model-functiongemma-270m-it.md",
+      "markdown_sha256": "1deb8d8d0befe3264e9e26c7b4b31c7305d1538696d35f2a9ea49430d375f56b",
+      "scrape_json_path": "captures/hf-model-functiongemma-270m-it.scrape.json",
+      "scrape_json_sha256": "dfe0f14e5d89e50b1c44a04a5bfc54848fb20847c62f18b921dd599fc7d66984",
+      "locator": "FunctionGemma model card Description; Basic Usage; Benchmark Results table header Function Gemma 270m; Impact on Performance after Fine-tuning on Mobile Actions Dataset; On-Device Performance of the Gemma 270m Fine-tuned Use Cases",
+      "hub_id": "google/functiongemma-270m-it",
+      "revision_on_page": "main",
+      "commit_sha": null,
+      "github_named": [
+        "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+        "https://github.com/jax-ml/jax"
+      ],
+      "arxiv_named": []
+    },
+    {
+      "source_id": "s5",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/",
+      "statusCode": 200,
+      "title": "FunctionGemma: New Gemma model for function calling",
+      "tool": "firecrawl",
+      "publication_date": "2025-12-18",
+      "markdown_path": "captures/blog-functiongemma.md",
+      "markdown_sha256": "cead66c50db7de8a76d30af22734b3879f8c1917d1a703747436267986595b76",
+      "scrape_json_path": "captures/blog-functiongemma.scrape.json",
+      "scrape_json_sha256": "f96433b09063b4e35e5f47052059836cfdd2dc26d6de1092459cb4b89da8dfe7",
+      "locator": "Heading FunctionGemma: Bringing bespoke function calling to the edge; date Dec 18, 2025; What makes FunctionGemma unique; Mobile Actions fine tuning; How to try FunctionGemma today",
+      "github_named": [
+        "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+        "https://github.com/google-ai-edge/LiteRT-LM",
+        "https://github.com/NVIDIA-NeMo/Automodel/blob/main/examples/llm_finetune/gemma/functiongemma_xlam.yaml"
+      ],
+      "arxiv_named": []
+    },
+    {
+      "source_id": "s6",
+      "url": "https://developer.chrome.com/docs/ai/summarizer-api",
+      "statusCode": 200,
+      "title": "Summarize with built-in AI | AI in Chrome | Chrome for Developers",
+      "tool": "firecrawl",
+      "publication_date": "2024-11-11",
+      "modified_date": "2025-07-30",
+      "markdown_path": "captures/chrome-summarizer-api.md",
+      "markdown_sha256": "2d2d4d2d94ac1fc7d5204b4b488d6de8952fd6cbb3e7b364cf1784d76ac10e24",
+      "scrape_json_path": "captures/chrome-summarizer-api.scrape.json",
+      "scrape_json_sha256": "f9d691bfdb8341ae691835b53b8015f1227c0b9321ad3f0e577fca60f29b843c",
+      "locator": "Heading Summarize with built-in AI; Published November 11, 2024, Last updated July 30, 2025; Get started Chrome 138 stable; Review the hardware requirements; Gemini Nano; Demo Summarizer API Playground",
+      "github_named": [],
+      "arxiv_named": []
+    },
+    {
+      "source_id": "s7",
+      "url": "https://developer.chrome.com/docs/ai/proofreader-api",
+      "statusCode": 200,
+      "title": "The Proofreader API | AI in Chrome | Chrome for Developers",
+      "tool": "firecrawl",
+      "publication_date": "2025-09-12",
+      "markdown_path": "captures/chrome-proofreader-api.md",
+      "markdown_sha256": "298a4510421de7b655f55ca75d7502c370e68508413d2225228b0bc15131ee64",
+      "scrape_json_path": "captures/chrome-proofreader-api.scrape.json",
+      "scrape_json_sha256": "dbad16ac4211ec4eded55ad503e1190f95099492b5c87e02c940fb067c08cb92",
+      "locator": "Heading The Proofreader API; Published September 12, 2025; status table Developer trial; Get started origin trial Chrome 141 to 145; Gemini Nano; Demo Proofreader API playground",
+      "github_named": [
+        "https://github.com/explainers-by-googlers/proofreader-api",
+        "https://github.com/GoogleChromeLabs/web-ai-demos/tree/main/proofreader-api-playground"
+      ],
+      "arxiv_named": []
+    },
+    {
+      "source_id": "s8",
+      "url": "https://developer.chrome.com/docs/ai/built-in",
+      "statusCode": 200,
+      "title": "Built-in AI | AI in Chrome | Chrome for Developers",
+      "tool": "firecrawl",
+      "markdown_path": "captures/chrome-built-in.md",
+      "markdown_sha256": "05c1e14d4095192d01d99f044c11f1fe2f24f512c1c27633895ff73e482ce901",
+      "scrape_json_path": "captures/chrome-built-in.scrape.json",
+      "scrape_json_sha256": "bf263d02b27a0683a647c58f06c0e8b399154ba44ce9a6336f074e47040d17c1",
+      "locator": "Heading Built-in AI; Join the preview program; Available APIs to use with Gemini Nano in Chrome; Dive into the APIs Proofreader API and Summarizer API; Join the origin trials",
+      "github_named": [],
+      "arxiv_named": []
+    },
+    {
+      "source_id": "s9",
+      "url": "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+      "statusCode": 200,
+      "title": "Why Large? Tiny LMs & Agents on Edge/Robotics \u2014 Cormac Brick, Google - YouTube",
+      "tool": "firecrawl",
+      "publication_date": "2026-07-25",
+      "markdown_path": "captures/youtube-hacEQHHhu2Q.md",
+      "markdown_sha256": "3c64899ca8df5a07e61c6f4357123518ea5ab2a3c677adffa972c3a94a5ed0be",
+      "scrape_json_path": "captures/youtube-hacEQHHhu2Q.scrape.json",
+      "scrape_json_sha256": "56f64f0606a25b9108bd82a6bb1fac3c419c7a53f4e6fc2c15883f6cbd7f2bc0",
+      "locator": "Title; Uploaded by AI Engineer; Uploaded at 2026-07-25; Published at 2026-07-25; Length 21:44; Description paragraph on tiny models and over 86% reliability; Speaker info github.com/google-ai-edge/gallery. The capture includes a Transcript section. That section was not copied into claims or snippets.",
+      "github_named": [
+        "https://github.com/google-ai-edge/gallery"
+      ],
+      "arxiv_named": []
+    }
+  ],
+  "named_not_opened": {
+    "github": [
+      "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+      "https://github.com/jax-ml/jax",
+      "https://github.com/google-ai-edge/LiteRT-LM",
+      "https://github.com/NVIDIA-NeMo/Automodel/blob/main/examples/llm_finetune/gemma/functiongemma_xlam.yaml",
+      "https://github.com/explainers-by-googlers/proofreader-api",
+      "https://github.com/GoogleChromeLabs/web-ai-demos/tree/main/proofreader-api-playground",
+      "https://github.com/google-ai-edge/gallery"
+    ],
+    "reason": "These GitHub URLs were named on captured scout pages. They were not on the scout shortlist. This extractor did not add or open them. No owner/repo commit or tag was captured."
+  },
+  "hunts": {
+    "repository": {
+      "status": "partial",
+      "hub_opened": [
+        "google/mobile-actions",
+        "google/functiongemma-270m-it"
+      ],
+      "github_owner_repo": null,
+      "commit_or_tag": null,
+      "claim_ids": [
+        "c24",
+        "c31"
+      ],
+      "locator": "Scout shortlist named Hugging Face Hub URLs and no GitHub URL. Hub pages were opened. Named GitHub URLs were not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "claim_id": "c25",
+      "locator": "scout.json hunts.paper; no arXiv URL on the shortlist; opened pages name no arXiv id"
+    },
+    "case_study": {
+      "status": "partial",
+      "opened": [
+        "https://developer.chrome.com/docs/ai/summarizer-api",
+        "https://developer.chrome.com/docs/ai/proofreader-api",
+        "https://developer.chrome.com/docs/ai/built-in"
+      ],
+      "claim_ids": [
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c23"
+      ],
+      "locator": "Chrome docs were opened. They do not print heard developer preview or tiny models."
+    },
+    "demonstration": {
+      "status": "partial",
+      "opened": [
+        "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/",
+        "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+        "https://huggingface.co/google/functiongemma-270m-it"
+      ],
+      "notebook_opened": false,
+      "claim_ids": [
+        "c13",
+        "c14",
+        "c15",
+        "c27"
+      ],
+      "locator": "Blog, model card, and YouTube page were opened. The named gemma-cookbook notebook was not opened."
+    }
+  },
+  "orchestration": {
+    "required_because": "Direction is tools_protocols_integrations, function calling, not agent orchestration. Strategy, framework, and tools are still recorded.",
+    "talk_supports_orchestration": false,
+    "strategy": {
+      "status": "insufficient",
+      "claim_id": "c28"
+    },
+    "framework": {
+      "status": "insufficient",
+      "claim_id": "c29"
+    },
+    "tools": {
+      "status": "insufficient",
+      "claim_id": "c30"
+    }
+  },
+  "intake_read": {
+    "summary": "intake/summary.md",
+    "summary_sha256": "6e1f44cc1b2a7cfd3d5032168558efa015ee5953b40414adeb44cb6094671ebf",
+    "entities": "intake/entities.json",
+    "entities_sha256": "cb4bb794cf1101317d38d8cd1b99b0849fcc04b62d1473115ed86eb8c6ac4629",
+    "continuity": "intake/continuity.json",
+    "continuity_sha256": "83108a9cd8cd37f71aa9833a2a7fb0dc24129b85d58d8c65878e7c8b5f4f3e04",
+    "packet_treated_as_evidence": false
+  }
+}

@@ -1,0 +1,312 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "category_code": "multimodal_realtime_systems",
+  "question": "What do opened primary pages establish about voice, vision, and realtime edge interaction in hacEQHHhu2Q: ASR plus the mobile actions model for voice-to-function calling, Apple fast VLM at 0.5 billion parameters, Gemma 4 image token counts, the open doc mini v2 robot demo, and the iOS dictation app that uses two fine-tuned tiny Gemma models?",
+  "entity_ids": ["e2", "e26", "e27", "e28", "e35", "e36", "e37", "e42"],
+  "name_separation": {
+    "apple_fast_vlm": "Heard Apple fast VLM and printed Apple FastVLM were searched as separate strings. No Tavily result returned, so those strings were not equated. The packet gave no FastVLM model-card URL. None was invented.",
+    "mini_v2_robot": "Heard open doc mini v2 robot and printed Mini v2 robot were kept separate. No Tavily result returned, so those strings were not equated.",
+    "zavier": "Heard Zavier was not equated to Xavier. A candidate query used Xavier as a printed search string only. No Tavily result returned.",
+    "deep_mind": "Heard deep mind was not equated to Google DeepMind. A candidate query used DeepMind as a printed search string only. No Tavily result returned.",
+    "function_gemma": "Heard function Gemma and printed FunctionGemma were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "hugging_face": "Heard hugging face and printed Hugging Face were not equated. No Tavily result returned.",
+    "jetson": "Heard Jets Nano and printed Jetson were kept separate. No Tavily result returned.",
+    "chrome_apis": "The recording says Chrome summarization and proofreading APIs are in developer preview. Packet and fallback printings of Chrome built-in APIs were kept distinct. No Tavily result returned.",
+    "ios_dictation": "The recording says two fine-tuned small Gemma-based models in the low single-digit hundreds of millions of parameters, and that the app can be tried on iOS. Packet printing offline iOS voice dictation app was not equated. No app name or store URL was spoken. None was invented."
+  },
+  "queries": [
+    {
+      "query": "Apple FastVLM 0.5B",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Parent-assigned query. Printed FastVLM spelling. Not equated to heard Apple fast VLM."
+    },
+    {
+      "query": "open source mini v2 robot sign reading Jetson",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Parent-assigned query. Printed Mini v2 and Jetson spellings. Not equated to heard open doc mini v2 or Jets Nano."
+    },
+    {
+      "query": "Google AI Edge Gallery",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Parent-assigned query. Printed gallery spelling. Heard AI edge gallery was not equated."
+    },
+    {
+      "query": "Chrome built-in AI summarizer API",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Parent-assigned query. Printed built-in status was not equated to the recording's developer-preview wording."
+    },
+    {
+      "query": "Google mobile actions ASR voice-to-function calling Gemma",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Gemma 4 image token counts medium high resolution",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "iOS dictation app two fine-tuned tiny Gemma models ASR",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Apple FastVLM arxiv",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "include_domains_mcp": ["arxiv.org"],
+      "urls_returned": [],
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "Chrome built-in AI proofreader API",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed built-in status was not equated to the recording's developer-preview wording."
+    },
+    {
+      "query": "huggingface google mobile-actions dataset",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed Hugging Face dataset id. Heard hugging face was not equated."
+    },
+    {
+      "query": "hacEQHHhu2Q Why Large Tiny LMs Agents on Edge Robotics",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "FunctionGemma mobile actions fine-tuning voice function calling",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed FunctionGemma spelling. Not equated to heard function Gemma."
+    },
+    {
+      "query": "Mini v2 robot Xavier DeepMind sign reading Jetson Raspberry Pi",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Candidate printed spellings Xavier, DeepMind, Mini v2, and Jetson. Heard Zavier, deep mind, open doc mini v2, and Jets Nano were not equated."
+    },
+    {
+      "query": "Gemma 4 vision image tokens arxiv",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "include_domains_mcp": ["arxiv.org"],
+      "urls_returned": [],
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Intake records that the recording names no paper and no arXiv id."
+    },
+    {
+      "query": "Google AI Edge iOS offline dictation Gemma ASR text cleanup",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed Google AI Edge and offline dictation spellings. Heard AI edge team at Google was not equated."
+    },
+    {
+      "query": "Apple FastVLM model card huggingface 0.5B",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Packet gave no FastVLM model-card URL. None was invented."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 16,
+    "mcp_calls": 16,
+    "https_calls": 16,
+    "total_tavily_calls": 32
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+      "query": "hacEQHHhu2Q Why Large Tiny LMs Agents on Edge Robotics",
+      "kind": "demonstration",
+      "lead": true,
+      "tavily_result": false,
+      "source": "parent-fallback-lead",
+      "note": "Talk watch page. Tavily returned HTTP 432 and no URL. Marked as a lead, not a Tavily result. Page was not opened."
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/mobile-actions",
+      "query": "huggingface google mobile-actions dataset",
+      "kind": "repository",
+      "lead": true,
+      "tavily_result": false,
+      "source": "packet-lead",
+      "note": "Packet dataset URL for recreating the mobile actions demo. Tavily returned HTTP 432 and no URL. Marked as a lead, not a Tavily result. Page was not opened. Heard hugging face was not equated to Hugging Face."
+    },
+    {
+      "url": "https://github.com/google-ai-edge/gallery",
+      "query": "Google AI Edge Gallery",
+      "kind": "repository",
+      "lead": true,
+      "tavily_result": false,
+      "source": "packet-lead",
+      "note": "Packet gallery repository. Relevant to the iOS trial surface named with the dictation app and gallery. Tavily returned HTTP 432 and no URL. Marked as a lead, not a Tavily result. Page was not opened."
+    },
+    {
+      "url": "https://developer.chrome.com/docs/ai/summarizer-api",
+      "query": "Chrome built-in AI summarizer API",
+      "kind": "case_study",
+      "lead": true,
+      "tavily_result": false,
+      "source": "parent-fallback-lead",
+      "note": "Likely official Chrome summarizer docs. Tavily returned HTTP 432 and no URL. Marked as a lead, not a Tavily result. Page was not opened. Developer-preview wording in the recording was not equated to built-in shipping status."
+    },
+    {
+      "url": "https://developer.chrome.com/docs/ai/proofreader-api",
+      "query": "Chrome built-in AI proofreader API",
+      "kind": "case_study",
+      "lead": true,
+      "tavily_result": false,
+      "source": "parent-fallback-lead",
+      "note": "Likely official Chrome proofreader docs. Tavily returned HTTP 432 and no URL. Marked as a lead, not a Tavily result. Page was not opened. Developer-preview wording in the recording was not equated to built-in shipping status."
+    },
+    {
+      "url": "https://deepmind.google/models/gemma/gemma-4",
+      "query": "Gemma 4 image token counts medium high resolution",
+      "kind": "paper",
+      "lead": true,
+      "tavily_result": false,
+      "source": "packet-lead",
+      "note": "Packet Gemma 4 page, kept as a lead for the image-token question. Tavily returned HTTP 432 and no URL. Page was not opened. Heard deep mind was not equated to Google DeepMind."
+    },
+    {
+      "url": "https://ai.google.dev/edge/litert-lm/models/gemma-4",
+      "query": "Gemma 4 image token counts medium high resolution",
+      "kind": "demonstration",
+      "lead": true,
+      "tavily_result": false,
+      "source": "packet-lead",
+      "note": "Packet Gemma 4 LiteRT-LM model page, kept as a lead for the image-token question. Tavily returned HTTP 432 and no URL. Page was not opened. Heard lighter TLM was not equated to LiteRT-LM."
+    }
+  ],
+  "apple_fastvlm_model_card": {
+    "url": null,
+    "reason": "Packet gave no Apple FastVLM model-card URL. Tavily returned HTTP 432. No URL was invented."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Google AI Edge Gallery",
+        "huggingface google mobile-actions dataset"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "reason": "Every repository query returned HTTP 432 on MCP tavily_search and on the Tavily HTTPS API. No URL was returned by Tavily. Packet leads https://github.com/google-ai-edge/gallery and https://huggingface.co/datasets/google/mobile-actions are listed on the shortlist as leads, not Tavily results. No mini v2 robot repository URL was in the packet. None was invented."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "Apple FastVLM 0.5B",
+        "Apple FastVLM arxiv",
+        "Apple FastVLM model card huggingface 0.5B",
+        "Gemma 4 image token counts medium high resolution",
+        "Gemma 4 vision image tokens arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Every paper query returned HTTP 432 and no arXiv abs URL. Intake records that the recording names no paper and no arXiv id. Packet gave no FastVLM model-card URL. Packet Gemma 4 pages are shortlist leads only. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Chrome built-in AI summarizer API",
+        "Chrome built-in AI proofreader API",
+        "iOS dictation app two fine-tuned tiny Gemma models ASR",
+        "Google AI Edge iOS offline dictation Gemma ASR text cleanup"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every case-study query returned HTTP 432 and no URL. Chrome summarizer and proofreader fallback URLs are shortlist leads, not Tavily results. No iOS dictation app name or store URL was spoken or returned. The open doc mini v2 robot has no Tavily URL and no packet URL."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "open source mini v2 robot sign reading Jetson",
+        "Google mobile actions ASR voice-to-function calling Gemma",
+        "hacEQHHhu2Q Why Large Tiny LMs Agents on Edge Robotics",
+        "FunctionGemma mobile actions fine-tuning voice function calling",
+        "Mini v2 robot Xavier DeepMind sign reading Jetson Raspberry Pi"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube watch URL is a parent-fallback lead, not a Tavily result. No robot demo video URL, notebook, or repository walk-through was returned. Heard open doc mini v2 was not equated to printed Mini v2."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "note": "Parent already observed MCP and HTTPS HTTP 432 on 2026-12-19. This scout still ran 16 unique queries. Each query returned HTTP 432 on MCP tavily_search and again on HTTPS. tvly was not on PATH. TAVILY_API_KEY was set; the key was not printed. No Tavily URL was returned. Shortlist URLs are packet leads or parent-fallback leads, not Tavily results. Apple FastVLM model-card URL was not invented. Firecrawl was not called. No page was opened."
+  }
+}

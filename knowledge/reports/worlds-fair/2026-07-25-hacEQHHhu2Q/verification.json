@@ -1,0 +1,194 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "bundle_id": "2026-07-25-hacEQHHhu2Q",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-19T02:50:48Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript opening says the speaker is a tech lead on the AI edge team at Google. It does not say Cormac Brick. A moderator later says Corman. Heard Corman was not equated to printed Cormac Brick. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The YouTube capture title is Why Large? Tiny LMs & Agents on Edge/Robotics — Cormac Brick, Google. Uploaded at and Published at are both 2026-07-25. Length is 21:44."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The re-opened talk page speaker line prints Cormac Brick and Google. The re-opened speaker page heading is Cormac Brick, conference affiliation Google · 2026, and the biography sentence says principal engineer at Google AI Edge. Those printed strings were not equated to heard Corman or heard AI edge team at Google. Parent-pass captures for those two pages were absent from the run directory; the locators were re-fetched."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "Catalog line 851 published_on is 2026-07-25. queue.json storage_created_at is 2026-08-22T20:32:54.412Z and date_basis is catalog_published. Storage time is recorded separately from the publication date."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "intake/continuity.json records match_count 1 and person_match_count 1. The match is the printed catalog string Cormac Brick, Google on earlier row -TiET_K-E_g, catalog line 624, organization cell Google, published_on 2026-05-20. That row has no ledger line and no committed bundle. This video's catalog cell on line 851 is Google AI Edge. Those cells were not equated. Alexander Bricken is recorded as a non-match; a shared surname stem was not used as a match."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The YouTube description first paragraph says the constraint on edge AI is RAM, that a 6GB Raspberry Pi costs 2.5 times what it did at launch, that Cormac Brick's team at Google AI Edge makes models small enough to fit, and that a 2 billion parameter Gemma quantized to 2.9 bits per weight runs on a Raspberry Pi at about 8 tokens per second."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The YouTube chapter list includes The real constraint: DRAM cost, Shrinking Gemma to 2.9 bits per weight, Decode speeds across Raspberry Pi, Jetson, and NPUs, and Try it yourself: AI Edge Gallery and a hobby robot."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The re-opened talk-page essay section Compressed weights are only part of the footprint says the E2B example mixes 2-bit, 4-bit, and 8-bit quantization, reported as about 2.9 bits per resident weight, and gives 841 MB for the text-only weights, about 2 GB of active RAM with runtime and KV cache, and a 4 GB or more device rule of thumb. The slide chapter Gemma 4: Optimized Memory Footprint also prints 841 MiB for text-only. The claim stays provisional."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The re-opened talk-page slide chapter Gemma 4: E2B Speed says that without MTP, Gemma 4 E2B decodes at 7.6 tk/s on Raspberry Pi 5, 24.2 on Jetson Orin Nano, and 31.7 on Qualcomm IQ-8275 EVK, and that the Qualcomm board prefills at 3,747 tk/s. The essay table says about 7.6, about 24, and about 31. Those printed device names were not equated to heard Jetson RN Nano or Qualcomm IoT board. The claim stays provisional."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The Gemma 4 LiteRT-LM docs capture lists Gemma-4-E2B model size 2.58 GB. The IoT Raspberry Pi 5 16GB CPU row lists prefill 133 tk/s, decode 8 tk/s, and peak CPU memory 1546 MB. The table has no Jetson row and no Qualcomm row. Those current docs figures were not equated to the talk-page 7.6 tk/s figure."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The same Gemma 4 page prints Multi-Token Prediction (MTP) and describes it as a decode optimization, with up to 2.2x decode speedup on mobile GPUs and up to 1.5x on mobile CPUs."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The LiteRT-LM capture shows commit 79938c8c83b5375957100c4078da9b6a29692da6 dated Dec 19, 2026 and latest release tag v0.21.0. The README calls LiteRT-LM Google's production-ready orchestration layer to run LLMs with LiteRT and says it powers on-device GenAI in Chrome, Chromebook Plus, and Pixel Watch."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The LiteRT capture shows commit 88931f4ceb49669f011dccb87ffd429c9d87c2db dated Dec 18, 2026 and latest release tag v2.5.0. The README says LiteRT continues the legacy of TensorFlow Lite."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The MediaPipe capture shows commit e9957c0b93ea2f98182e7d885eef74f4cd03fd91 dated Dec 18, 2026 and latest release tag v1.5.0."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The Gallery capture shows commit 8f9a716bf518fd67a0dc288293e71fbc55cdb625 dated Dec 18, 2026 and latest release tag 1.0.25. The README says the app runs open-source LLMs on a mobile device fully offline, lists Android 12 and up and iOS 17 and up, and lists Mobile Actions as a finetune of FunctionGemma 270m."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The Google AI Edge homepage capture names MediaPipe, LiteRT-LM, LiteRT, LiteRT Quantizer, and Google AI Edge Gallery. The capture does not print DeepMind. Google AI Edge was not equated to Google DeepMind."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The ai-edge-quantizer README capture says AI Edge Quantizer is now LiteRT Quantizer and that this repository is no longer maintained. Key Features describes mixed INT4 and INT8 layers and INT2 schemes. The capture does not state 2.9 bits per weight or 841 megabytes."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The FunctionGemma model card says FunctionGemma is built on Gemma 3 270M, trained for function calling, intended to be fine-tuned, and lists Authors as Google DeepMind. The Mobile Actions fine-tune table lists Base FunctionGemma at 58 percent and Mobile Actions Fine-Tune at 85 percent."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The FunctionGemma blog dated Dec 18, 2025 says fine-tuning boosted Mobile Actions accuracy from a 58 percent baseline to 85 percent."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The YouTube description says a fine tuned Gemma turns free text into the right function call across ten actions at over 86% reliability, and that putting a speech model in front gives voice to function calling. The recording and the description's over 86% figure were not equated to the model-card 85 percent figure. The claim stays contested."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The google/mobile-actions dataset card says the traces train lightweight models such as FunctionGemma 270M to translate natural language into Android OS system-tool function calls. Number of rows is 9,654. The Dataset Viewer shows tools list lengths of 7. The card does not state a 10-function count."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The recording's about 10 output functions and the YouTube description's ten actions were not equated to the dataset viewer length of 7. The claim stays contested."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The re-opened talk-page essay says Brick reports using roughly 10,000 to 10 million synthetic examples. The slide chapter Tiny Models - Fully Custom Fine Tune Example says the recipe uses 270M base models and about 10k synthetic samples. The takeaways slide says robust voice-to-function calling requires synthetic datasets of 10k–10M samples. The claim stays provisional."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The re-opened talk-page slide and speaker page name AI Edge Eloquent as an offline dictation app that combines two fine-tuned tiny Gemma models for speech recognition and text polishing. The YouTube description describes an unnamed offline voice dictation app with no subscription. The storage transcript does not contain the string Eloquent. Those strings were kept separate. The claim stays provisional."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The re-opened talk-page essay says the robotics example is Open Duck Mini v2, attributed to DeepMind engineer Xavier. The slide chapter says two Open Duck Mini v2 robots read signs and react, and that the Raspberry Pi version is slower than the Jetson Nano version. Heard open doc mini v2 and Zavier were not equated to those printed strings. No robot repository URL was opened. The claim stays provisional."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The re-opened talk page resources list Apple FastVLM at https://github.com/apple/ml-fastVLM. That URL redirected to apple-aiml-research/ml-fastvlm. The re-opened Hugging Face card apple/FastVLM-0.5B names arXiv 2412.13303 and lists model size 0.8B params. The Hub 0.8B figure was not equated to the talk's 0.5B wording. Parent-pass captures for these pages were absent from the run directory; the locators were re-fetched."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The re-opened arXiv 2412.13303 page is titled FastVLM: Efficient Vision Encoding for Vision Language Models, submitted 17 Dec 2024 and last revised 15 May 2025 as v2. The abstract says that compared with LLaVA-OneVision at 1152x1152, FastVLM uses the same 0.5B LLM with 85x faster TTFT and a 3.4x smaller vision encoder. The abstract names code at https://github.com/apple/ml-fastvlm. PDF locator is https://arxiv.org/pdf/2412.13303. The guide uses the abstract for existence and the named comparison, not as a method section."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The Chrome Summarizer API capture says the API is available from Chrome 138 stable and names Gemini Nano. The Proofreader API capture marks Web and Extensions as Developer trial and names an origin trial in Chrome 141 to 145. The Built-in AI capture says Join the preview program. Those printed statuses were not equated to the recording's developer-preview wording, and the pages do not say tiny models."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "arXiv 2503.19786 is the Gemma 3 Technical Report, submitted 25 Mar 2025. The HTML Contributors list includes Cormac Brick. The abstract page names no code repository. The recording names no paper. The claim is existence and a contributor listing, not a 2.9-bit serving method."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "arXiv 2408.00118 is the Gemma 2 paper, submitted 31 Jul 2024. The abstract says the models range from 2 billion to 27 billion parameters. The abstract page names no code repository."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The re-opened google-gemini/gemma-cookbook notebook page says the repository was archived on May 11, 2026. The Mobile Actions notebook file latest commit is 461e9f6fd44015171ca0efdbbfe7979427da8ea3 dated Apr 20, 2026. The notebook does not print LoRA. The talk-page mobile-actions URL redirected to a FunctionGemma tool-calling guide that uses TRL SFTTrainer for 8 epochs on a SimpleToolCalling example, not the Mobile Actions dataset. Parent-pass captures for those pages were absent from the run directory; the locators were re-fetched."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "Heard lighter TLM, lighter t, mediapipe, AI edge gallery, DAM, Laura adapters, function Gemma, and hugging face were not equated to printed LiteRT-LM, LiteRT, MediaPipe, AI Edge Gallery, DRAM, LoRA, FunctionGemma, or Hugging Face by the recording alone. Opened pages print the latter spellings."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The Gemma 4 docs capture states model size 2.58 GB and does not state 2.9 bits per weight or 841 megabytes. The quantizer README does not state those figures. Those figures are on the YouTube description and the talk-page essay and slides. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The re-opened talk-page essay says Gemma 4 image budgets are about 500 tokens for a medium-resolution image and 1,120 for a high-resolution image. The opened Gemma 4 LiteRT-LM page and the DeepMind Gemma 4 page do not state those token counts. The claim stays provisional."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "The Gallery Mobile Actions feature, the FunctionGemma card, the dataset card, and the FunctionGemma blog describe an internal demo, a published dataset, Gallery, and a fine-tuning recipe. No opened page names a customer deployment. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "The re-opened speaker page talks list and the earlier YouTube capture print From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents — Cormac Brick, Google. The earlier YouTube capture prints Published at 2026-05-20. Those figures belong to that earlier video and were not equated to this talk's over 86% description figure."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "intake/entities.json and all four direction scout files record Tavily MCP and HTTPS HTTP 432, with packet leads rather than search URLs. Firecrawl captures exist for the later opened pages."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "The LiteRT-LM README Quick Try block prints uv tool install litert-lm and a litert-lm run command. The Gemma 4 docs Get Started block prints uv tool install litert-lm and a gemma-4-E2B-it.litertlm run command."
+    },
+    {
+      "claim_id": "c39",
+      "reason": "The FunctionGemma model card Basic Usage section prints pip install torch and pip install transformers, then AutoProcessor and AutoModelForCausalLM from google/functiongemma-270m-it."
+    },
+    {
+      "claim_id": "c40",
+      "reason": "The storage transcript contains the heard name Genet. The re-opened talk page and speaker page do not print Genet. No opened page equates that hearing to a printed Gemma-team name. Genet remains unresolved. The claim stays insufficient."
+    }
+  ],
+  "rejected": [],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The body uv tool install litert-lm and the gemma-3n-E2B-it-int4 litert-lm run block is present in the LiteRT-LM README Quick Try capture at commit 79938c8c83b5375957100c4078da9b6a29692da6. runnable true is supported for those copied lines."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "The body uv tool install litert-lm and the gemma-4-E2B-it.litertlm litert-lm run block is present in the Gemma 4 docs Get Started capture. runnable true is supported for those copied lines."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "The body pip install torch and pip install transformers is present in the FunctionGemma model card Basic Usage install block. The card prefixes those lines with a shell prompt; the snippet copies the install commands. runnable true is supported for those copied lines."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The body if ('Summarizer' in self) { // The Summarizer API is supported. } is present in the Summarizer API Get started feature-detection capture. runnable true is supported for those copied lines."
+    },
+    {
+      "snippet_id": "sn5",
+      "reason": "The body huggingface-cli download apple/FastVLM-0.5B is present on the re-opened FastVLM Hub card under Usage Example Download the model. The parent-pass capture for that card was absent from the run directory; the locator was re-fetched. runnable true is supported for that copied line."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Heard Corman was not equated to printed Cormac Brick. Heard AI edge team at Google was not equated to catalog cell Google AI Edge by the recording alone. Google AI Edge was kept as the division; DeepMind is not Google, and the FunctionGemma card Authors line Google DeepMind is the model publisher. Continuity match is the printed catalog string Cormac Brick, Google on -TiET_K-E_g. Alexander Bricken was not treated as a match on a shared surname stem. No paper abstract was used as a method source for the 2.9-bit serving recipe. Status stays draft. guide.md was not rewritten."
+}

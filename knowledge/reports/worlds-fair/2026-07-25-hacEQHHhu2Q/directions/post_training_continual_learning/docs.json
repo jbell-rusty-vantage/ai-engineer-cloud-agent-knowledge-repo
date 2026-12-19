@@ -1,0 +1,468 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "run_id": "c0b19984-62b4-438f-80a8-de6c10bc4ec5",
+  "category_code": "post_training_continual_learning",
+  "quota_failed": true,
+  "mcp_quota_exceeded": true,
+  "https_fallback_used": true,
+  "transport": "Context7 MCP resolve-library-id returned Monthly quota exceeded. Search and context used the HTTPS API in knowledge/README.md. The key was not written. No served-version header was present. The version is the git tag in the snippet source URL when a version was requested, or null when the search versions list was empty and the source is blob/main or a live docs site.",
+  "lora_queried": false,
+  "lora_note": "No captured page prints LoRA. Heard Laura adapters was not equated to LoRA. LoRA, PEFT, and QLoRA were not queried as libraries. Context7 still returned some LoRA or QLoRA sections while answering other named-package queries. Those sections are recorded and are not snippet sources for this direction.",
+  "libraries": [
+    {
+      "package": "FunctionGemma",
+      "library_id": null,
+      "query": "FunctionGemma setup configuration fine-tuning Transformers",
+      "resolve_query": {
+        "libraryName": "FunctionGemma",
+        "query": "FunctionGemma setup configuration fine-tuning Transformers"
+      },
+      "version": null,
+      "versions": [],
+      "section": null,
+      "locator": null,
+      "setup_excerpt": null,
+      "note": "HTTPS search for libraryName FunctionGemma returned no_libraries_found. FunctionGemma setup text was taken from Gemma docs and the named cookbook, not from a FunctionGemma library id."
+    },
+    {
+      "package": "Gemma",
+      "library_id": "/websites/gemma_ai",
+      "query": "FunctionGemma basic usage Transformers AutoProcessor install torch transformers",
+      "resolve_query": {
+        "libraryName": "Gemma",
+        "query": "Gemma FunctionGemma setup configuration fine-tuning"
+      },
+      "version": null,
+      "versions": [],
+      "branch": "_contextdev_",
+      "section": "Install PyTorch and transformers",
+      "locator": "https://gemma.ai/models/functiongemma/inference/",
+      "setup_excerpt": "pip install torch\npip install transformers",
+      "also_returned": [
+        {
+          "section": "Load FunctionGemma model with AutoProcessor and AutoModelForCausalLM",
+          "locator": "https://gemma.ai/models/functiongemma/inference/",
+          "text": "from transformers import AutoProcessor, AutoModelForCausalLM\n\nGEMMA_MODEL_ID = \"google/functiongemma-270m-it\"\n\nprocessor = AutoProcessor.from_pretrained(GEMMA_MODEL_ID, device_map=\"auto\")\nmodel = AutoModelForCausalLM.from_pretrained(GEMMA_MODEL_ID, dtype=\"auto\", device_map=\"auto\")"
+        },
+        {
+          "section": "Install PyTorch and Hugging Face libraries",
+          "locator": "https://gemma.ai/models/functiongemma/fine-tuning/",
+          "text": "%pip install torch tensorboard\n%pip install transformers datasets accelerate evaluate trl protobuf sentencepiece"
+        },
+        {
+          "section": "Configure SFTConfig hyperparameters for fine-tuning",
+          "locator": "https://gemma.ai/models/functiongemma/fine-tuning/",
+          "text": "from trl import SFTConfig\n\nargs = SFTConfig(\n    output_dir=checkpoint_dir,\n    max_length=512,\n    packing=False,\n    num_train_epochs=8,\n    per_device_train_batch_size=4,\n    gradient_checkpointing=False,\n    optim=\"adamw_torch_fused\",\n    logging_steps=1,\n    eval_strategy=\"epoch\",\n    learning_rate=learning_rate,\n    lr_scheduler_type=\"constant\",\n    push_to_hub=True,\n    report_to=\"tensorboard\",\n)"
+        }
+      ],
+      "not_used": [
+        {
+          "section": "Configure and run SFTTrainer with QLoRA",
+          "locator": "https://gemma.ai/tuning/qlora/",
+          "reason": "Returned on a FunctionGemma fine-tuning query. No capture named LoRA or QLoRA. Not a snippet source."
+        }
+      ],
+      "note": "Search for Gemma returned /google-deepmind/gemma, /google-gemini/gemma-cookbook, /websites/gemma_ai, /websites/deepwiki_google-deepmind_gemma, and /google-gemma/cookbook. /websites/gemma_ai was queried because the captured model card and announcement link ai.google.dev/gemma FunctionGemma guides. Versions list was empty. The inference install lines match the captured model card Basic Usage. The fine-tuning page SFTConfig sets num_train_epochs=8, which matches the captured fine-tuning guide's 8 epochs. Copy setup from the FunctionGemma inference or fine-tuning pages, not from the QLoRA page."
+    },
+    {
+      "package": "Gemma",
+      "library_id": "/google-deepmind/gemma",
+      "query": "Gemma JAX install setup fine-tuning",
+      "resolve_query": {
+        "libraryName": "Gemma",
+        "query": "Gemma FunctionGemma setup configuration fine-tuning"
+      },
+      "version": null,
+      "versions": [],
+      "branch": "main",
+      "section": "Gemma > Installation",
+      "locator": "https://github.com/google-deepmind/gemma/blob/main/README.md",
+      "setup_excerpt": "pip install gemma",
+      "note": "Versions list was empty, so no release was requested. The README section says install JAX first, then pip install gemma. A different Context7 section from gemma/diffusion/hackable_diffusion_adapter/AGENT.md recommends Python 3.12, CUDA 13, and pip install -U jax[cuda13]. That diffusion adapter path was not named by the captures."
+    },
+    {
+      "package": "gemma-cookbook",
+      "repository": "google-gemini/gemma-cookbook",
+      "library_id": "/google-gemini/gemma-cookbook",
+      "query": "Finetune FunctionGemma 270M for Mobile Actions with Hugging Face setup",
+      "resolve_query": {
+        "libraryName": "gemma-cookbook",
+        "query": "FunctionGemma Mobile Actions fine-tuning notebook Hugging Face"
+      },
+      "version": null,
+      "versions": [],
+      "branch": "main",
+      "section": "Fine-tune FunctionGemma 270M for Mobile Actions",
+      "locator": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/[FunctionGemma]Finetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+      "setup_excerpt": null,
+      "also_returned": [
+        {
+          "section": "Load FunctionGemma 270M Model and Tokenizer",
+          "locator": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/[FunctionGemma]Finetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+          "text": "from transformers import AutoTokenizer, AutoModelForCausalLM\n\ngemma_model = \"google/functiongemma-270m-it\"\nbase_model = AutoModelForCausalLM.from_pretrained(\n    gemma_model,\n    device_map=\"auto\",\n    attn_implementation=\"eager\",\n    dtype=\"auto\")\ntokenizer = AutoTokenizer.from_pretrained(gemma_model)"
+        },
+        {
+          "section": "Load Mobile Actions dataset and print random example",
+          "locator": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/[FunctionGemma]Finetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+          "text": "data_file = hf_hub_download(repo_id=\"google/mobile-actions\", filename=\"dataset.jsonl\", repo_type=\"dataset\")\ndataset = load_dataset(\"text\", data_files=data_file, encoding=\"utf-8\")[\"train\"].shuffle()"
+        },
+        {
+          "section": "Install PyTorch and transformers libraries",
+          "locator": "https://github.com/google-gemini/gemma-cookbook/blob/main/docs/functiongemma/function-calling-with-hf.ipynb",
+          "text": "!pip install torch\n!pip install transformers"
+        }
+      ],
+      "not_used": [
+        {
+          "section": "Finetune FunctionGemma 270M for Mobile Actions using Tunix",
+          "locator": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/[FunctionGemma]Finetune_FunctionGemma_270M_for_Mobile_Actions_with_Tunix.ipynb",
+          "reason": "Context7 returned this notebook on a setup query. The captures named the Hugging Face Mobile Actions notebook, not the Tunix notebook. That Tunix section also prints LoRA. Not a snippet source."
+        }
+      ],
+      "note": "The captured model card and announcement name this Hugging Face notebook. Versions list was empty. Context7 cites blob/main and does not name a commit. The notebook overview says it fine-tunes FunctionGemma with TRL and later converts the checkpoint to .litertlm. The captured notebook file itself was not fetched by the extractor. Copy a snippet only from the Hugging Face notebook sections above. /google-gemma/cookbook was also returned and was not queried."
+    },
+    {
+      "package": "TRL",
+      "library_id": "/huggingface/trl",
+      "query": "SFTTrainer SFTConfig supervised fine-tuning setup install pip",
+      "resolve_query": {
+        "libraryName": "TRL",
+        "query": "TRL SFTTrainer SFTConfig FunctionGemma fine-tuning"
+      },
+      "version": "v1.16.0",
+      "versions": ["v0.25.0", "v0.29.0", "v1.0.0", "v1.16.0", "v0.23.1", "v0.27.2", "v0.24.0"],
+      "section": "Installation > Python Package",
+      "locator": "https://github.com/huggingface/trl/blob/v1.16.0/README.md",
+      "setup_excerpt": "pip install trl",
+      "also_returned": [
+        {
+          "section": "SFTTrainer basic training example",
+          "locator": "https://github.com/huggingface/trl/blob/v1.16.0/skills/trl-training/SKILL.md",
+          "text": "from datasets import load_dataset\nfrom trl import SFTConfig, SFTTrainer\n\ntrainer = SFTTrainer(\n    model=\"Qwen/Qwen2.5-0.5B\",\n    args=SFTConfig(output_dir=\"Qwen2.5-0.5B-SFT\"),\n    train_dataset=load_dataset(\"trl-lib/Capybara\", split=\"train\"),\n)\ntrainer.train()"
+        },
+        {
+          "section": "Train Qwen3-0.6B-Base with SFTTrainer for Instruction Tuning",
+          "locator": "https://github.com/huggingface/trl/blob/v1.16.0/docs/source/sft_trainer.md",
+          "text": "trainer = SFTTrainer(\n    model=\"Qwen/Qwen3-0.6B-Base\",\n    args=SFTConfig(\n        output_dir=\"Qwen3-0.6B-Instruct\",\n        chat_template_path=\"HuggingFaceTB/SmolLM3-3B\",\n    ),\n    train_dataset=load_dataset(\"trl-lib/Capybara\", split=\"train\"),\n)\ntrainer.train()"
+        }
+      ],
+      "not_used": [
+        {
+          "section": "Install TRL with PEFT support",
+          "locator": "https://github.com/huggingface/trl/blob/v1.16.0/docs/source/peft_integration.md",
+          "reason": "Returned on the install query. Captures did not name PEFT or LoRA."
+        },
+        {
+          "section": "PEFT with Different Trainers > Supervised Fine-Tuning (SFT) > Python Example",
+          "locator": "https://github.com/huggingface/trl/blob/v1.16.0/docs/source/peft_integration.md",
+          "reason": "This section configures LoraConfig. Captures did not name LoRA."
+        }
+      ],
+      "note": "The captured fine-tuning guide names Hugging Face TRL and SFTTrainer. Search versions included v1.16.0 as the newest indexed tag. Requesting v1.16.0 served blob/v1.16.0. Copy pip install trl from the README Installation section. Copy a plain SFTTrainer example from sft_trainer.md or the training skill, not from the PEFT page. /websites/deepwiki_huggingface_trl and /websites/huggingface_co_trl_index were not queried."
+    },
+    {
+      "package": "transformers",
+      "library_id": "/huggingface/transformers",
+      "query": "pip install transformers AutoProcessor AutoModelForCausalLM from_pretrained",
+      "resolve_query": {
+        "libraryName": "transformers",
+        "query": "transformers AutoProcessor AutoModelForCausalLM FunctionGemma pip install"
+      },
+      "version": "v5.24.1",
+      "versions": ["v4.51.3", "v5.0.0", "v4.57.3", "v5.9.0", "v5.19.0", "v4.46.3", "v5.6.0", "v5.24.1", "v5.22.2", "v5.16.1", "v5.14.1", "v5.12.1", "v5.10.3", "v5.5.4", "v5.3.0", "v5.2.0", "v4.56.2", "v4.55.4", "4.54.1", "v4.53.3", "v4.52.4", "v4.50.3", "v4.49.0", "v4.48.3", "v4.47.1"],
+      "section": "Install Transformers with pip or uv",
+      "locator": "https://github.com/huggingface/transformers/blob/v5.24.1/README.md",
+      "setup_excerpt": "pip install \"transformers[torch]\"",
+      "also_returned": [
+        {
+          "section": "Install transformers library",
+          "locator": "https://github.com/huggingface/transformers/blob/v5.24.1/docs/source/en/model_doc/bitnet.md",
+          "text": "pip install transformers"
+        },
+        {
+          "section": "Load a processor with AutoProcessor.from_pretrained",
+          "locator": "https://github.com/huggingface/transformers/blob/v5.24.1/docs/source/en/processors.md",
+          "text": "from transformers import AutoProcessor\n\nprocessor = AutoProcessor.from_pretrained(\"google/paligemma-3b-pt-224\")"
+        }
+      ],
+      "note": "The captured model card names the Hugging Face Transformers library and prints pip install transformers. Search versions listed v5.24.1 as the newest tag. Requesting v5.24.1 served blob/v5.24.1. The README install line is pip install \"transformers[torch]\". The model card line is pip install transformers, which also appears in the BitNet doc. The AutoProcessor example uses google/paligemma-3b-pt-224, not FunctionGemma. FunctionGemma load lines stay on the model card and the Gemma inference page."
+    },
+    {
+      "package": "datasets",
+      "library_id": "/huggingface/datasets",
+      "query": "load_dataset train_test_split shuffle setup install",
+      "resolve_query": {
+        "libraryName": "datasets",
+        "query": "datasets load_dataset train_test_split"
+      },
+      "version": "5.2.0",
+      "versions": ["3.6.0", "2.18.0", "5.0.1", "4.3.0", "5.2.0", "5.1.0", "2.21.0"],
+      "section": "Install Datasets via pip",
+      "locator": "https://github.com/huggingface/datasets/blob/5.2.0/README.md",
+      "setup_excerpt": "pip install datasets",
+      "also_returned": [
+        {
+          "section": "Dataset.train_test_split",
+          "locator": "https://github.com/huggingface/datasets/blob/5.2.0/docs/source/process.mdx",
+          "text": "train_test_split. Parameters: test_size (float or int); shuffle (bool) - Whether to shuffle the data before splitting. Default is True. Example: dataset.train_test_split(test_size=0.1)"
+        },
+        {
+          "section": "Load a dataset from the Hub",
+          "locator": "https://github.com/huggingface/datasets/blob/5.2.0/docs/source/audio_dataset.mdx",
+          "text": "from datasets import load_dataset\n\ndataset = load_dataset(\"<username>/my_dataset\")"
+        }
+      ],
+      "note": "The captured fine-tuning guide prints from datasets import load_dataset and dataset.train_test_split(test_size=0.5, shuffle=False). The captured dataset card lists the Datasets library. Search versions listed 5.2.0 as the newest tag. Requesting 5.2.0 served tag 5.2.0. The docs default shuffle to True. The captured guide's shuffle=False is a capture fact, not a docs default."
+    },
+    {
+      "package": "huggingface_hub",
+      "library_id": "/huggingface/huggingface_hub",
+      "query": "hf download CLI space repo-type local-dir",
+      "resolve_query": {
+        "libraryName": "huggingface_hub",
+        "query": "hf download CLI setup huggingface_hub"
+      },
+      "version": "v2.5.0",
+      "versions": ["v1.5.0", "v1.33.0", "v2.4.0", "v1.31.0", "v0.36.2", "v1.0.1", "v1.19.0", "v2.5.0", "v2.0.0", "v1.30.0", "v1.25.1", "v1.22.0", "v1.21.0", "v1.16.4", "v1.13.0", "v1.11.0", "v1.9.2", "v1.6.0", "v1.4.1", "v1.3.7", "v1.1.7", "v0.35.3", "v0.33.5", "v0.30.2", "v0.28.1", "v0.27.1"],
+      "section": "Install huggingface_hub with pip",
+      "locator": "https://github.com/huggingface/huggingface_hub/blob/v2.5.0/README.md",
+      "setup_excerpt": "pip install huggingface_hub",
+      "also_returned": [
+        {
+          "section": "Download a dataset, Space, or kernel with --repo-type",
+          "locator": "https://github.com/huggingface/huggingface_hub/blob/v2.5.0/docs/source/en/guides/cli.md",
+          "text": "hf download HuggingFaceH4/zephyr-chat --repo-type space"
+        },
+        {
+          "section": "hf download examples",
+          "locator": "https://github.com/huggingface/huggingface_hub/blob/v2.5.0/docs/source/en/package_reference/cli.md",
+          "text": "hf download meta-llama/Llama-3.2-1B-Instruct --local-dir ./models/llama"
+        }
+      ],
+      "note": "The captured fine-tuning guide names the hf CLI and prints hf download google/functiongemma-tuning-lab --repo-type=space --local-dir=functiongemma-tuning-lab. Search versions listed v2.5.0 as the newest tag. Requesting v2.5.0 served blob/v2.5.0. The README says pip install huggingface_hub also installs the hf CLI. Context7 showed --repo-type space and --local-dir in separate examples. Those docs examples are not the captured Tuning Lab command."
+    },
+    {
+      "package": "Unsloth",
+      "library_id": "/unslothai/unsloth",
+      "query": "pip install unsloth setup installation Linux",
+      "resolve_query": {
+        "libraryName": "Unsloth",
+        "query": "Unsloth FunctionGemma fine-tuning setup"
+      },
+      "version": null,
+      "versions": [],
+      "branch": "main",
+      "section": "Unsloth Core (code-based) > Linux, WSL",
+      "locator": "https://github.com/unslothai/unsloth/blob/main/README.md",
+      "setup_excerpt": "uv venv unsloth_env --python 3.13\nsource unsloth_env/bin/activate\nuv pip install unsloth --torch-backend=auto",
+      "also_returned": [
+        {
+          "library_id": "/websites/unsloth_ai",
+          "section": "FunctionGemma: How to Run & Fine-tune",
+          "locator": "https://unsloth.ai/docs/models/tutorials/functiongemma",
+          "text": "FunctionGemma is a new 270M parameter model by Google designed for function-calling and fine-tuning. Based on Gemma 3 270M and trained specifically for text-only tool-calling."
+        }
+      ],
+      "not_used": [
+        {
+          "section": "Fine-tuning FunctionGemma",
+          "locator": "https://unsloth.ai/docs/models/tutorials/functiongemma",
+          "reason": "The Unsloth FunctionGemma page says the notebooks show full fine-tuning or LoRA. Captures did not name LoRA. Do not copy a LoRA snippet from that page."
+        }
+      ],
+      "note": "The captured announcement names Unsloth as a fine-tune tool and links docs.unsloth.ai/models/function-gemma. Search for Unsloth selected /unslothai/unsloth. Versions list was empty, so no release was requested and the install section is blob/main. The same README section says Windows installs torchao first, then uv pip install unsloth --torch-backend=auto. /websites/unsloth_ai was queried for the FunctionGemma tutorial. /unslothai/notebooks, /unslothai/unsloth-zoo, and /websites/zread_ai_unslothai_unsloth were not queried."
+    },
+    {
+      "package": "LiteRT-LM",
+      "repository": "google-ai-edge/LiteRT-LM",
+      "library_id": "/google-ai-edge/litert-lm",
+      "query": "LiteRT-LM README install uv tool litert-lm",
+      "resolve_query": {
+        "libraryName": "LiteRT-LM",
+        "query": "LiteRT-LM setup configuration deploy FunctionGemma"
+      },
+      "version": "v0.20.0",
+      "versions": ["v0.19.0", "v0.17.1", "v0.16.1", "v0.12.0", "v0.14.0", "v0.18.1", "v0.20.0"],
+      "section": "Install and run LiteRT-LM via uv",
+      "locator": "https://github.com/google-ai-edge/litert-lm/blob/v0.20.0/README.md",
+      "setup_excerpt": "uv tool install litert-lm",
+      "also_returned": [
+        {
+          "section": "Deploy to Linux / Embedded",
+          "locator": "https://github.com/google-ai-edge/litert-lm/blob/v0.20.0/docs/getting-started/build-and-run.md",
+          "text": "export MODEL_PATH=<path to your .litertlm file>\nbazel build //runtime/engine:litert_lm_main\nbazel-bin/runtime/engine/litert_lm_main --backend=cpu --model_path=$MODEL_PATH"
+        },
+        {
+          "section": "Install litert-lm CLI and dependencies",
+          "locator": "https://github.com/google-ai-edge/litert-lm/blob/v0.20.0/colabs/FunctionGemma_270M_TorchTPU_CLI_and_Web.ipynb",
+          "text": "!pip install -q --no-warn-conflicts \"litert-lm>=0.1.3\" huggingface_hub openai requests"
+        }
+      ],
+      "not_used": [
+        {
+          "section": "Install LiteRT-LM conversion dependencies",
+          "locator": "https://github.com/google-ai-edge/litert-lm/blob/v0.20.0/colabs/FunctionGemma_270M_1_LoRA_Fine_Tuning.ipynb",
+          "reason": "Context7 returned this LoRA notebook because the FunctionGemma deploy query matched it. Captures did not name LoRA. Not a snippet source."
+        },
+        {
+          "section": "Install LiteRT-LM and dependencies with pip",
+          "locator": "https://github.com/google-ai-edge/litert-lm/blob/v0.20.0/colabs/FunctionGemma_270M_2_LoRA_on_LiteRT_LM.ipynb",
+          "reason": "Same LoRA notebook family. Captures did not name LoRA."
+        }
+      ],
+      "note": "The captured announcement names LiteRT-LM and links github.com/google-ai-edge/LiteRT-LM. The earlier video description also prints LiteRT-LM. Search selected /google-ai-edge/litert-lm. Versions listed v0.20.0 as the newest tag. Requesting v0.20.0 served blob/v0.20.0. Copy uv tool install litert-lm from the README. The README run example uses google/gemma-3n-E2B-it-litert-lm, not FunctionGemma. The extractor did not fetch the LiteRT-LM repository. Swift, React Native, DeepWiki, and LiteRT website ids were not queried."
+    },
+    {
+      "package": "Keras",
+      "library_id": "/keras-team/keras",
+      "query": "Keras Gemma fine-tuning setup install",
+      "resolve_query": {
+        "libraryName": "Keras",
+        "query": "Keras Gemma FunctionGemma fine-tuning setup"
+      },
+      "version": "v3.16.0",
+      "versions": ["v3.15.1", "v3.12.4", "v3.13.2", "v2.15.0", "v3.16.0", "v3.6.0"],
+      "section": "Keras 3: Deep Learning for Humans > Installation > Install with pip",
+      "locator": "https://github.com/keras-team/keras/blob/v3.16.0/README.md",
+      "setup_excerpt": "pip install keras --upgrade",
+      "also_returned": [
+        {
+          "library_id": "/keras-team/keras-hub",
+          "section": "Install latest KerasHub release",
+          "locator": "https://github.com/keras-team/keras-hub/blob/master/README.md",
+          "text": "pip install --upgrade keras-hub",
+          "note": "Keras search also returned KerasHub. The captures named Keras, not KerasHub. KerasHub versions list was empty. Copy Keras install from /keras-team/keras v3.16.0."
+        }
+      ],
+      "note": "The captured announcement names Keras as a fine-tune tool. The Gemma family page also links Keras inference docs. Search selected /keras-team/keras. Versions listed v3.16.0 as the newest tag. Requesting v3.16.0 served blob/v3.16.0. The install section also says to install a backend: tensorflow, jax, or torch. /awsaf49/ai-math-olympiad was returned and describes LoRA fine-tuning; it was not queried."
+    },
+    {
+      "package": "NVIDIA NeMo",
+      "library_id": "/websites/nvidia_nemo",
+      "query": "NVIDIA NeMo FunctionGemma fine-tuning setup Automodel",
+      "resolve_query": {
+        "libraryName": "NVIDIA NeMo",
+        "query": "NVIDIA NeMo FunctionGemma fine-tuning setup"
+      },
+      "version": null,
+      "versions": [],
+      "section": "NeMo AutoModel Documentation > Get Started",
+      "locator": "https://docs.nvidia.com/nemo/automodel/latest",
+      "setup_excerpt": "uv pip install nemo-automodel\nautomodel --nproc-per-node=2 llama3_2_1b_squad.yaml",
+      "note": "The captured announcement names NVIDIA NeMo and links github.com/NVIDIA-NeMo/Automodel/blob/main/examples/llm_finetune/gemma/functiongemma_xlam.yaml. Search for NVIDIA NeMo and NVIDIA-NeMo Automodel did not return an Automodel repository id. /websites/nvidia_nemo versions list was empty. Context7 served AutoModel Get Started from docs.nvidia.com/nemo/automodel/latest. That example uses llama3_2_1b_squad.yaml, not the FunctionGemma YAML named on the announcement. The FunctionGemma YAML was not fetched. /websites/nvidia_nemo-framework, /websites/nvidia_nemo_microservices, /nvidia-nemo/curator, and /nvidia/nemo-agent-toolkit were not queried."
+    },
+    {
+      "package": "vLLM",
+      "library_id": "/vllm-project/vllm",
+      "query": "vLLM install setup serve Gemma",
+      "resolve_query": {
+        "libraryName": "vLLM",
+        "query": "vLLM FunctionGemma deploy setup"
+      },
+      "version": "v0.34.0",
+      "versions": ["v0.14.0rc2", "v0.26.0", "v0.23.0", "v0.9.1", "v0.25.1", "v0.32.0", "v0.31.0", "v0.34.0", "v0.33.0", "v0.30.0", "v0.29.0", "v0.28.0", "v0.27.1", "v0.24.0", "v0.22.1", "v0.21.0", "v0.20.2", "v0.19.1", "v0.18.1", "v0.17.1", "v0.16.0", "v0.15.1", "v0.14.1", "v0.13.0", "v0.12.0", "v0.11.2", "v0.10.2", "v0.8.5", "v0.7.3", "v0.6.6"],
+      "section": "Install vLLM",
+      "locator": "https://github.com/vllm-project/vllm/blob/v0.34.0/docs/deployment/frameworks/anything-llm.md",
+      "setup_excerpt": "pip install vllm",
+      "note": "The captured announcement names vLLM as a deploy tool. Search selected /vllm-project/vllm. Versions listed v0.34.0 as the newest non-rc tag. Requesting v0.34.0 served blob/v0.34.0. The Gemma serve examples Context7 returned are Gemma 4 checkpoints, not FunctionGemma. Copy pip install vllm from the install section."
+    },
+    {
+      "package": "Ollama",
+      "library_id": "/ollama/ollama",
+      "query": "Ollama install setup Linux macOS",
+      "resolve_query": {
+        "libraryName": "Ollama",
+        "query": "Ollama FunctionGemma setup"
+      },
+      "version": "v0.40.15",
+      "versions": ["v0.40.13", "v0.40.3", "v0.35.1", "v0.34.4", "v0.40.15", "v0.40.11", "v0.30.11", "v0.24.0", "v0.12.11", "v0.11.11", "v0.8.0"],
+      "section": "Linux > Install",
+      "locator": "https://github.com/ollama/ollama/blob/v0.40.15/docs/linux.mdx",
+      "setup_excerpt": "curl -fsSL https://ollama.com/install.sh | sh",
+      "note": "The captured announcement names Ollama and links ollama.com/library/functiongemma. The Gemma family page also links Ollama docs. Search selected /ollama/ollama. Versions listed v0.40.15 as the newest tag. Requesting v0.40.15 served blob/v0.40.15. The first FunctionGemma pull query returned unrelated pull examples and did not name functiongemma. Copy the Linux install line from docs/linux.mdx."
+    },
+    {
+      "package": "llama.cpp",
+      "library_id": "/ggml-org/llama.cpp",
+      "query": "llama.cpp install setup FunctionGemma GGUF",
+      "resolve_query": {
+        "libraryName": "llama.cpp",
+        "query": "llama.cpp FunctionGemma GGUF setup"
+      },
+      "version": "v1.1.0",
+      "versions": ["v0.7.0", "v0.6.0", "v1.1.0", "v1.0.0", "v0.9.0", "v0.5.0", "v0.3.0", "v0.1.2"],
+      "section": "Install llama.cpp with curl or PowerShell",
+      "locator": "https://github.com/ggml-org/llama.cpp/blob/v1.1.0/README.md",
+      "setup_excerpt": "curl -LsSf https://llama.app/install.sh | sh",
+      "note": "The captured announcement names Llama.cpp and links huggingface.co/ggml-org/functiongemma-270m-it-GGUF. The model card links Use with llama.cpp. Search selected /ggml-org/llama.cpp. Versions listed v1.1.0 as the newest tag. Requesting v1.1.0 served blob/v1.1.0. The install query did not return a FunctionGemma GGUF command. Homebrew install is brew install llama.cpp in docs/install.md."
+    },
+    {
+      "package": "JAX",
+      "library_id": "/jax-ml/jax",
+      "query": "JAX install setup",
+      "resolve_query": {
+        "libraryName": "JAX",
+        "query": "JAX Gemma training setup"
+      },
+      "version": "jax-v0.12.1",
+      "versions": ["jax-v0.6.2", "jax-v0.9.2", "jax-v0.12.1", "jax-v0.5.3", "jax-v0.10.2", "jax-v0.11.2", "jax-v0.7.2"],
+      "section": "Installation",
+      "locator": "https://github.com/jax-ml/jax/blob/jax-v0.12.1/docs/installation.md",
+      "setup_excerpt": "pip install -U jax",
+      "note": "The captured model card says training used JAX. The Gemma family page links JAX docs. Search selected /jax-ml/jax. Versions listed jax-v0.12.1 as the newest tag. Requesting jax-v0.12.1 served blob/jax-v0.12.1. The installation summary lists CPU pip install -U jax and GPU pip install -U \"jax[cuda13]\"."
+    },
+    {
+      "package": "Transformers.js",
+      "library_id": "/huggingface/transformers.js",
+      "query": "Transformers.js install setup FunctionGemma",
+      "resolve_query": {
+        "libraryName": "Transformers.js",
+        "query": "Transformers.js FunctionGemma setup"
+      },
+      "version": "4.3.2",
+      "versions": ["4.3.2", "3.8.1", "2.17.2", "4.2.0", "3.5.2", "3.7.6", "3.4.2", "3.2.4"],
+      "section": "Installation",
+      "locator": "https://github.com/huggingface/transformers.js/blob/4.3.2/README.md",
+      "setup_excerpt": "npm i @huggingface/transformers",
+      "note": "The captured announcement names Transformers.js for the FunctionGemma Physics Playground. Search selected /huggingface/transformers.js. Versions listed 4.3.2 as the newest tag. Requesting 4.3.2 served blob/4.3.2. The install query did not return a FunctionGemma-specific example."
+    }
+  ],
+  "skipped": [
+    {
+      "name": "LoRA",
+      "library_id": null,
+      "query": null,
+      "reason": "No captured page prints LoRA. Heard Laura adapters was not equated to LoRA. LoRA docs were not queried."
+    },
+    {
+      "name": "PEFT",
+      "library_id": null,
+      "query": null,
+      "reason": "No capture named PEFT. TRL and LiteRT-LM queries returned PEFT or LoRA sections. Those sections were not used."
+    },
+    {
+      "name": "Tunix",
+      "library_id": null,
+      "query": null,
+      "reason": "Context7 returned a Tunix Mobile Actions notebook from the cookbook. No capture named Tunix."
+    },
+    {
+      "name": "LM Studio",
+      "library_id": null,
+      "query": null,
+      "reason": "Named on the announcement and model card as a deploy or quantization app. Not queried. No setup section was needed for the post-training snippets already captured."
+    },
+    {
+      "name": "MLX",
+      "library_id": null,
+      "query": null,
+      "reason": "Named on the announcement as a deploy collection. Not queried."
+    },
+    {
+      "name": "Vertex AI",
+      "library_id": null,
+      "query": null,
+      "reason": "Named on the announcement and model card as a model garden host. Not queried."
+    }
+  ]
+}

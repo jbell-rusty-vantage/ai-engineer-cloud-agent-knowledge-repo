@@ -1,0 +1,92 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "category_code": "multimodal_realtime_systems",
+  "retrieved_at": "2026-12-19T02:40:54Z",
+  "tool": "firecrawl_scrape",
+  "firecrawl_conversation_id": "c36672f4-5b88-4e92-bfd3-c7e3f798e49e",
+  "urls_requested": [
+    "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+    "https://huggingface.co/datasets/google/mobile-actions",
+    "https://github.com/google-ai-edge/gallery",
+    "https://developer.chrome.com/docs/ai/summarizer-api",
+    "https://developer.chrome.com/docs/ai/proofreader-api",
+    "https://deepmind.google/models/gemma/gemma-4",
+    "https://ai.google.dev/edge/litert-lm/models/gemma-4"
+  ],
+  "urls_not_added": true,
+  "apple_fastvlm_url": null,
+  "captures": [
+    {
+      "capture_id": "cap1",
+      "url": "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+      "path": "captures/youtube-hacEQHHhu2Q.json",
+      "sha256": "a51538110d776d4c2cd1a650739b23e79dd8d82d8e4eb11c6cd1fbca09e4ba8d",
+      "http_status": 200,
+      "locator": "Watch-page title and Description section. Transcript omitted.",
+      "note": "YouTube capture stores title and description only."
+    },
+    {
+      "capture_id": "cap2",
+      "url": "https://huggingface.co/datasets/google/mobile-actions",
+      "path": "captures/huggingface-google-mobile-actions.md",
+      "sha256": "1868399b36a7fc78a64cb8c7faaee67d8d20ac2ee792a3223f58c66a8d0ae1e9",
+      "http_status": 200,
+      "locator": "Dataset card heading Mobile Actions: A Dataset for On-Device Function Calling; viewer size 9.65k rows."
+    },
+    {
+      "capture_id": "cap3",
+      "url": "https://github.com/google-ai-edge/gallery",
+      "path": "captures/github-google-ai-edge-gallery-readme.md",
+      "sha256": "a16ebfa10637e3205b69a25256f75c16389421b4cbd572738eb613ed8f480851",
+      "http_status": 200,
+      "owner_repo": "google-ai-edge/gallery",
+      "locator": "README heading Google AI Edge Gallery; Core Features; Get Started in Minutes."
+    },
+    {
+      "capture_id": "cap4",
+      "url": "https://github.com/google-ai-edge/gallery",
+      "path": "captures/github-google-ai-edge-gallery-commit.json",
+      "sha256": "16cad32e7ad81da512d9d13eb2164584a1a0ddbf3f21045f95991a951b2cfa76",
+      "http_status": 200,
+      "owner_repo": "google-ai-edge/gallery",
+      "commit_sha": "8f9a716bf518fd67a0dc288293e71fbc55cdb625",
+      "tag": "1.0.25",
+      "locator": "Latest commit 8f9a716 Internal changes. Dec 18, 2026; Releases 1.0.25 Latest Dec 17, 2026.",
+      "note": "Same scout URL, second scrape, to record commit and tag printed on the page. Scout named no example path."
+    },
+    {
+      "capture_id": "cap5",
+      "url": "https://developer.chrome.com/docs/ai/summarizer-api",
+      "path": "captures/chrome-summarizer-api.md",
+      "sha256": "2d2d4d2d94ac1fc7d5204b4b488d6de8952fd6cbb3e7b364cf1784d76ac10e24",
+      "http_status": 200,
+      "locator": "Published November 11, 2024, Last updated July 30, 2025; Get started; API functions; Demo."
+    },
+    {
+      "capture_id": "cap6",
+      "url": "https://developer.chrome.com/docs/ai/proofreader-api",
+      "path": "captures/chrome-proofreader-api.md",
+      "sha256": "298a4510421de7b655f55ca75d7502c370e68508413d2225228b0bc15131ee64",
+      "http_status": 200,
+      "locator": "Published September 12, 2025; Developer trial; Get started origin trial Chrome 141 to 145; Demo."
+    },
+    {
+      "capture_id": "cap7",
+      "url": "https://deepmind.google/models/gemma/gemma-4",
+      "path": "captures/deepmind-gemma-4.md",
+      "sha256": "58c33c97e2745c89be6d331d82790a82735ebca3636e87a9726467cc9cb06aa6",
+      "http_status": 200,
+      "canonical_url": "https://deepmind.google/models/gemma/gemma-4/",
+      "locator": "E2B and E4B section; Capabilities; no image-token counts on the page."
+    },
+    {
+      "capture_id": "cap8",
+      "url": "https://ai.google.dev/edge/litert-lm/models/gemma-4",
+      "path": "captures/google-ai-edge-litert-lm-gemma-4.md",
+      "sha256": "17d89b8eef73223147c77171ebca098f097f49589eee56f42f3f8e8af92eb120",
+      "http_status": 200,
+      "canonical_url": "https://developers.google.com/edge/litert-lm/models/gemma-4",
+      "locator": "Get Started; Performance Summary. No image-token counts on the page."
+    }
+  ]
+}

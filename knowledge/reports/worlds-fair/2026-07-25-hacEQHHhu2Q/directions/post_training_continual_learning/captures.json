@@ -1,0 +1,227 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "run_id": "c0b19984-62b4-438f-80a8-de6c10bc4ec5",
+  "category_code": "post_training_continual_learning",
+  "retrieved_at": "2026-12-19T02:41:00Z",
+  "scout_path": "artifacts/runs/c0b19984-62b4-438f-80a8-de6c10bc4ec5/directions/post_training_continual_learning/scout.json",
+  "tool": "firecrawl_scrape",
+  "mcp": "Firecrawl",
+  "cli_on_path": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "pdf_committed": false,
+  "pdf_fetched": false,
+  "method_section_read": false,
+  "method_section_reason": "No method claim in this direction depends on the Gemma 3 or Gemma 2 papers. The abstracts support existence only. The recording names no paper. Fine-tuning method sentences come from the captured model card, dataset card, announcement, and fine-tuning guide.",
+  "arxiv_mcp_connected": false,
+  "name_separation": {
+    "function_gemma": "Heard function Gemma was not equated to printed FunctionGemma or Function Gemma. Captured pages print FunctionGemma, Function Gemma 270m, and Function Gemma. No captured page equates those printed strings to the heard recording spelling.",
+    "laura": "Heard Laura adapters was not equated to printed LoRA. No captured page prints LoRA. The YouTube capture of this video contains a transcript line with Laura adapters; that line was not used as a LoRA equation.",
+    "hugging_face": "Heard hugging face was not equated to printed Hugging Face by the recording. Captured pages print Hugging Face.",
+    "mobile_actions": "Heard mobile actions was not equated to dataset id google/mobile-actions by the recording. The captured dataset card prints google/mobile-actions and Mobile Actions.",
+    "google_ai_edge": "Heard AI edge team at Google was not equated to catalog cell Google AI Edge by the recording. The YouTube description of this video prints Google AI Edge.",
+    "corman": "Heard Corman was not equated to printed Cormac Brick. The YouTube titles print Cormac Brick. The Gemma 3 abstract page lists Cormac Brick among authors."
+  },
+  "fetched": [
+    {
+      "url": "https://huggingface.co/google/functiongemma-270m-it",
+      "kind": "model_card",
+      "http_status": 200,
+      "title": "google/functiongemma-270m-it \u00b7 Hugging Face",
+      "capture": "captures/huggingface.co-google-functiongemma-270m-it.md",
+      "sha256": "1deb8d8d0befe3264e9e26c7b4b31c7305d1538696d35f2a9ea49430d375f56b",
+      "locator": "FunctionGemma model card Description, Mobile Actions bullets, Basic Usage, Evaluation table, and Impact on Performance after Fine-tuning on Mobile Actions Dataset",
+      "publication_date": null
+    },
+    {
+      "url": "https://huggingface.co/datasets/google/mobile-actions",
+      "kind": "dataset",
+      "dataset_id": "google/mobile-actions",
+      "http_status": 200,
+      "title": "google/mobile-actions \u00b7 Datasets at Hugging Face",
+      "capture": "captures/huggingface.co-datasets-google-mobile-actions.md",
+      "sha256": "1868399b36a7fc78a64cb8c7faaee67d8d20ac2ee792a3223f58c66a8d0ae1e9",
+      "locator": "Dataset card heading Mobile Actions: A Dataset for On-Device Function Calling, Dataset Format, Number of rows 9,654, and viewer split train 9.65k rows",
+      "publication_date": null
+    },
+    {
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/",
+      "kind": "official_page",
+      "http_status": 200,
+      "title": "FunctionGemma: New Gemma model for function calling",
+      "capture": "captures/blog.google-functiongemma.md",
+      "sha256": "14484c86c9e206ef6bba524005d88cb863861b2cf16ff7a1b7c66e2d24c6848a",
+      "locator": "Title block dated Dec 18, 2025, opening release paragraph, Built for customization bullet, Mobile Actions fine tuning section, and How to try FunctionGemma today",
+      "publication_date": "2025-12-18"
+    },
+    {
+      "url": "https://developers.googleblog.com/en/a-guide-to-fine-tuning-functiongemma",
+      "kind": "demonstration",
+      "http_status": 200,
+      "title": "A Guide to Fine-Tuning FunctionGemma",
+      "capture": "captures/developers.googleblog.com-a-guide-to-fine-tuning-functiongemma.md",
+      "sha256": "ae777f02a63bbc9ef07c6a77ffd903e15f08b3eaf1d09cebd8c922bb9960f9dd",
+      "locator": "Title, JAN. 16, 2026 byline, Why Fine-Tune for Tool Calling, The Case Study: Internal Docs vs. Google Search, SFTTrainer paragraph, and Introducing the FunctionGemma Tuning Lab",
+      "publication_date": "2026-01-16"
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.19786",
+      "kind": "paper",
+      "arxiv_id": "2503.19786",
+      "pdf_url": "https://arxiv.org/pdf/2503.19786",
+      "html_url_named_on_abs": "https://arxiv.org/html/2503.19786v1",
+      "code_repository_named_by_paper": null,
+      "http_status": 200,
+      "title": "[2503.19786] Gemma 3 Technical Report",
+      "capture": "captures/arxiv.org-abs-2503.19786.md",
+      "sha256": "af01f3a3ecec93bc9d65a0d1d9203679636842b8d8067eeb0e7d9f73bb8c3e46",
+      "locator": "Title, authors, submitted on 25 Mar 2025, abstract, submission history v1, View PDF, and Code, Data and Media section",
+      "publication_date": "2025-03-25"
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.00118",
+      "kind": "paper",
+      "arxiv_id": "2408.00118",
+      "pdf_url": "https://arxiv.org/pdf/2408.00118",
+      "html_url_named_on_abs": "https://arxiv.org/html/2408.00118v3",
+      "code_repository_named_by_paper": null,
+      "http_status": 200,
+      "title": "[2408.00118] Gemma 2: Improving Open Language Models at a Practical Size",
+      "capture": "captures/arxiv.org-abs-2408.00118.md",
+      "sha256": "1296ece515bb83c7e80b05bb27c73b0cb3797c3c9f506412aca0a5cb55e06460",
+      "locator": "Title, authors, submitted on 31 Jul 2024, last revised 2 Oct 2024 v3, abstract, View PDF, and Code, Data and Media section",
+      "publication_date": "2024-07-31",
+      "revision_date": "2024-10-02"
+    },
+    {
+      "url": "https://ai.google.dev/gemma",
+      "kind": "official_page",
+      "http_status": 200,
+      "title": "Gemma \u2014 Google DeepMind",
+      "capture": "captures/ai.google.dev-gemma.md",
+      "sha256": "126f10e19d720ab57b1895cf0e0730aa416c4497953b75c976a6c09f56391b0a",
+      "locator": "Page title, Introducing FunctionGemma December 2025 card, and Introducing Gemma 3 270M August 2025 card",
+      "publication_date": null
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+      "kind": "demonstration",
+      "http_status": 200,
+      "title": "Why Large? Tiny LMs & Agents on Edge/Robotics \u2014 Cormac Brick, Google",
+      "capture": "captures/youtube.com-watch-hacEQHHhu2Q.md",
+      "sha256": "3c64899ca8df5a07e61c6f4357123518ea5ab2a3c677adffa972c3a94a5ed0be",
+      "locator": "Title block, Published at 2026-07-25, and Description. Transcript text was captured on the page and was not used as a claim locator.",
+      "publication_date": "2026-07-25",
+      "event_date": "2026-07-25"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-TiET_K-E_g",
+      "kind": "demonstration",
+      "http_status": 200,
+      "title": "From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents \u2014 Cormac Brick, Google",
+      "capture": "captures/youtube.com-watch--TiET_K-E_g.md",
+      "sha256": "09b764e57f746a4a477a919db23f2ecaf3a3ff304d72bffc16d91d7f518654dd",
+      "locator": "Title block, Published at 2026-05-20, and Description. Transcript text was captured on the page and was not used as a claim locator.",
+      "publication_date": "2026-05-20",
+      "event_date": "2026-05-20"
+    }
+  ],
+  "urls_failed": [],
+  "named_but_not_fetched": [
+    {
+      "url": "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+      "named_on": "https://huggingface.co/google/functiongemma-270m-it",
+      "owner_repo": "google-gemini/gemma-cookbook",
+      "reason": "Named on the captured model card and announcement. Not on the scout shortlist. Not fetched. No commit or tag captured."
+    },
+    {
+      "url": "https://github.com/google-ai-edge/gallery",
+      "named_on": "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+      "owner_repo": "google-ai-edge/gallery",
+      "reason": "Named in the YouTube description speaker-info list. Not on the scout shortlist. Not fetched. No commit or tag captured."
+    },
+    {
+      "url": "https://github.com/google-ai-edge/LiteRT-LM",
+      "named_on": "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/",
+      "owner_repo": "google-ai-edge/LiteRT-LM",
+      "reason": "Named on the captured announcement. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2503.19786",
+      "named_on": "https://arxiv.org/abs/2503.19786",
+      "reason": "PDF locator recorded. PDF was not fetched and was not committed. Abstract supports existence only."
+    },
+    {
+      "url": "https://arxiv.org/pdf/2408.00118",
+      "named_on": "https://arxiv.org/abs/2408.00118",
+      "reason": "PDF locator recorded. PDF was not fetched and was not committed. Abstract supports existence only."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls_named_on_captured_pages": [
+        "https://github.com/google-gemini/gemma-cookbook/blob/main/FunctionGemma/%5BFunctionGemma%5DFinetune_FunctionGemma_270M_for_Mobile_Actions_with_Hugging_Face.ipynb",
+        "https://github.com/google-ai-edge/gallery",
+        "https://github.com/google-ai-edge/LiteRT-LM"
+      ],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "reason": "The scout shortlist named no GitHub URL. Captured pages name google-gemini/gemma-cookbook, google-ai-edge/gallery, and google-ai-edge/LiteRT-LM. Those GitHub files were not fetched. No commit or tag was captured. Neither arXiv abstract page names a code repository."
+    },
+    "paper": {
+      "status": "captured_existence_only",
+      "arxiv_ids": [
+        "2503.19786",
+        "2408.00118"
+      ],
+      "urls": [
+        "https://arxiv.org/abs/2503.19786",
+        "https://arxiv.org/abs/2408.00118"
+      ],
+      "pdf_urls": [
+        "https://arxiv.org/pdf/2503.19786",
+        "https://arxiv.org/pdf/2408.00118"
+      ],
+      "code_repository_named_by_paper": null,
+      "reason": "Both packet abs URLs were captured. Abstracts support existence. Neither abstract names a 270 million parameter model, FunctionGemma, Mobile Actions, LoRA, or a 10,000 to 10 million synthetic range. No method section was read because no method claim depends on these papers. The recording names no paper."
+    },
+    "case_study": {
+      "status": "captured",
+      "urls": [
+        "https://huggingface.co/datasets/google/mobile-actions",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/functiongemma/",
+        "https://developers.googleblog.com/en/a-guide-to-fine-tuning-functiongemma"
+      ],
+      "reason": "Mobile Actions is a named internal demo and published dataset. The fine-tuning guide describes an internal-docs versus Google Search tool-selection case. No customer is named."
+    },
+    "demonstration": {
+      "status": "captured",
+      "urls": [
+        "https://developers.googleblog.com/en/a-guide-to-fine-tuning-functiongemma",
+        "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+        "https://www.youtube.com/watch?v=-TiET_K-E_g",
+        "https://huggingface.co/google/functiongemma-270m-it"
+      ],
+      "reason": "The fine-tuning guide, Tuning Lab commands, model-card usage example, and both watch pages were captured. The cookbook notebook named on the model card was not fetched."
+    },
+    "model_card": {
+      "status": "captured",
+      "urls": [
+        "https://huggingface.co/google/functiongemma-270m-it"
+      ],
+      "reason": "The FunctionGemma 270M instruction-tuned card was captured. No Gemma 3 270M Hugging Face card URL was on the shortlist, so none was fetched."
+    },
+    "laura_adapters": {
+      "status": "insufficient",
+      "urls": [],
+      "reason": "No captured page prints LoRA. Heard Laura adapters was not equated to LoRA. No LoRA paper or library URL was on the shortlist."
+    },
+    "synthetic_data_range": {
+      "status": "insufficient",
+      "urls": [],
+      "reason": "No captured page states a 10,000 to 10 million synthetic-sample range. The dataset card states 9,654 rows. The fine-tuning guide says a large model can generate synthetic training data and does not state that range."
+    }
+  }
+}

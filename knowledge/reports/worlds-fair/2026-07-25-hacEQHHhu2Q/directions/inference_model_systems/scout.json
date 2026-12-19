@@ -1,0 +1,511 @@
+{
+  "video_id": "hacEQHHhu2Q",
+  "category_code": "inference_model_systems",
+  "question": "What do opened primary pages establish about serving small and tiny models on edge hardware in hacEQHHhu2Q: DRAM or DAM as the binding constraint, mixed 2/4/8-bit quantization to about 2.9 bits per weight, 841 megabytes of weights, about two gigabytes of active RAM with KV cache, decode speeds on Raspberry Pi, Jetson-class, and Qualcomm boards, MTP, and the heard lighter TLM / lighter t / mediapipe stack, without equating heard names to printed packet spellings unless a captured page does so?",
+  "entity_ids": ["e6", "e15", "e16", "e17", "e18", "e21", "e22", "e24", "e31", "e33", "e39", "e40", "e41"],
+  "name_separation": {
+    "google_ai_edge": "Heard AI edge team at Google and printed Google AI Edge were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "lighter_tlm": "Heard lighter TLM and printed LiteRT-LM were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "lighter_t": "Heard lighter t and printed LiteRT were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "mediapipe": "Heard mediapipe and printed MediaPipe were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "ai_edge_gallery": "Heard AI edge gallery and printed AI Edge Gallery were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "e2b": "Heard E2B and two-billion-parameter model were kept separate from printed Gemma 2B and Gemma 4 E2B. No Tavily result returned, so those strings were not equated.",
+    "mtp": "Heard MTP was kept separate from printed multi-token prediction. No Tavily result returned, so those strings were not equated.",
+    "dam_dram": "Heard DAM and printed DRAM were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "raspberry_pi_capacity": "Heard Raspberry Pi 36 gigabytes and printed Raspberry Pi 5 6GB were kept separate. No Tavily result returned.",
+    "jetson": "Heard Jetson RN Nano, Jets and Nano, and Jets Nano were kept separate from printed Jetson Nano. No Tavily result returned, so those strings were not equated.",
+    "qualcomm": "Heard Qualcomm IoT board and printed Qualcomm IoT NPU were searched as separate strings. No Tavily result returned, so those strings were not equated."
+  },
+  "queries": [
+    {
+      "query": "Google AI Edge LiteRT-LM official site github",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet spellings. Not equated to heard lighter TLM."
+    },
+    {
+      "query": "lighter TLM lighter t mediapipe Google AI edge team open source",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Heard stack names. Not equated to printed LiteRT-LM, LiteRT, or MediaPipe."
+    },
+    {
+      "query": "google-ai-edge LiteRT-LM github repository",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "include_domains_mcp": ["github.com"],
+      "urls_returned": [],
+      "note": "Printed packet repository spelling. Not equated to heard lighter TLM."
+    },
+    {
+      "query": "Gemma E2B mixed 2-bit 4-bit 8-bit quantization 2.9 bits 841 MB",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Heard E2B kept beside the recording figures. Printed Gemma 2B was not substituted."
+    },
+    {
+      "query": "Raspberry Pi Gemma decode tokens per second MTP LiteRT",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed LiteRT spelling in this query is a packet lead string. Heard lighter t was not equated to it."
+    },
+    {
+      "query": "Jetson Nano Qualcomm IoT board Gemma decode tokens per second",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed Jetson Nano was not equated to heard Jetson RN Nano, Jets and Nano, or Jets Nano."
+    },
+    {
+      "query": "Gemma 2 Gemma 3 Technical Report arxiv",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "include_domains_mcp": ["arxiv.org"],
+      "urls_returned": [],
+      "note": "Packet paper titles. The recording names no paper and no arXiv id."
+    },
+    {
+      "query": "hacEQHHhu2Q Why Large Tiny LMs Agents Edge Robotics",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "AI edge gallery iOS Android app open source github",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Heard AI edge gallery. Printed AI Edge Gallery was not equated."
+    },
+    {
+      "query": "Google AI Edge official site ai.google.dev/edge",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet organization spelling and URL. Heard AI edge team at Google was not equated."
+    },
+    {
+      "query": "google-ai-edge LiteRT github repository",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet repository spelling. Not equated to heard lighter t."
+    },
+    {
+      "query": "google-ai-edge mediapipe github repository",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet repository path. Heard mediapipe was not equated to printed MediaPipe."
+    },
+    {
+      "query": "google-ai-edge gallery github repository",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet repository. Heard AI edge gallery was not equated."
+    },
+    {
+      "query": "google-ai-edge ai-edge-quantizer github",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Packet-only repository. The recording does not name ai-edge-quantizer."
+    },
+    {
+      "query": "developers.google.com edge litert-lm",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet docs URL. Not equated to heard lighter TLM."
+    },
+    {
+      "query": "Gemma 4 E2B LiteRT-LM 841 MB models",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet model spelling Gemma 4 E2B. Heard E2B and Gemma 4 were kept separate."
+    },
+    {
+      "query": "DRAM binding constraint edge LLM memory Raspberry Pi",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed DRAM spelling. Heard DAM was not equated."
+    },
+    {
+      "query": "DAM cost edge models Raspberry Pi",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Heard DAM spelling. Printed DRAM was not equated."
+    },
+    {
+      "query": "Gemma KV cache 2GB active RAM weights 841 megabytes",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "LiteRT-LM multi-token prediction MTP",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet expansion multi-token prediction. Heard MTP was not equated to that expansion."
+    },
+    {
+      "query": "MTP decode Raspberry Pi Gemma twice as fast",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Heard MTP acronym. Expansion was not assumed."
+    },
+    {
+      "query": "Jetson RN Nano Gemma decode tokens per second",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Heard Jetson RN Nano. Printed Jetson Nano was not equated."
+    },
+    {
+      "query": "Raspberry Pi 36 gigabytes cost increase",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Heard capacity string. Printed Raspberry Pi 5 6GB was not equated."
+    },
+    {
+      "query": "arxiv.org 2408.00118 Gemma",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Packet arXiv id. The recording names no paper."
+    },
+    {
+      "query": "arxiv.org 2503.19786 Gemma 3 Technical Report",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Packet arXiv id. The recording names no paper."
+    },
+    {
+      "query": "youtube hacEQHHhu2Q",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Qualcomm IoT NPU Gemma prefill decode tokens per second",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed Qualcomm IoT NPU. Heard Qualcomm IoT board was not equated."
+    },
+    {
+      "query": "MediaPipe LiteRT LiteRT-LM Google AI Edge stack",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet stack spellings. Heard lighter TLM, lighter t, and mediapipe were not equated."
+    },
+    {
+      "query": "per-layer embeddings Gemma quantization edge",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "site:arxiv.org mixed-bit quantization on-device LLM Gemma",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    }
+  ],
+  "query_count": {
+    "unique_queries": 30,
+    "mcp_calls": 30,
+    "https_calls": 30,
+    "total_tavily_calls": 60
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "tavily_shortlist": [],
+  "shortlist": [
+    {
+      "url": "https://ai.google.dev/edge",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "docs",
+      "entity_ids": ["e6"],
+      "note": "Packet lead for printed Google AI Edge. Not a Tavily result. Heard AI edge team at Google was not equated. Page was not opened."
+    },
+    {
+      "url": "https://github.com/google-ai-edge/LiteRT-LM",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "repository",
+      "entity_ids": ["e15", "e33"],
+      "note": "Packet lead for printed LiteRT-LM. Not a Tavily result. Heard lighter TLM was not equated. Page was not opened."
+    },
+    {
+      "url": "https://github.com/google-ai-edge/LiteRT",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "repository",
+      "entity_ids": ["e16", "e33"],
+      "note": "Packet lead for printed LiteRT. Not a Tavily result. Heard lighter t was not equated. Page was not opened."
+    },
+    {
+      "url": "https://github.com/google-ai-edge/mediapipe",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "repository",
+      "entity_ids": ["e17", "e33"],
+      "note": "Packet lead repository path. Not a Tavily result. Heard mediapipe was not equated to printed MediaPipe. Page was not opened."
+    },
+    {
+      "url": "https://github.com/google-ai-edge/gallery",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "demonstration",
+      "entity_ids": ["e18", "e33"],
+      "note": "Packet lead for the printed gallery repository. Not a Tavily result. Heard AI edge gallery was not equated. Page was not opened."
+    },
+    {
+      "url": "https://developers.google.com/edge/litert-lm",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "docs",
+      "entity_ids": ["e15", "e31"],
+      "note": "Packet lead docs for printed LiteRT-LM. Not a Tavily result. Heard lighter TLM and MTP were not equated to printed spellings. Page was not opened."
+    },
+    {
+      "url": "https://github.com/google-ai-edge/ai-edge-quantizer",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "repository",
+      "entity_ids": ["e33"],
+      "note": "Packet lead for mixed-bit quantization tooling. Not a Tavily result. The recording does not name this repository. Page was not opened."
+    },
+    {
+      "url": "https://ai.google.dev/edge/litert-lm/models/gemma-4",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "docs",
+      "entity_ids": ["e21", "e22", "e24"],
+      "note": "Packet lead for printed Gemma 4 on LiteRT-LM, including the packet 841 MB claim. Not a Tavily result. Heard E2B and Gemma 4 were not equated to printed Gemma 4 E2B. Page was not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=hacEQHHhu2Q",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "demonstration",
+      "entity_ids": ["e6"],
+      "note": "Talk demonstration URL named by the assignment. Not a Tavily result. Page was not opened."
+    },
+    {
+      "url": "https://arxiv.org/abs/2408.00118",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "paper",
+      "entity_ids": ["e21"],
+      "arxiv_id": "2408.00118",
+      "note": "Packet lead for the Gemma 2 paper. Tavily did not name this abs URL. The recording names no paper. Page was not opened."
+    },
+    {
+      "url": "https://arxiv.org/abs/2503.19786",
+      "query": null,
+      "origin": "packet_lead",
+      "tavily_result": false,
+      "kind": "paper",
+      "entity_ids": ["e21"],
+      "arxiv_id": "2503.19786",
+      "note": "Packet lead for the Gemma 3 Technical Report. Tavily did not name this abs URL. The recording names no paper. Page was not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Google AI Edge LiteRT-LM official site github",
+        "lighter TLM lighter t mediapipe Google AI edge team open source",
+        "google-ai-edge LiteRT-LM github repository",
+        "google-ai-edge LiteRT github repository",
+        "google-ai-edge mediapipe github repository",
+        "google-ai-edge gallery github repository",
+        "google-ai-edge ai-edge-quantizer github",
+        "developers.google.com edge litert-lm",
+        "MediaPipe LiteRT LiteRT-LM Google AI Edge stack"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "packet_lead_urls": [
+        "https://github.com/google-ai-edge/LiteRT-LM",
+        "https://github.com/google-ai-edge/LiteRT",
+        "https://github.com/google-ai-edge/mediapipe",
+        "https://github.com/google-ai-edge/gallery",
+        "https://github.com/google-ai-edge/ai-edge-quantizer"
+      ],
+      "reason": "Every repository query returned HTTP 432 on MCP tavily_search and on the Tavily HTTPS API. No Tavily URL was returned. Packet repository URLs are listed as packet leads, not Tavily results. Heard lighter TLM, lighter t, and mediapipe were not equated to printed LiteRT-LM, LiteRT, or MediaPipe."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "Gemma 2 Gemma 3 Technical Report arxiv",
+        "arxiv.org 2408.00118 Gemma",
+        "arxiv.org 2503.19786 Gemma 3 Technical Report",
+        "per-layer embeddings Gemma quantization edge",
+        "site:arxiv.org mixed-bit quantization on-device LLM Gemma"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "packet_lead_urls": [
+        "https://arxiv.org/abs/2408.00118",
+        "https://arxiv.org/abs/2503.19786"
+      ],
+      "reason": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Every paper query returned HTTP 432 and no arXiv abs URL. Intake records that the recording names no paper and no arXiv id. Packet abs URLs are listed as packet leads, not Tavily results. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Gemma E2B mixed 2-bit 4-bit 8-bit quantization 2.9 bits 841 MB",
+        "Google AI Edge official site ai.google.dev/edge",
+        "DRAM binding constraint edge LLM memory Raspberry Pi",
+        "DAM cost edge models Raspberry Pi",
+        "Gemma KV cache 2GB active RAM weights 841 megabytes",
+        "Raspberry Pi 36 gigabytes cost increase"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "packet_lead_urls": [
+        "https://ai.google.dev/edge",
+        "https://ai.google.dev/edge/litert-lm/models/gemma-4"
+      ],
+      "reason": "Every case-study query returned HTTP 432 and no URL. DAM or DRAM as the binding constraint, mixed 2/4/8-bit quantization to about 2.9 bits per weight, 841 megabytes of weights, and about two gigabytes of active RAM with KV cache have no Tavily URL. Packet docs URLs are listed as packet leads, not Tavily results. Heard DAM was not equated to printed DRAM. Heard Raspberry Pi 36 gigabytes was not equated to printed Raspberry Pi 5 6GB."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Raspberry Pi Gemma decode tokens per second MTP LiteRT",
+        "Jetson Nano Qualcomm IoT board Gemma decode tokens per second",
+        "hacEQHHhu2Q Why Large Tiny LMs Agents Edge Robotics",
+        "AI edge gallery iOS Android app open source github",
+        "Gemma 4 E2B LiteRT-LM 841 MB models",
+        "LiteRT-LM multi-token prediction MTP",
+        "MTP decode Raspberry Pi Gemma twice as fast",
+        "Jetson RN Nano Gemma decode tokens per second",
+        "youtube hacEQHHhu2Q",
+        "Qualcomm IoT NPU Gemma prefill decode tokens per second"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "packet_lead_urls": [
+        "https://github.com/google-ai-edge/gallery",
+        "https://developers.google.com/edge/litert-lm",
+        "https://ai.google.dev/edge/litert-lm/models/gemma-4",
+        "https://www.youtube.com/watch?v=hacEQHHhu2Q"
+      ],
+      "reason": "Every demonstration query returned HTTP 432 and no URL. Decode speeds on Raspberry Pi, Jetson-class, and Qualcomm boards, and MTP, have no Tavily URL. Packet demonstration and docs URLs are listed as packet leads, not Tavily results. Heard Jetson RN Nano was not equated to printed Jetson Nano. Heard Qualcomm IoT board was not equated to printed Qualcomm IoT NPU. Heard MTP was not equated to printed multi-token prediction."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_added": true,
+    "packet_urls_marked_as": "packet_lead_not_tavily_result",
+    "parent_prior_432_query": "Cormac Brick Google AI Edge LiteRT",
+    "note": "Parent already observed HTTP 432. This scout still ran 30 unique queries. Each query returned HTTP 432 on MCP tavily_search and again on HTTPS. tvly was not on PATH. TAVILY_API_KEY was set; the key was not printed. No Tavily URL was returned. The shortlist contains only packet-lead URLs the question depends on, marked as packet leads not Tavily results. Heard names were kept separate from printed packet spellings. Firecrawl was not called. No page was opened. No snippets were written."
+  }
+}
