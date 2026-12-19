@@ -1,0 +1,105 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "f02ca7a6-5694-4a4f-9b7f-7d17166b8724",
+  "retrieved_at": "2026-12-19T07:43:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. captures.json records fetched [], scout_shortlist [], scout_shortlist_empty true after Tavily HTTP 432, and orchestration.framework.named_framework null. The direction captures strategy.md, framework.md, and tools.md record public sources as insufficient and name no installable package, library, or SDK. The YouTube description is a parent capture. captures.json does not name a package, so that description was not treated as a direction capture that authorizes Context7. Intake records that the recording names no installable library. Context7 was not called.",
+  "named_but_not_queried": [
+    {
+      "name": "Signal",
+      "where": "captures/framework.md; captures/youtube-description.md Printed description strings; captures.json hunts.demonstration and orchestration.framework",
+      "why": "Printed product string on the reused YouTube description, and a heard product lead in intake. named_framework is null. No capture named an installable Signal package, library, or SDK. The YouTube description is a parent capture. captures.json does not name a package."
+    },
+    {
+      "name": "AX",
+      "where": "captures/framework.md; captures/tools.md; captures/youtube-description.md timestamps",
+      "why": "Printed product string. Packet AX URLs were not opened. Not named as an installable package, library, or SDK."
+    },
+    {
+      "name": "Phoenix",
+      "where": "captures/framework.md; captures/youtube-description.md timestamps; captures.json hunts.repository locator; packet_leads_not_opened https://github.com/Arize-ai/phoenix",
+      "why": "Printed product string and a packet repository lead that was not opened. No capture named an installable Phoenix package. A repository URL is not a Context7 library. A new library was not discovered."
+    },
+    {
+      "name": "Claude Code",
+      "where": "captures.json name_separation.heard_cloud_code_not_equated_to_printed_claude_code; captures/tools.md; captures/youtube-description.md",
+      "why": "Printed YouTube-description string. Heard cloud code was not equated to printed Claude Code. The YouTube description is a parent capture. captures.json does not name a package. Not queried."
+    },
+    {
+      "name": "cloud code",
+      "where": "captures/tools.md Heard tools named in intake; scout.json query cloud code harness Signal",
+      "why": "Heard harness string. Not equated to printed Claude Code. No captured page named an installable package for this hearing."
+    },
+    {
+      "name": "Daytona",
+      "where": "captures.json orchestration.tools query Daytona official docs; captures/tools.md",
+      "why": "Heard sandbox option and a scout query string. The tools capture opened no page. A scout query is not a captured package. No capture named a Daytona package, library, or SDK."
+    },
+    {
+      "name": "cursor / Cursor",
+      "where": "captures/tools.md; scout.json name_separation.heard_cursor_not_equated_to_printed_cursor_docs",
+      "why": "Heard local debugging harness, kept separate from printed Cursor official docs. No captured page named an installable Cursor package."
+    },
+    {
+      "name": "cloud managed agents / Claude managed agents",
+      "where": "captures/tools.md; scout.json name_separation.heard_cloud_managed_agents_not_equated_to_printed_claude_managed_agents",
+      "why": "Heard sandbox option, kept separate from the printed Claude managed agents query. No captured page named an installable package."
+    },
+    {
+      "name": "Arise sandboxes / Arize sandbox",
+      "where": "captures/tools.md; captures.json name_separation; scout.json name_separation.heard_arise_sandbox_not_equated_to_printed_arize_sandbox",
+      "why": "Heard sandbox option. Heard Arise was not equated to printed Arize. No captured page named an installable sandbox package."
+    },
+    {
+      "name": "Google Cloud skills",
+      "where": "captures/tools.md; captures.json division_note; captures/youtube-description.md Name separation",
+      "why": "Heard skills target, not the employer. DeepMind is not Google. Not an installable package named for Context7."
+    },
+    {
+      "name": "Pyroscope skills",
+      "where": "captures/tools.md Heard tools named in intake; scout.json query Pyroscope skills agent debugging",
+      "why": "Heard skills string. The tools capture opened no page. No capture named a Pyroscope package, library, or SDK."
+    },
+    {
+      "name": "Arize / Arize AI / Arise",
+      "where": "captures.json division and name_separation; captures/strategy.md; captures/framework.md; captures/youtube-description.md",
+      "why": "Employer and organization strings kept separate. Heard Arise was not equated to printed Arize or printed Arize AI. Dynatrace is not Arize. Not a package, library, or SDK."
+    },
+    {
+      "name": "Alex / Alyx",
+      "where": "captures.json name_separation.heard_alex_not_equated_to_printed_alyx; captures/youtube-description.md",
+      "why": "Heard Alex and printed Alyx remain separate in-product agent strings. Not a package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/captures/youtube-description.md",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "directions/agent_architecture_harnesses/scout.json"
+  ],
+  "note": "No capture named a package, library, or SDK, so resolve-library-id and query-docs were not called. Phoenix, Daytona, Claude Code, Signal, and AX were not queried. Firecrawl was not called. No new library was discovered. The YouTube auto-caption Transcript section was not used.",
+  "transcript_text_copied": false,
+  "youtube_auto_caption_used_as_storage_transcript": false
+}

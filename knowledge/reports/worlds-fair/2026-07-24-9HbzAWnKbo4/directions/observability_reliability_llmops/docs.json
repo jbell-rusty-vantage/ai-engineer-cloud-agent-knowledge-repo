@@ -1,0 +1,96 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "category_code": "observability_reliability_llmops",
+  "run_id": "f02ca7a6-5694-4a4f-9b7f-7d17166b8724",
+  "retrieved_at": "2026-12-19T07:44:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. This direction's captures.json records capture_count 0 and captures []. Tavily MCP tavily_search and the Tavily HTTPS API returned HTTP 432 on all 41 scout queries and no URL. The extractor fetched no URL. No package, library, or SDK was named by a capture. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. No new library was discovered.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Arise",
+      "where": "captures.json name_separation.arise; scout.json queries Arise Signal traces logs skills VPC, Arise Phoenix github, Arise AX SAS platform VPC, Uber Arise VPC install, bookings Arise VPC install, Arise skills traces logs files repo, and Arise official site observability",
+      "why": "Heard product string. Heard Arise was not equated to printed Arize or printed Arize AI. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "a rise",
+      "where": "captures.json name_separation.arise; scout.json query a rise Signal AX Phoenix platform",
+      "why": "Heard phrase kept separate from Arise, Arize, and Arize AI. Not equated to those strings. Not a package named by a capture."
+    },
+    {
+      "name": "Arize",
+      "where": "captures.json name_separation.arize; scout.json queries Arize Signal production traces logs skills, Arize AX VPC deployment, Arize official site arize.com, and From Signal to PR Anatomy of a Self-Improving Agent Jason Lopatecki Arize",
+      "why": "Printed catalog title organization string in scout queries. Printed catalog title organization Arize was not equated to printed catalog organization cell Arize AI. The recording does not say Arize. A scout query string is not a captured package."
+    },
+    {
+      "name": "Arize AI",
+      "where": "captures.json name_separation.arize_ai; scout.json queries Arize AI Signal production loop traces logs, Arize AI Phoenix github observability, Arize AI AX SaaS VPC deployment, and Arize AI official site",
+      "why": "Printed catalog organization cell searched separately from printed Arize and heard Arise. No captured page named a package, library, or SDK."
+    },
+    {
+      "name": "Phoenix",
+      "where": "captures.json hunts.repository, hunts.demonstration, and not_on_shortlist.repository; scout.json queries Phoenix open source observability traces logs, Arize-ai phoenix, Arise Phoenix github, github.com Arize-ai phoenix, Arize AI Phoenix github observability, and Phoenix LLM observability traces arxiv",
+      "why": "Heard and printed product strings in scout queries. Packet Phoenix URLs were not shortlisted and were not fetched. A scout query or packet lead is not a captured package."
+    },
+    {
+      "name": "Signal",
+      "where": "captures.json question, hunts.case_study, and hunts.demonstration; scout.json queries Signal GitHub issue traces logs production loop, Signal production loop periodic event traces logs, and GitHub Signal create issue traces observability",
+      "why": "Heard production-loop name. Intake records that the recording names GitHub as the place Signal can create an issue and names no GitHub owner or repository. Not an installable package named by a capture."
+    },
+    {
+      "name": "AX",
+      "where": "captures.json hunts.case_study and hunts.demonstration; scout.json queries a rise Signal AX Phoenix platform, Arize AX VPC deployment, Arise AX SAS platform VPC, arize.com products ax VPC, arize.com docs ax traces logs, Arize AI AX SaaS VPC deployment, and Arize AX documentation skills traces logs",
+      "why": "Product string in scout queries. Packet AX URLs were not shortlisted and were not fetched. Not a package named by a capture."
+    },
+    {
+      "name": "OpenInference",
+      "where": "captures.json name_separation.openinference_opentelemetry; scout.json not_shortlisted https://github.com/Arize-ai/openinference and https://arize-ai.github.io/openinference/spec",
+      "why": "Packet name. The recording does not say OpenInference. Packet OpenInference was not treated as a spoken name. Packet URLs were not shortlisted and were not fetched. Context7 was not queried for OpenInference."
+    },
+    {
+      "name": "OpenTelemetry",
+      "where": "captures.json name_separation.openinference_opentelemetry",
+      "why": "Packet name. The recording does not say OpenTelemetry. Packet OpenTelemetry was not treated as a spoken name. Context7 was not queried for OpenTelemetry."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries GitHub Signal create issue traces observability and github.com Arize-ai phoenix",
+      "why": "Heard as the place Signal can create an issue. No owner, repository, or package was named by a capture. Not an installable library or SDK for this direction."
+    },
+    {
+      "name": "https://arize.com/, https://arize.com/phoenix, https://github.com/Arize-ai/phoenix, https://arize.com/blog/from-signal-to-pr",
+      "where": "captures.json note and not_on_shortlist.packet; scout.json not_shortlisted",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures."
+    }
+  ],
+  "captures_checked": [
+    "directions/observability_reliability_llmops/captures.json",
+    "directions/observability_reliability_llmops/scout.json"
+  ],
+  "note": "captures.json captures is empty, fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. The Tavily HTTPS API also returned HTTP 432 and no URL. No page was opened for this direction. The extractor did not fetch the YouTube page or the talk page. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Arise, heard a rise, printed Arize, and printed Arize AI remain separate. Packet OpenInference and OpenTelemetry were not queried. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

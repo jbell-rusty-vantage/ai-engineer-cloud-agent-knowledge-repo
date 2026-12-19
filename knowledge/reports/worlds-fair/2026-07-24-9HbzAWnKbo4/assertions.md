@@ -1,0 +1,34 @@
+# Assertions
+
+- `c1` is `asserted` from `s1`. Transcript text is not copied.
+- `c2` is `asserted` from `s2`.
+- `c3` is `asserted` from `s3`.
+- `c4` is `asserted` because `s1` says Arise and `s2`, `s3`, and `s4` print Arize or Arize AI. Those strings were not equated.
+- `c5` is `asserted` from `s4` and `s5`.
+- `c6` is `asserted` from queue metadata. Storage time is not a publication date.
+- `c7` is `asserted` because `s1` says Alex and later pages print Alyx. Those strings were not equated.
+- `c8` is `asserted` from `s1`. Heard SAS was kept.
+- `c9` is `asserted` from `s1` and `s3`. Heard bookings was not rewritten as Booking.com.
+- `c10` is `asserted` from `s1`.
+- `c11` is `asserted` from `s1`. The narrowed wording is magical with files, not coding harnesses work with files.
+- `c12` is `asserted` from `s1`.
+- `c13` is `asserted` from `s1`. Heard cloud code, Tanthropic, and Graphana were kept.
+- `c14` is `asserted` from `s1`.
+- `c15` is `asserted` from `s8` and `s18`. Publication date is 2026-07-29, after catalog published_on.
+- `c16` is `asserted` from `s4`. Arize Skills is under Further reading, not Resources.
+- `c17` is `asserted` from `s10` and `s11`.
+- `c18` is `asserted` from `s12` and `s13`.
+- `c19` is `asserted` from `s14`. The docs date is after the talk.
+- `c20` is `asserted` from `s15`. The docs date is after the talk.
+- `c21` is `asserted` from `s16` and `s17`.
+- `c22` is `asserted` from `s7`.
+- `c23` is `asserted` from `s5`, `s6`, and `s18`. The recording does not say Dynatrace.
+- `c24` is `insufficient`. Tavily returned HTTP 432. No paper was opened.
+- `c25` is `asserted` from continuity.json.
+- `c26` is `asserted` from `s1` and `s3`. The recording says element as a judge.
+- `c27` is `asserted` from `captures/context7-mcp.txt`, `captures/context7-https-search.txt`, and the talk-day README.
+- `c28` is `asserted` from `s4` and `s9`.
+- `c29` is `insufficient`. No demo-app repository was found.
+- `c30` is `asserted` from `s1`, `s3`, `s4`, and `s8`.
+- `c31` is `asserted` from `s1` and `s18`. Founder and co-founder were not equated.
+- `c32` is `asserted` from `s10` and `s11`.

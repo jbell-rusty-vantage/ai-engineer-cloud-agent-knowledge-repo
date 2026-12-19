@@ -1,0 +1,205 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "run_id": "f02ca7a6-5694-4a4f-9b7f-7d17166b8724",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-19T07:42:23Z",
+  "question": "What strategy, framework, and tools does this talk describe for the inverted debugging loop and the self-improving agent, naming the employer division and keeping Alex separate from printed Alyx?",
+  "scout_path": "directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "22eb1741237ab0b9127396d95f659ed43f23f8242802976051fbe458afb8081f",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "tavily_http_status": 432,
+  "url_returned": false,
+  "firecrawl_called": false,
+  "firecrawl_conversationId": "3283bc9e-a638-4b22-8a77-88db0a65a273",
+  "search_called": false,
+  "new_urls_opened": false,
+  "new_urls_beyond_shortlist": false,
+  "packet_urls_opened": false,
+  "packet_used_as_evidence": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_mcp_connected": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "fetched": [],
+  "urls_fetched": [],
+  "transcript_text_copied": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "division": "Arise",
+  "division_note": "Intake records that the recording says founder of Arise, we do actually at Arise, and this is a rise, it's a platform. The recording does not say Arize, Arize AI, or Dynatrace. The catalog title prints Arize. The catalog organization cell prints Arize AI. Heard Arise was not rewritten as either printed string. Catalog cell Arize AI is not the same string as title organization Arize. No lab, platform group, or subsidiary was spoken. Dynatrace is packet parent only. Dynatrace is not Arize. Google Cloud is a heard skills target, not the employer. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled the employer string or a division.",
+  "name_separation": {
+    "heard_arise_not_equated_to_printed_arize": "Heard Arise and printed Arize remain separate. The reused YouTube title prints Arize. No scout URL was available, so no searched page equated those strings.",
+    "heard_arise_not_equated_to_printed_arize_ai": "Heard Arise and printed Arize AI remain separate. No scout URL was available.",
+    "printed_arize_not_equated_to_printed_arize_ai": "Printed catalog title organization Arize and printed catalog cell Arize AI remain separate.",
+    "heard_alex_not_equated_to_printed_alyx": "Heard Alex and printed Alyx remain separate. The reused YouTube timestamps print Alyx. No scout URL was available, so no searched page equated those strings.",
+    "dynatrace_not_arize": "Dynatrace is not Arize. The recording does not say Dynatrace. Packet Dynatrace URLs were not opened.",
+    "google_cloud_not_employer": "Google Cloud is a skills target, not the employer. DeepMind is not Google.",
+    "heard_cloud_code_not_equated_to_printed_claude_code": "Heard cloud code and printed Claude Code remain separate. The reused YouTube description prints Claude Code.",
+    "heard_bookings_not_equated_to_printed_booking": "Heard bookings and printed Booking remain separate. The reused YouTube description prints Booking."
+  },
+  "note": "No scout URL was available to fetch. The scout shortlist is empty because Tavily returned no URL after HTTP 432. This extractor fetched no URL, did not Firecrawl, did not search, and did not open packet leads the scout did not shortlist. The already captured YouTube page was reused as a demonstration without re-scraping. The auto-caption Transcript section was not treated as the storage transcript. Strategy, framework, and tools stay separate notes. Public sources for strategy, framework, and tools are insufficient. None was filled from memory or from the August packet. Heard Alex was not equated to printed Alyx. Heard Arise was not equated to printed Arize.",
+  "urls_reused": [
+    "https://www.youtube.com/watch?v=9HbzAWnKbo4"
+  ],
+  "already_captured_not_opened": [
+    "https://ai.engineer/talks/9HbzAWnKbo4-from-signal-to-pr-anatomy-of-a-self-improving-agent",
+    "https://www.youtube.com/@aiDotEngineer",
+    "https://ai.engineer"
+  ],
+  "packet_leads_not_opened": [
+    "https://arize.com/blog/from-signal-to-pr",
+    "https://arize.com/blog/debug-production-ai-agents-with-signal-tutorial",
+    "https://arize.com/docs/ax",
+    "https://arize.com/",
+    "https://arize.com/products/ax/",
+    "https://www.dynatrace.com/",
+    "https://www.ai.engineer/",
+    "https://github.com/Arize-ai/phoenix"
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Arize Signal GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; query Arize Signal GitHub; follow-up queries Arise Signal GitHub, Daytona GitHub, and Arize-ai phoenix GitHub; MCP tavily_search HTTP 432; urls []; shortlist empty; no scout URL was available. Packet repository https://github.com/Arize-ai/phoenix was not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv self-improving agent inverted debugging loop",
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; query arxiv self-improving agent inverted debugging loop; follow-up query arxiv Arize Signal agent; MCP tavily_search HTTP 432; arxiv_abs_url null; no scout URL was available. No arXiv MCP tool is connected. No PDF was saved."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "financial trading agent Signal demo",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; query financial trading agent Signal demo; follow-up queries Alex stream canceled Signal, Alyx stream canceled Signal, Uber bookings VPC Signal, and Uber Booking.com VPC Signal; MCP tavily_search HTTP 432; urls []; heard Alex was not equated to printed Alyx; heard bookings was not equated to printed Booking.com"
+    },
+    "demonstration": {
+      "status": "already_captured",
+      "query": "9HbzAWnKbo4",
+      "http_status": 432,
+      "tavily_urls": [],
+      "urls": [
+        "https://www.youtube.com/watch?v=9HbzAWnKbo4"
+      ],
+      "reused": true,
+      "re_scraped": false,
+      "path": "captures/youtube.md",
+      "direction_extract": "directions/agent_architecture_harnesses/captures/youtube-description.md",
+      "sha256": "75f705fbc2b1ddd7a9081b775c24a072123b0807bf8671bb618b81d31cdeca01",
+      "extract_sha256": "0fb2913cb166a451f989aa7043ed89314cfd8de7ca13df0fe69a0788e6800dad",
+      "locator": "captures/youtube.md Title, Uploaded at 2026-07-24, and Description. The Transcript section is a YouTube auto-caption track and was not used as the storage transcript. Tavily did not return this URL. Talk-page URL printed on the description was not opened."
+    }
+  },
+  "orchestration": {
+    "division": "Arise",
+    "printed_employer_title": "Arize",
+    "printed_employer_cell": "Arize AI",
+    "packet_parent_not_spoken": "Dynatrace",
+    "skills_target_not_employer": "Google Cloud",
+    "division_note": "The heard employer string is Arise. The catalog title prints Arize. The catalog organization cell prints Arize AI. Those strings stay distinct. No lab or subsidiary was spoken. Dynatrace is not Arize. Google Cloud is a skills target, not the employer. Strategy, framework, and tools stay separate notes. No scout URL was available for any of the three. Public sources are insufficient.",
+    "strategy": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "youtube_reused": true,
+      "query": "Arise inverted debugging loop strategy",
+      "http_status": 432,
+      "urls": [],
+      "candidate_already_captured": [
+        "https://www.youtube.com/watch?v=9HbzAWnKbo4"
+      ],
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "66d102fc566bb8d3f72c8bc0d1ab14cbacffadd24efe4e10090b743ecdcb6583",
+      "locator": "scout.json orchestration.strategy; query Arise inverted debugging loop strategy; printed query Arize Signal agent orchestration strategy kept separate; MCP tavily_search HTTP 432; urls []; no scout URL was available. Reused YouTube Title and Description only. Public strategy source insufficient."
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "youtube_reused": true,
+      "query": "Arise Signal agent harness skills sandboxes",
+      "http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "bb9018fad2f85080ffcf3a526e45f74729f17fc8d70ac8e2800762c22b520eef",
+      "locator": "scout.json orchestration.framework; query Arise Signal agent harness skills sandboxes; MCP tavily_search HTTP 432; named_framework null; urls []; no scout URL was available. Reused YouTube Description prints Signal and pick the harness, the sandbox, and the skills. Public framework source insufficient."
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "youtube_reused": true,
+      "query": "Daytona official docs",
+      "http_status": 432,
+      "urls": [],
+      "candidate_already_captured": [
+        "https://www.youtube.com/watch?v=9HbzAWnKbo4"
+      ],
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "9f4fd53767e6503df0a329634e52188f8f63c8e509073eacde09375e1c31eff9",
+      "locator": "scout.json orchestration.tools; query Daytona official docs; MCP tavily_search HTTP 432; urls []; no scout URL was available. Heard cloud code was not equated to printed Claude Code. Public tools source insufficient. Packet URLs were not opened."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=9HbzAWnKbo4",
+      "tool": "reuse",
+      "reused": true,
+      "re_scraped": false,
+      "path": "captures/youtube.md",
+      "direction_extract": "directions/agent_architecture_harnesses/captures/youtube-description.md",
+      "sha256": "75f705fbc2b1ddd7a9081b775c24a072123b0807bf8671bb618b81d31cdeca01",
+      "extract_sha256": "0fb2913cb166a451f989aa7043ed89314cfd8de7ca13df0fe69a0788e6800dad",
+      "locator": "Title, Uploaded at 2026-07-24, Description. Transcript section not copied and not used as the storage transcript."
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "strategy",
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "66d102fc566bb8d3f72c8bc0d1ab14cbacffadd24efe4e10090b743ecdcb6583",
+      "locator": "strategy.md; scout.json orchestration.strategy; no scout URL was available; public strategy source insufficient"
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "framework",
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "bb9018fad2f85080ffcf3a526e45f74729f17fc8d70ac8e2800762c22b520eef",
+      "locator": "framework.md; scout.json orchestration.framework; named_framework null; no scout URL was available; public framework source insufficient"
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "tools",
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "9f4fd53767e6503df0a329634e52188f8f63c8e509073eacde09375e1c31eff9",
+      "locator": "tools.md; scout.json orchestration.tools; no scout URL was available; public tools source insufficient"
+    }
+  ]
+}

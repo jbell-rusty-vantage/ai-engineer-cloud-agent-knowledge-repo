@@ -1,0 +1,532 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "run_id": "f02ca7a6-5694-4a4f-9b7f-7d17166b8724",
+  "category_code": "observability_reliability_llmops",
+  "question": "What do primary sources establish about traces, logs, skills, VPC deployment, and the Signal production loop this talk describes, keeping heard Arise separate from printed Arize and Arize AI?",
+  "entity_ids": ["e3", "e8", "e9", "e10", "e11", "e16", "e17"],
+  "do_not_equate": [
+    "Heard Arise and heard a rise were not equated to printed Arize or printed Arize AI. Those strings were searched as separate queries.",
+    "Printed catalog title organization Arize was not equated to printed catalog organization cell Arize AI.",
+    "Heard bookings was not equated to printed Booking.com. Those strings were searched as separate queries.",
+    "Heard Tanthropic was not equated to printed Anthropic. Those strings were searched as separate queries.",
+    "Heard SAS was not rewritten as printed SaaS. Those strings were searched as separate queries.",
+    "Packet OpenInference and OpenTelemetry were not treated as spoken names. The recording does not say those names.",
+    "Dynatrace is not Arize. The recording does not say Dynatrace. Dynatrace was not searched as this direction's employer.",
+    "Packet URLs were leads only. Tavily returned no URL, so those packet URLs were not shortlisted."
+  ],
+  "tavily": {
+    "succeeded": false,
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query_count": 41,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_count": 41,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "urls_returned": 0,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "note": "Every MCP tavily_search query returned HTTP 432. HTTPS api.tavily.com/search was then called for every query and also returned HTTP 432. TAVILY_API_KEY was set; the key was not printed. tvly was not on PATH. No snippet arrived. No page was opened. Firecrawl was not used. Packet URLs were not opened and were not added. No URL was invented. Heard Arise was not equated to printed Arize or Arize AI."
+  },
+  "queries": [
+    {
+      "query": "Arize Signal production traces logs skills",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study", "demonstration"],
+      "note": "Printed Arize spelling. Heard Arise was not added to this query."
+    },
+    {
+      "query": "Arise Signal traces logs skills VPC",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Heard Arise. Not equated to printed Arize or Arize AI."
+    },
+    {
+      "query": "Arize AI Signal production loop traces logs",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Printed Arize AI spelling searched separately from printed Arize and heard Arise."
+    },
+    {
+      "query": "a rise Signal AX Phoenix platform",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study", "demonstration"],
+      "note": "Heard a rise. Not equated to printed Arize or Arize AI."
+    },
+    {
+      "query": "Arize AX VPC deployment",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study", "demonstration"],
+      "note": "Printed Arize AX VPC hunt. Heard Arise was not added."
+    },
+    {
+      "query": "Arise AX SAS platform VPC",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Heard Arise and heard SAS. Not rewritten as printed Arize or SaaS."
+    },
+    {
+      "query": "Phoenix open source observability traces logs",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration", "repository"],
+      "note": "Heard Phoenix open-source product hunt for traces and logs."
+    },
+    {
+      "query": "Arize-ai phoenix",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["github.com"],
+      "hunt": ["repository"],
+      "note": "Printed Arize-ai repository hunt. Heard Arise was not added."
+    },
+    {
+      "query": "Arise Phoenix github",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["github.com"],
+      "hunt": ["repository"],
+      "note": "Heard Arise repository hunt. Not equated to printed Arize-ai."
+    },
+    {
+      "query": "Uber Arize VPC observability",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Printed Arize with heard Uber VPC customer. Heard Arise was searched separately."
+    },
+    {
+      "query": "Uber Arise VPC install",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Heard Arise with heard Uber. Not equated to printed Arize."
+    },
+    {
+      "query": "bookings Arise VPC install",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Heard bookings and heard Arise. Not rewritten as Booking.com or Arize."
+    },
+    {
+      "query": "Booking.com Arize VPC observability",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Printed Booking.com and printed Arize searched separately from heard bookings and heard Arise."
+    },
+    {
+      "query": "Tanthropic production systems VPC customers",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Heard Tanthropic. Not equated to printed Anthropic."
+    },
+    {
+      "query": "Anthropic Arize VPC production systems",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Printed Anthropic and printed Arize searched separately from heard Tanthropic and heard Arise."
+    },
+    {
+      "query": "Signal GitHub issue traces logs production loop",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study", "demonstration"],
+      "note": "Heard Signal production loop and GitHub issue creation. No owner or repository name is spoken."
+    },
+    {
+      "query": "Arize Signal",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["github.com"],
+      "hunt": ["repository"],
+      "note": "Printed Arize Signal repository hunt. Heard Arise was not added."
+    },
+    {
+      "query": "From Signal to PR Anatomy of a Self-Improving Agent Jason Lopatecki Arize",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"],
+      "note": "Printed catalog title. The recording does not say Jason Lopatecki or Arize. Those printed strings were not equated to heard founder of Arise."
+    },
+    {
+      "query": "9HbzAWnKbo4 Signal traces logs skills VPC",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"]
+    },
+    {
+      "query": "arize.com blog from-signal-to-pr",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study", "demonstration"],
+      "note": "Packet Signal blog lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "arize.com blog debug production AI agents with Signal tutorial",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"],
+      "note": "Packet Signal tutorial lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "arize.com docs ax traces logs",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"],
+      "note": "Packet AX docs lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "arize.com products ax VPC",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Packet AX product lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "arize.com phoenix open source",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"],
+      "note": "Packet Phoenix product lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "github.com Arize-ai phoenix",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["github.com"],
+      "hunt": ["repository"],
+      "note": "Packet Phoenix GitHub lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "Arize Signal traces logs skills arxiv",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["arxiv.org"],
+      "hunt": ["paper"],
+      "note": "Printed Arize paper hunt. No arXiv MCP tool was connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "agent traces logs production loop observability",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["arxiv.org"],
+      "hunt": ["paper"]
+    },
+    {
+      "query": "Phoenix LLM observability traces arxiv",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["arxiv.org"],
+      "hunt": ["paper"]
+    },
+    {
+      "query": "Arize Signal skills traces files repository",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"],
+      "note": "Printed Arize skills hunt for traces as files. Heard Arise was not added."
+    },
+    {
+      "query": "Arise skills traces logs files repo",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"],
+      "note": "Heard Arise skills hunt. Not equated to printed Arize."
+    },
+    {
+      "query": "Arize AI Phoenix github observability",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["github.com"],
+      "hunt": ["repository"],
+      "note": "Printed Arize AI Phoenix repository hunt. Heard Arise was not added."
+    },
+    {
+      "query": "Arize AI AX SaaS VPC deployment",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Printed Arize AI and printed SaaS searched separately from heard Arise and heard SAS."
+    },
+    {
+      "query": "Signal production loop periodic event traces logs",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study", "demonstration"]
+    },
+    {
+      "query": "Arize official site arize.com",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Printed Arize official-site lead. Heard Arise was not added."
+    },
+    {
+      "query": "Arize AI official site",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Printed Arize AI official-site lead searched separately from printed Arize and heard Arise."
+    },
+    {
+      "query": "Arise official site observability",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Heard Arise official-site hunt. Not equated to printed Arize or Arize AI."
+    },
+    {
+      "query": "Arize Signal financial trading agent demo traces",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"],
+      "note": "Printed Arize with the financial trading agent demo. Heard a rise was not rewritten as Arize."
+    },
+    {
+      "query": "GitHub Signal create issue traces observability",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "include_domains": ["github.com"],
+      "hunt": ["repository", "demonstration"],
+      "note": "Heard GitHub as the place Signal can create an issue. No owner or repository is spoken."
+    },
+    {
+      "query": "Uber customer Arize observability VPC",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Named Uber customer page hunt with printed Arize. Heard Arise was searched separately."
+    },
+    {
+      "query": "bookings customer observability VPC",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"],
+      "note": "Heard bookings customer hunt. Not rewritten as Booking.com."
+    },
+    {
+      "query": "Arize AX documentation skills traces logs",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"],
+      "note": "Printed Arize AX docs hunt for skills, traces, and logs. Heard Arise was not added."
+    }
+  ],
+  "urls": [],
+  "shortlist": [],
+  "not_shortlisted": [
+    {
+      "url": "https://arize.com/",
+      "reason": "Packet homepage lead for printed Arize. Tavily returned no URL. Not shortlisted. Heard Arise was not equated to printed Arize."
+    },
+    {
+      "url": "https://arize.com/blog/from-signal-to-pr",
+      "reason": "Packet Signal blog lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/blog/debug-production-ai-agents-with-signal-tutorial",
+      "reason": "Packet Signal tutorial lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/products/ax/",
+      "reason": "Packet AX product lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/docs/ax",
+      "reason": "Packet AX docs lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/phoenix",
+      "reason": "Packet Phoenix product lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://github.com/Arize-ai/phoenix",
+      "reason": "Packet Phoenix GitHub lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://github.com/Arize-ai/openinference",
+      "reason": "Packet OpenInference lead. The recording does not say OpenInference. Outside this direction's spoken traces, logs, skills, VPC, and Signal loop. Not shortlisted."
+    },
+    {
+      "url": "https://arize-ai.github.io/openinference/spec",
+      "reason": "Packet OpenInference spec lead. The recording does not say OpenInference. Not shortlisted."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9HbzAWnKbo4",
+      "reason": "YouTube page is already captured in this run. Tavily did not return this URL. The YouTube title prints Jason Lopatecki, Arize. Those printed strings were not equated to heard founder of Arise. Not added as a Tavily shortlist URL."
+    },
+    {
+      "url": "https://ai.engineer/talks/9HbzAWnKbo4-from-signal-to-pr-anatomy-of-a-self-improving-agent",
+      "reason": "Printed on the already captured YouTube description. Tavily did not return this URL. The talk page was not opened. Not shortlisted."
+    }
+  ],
+  "hunt": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Arize-ai phoenix",
+        "Arise Phoenix github",
+        "Arize Signal",
+        "github.com Arize-ai phoenix",
+        "Arize AI Phoenix github observability",
+        "GitHub Signal create issue traces observability",
+        "Phoenix open source observability traces logs"
+      ],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "note": "Repository queries returned HTTP 432 on MCP and HTTPS and no URL. Intake records that the recording names GitHub as the place Signal can create an issue and names no GitHub owner or repository for Phoenix or Signal. Packet github.com/Arize-ai/phoenix was not returned and was not shortlisted. Heard Arise was not equated to printed Arize-ai."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "queries": [
+        "Arize Signal traces logs skills arxiv",
+        "agent traces logs production loop observability",
+        "Phoenix LLM observability traces arxiv"
+      ],
+      "note": "Paper queries returned HTTP 432 on MCP and HTTPS and no arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. arxiv.org was searched through Tavily. Context7 was not used as a paper source. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Arize Signal production traces logs skills",
+        "Arise Signal traces logs skills VPC",
+        "Arize AI Signal production loop traces logs",
+        "a rise Signal AX Phoenix platform",
+        "Arize AX VPC deployment",
+        "Arise AX SAS platform VPC",
+        "Uber Arize VPC observability",
+        "Uber Arise VPC install",
+        "bookings Arise VPC install",
+        "Booking.com Arize VPC observability",
+        "Tanthropic production systems VPC customers",
+        "Anthropic Arize VPC production systems",
+        "Signal GitHub issue traces logs production loop",
+        "arize.com blog from-signal-to-pr",
+        "arize.com products ax VPC",
+        "Arize AI AX SaaS VPC deployment",
+        "Signal production loop periodic event traces logs",
+        "Arize official site arize.com",
+        "Arize AI official site",
+        "Arise official site observability",
+        "Uber customer Arize observability VPC",
+        "bookings customer observability VPC"
+      ],
+      "note": "Case-study queries returned HTTP 432 on MCP and HTTPS and no URL. Named VPC customers Uber and heard bookings have no Tavily URL. Heard bookings was not rewritten as Booking.com. Heard Tanthropic was not equated to printed Anthropic. Heard Arise was not equated to printed Arize or Arize AI. Packet customer and product URLs were not returned and were not shortlisted."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Arize Signal production traces logs skills",
+        "a rise Signal AX Phoenix platform",
+        "Arize AX VPC deployment",
+        "Phoenix open source observability traces logs",
+        "Signal GitHub issue traces logs production loop",
+        "From Signal to PR Anatomy of a Self-Improving Agent Jason Lopatecki Arize",
+        "9HbzAWnKbo4 Signal traces logs skills VPC",
+        "arize.com blog from-signal-to-pr",
+        "arize.com blog debug production AI agents with Signal tutorial",
+        "arize.com docs ax traces logs",
+        "arize.com phoenix open source",
+        "Arize Signal skills traces files repository",
+        "Arise skills traces logs files repo",
+        "Signal production loop periodic event traces logs",
+        "Arize Signal financial trading agent demo traces",
+        "GitHub Signal create issue traces observability",
+        "Arize AX documentation skills traces logs"
+      ],
+      "note": "Demonstration queries returned HTTP 432 on MCP and HTTPS and no URL. The financial trading agent demo, Signal in AX, Phoenix, skills that pull traces and logs as files, and the Signal production loop have no Tavily URL. Packet Signal, AX, and Phoenix URLs were not returned and were not shortlisted. The already captured YouTube page was not added because Tavily did not return it."
+    }
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "No repository URL was returned. See hunt.repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "note": "No arXiv abstract URL was returned. See hunt.paper."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "No case-study URL was returned. See hunt.case_study."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "No demonstration URL was returned. See hunt.demonstration."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "query_count": 41,
+  "url_count": 0,
+  "note": "MCP tavily_search returned HTTP 432 on every query. HTTPS api.tavily.com/search returned HTTP 432 on every query. No Tavily URL was returned. Heard Arise and heard a rise were searched separately from printed Arize and printed Arize AI. Heard bookings was searched separately from printed Booking.com. Heard Tanthropic was searched separately from printed Anthropic. Packet URLs stayed leads. Firecrawl was not used. No snippet was written."
+}

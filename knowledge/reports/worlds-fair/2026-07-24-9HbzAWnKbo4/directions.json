@@ -1,0 +1,36 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "observability_reliability_llmops",
+  "dropped": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "Intake places online evals and LLM-as-judge mainly in the second audience question. A question-and-answer aside is dropped. Production tracing stays in observability_reliability_llmops."
+    }
+  ],
+  "application_domain_facets": [
+    "developer_platforms",
+    "enterprise_operations",
+    "coding_assistants"
+  ],
+  "directions": [
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do primary sources establish about traces, logs, skills, VPC deployment, and the Signal production loop this talk describes, keeping heard Arise separate from printed Arize and Arize AI?",
+      "entity_ids": ["e3", "e8", "e9", "e10", "e11", "e16", "e17"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, framework, and tools does this talk describe for the inverted debugging loop and the self-improving agent, naming the employer division and keeping Alex separate from printed Alyx?",
+      "entity_ids": ["e4", "e5", "e6", "e7", "e12", "e13"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "How does the talk go from a production signal to a GitHub issue or pull request, including the coding harness, sandboxes, and the one-to-two-line stream-canceled fix?",
+      "entity_ids": ["e6", "e14", "e15", "e18"],
+      "depends_on": []
+    }
+  ]
+}
