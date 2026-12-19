@@ -1,0 +1,98 @@
+{
+  "video_id": "H8Dx-iUY49s",
+  "oldest_first_index": 77,
+  "published_on": "2023-06-15",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-06-15T08:38:08-07:00. That instant is 2023-06-15T15:38:08Z. The visible Uploaded at line is 2023-06-15. The visible Published at line is empty. The scrape metadata timezone field is America/New_York and is not the video offset. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "Blazing Fast Falcon 40b 🚀 Uncensored, Open-Source, Fully Hosted, Chat With Your Docs",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Blazing Fast Falcon 40b 🚀 Uncensored, Open-Source, Fully Hosted, Chat With Your Docs",
+  "channel": "Matthew Berman",
+  "length_visible": "10:23",
+  "duration_metadata": "PT10M24S",
+  "jsonld_duration": "PT624S",
+  "length_note": "The visible length 10:23 is 623 seconds. Metadata duration PT10M24S and JSON-LD duration PT624S are 624 seconds.",
+  "category": "Science & Technology",
+  "views": "64766",
+  "likes": "1724",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-19, not a 2023 snapshot.",
+  "description_urls": [
+    "https://links.1stcollab.com/formation-matthewberman",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/h2oai/h2ogpt",
+    "https://gpt-gm.h2o.ai",
+    "https://www.h2o.ai",
+    "https://falcon.h2o.ai/",
+    "https://www.youtube.com/watch?v=KenORQDCXV0"
+  ],
+  "queries": [
+    {
+      "query": "H2O GPT Falcon 40b gpt.h2o.ai hosted chat",
+      "tool": "tavily_search",
+      "exit": null,
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": [
+    "h2oai h2ogpt Falcon 40 GitHub",
+    "falcon.h2o.ai chat with docs",
+    "h2oGPT Apache license Gradio"
+  ],
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=H8Dx-iUY49s",
+      "role": "watch",
+      "supports": ["c100", "c101", "c102", "c103", "c104", "c105", "c106", "c107", "c108", "c109", "c170"],
+      "contradicts": ["c180", "c184", "c186"],
+      "leaves_open": ["c193", "c194", "c197"]
+    },
+    {
+      "url": "https://github.com/h2oai/h2ogpt",
+      "role": "official repository named by the description",
+      "result": "opened",
+      "supports": ["c110", "c111", "c112", "c113", "c114", "c115", "c116", "c117", "c118"],
+      "contradicts": ["c181", "c187", "c188"],
+      "leaves_open": ["c194", "c195", "c196", "c198"]
+    },
+    {
+      "url": "https://gpt-gm.h2o.ai",
+      "role": "hosted chat URL named by the caption and the description",
+      "result": "DNS resolution failed",
+      "supports": ["c130"],
+      "contradicts": [],
+      "leaves_open": ["c193"]
+    },
+    {
+      "url": "https://falcon.h2o.ai/",
+      "role": "document-chat URL named by the caption and the description",
+      "result": "DNS resolution failed",
+      "supports": ["c131"],
+      "contradicts": [],
+      "leaves_open": ["c193"]
+    },
+    {
+      "url": "https://www.h2o.ai",
+      "role": "company page named by the description",
+      "result": "opened, resolved to https://h2o.ai/",
+      "supports": ["c120", "c121", "c122", "c123", "c124", "c125"],
+      "contradicts": ["c182", "c183"],
+      "leaves_open": ["c198"]
+    }
+  ],
+  "not_opened": [
+    "https://gpt.h2o.ai/",
+    "https://gpt-docs.h2o.ai/",
+    "https://huggingface.co/h2oai/",
+    "https://arxiv.org/pdf/2306.08161.pdf",
+    "https://links.1stcollab.com/formation-matthewberman",
+    "https://www.youtube.com/watch?v=KenORQDCXV0"
+  ],
+  "firecrawl_opens": 5,
+  "tavily_searches": 1
+}
