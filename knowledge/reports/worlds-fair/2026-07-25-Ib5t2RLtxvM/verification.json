@@ -1,0 +1,183 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "bundle_id": "2026-07-25-Ib5t2RLtxvM",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-19T03:55:00Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript opening says the speaker's given name is Rustam and that he is leading the AI platform team at Snorkel. A later sentence says Snorkel AI. The transcript does not say a surname. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The YouTube capture title is From Agent Traces to Agent Simulations — Rustem Feyzkhanov, Snorkel AI. Uploaded at is 2026-07-25. Length is 20:23. Those printed strings were not equated to heard Rustam."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The talk-page speaker line prints Rustem Feyzkhanov, Senior Engineering Manager - AI Platform, Snorkel AI, duration 20:24."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The speaker-page heading is Rustem Feyzkhanov. The conference affiliation line is Senior Engineering Manager - AI Platform · Snorkel AI · 2026."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The storage transcript says Rustam. The YouTube title, talk page, and speaker page print Rustem Feyzkhanov. No captured page prints both strings as one identity. Heard Rustam was not equated to printed Rustem Feyzkhanov."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "Catalog line 850 published_on is 2026-07-25. queue.json storage_created_at is 2026-08-22T20:33:08.737Z and date_basis is catalog_published. Storage time is recorded separately from the publication date."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The Snorkel World's Fair capture dates this session July 1, 2026, 12:05-12:25pm, Evals / Room 2005, and prints speaker Rustem Feyzkhanov, Senior Engineering Manager, AI Platform."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The storage transcript says Snorkel AI runs millions of agent simulations per month. The talk-page slide caption and essay repeat that figure; the essay attributes it as the speaker's report."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The storage transcript names public benchmarks heard as SweepBench, TerminalBench, and Co- Bench. Those hearings were not equated to SWE-bench, Terminal-Bench, WebArena, OSWorld, or CO-Bench. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The talk-page essay section Benchmark the system you need to ship prints SWE-bench for repository issue resolution and Terminal-Bench for terminal work, and says computer-use benchmarks cover another interaction surface. The essay does not print Co-Bench."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The YouTube description first paragraph names WebArena as a public benchmark example. The description does not print SweepBench, Terminal-Bench, or Co-Bench."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The YouTube capture transcript section prints SweepBench and TerminalBench. Those caption spellings were not equated to the talk-page SWE-bench and Terminal-Bench spellings."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The storage transcript names Harbor format, done by the same team who maintains Terminal Bench, with instruction.md and a Dockerfile or Docker Compose environment, an Oracle solution and verifiers the agent does not see, and metadata. It does not say solve.sh, test.sh, task.toml, or Laude Institute. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The talk-page essay says Harbor, created by the Terminal-Bench team, uses instruction.md, Dockerfile, Compose for multiple containers, a hidden Oracle, hidden verifiers, and task configuration metadata."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The Harbor task overview capture says a task is an instruction, environment, and test script, and lists instruction.md, task.toml, environment/Dockerfile, solution/solve.sh, and tests/test.sh. Popular environment specs include Dockerfile and docker-compose.yaml."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The Harbor verifier docs capture says tests/test.sh is the verifier entrypoint and must write a reward at /logs/verifier/reward.txt or reward.json."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The re-opened Harbor README at ff69e554fac1c751aa608e03de027db9043a2eac prints uv tool install harbor and pip install harbor, and the Terminal-Bench-2.0 example uses anthropic/claude-opus-4-1. The commit date is 2026-07-22T23:47:20Z."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The re-opened default-branch Harbor README at commit 3e5af0ba5fa57b180c8b1b088aac24e4f3501958 uses anthropic/claude-opus-5-5 in the Terminal-Bench-2.0 example. That later model string was kept separate from the talk-day README example."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The Harbor homepage capture says Harbor is from the makers of terminal-bench. The GitHub README says Harbor is a framework from the creators of Terminal-Bench."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The arXiv 2601.11868 capture was submitted 2026-01-17. The abstract presents Terminal-Bench 2.0 as 89 tasks, each with a unique environment, human-written solution, and tests, and says frontier models and agents score less than 65 percent. The abstract names https://www.tbench.ai/ and does not name a GitHub repository. The guide uses the abstract for existence and those figures, not as a training-method section."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The tbench.ai capture heading is TERMINAL-BENCH4.1. The re-fetched page heading is the same 4.1 board. That current board was kept separate from the paper's Terminal-Bench 2.0."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The terminal-bench README capture and the re-opened default-branch README say Terminal-Bench is hosted by Harbor and Laude Institute, list Snorkel AI among contributors, and list Snorkel Open Benchmarks among data partners."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The storage transcript says experiments can be recorded with something like Arize. A later observability sentence is heard as a rise. Those hearings were kept separate. The talk-page essay prints Arize. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The Arize homepage capture heading is The agent observability and evaluation platform. The page does not mention this talk."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The storage transcript says the classic split is 80/20 percent and a standout dataset the agent did not see. The talk-page essay prints an 80/20 training-validation split and a holdout. Heard standout was not equated to holdout by the recording alone. The claim stays contested."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The storage transcript says error training and a promised website example of fine-tuning a small plan model to match a large plan model. The talk-page essay says reinforcement learning and a smaller Qwen model matching a larger Qwen model, with no sizes or scores. Heard plan model and error training were not equated to those printed phrases by the recording alone. The claim stays contested."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The storage transcript says hardness in the full-stack comparison and fix-placement sentences, and harness as a judge in the verifier sentence. The talk-page captions and essay print harness. Those strings were kept separate. The claim stays contested."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The SWE-bench homepage capture is a leaderboard whose Verified sentence describes a human-filtered subset of 500 instances. The page prints SWE-bench. It does not print SweepBench."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "intake/entities.json and the three direction scout files record Tavily MCP HTTP 432 and empty shortlists. Intake and the agent-architecture scout also record Tavily HTTPS HTTP 432. The parent-pass files record Firecrawl scrape and GitHub reads after those empty shortlists."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "intake/continuity.json records match_count 5 and person_match_count 0. Catalog lines 125, 661, 667, and 686 are LJa1SjCkYas, YYH0DMQr30A, iNkFlCiij0U, and TNwJ1LMiENk. Those four ids have no ledger line. Committed bundle iqloyWCGYQQ names Snorkel AI as a collaborator and Parth Asawa as speaker. A shared surname was not used as a person match."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The storage transcript, talk page, Snorkel fair page, and Snorkel homepage do not name an external customer deployment. The millions-of-simulations figure is Snorkel's own operating claim. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The storage transcript names no paper and no arXiv id. The talk-page Resources list attaches the Terminal-Bench research paper at https://arxiv.org/abs/2601.11868. The arXiv capture is that abstract page."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "GitHub get_repository for laude-institute/harbor returned harbor-framework/harbor, id 1032170083. The packet repository name laude-institute/harbor was not the current owner."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "The YouTube description second and third paragraphs say a verifier reads the final state while an LLM judge checks whether the agent followed policy, a run can stop early, and this belongs in a CI pipeline connecting observability traces to experiments."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "The opened Harbor and Terminal-Bench repositories are public framework and benchmark repositories. No Snorkel repository for this private-benchmark harness was opened. The claim stays insufficient."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c17",
+      "reason": "Harbor installation docs and the GitHub README print uv tool install harbor and pip install harbor. The Harbor homepage capture prints only uv tool install harbor. The homepage does not print pip install harbor."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The claim cites s4 and a parent-pass Firecrawl search for Co-Bench. The talk-page capture does not record that search, does not print CO-Bench, and does not name arXiv 2504.04310. No run capture records that search result."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "The Snorkel homepage heading is We build the data that pushes the frontier. The specialized training data and environments sentence is the following paragraph, not the heading. The page does not state the millions-of-simulations figure."
+    }
+  ],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The body uv tool install harbor is present in the Harbor installation docs capture Install Harbor uv block. runnable true is supported for that copied line."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "The body pip install harbor is present in the Harbor installation docs capture Install Harbor pip block. runnable true is supported for that copied line."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "The body uv tool install harbor is present in README.md Installation at commit ff69e554fac1c751aa608e03de027db9043a2eac. runnable true is supported for that copied line."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The body harbor run --dataset terminal-bench@2.0 --agent claude-code --model anthropic/claude-opus-4-1 --n-concurrent 4 is present in README.md Example: Running Terminal-Bench-2.0 at commit ff69e554fac1c751aa608e03de027db9043a2eac. runnable true is supported for those copied lines."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Heard Rustam was not equated to printed Rustem Feyzkhanov. Heard SweepBench, TerminalBench, Terminal Bench, and Co- Bench were not equated to printed SWE-bench, Terminal-Bench, WebArena, OSWorld, or CO-Bench. Heard hardness, standout, plan model, error training, and a rise were not equated to printed harness, holdout, Qwen, reinforcement learning, or Arize by the recording alone. Snorkel AI was not treated as a mega-company parent. Continuity person_match_count is 0; no speaker match rests on a shared surname. The Terminal-Bench abstract was used for existence and the 89-task and 65 percent figures, not as a method source. Status stays draft. guide.md was not rewritten."
+}
