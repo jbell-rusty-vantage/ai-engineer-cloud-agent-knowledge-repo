@@ -1,0 +1,105 @@
+{
+  "video_id": "VPW6mVTTtTc",
+  "oldest_first_index": 78,
+  "published_on": "2023-06-19",
+  "published_on_basis": "The watch-page scrape shows Uploaded at 2023-06-19. The visible Published at line is empty. The scrape metadata has datePublished, uploadDate, and duration as null. The scrape timezone field is America/New_York. published_on follows the visible Uploaded at date. Storage created_at was not used.",
+  "watch_title": "How To Install TextGen WebUI - Use ANY MODEL Locally!",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How To Install TextGen WebUI - Use ANY MODEL Locally!",
+  "channel": "Matthew Berman",
+  "length_visible": "09:46",
+  "duration_metadata": null,
+  "length_note": "Visible length is 09:46. The scrape metadata has no duration or JSON-LD duration.",
+  "category": "Science & Technology",
+  "views": "135775",
+  "likes": "2931",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-19, not a 2023 snapshot.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/oobabooga/text-generation-webui",
+    "https://gist.github.com/mberman84/f092a28e4151dd5cecebfc58ac1cbc0e",
+    "https://huggingface.co/TheBloke"
+  ],
+  "description_note": "The description names TextGen WebUI, Automatic1111, and LLMs. It links the GitHub repo, an Install Commands gist, and The Bloke HF. It does not link a model card, a CUDA checker gist, or a peft git URL in the description text. The peft git URL is on the linked gist.",
+  "queries": [
+    {
+      "query": "oobabooga text-generation-webui GitHub one-click installers Windows Linux Mac WSL",
+      "tool": "tavily_search",
+      "exit": null,
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": [
+    "TheBloke Vicuna 13B v1.3 GGML Hugging Face",
+    "TheBloke Robin 7B GPTQ text generation web UI prompt template",
+    "huggingface peft git install bitsandbytes-windows",
+    "Matthew Berman CUDA checker.py gist"
+  ],
+  "tavily_note": "The first Tavily search returned HTTP 432. Later searches were not sent. Remaining pages were opened from description links and from the peft git URL printed on the install gist.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=VPW6mVTTtTc",
+      "final_url": "https://www.youtube.com/watch?v=VPW6mVTTtTc",
+      "role": "watch page",
+      "sha256": "5fd8b916a6c270bd58a38bad1e8f13f3cf134467798516f226de13c2f805792c",
+      "supports": ["c100", "c101", "c102", "c103", "c104", "c105", "c106", "c107", "c108"],
+      "contradicts": ["c180", "c185"],
+      "leaves_open": ["c190", "c191", "c193"]
+    },
+    {
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "final_url": "https://github.com/oobabooga/textgen",
+      "role": "official repository linked by the description",
+      "sha256": "d0005a2d0d37ae4b02462fd786375c3f097ae1aff88bf2e59c494b0300689372",
+      "supports": ["c110", "c111", "c112", "c113", "c114", "c115", "c116", "c117", "c118", "c119"],
+      "contradicts": ["c182", "c183", "c189"],
+      "leaves_open": ["c190", "c194"]
+    },
+    {
+      "url": "https://gist.github.com/mberman84/f092a28e4151dd5cecebfc58ac1cbc0e",
+      "final_url": "https://gist.github.com/mberman84/f092a28e4151dd5cecebfc58ac1cbc0e",
+      "role": "install-commands gist linked by the description",
+      "sha256": "af8b8e7df418ee5a450e90d849abac7688fa575df11d51daffbfbc60522fc583",
+      "supports": ["c120", "c121", "c122", "c123", "c124", "c125", "c126", "c127", "c128", "c129", "c131", "c132", "c133"],
+      "contradicts": ["c184", "c187", "c188"],
+      "leaves_open": ["c192", "c193"]
+    },
+    {
+      "url": "https://huggingface.co/TheBloke",
+      "final_url": "https://huggingface.co/TheBloke",
+      "role": "TheBloke Hugging Face publisher page linked by the description",
+      "sha256": "a6cc8f3f05e70bf06745a8a282cd46f23c72dd80db257ec4c97ebcbeabd7e69d",
+      "supports": ["c140", "c141"],
+      "contradicts": [],
+      "leaves_open": ["c191"]
+    },
+    {
+      "url": "https://github.com/huggingface/peft",
+      "final_url": "https://github.com/huggingface/peft",
+      "role": "peft repository named by the install gist",
+      "sha256": "6a67b78e7aa4e36ff5ab0b172d25ba5fbb06ea55e82dde0bf167304ef1e1ef51",
+      "supports": ["c150", "c151", "c152", "c153"],
+      "contradicts": ["c181"],
+      "leaves_open": ["c181"]
+    }
+  ],
+  "not_opened": [
+    "https://huggingface.co/TheBloke/models",
+    "a Vicuna 13B v1.3 GGML card",
+    "a Vicuna 13B GPTQ card",
+    "a Robin 7B GPTQ card",
+    "https://github.com/huggingface/peft/commit/27af2198225cbb9e049f548440f2bd0fba2204aa",
+    "a CUDA checker gist from a previous video",
+    "https://download.pytorch.org/whl/cu117",
+    "a bitsandbytes-windows package page"
+  ],
+  "firecrawl_opens": 5,
+  "tavily_searches": 1
+}
