@@ -1,0 +1,279 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "coding_agents_software_engineering",
+  "question": "What do opened primary pages establish about the coding-agent migration the recording describes: AST grep as the sensor, Effect as the target, handwritten golden patterns, a deterministic commit and pull request, and 150 RPC procedures at one per day taking 6 months?",
+  "entity_ids": ["e8", "e17", "e20", "e25", "e31", "e32", "e37"],
+  "name_separation": {
+    "ast_grep": "Spoken AST grep and printed ast-grep were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "effect": "Spoken Effect and printed Effect-TS and Effect TypeScript were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "human_layer": "Heard Human Layer and printed HumanLayer were searched as separate strings. No Tavily result returned, so those strings were not equated.",
+    "claude": "Heard Claude code and printed Claude Code were not equated. No Tavily result returned."
+  },
+  "queries": [
+    {
+      "query": "Human Layer RPC API Effect migration AST grep coding agent",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Human Layer github repository RPC Effect",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "include_domains_mcp": ["github.com"],
+      "urls_returned": []
+    },
+    {
+      "query": "AST grep Effect RPC migration coding agent arxiv",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "include_domains_mcp": ["arxiv.org"],
+      "urls_returned": []
+    },
+    {
+      "query": "Human Layer 150 RPC procedures Effect one per day 6 months",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "xIt_mTQp6mY Loop Engineering from First Principles Kyle Human Layer",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "AST grep github repository language-agnostic sensor",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "ast-grep github ast-grep/ast-grep",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet spelling. Not equated to spoken AST grep."
+    },
+    {
+      "query": "Effect TypeScript library github RPC migration",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed spelling Effect TypeScript. Not equated to spoken Effect."
+    },
+    {
+      "query": "Effect-TS/effect github",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed packet repository spelling. Not equated to spoken Effect."
+    },
+    {
+      "query": "ESLint deterministic sensor coding agent TypeScript",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "handwritten golden patterns coding agent skill commit pull request",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "site:arxiv.org coding agent incremental code migration AST",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "HumanLayer Effect RPC migration case study",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed catalog spelling HumanLayer. Not equated to heard Human Layer."
+    },
+    {
+      "query": "Human Layer loop engineering AST grep Effect demonstration",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Claude code coding agent deterministic commit pull request CI",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "bash jq pick first AST violation coding agent controller",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Kyle Mistele HumanLayer Loop Engineering from First Principles",
+      "hunt": "demonstration",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed catalog speaker and company spellings. Not equated to heard Kyle and Human Layer."
+    },
+    {
+      "query": "arxiv.org AST grep",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "arxiv.org Effect TypeScript",
+      "hunt": "paper",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed spelling. Not equated to spoken Effect."
+    },
+    {
+      "query": "HumanLayer github",
+      "hunt": "repository",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "note": "Printed catalog spelling. Not equated to heard Human Layer."
+    },
+    {
+      "query": "Human Layer official site",
+      "hunt": "case_study",
+      "mcp_tool": "tavily_search",
+      "mcp_http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": []
+    }
+  ],
+  "query_count": {
+    "unique_queries": 21,
+    "mcp_calls": 21,
+    "https_calls": 21,
+    "total_tavily_calls": 42
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Human Layer github repository RPC Effect",
+        "AST grep github repository language-agnostic sensor",
+        "ast-grep github ast-grep/ast-grep",
+        "Effect TypeScript library github RPC migration",
+        "Effect-TS/effect github",
+        "ESLint deterministic sensor coding agent TypeScript",
+        "HumanLayer github"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "reason": "Every repository query returned HTTP 432 on MCP tavily_search and on the Tavily HTTPS API. No URL was returned. Packet repository URLs for humanlayer, Effect-TS/effect, and ast-grep/ast-grep were not returned by Tavily and were not added. Spoken AST grep was not equated to printed ast-grep. Spoken Effect was not equated to printed Effect-TS."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "AST grep Effect RPC migration coding agent arxiv",
+        "site:arxiv.org coding agent incremental code migration AST",
+        "arxiv.org AST grep",
+        "arxiv.org Effect TypeScript"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Every paper query returned HTTP 432 and no arXiv abs URL. Intake records that the recording names no paper and no arXiv id. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Human Layer RPC API Effect migration AST grep coding agent",
+        "Human Layer 150 RPC procedures Effect one per day 6 months",
+        "HumanLayer Effect RPC migration case study",
+        "Human Layer official site"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every case-study query returned HTTP 432 and no URL. The internal RPC-to-Effect migration, including 150 procedures at one per day taking 6 months, has no Tavily URL. Packet homepage and fold-repository URLs were not returned and were not added. Heard Human Layer was not equated to printed HumanLayer."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "xIt_mTQp6mY Loop Engineering from First Principles Kyle Human Layer",
+        "handwritten golden patterns coding agent skill commit pull request",
+        "Human Layer loop engineering AST grep Effect demonstration",
+        "Claude code coding agent deterministic commit pull request CI",
+        "bash jq pick first AST violation coding agent controller",
+        "Kyle Mistele HumanLayer Loop Engineering from First Principles"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube watch URL was not returned by Tavily and was not added. No notebook, runnable example, or repository walk-through URL was returned. Golden patterns, the deterministic commit and pull request, and the bash and jq controller remain without a Tavily demonstration URL."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_added": false,
+    "note": "Parent already observed MCP and HTTPS HTTP 432 on 2026-12-19. This scout still ran 21 unique queries. Each query returned HTTP 432 on MCP tavily_search and again on HTTPS. tvly was not on PATH. No URL was returned. The shortlist is empty. Packet URLs were not added. Spoken AST grep and Effect were kept separate from printed ast-grep and Effect-TS. Firecrawl was not called. No page was opened."
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "0121bd1e-06a9-49d8-b363-bb811a378baa",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. The extractor recorded an empty shortlist. No capture named a package, library, or SDK from an opened page.",
+  "named_but_not_queried": [
+    {
+      "name": "AST grep",
+      "where": "directions/agent_architecture_harnesses/captures/tools.md; captures.json name_separation; claims.jsonl c7",
+      "why": "Heard tool string. The tools capture opened no page and did not equate heard AST grep to printed ast-grep. A scout query string is not a captured package."
+    },
+    {
+      "name": "ast-grep",
+      "where": "scout.json printed-spelling query ast-grep official documentation GitHub; captures/tools.md",
+      "why": "Printed spelling kept separate from heard AST grep. The query returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "Effect",
+      "where": "directions/agent_architecture_harnesses/captures/tools.md; claims.jsonl c7",
+      "why": "Heard tool string. The tools capture opened no page and did not equate heard Effect to printed Effect-TS. A scout query string is not a captured package."
+    },
+    {
+      "name": "Effect-TS",
+      "where": "scout.json printed-spelling query Effect-TS GitHub repository; captures/tools.md",
+      "why": "Printed spelling kept separate from heard Effect. The query returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "Claude code",
+      "where": "directions/agent_architecture_harnesses/captures/tools.md; captures.json name_separation; claims.jsonl c7",
+      "why": "Heard product string. The tools capture opened no page and did not equate heard Claude code to printed Claude Code. No captured page named an installable package."
+    },
+    {
+      "name": "open claw / open claws",
+      "where": "captures.json name_separation",
+      "why": "Heard product string. Not equated to printed OpenClaw. No captured page named a package."
+    },
+    {
+      "name": "Ralph",
+      "where": "scout.json hunts.repository query Ralph bash loop Jeff Huntley GitHub repository; captures/framework.md",
+      "why": "Intake records Ralph as a bash loop. The framework capture named_framework is null. No captured page named a Ralph package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "directions/agent_architecture_harnesses/sources.jsonl",
+    "directions/agent_architecture_harnesses/claims.jsonl",
+    "directions/agent_architecture_harnesses/scout.json",
+    "directions/agent_architecture_harnesses/findings.jsonl",
+    "directions/agent_architecture_harnesses/snippets.jsonl",
+    "directions/agent_architecture_harnesses/demos.jsonl"
+  ],
+  "transcript_text_copied": false
+}
