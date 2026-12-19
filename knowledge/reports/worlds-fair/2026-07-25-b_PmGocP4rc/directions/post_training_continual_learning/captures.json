@@ -1,0 +1,256 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "run_id": "4f1166c0-9459-4e90-8c9b-1b8866f791dd",
+  "category_code": "post_training_continual_learning",
+  "retrieved_at": "2026-12-19T04:38:00Z",
+  "question": "What do opened primary pages establish about training the small video judge in b_PmGocP4rc: distilling a committee of experts into a small VLM, pairwise A-versus-B training, heard Quan chosen after earlier post-training experience, a bigger slower model, and Fable as a costlier frontier option, without equating heard Quan to Qwen or Qwen3-VL and without equating heard Fable to Claude Fable unless a captured page does so?",
+  "scout_path": "artifacts/runs/4f1166c0-9459-4e90-8c9b-1b8866f791dd/directions/post_training_continual_learning/scout.json",
+  "scout_sha256": "24c17a91dde85f92ae3e5920a18174cbab2919581a2ba90045874319e0f958e8",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_query_count": 51,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "pdf_committed": false,
+  "pdf_fetched": false,
+  "method_section_read": false,
+  "method_section_reason": "No arXiv abstract URL was on the shortlist. No paper page was opened. An abstract was not available to support existence, and no method section was read.",
+  "arxiv_mcp_connected": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 51 queries and no URL. This extractor fetched no URL, opened no packet URL, and did not search. Packet URLs were leads only and were not fetched. Heard Quan was not equated to printed Qwen or printed Qwen3-VL. Heard Fable was not equated to printed Claude Fable. Heard Character was not equated to printed Character.ai. The recording does not say Bradley-Terry. The August packet is a lead and is not evidence. No page was opened that could equate those strings.",
+  "name_separation": {
+    "heard_quan": "Heard Quan was not equated to printed Qwen. Those strings were searched as separate queries. No page was opened that could equate them.",
+    "heard_quan_qwen3_vl": "Heard Quan was not equated to printed Qwen3-VL. Those strings were searched as separate queries. No page was opened that could equate them.",
+    "printed_qwen": "Printed Qwen was not equated to printed Qwen3-VL. Those strings were searched as separate queries. No page was opened that could equate them.",
+    "heard_fable": "Heard Fable was not equated to printed Claude Fable. Those strings were searched as separate queries. No page was opened that could equate them.",
+    "heard_character": "Heard Character was not equated to printed Character.ai. Heard Character AI was searched as the audience-question string. No page was opened that could equate them.",
+    "bradley_terry": "The recording does not say Bradley-Terry. Bradley-Terry was searched only as a printed packet string, not as a heard fact. No page was opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com Quan small VLM",
+        "site:github.com Qwen3-VL",
+        "site:github.com Fable model",
+        "site:github.com pairwise VLM video judge",
+        "site:github.com distill small VLM video",
+        "site:github.com Qwen",
+        "site:github.com Claude Fable",
+        "site:github.com Bradley-Terry"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every repository query returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. Packet repository URLs were not on the shortlist and were not fetched. No README or example path was captured. Heard Quan was not equated to Qwen or Qwen3-VL. Heard Fable was not equated to Claude Fable. Bradley-Terry GitHub search is a packet-string hunt, not a heard fact."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org Quan small VLM",
+        "site:arxiv.org Qwen3-VL",
+        "site:arxiv.org Claude Fable",
+        "site:arxiv.org Bradley-Terry",
+        "site:arxiv.org pairwise preference VLM video",
+        "site:arxiv.org distill committee of experts VLM",
+        "site:arxiv.org Fable frontier model",
+        "site:arxiv.org Qwen"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. Intake recorded that the recording names no paper and no arXiv id. No abstract page was fetched. No PDF was saved. Context7 was not used as a paper source. Packet paper URLs were not on the shortlist and were not fetched. Bradley-Terry arXiv search is a packet-string hunt, not a heard fact."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "cohort of experts video evaluation",
+        "Character AI video judge",
+        "Character video evaluation small VLM",
+        "Character AI pairwise video evaluation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every case-study query returned HTTP 432 and no URL. The recording describes an internal distilled judge and a slower committee or cohort of experts. No public case-study URL was spoken. Packet organization URLs were not on the shortlist and were not fetched. Heard Character was not equated to printed Character.ai."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Evaling Video Slop b_PmGocP4rc",
+        "b_PmGocP4rc",
+        "small VLM video judge 15-second video",
+        "ai.engineer talks b_PmGocP4rc Evaling Video Slop"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The recording names a small VLM that scores a 15-second video in about 3 seconds and does not speak a public URL. Talk-page and watch-page URLs were not on the shortlist and were not fetched. No notebook, runnable example, or repository walk-through was captured."
+    },
+    "heard_quan": {
+      "status": "insufficient",
+      "queries": [
+        "Quan small VLM",
+        "Quan small VLM post-training",
+        "Quan video VLM",
+        "site:huggingface.co Quan",
+        "post-training Quan",
+        "Quan",
+        "Quan small VLM earlier post-training experience"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.heard_quan; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Heard Quan queries returned HTTP 432 and no URL. No captured page equates heard Quan to Qwen or Qwen3-VL."
+    },
+    "printed_qwen": {
+      "status": "insufficient",
+      "queries": [
+        "Qwen",
+        "Qwen post-training VLM",
+        "site:github.com Qwen",
+        "site:arxiv.org Qwen"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.printed_qwen; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Printed Qwen was searched separately from heard Quan. Queries returned HTTP 432 and no URL. Heard Quan was not equated to Qwen."
+    },
+    "printed_qwen3_vl": {
+      "status": "insufficient",
+      "queries": [
+        "Qwen3-VL",
+        "Qwen3-VL Hugging Face",
+        "site:github.com Qwen3-VL",
+        "site:arxiv.org Qwen3-VL",
+        "Qwen3-VL model card",
+        "site:huggingface.co Qwen3-VL"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.printed_qwen3_vl; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Printed Qwen3-VL was searched separately from heard Quan and from printed Qwen. Queries returned HTTP 432 and no URL. Heard Quan was not equated to Qwen3-VL."
+    },
+    "heard_fable": {
+      "status": "insufficient",
+      "queries": [
+        "Fable frontier model",
+        "Fable model video evaluation",
+        "site:github.com Fable model",
+        "Fable costlier frontier model",
+        "site:arxiv.org Fable frontier model",
+        "Fable"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.heard_fable; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Heard Fable queries returned HTTP 432 and no URL. No captured page equates heard Fable to Claude Fable."
+    },
+    "printed_claude_fable": {
+      "status": "insufficient",
+      "queries": [
+        "Claude Fable",
+        "Claude Fable model",
+        "site:arxiv.org Claude Fable",
+        "site:github.com Claude Fable"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.printed_claude_fable; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Printed Claude Fable was searched separately from heard Fable. Queries returned HTTP 432 and no URL. Heard Fable was not equated to Claude Fable."
+    },
+    "packet_bradley_terry": {
+      "status": "insufficient",
+      "queries": [
+        "Bradley-Terry",
+        "Bradley-Terry loss",
+        "site:arxiv.org Bradley-Terry",
+        "site:github.com Bradley-Terry"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.packet_bradley_terry; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Bradley-Terry is a printed packet string. The recording says they trained on A-versus-B pairs and does not say Bradley-Terry. These queries were labeled as packet-string hunts, not as heard facts. Queries returned HTTP 432 and no URL."
+    },
+    "training": {
+      "status": "insufficient",
+      "queries": [
+        "distill committee of experts into small VLM",
+        "pairwise A versus B video judge training",
+        "pairwise preference training small VLM",
+        "bigger slower model small VLM video judge",
+        "committee of experts distilled small VLM video",
+        "small VLM post-training video judge"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.training; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Training queries returned HTTP 432 and no URL. The recording describes distillation into a small VLM, pairwise A-versus-B training, and a bigger slower model. No opened primary page establishes those training claims."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "heard_quan": "No URL was on the shortlist for heard Quan. None was fetched.",
+    "printed_qwen": "No URL was on the shortlist for printed Qwen. None was fetched.",
+    "printed_qwen3_vl": "No URL was on the shortlist for printed Qwen3-VL. None was fetched.",
+    "heard_fable": "No URL was on the shortlist for heard Fable. None was fetched.",
+    "printed_claude_fable": "No URL was on the shortlist for printed Claude Fable. None was fetched.",
+    "packet_bradley_terry": "No URL was on the shortlist for the printed Bradley-Terry packet string. None was fetched.",
+    "training": "No URL was on the shortlist for the training hunt. None was fetched.",
+    "agent_orchestration": "This direction is post_training_continual_learning. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "heard_quan",
+    "printed_qwen",
+    "printed_qwen3_vl",
+    "heard_fable",
+    "printed_claude_fable",
+    "packet_bradley_terry",
+    "training",
+    "opened_primary_page"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "cli": "not invoked; tvly was not on PATH",
+    "query_count": 51,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "heard_quan_equated_to_qwen": false,
+    "heard_quan_equated_to_qwen3_vl": false,
+    "heard_fable_equated_to_claude_fable": false
+  },
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false
+}

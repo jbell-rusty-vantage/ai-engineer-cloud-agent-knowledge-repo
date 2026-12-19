@@ -1,0 +1,40 @@
+# Assertions
+
+- `c1` is `asserted` from `s1`, storage object `ai-dot-engineer/b_PmGocP4rc.txt`. Transcript text is not copied.
+- `c2` is `asserted` from `s3`, YouTube title, Uploaded at, and Length.
+- `c3` is `asserted` from `s4`, talk-page speaker line.
+- `c4` is `asserted` from `s5`, speaker-page heading and affiliation.
+- `c5` is `asserted` because `s1` says Mayur and Mayor and `s3`, `s4`, and `s5` print Maor Bril. Those strings were not equated.
+- `c6` is `asserted` from `s2` and the queue record. Storage time is not a publication date.
+- `c7` is `asserted` from `s1` and `s2`.
+- `c8` is `asserted` from `s6`.
+- `c9` is `asserted` from `s1` for the heard generation-model names.
+- `c10` is `asserted` from `s4` essay model names, kept separate from the hearings.
+- `c11` is `asserted` from `s1` for heard clip score and LP IPS.
+- `c12` is `asserted` from `s3` and `s4` printed metric names.
+- `c13` is `asserted` from `s9` abstract. The abstract supports existence and the captioning task. It does not explain a video-story method.
+- `c14` is `asserted` from `s10` abstract and code link.
+- `c15` is `asserted` from `s1`.
+- `c16` is `asserted` from `s3` description. The recording does not say Qwen3-VL or Bradley-Terry.
+- `c17` is `asserted` from `s1`. Heard Quan was not equated to Qwen.
+- `c18` is `contested` because the talk-page slide names Qwen3-VL-8B and the essay says the exact variant is not identified.
+- `c19` is `asserted` from `s1`.
+- `c20` is `asserted` from `s4`.
+- `c21` is `asserted` from `s1`.
+- `c22` is `asserted` from `s4`.
+- `c23` is `asserted` from `s1`.
+- `c24` is `asserted` from `s3`. The recording does not say CI or AgentX.
+- `c25` is `asserted` from `s1`.
+- `c26` is `asserted` from `s4`.
+- `c27` is `asserted` from `s1` and `s4`.
+- `c28` is `asserted` from `s1`. Heard hotel was not equated to OpenTelemetry.
+- `c29` is `asserted` from `s4`.
+- `c30` is `asserted` from `s7` at commit `73cd87e150af7a8577f2732b5337814cfc8d2f7f`.
+- `c31` is `asserted` from `s7` Observability.
+- `c32` is `asserted` from `s8`.
+- `c33` is `asserted` from `s11`.
+- `c34` is `asserted` from `s13`.
+- `c35` is `asserted` from `s14`.
+- `c36` is `asserted` from continuity.
+- `c37` is `asserted` from `s1`.
+- `c38` is `insufficient`. The search happened. No training paper or training repository was opened.

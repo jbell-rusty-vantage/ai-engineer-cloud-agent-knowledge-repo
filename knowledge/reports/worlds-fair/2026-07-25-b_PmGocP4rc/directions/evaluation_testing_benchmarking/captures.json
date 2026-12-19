@@ -1,0 +1,148 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "category_code": "evaluation_testing_benchmarking",
+  "retrieved_at": "2026-12-19T04:37:00Z",
+  "question": "What do opened primary pages establish about video-quality evaluation in b_PmGocP4rc: clip score and LP IPS as frame-level checks, LLM as a judge, pairwise comparison instead of 1-to-10 scores, a small VLM that scores a 15-second video in about 3 seconds, V1 scoring 9.2 on camera work for a 4-second still, Judge Judy human annotation of 10 to 15 minutes, and the repo harness, without equating heard names to printed packet spellings unless a captured page does so?",
+  "scout_path": "artifacts/runs/4f1166c0-9459-4e90-8c9b-1b8866f791dd/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "93c5304141cd2269a50a41df373fdc55c79eca40d75607f0e889c1ea39a58c8d",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_query_count": 60,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_fetched": false,
+  "github_fetched": false,
+  "pdf_committed": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 60 queries and no URL. The Tavily HTTPS API at https://api.tavily.com/search also returned HTTP 432 on all 60 queries and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, and did not search. Packet URLs named in scout.json, including https://github.com/character-ai/judgejudy and https://character.ai/, were leads only and were not fetched. Heard names and printed packet spellings stay separate. No page was opened that could equate them. The August packet is a lead and is not evidence. Claims that cannot be supported because no page was opened are insufficient. They are not asserted from the transcript or the packet.",
+  "name_separation": {
+    "mayur": "Heard Mayur was not equated to printed Maor Bril. No page was opened that could equate them.",
+    "mayor": "Heard Mayor was not equated to printed Maor Bril. No page was opened that could equate them.",
+    "character": "Heard Character and heard Character AI were not equated to printed Character.ai, Character.AI, or Character Technologies Inc. No page was opened that could equate them.",
+    "clip_score": "Heard clip score was not equated to printed CLIP or CLIP score. No page was opened that could equate them.",
+    "lp_ips": "Heard LP IPS was not equated to printed LPIPS. No page was opened that could equate them.",
+    "judge_judy": "Heard Judge Judy was not equated to printed JudgeJudy. No page was opened that could equate them.",
+    "quan": "Heard Quan and heard Quan small VLM were not equated to printed Qwen or Qwen3-VL. No page was opened that could equate them.",
+    "llm_as_a_judge": "Heard LLM as a judge was not equated to printed LLM-as-judge or printed LLM as a Judge. No page was opened that could equate them."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com clip score video",
+        "site:github.com LP IPS",
+        "site:github.com Judge Judy harness",
+        "site:github.com JudgeJudy",
+        "site:github.com character-ai judgejudy",
+        "site:github.com Quan small VLM",
+        "site:github.com Qwen3-VL",
+        "site:github.com CLIP score",
+        "site:github.com LPIPS",
+        "JudgeJudy GitHub",
+        "character-ai judgejudy GitHub",
+        "the repo harness video evaluation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every repository query returned HTTP 432 and no URL. Packet repository character-ai/judgejudy was not on the shortlist and was not fetched. No README or example path was captured. The recording says the repo is a harness and names no GitHub owner. Heard Judge Judy was not equated to printed JudgeJudy. Heard Quan was not equated to printed Qwen3-VL."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org clip score",
+        "site:arxiv.org CLIP score",
+        "site:arxiv.org LP IPS",
+        "site:arxiv.org LPIPS",
+        "site:arxiv.org LLM as a judge video",
+        "site:arxiv.org pairwise video quality evaluation VLM",
+        "site:arxiv.org Quan VLM",
+        "site:arxiv.org Qwen3-VL",
+        "Mayur arxiv video evaluation",
+        "Maor Bril arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. Intake recorded that the recording names no paper and no arXiv id. Heard clip score, LP IPS, Quan, and Mayur were not equated to printed CLIP, LPIPS, Qwen3-VL, or Maor Bril."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Character AI video evaluation case study",
+        "Character.ai video evaluation case study",
+        "V1 9.2 camera work 4-second still",
+        "pairwise A versus B video judge",
+        "manufactured badness video evaluation",
+        "real footage versus AI footage video judge",
+        "internal harness running as a service video evaluation",
+        "committee of experts video judge",
+        "cohort of experts video evaluation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every case-study query returned HTTP 432 and no URL. Packet Character.ai case-study URLs were not on the shortlist and were not fetched. No named deployment, customer, or internal system page was opened. Heard Character AI was not equated to printed Character.ai."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Evaling Video Slop b_PmGocP4rc",
+        "ai.engineer talks b_PmGocP4rc",
+        "youtube b_PmGocP4rc",
+        "clip score single frame video",
+        "LP IPS drift between frames",
+        "LLM as a judge video evaluation",
+        "Judge Judy 10 to 15 minutes annotating videos",
+        "small VLM 15-second video 3 seconds",
+        "15-second video about 3 seconds score",
+        "pairwise comparison 1-to-10 video storytelling",
+        "the repo harness video evaluation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. Packet talk-page and repository URLs were not on the shortlist and were not fetched. The YouTube watch URL was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "called",
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "cli": "not invoked; tvly was not on PATH",
+    "query_count": 60,
+    "https_query_count": 60,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}

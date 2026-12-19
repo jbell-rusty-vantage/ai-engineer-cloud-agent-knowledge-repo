@@ -1,0 +1,103 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "4f1166c0-9459-4e90-8c9b-1b8866f791dd",
+  "retrieved_at": "2026-12-19T04:40:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. The extractor recorded an empty shortlist. captures.json captures is []. No captured page named a package, library, or SDK.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "clip score",
+      "where": "intake entity e8 names_heard; scout.json queries clip score single frame video and site:github.com clip score video; captures.json name_separation.clip_score",
+      "why": "Heard metric string. Heard clip score was not equated to printed CLIP or CLIP score. No capture named a package. A scout query string is not a captured package."
+    },
+    {
+      "name": "CLIP score and CLIP",
+      "where": "intake entity e8 names_printed; scout.json queries CLIP score video frame and site:github.com CLIP score",
+      "why": "Printed packet spelling kept separate from heard clip score. No capture named this package."
+    },
+    {
+      "name": "LP IPS",
+      "where": "intake entity e9 names_heard; scout.json queries LP IPS drift between frames and site:github.com LP IPS; captures.json name_separation.lp_ips",
+      "why": "Heard metric string. Heard LP IPS was not equated to printed LPIPS. No capture named a package."
+    },
+    {
+      "name": "LPIPS",
+      "where": "intake entity e9 names_printed; scout.json queries LPIPS video frame drift and site:github.com LPIPS",
+      "why": "Printed spelling kept separate from heard LP IPS. No capture named a package."
+    },
+    {
+      "name": "LLM as a judge",
+      "where": "intake entity e10 names_heard; scout.json query LLM as a judge video evaluation; captures.json name_separation.llm_as_a_judge",
+      "why": "Heard evaluation-habit string. Heard LLM as a judge was not equated to printed LLM-as-judge or LLM as a Judge. No capture named a package."
+    },
+    {
+      "name": "LLM-as-judge and LLM as a Judge",
+      "where": "intake entity e10 names_printed; scout.json queries LLM-as-judge video and LLM as a Judge",
+      "why": "Printed spellings kept separate from heard LLM as a judge. No capture named a package."
+    },
+    {
+      "name": "Judge Judy",
+      "where": "intake entity e11 names_heard; scout.json queries Judge Judy human annotation video and Judge Judy 10 to 15 minutes annotating videos; captures.json name_separation.judge_judy",
+      "why": "Heard harness and annotation string. Heard Judge Judy was not equated to printed JudgeJudy. No capture named a package."
+    },
+    {
+      "name": "JudgeJudy",
+      "where": "intake entity e11 names_printed; scout.json queries JudgeJudy, JudgeJudy GitHub, and site:github.com JudgeJudy",
+      "why": "Printed packet spelling kept separate from heard Judge Judy. Packet URLs were leads only and were not fetched. No capture named this package."
+    },
+    {
+      "name": "Quan and Quan small VLM",
+      "where": "intake entity e12 names_heard; scout.json queries Quan small VLM and site:github.com Quan small VLM; captures.json name_separation.quan",
+      "why": "Heard model string. Heard Quan was not equated to printed Qwen or Qwen3-VL. No capture named a package."
+    },
+    {
+      "name": "Qwen and Qwen3-VL",
+      "where": "intake entity e12 names_printed; scout.json queries Qwen small VLM video, Qwen3-VL video judge, site:github.com Qwen3-VL, and site:arxiv.org Qwen3-VL",
+      "why": "Printed spellings kept separate from heard Quan. No capture named this package."
+    },
+    {
+      "name": "the repo and harness",
+      "where": "intake entity e11 and e21 names_heard; scout.json query the repo harness video evaluation",
+      "why": "The recording says the repo is a harness and names no GitHub owner. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "character-ai/judgejudy and claude-agent-sdk-go",
+      "where": "intake entity e21 names_printed; captures.json note packet URLs including https://github.com/character-ai/judgejudy; hunts.repository.reason",
+      "why": "Packet-only repositories. They were not on the shortlist and were not fetched. No capture named these packages."
+    },
+    {
+      "name": "BERTScore and PESQ",
+      "where": "intake entity e25 names_printed",
+      "why": "Packet-only metrics. The recording does not say those names. No capture named a package."
+    }
+  ],
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/scout.json"
+  ],
+  "note": "captures.json captures is empty and fetched is empty. scout.json shortlist is empty. Tavily MCP returned HTTP 432 and no URL. No captured page named a package, so resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered.",
+  "transcript_text_copied": false
+}

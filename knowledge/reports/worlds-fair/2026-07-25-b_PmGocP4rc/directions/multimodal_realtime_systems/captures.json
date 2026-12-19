@@ -1,0 +1,130 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "category_code": "multimodal_realtime_systems",
+  "retrieved_at": "2026-12-19T04:36:44Z",
+  "question": "What do opened primary pages establish about multimodal video evaluation in b_PmGocP4rc: story, physics, character continuity, pacing, audio sync, Atmos for sound quality, key-frame timestamp sound-spike matching, and lip sync as unsolved, without equating heard Atmos to Dolby or heard VEO to a printed Veo product unless a captured page does so?",
+  "scout_path": "artifacts/runs/4f1166c0-9459-4e90-8c9b-1b8866f791dd/directions/multimodal_realtime_systems/scout.json",
+  "scout_sha256": "00dcfe48b66db3cec3e193ffc22818989bfea0e482a61b0fcec3058f11e269b2",
+  "scout_shortlist_empty": true,
+  "shortlist": [],
+  "url_returned": false,
+  "http_status": 432,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 46 queries. One HTTPS retry also returned HTTP 432. No URL was returned. This extractor fetched no URL, opened no packet URL, and did not search. Heard SeaDance was not equated to Seedance. Heard VEO was not equated to a printed Veo product. Heard Atmos was not equated to Dolby Atmos. Heard Quan was not equated to Qwen or Qwen3-VL. Heard Mayur was not equated to printed Maor Bril. Heard Character and heard Character AI were not equated to printed Character.ai. The August packet is a lead and is not evidence.",
+  "name_separation": {
+    "seadance": "Heard SeaDance and printed Seedance remain separate. No page was opened that could equate them.",
+    "veo": "Heard VEO and printed Veo remain separate. No page was opened that could equate them to a printed Veo product.",
+    "atmos": "Heard Atmos and printed Dolby Atmos remain separate. The recording does not say Dolby. No page was opened that could equate them.",
+    "quan": "Heard Quan and printed Qwen and Qwen3-VL remain separate. No page was opened that could equate them.",
+    "mayur": "Heard Mayur and printed Maor Bril remain separate. No page was opened that could equate them.",
+    "character": "Heard Character and heard Character AI remain separate from printed Character.ai. No page was opened that could equate them.",
+    "kling_sora": "Heard Kling and heard Sora remain heard model strings. No vendor URL was spoken, and no page was opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com video generation evaluation lip sync",
+        "site:github.com audio video sync evaluation",
+        "site:github.com character continuity video generation evaluation",
+        "site:github.com generated video physics evaluation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "reason": "Every repository query returned HTTP 432 and no URL. The recording names no GitHub owner. Packet repository URLs were not on the shortlist and were not fetched. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org generated video evaluation storytelling physics",
+        "site:arxiv.org lip sync evaluation generated video",
+        "site:arxiv.org audio visual synchronization video generation",
+        "site:arxiv.org character consistency video generation",
+        "multimodal video evaluation arxiv",
+        "site:arxiv.org video pacing evaluation",
+        "site:arxiv.org generated video physics benchmark"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "arxiv_id": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. Intake records that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Character AI video evaluation sound",
+        "Character video generation evaluation internal",
+        "Character.ai video evaluation",
+        "Atmos sound quality video evaluation",
+        "Atmos understandability sound quality generated video",
+        "Atmos correlation sound spike timestamp video"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every case-study query returned HTTP 432 and no URL. The recording describes an internal evaluation service and names no customer. Heard Character was not equated to printed Character.ai. Heard Atmos was not equated to Dolby Atmos. Packet URLs were not on the shortlist and were not fetched."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "b_PmGocP4rc Evaling Video Slop",
+        "AI Engineer World's Fair Evaling Video Slop",
+        "Evaling Video Slop Mayur Character",
+        "Evaling Video Slop Maor Bril Character.ai",
+        "small VLM video judge demonstration",
+        "generated video storytelling evaluation",
+        "generated video physics evaluation",
+        "character continuity generated video evaluation",
+        "video pacing evaluation generated clips",
+        "audio sync generated video evaluation",
+        "key frame timestamp sound spike matching video",
+        "lip sync unsolved generated video talking head",
+        "talking animation lip sync unsolved mouth movement speech",
+        "door slam audio sync generated video evaluation",
+        "multimodal video evaluation story physics audio sync"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube watch URL was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured. Heard names were not equated to printed catalog spellings."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is multimodal_realtime_systems. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query_count": 46,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "Atmos sound quality video evaluation",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "atmos_equated_to_dolby": false,
+    "veo_equated_to_printed_veo": false
+  }
+}
