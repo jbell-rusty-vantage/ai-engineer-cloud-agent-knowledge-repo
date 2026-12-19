@@ -1,0 +1,122 @@
+{
+  "video_id": "Sj46OWK8cxg",
+  "oldest_first_index": 80,
+  "published_on": "2023-06-21",
+  "published_on_basis": "datePublished and uploadDate are both 2023-06-21T08:17:20-07:00. That instant is 2023-06-21T15:17:20Z, so the UTC calendar date is also 2023-06-21. The visible Uploaded at line is 2023-06-21 and the visible Published at line is empty. JSON-LD uploadDate matches. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "The End Of The Internet As We Know It?",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "The End Of The Internet As We Know It?",
+  "channel": "Matthew Berman",
+  "length_visible": "06:49",
+  "duration_metadata": "PT6M50S",
+  "jsonld_duration": "PT410S",
+  "length_note": "Visible length is 06:49, which is 409 seconds. Metadata duration PT6M50S and JSON-LD PT410S are both 410 seconds.",
+  "category": "Science & Technology",
+  "views": "30274",
+  "likes": "1655",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-19, not a 2023 snapshot.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://www.cyberdemon.org/2023/06/14/reddit-moat.html"
+  ],
+  "description_note": "The description says the video explores the Reddit Meltdown that happened last week and how AI is changing the internet. It links Reddit is OpenAI's Moat at https://www.cyberdemon.org/2023/06/14/reddit-moat.html. It does not name Apollo, Twitter API pricing, Stack Overflow, Dimitri Mason, or Sam Altman.",
+  "queries": [
+    {
+      "query": "Reddit API pricing 2023 Apollo shutdown",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    },
+    {
+      "query": "Reddit API pricing announcement 2023 official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    },
+    {
+      "query": "Apollo Reddit app shutdown 20 million API",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    },
+    {
+      "query": "Twitter API paid pricing 2023 official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    },
+    {
+      "query": "Reddit is OpenAI's Moat Dimitri Mason cyberdemon",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "tavily_note": "Five Tavily searches returned HTTP 432. No snippet was used. The article URL came from the watch-page description. The Reddit, Apollo, and Twitter URLs were opened as primary pages for claims the caption states.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=Sj46OWK8cxg",
+      "final_url": "https://www.youtube.com/watch?v=Sj46OWK8cxg",
+      "role": "watch page",
+      "sha256": "8542f837a4d1f8b838d6c06acf1ad99378ad79ab2d924031118cfd7cfd1f624b",
+      "supports": ["c100", "c101", "c102", "c103", "c104", "c105", "c106", "c107"],
+      "contradicts": [],
+      "leaves_open": ["c197"]
+    },
+    {
+      "url": "https://www.cyberdemon.org/2023/06/14/reddit-moat.html",
+      "final_url": "https://www.cyberdemon.org/2023/06/14/reddit-moat.html",
+      "role": "article linked by the description",
+      "sha256": "589496329970fc7fedd69adef23bc04269c823e5729b97634d0410924c9766a5",
+      "supports": ["c120", "c121", "c122", "c123", "c124", "c125", "c126", "c127", "c128", "c129", "c130", "c131"],
+      "contradicts": ["c180", "c181", "c182", "c183", "c184"],
+      "leaves_open": ["c190", "c191", "c192", "c193"]
+    },
+    {
+      "url": "https://www.reddit.com/r/reddit/comments/145bram/addressing_the_community_about_changes_to_our_api/",
+      "final_url": null,
+      "role": "Reddit community post on API changes",
+      "error": "Firecrawl can't scrape this site because it is currently not supported.",
+      "supports": ["c140"],
+      "contradicts": [],
+      "leaves_open": ["c190", "c196"]
+    },
+    {
+      "url": "https://www.reddit.com/r/apolloapp/comments/144f6xm/apollo_will_close_down_on_june_30th_reddits_new/",
+      "final_url": null,
+      "role": "Apollo shutdown post",
+      "error": "Firecrawl can't scrape this site because it is currently not supported.",
+      "supports": ["c150"],
+      "contradicts": [],
+      "leaves_open": ["c191", "c196"]
+    },
+    {
+      "url": "https://developer.twitter.com/en/products/twitter-api",
+      "final_url": null,
+      "role": "Twitter API product page",
+      "error": "Firecrawl can't scrape this site because it is currently not supported.",
+      "supports": ["c155"],
+      "contradicts": [],
+      "leaves_open": ["c192", "c196"]
+    }
+  ],
+  "opens_not_taken": [
+    "https://www.theverge.com/2023/4/18/23688463/reddit-developer-api-terms-change-monetization-ai",
+    "https://blog.samaltman.com/a-new-team-at-reddit",
+    "https://www.semianalysis.com/p/google-we-have-no-moat-and-neither",
+    "https://stackoverflow.com/",
+    "a YouTube partner or creator-revenue page",
+    "an Elon Musk Twitter revenue-share post"
+  ],
+  "firecrawl_note": "Five Firecrawl opens. The watch page and the cyberdemon.org article loaded. The Reddit post, the Apollo post, and the Twitter API page each failed because Firecrawl does not support those sites. The Verge article, the Sam Altman Reddit post, the SemiAnalysis memo, Stack Overflow, a YouTube revenue page, and an Elon Musk post were not opened."
+}
