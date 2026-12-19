@@ -1,0 +1,100 @@
+{
+  "video_id": "An1Gnh6rlgE",
+  "oldest_first_index": 79,
+  "published_on": "2023-06-20",
+  "published_on_basis": "The watch-page scrape shows Uploaded at 2023-06-20. The visible Published at line is empty. The scrape HTML has no datePublished, uploadDate, or duration metadata. The scrape timezone field is America/New_York. published_on follows the visible Uploaded at date. Storage created_at was not used.",
+  "watch_title": "NEW WizardCoder 15b - The Best Open-Source Coding Model?",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "NEW WizardCoder 15b - The Best Open-Source Coding Model?",
+  "channel": "Matthew Berman",
+  "length_visible": "04:36",
+  "duration_metadata": null,
+  "length_note": "Visible length is 04:36. The scrape metadata has no duration or JSON-LD duration.",
+  "category": "Science & Technology",
+  "views": "34544",
+  "likes": "896",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-19, not a 2023 snapshot.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://huggingface.co/TheBloke/WizardCoder-15B-1.0-GPTQ",
+    "https://huggingface.co/WizardLM/WizardCoder-15B-V1.0",
+    "https://github.com/oobabooga/text-generation-webui/",
+    "https://www.youtube.com/watch?v=VPW6mVTTtTc"
+  ],
+  "description_note": "The description names WizardLM's WizardCoder, a coding assistant, completely open-source, and local install. It links TheBloke's Model, WizardCoder HF, TextGen WebUI, and How to Install TextGen as index 78. It does not link pythonprinciples.com, an arXiv page, or StarCoder.",
+  "queries": [
+    {
+      "query": "WizardCoder 15B WizardLM Evol-Instruct StarCoder",
+      "tool": "tavily_search",
+      "exit": null,
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": [
+    "TheBloke WizardCoder-15B-1.0-GPTQ Hugging Face",
+    "pythonprinciples Capital indexes thousands separator",
+    "WizardCoder arXiv 2306.08568 Evol-Instruct StarCoder",
+    "StarCoder 15B BigCode model card"
+  ],
+  "tavily_note": "The first Tavily search returned HTTP 432. Later searches were not sent. Remaining pages were opened from description links. pythonprinciples.com was opened from the caption name after the description did not link it.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=An1Gnh6rlgE",
+      "final_url": "https://www.youtube.com/watch?v=An1Gnh6rlgE",
+      "role": "watch page",
+      "sha256": "065abccea82cd0fe8e298db6c1743a693379b3d0aebd3e6e3b461610dda494d9",
+      "supports": ["c100", "c101", "c102", "c103", "c104", "c105", "c106", "c107", "c108"],
+      "contradicts": ["c180"],
+      "leaves_open": ["c190"]
+    },
+    {
+      "url": "https://huggingface.co/WizardLM/WizardCoder-15B-V1.0",
+      "final_url": "https://huggingface.co/WizardLMTeam/WizardCoder-15B-V1.0",
+      "role": "official WizardCoder model card linked by the description",
+      "supports": ["c120", "c121", "c122", "c123", "c124", "c125", "c126", "c127", "c128", "c129", "c130", "c131"],
+      "contradicts": ["c181", "c182", "c183"],
+      "leaves_open": ["c191", "c192"]
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/WizardCoder-15B-1.0-GPTQ",
+      "final_url": "https://huggingface.co/TheBloke/WizardCoder-15B-1.0-GPTQ",
+      "role": "TheBloke GPTQ card linked by the description",
+      "supports": ["c140", "c141", "c142", "c143", "c144", "c145", "c146", "c147"],
+      "contradicts": ["c184", "c185", "c186"],
+      "leaves_open": ["c193"]
+    },
+    {
+      "url": "https://pythonprinciples.com/challenges/",
+      "final_url": null,
+      "role": "challenge site named in the caption",
+      "error": "ERR_TUNNEL_CONNECTION_FAILED",
+      "supports": [],
+      "contradicts": [],
+      "leaves_open": ["c194"]
+    },
+    {
+      "url": "https://pythonprinciples.com/challenges/",
+      "final_url": null,
+      "role": "retry of the challenge site named in the caption",
+      "error": "ERR_TUNNEL_CONNECTION_FAILED",
+      "supports": [],
+      "contradicts": [],
+      "leaves_open": ["c194"]
+    }
+  ],
+  "opens_not_taken": [
+    "https://arxiv.org/abs/2306.08568",
+    "https://github.com/oobabooga/text-generation-webui/",
+    "https://www.youtube.com/watch?v=VPW6mVTTtTc",
+    "https://github.com/nlpxucan/WizardLM",
+    "https://huggingface.co/bigcode/starcoder"
+  ],
+  "firecrawl_note": "Five Firecrawl opens. The watch page, the WizardLM card, and the TheBloke GPTQ card loaded. Both pythonprinciples.com opens failed with ERR_TUNNEL_CONNECTION_FAILED. The arXiv paper, the TextGen repository, index 78, the WizardLM GitHub repo, and the StarCoder card were not opened."
+}
