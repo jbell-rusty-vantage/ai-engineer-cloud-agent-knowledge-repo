@@ -160,3 +160,4 @@
 | [matthew-berman/2026-12-19-H8Dx-iUY49s](matthew-berman/2026-12-19-H8Dx-iUY49s/) | `matthew-berman` | draft | 2026-12-19 | What H8Dx-iUY49s adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-25-hacEQHHhu2Q](worlds-fair/2026-07-25-hacEQHHhu2Q/) | `worlds-fair` | draft | 2026-12-19 | What the storage transcript, the YouTube page, the talk page, LiteRT-LM, FunctionGemma, Mobile Actions, FastVLM, and the Chrome AI docs establish about hacEQHHhu2Q |
 | [matthew-berman/2026-12-19-VPW6mVTTtTc](matthew-berman/2026-12-19-VPW6mVTTtTc/) | `matthew-berman` | draft | 2026-12-19 | What VPW6mVTTtTc adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-25-Ib5t2RLtxvM](worlds-fair/2026-07-25-Ib5t2RLtxvM/) | `worlds-fair` | draft | 2026-12-19 | What the storage transcript, the YouTube page, the talk page, Harbor, and Terminal-Bench establish about Ib5t2RLtxvM |

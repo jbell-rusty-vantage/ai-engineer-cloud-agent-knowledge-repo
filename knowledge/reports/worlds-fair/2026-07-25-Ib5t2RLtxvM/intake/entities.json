@@ -1,0 +1,253 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Rustem Feyzkhanov Snorkel AI",
+      "Snorkel AI official site snorkel.ai",
+      "Harbor agent benchmark format Terminal-Bench official"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "Rustem Feyzkhanov Snorkel AI",
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the first query and on two later queries. tvly was not on PATH. The HTTPS API returned HTTP 432 on the first query. No page was opened. Packet URLs were not opened. The YouTube page was not opened. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id. Packet Terminal-Bench paper URLs were not opened.",
+    "library": "The recording names no installable library. Harbor is named as a format.",
+    "repository": "The recording names no GitHub owner or repository. Packet Harbor and Terminal-Bench repository URLs were not opened."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Rustam"],
+      "names_printed": ["Rustem Feyzkhanov"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the speaker's name is Rustam and that he is leading the AI platform team at Snorkel. It does not say a surname. The catalog title and the August packet print Rustem Feyzkhanov. Those strings were not equated. The packet title Senior Engineering Manager of AI Platform was not heard. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "An unnamed introducer is thanked at the open. No name is given."
+    },
+    {
+      "id": "e3",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording refers to a previous speaker on simulation realism and later to previous speakers on a train-validation split. No names are given."
+    },
+    {
+      "id": "e4",
+      "kind": "organization",
+      "names_heard": ["Snorkel", "Snorkel AI"],
+      "names_printed": ["Snorkel AI", "Snorkel"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard employer. The recording says the speaker leads the AI platform team at Snorkel and later asks why Snorkel AI is giving the talk. The catalog title and organization cell print Snorkel AI. Earlier catalog cells print Snorkel and Snorkel AI. Packet URL https://snorkel.ai/ was not opened. Tavily returned HTTP 432. Snorkel AI is not a mega-company. AWS is not Amazon."
+    },
+    {
+      "id": "e5",
+      "kind": "organization",
+      "names_heard": ["AI platform team at Snorkel"],
+      "names_printed": ["AI Platform"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard division. The recording says the speaker is leading the AI platform team at Snorkel. The packet prints Senior Engineering Manager of AI Platform. Those strings were not equated. This is the division the talk is about."
+    },
+    {
+      "id": "e6",
+      "kind": "organization",
+      "names_heard": ["Arize", "a rise"],
+      "names_printed": ["Arize", "Arize AI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says experiments can be recorded with something like Arize, and later says observability traces using something like a rise. Those hearings were kept separate. Catalog cells print Arize, Arize AI, and Arize). Arize is a tool vendor named in the talk, not the employer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "organization",
+      "names_heard": ["the same team who maintains Terminal Bench"],
+      "names_printed": ["Laude Institute"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says Harbor format was done by the same team who maintains Terminal Bench. It does not say Laude Institute. The packet prints Laude Institute as Harbor and Terminal-Bench steward. Those strings were not equated. Packet URL https://www.laude.org/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Stanford University", "Stanford AI Lab"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only organization. The recording does not say Stanford. Packet about-page URL was not opened. Catalog cells Stanford and Stanford NLP are other speakers."
+    },
+    {
+      "id": "e9",
+      "kind": "product",
+      "names_heard": ["Harbor format"],
+      "names_printed": ["Harbor"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as one of the most popular benchmark-task formats, done by the same team who maintains Terminal Bench. The packet prints Harbor as a container harness. Packet URLs https://www.harborframework.com/ and GitHub Harbor repos were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e10",
+      "kind": "product",
+      "names_heard": ["instruction.md"],
+      "names_printed": ["instruction.md"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the markdown file the agent sees in Harbor format."
+    },
+    {
+      "id": "e11",
+      "kind": "product",
+      "names_heard": ["Dockerfile", "Docker Compose", "Docker"],
+      "names_printed": ["Docker", "Dockerfile"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the environment packaging in Harbor format. Docker Compose is named when there are multiple containers. The recording does not say a Docker Hub URL."
+    },
+    {
+      "id": "e12",
+      "kind": "product",
+      "names_heard": ["Arize"],
+      "names_printed": ["Arize"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a tool that can record experiments in the improvement loop. The later observability hearing is a rise and was not equated here."
+    },
+    {
+      "id": "e13",
+      "kind": "protocol",
+      "names_heard": ["MCP tools", "MCP"],
+      "names_printed": ["MCP"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as tools the agent uses in the task environment and as sidecar contents. The recording does not say Model Context Protocol."
+    },
+    {
+      "id": "e14",
+      "kind": "benchmark",
+      "names_heard": ["SweepBench"],
+      "names_printed": ["SweepBench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a public benchmark focused on fixing GitHub issues. Heard SweepBench was not equated to SWE-bench. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e15",
+      "kind": "benchmark",
+      "names_heard": ["TerminalBench", "Terminal Bench"],
+      "names_printed": ["TerminalBench", "Terminal-Bench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a public benchmark for an agent running in a terminal, and as the benchmark maintained by the same team who did Harbor format. Heard TerminalBench and Terminal Bench were not equated to printed Terminal-Bench. Packet URLs https://www.tbench.ai/ and Snorkel Terminal-Bench pages were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e16",
+      "kind": "benchmark",
+      "names_heard": ["Co- Bench"],
+      "names_printed": ["Co-Bench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a public benchmark focused on a computer use agent. Heard Co- Bench was not equated to printed Co-Bench or to OSWorld. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e17",
+      "kind": "benchmark",
+      "names_heard": ["private benchmark", "simulation benchmark"],
+      "names_printed": ["Private Benchmark Construction from Production Traces"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The talk's central artifact: a company benchmark built from production traces and run as offline simulation. The packet names this as a methodology. No public leaderboard URL is spoken."
+    },
+    {
+      "id": "e18",
+      "kind": "model",
+      "names_heard": ["small plan model", "large plan model"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named in the promised website example: simulation environments used to fine-tune a small plan model to match a large plan model on a specific task. No model card, vendor, or URL is spoken. Heard plan model was not equated to a printed planning-model name."
+    },
+    {
+      "id": "e19",
+      "kind": "model",
+      "names_heard": ["LLM"],
+      "names_printed": ["LLM"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "A simulated user is an LLM with its own prompt. LLM as a judge is a verifier option. No model version is named."
+    },
+    {
+      "id": "e20",
+      "kind": "case_study",
+      "names_heard": ["millions of agent simulations per month"],
+      "names_printed": ["Snorkel AI agent simulations"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Snorkel's own operating claim: they run millions of agent simulations per month and build environments at scale. No external customer is named."
+    },
+    {
+      "id": "e21",
+      "kind": "case_study",
+      "names_heard": ["fine-tune small plan model to match performance of large plan model"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The speaker says he will share a website link with an example of using simulation environments to fine-tune a small plan model to match a large plan model. No URL, customer, or model name is spoken."
+    },
+    {
+      "id": "e22",
+      "kind": "repository",
+      "names_heard": [],
+      "names_printed": ["laude-institute/harbor", "harbor-framework/benchmark-template", "harbor-framework/terminal-bench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only repositories. The recording names Harbor format and Terminal Bench and does not name a GitHub owner. Packet URLs were not opened."
+    },
+    {
+      "id": "e23",
+      "kind": "paper",
+      "names_heard": [],
+      "names_printed": ["Terminal-Bench ICLR 2026 paper"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only paper. The recording names no paper and no arXiv id. Packet paper URLs were not opened."
+    },
+    {
+      "id": "e24",
+      "kind": "product",
+      "names_heard": ["Oracle", "Oracle solution"],
+      "names_printed": ["Oracle solution"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the authored solution that checks a task is solvable. The recording does not say solve.sh."
+    },
+    {
+      "id": "e25",
+      "kind": "product",
+      "names_heard": ["data as a service"],
+      "names_printed": ["Expert Data-as-a-Service", "Snorkel Evaluate", "Snorkel Develop"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says Snorkel AI is a data as a service company that sells benchmarks. The packet prints product names Snorkel Evaluate, Expert Data-as-a-Service, and Snorkel Develop. Those printed product names were not heard. Packet product URLs were not opened."
+    }
+  ]
+}

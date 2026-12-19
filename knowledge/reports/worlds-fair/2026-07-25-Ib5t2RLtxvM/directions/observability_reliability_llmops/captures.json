@@ -1,0 +1,108 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "category_code": "observability_reliability_llmops",
+  "retrieved_at": "2026-12-19T03:39:34Z",
+  "question": "What do opened primary pages establish about the production loops in Ib5t2RLtxvM: observability traces expanding the benchmark, a simulation runner as a release gate, recording experiments with something like Arize, and the later hearing a rise, without equating a rise to Arize unless a captured page does so?",
+  "scout_path": "artifacts/runs/283d95cd-bfdb-4602-a902-69226bc4e08f/directions/observability_reliability_llmops/scout.json",
+  "scout_sha256": "b97835604b67a613f91b7a89240fcc0e24020f35225032a4b3caff5c7dd21241",
+  "scout_shortlist_empty": true,
+  "shortlist": [],
+  "url_returned": false,
+  "http_status": 432,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 18 queries. No URL was returned. This extractor fetched no URL, opened no packet URL, and did not search. Heard Arize was not equated to printed Arize AI. Heard a rise was not equated to Arize. Heard Snorkel was not equated to printed Snorkel AI. The August packet is a lead and is not evidence.",
+  "name_separation": {
+    "arize": "Heard Arize and printed Arize AI remain separate. No page was opened that could equate them.",
+    "a_rise": "Heard a rise remains separate from Arize. No page was opened that could equate them.",
+    "snorkel": "Heard Snorkel and heard Snorkel AI remain separate from any printed employer spelling. No page was opened that could settle the spelling."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Arize github repository LLM observability",
+        "Snorkel AI github repository agent simulation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "reason": "Both repository queries returned HTTP 432 and no URL. Packet repository URLs were not on the shortlist and were not fetched. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org agent traces observability benchmark expansion",
+        "arxiv agent simulation release gate production traces"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "arxiv_id": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "reason": "No arXiv MCP tool is connected. Both paper queries returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Arize record experiments LLM observability",
+        "a rise observability traces agent benchmark",
+        "Snorkel AI observability traces expanding private benchmark",
+        "Snorkel AI simulation runner release gate agent",
+        "Arize AI official site arize.com",
+        "Snorkel AI millions of agent simulations per month",
+        "Snorkel AI official site snorkel.ai",
+        "production observability traces expand private agent benchmark",
+        "\"a rise\" observability traces production agent"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every case-study query returned HTTP 432 and no URL. Observability traces expanding the benchmark, a simulation runner as a release gate, recording experiments with something like Arize, and the later hearing a rise have no opened page. Heard a rise was not equated to Arize. Packet URLs were not on the shortlist and were not fetched."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "agent simulation runner release gate LLMOps",
+        "Ib5t2RLtxvM From Agent Traces to Agent Simulations",
+        "recording experiments Arize agent improvement loop",
+        "Arize docs record experiments traces",
+        "youtube Ib5t2RLtxvM"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube watch URL was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is observability_reliability_llmops. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query_count": 18,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "a_rise_equated_to_arize": false
+  }
+}

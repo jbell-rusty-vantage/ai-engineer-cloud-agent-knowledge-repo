@@ -1,0 +1,229 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "category_code": "observability_reliability_llmops",
+  "question": "What do opened primary pages establish about the production loops in Ib5t2RLtxvM: observability traces expanding the benchmark, a simulation runner as a release gate, recording experiments with something like Arize, and the later hearing a rise, without equating a rise to Arize unless a captured page does so?",
+  "entity_ids": ["e4", "e6", "e12", "e17"],
+  "name_separation": {
+    "arize": "Heard Arize was searched as its own string. Printed Arize AI was searched as a separate official-site query. No Tavily result returned, so those strings were not equated by a search result.",
+    "a_rise": "Heard a rise was searched as its own string, separate from Arize. No Tavily result returned. No Tavily result printed both a rise and Arize, so those hearings were not equated.",
+    "snorkel": "Heard Snorkel and heard Snorkel AI are both in intake. Queries used the printed and later-heard string Snorkel AI. No Tavily result returned, so no page settled the employer spelling."
+  },
+  "queries": [
+    {
+      "query": "Arize record experiments LLM observability",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "note": "Heard Arize. Not combined with heard a rise."
+    },
+    {
+      "query": "a rise observability traces agent benchmark",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "note": "Heard a rise. Not equated to Arize."
+    },
+    {
+      "query": "Snorkel AI observability traces expanding private benchmark",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Snorkel AI simulation runner release gate agent",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Arize AI official site arize.com",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "note": "Printed Arize AI official-site lead. Heard Arize was not equated to printed Arize AI by a returned result."
+    },
+    {
+      "query": "Arize github repository LLM observability",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "note": "Heard Arize repository hunt. Heard a rise was not added to this query."
+    },
+    {
+      "query": "site:arxiv.org agent traces observability benchmark expansion",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "agent simulation runner release gate LLMOps",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Snorkel AI millions of agent simulations per month",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Ib5t2RLtxvM From Agent Traces to Agent Simulations",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Snorkel AI official site snorkel.ai",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "recording experiments Arize agent improvement loop",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "note": "Heard Arize experiment-recording hunt. Heard a rise was not added."
+    },
+    {
+      "query": "production observability traces expand private agent benchmark",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Arize docs record experiments traces",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "note": "Heard Arize docs hunt. Heard a rise was not added."
+    },
+    {
+      "query": "\"a rise\" observability traces production agent",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "note": "Heard a rise as a quoted phrase. Not equated to Arize."
+    },
+    {
+      "query": "youtube Ib5t2RLtxvM",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "arxiv agent simulation release gate production traces",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "Snorkel AI github repository agent simulation",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "urls_returned": []
+    }
+  ],
+  "query_count": 18,
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Arize github repository LLM observability",
+        "Snorkel AI github repository agent simulation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "reason": "Both repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org agent traces observability benchmark expansion",
+        "arxiv agent simulation release gate production traces"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Both paper queries returned HTTP 432 and no arXiv abs URL. Intake records that the recording names no paper and no arXiv id. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Arize record experiments LLM observability",
+        "a rise observability traces agent benchmark",
+        "Snorkel AI observability traces expanding private benchmark",
+        "Snorkel AI simulation runner release gate agent",
+        "Arize AI official site arize.com",
+        "Snorkel AI millions of agent simulations per month",
+        "Snorkel AI official site snorkel.ai",
+        "production observability traces expand private agent benchmark",
+        "\"a rise\" observability traces production agent"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every case-study query returned HTTP 432 and no URL. Observability traces expanding the benchmark, a simulation runner as a release gate, recording experiments with something like Arize, and the later hearing a rise have no Tavily URL. Heard a rise was not equated to Arize. Packet URLs were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "agent simulation runner release gate LLMOps",
+        "Ib5t2RLtxvM From Agent Traces to Agent Simulations",
+        "recording experiments Arize agent improvement loop",
+        "Arize docs record experiments traces",
+        "youtube Ib5t2RLtxvM"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube watch URL was not returned by Tavily and was not added."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 18,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; MCP tavily_search is connected",
+    "https_called": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_added": false,
+    "a_rise_equated_to_arize": false,
+    "note": "Every MCP tavily_search call returned HTTP 432, a plan usage limit. The shortlist is empty. No URL was invented. Heard a rise and heard Arize were searched as separate queries. No Tavily result printed both strings. Firecrawl was not called. No page was opened. No snippet was written."
+  }
+}

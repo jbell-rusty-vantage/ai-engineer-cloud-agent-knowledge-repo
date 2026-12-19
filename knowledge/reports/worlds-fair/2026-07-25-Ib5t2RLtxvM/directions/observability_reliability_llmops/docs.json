@@ -1,0 +1,58 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "category_code": "observability_reliability_llmops",
+  "run_id": "283d95cd-bfdb-4602-a902-69226bc4e08f",
+  "retrieved_at": "2026-12-19T03:39:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. This direction's captures named no package, library, or SDK. The extractor recorded an empty shortlist. captures.json captures is [].",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Arize",
+      "where": "scout.json queries Arize record experiments LLM observability, Arize github repository LLM observability, recording experiments Arize agent improvement loop, and Arize docs record experiments traces; captures.json name_separation.arize",
+      "why": "Heard product string in scout queries. Heard Arize was not equated to printed Arize AI. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "Arize AI",
+      "where": "scout.json query Arize AI official site arize.com; captures.json name_separation.arize",
+      "why": "Printed official-site lead in a scout query. Heard Arize was not equated to printed Arize AI. No captured page named a package."
+    },
+    {
+      "name": "a rise",
+      "where": "scout.json queries a rise observability traces agent benchmark and \"a rise\" observability traces production agent; captures.json name_separation.a_rise",
+      "why": "Heard phrase kept separate from Arize. Not equated to Arize. Not a package named by a capture."
+    },
+    {
+      "name": "Snorkel AI",
+      "where": "scout.json queries Snorkel AI observability traces expanding private benchmark, Snorkel AI simulation runner release gate agent, Snorkel AI millions of agent simulations per month, Snorkel AI official site snorkel.ai, and Snorkel AI github repository agent simulation; captures.json name_separation.snorkel",
+      "why": "Heard and printed employer strings in scout queries. No captured page settled the spelling or named a package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/observability_reliability_llmops/captures.json",
+    "directions/observability_reliability_llmops/scout.json"
+  ],
+  "note": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Arize, printed Arize AI, heard a rise, and Snorkel AI remain separate. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

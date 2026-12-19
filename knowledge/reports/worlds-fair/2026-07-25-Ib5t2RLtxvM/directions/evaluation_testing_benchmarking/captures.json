@@ -1,0 +1,128 @@
+{
+  "video_id": "Ib5t2RLtxvM",
+  "category_code": "evaluation_testing_benchmarking",
+  "retrieved_at": "2026-12-19T03:39:29Z",
+  "question": "What do opened primary pages establish about private agent benchmarks in Ib5t2RLtxvM: production traces rebuilt as offline simulations, Harbor format with instruction.md and Dockerfile or Docker Compose, Oracle solutions, multi-mode verifiers, public boards heard as SweepBench, TerminalBench or Terminal Bench, and Co- Bench, difficulty tags, CI for the benchmark, and an 80/20 train-validation split, without equating heard names to printed packet spellings unless a captured page does so?",
+  "scout_path": "artifacts/runs/283d95cd-bfdb-4602-a902-69226bc4e08f/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "cfdbcb9dffcbbcb99cbbbb7680aef9a386284fb0e75b85e0039adb278925f16e",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_query_count": 44,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "pdf_committed": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 44 queries and no URL. This extractor fetched no URL, opened no packet URL, and did not search. Packet URLs named in scout.json, including harborframework.com, laude-institute/harbor, harbor-framework/terminal-bench, tbench.ai, and snorkel.ai pages, were leads only and were not fetched. Heard names and printed packet spellings stay separate. No page was opened that could equate them. The August packet is a lead and is not evidence.",
+  "name_separation": {
+    "rustam": "Heard Rustam was not equated to printed Rustem Feyzkhanov. No page was opened that could equate them.",
+    "snorkel": "Heard Snorkel and heard Snorkel AI were not rewritten as one printed company string. No page was opened that could equate them.",
+    "sweepbench": "Heard SweepBench was not equated to SWE-bench. No page was opened that could equate them.",
+    "terminal_bench": "Heard TerminalBench and Terminal Bench were not equated to printed Terminal-Bench. No page was opened that could equate them.",
+    "co_bench": "Heard Co- Bench was not equated to printed Co-Bench or to OSWorld. No page was opened that could equate them.",
+    "harbor_format": "Heard Harbor format was not equated to a Laude Institute repository. No page was opened that could equate them.",
+    "terminal_bench_team": "The recording says the same team who maintains Terminal Bench. That hearing was not equated to printed Laude Institute. No page was opened that could equate them."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com Harbor format instruction.md Oracle",
+        "harbor-framework terminal-bench GitHub",
+        "laude-institute harbor GitHub",
+        "site:github.com SweepBench",
+        "site:github.com TerminalBench",
+        "site:github.com Terminal Bench",
+        "site:github.com Terminal-Bench",
+        "site:github.com Co- Bench",
+        "site:github.com Co-Bench"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every repository query returned HTTP 432 and no URL. Packet repositories laude-institute/harbor, harbor-framework/benchmark-template, and harbor-framework/terminal-bench were not on the shortlist and were not fetched. No README or example path was captured. Heard Harbor format was not equated to a Laude Institute repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org Terminal Bench agent benchmark",
+        "site:arxiv.org Terminal-Bench",
+        "Terminal-Bench ICLR 2026 arxiv",
+        "site:arxiv.org SweepBench",
+        "site:arxiv.org Co- Bench",
+        "site:arxiv.org Co-Bench",
+        "site:arxiv.org Harbor format agent benchmark"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. Packet Terminal-Bench ICLR 2026 paper URLs were not on the shortlist and were not fetched. Heard Terminal Bench was not equated to printed Terminal-Bench."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Snorkel AI millions of agent simulations per month",
+        "Snorkel AI private benchmark production traces",
+        "Snorkel AI enterprise environments agent simulations case study",
+        "Private Benchmark Construction from Production Traces Snorkel",
+        "private agent benchmark production traces offline simulation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every case-study query returned HTTP 432 and no URL. Packet snorkel.ai methodology URLs were not on the shortlist and were not fetched. No named deployment, customer, or internal system page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "From Agent Traces to Agent Simulations Ib5t2RLtxvM",
+        "ai.engineer talks Ib5t2RLtxvM From Agent Traces to Agent Simulations",
+        "Harbor format instruction.md Dockerfile Docker Compose",
+        "Harbor format Docker Compose agent benchmark environment",
+        "Oracle solution Harbor format agent benchmark verifiers",
+        "agent benchmark CI pipeline simple medium hard difficulty tags",
+        "agent benchmark 80/20 train validation split"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. Packet harborframework.com and talk-page URLs were not on the shortlist and were not fetched. No notebook, runnable example, or repository walk-through was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "cli": "not invoked; tvly was not on PATH",
+    "query_count": 44,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}
