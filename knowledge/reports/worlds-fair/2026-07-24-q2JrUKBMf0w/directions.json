@@ -1,0 +1,35 @@
+{
+  "video_id": "q2JrUKBMf0w",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "evaluation_testing_benchmarking",
+  "dropped": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "reason": "The recording does not name a platform, SDK, or AX. Packet Arize AX is a lead, not a spoken platform frame."
+    }
+  ],
+  "application_domain_facets": [
+    "developer_platforms",
+    "general_purpose"
+  ],
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do primary sources establish about deterministic evals, LLM as a judge, and agent as a judge in this talk, keeping heard Aparna and Arize separate from printed Aparna Dhinakaran and Arize AI?",
+      "entity_ids": ["e1", "e6", "e7", "e19", "e20", "e24", "e26"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do primary sources establish about evals on traces, Signal reading traces, and the PR-and-fix loop this talk describes?",
+      "entity_ids": ["e18", "e25", "e17"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, framework, and tools does this talk describe for agent as a judge and for Signal as a long-running agent, naming the employer division and keeping heard Alex separate from printed Alyx?",
+      "entity_ids": ["e17", "e18", "e20", "e24", "e25"],
+      "depends_on": []
+    }
+  ]
+}

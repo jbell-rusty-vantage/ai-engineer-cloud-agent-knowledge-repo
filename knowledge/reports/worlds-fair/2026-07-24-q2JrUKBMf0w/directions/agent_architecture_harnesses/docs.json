@@ -1,0 +1,73 @@
+{
+  "video_id": "q2JrUKBMf0w",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "01a04e16-b17a-4716-a232-3c6d7962a92f",
+  "retrieved_at": "2026-12-19T08:40:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. captures.json records captures [], fetched [], capture_count 0, scout_shortlist [], and scout_shortlist_empty true after Tavily HTTP 432. orchestration.framework.named_framework is null. No opened page named a package, library, or SDK. No library was discovered.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Signal",
+      "where": "captures.json orchestration.framework; scout.json orchestration.framework named_framework null; scout.json queries Arize Signal long-running agent framework and Arize Signal official docs",
+      "why": "Heard long-running agent string. named_framework is null. No capture named an installable Signal package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "agent as a judge",
+      "where": "captures.json name_separation.heard_agent_as_a_judge_not_equated_to_printed_agent_as_a_judge_hyphenated; scout.json queries agent as a judge Arize and agent-as-a-judge Arize AI",
+      "why": "Heard evaluation-strategy string. Heard agent as a judge was not equated to printed agent-as-a-judge. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "Arize / Arize AI",
+      "where": "captures.json division and name_separation.heard_arize_not_equated_to_printed_arize_ai; scout.json name_separation",
+      "why": "Heard employer string kept separate from printed catalog organization cell Arize AI. Not a package, library, or SDK."
+    },
+    {
+      "name": "Alex / Alyx",
+      "where": "captures.json name_separation.heard_alex_not_equated_to_printed_alyx; scout.json queries Alex in-product agent Arize and Alyx Arize AI agent",
+      "why": "Heard Alex and printed Alyx remain separate in-product agent strings. The recording does not say Alyx. Not a package, library, or SDK."
+    },
+    {
+      "name": "Arize AX, Phoenix, and OpenInference",
+      "where": "captures.json name_separation.packet_arize_ax_not_spoken; scout.json name_separation.packet_arize_ax_not_spoken",
+      "why": "Packet names. The recording does not say Arize AX, AX, Phoenix, or OpenInference. Packet URLs were not opened. No capture named these packages."
+    },
+    {
+      "name": "Dynatrace",
+      "where": "captures.json name_separation.dynatrace_not_arize; scout.json name_separation.dynatrace_not_arize",
+      "why": "Packet parent string. The recording does not say Dynatrace. Dynatrace is not Arize. Not a package, library, or SDK."
+    },
+    {
+      "name": "traces and pull request",
+      "where": "captures.json orchestration.tools; scout.json query Arize Signal tools traces pull request",
+      "why": "Heard tools-hunt strings. The tools capture opened no page. No capture named a package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/scout.json"
+  ],
+  "note": "captures.json captures is empty and fetched is empty. scout.json shortlist is empty. Tavily MCP returned HTTP 432 and no URL. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Arize was not equated to printed Arize AI. Heard Alex was not equated to printed Alyx. Packet Arize AX, Phoenix, and OpenInference were not treated as spoken tools. Packet URLs were not opened.",
+  "transcript_text_copied": false
+}

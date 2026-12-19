@@ -1,0 +1,938 @@
+{
+  "video_id": "q2JrUKBMf0w",
+  "run_id": "01a04e16-b17a-4716-a232-3c6d7962a92f",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do primary sources establish about deterministic evals, LLM as a judge, and agent as a judge in this talk, keeping heard Aparna and Arize separate from printed Aparna Dhinakaran and Arize AI?",
+  "entity_ids": [
+    "e1",
+    "e6",
+    "e7",
+    "e19",
+    "e20",
+    "e24",
+    "e26"
+  ],
+  "do_not_equate": [
+    "Heard Aparna was not equated to printed Aparna Dhinakaran. Those strings were searched as separate queries.",
+    "Heard Arize was not equated to printed Arize AI. Those strings were searched as separate queries.",
+    "Printed catalog title organization Arize AI was not used to rewrite heard Arize.",
+    "Heard LLM as a judge and heard classical LLM as a judge evals were not equated to printed LLM as a Judge or printed LLM-as-a-judge. Those strings were searched as separate queries.",
+    "Heard agent as a judge and heard Agent as a judge were not equated to printed Agent as a Judge or printed agent-as-a-judge. Those strings were searched as separate queries.",
+    "Heard Alex was not equated to printed Alyx. Alyx was not searched in this direction.",
+    "Heard Term Bench was not equated to printed Terminal-Bench. Terminal-Bench was not searched in this direction.",
+    "Heard founders was not equated to printed co-founder.",
+    "Heard 100 million evals every month, 12 different eval jobs, and 3,800 different evaluators were searched separately from printed 100 million evals, 12 eval jobs, and 3,800 evaluators.",
+    "No Tavily result used both a heard string and a printed spelling, because no Tavily result arrived.",
+    "Packet URLs, including https://arize.com/, https://arize.com/about/, https://arize.com/blog/agent-as-a-judge-agentic-evaluation, https://arize.com/products/ax, https://arize.com/nvidia-gtc-2025, and the LinkedIn Signal announcement URL, were leads only. Tavily returned no URL, so those strings were not shortlisted.",
+    "Dynatrace is not Arize. The recording does not say Dynatrace. Dynatrace was not searched as this direction's employer."
+  ],
+  "tavily": {
+    "succeeded": false,
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query_count": 61,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_count": 61,
+    "https_attempt_count": 62,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "urls_returned": 0,
+    "firecrawl_called": false,
+    "context7_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "raw_dir": "artifacts/runs/01a04e16-b17a-4716-a232-3c6d7962a92f/directions/evaluation_testing_benchmarking/tavily/",
+    "note": "Every MCP tavily_search query returned HTTP 432. HTTPS api.tavily.com/search was then called for every query and also returned HTTP 432. Query 1 was HTTPS-retried twice; both retries returned 432. TAVILY_API_KEY was set; the key was not printed. tvly was not on PATH and was not installed. No snippet arrived. No page was opened. Firecrawl was not used. Context7 was not used. Packet URLs were not opened and were not added. No URL was invented. Heard Aparna was not equated to printed Aparna Dhinakaran. Heard Arize was not equated to printed Arize AI."
+  },
+  "queries": [
+    {
+      "query": "Aparna Arize deterministic evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration",
+        "case_study"
+      ],
+      "note": "Heard Aparna and heard Arize. Not equated to printed Aparna Dhinakaran or printed Arize AI.",
+      "urls": []
+    },
+    {
+      "query": "Aparna Dhinakaran Arize AI deterministic evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration",
+        "case_study"
+      ],
+      "note": "Printed Aparna Dhinakaran and printed Arize AI. Not equated to heard Aparna or heard Arize.",
+      "urls": []
+    },
+    {
+      "query": "Aparna Arize LLM as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Heard Aparna, heard Arize, and heard LLM as a judge. Not equated to printed spellings.",
+      "urls": []
+    },
+    {
+      "query": "Aparna Dhinakaran LLM as a Judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Printed Aparna Dhinakaran and printed LLM as a Judge. Not equated to heard Aparna or heard LLM as a judge.",
+      "urls": []
+    },
+    {
+      "query": "Aparna Arize agent as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Heard Aparna, heard Arize, and heard agent as a judge. Not equated to printed spellings.",
+      "urls": []
+    },
+    {
+      "query": "Aparna Dhinakaran Agent as a Judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Printed Aparna Dhinakaran and printed Agent as a Judge. Not equated to heard Aparna or heard agent as a judge.",
+      "urls": []
+    },
+    {
+      "query": "Arize LLM as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository",
+        "paper",
+        "demonstration"
+      ],
+      "note": "Heard Arize and heard LLM as a judge. Not equated to printed Arize AI or printed LLM-as-a-judge.",
+      "urls": []
+    },
+    {
+      "query": "Arize AI LLM-as-a-judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository",
+        "paper",
+        "demonstration"
+      ],
+      "note": "Printed Arize AI and printed LLM-as-a-judge. Not equated to heard Arize or heard LLM as a judge.",
+      "urls": []
+    },
+    {
+      "query": "Arize agent as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository",
+        "paper",
+        "demonstration"
+      ],
+      "note": "Heard Arize and heard agent as a judge. Not equated to printed Arize AI or printed agent-as-a-judge.",
+      "urls": []
+    },
+    {
+      "query": "Arize AI agent-as-a-judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository",
+        "paper",
+        "demonstration"
+      ],
+      "note": "Printed Arize AI and printed agent-as-a-judge. Not equated to heard Arize or heard agent as a judge.",
+      "urls": []
+    },
+    {
+      "query": "LLM as a judge fixed rubric",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Heard LLM as a judge. Not equated to printed LLM as a Judge or printed LLM-as-a-judge.",
+      "urls": []
+    },
+    {
+      "query": "LLM-as-a-judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "repository"
+      ],
+      "note": "Printed packet form LLM-as-a-judge. Not equated to heard LLM as a judge.",
+      "urls": []
+    },
+    {
+      "query": "classical LLM as a judge evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "case_study"
+      ],
+      "note": "Heard classical LLM as a judge evals. Not rewritten as a printed hyphenated form.",
+      "urls": []
+    },
+    {
+      "query": "agent as a judge adaptive dynamic analysis",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Heard agent as a judge. Not equated to printed Agent as a Judge or printed agent-as-a-judge.",
+      "urls": []
+    },
+    {
+      "query": "Agent as a Judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Printed catalog form Agent as a Judge. Not equated to heard agent as a judge.",
+      "urls": []
+    },
+    {
+      "query": "agent-as-a-judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "repository"
+      ],
+      "note": "Printed packet form agent-as-a-judge. Not equated to heard agent as a judge.",
+      "urls": []
+    },
+    {
+      "query": "deterministic evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Heard deterministic evals.",
+      "urls": []
+    },
+    {
+      "query": "classic evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration"
+      ],
+      "note": "Heard classic evals.",
+      "urls": []
+    },
+    {
+      "query": "The Future of Evals From LLM as a Judge to Agent as a Judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration"
+      ],
+      "note": "Printed catalog title without the speaker or organization. Printed LLM as a Judge and Agent as a Judge were not equated to the hearings.",
+      "urls": []
+    },
+    {
+      "query": "q2JrUKBMf0w",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration"
+      ],
+      "note": "Video id hunt. No YouTube capture exists in this run.",
+      "urls": []
+    },
+    {
+      "query": "youtube q2JrUKBMf0w",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration"
+      ],
+      "note": "YouTube hunt for this video id. No page was opened.",
+      "urls": []
+    },
+    {
+      "query": "Alex Arize forgot context loops",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Heard Alex and heard Arize. Heard Alex was not equated to printed Alyx.",
+      "urls": []
+    },
+    {
+      "query": "Arize Alex different trajectory",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Heard Arize and heard Alex. Heard Alex was not equated to printed Alyx.",
+      "urls": []
+    },
+    {
+      "query": "100 million evals every month",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Heard quantitative claim. Not rewritten as printed 100 million evals.",
+      "urls": []
+    },
+    {
+      "query": "Arize 100 million evals every month",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Heard Arize with the heard monthly figure. Not equated to printed Arize AI.",
+      "urls": []
+    },
+    {
+      "query": "Arize AI 100 million evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Printed Arize AI with printed 100 million evals. Not equated to heard Arize.",
+      "urls": []
+    },
+    {
+      "query": "12 different eval jobs",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Heard quantitative claim. Not rewritten as printed 12 eval jobs.",
+      "urls": []
+    },
+    {
+      "query": "3,800 different evaluators",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Heard quantitative claim. Not rewritten as printed 3,800 evaluators.",
+      "urls": []
+    },
+    {
+      "query": "12 eval jobs",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Printed quantitative form. Not equated to heard 12 different eval jobs.",
+      "urls": []
+    },
+    {
+      "query": "3,800 evaluators",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Printed quantitative form. Not equated to heard 3,800 different evaluators.",
+      "urls": []
+    },
+    {
+      "query": "site:github.com Arize LLM as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository"
+      ],
+      "note": "Heard Arize and heard LLM as a judge repository hunt.",
+      "urls": []
+    },
+    {
+      "query": "site:github.com Arize AI agent-as-a-judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository"
+      ],
+      "note": "Printed Arize AI and printed agent-as-a-judge repository hunt.",
+      "urls": []
+    },
+    {
+      "query": "site:github.com agent as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository"
+      ],
+      "note": "Heard agent as a judge repository hunt.",
+      "urls": []
+    },
+    {
+      "query": "site:github.com Aparna Dhinakaran",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository"
+      ],
+      "note": "Printed Aparna Dhinakaran repository hunt. Not equated to heard Aparna.",
+      "urls": []
+    },
+    {
+      "query": "site:github.com Aparna Arize",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository"
+      ],
+      "note": "Heard Aparna and heard Arize repository hunt. Not equated to printed names.",
+      "urls": []
+    },
+    {
+      "query": "site:github.com LLM as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository"
+      ],
+      "note": "Heard LLM as a judge repository hunt.",
+      "urls": []
+    },
+    {
+      "query": "site:github.com LLM-as-a-judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository"
+      ],
+      "note": "Printed LLM-as-a-judge repository hunt.",
+      "urls": []
+    },
+    {
+      "query": "site:arxiv.org LLM as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Heard LLM as a judge paper hunt. arxiv.org searched through Tavily.",
+      "urls": []
+    },
+    {
+      "query": "site:arxiv.org LLM-as-a-judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Printed LLM-as-a-judge paper hunt. arxiv.org searched through Tavily.",
+      "urls": []
+    },
+    {
+      "query": "site:arxiv.org agent as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Heard agent as a judge paper hunt. arxiv.org searched through Tavily.",
+      "urls": []
+    },
+    {
+      "query": "site:arxiv.org agent-as-a-judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Printed agent-as-a-judge paper hunt. arxiv.org searched through Tavily.",
+      "urls": []
+    },
+    {
+      "query": "site:arxiv.org Aparna Dhinakaran",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Printed Aparna Dhinakaran paper hunt. Not equated to heard Aparna.",
+      "urls": []
+    },
+    {
+      "query": "site:arxiv.org Aparna Arize evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Heard Aparna and heard Arize paper hunt. Not equated to printed names.",
+      "urls": []
+    },
+    {
+      "query": "LLM as a judge arxiv",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Heard LLM as a judge plus arxiv. No arXiv MCP tool was connected.",
+      "urls": []
+    },
+    {
+      "query": "agent as a judge arxiv",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Heard agent as a judge plus arxiv. No arXiv MCP tool was connected.",
+      "urls": []
+    },
+    {
+      "query": "Arize Alex evals case study",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Heard Arize and heard Alex case-study hunt. Heard Alex was not equated to printed Alyx.",
+      "urls": []
+    },
+    {
+      "query": "Arize AI evaluation case study",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Printed Arize AI case-study hunt. Not equated to heard Arize.",
+      "urls": []
+    },
+    {
+      "query": "Arize agent as a judge demo",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration"
+      ],
+      "note": "Heard Arize and heard agent as a judge demonstration hunt.",
+      "urls": []
+    },
+    {
+      "query": "Arize AI Agent as a Judge demonstration",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration"
+      ],
+      "note": "Printed Arize AI and printed Agent as a Judge demonstration hunt.",
+      "urls": []
+    },
+    {
+      "query": "Where agent evals are going Agent-as-a-Judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration",
+        "case_study"
+      ],
+      "note": "Packet title lead searched as a query. The packet URL was not opened and was not shortlisted.",
+      "urls": []
+    },
+    {
+      "query": "Arize official site",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration",
+        "case_study"
+      ],
+      "note": "Heard Arize official-site hunt. Not equated to printed Arize AI.",
+      "urls": []
+    },
+    {
+      "query": "Arize AI official site",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration",
+        "case_study"
+      ],
+      "note": "Printed Arize AI official-site hunt. Not equated to heard Arize.",
+      "urls": []
+    },
+    {
+      "query": "LLM as a Judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Printed catalog form LLM as a Judge. Not equated to heard LLM as a judge.",
+      "urls": []
+    },
+    {
+      "query": "Aparna founders Arize evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration",
+        "case_study"
+      ],
+      "note": "Heard Aparna, heard founders, and heard Arize. Heard founders was not equated to printed co-founder.",
+      "urls": []
+    },
+    {
+      "query": "Agent as a judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper",
+        "demonstration"
+      ],
+      "note": "Heard Agent as a judge. Not equated to printed Agent as a Judge.",
+      "urls": []
+    },
+    {
+      "query": "q2JrUKBMf0w evals demonstration",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration"
+      ],
+      "note": "Video-id demonstration hunt.",
+      "urls": []
+    },
+    {
+      "query": "Arize deterministic evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration",
+        "case_study"
+      ],
+      "note": "Heard Arize deterministic-evals hunt. Not equated to printed Arize AI.",
+      "urls": []
+    },
+    {
+      "query": "Arize AI deterministic evals",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "demonstration",
+        "case_study"
+      ],
+      "note": "Printed Arize AI deterministic-evals hunt. Not equated to heard Arize.",
+      "urls": []
+    },
+    {
+      "query": "site:github.com Agent as a Judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "repository"
+      ],
+      "note": "Printed Agent as a Judge repository hunt.",
+      "urls": []
+    },
+    {
+      "query": "site:arxiv.org Agent as a Judge",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "paper"
+      ],
+      "note": "Printed Agent as a Judge paper hunt. arxiv.org searched through Tavily.",
+      "urls": []
+    },
+    {
+      "query": "Arize evals on traces case study",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": [
+        "case_study"
+      ],
+      "note": "Heard Arize evals-on-traces case-study hunt. Trace operations belong mainly to another direction; this query stayed on the eval-method case.",
+      "urls": []
+    }
+  ],
+  "shortlist": [],
+  "not_shortlisted": [
+    {
+      "url": "https://arize.com/",
+      "reason": "Packet homepage lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/about/",
+      "reason": "Packet about-page lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/blog/agent-as-a-judge-agentic-evaluation",
+      "reason": "Packet agent-as-a-judge blog lead. Printed agent-as-a-judge was not equated to heard agent as a judge. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/products/ax",
+      "reason": "Packet Arize AX lead. The recording does not say Arize AX. Outside this direction's spoken eval methods. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/nvidia-gtc-2025",
+      "reason": "Packet Signal product lead. Signal belongs mainly to other directions. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/arizeai_what-if-your-agents-got-better-every-time-activity-7488279411096723456-xxGE",
+      "reason": "Packet Signal launch lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=q2JrUKBMf0w",
+      "reason": "No YouTube capture was saved in this run. Tavily did not return this URL. Not invented onto the shortlist."
+    }
+  ],
+  "hunt": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Arize LLM as a judge",
+        "Arize AI LLM-as-a-judge",
+        "Arize agent as a judge",
+        "Arize AI agent-as-a-judge",
+        "LLM-as-a-judge",
+        "agent-as-a-judge",
+        "site:github.com Arize LLM as a judge",
+        "site:github.com Arize AI agent-as-a-judge",
+        "site:github.com agent as a judge",
+        "site:github.com Aparna Dhinakaran",
+        "site:github.com Aparna Arize",
+        "site:github.com LLM as a judge",
+        "site:github.com LLM-as-a-judge",
+        "site:github.com Agent as a Judge"
+      ],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "note": "Repository queries returned HTTP 432 on MCP and HTTPS and no URL. Intake recorded that the recording names no GitHub owner or repository. Heard Arize was not equated to printed Arize AI. Heard LLM as a judge was not equated to printed LLM-as-a-judge. Heard agent as a judge was not equated to printed agent-as-a-judge. Packet repository URLs were not returned and were not shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "queries": [
+        "Aparna Arize LLM as a judge",
+        "Aparna Dhinakaran LLM as a Judge",
+        "Aparna Arize agent as a judge",
+        "Aparna Dhinakaran Agent as a Judge",
+        "Arize LLM as a judge",
+        "Arize AI LLM-as-a-judge",
+        "Arize agent as a judge",
+        "Arize AI agent-as-a-judge",
+        "LLM as a judge fixed rubric",
+        "LLM-as-a-judge",
+        "classical LLM as a judge evals",
+        "agent as a judge adaptive dynamic analysis",
+        "Agent as a Judge",
+        "agent-as-a-judge",
+        "deterministic evals",
+        "site:arxiv.org LLM as a judge",
+        "site:arxiv.org LLM-as-a-judge",
+        "site:arxiv.org agent as a judge",
+        "site:arxiv.org agent-as-a-judge",
+        "site:arxiv.org Aparna Dhinakaran",
+        "site:arxiv.org Aparna Arize evals",
+        "LLM as a judge arxiv",
+        "agent as a judge arxiv",
+        "LLM as a Judge",
+        "Agent as a judge",
+        "site:arxiv.org Agent as a Judge"
+      ],
+      "note": "Paper queries returned HTTP 432 on MCP and HTTPS and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. arxiv.org was searched through Tavily. Context7 was not used as a paper source. Firecrawl was not used. Heard LLM as a judge was not equated to printed LLM-as-a-judge. Heard agent as a judge was not equated to printed agent-as-a-judge."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Aparna Arize deterministic evals",
+        "Aparna Dhinakaran Arize AI deterministic evals",
+        "classical LLM as a judge evals",
+        "Alex Arize forgot context loops",
+        "Arize Alex different trajectory",
+        "100 million evals every month",
+        "Arize 100 million evals every month",
+        "Arize AI 100 million evals",
+        "12 different eval jobs",
+        "3,800 different evaluators",
+        "12 eval jobs",
+        "3,800 evaluators",
+        "Arize Alex evals case study",
+        "Arize AI evaluation case study",
+        "Where agent evals are going Agent-as-a-Judge",
+        "Arize official site",
+        "Arize AI official site",
+        "Aparna founders Arize evals",
+        "Arize deterministic evals",
+        "Arize AI deterministic evals",
+        "Arize evals on traces case study"
+      ],
+      "note": "Case-study queries returned HTTP 432 on MCP and HTTPS and no URL. The recording describes heard Alex forgetting context, missing completion, and sticking in loops, and classical LLM as a judge evals missing those failures. Heard Alex was not equated to printed Alyx. Heard quantitative claims were searched separately from printed figures. Packet case-study URLs were not returned and were not shortlisted."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Aparna Arize deterministic evals",
+        "Aparna Dhinakaran Arize AI deterministic evals",
+        "Aparna Arize LLM as a judge",
+        "Aparna Dhinakaran LLM as a Judge",
+        "Aparna Arize agent as a judge",
+        "Aparna Dhinakaran Agent as a Judge",
+        "Arize LLM as a judge",
+        "Arize AI LLM-as-a-judge",
+        "Arize agent as a judge",
+        "Arize AI agent-as-a-judge",
+        "LLM as a judge fixed rubric",
+        "agent as a judge adaptive dynamic analysis",
+        "Agent as a Judge",
+        "deterministic evals",
+        "classic evals",
+        "The Future of Evals From LLM as a Judge to Agent as a Judge",
+        "q2JrUKBMf0w",
+        "youtube q2JrUKBMf0w",
+        "Arize agent as a judge demo",
+        "Arize AI Agent as a Judge demonstration",
+        "Where agent evals are going Agent-as-a-Judge",
+        "Arize official site",
+        "Arize AI official site",
+        "LLM as a Judge",
+        "Aparna founders Arize evals",
+        "Agent as a judge",
+        "q2JrUKBMf0w evals demonstration",
+        "Arize deterministic evals",
+        "Arize AI deterministic evals"
+      ],
+      "note": "Demonstration queries returned HTTP 432 on MCP and HTTPS and no URL. No YouTube capture exists in this run. The YouTube URL was not invented onto the shortlist. Packet demo and blog URLs were not returned and were not shortlisted."
+    }
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "No repository URL was returned. See hunt.repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "note": "No arXiv abstract URL was returned. See hunt.paper."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "No case-study URL was returned. See hunt.case_study."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "note": "No demonstration URL was returned. See hunt.demonstration."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "query_count": 61,
+  "url_count": 0,
+  "note": "MCP tavily_search returned HTTP 432 on every query. HTTPS api.tavily.com/search returned HTTP 432 on every query. No Tavily URL was returned. The shortlist is empty. Heard Aparna, heard Arize, heard LLM as a judge, and heard agent as a judge were searched separately from printed Aparna Dhinakaran, printed Arize AI, printed LLM as a Judge, printed LLM-as-a-judge, printed Agent as a Judge, and printed agent-as-a-judge. Heard Alex was not equated to printed Alyx. Heard Term Bench was not equated to printed Terminal-Bench. Packet URLs stayed leads. Firecrawl was not used. Context7 was not used. No snippet was written. No transcript text is in this file."
+}
