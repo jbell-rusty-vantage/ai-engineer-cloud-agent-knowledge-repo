@@ -1,0 +1,110 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "coding_agents_software_engineering",
+  "retrieved_at": "2026-12-19T01:38:54Z",
+  "scout_path": "artifacts/runs/0121bd1e-06a9-49d8-b363-bb811a378baa/directions/coding_agents_software_engineering/scout.json",
+  "scout_shortlist_empty": true,
+  "shortlist": [],
+  "url_returned": false,
+  "http_status": 432,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "pdf_committed": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search and the Tavily HTTPS API returned HTTP 432 on all 21 unique queries. No URL was returned. This extractor fetched no URL, opened no packet URL, and did not search. Spoken AST grep was not equated to printed ast-grep. Spoken Effect was not equated to printed Effect-TS or Effect TypeScript. Heard Human Layer was not equated to printed HumanLayer. Heard Claude code was not equated to printed Claude Code. The August packet is a lead and is not evidence.",
+  "name_separation": {
+    "ast_grep": "Spoken AST grep and printed ast-grep remain separate. No page was opened that could equate them.",
+    "effect": "Spoken Effect and printed Effect-TS and Effect TypeScript remain separate. No page was opened that could equate them.",
+    "human_layer": "Heard Human Layer and printed HumanLayer remain separate. No page was opened that could equate them.",
+    "claude": "Heard Claude code and printed Claude Code remain separate. No page was opened that could equate them."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Human Layer github repository RPC Effect",
+        "AST grep github repository language-agnostic sensor",
+        "ast-grep github ast-grep/ast-grep",
+        "Effect TypeScript library github RPC migration",
+        "Effect-TS/effect github",
+        "ESLint deterministic sensor coding agent TypeScript",
+        "HumanLayer github"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "reason": "Every repository query returned HTTP 432 and no URL. Packet repository URLs for humanlayer, Effect-TS/effect, and ast-grep/ast-grep were not on the shortlist and were not fetched. Spoken AST grep was not equated to printed ast-grep. Spoken Effect was not equated to printed Effect-TS."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "AST grep Effect RPC migration coding agent arxiv",
+        "site:arxiv.org coding agent incremental code migration AST",
+        "arxiv.org AST grep",
+        "arxiv.org Effect TypeScript"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "arxiv_id": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. Intake records that the recording names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Human Layer RPC API Effect migration AST grep coding agent",
+        "Human Layer 150 RPC procedures Effect one per day 6 months",
+        "HumanLayer Effect RPC migration case study",
+        "Human Layer official site"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every case-study query returned HTTP 432 and no URL. The internal RPC-to-Effect migration, including 150 procedures at one per day taking 6 months, has no opened page. Packet homepage and fold-repository URLs were not on the shortlist and were not fetched. Heard Human Layer was not equated to printed HumanLayer."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "xIt_mTQp6mY Loop Engineering from First Principles Kyle Human Layer",
+        "handwritten golden patterns coding agent skill commit pull request",
+        "Human Layer loop engineering AST grep Effect demonstration",
+        "Claude code coding agent deterministic commit pull request CI",
+        "bash jq pick first AST violation coding agent controller",
+        "Kyle Mistele HumanLayer Loop Engineering from First Principles"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube watch URL was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured. Golden patterns, the deterministic commit and pull request, and the bash and jq controller remain without an opened demonstration page."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is coding_agents_software_engineering. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_summary_path": "artifacts/runs/0121bd1e-06a9-49d8-b363-bb811a378baa/directions/coding_agents_software_engineering/tavily/https-summary.json",
+    "unique_queries": 21,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}

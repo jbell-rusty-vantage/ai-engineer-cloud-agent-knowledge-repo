@@ -1,0 +1,72 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "coding_agents_software_engineering",
+  "run_id": "0121bd1e-06a9-49d8-b363-bb811a378baa",
+  "retrieved_at": "2026-12-19T01:41:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. The extractor recorded an empty shortlist. captures.json captures is []. No captured page named a package, library, or SDK.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "named_but_not_queried": [
+    {
+      "name": "ast-grep",
+      "where": "August packet and intake entity e20 names_printed; scout.json query ast-grep github ast-grep/ast-grep",
+      "why": "Packet name. No capture named ast-grep. Spoken AST grep was not equated to printed ast-grep. Not treated as a captured package."
+    },
+    {
+      "name": "Effect",
+      "where": "intake entity e31; scout.json queries Effect TypeScript library github RPC migration and Effect-TS/effect github",
+      "why": "Packet and intake names. No capture named Effect, Effect-TS, or Effect TypeScript. Spoken Effect was not equated to those printed spellings. Not treated as a captured package."
+    },
+    {
+      "name": "ESLint",
+      "where": "intake entity e25; scout.json query ESLint deterministic sensor coding agent TypeScript",
+      "why": "Intake and scout query string only. No capture named ESLint as a package."
+    },
+    {
+      "name": "bash and jq",
+      "where": "intake entity e32; scout.json query bash jq pick first AST violation coding agent controller",
+      "why": "Intake and scout query string only. No capture named a package."
+    },
+    {
+      "name": "HumanLayer",
+      "where": "intake entities e35 and e37; scout.json queries HumanLayer github and HumanLayer Effect RPC migration case study",
+      "why": "Packet and catalog spelling. Heard Human Layer was not equated to printed HumanLayer. No capture named a HumanLayer package."
+    },
+    {
+      "name": "Claude Code",
+      "where": "intake entity e17; scout.json query Claude code coding agent deterministic commit pull request CI",
+      "why": "Heard Claude code was not equated to printed Claude Code. No capture named a package."
+    }
+  ],
+  "captures_checked": [
+    "directions/coding_agents_software_engineering/captures.json",
+    "directions/coding_agents_software_engineering/sources.jsonl",
+    "directions/coding_agents_software_engineering/claims.jsonl",
+    "directions/coding_agents_software_engineering/scout.json",
+    "directions/coding_agents_software_engineering/findings.jsonl",
+    "directions/coding_agents_software_engineering/snippets.jsonl",
+    "directions/coding_agents_software_engineering/demos.jsonl"
+  ],
+  "claims_read": ["c1", "c2", "c3", "c4"],
+  "sources_read": ["s1", "s2"]
+}

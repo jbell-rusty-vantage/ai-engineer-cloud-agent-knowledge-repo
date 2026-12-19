@@ -1,0 +1,370 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "xIt_mTQp6mY Loop Engineering from First Principles Kyle Mistele HumanLayer",
+      "Kyle Mistele HumanLayer CTO",
+      "HumanLayer official site humanlayer.dev"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "xIt_mTQp6mY Loop Engineering from First Principles Kyle Mistele HumanLayer",
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the first query and on two later queries. tvly was not on PATH. The HTTPS API returned HTTP 432 on the first query. No page was opened. Packet URLs were not opened. The YouTube page was not opened. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id.",
+    "benchmark": "The recording names no benchmark.",
+    "model": "The recording names Claude and Claude code as products to prompt. It names no model version or model card."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Kyle"],
+      "names_printed": ["Kyle Mistele"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the speaker's name is Kyle and that he is co-founder of Human Layer. It does not say Mistele or CTO. The catalog title and the August packet print Kyle Mistele. Those strings were not equated. Packet GitHub URL github.com/K-Mistele was not opened. Tavily returned HTTP 432. A shared given name Kyle is not a match to other speakers."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": ["Jeff Huntley"],
+      "names_printed": ["Geoffrey Huntley"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording names Jeff Huntley as the person behind Ralph and says he is in the hall. The August packet prints Geoffrey Huntley. Those given names were not equated. Packet URL ghuntley.com/ralph was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e3",
+      "kind": "person",
+      "names_heard": ["Peter Steinberger"],
+      "names_printed": ["Peter Steinberger"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording cites Peter Steinberger for designing loops that prompt coding agents. It does not name an employer. Catalog rows zgNvts_2TUE and pMggiOb18tc print Peter Steinberger. Those talks were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "person",
+      "names_heard": ["Boris Turney"],
+      "names_printed": ["Boris Turney"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says Boris Turney is the creator of Claude code and that his job is writing loops to prompt Claude. The August packet also prints Boris Turney. Catalog rows Lue8K2jqfKk and OKs6EO_klBg print Boris Cherny. Turney was not equated to Cherny. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e5",
+      "kind": "person",
+      "names_heard": ["Matt Pocock"],
+      "names_printed": ["Matt Pocock"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording cites Matt Pocock for the claim that bad code is more expensive in the age of agents. Catalog row v4F1gFy-hqg prints Matt Pocock. That talk was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e6",
+      "kind": "person",
+      "names_heard": ["twin brother"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the speaker has a twin brother who is an aerospace engineer. No name is given. The unnamed twin was not merged with any printed person."
+    },
+    {
+      "id": "e7",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": ["Dex Horthy", "Dexter Horthy"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet and earlier catalog rows only. The recording does not name Dex, Dexter, or Horthy. Catalog earlier HumanLayer talks print Dex Horthy. The organizations file prints Dexter Horthy, CEO. Those printed given names were not equated. Dex Horthy is a different person from Kyle."
+    },
+    {
+      "id": "e8",
+      "kind": "organization",
+      "names_heard": ["Human Layer"],
+      "names_printed": ["HumanLayer", "Humanlayer"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the company is Human Layer. The catalog cell for this video prints HumanLayer. Earlier catalog cells print HumanLayer and Humanlayer. Those strings were not equated by a page opened here. Packet homepage https://www.humanlayer.dev/ was not opened. HumanLayer is not a mega-company. No division was spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e9",
+      "kind": "organization",
+      "names_heard": ["Frontier Labs", "Frontier Lab"],
+      "names_printed": ["Frontier Labs"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says smart people at Frontier Labs treat unread loop-written code as the future, and that loops are expensive without a frontier-lab token budget. No lab is named."
+    },
+    {
+      "id": "e10",
+      "kind": "organization",
+      "names_heard": ["GitHub"],
+      "names_printed": ["GitHub"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as GitHub Actions, the recommended CI host. GitHub is not the employer. GitHub is not a substitute for a named HumanLayer repository. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e11",
+      "kind": "organization",
+      "names_heard": ["GitLab"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named beside GitHub Actions and CircleCI as an acceptable CI host. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e12",
+      "kind": "organization",
+      "names_heard": ["CircleCI"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named beside GitHub Actions and GitLab as an acceptable CI host. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e13",
+      "kind": "organization",
+      "names_heard": ["React Doctor"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in the phrase Aiden by React Doctor, a hybrid sensor and controller for React problems. React Doctor was not settled as a company or a product page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e14",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Y Combinator"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only. The recording does not say Y Combinator. The organizations file prints a YC company URL. That page was not opened."
+    },
+    {
+      "id": "e15",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Effect-TS"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only organization spelling. The recording says Effect as the migration target. Effect-TS was not equated to heard Effect. Packet URL github.com/Effect-TS/effect was not opened."
+    },
+    {
+      "id": "e16",
+      "kind": "product",
+      "names_heard": ["Ralph"],
+      "names_printed": ["Ralph"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as an innovative sharp tool that works off a team and off critical systems, later as a teaching device and as a bash loop. The recording does not give a repository or post URL. Packet URL ghuntley.com/ralph was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e17",
+      "kind": "product",
+      "names_heard": ["Claude code", "Claude"],
+      "names_printed": ["Claude Code"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says Boris Turney created Claude code and writes loops to prompt Claude. It also says a Claude code terminal flicker took 6 months, and that Claude disabled TypeScript checks with inline comments. Claude is not Anthropic. The catalog spelling Claude Code was not equated to heard Claude code by a page opened here. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e18",
+      "kind": "product",
+      "names_heard": ["open claws", "open claw"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says open claws is built on loops and later that open claw has stability issues. Those hearings were not equated to OpenClaw. The August limitations line prints Open Claude. That printed string was not equated to the heard names."
+    },
+    {
+      "id": "e19",
+      "kind": "product",
+      "names_heard": ["open code"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the open code team shipped a renderer faster than the Claude code flicker fix. Heard open code was not equated to OpenCode."
+    },
+    {
+      "id": "e20",
+      "kind": "product",
+      "names_heard": ["AST grep"],
+      "names_printed": ["ast-grep"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording names AST grep as the language-agnostic sensor, preferred over an agent, grep, or rip grep, and outside TypeScript config and ESLint. It does not say Rust or tree-sitter. The packet prints ast-grep and those implementation details. Those strings were not equated. Packet URLs ast-grep.github.io and github.com/ast-grep/ast-grep were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e21",
+      "kind": "product",
+      "names_heard": ["Aiden"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as Aiden by React Doctor, a hybrid sensor and controller that lists React problems and the top three fixes. Aiden was not settled as a person or a product identity."
+    },
+    {
+      "id": "e22",
+      "kind": "product",
+      "names_heard": ["Kubernetes"],
+      "names_printed": ["Kubernetes"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as an autoscaling system built on control loops. Not the employer."
+    },
+    {
+      "id": "e23",
+      "kind": "product",
+      "names_heard": ["Postgres"],
+      "names_printed": ["Postgres"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named for autovacuum as an approximate control loop."
+    },
+    {
+      "id": "e24",
+      "kind": "product",
+      "names_heard": ["React"],
+      "names_printed": ["React"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named for the virtual DOM as an approximate control loop, and as the code Aiden inspects."
+    },
+    {
+      "id": "e25",
+      "kind": "product",
+      "names_heard": ["ESLint"],
+      "names_printed": ["ESLint"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a deterministic sensor option, and as a TypeScript check Claude has disabled with inline comments."
+    },
+    {
+      "id": "e26",
+      "kind": "product",
+      "names_heard": ["packwork"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a deterministic sensor beside ESLint and AST grep. Packwork was not equated to Packwerk."
+    },
+    {
+      "id": "e27",
+      "kind": "product",
+      "names_heard": ["GitHub Actions"],
+      "names_printed": ["GitHub Actions"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Recommended CI runner for one daily sense-control-actuate iteration, with GitLab and CircleCI as alternatives."
+    },
+    {
+      "id": "e28",
+      "kind": "product",
+      "names_heard": ["Next.js"],
+      "names_printed": ["Next.js"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named in a Beat-based slot fork kept against upstream. The fork name was not settled."
+    },
+    {
+      "id": "e29",
+      "kind": "product",
+      "names_heard": ["grep", "rip grep"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as weaker sensor options beside AST grep. rip grep was not equated to ripgrep."
+    },
+    {
+      "id": "e30",
+      "kind": "product",
+      "names_heard": ["scale"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The close says they built a scale and asks people to try it. Heard scale was not equated to a skill, a repository, or the packet skills repo."
+    },
+    {
+      "id": "e31",
+      "kind": "library",
+      "names_heard": ["Effect"],
+      "names_printed": ["Effect", "Effect-TS", "Effect TypeScript"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says they are migrating the RPC API to Effect, adopted first for race-prone code, and that this is not a talk about Effect. It does not say Effect-TS or a package name. Packet printings Effect-TS and Effect TypeScript were not equated to heard Effect. Packet URLs github.com/Effect-TS/effect and effect.website were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e32",
+      "kind": "library",
+      "names_heard": ["bash", "jq"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as tools a simple controller can use to pick the first violation. Ralph is also called just a bash loop."
+    },
+    {
+      "id": "e33",
+      "kind": "protocol",
+      "names_heard": ["MCP specification", "MCP server"],
+      "names_printed": ["MCP"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a possible loop target: keep an MCP server compliant with the current MCP specification. The speaker says he has not checked the current version. No spec URL is spoken."
+    },
+    {
+      "id": "e34",
+      "kind": "protocol",
+      "names_heard": ["open API spec"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a possible loop target: keep an API compliant with someone else's open API spec. No spec URL is spoken."
+    },
+    {
+      "id": "e35",
+      "kind": "repository",
+      "names_heard": [],
+      "names_printed": ["humanlayer/humanlayer", "humanlayer/12-factor-agents", "humanlayer/fold", "humanlayer/skills"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only. The recording names no GitHub owner or repository. Packet URLs were not opened and were not treated as spoken artifacts."
+    },
+    {
+      "id": "e36",
+      "kind": "repository",
+      "names_heard": [],
+      "names_printed": ["Effect-TS/effect", "ast-grep/ast-grep"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only. The recording says Effect and AST grep and names no repository path. Packet URLs were not opened."
+    },
+    {
+      "id": "e37",
+      "kind": "case_study",
+      "names_heard": ["RPC API", "Effect"],
+      "names_printed": ["HumanLayer RPC-to-Effect migration"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Internal Human Layer case: incremental migration of the RPC API to Effect, with AST grep sensing, a new-PR gate, golden-pattern skills, CI, a feedback file, slash-iterate, and one-open-PR flow control. 150 procedures at one a day is 6 months. No external customer is named. The packet fold-repo claim was not opened."
+    },
+    {
+      "id": "e38",
+      "kind": "case_study",
+      "names_heard": ["Claude code terminal flicker", "open code renderer"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Cited as evidence that loop-driven systems are not yet clearly working: 6 months to fix a Claude code terminal flicker, and an open code renderer shipped faster. No issue URL is spoken."
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "orchestration_durable_execution",
+  "retrieved_at": "2026-12-19T01:40:00Z",
+  "question": "What do opened primary pages establish about running the loop in CI: one daily GitHub Actions iteration, a version-controlled feedback file, a slash-iterate comment, and flow control that keeps at most one open labeled pull request?",
+  "scout_path": "directions/orchestration_durable_execution/scout.json",
+  "scout_sha256": "22a2c606ca7c9f285aca004e7dbeea6c1108fb9580694563ca56dafb2abf08cb",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "tavily_http_status": 432,
+  "firecrawl_called": false,
+  "new_urls_opened": false,
+  "packet_urls_opened": false,
+  "search_called": false,
+  "pdf_committed": false,
+  "fetched": [],
+  "captures": [],
+  "note": "The scout shortlist is empty after Tavily HTTP 432 on MCP tavily_search and on the Tavily HTTPS API. This extractor fetched no URL, opened no packet URL, and ran no search. Strategy, framework, and tools stay separate insufficient pieces. None was filled from memory or from the August packet. No division was spoken. Heard Human Layer was not equated to printed HumanLayer or Humanlayer by a page opened here.",
+  "intake_read": {
+    "summary": "intake/summary.md",
+    "summary_sha256": "b8da985213614c133fac42c734b134f90a57b8c170be5259a9f177af34b5a07f",
+    "entities": "intake/entities.json",
+    "entities_sha256": "60f43e884c1411d5677b802d86f8d9efc62c933dee334059c5a2ee8972ac48b9",
+    "continuity": "intake/continuity.json",
+    "continuity_sha256": "606a940b5d7e4994e57bbd6995eeefcb2c5562a2c1a5d5e2faeda6c66c531b7c",
+    "packet_treated_as_evidence": false
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "HumanLayer GitHub repository loop engineering CI",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "claim_id": "c1",
+      "locator": "scout.json hunts.repository; query HumanLayer GitHub repository loop engineering CI; MCP tavily_search HTTP 432; HTTPS HTTP 432; urls []"
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "site:arxiv.org coding agent loop CI GitHub Actions pull request",
+      "related_query": "loop engineering control theory coding agent arxiv",
+      "http_status": 432,
+      "https_http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "claim_id": "c2",
+      "locator": "scout.json hunts.paper; query site:arxiv.org coding agent loop CI GitHub Actions pull request; related query loop engineering control theory coding agent arxiv; MCP tavily_search HTTP 432; HTTPS HTTP 432; arxiv_abs_url null"
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Human Layer RPC API Effect migration case study",
+      "related_queries": [
+        "Human Layer GitHub Actions daily loop CI one pull request",
+        "Human Layer RPC API Effect migration GitHub Actions loop"
+      ],
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "claim_id": "c3",
+      "locator": "scout.json hunts.case_study; query Human Layer RPC API Effect migration case study; related queries Human Layer GitHub Actions daily loop CI one pull request and Human Layer RPC API Effect migration GitHub Actions loop; MCP tavily_search HTTP 432; HTTPS HTTP 432; urls []"
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Human Layer loop engineering demonstration GitHub Actions daily iteration",
+      "related_query": "HumanLayer slash-iterate feedback file one open labeled pull request",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "claim_id": "c4",
+      "locator": "scout.json hunts.demonstration; query Human Layer loop engineering demonstration GitHub Actions daily iteration; related query HumanLayer slash-iterate feedback file one open labeled pull request; MCP tavily_search HTTP 432; HTTPS HTTP 432; urls []"
+    }
+  },
+  "orchestration": {
+    "division": null,
+    "division_note": "No division was spoken. GitHub Actions is a CI host, not the employer. Strategy, framework, and tools stay separate captures. Tavily returned nothing, so each piece is insufficient. None was filled from memory or from the August packet.",
+    "strategy": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Human Layer agent orchestration strategy CI loop flow control",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "claim_id": "c5",
+      "locator": "scout.json orchestration.strategy; query Human Layer agent orchestration strategy CI loop flow control; MCP tavily_search HTTP 432; HTTPS HTTP 432; urls []"
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Human Layer durable execution framework coding agent loop",
+      "http_status": 432,
+      "https_http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "claim_id": "c6",
+      "locator": "scout.json orchestration.framework; query Human Layer durable execution framework coding agent loop; MCP tavily_search HTTP 432; HTTPS HTTP 432; named_framework null; urls []"
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "GitHub Actions GitLab CircleCI scheduled workflow coding agent loop",
+      "related_queries": [
+        "GitHub Actions scheduled workflow cron documentation",
+        "GitLab CI scheduled pipelines documentation",
+        "CircleCI scheduled workflows documentation"
+      ],
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "claim_id": "c7",
+      "locator": "scout.json orchestration.tools; query GitHub Actions GitLab CircleCI scheduled workflow coding agent loop; related queries GitHub Actions scheduled workflow cron documentation, GitLab CI scheduled pipelines documentation, and CircleCI scheduled workflows documentation; MCP tavily_search HTTP 432; HTTPS HTTP 432; urls []"
+    }
+  },
+  "insufficient_claim_ids": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"]
+}
