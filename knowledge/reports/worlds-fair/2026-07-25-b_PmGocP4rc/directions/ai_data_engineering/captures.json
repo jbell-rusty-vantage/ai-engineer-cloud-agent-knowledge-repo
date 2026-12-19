@@ -1,0 +1,132 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "category_code": "ai_data_engineering",
+  "retrieved_at": "2026-12-19T04:36:48Z",
+  "question": "What do opened primary pages establish about the training-data construction in b_PmGocP4rc: manufacturing badness by corrupting good videos or generating random slop, pairing real footage against AI footage, consistent encoding, the same annotation on both sides, and 10 to 15 minute human calibration sessions, without treating the August packet as evidence?",
+  "scout_path": "artifacts/runs/4f1166c0-9459-4e90-8c9b-1b8866f791dd/directions/ai_data_engineering/scout.json",
+  "scout_sha256": "b9fab113c6b86787be5773acf109f3bb043eb37e00e514a8cf619084023b942c",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_query_count": 33,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "urls_fetched": [],
+  "capture_count": 0,
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 33 queries and no URL. This extractor fetched no URL, opened no packet URL, and did not search. Packet repository https://github.com/character-ai/judgejudy was named in scout.json as not returned and was not fetched. Heard Judge Judy was not equated to printed JudgeJudy. Heard Character and heard Character AI were not equated to printed Character.ai. Heard Mayur was not equated to printed Maor Bril. The recording does not say Bradley-Terry. The August packet is a lead and is not evidence.",
+  "name_separation": {
+    "judge_judy": "Heard Judge Judy was not equated to printed JudgeJudy. No page was opened that could equate them.",
+    "character": "Heard Character and heard Character AI were not equated to printed Character.ai. No page was opened that could equate them.",
+    "mayur": "Heard Mayur was not equated to printed Maor Bril. No page was opened that could equate them.",
+    "bradley_terry": "The recording does not say Bradley-Terry. Bradley-Terry was not searched and was not filled from memory.",
+    "packet": "The August packet is a lead, not evidence. Packet URLs, including https://github.com/character-ai/judgejudy, were not opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "JudgeJudy video evaluation GitHub",
+        "site:github.com \"Judge Judy\" video",
+        "site:github.com JudgeJudy",
+        "site:github.com video evaluation harness pairwise preference",
+        "Character repo harness video evaluation",
+        "site:github.com Character video evaluation harness"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every repository query returned HTTP 432 and no URL. Packet repository https://github.com/character-ai/judgejudy was not on the shortlist and was not fetched. No README or example path was captured. Heard Judge Judy was not equated to printed JudgeJudy. The recording says the repo is a harness and does not name a GitHub owner."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org pairwise video preference real footage AI footage",
+        "site:arxiv.org manufacturing bad videos corrupting good videos training",
+        "site:arxiv.org video quality assessment pairwise comparison VLM",
+        "site:arxiv.org \"Judge Judy\" video",
+        "site:arxiv.org JudgeJudy"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source. Heard Judge Judy was not equated to printed JudgeJudy."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "video judge 9.2 camera work 4 second still",
+        "Character video evaluation training data pairwise",
+        "Character AI video slop evaluation harness",
+        "Character internal video evaluation service",
+        "Character.ai video evaluation training data",
+        "Mayur Character video evaluation",
+        "Maor Bril Evaling Video Slop"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every case-study query returned HTTP 432 and no URL. The recording describes an internal V1 judge that scored 9.2 on camera work for a 4-second still, and an internal harness running as a service. No public report URL is spoken. Heard Character was not equated to printed Character.ai. Heard Mayur was not equated to printed Maor Bril. Packet URLs were not on the shortlist and were not fetched."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Judge Judy video annotation 10 to 15 minutes calibration",
+        "manufacturing badness corrupting good videos generating random slop",
+        "pairing real footage against AI footage video evaluation",
+        "consistent encoding real footage AI footage video judge",
+        "same annotation real footage AI footage video",
+        "10 to 15 minute human calibration video annotation",
+        "pairwise A versus B video quality training data",
+        "Evaling Video Slop b_PmGocP4rc",
+        "ai.engineer Evaling Video Slop",
+        "YouTube b_PmGocP4rc Evaling Video Slop",
+        "generating random slop video training data judge",
+        "video quality judge real footage AI footage encoding AI detector",
+        "human annotators calibrate AI video judges 15 minutes"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The recording describes manufacturing badness, pairing real footage against AI footage, consistent encoding, the same annotation on both sides, and 10 to 15 minute human calibration sessions, and does not speak a public URL. Packet talk-page and repository URLs were not returned and were not shortlisted. The YouTube watch URL was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is ai_data_engineering. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "cli": "not invoked; tvly was not on PATH",
+    "query_count": 33,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}

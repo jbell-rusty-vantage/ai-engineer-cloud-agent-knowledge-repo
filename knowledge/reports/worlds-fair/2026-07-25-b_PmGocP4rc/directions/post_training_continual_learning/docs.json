@@ -1,0 +1,99 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "category_code": "post_training_continual_learning",
+  "run_id": "4f1166c0-9459-4e90-8c9b-1b8866f791dd",
+  "retrieved_at": "2026-12-19T04:42:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. captures.json records captures [], fetched [], scout_shortlist [], and scout_shortlist_empty true after Tavily HTTP 432. No opened page named a package, library, or SDK. Qwen docs were not queried because no capture named that package.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Quan and Quan small VLM",
+      "where": "intake entity e12 names_heard; scout.json hunts.heard_quan queries Quan small VLM, Quan small VLM post-training, Quan video VLM, site:huggingface.co Quan, post-training Quan, Quan, and Quan small VLM earlier post-training experience; captures.json name_separation.heard_quan",
+      "why": "Heard model string. Heard Quan was not equated to printed Qwen or printed Qwen3-VL. No capture named a package. A scout query string is not a captured package."
+    },
+    {
+      "name": "Qwen",
+      "where": "intake entity e12 names_printed; scout.json hunts.printed_qwen queries Qwen, Qwen post-training VLM, site:github.com Qwen, and site:arxiv.org Qwen; captures.json name_separation.printed_qwen",
+      "why": "Printed packet spelling kept separate from heard Quan. No capture named this package. Qwen docs were not queried."
+    },
+    {
+      "name": "Qwen3-VL",
+      "where": "intake entity e12 names_printed; scout.json hunts.printed_qwen3_vl queries Qwen3-VL, Qwen3-VL Hugging Face, site:github.com Qwen3-VL, site:arxiv.org Qwen3-VL, Qwen3-VL model card, and site:huggingface.co Qwen3-VL; captures.json name_separation.heard_quan_qwen3_vl and printed_qwen",
+      "why": "Printed packet spelling kept separate from heard Quan and from printed Qwen. No capture named this package. Qwen3-VL docs were not queried."
+    },
+    {
+      "name": "small VLM",
+      "where": "intake entity e12 names_heard; scout.json training and demonstration queries; captures.json question",
+      "why": "Heard description of the distilled judge. No model card or URL was spoken. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "bigger model",
+      "where": "intake entity e13 names_heard; scout.json training query bigger slower model small VLM video judge; captures.json hunts.training",
+      "why": "Heard unnamed slower model. No capture named a package."
+    },
+    {
+      "name": "Fable",
+      "where": "intake entity e14 names_heard; scout.json hunts.heard_fable queries Fable frontier model, Fable model video evaluation, site:github.com Fable model, Fable costlier frontier model, site:arxiv.org Fable frontier model, and Fable; captures.json name_separation.heard_fable",
+      "why": "Heard model string. Heard Fable was not equated to printed Claude Fable. No capture named a package."
+    },
+    {
+      "name": "Claude Fable",
+      "where": "intake entity e14 names_printed; scout.json hunts.printed_claude_fable queries Claude Fable, Claude Fable model, site:arxiv.org Claude Fable, and site:github.com Claude Fable; captures.json name_separation.heard_fable",
+      "why": "Printed packet spelling kept separate from heard Fable. No capture named this package."
+    },
+    {
+      "name": "committee of experts and cohort of experts",
+      "where": "intake entity e26; scout.json training queries distill committee of experts into small VLM and committee of experts distilled small VLM video; captures.json hunts.training and hunts.case_study",
+      "why": "Heard slower evaluation path. No product name or installable package was spoken. No capture named a package."
+    },
+    {
+      "name": "pairwise A versus B",
+      "where": "intake entity e20 names_heard; scout.json training queries pairwise A versus B video judge training and pairwise preference training small VLM; captures.json hunts.training",
+      "why": "Heard training-pair string. The recording does not say Bradley-Terry. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "Bradley-Terry",
+      "where": "captures.json name_separation.bradley_terry and hunts.packet_bradley_terry; intake entity e20 notes",
+      "why": "Printed packet string. The recording does not say Bradley-Terry. Packet-string queries are not a captured package. No capture named a package."
+    },
+    {
+      "name": "Character, Character AI, and Character.ai",
+      "where": "intake entity e3; scout.json case-study queries Character AI video judge, Character video evaluation small VLM, and Character AI pairwise video evaluation; captures.json name_separation.heard_character",
+      "why": "Heard employer strings and printed packet spellings were not equated. No capture named a Character package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/post_training_continual_learning/captures.json",
+    "directions/post_training_continual_learning/scout.json",
+    "directions/post_training_continual_learning/sources.jsonl",
+    "directions/post_training_continual_learning/claims.jsonl",
+    "directions/post_training_continual_learning/findings.jsonl",
+    "directions/post_training_continual_learning/snippets.jsonl",
+    "directions/post_training_continual_learning/demos.jsonl"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10", "c11", "c12"],
+  "note": "captures.json captures is empty and fetched is empty. scout.json shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. sources.jsonl cites only scout.json. claims c1 through c12 are insufficient. snippets.jsonl and demos.jsonl are empty. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Quan was not equated to printed Qwen or printed Qwen3-VL. Heard Fable was not equated to printed Claude Fable. Heard Character was not equated to printed Character.ai. Qwen docs were not queried. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

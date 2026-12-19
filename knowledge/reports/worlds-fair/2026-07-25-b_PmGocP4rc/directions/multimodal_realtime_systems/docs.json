@@ -1,0 +1,98 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "category_code": "multimodal_realtime_systems",
+  "run_id": "4f1166c0-9459-4e90-8c9b-1b8866f791dd",
+  "retrieved_at": "2026-12-19T04:37:48Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. The extractor recorded an empty shortlist. captures.json captures is []. No captured page named a package, library, or SDK.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Kling",
+      "where": "intake entity e4; scout.json queries Kling video generation; captures.json name_separation.kling_sora",
+      "why": "Heard model string. No vendor URL was spoken. No capture named a Kling package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "SeaDance",
+      "where": "intake entity e5; scout.json queries SeaDance video generation and SeaDance official video model; captures.json name_separation.seadance",
+      "why": "Heard model string. Heard SeaDance was not equated to printed Seedance. No capture named a package."
+    },
+    {
+      "name": "Seedance",
+      "where": "scout.json queries Seedance video generation and Seedance official video model; captures.json name_separation.seadance",
+      "why": "Printed spelling searched separately from heard SeaDance. No captured page named a Seedance package."
+    },
+    {
+      "name": "VEO",
+      "where": "intake entity e6; scout.json queries VEO video generation model and VEO official video model; captures.json name_separation.veo",
+      "why": "Heard model string. Heard VEO was not equated to a printed Veo product. No capture named a package."
+    },
+    {
+      "name": "Veo",
+      "where": "intake entity e6 names_printed; scout.json queries Veo video generation model and Veo official video model; captures.json name_separation.veo",
+      "why": "Printed spelling searched separately from heard VEO. No captured page named a Veo package."
+    },
+    {
+      "name": "Sora",
+      "where": "intake entity e7; scout.json query Sora video generation; captures.json name_separation.kling_sora",
+      "why": "Heard model string. No vendor URL was spoken. No capture named a Sora package, library, or SDK."
+    },
+    {
+      "name": "Quan",
+      "where": "intake entity e12; scout.json query Quan small VLM video evaluation; captures.json name_separation.quan",
+      "why": "Heard model string. Heard Quan was not equated to printed Qwen or Qwen3-VL. No capture named a package."
+    },
+    {
+      "name": "Qwen and Qwen3-VL",
+      "where": "intake entity e12 names_printed; scout.json queries Qwen small VLM video evaluation and Qwen3-VL video evaluation; captures.json name_separation.quan",
+      "why": "Printed spellings searched separately from heard Quan. No captured page named a Qwen package, library, or SDK."
+    },
+    {
+      "name": "Atmos",
+      "where": "intake entity e15; scout.json queries Atmos sound quality video evaluation, Atmos understandability sound quality generated video, and Atmos correlation sound spike timestamp video; captures.json name_separation.atmos",
+      "why": "Heard product string. The recording does not say Dolby. Heard Atmos was not equated to Dolby Atmos. No capture named a package."
+    },
+    {
+      "name": "Dolby Atmos",
+      "where": "scout.json query Dolby Atmos sound quality; captures.json name_separation.atmos",
+      "why": "Printed spelling searched separately from heard Atmos. No captured page named a Dolby Atmos package."
+    },
+    {
+      "name": "Character and Character AI",
+      "where": "intake entity e3; scout.json queries Character AI video evaluation sound and Character video generation evaluation internal; captures.json name_separation.character",
+      "why": "Heard employer strings. Heard Character and heard Character AI were not equated to printed Character.ai. No capture named a package."
+    },
+    {
+      "name": "Character.ai",
+      "where": "intake entity e3 names_printed; scout.json query Character.ai video evaluation; captures.json name_separation.character",
+      "why": "Printed spelling searched separately from heard Character and Character AI. No captured page named a Character.ai package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/multimodal_realtime_systems/captures.json",
+    "directions/multimodal_realtime_systems/scout.json"
+  ],
+  "note": "captures.json captures is empty and fetched is empty. scout.json shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard SeaDance, VEO, Atmos, Quan, Character, and Character AI remain separate from printed Seedance, Veo, Dolby Atmos, Qwen or Qwen3-VL, and Character.ai. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

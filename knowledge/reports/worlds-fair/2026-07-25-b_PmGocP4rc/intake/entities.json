@@ -1,0 +1,262 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Maor Bril Character.ai",
+      "character-ai judgejudy GitHub",
+      "Evaling Video Slop Maor Bril AI Engineer World's Fair"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "Maor Bril Character.ai",
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the first query and on two later queries. tvly was not on PATH. The HTTPS API returned HTTP 432 on the first query. No page was opened. Packet URLs were not opened. The YouTube page was not opened. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id. Packet pages were not opened.",
+    "library": "The recording names no installable library. The repo is named as a harness.",
+    "repository": "The recording says the repo and a harness. It names no GitHub owner or repository. Packet URL https://github.com/character-ai/judgejudy was not opened."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Mayur", "Mayor"],
+      "names_printed": ["Maor Bril"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the speaker's name is Mayur and that he has been with Character for a bit over 2 years. It does not say a surname. The close asks for applause for Mayor. The catalog title and the August packet print Maor Bril. Those strings were not equated. The packet title Principal Software Engineer was not heard. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Unnamed questioners ask about sound, lip sync, taste, the Quan small VLM, scale, and repo traces. No names are given."
+    },
+    {
+      "id": "e3",
+      "kind": "organization",
+      "names_heard": ["Character", "Character AI"],
+      "names_printed": ["Character.ai", "Character.AI", "Character Technologies Inc."],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard employer. The recording says the speaker has been with Character for a bit over 2 years. A later audience question says Character AI. The catalog title and organization cell print Character.ai. The packet prints Character.AI and Character Technologies Inc. Those strings were not equated. Packet URL https://character.ai/ was not opened. Tavily returned HTTP 432. Character.ai is not a mega-company. The talk names no parent. AWS is not Amazon."
+    },
+    {
+      "id": "e4",
+      "kind": "model",
+      "names_heard": ["Kling"],
+      "names_printed": ["Kling"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a video-generation model that became very good. No vendor or URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e5",
+      "kind": "model",
+      "names_heard": ["SeaDance"],
+      "names_printed": ["SeaDance"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a video-generation model. Heard SeaDance was not equated to Seedance. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e6",
+      "kind": "model",
+      "names_heard": ["VEO"],
+      "names_printed": ["VEO", "Veo"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a video-generation model. Heard VEO was not equated to catalog Veo 3 or to Google DeepMind. DeepMind is not Google. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "model",
+      "names_heard": ["Sora"],
+      "names_printed": ["Sora"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a video-generation model the speaker says people still remember. No vendor or URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "benchmark",
+      "names_heard": ["clip score"],
+      "names_printed": ["CLIP score", "CLIP"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a tool that is good at judging a single frame and prompt match. Heard clip score was not equated to CLIP. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e9",
+      "kind": "benchmark",
+      "names_heard": ["LP IPS"],
+      "names_printed": ["LPIPS"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a tool that helps detect drift between frames. Heard LP IPS was not equated to LPIPS. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e10",
+      "kind": "product",
+      "names_heard": ["LLM as a judge"],
+      "names_printed": ["LLM-as-judge", "LLM as a Judge"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the later evaluation habit of throwing videos at foundational models. Described as slow and prompt-sensitive."
+    },
+    {
+      "id": "e11",
+      "kind": "product",
+      "names_heard": ["Judge Judy", "the repo", "harness"],
+      "names_printed": ["JudgeJudy", "Judge Judy"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says Judge Judy in the human-annotation answer, and later says the repo is a harness that can connect any agents or LLMs. It does not say JudgeJudy, GitHub, Go, or MIT. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e12",
+      "kind": "model",
+      "names_heard": ["small VLM", "Quan", "Quan small VLM"],
+      "names_printed": ["Qwen", "Qwen3-VL"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The distilled judge is a small VLM. A questioner asks how they landed on the Quan small VLM. The speaker says they went with Quan because of earlier post-training experience. Heard Quan was not equated to printed Qwen or Qwen3-VL. No model card or URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e13",
+      "kind": "model",
+      "names_heard": ["bigger model"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "A bigger model was tested, scored better, and was significantly slower. No name is given."
+    },
+    {
+      "id": "e14",
+      "kind": "model",
+      "names_heard": ["Fable"],
+      "names_printed": ["Fable", "Claude Fable"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named in the scale answer as a model that came back that day and would probably give a better result at higher cost. Heard Fable was not equated to catalog Claude Fable or Anthropic. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e15",
+      "kind": "product",
+      "names_heard": ["Atmos"],
+      "names_printed": ["Atmos"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the tool used to check that sound quality is high enough and understandable. The recording does not say Dolby."
+    },
+    {
+      "id": "e16",
+      "kind": "product",
+      "names_heard": ["hotel telemetry", "hotel"],
+      "names_printed": ["telemetry trace export", "OpenTelemetry"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The speaker says he will add hotel telemetry to the harness. Heard hotel was not equated to OpenTelemetry. The packet prints telemetry trace export."
+    },
+    {
+      "id": "e17",
+      "kind": "product",
+      "names_heard": ["X"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as one social feed where video-generation guides appear. No URL is spoken."
+    },
+    {
+      "id": "e18",
+      "kind": "case_study",
+      "names_heard": ["V1", "9.2 on the camera work"],
+      "names_printed": ["V1 confident failure"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Internal V1 judge scored 9.2 on camera work for a 4-second still, and praised physics on hovering ghosts and flying people. No public report URL is spoken."
+    },
+    {
+      "id": "e19",
+      "kind": "case_study",
+      "names_heard": ["internal version of this which is running it as a service"],
+      "names_printed": ["Character.ai video evaluation"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The speaker says they have an internal harness running as a service, with an agentic harness on top and the metrics they care about. An audience question says Character AI produces a very large volume of videos. No customer name is given."
+    },
+    {
+      "id": "e20",
+      "kind": "case_study",
+      "names_heard": ["pairwise A versus B", "manufactured badness", "real footage versus AI footage"],
+      "names_printed": ["Pairwise Preference VLM Judge", "Manufacturing Badness"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Training used pairs rather than 1-to-10 scores, manufactured bad clips, then paired real footage against AI footage with consistent encoding and the same annotation. The recording does not say Bradley-Terry."
+    },
+    {
+      "id": "e21",
+      "kind": "repository",
+      "names_heard": ["the repo"],
+      "names_printed": ["character-ai/judgejudy", "claude-agent-sdk-go"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "A questioner says they looked at the repo. The speaker says the repo is a harness. No owner or repository name is spoken. Packet URLs were not opened."
+    },
+    {
+      "id": "e22",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Coinbase", "Netflix", "Google", "VMware"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only prior employers on the named-entities table. The recording does not say those names. Packet URLs were not opened. Google is not Character. DeepMind is not Google."
+    },
+    {
+      "id": "e23",
+      "kind": "product",
+      "names_heard": [],
+      "names_printed": ["Stories", "Streams", "AI Social Feed", "AvatarFX", "AgentX"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only Character.ai products and release names. The recording does not say those names. Packet URLs were not opened."
+    },
+    {
+      "id": "e24",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": ["Karandeep Anand"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only CEO name. The recording does not say this name. Packet press-release URL was not opened."
+    },
+    {
+      "id": "e25",
+      "kind": "benchmark",
+      "names_heard": [],
+      "names_printed": ["BERTScore", "PESQ"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only metrics listed for JudgeJudy. The recording does not say those names."
+    },
+    {
+      "id": "e26",
+      "kind": "product",
+      "names_heard": ["committee of experts", "cohort of experts"],
+      "names_printed": ["committee of expert evaluators"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The slower evaluation path: frame metrics plus LLM judges, later distilled into the small VLM. No product name is spoken."
+    }
+  ]
+}

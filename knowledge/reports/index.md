@@ -162,3 +162,4 @@
 | [matthew-berman/2026-12-19-VPW6mVTTtTc](matthew-berman/2026-12-19-VPW6mVTTtTc/) | `matthew-berman` | draft | 2026-12-19 | What VPW6mVTTtTc adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-25-Ib5t2RLtxvM](worlds-fair/2026-07-25-Ib5t2RLtxvM/) | `worlds-fair` | draft | 2026-12-19 | What the storage transcript, the YouTube page, the talk page, Harbor, and Terminal-Bench establish about Ib5t2RLtxvM |
 | [matthew-berman/2026-12-19-An1Gnh6rlgE](matthew-berman/2026-12-19-An1Gnh6rlgE/) | `matthew-berman` | draft | 2026-12-19 | What An1Gnh6rlgE adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
+| [worlds-fair/2026-07-25-b_PmGocP4rc](worlds-fair/2026-07-25-b_PmGocP4rc/) | `worlds-fair` | draft | 2026-12-19 | What the storage transcript, the YouTube page, the talk page, JudgeJudy, CLIPScore, and LPIPS establish about b_PmGocP4rc |

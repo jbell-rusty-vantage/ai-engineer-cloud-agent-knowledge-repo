@@ -1,0 +1,784 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "run_id": "4f1166c0-9459-4e90-8c9b-1b8866f791dd",
+  "category_code": "post_training_continual_learning",
+  "question": "What do opened primary pages establish about training the small video judge in b_PmGocP4rc: distilling a committee of experts into a small VLM, pairwise A-versus-B training, heard Quan chosen after earlier post-training experience, a bigger slower model, and Fable as a costlier frontier option, without equating heard Quan to Qwen or Qwen3-VL and without equating heard Fable to Claude Fable unless a captured page does so?",
+  "entity_ids": ["e12", "e13", "e14", "e20", "e26"],
+  "do_not_equate": [
+    "Heard Quan was not equated to printed Qwen. Those strings were searched as separate queries.",
+    "Heard Quan was not equated to printed Qwen3-VL. Those strings were searched as separate queries.",
+    "Printed Qwen was not equated to printed Qwen3-VL. Those strings were searched as separate queries.",
+    "Heard Fable was not equated to printed Claude Fable. Those strings were searched as separate queries.",
+    "Heard Character was not equated to printed Character.ai. Heard Character AI was searched as the audience-question string.",
+    "The recording does not say Bradley-Terry. Bradley-Terry was searched only as a printed packet string, not as a heard fact.",
+    "Packet URLs were not shortlisted because Tavily returned no URL."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH",
+  "https_fallback": "not called",
+  "firecrawl": "not called",
+  "arxiv_mcp": "not connected; arxiv.org was searched through Tavily",
+  "query_count": 51,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "Quan small VLM",
+      "hunt": "heard_quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Quan small VLM post-training",
+      "hunt": "heard_quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Quan video VLM",
+      "hunt": "heard_quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com Quan small VLM",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org Quan small VLM",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:huggingface.co Quan",
+      "hunt": "heard_quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Qwen",
+      "hunt": "printed_qwen",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Qwen3-VL",
+      "hunt": "printed_qwen3_vl",
+      "label": "printed packet string, searched separately from heard Quan and from printed Qwen",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Qwen3-VL Hugging Face",
+      "hunt": "printed_qwen3_vl",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com Qwen3-VL",
+      "hunt": "repository",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org Qwen3-VL",
+      "hunt": "paper",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Qwen post-training VLM",
+      "hunt": "printed_qwen",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Fable frontier model",
+      "hunt": "heard_fable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Fable model video evaluation",
+      "hunt": "heard_fable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com Fable model",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Fable costlier frontier model",
+      "hunt": "heard_fable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Claude Fable",
+      "hunt": "printed_claude_fable",
+      "label": "printed packet string, searched separately from heard Fable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Claude Fable model",
+      "hunt": "printed_claude_fable",
+      "label": "printed packet string, searched separately from heard Fable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org Claude Fable",
+      "hunt": "paper",
+      "label": "printed packet string, searched separately from heard Fable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "distill committee of experts into small VLM",
+      "hunt": "training",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "pairwise A versus B video judge training",
+      "hunt": "training",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "pairwise preference training small VLM",
+      "hunt": "training",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "bigger slower model small VLM video judge",
+      "hunt": "training",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "committee of experts distilled small VLM video",
+      "hunt": "training",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "cohort of experts video evaluation",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Bradley-Terry",
+      "hunt": "packet_string",
+      "label": "printed packet string; the recording does not say Bradley-Terry; not a heard fact",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Bradley-Terry loss",
+      "hunt": "packet_string",
+      "label": "printed packet string; the recording does not say Bradley-Terry; not a heard fact",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org Bradley-Terry",
+      "hunt": "paper",
+      "label": "printed packet string; the recording does not say Bradley-Terry; not a heard fact",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Evaling Video Slop b_PmGocP4rc",
+      "hunt": "demonstration",
+      "label": "catalog printed title plus video id",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "b_PmGocP4rc",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Character AI video judge",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Character video evaluation small VLM",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com pairwise VLM video judge",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com distill small VLM video",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org pairwise preference VLM video",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org distill committee of experts VLM",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "small VLM video judge 15-second video",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com Qwen",
+      "hunt": "repository",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org Fable frontier model",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com Claude Fable",
+      "hunt": "repository",
+      "label": "printed packet string, searched separately from heard Fable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "post-training Quan",
+      "hunt": "heard_quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Quan",
+      "hunt": "heard_quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Fable",
+      "hunt": "heard_fable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org Qwen",
+      "hunt": "paper",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Qwen3-VL model card",
+      "hunt": "printed_qwen3_vl",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com Bradley-Terry",
+      "hunt": "repository",
+      "label": "printed packet string; the recording does not say Bradley-Terry; not a heard fact",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "ai.engineer talks b_PmGocP4rc Evaling Video Slop",
+      "hunt": "demonstration",
+      "label": "catalog printed title plus video id",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Character AI pairwise video evaluation",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "small VLM post-training video judge",
+      "hunt": "training",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:huggingface.co Qwen3-VL",
+      "hunt": "printed_qwen3_vl",
+      "label": "printed packet string, searched separately from heard Quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Quan small VLM earlier post-training experience",
+      "hunt": "heard_quan",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    }
+  ],
+  "shortlist": [],
+  "urls": [],
+  "urls_from_search": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "site:github.com Quan small VLM",
+        "site:github.com Qwen3-VL",
+        "site:github.com Fable model",
+        "site:github.com pairwise VLM video judge",
+        "site:github.com distill small VLM video",
+        "site:github.com Qwen",
+        "site:github.com Claude Fable",
+        "site:github.com Bradley-Terry"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. Packet repository URLs were not returned and were not shortlisted. Heard Quan was not equated to Qwen or Qwen3-VL. Heard Fable was not equated to Claude Fable. Bradley-Terry GitHub search is a packet-string hunt, not a heard fact."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "queries": [
+        "site:arxiv.org Quan small VLM",
+        "site:arxiv.org Qwen3-VL",
+        "site:arxiv.org Claude Fable",
+        "site:arxiv.org Bradley-Terry",
+        "site:arxiv.org pairwise preference VLM video",
+        "site:arxiv.org distill committee of experts VLM",
+        "site:arxiv.org Fable frontier model",
+        "site:arxiv.org Qwen"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. Context7 was not used as a paper source. Packet paper URLs were not returned and were not shortlisted. Bradley-Terry arXiv search is a packet-string hunt, not a heard fact."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "cohort of experts video evaluation",
+        "Character AI video judge",
+        "Character video evaluation small VLM",
+        "Character AI pairwise video evaluation"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. The recording describes an internal distilled judge and a slower committee or cohort of experts. No public case-study URL was spoken. Packet organization URLs were not returned and were not shortlisted. Heard Character was not equated to printed Character.ai."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Evaling Video Slop b_PmGocP4rc",
+        "b_PmGocP4rc",
+        "small VLM video judge 15-second video",
+        "ai.engineer talks b_PmGocP4rc Evaling Video Slop"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. The recording names a small VLM that scores a 15-second video in about 3 seconds and does not speak a public URL. Talk-page and watch-page URLs were not returned and were not shortlisted."
+    },
+    "heard_quan": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Quan small VLM",
+        "Quan small VLM post-training",
+        "Quan video VLM",
+        "site:huggingface.co Quan",
+        "post-training Quan",
+        "Quan",
+        "Quan small VLM earlier post-training experience"
+      ],
+      "note": "Heard Quan queries returned HTTP 432 and no URL. No captured page equates heard Quan to Qwen or Qwen3-VL."
+    },
+    "printed_qwen": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Qwen",
+        "Qwen post-training VLM",
+        "site:github.com Qwen",
+        "site:arxiv.org Qwen"
+      ],
+      "note": "Printed Qwen was searched separately from heard Quan. Queries returned HTTP 432 and no URL. Heard Quan was not equated to Qwen."
+    },
+    "printed_qwen3_vl": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Qwen3-VL",
+        "Qwen3-VL Hugging Face",
+        "site:github.com Qwen3-VL",
+        "site:arxiv.org Qwen3-VL",
+        "Qwen3-VL model card",
+        "site:huggingface.co Qwen3-VL"
+      ],
+      "note": "Printed Qwen3-VL was searched separately from heard Quan and from printed Qwen. Queries returned HTTP 432 and no URL. Heard Quan was not equated to Qwen3-VL."
+    },
+    "heard_fable": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Fable frontier model",
+        "Fable model video evaluation",
+        "site:github.com Fable model",
+        "Fable costlier frontier model",
+        "site:arxiv.org Fable frontier model",
+        "Fable"
+      ],
+      "note": "Heard Fable queries returned HTTP 432 and no URL. No captured page equates heard Fable to Claude Fable."
+    },
+    "printed_claude_fable": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Claude Fable",
+        "Claude Fable model",
+        "site:arxiv.org Claude Fable",
+        "site:github.com Claude Fable"
+      ],
+      "note": "Printed Claude Fable was searched separately from heard Fable. Queries returned HTTP 432 and no URL. Heard Fable was not equated to Claude Fable."
+    },
+    "packet_bradley_terry": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Bradley-Terry",
+        "Bradley-Terry loss",
+        "site:arxiv.org Bradley-Terry",
+        "site:github.com Bradley-Terry"
+      ],
+      "note": "Bradley-Terry is a printed packet string. The recording says they trained on A-versus-B pairs and does not say Bradley-Terry. These queries were labeled as packet-string hunts, not as heard facts. Queries returned HTTP 432 and no URL."
+    },
+    "training": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "distill committee of experts into small VLM",
+        "pairwise A versus B video judge training",
+        "pairwise preference training small VLM",
+        "bigger slower model small VLM video judge",
+        "committee of experts distilled small VLM video",
+        "small VLM post-training video judge"
+      ],
+      "note": "Training queries returned HTTP 432 and no URL. The recording describes distillation into a small VLM, pairwise A-versus-B training, and a bigger slower model. No opened primary page establishes those training claims."
+    }
+  },
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "http_status": 432,
+      "reason": "Tavily returned HTTP 432 and no URL. The recording names no repository. No GitHub URL was invented or shortlisted."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "http_status": 432,
+      "reason": "Tavily returned HTTP 432 and no arXiv URL. The recording names no paper. No arXiv abs URL was invented or shortlisted."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "http_status": 432,
+      "reason": "Tavily returned HTTP 432 and no URL. No public case-study page was returned."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "http_status": 432,
+      "reason": "Tavily returned HTTP 432 and no URL. No demonstration URL was returned."
+    },
+    {
+      "kind": "opened_primary_page",
+      "status": "insufficient",
+      "reason": "This scout does not open pages. Tavily returned no URL. The shortlist is empty. Packet URLs were not shortlisted."
+    }
+  ],
+  "note": "MCP tavily_search was retried after the earlier HTTP 432. Every query in this direction returned HTTP 432 and no URL. query_count is 51. url_returned is false. The shortlist is empty. Heard Quan was searched separately from printed Qwen and printed Qwen3-VL. Heard Fable was searched separately from printed Claude Fable. Bradley-Terry was searched only as a printed packet string. Packet and catalog URLs were not invented onto the shortlist. Firecrawl was not used. tvly was not on PATH. The HTTPS Tavily API was not called. No snippet was written. No page was opened."
+}

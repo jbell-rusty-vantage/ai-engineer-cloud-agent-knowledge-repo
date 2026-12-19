@@ -1,0 +1,618 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "category_code": "multimodal_realtime_systems",
+  "question": "What do opened primary pages establish about multimodal video evaluation in b_PmGocP4rc: story, physics, character continuity, pacing, audio sync, Atmos for sound quality, key-frame timestamp sound-spike matching, and lip sync as unsolved, without equating heard Atmos to Dolby or heard VEO to a printed Veo product unless a captured page does so?",
+  "entity_ids": ["e4", "e5", "e6", "e7", "e12", "e15"],
+  "do_not_equate": [
+    "Heard SeaDance was not equated to Seedance. Those strings were searched as separate queries.",
+    "Heard VEO was not equated to a printed Veo product. VEO and Veo were searched as separate queries.",
+    "Heard Atmos was not equated to Dolby Atmos. The recording does not say Dolby. Atmos and Dolby Atmos were searched as separate queries.",
+    "Heard Quan was not equated to printed Qwen or Qwen3-VL. Quan, Qwen, and Qwen3-VL were searched as separate queries.",
+    "Heard Mayur was not equated to printed Maor Bril. Those strings were searched as separate queries.",
+    "Heard Character and heard Character AI were not equated to printed Character.ai except where a query used the string that was sent.",
+    "Heard Kling and heard Sora were kept as heard model strings. No vendor URL was spoken.",
+    "Packet URLs were leads only. Tavily returned no URL, so those strings were not shortlisted."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH",
+  "https_fallback": "called once after MCP HTTP 432; HTTPS also returned HTTP 432",
+  "firecrawl": "not called",
+  "query_count": 46,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "Atmos sound quality video evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Atmos string. Not equated to Dolby Atmos."
+    },
+    {
+      "query": "SeaDance video generation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard SeaDance string. Not equated to Seedance."
+    },
+    {
+      "query": "Seedance video generation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Seedance spelling searched separately from heard SeaDance."
+    },
+    {
+      "query": "VEO video generation model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard VEO string. Not equated to a printed Veo product."
+    },
+    {
+      "query": "Veo video generation model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Veo spelling searched separately from heard VEO."
+    },
+    {
+      "query": "Dolby Atmos sound quality",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Dolby Atmos spelling searched separately from heard Atmos. The recording does not say Dolby."
+    },
+    {
+      "query": "Kling video generation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Sora video generation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "b_PmGocP4rc Evaling Video Slop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Evaling Video Slop Mayur Character",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Mayur and heard Character. Not equated to printed Maor Bril or Character.ai."
+    },
+    {
+      "query": "Evaling Video Slop Maor Bril Character.ai",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog speaker and organization strings searched separately from heard Mayur and Character."
+    },
+    {
+      "query": "generated video storytelling evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "generated video physics evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "character continuity generated video evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "video pacing evaluation generated clips",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "audio sync generated video evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "key frame timestamp sound spike matching video",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "lip sync unsolved generated video talking head",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "multimodal video evaluation story physics audio sync",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Quan small VLM video evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Quan string. Not equated to Qwen or Qwen3-VL."
+    },
+    {
+      "query": "Qwen small VLM video evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Qwen spelling searched separately from heard Quan."
+    },
+    {
+      "query": "site:arxiv.org generated video evaluation storytelling physics",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "site:arxiv.org lip sync evaluation generated video",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "site:arxiv.org audio visual synchronization video generation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "site:arxiv.org character consistency video generation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "multimodal video evaluation arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. The title-plus-arxiv hunt used Tavily."
+    },
+    {
+      "query": "site:github.com video generation evaluation lip sync",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com audio video sync evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com character continuity video generation evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Character AI video evaluation sound",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Character AI string from the audience question. Not equated to printed Character.ai."
+    },
+    {
+      "query": "Character video generation evaluation internal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Character string. Not equated to printed Character.ai."
+    },
+    {
+      "query": "Character.ai video evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Character.ai spelling searched separately from heard Character and Character AI."
+    },
+    {
+      "query": "AI Engineer World's Fair Evaling Video Slop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Atmos understandability sound quality generated video",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Atmos string. Not equated to Dolby Atmos."
+    },
+    {
+      "query": "Atmos correlation sound spike timestamp video",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Atmos plus timestamp sound-spike matching. Heard Atmos was not equated to Dolby Atmos."
+    },
+    {
+      "query": "talking animation lip sync unsolved mouth movement speech",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "door slam audio sync generated video evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com generated video physics evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Qwen3-VL video evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Qwen3-VL spelling searched separately from heard Quan."
+    },
+    {
+      "query": "site:arxiv.org video pacing evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "site:arxiv.org generated video physics benchmark",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "small VLM video judge demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "SeaDance official video model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard SeaDance string. Not equated to Seedance."
+    },
+    {
+      "query": "Seedance official video model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Seedance spelling searched separately from heard SeaDance."
+    },
+    {
+      "query": "VEO official video model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard VEO string. Not equated to a printed Veo product."
+    },
+    {
+      "query": "Veo official video model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Veo spelling searched separately from heard VEO."
+    }
+  ],
+  "https_retry": {
+    "query": "Atmos sound quality video evaluation",
+    "endpoint": "https://api.tavily.com/search",
+    "http_status": 432,
+    "urls": [],
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "site:github.com video generation evaluation lip sync",
+        "site:github.com audio video sync evaluation",
+        "site:github.com character continuity video generation evaluation",
+        "site:github.com generated video physics evaluation"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. The recording names no GitHub owner. Packet repository URLs were not returned and were not shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "queries": [
+        "site:arxiv.org generated video evaluation storytelling physics",
+        "site:arxiv.org lip sync evaluation generated video",
+        "site:arxiv.org audio visual synchronization video generation",
+        "site:arxiv.org character consistency video generation",
+        "multimodal video evaluation arxiv",
+        "site:arxiv.org video pacing evaluation",
+        "site:arxiv.org generated video physics benchmark"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. Context7 was not used as a paper source. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Character AI video evaluation sound",
+        "Character video generation evaluation internal",
+        "Character.ai video evaluation",
+        "Atmos sound quality video evaluation",
+        "Atmos understandability sound quality generated video",
+        "Atmos correlation sound spike timestamp video"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. The recording describes an internal evaluation service and names no customer. Heard Character was not equated to printed Character.ai. Heard Atmos was not equated to Dolby Atmos."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "b_PmGocP4rc Evaling Video Slop",
+        "AI Engineer World's Fair Evaling Video Slop",
+        "Evaling Video Slop Mayur Character",
+        "Evaling Video Slop Maor Bril Character.ai",
+        "small VLM video judge demonstration",
+        "generated video storytelling evaluation",
+        "generated video physics evaluation",
+        "character continuity generated video evaluation",
+        "video pacing evaluation generated clips",
+        "audio sync generated video evaluation",
+        "key frame timestamp sound spike matching video",
+        "lip sync unsolved generated video talking head",
+        "talking animation lip sync unsolved mouth movement speech",
+        "door slam audio sync generated video evaluation",
+        "multimodal video evaluation story physics audio sync"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. The YouTube watch URL was not returned by Tavily and was not shortlisted. Heard names were not equated to printed catalog spellings."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "Atmos sound quality video evaluation",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "note": "Intake already observed MCP and HTTPS HTTP 432. This scout retried Tavily. MCP tavily_search returned HTTP 432 on all 46 queries and no URL. One HTTPS retry also returned HTTP 432. tvly was not on PATH. TAVILY_API_KEY was set; the key was not printed. No Tavily URL was returned. The shortlist is empty. Packet URLs that Tavily did not return were not shortlisted. Firecrawl was not called. No page was opened."
+  },
+  "note": "MCP tavily_search returned HTTP 432 on every query. No URL was returned. The shortlist is empty. Heard SeaDance, VEO, Atmos, Quan, Mayur, Character, and Character AI were searched separately from printed Seedance, Veo, Dolby Atmos, Qwen, Qwen3-VL, Maor Bril, and Character.ai. Packet and catalog URLs were not invented onto the shortlist. Firecrawl was not used as a substitute."
+}

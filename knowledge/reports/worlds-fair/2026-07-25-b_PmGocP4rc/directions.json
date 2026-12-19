@@ -1,0 +1,46 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "taxonomy_version": "1.0.0",
+  "application_domains": ["media_creative", "developer_platforms"],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0. Heard Mayur and Mayor were not equated to printed Maor Bril. Heard Character was not equated to printed Character.ai except where the recording itself says Character AI.",
+  "dropped_facets": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "reason": "The recording says they moved from a complex pipeline to an agentic workflow with tools that validate quality, and that the repo is a harness. The talk's subject is how video quality is measured. Exclusion assigns measurement of those runs to evaluation_testing_benchmarking. The harness stays a demonstration inside evaluation, not a separate agent-architecture team."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "The questioner asks about tail traces of LMS judges, and the speaker says he will add hotel telemetry. Heard hotel was not equated to OpenTelemetry. The talk does not describe production tracing, incident response, or an LLMOps control plane. Exclusion assigns offline eval design to evaluation_testing_benchmarking."
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "reason": "The repo is described as a harness that can connect any agents or LLMs. The talk is not about a platform, SDK, or gateway other teams build on. Developer Platforms stays an application-domain facet."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened primary pages establish about video-quality evaluation in b_PmGocP4rc: clip score and LP IPS as frame-level checks, LLM as a judge, pairwise comparison instead of 1-to-10 scores, a small VLM that scores a 15-second video in about 3 seconds, V1 scoring 9.2 on camera work for a 4-second still, Judge Judy human annotation of 10 to 15 minutes, and the repo harness, without equating heard names to printed packet spellings unless a captured page does so?",
+      "entity_ids": ["e1", "e3", "e8", "e9", "e10", "e11", "e12", "e18", "e20", "e21", "e26"],
+      "depends_on": []
+    },
+    {
+      "category_code": "multimodal_realtime_systems",
+      "question": "What do opened primary pages establish about multimodal video evaluation in b_PmGocP4rc: story, physics, character continuity, pacing, audio sync, Atmos for sound quality, key-frame timestamp sound-spike matching, and lip sync as unsolved, without equating heard Atmos to Dolby or heard VEO to a printed Veo product unless a captured page does so?",
+      "entity_ids": ["e4", "e5", "e6", "e7", "e12", "e15"],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "question": "What do opened primary pages establish about the training-data construction in b_PmGocP4rc: manufacturing badness by corrupting good videos or generating random slop, pairing real footage against AI footage, consistent encoding, the same annotation on both sides, and 10 to 15 minute human calibration sessions, without treating the August packet as evidence?",
+      "entity_ids": ["e11", "e18", "e20"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do opened primary pages establish about training the small video judge in b_PmGocP4rc: distilling a committee of experts into a small VLM, pairwise A-versus-B training, heard Quan chosen after earlier post-training experience, a bigger slower model, and Fable as a costlier frontier option, without equating heard Quan to Qwen or Qwen3-VL and without equating heard Fable to Claude Fable unless a captured page does so?",
+      "entity_ids": ["e12", "e13", "e14", "e20", "e26"],
+      "depends_on": []
+    }
+  ]
+}

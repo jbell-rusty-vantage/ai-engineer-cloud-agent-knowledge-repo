@@ -1,0 +1,83 @@
+{
+  "video_id": "b_PmGocP4rc",
+  "category_code": "ai_data_engineering",
+  "run_id": "4f1166c0-9459-4e90-8c9b-1b8866f791dd",
+  "retrieved_at": "2026-12-19T04:38:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. captures.json records captures [], fetched [], capture_count 0, scout_shortlist [], and scout_shortlist_empty true after Tavily HTTP 432. No opened page named a package, library, or SDK.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Judge Judy",
+      "where": "intake entity e11 names_heard; scout.json queries Judge Judy video annotation 10 to 15 minutes calibration and site:github.com \"Judge Judy\" video; captures.json name_separation.judge_judy",
+      "why": "Heard product and annotation string. Heard Judge Judy was not equated to printed JudgeJudy. No capture named a package. A scout query string is not a captured package."
+    },
+    {
+      "name": "JudgeJudy",
+      "where": "intake entity e11 names_printed; scout.json queries JudgeJudy video evaluation GitHub, site:github.com JudgeJudy, and site:arxiv.org JudgeJudy; captures.json hunts.repository.reason",
+      "why": "Printed packet spelling kept separate from heard Judge Judy. No capture named this package. Packet URLs were not fetched."
+    },
+    {
+      "name": "the repo and harness",
+      "where": "intake entity e11 names_heard; scout.json queries Character repo harness video evaluation and site:github.com Character video evaluation harness; captures.json hunts.repository.reason",
+      "why": "The recording says the repo is a harness and does not name a GitHub owner or an installable package. No capture named a package."
+    },
+    {
+      "name": "character-ai/judgejudy",
+      "where": "intake entity e21 names_printed; captures.json note and hunts.repository.reason; scout.json do_not_equate",
+      "why": "Packet-only repository. It was not on the shortlist and was not fetched. No capture named this package."
+    },
+    {
+      "name": "Character, Character AI, and Character.ai",
+      "where": "intake entity e3; scout.json queries Character video evaluation training data pairwise, Character AI video slop evaluation harness, and Character.ai video evaluation training data; captures.json name_separation.character",
+      "why": "Heard employer strings and printed packet spellings were not equated. No capture named a Character package, library, or SDK."
+    },
+    {
+      "name": "Mayur and Maor Bril",
+      "where": "intake entity e1; scout.json queries Mayur Character video evaluation and Maor Bril Evaling Video Slop; captures.json name_separation.mayur",
+      "why": "Heard Mayur was not equated to printed Maor Bril. No capture named a package."
+    },
+    {
+      "name": "manufactured badness, pairwise A versus B, and real footage versus AI footage",
+      "where": "intake entity e20; scout.json demonstration queries; captures.json hunts.demonstration",
+      "why": "Training-data construction strings from the recording and the direction question. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "V1 and 9.2 on the camera work",
+      "where": "intake entity e18; scout.json query video judge 9.2 camera work 4 second still; captures.json hunts.case_study",
+      "why": "Internal judge case-study strings. No capture named a package."
+    },
+    {
+      "name": "Bradley-Terry",
+      "where": "captures.json name_separation.bradley_terry; intake entity e20 notes",
+      "why": "The recording does not say Bradley-Terry. It was not searched and was not filled from memory. No capture named a package."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_data_engineering/captures.json",
+    "directions/ai_data_engineering/scout.json"
+  ],
+  "note": "captures.json captures is empty and fetched is empty. scout.json shortlist is empty. Tavily MCP returned HTTP 432 and no URL. No captured page named a package, so resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered. Heard Judge Judy was not equated to printed JudgeJudy. Heard Character and heard Character AI were not equated to printed Character.ai. Heard Mayur was not equated to printed Maor Bril. Packet repository https://github.com/character-ai/judgejudy was not fetched.",
+  "transcript_text_copied": false
+}
