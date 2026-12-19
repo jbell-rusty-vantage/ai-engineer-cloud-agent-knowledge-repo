@@ -165,3 +165,4 @@
 | [worlds-fair/2026-07-25-b_PmGocP4rc](worlds-fair/2026-07-25-b_PmGocP4rc/) | `worlds-fair` | draft | 2026-12-19 | What the storage transcript, the YouTube page, the talk page, JudgeJudy, CLIPScore, and LPIPS establish about b_PmGocP4rc |
 | [matthew-berman/2026-12-19-Sj46OWK8cxg](matthew-berman/2026-12-19-Sj46OWK8cxg/) | `matthew-berman` | draft | 2026-12-19 | What Sj46OWK8cxg adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
 | [worlds-fair/2026-07-24-31GUkCBD-Uc](worlds-fair/2026-07-24-31GUkCBD-Uc/) | `worlds-fair` | draft | 2026-12-19 | What the storage transcript, the YouTube page, the talk page, speaker pages, Arize docs, and Uber's Q1 2026 results establish about 31GUkCBD-Uc |
+| [matthew-berman/2026-12-19-8nZZ2oQhx4E](matthew-berman/2026-12-19-8nZZ2oQhx4E/) | `matthew-berman` | draft | 2026-12-19 | What 8nZZ2oQhx4E adds to the Matthew Berman timeline, and which concrete claim a primary page supports |
