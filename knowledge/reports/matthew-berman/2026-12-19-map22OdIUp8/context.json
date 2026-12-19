@@ -1,0 +1,231 @@
+{
+  "video_id": "map22OdIUp8",
+  "oldest_first_index": 75,
+  "published_on": "2023-06-13",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-06-13T07:16:32-07:00. JSON-LD uploadDate is the same timestamp. The offset -07:00 puts the UTC instant at 2023-06-13T14:16:32Z. The visible Uploaded at line is 2023-06-13. The visible Published at line is empty. The scrape metadata timezone field is America/New_York and is not the video offset. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "How to Install Meta's FREE Text-to-Music AI Generator Locally (AudioGen)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How to Install Meta's FREE Text-to-Music AI Generator Locally (AudioGen)",
+  "channel": "Matthew Berman",
+  "length_visible": "08:29",
+  "duration_metadata": "PT8M29S",
+  "jsonld_duration": "PT509S",
+  "length_note": "The visible length 08:29, the metadata duration PT8M29S, and the JSON-LD duration PT509S are the same length, 509 seconds.",
+  "category": "Science & Technology",
+  "views": "49659",
+  "likes": "999",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-19, not a 2023 snapshot. JSON-LD WatchAction userInteractionCount is 49659 and LikeAction userInteractionCount is 999.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/facebookresearch/audiocraft",
+    "https://google-research.github.io/seanet/musiclm/examples/",
+    "https://colab.research.google.com/drive/1fxGqfg96RBUvGxZ1XXN07s3DthrKUl4-?usp=sharing#scrollTo=32g-tH7IZz5N",
+    "https://aitestkitchen.withgoogle.com/experiments/music-lm",
+    "https://gist.github.com/mberman84/abbe218942ad67b8adfb8f8f76d4abff",
+    "https://gist.github.com/mberman84/2897fb071a9c44a6617b4aa37831632c",
+    "https://gist.github.com/mberman84/cd8b2a8167b800b6dd1fdb72f4e0a7a4"
+  ],
+  "queries": [
+    {
+      "query": "NVIDIA CUDA Toolkit downloads developer.nvidia.com/cuda-downloads",
+      "tool": "tvly search --json",
+      "exit": 3,
+      "http_status": null,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    },
+    {
+      "query": "NVIDIA CUDA Toolkit downloads developer.nvidia.com/cuda-downloads",
+      "tool": "Tavily HTTPS status check of the same query after the CLI printed no HTTP status",
+      "exit": null,
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": [
+    "facebookresearch audiocraft MusicGen AudioGen license",
+    "Google MusicLM examples arcade soundtrack",
+    "Google AI Test Kitchen MusicLM experiment"
+  ],
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=map22OdIUp8",
+      "role": "watch",
+      "supports": [
+        "c14",
+        "c39",
+        "c45",
+        "c48",
+        "c67",
+        "c75"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10",
+        "c11",
+        "c12",
+        "c13",
+        "c15",
+        "c16",
+        "c17",
+        "c18",
+        "c19",
+        "c20",
+        "c21",
+        "c22",
+        "c23",
+        "c24",
+        "c25",
+        "c26",
+        "c27",
+        "c28",
+        "c29",
+        "c30",
+        "c31",
+        "c32",
+        "c33",
+        "c34",
+        "c35",
+        "c36",
+        "c37",
+        "c38",
+        "c40",
+        "c41",
+        "c42",
+        "c43",
+        "c44",
+        "c46",
+        "c47",
+        "c49",
+        "c50",
+        "c51",
+        "c52",
+        "c53",
+        "c54",
+        "c55",
+        "c56",
+        "c57",
+        "c58",
+        "c59",
+        "c60",
+        "c61",
+        "c62",
+        "c63",
+        "c64",
+        "c65",
+        "c66",
+        "c68",
+        "c69",
+        "c70",
+        "c71",
+        "c72",
+        "c73",
+        "c74"
+      ]
+    },
+    {
+      "url": "https://github.com/facebookresearch/audiocraft",
+      "role": "audiocraft_repository",
+      "supports": [
+        "c12",
+        "c43",
+        "c74"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c11",
+        "c13",
+        "c15",
+        "c32",
+        "c34",
+        "c42",
+        "c68"
+      ]
+    },
+    {
+      "url": "https://www.flowmusic.app/",
+      "requested_url": "https://aitestkitchen.withgoogle.com/experiments/music-lm",
+      "role": "ai_test_kitchen_redirect",
+      "supports": [],
+      "contradicts": [],
+      "leaves_open": [
+        "c4",
+        "c6",
+        "c7",
+        "c8",
+        "c9",
+        "c10"
+      ]
+    },
+    {
+      "url": "https://developer.nvidia.com/cuda-downloads",
+      "role": "cuda_downloads",
+      "supports": [
+        "c28",
+        "c29"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c25",
+        "c34"
+      ]
+    },
+    {
+      "url": "https://gist.github.com/mberman84/cd8b2a8167b800b6dd1fdb72f4e0a7a4",
+      "role": "local_install_command_file",
+      "supports": [
+        "c32",
+        "c37",
+        "c38",
+        "c39",
+        "c42",
+        "c43",
+        "c44"
+      ],
+      "contradicts": [],
+      "leaves_open": [
+        "c17",
+        "c18",
+        "c19",
+        "c21",
+        "c22",
+        "c34",
+        "c62"
+      ]
+    }
+  ],
+  "not_opened": [
+    "https://google-research.github.io/seanet/musiclm/examples/",
+    "https://colab.research.google.com/drive/1fxGqfg96RBUvGxZ1XXN07s3DthrKUl4-?usp=sharing#scrollTo=32g-tH7IZz5N",
+    "https://gist.github.com/mberman84/abbe218942ad67b8adfb8f8f76d4abff",
+    "https://gist.github.com/mberman84/2897fb071a9c44a6617b4aa37831632c",
+    "https://arxiv.org/abs/2301.11325"
+  ],
+  "notes": [
+    "The watch title matches the order-file title and contains Meta, FREE, and AudioGen. The description body contains Meta and MusicGen. It does not contain FREE or AudioGen.",
+    "The description links AudioCraft Github, MusicLM examples, MusicGen Colab, AI Test Kitchen, Cuda Checker, Audiocraft Script, and Audiocraft Install. It does not link a CUDA downloads URL.",
+    "The opened AudioCraft README says the library contains AudioGen and MusicGen. It calls MusicGen a controllable text-to-music model and AudioGen a text-to-sound model. The watch title uses AudioGen for a text-to-music generator. The description names MusicGen.",
+    "The caption summary says Facebook research and completely open-source. The repository owner path is facebookresearch. The opened README does not print the words Meta or Facebook. Code is MIT. Model weights are CC-BY-NC 4.0.",
+    "The current README requires Python 3.9 and PyTorch 2.1.0. The install gist pins python=3.10.11 and pytorch-cuda=11.8. The README is the page at retrieval, not a 2023-06-13 snapshot. Latest commit line on the repo page is Mar 13, 2025.",
+    "The AI Test Kitchen URL redirected to https://www.flowmusic.app/, titled Google Flow Music, and does not name MusicLM, a length control, Katy Perry, or an arcade-game caption.",
+    "Index 5 already recorded the MusicLM examples page. This pass did not reopen it, so the arcade-game caption remains unchecked here.",
+    "The Colab notebook was not opened, so the 8-second default and the five-prompt list remain unchecked.",
+    "The CUDA page host is developer.nvidia.com and the path is /cuda-downloads. The visible heading is CUDA Toolkit 13.5.1 Downloads. ogTitle is CUDA Toolkit 13.3 Update 1 Downloads. The page lists Windows versions 10 and 11. It does not print Windows 11 as a separate product sentence beyond that version list.",
+    "The transcript was not read in this context pass. The watch capture has the transcript section removed."
+  ]
+}
