@@ -1,0 +1,180 @@
+{
+  "video_id": "Ur-1PI9SMfw",
+  "oldest_first_index": 84,
+  "published_on": "2023-06-27",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-06-27T11:43:41-07:00. That instant is 2023-06-27T18:43:41Z, so the UTC calendar date is also 2023-06-27. The visible Uploaded at line is 2023-06-27. The visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "Pascal Pfeiffer - Kaggle, Fine-Tuning, h2o.ai, GPT4, Falcon 40b, Open Source",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Pascal Pfeiffer - Kaggle, Fine-Tuning, h2o.ai, GPT4, Falcon 40b, Open Source",
+  "channel": "Matthew Berman",
+  "length_visible": "59:36",
+  "duration_metadata": "PT59M36S",
+  "jsonld_duration": "PT3576S",
+  "length_note": "Visible length 59:36, metadata duration PT59M36S, and JSON-LD duration PT3576S are the same 3576 seconds.",
+  "category": "Science & Technology",
+  "views": "10488",
+  "likes": "297",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-19, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-06-27 is the next calendar day after index 83 (2023-06-26) and 12 calendar days after index 77 (2023-06-15). The description does not link index 77 or index 68.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://h2o.ai/",
+    "https://github.com/h2oai/h2o-llmstudio",
+    "https://gpt-gm.h2o.ai/"
+  ],
+  "description_note": "The description interviews Pascal Pfeiffer, the Principal Data Scientist at h2o.ai, and names LLM fine-tuning, Kaggle Grandmaster, h2o.ai, Falcon 40b, and open source. Labeled links are h2o.ai https://h2o.ai/, LLM Studio Github https://github.com/h2oai/h2o-llmstudio, and h2o GPT https://gpt-gm.h2o.ai/. The description does not print gpt.h2o.ai, a Hugging Face h2oai URL, a Pascal Pfeiffer page, kaggling Pascal, index 77, or index 68.",
+  "queries": [
+    {
+      "query": "h2oai h2o-llmstudio GitHub Docker OASST LoRA Falcon CLI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": [
+    "gpt.h2o.ai gpt-gm.h2o.ai H2O GPT hosted chat",
+    "huggingface.co/h2oai Falcon models",
+    "Hugging Face text-generation-inference flash attention Falcon",
+    "Pascal Pfeiffer kaggling Pascal Kaggle Grandmaster"
+  ],
+  "tavily_searches": 1,
+  "tavily_note": "One Tavily search returned HTTP 432. No snippet was used. Further Tavily searches were not sent after the usage-limit failure. Primary URLs came from the watch-page description and from the research objectives in the summary.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=Ur-1PI9SMfw",
+      "final_url": "https://www.youtube.com/watch?v=Ur-1PI9SMfw",
+      "role": "watch page",
+      "http_status": 200,
+      "capture_path": "captures/watch.md",
+      "sha256": "0182bd78aac9d88a03347e5da47e0bfb8aa445a8481d17880553c711c91e77c0",
+      "capture_note": "HTTP 200. Transcript section omitted from the saved capture. Title, channel, Uploaded at, empty Published at, length, duration metadata, and description were kept."
+    },
+    {
+      "url": "https://github.com/h2oai/h2o-llmstudio",
+      "final_url": "https://github.com/h2oai/h2o-llmstudio",
+      "role": "official H2O LLM Studio repository named by the description",
+      "http_status": 200,
+      "capture_path": "captures/h2o-llmstudio.md",
+      "sha256": "a3ba831cc9cd3704d74819d890b6f69bf316796b0af3d217da873d6c70835b19",
+      "capture_note": "Current README, not a 2023-06-27 snapshot. Title is H2O LLM Studio, a framework and no-code GUI for fine-tuning LLMs. README names LoRA, 8-bit training, Docker image h2oairelease/h2oai-llmstudio-app:latest, uv and make setup, CLI train.py, DDP via distributed_train.sh, OASST data via CLI, chat with a trained model, Hugging Face export, and Apache 2.0. The retrieved README does not print Falcon, int4, or git clone. Docs URL is https://docs.h2o.ai/h2o-llmstudio/ and was not opened. Model checkpoints point at https://huggingface.co/h2oai/."
+    },
+    {
+      "url": "https://huggingface.co/h2oai",
+      "final_url": "https://huggingface.co/h2oai",
+      "role": "h2oai Hugging Face organization page named in the interview and linked from the llm Studio README",
+      "http_status": 200,
+      "capture_path": "captures/hf-h2oai.md",
+      "sha256": "206887d730c4e487465b8d263ae4265f6fed7f0392421100aa369cfb5c4aa8df",
+      "capture_note": "Current organization page, not a 2023-06-27 snapshot. Heading is h2oai (H2O.ai), verified company, website https://h2o.ai/. Models heading is models89 and the page says View 89 models. Visible recent cards are later h2o-lightning, timeh2o, and pii_masker names. The retrieved page does not contain Falcon, a count near 20, or a Falcon 40 billion / trillion-token line. Datasets heading is datasets22. One listed dataset is h2oai/openassistant_oasst1_h2ogpt_llama2_chat, updated Jul 31, 2023."
+    },
+    {
+      "url": "https://gpt-gm.h2o.ai/",
+      "final_url": null,
+      "role": "hosted H2O GPT URL named by the description and matching index 77's host string",
+      "http_status": null,
+      "result": "DNS resolution failed",
+      "capture_path": "captures/gpt-gm-h2o-ai-dns-failure.txt",
+      "sha256": "1c86f3819d12016758cdd9a9a873d3f6772223be0fb006bf97c867edededa1da",
+      "capture_note": "Firecrawl reported DNS resolution failed for hostname gpt-gm.h2o.ai. Index 77 already recorded a later DNS failure for this host. This retrieval cannot show whether the host served three llm Studio fine-tunes."
+    },
+    {
+      "url": "https://gpt.h2o.ai/",
+      "final_url": "https://h2o.ai/",
+      "role": "document-chat host named in the interview; index 77 GitHub title also named this URL",
+      "http_status": 200,
+      "capture_path": "captures/gpt-h2o-ai.md",
+      "sha256": "054d0f296f99dd3a5861d71f5b06dc601eb9f52bed2a47a8d5ccaf84b477fbb0",
+      "capture_note": "Requested https://gpt.h2o.ai/. Metadata sourceURL is https://gpt.h2o.ai/. Final url and canonicalUrl are https://h2o.ai/. The retrieved page is the H2O.ai Sovereign AI Platform homepage, not a document-chat interface. Saved metadata foundingDate is null. The page body does not print 2012. The page names Driverless AI, h2oGPTe, H2O AI Cloud, and Kaggle Grandmasters. It says in production for over a decade. It does not name Falcon, gpt-gm.h2o.ai, or three llm Studio fine-tunes. Footer copyright is 2026."
+    }
+  ],
+  "firecrawl_opens": 5,
+  "not_opened": [
+    "https://h2o.ai/",
+    "https://docs.h2o.ai/h2o-llmstudio/",
+    "https://huggingface.co/h2oai/models",
+    "https://github.com/huggingface/text-generation-inference",
+    "https://github.com/h2oai/h2ogpt",
+    "https://huggingface.co/tiiuae/falcon-40b",
+    "https://kaggle.com/",
+    "https://twitter.com/kagglingPascal"
+  ],
+  "canonical_urls": {
+    "e1": "https://www.youtube.com/@matthew_berman",
+    "e2": "",
+    "e4": "https://h2o.ai/",
+    "e5": "https://huggingface.co/",
+    "e12": "https://github.com/h2oai/h2o-llmstudio",
+    "e13_description_host": "https://gpt-gm.h2o.ai/",
+    "e13_spoken_document_chat_host": "https://gpt.h2o.ai/",
+    "e13_current_gpt_h2o_ai_resolves_to": "https://h2o.ai/",
+    "e28": "",
+    "e34": "",
+    "e39": "https://github.com/h2oai/h2o-llmstudio",
+    "e40": "",
+    "note": "Canonical URLs filled only from pages opened in this pass or from the watch-page description. Person pages, TGI, Falcon cards, and the false-promise paper were not opened here. Index 73 already opened the false-promise paper. Index 68 already opened tiiuae/falcon-40b."
+  },
+  "claim_support": {
+    "supports": [
+      "c2",
+      "c48",
+      "c52",
+      "c58",
+      "c59",
+      "c61",
+      "c63",
+      "c64",
+      "c65",
+      "c80"
+    ],
+    "supports_note": "c2 is supported only for the description lines Principal Data Scientist at h2o.ai and the interview topic Kaggle Grandmaster; PhD, hydrogen torch, and label Genie stay transcript. c59 is supported only for DDP on multiple GPUs. c65 is supported only for the existence of the named Hugging Face page and the description host gpt-gm.h2o.ai; the three hosted fine-tunes are not shown. c80 is now settled by the watch page.",
+    "contradicts_or_differs": [
+      "c13",
+      "c15",
+      "c51",
+      "c54",
+      "c57",
+      "c71",
+      "c81",
+      "c84"
+    ],
+    "contradicts_note": "c13: current h2oai Hugging Face page lists 89 models, not around 20; that count is this retrieval, not 2023-06-27. c15 and c84: gpt.h2o.ai currently resolves to the company homepage, not a document-chat radio interface. c51: the opened Hugging Face page does not state Falcon 40 billion or a trillion tokens. c54: the current llm Studio README says fine-tune any LLM and does not name Falcon. c57: the README names 8-bit training, not int4. c71: the description host is gpt-gm.h2o.ai while the interview also named gpt.h2o.ai; those remain two strings. c81: the spoken about-10-years line is not settled. The current company page says in production for over a decade. Saved metadata foundingDate is null, and the page body does not print 2012.",
+    "leaves_open": [
+      "c3",
+      "c4",
+      "c8",
+      "c10",
+      "c11",
+      "c12",
+      "c14",
+      "c44",
+      "c50",
+      "c51",
+      "c53",
+      "c54",
+      "c55",
+      "c56",
+      "c57",
+      "c60",
+      "c62",
+      "c66",
+      "c82",
+      "c83",
+      "c85",
+      "c86",
+      "c87",
+      "c88",
+      "c89",
+      "c90",
+      "c91"
+    ],
+    "leaves_open_note": "TGI and flash attention were not opened, so c10-c12 and c82 stay open. The 2023 Hugging Face count near 20, three hosted llm Studio models, Falcon 7B timings, Pascal Pfeiffer roles beyond the description, kaggling Pascal, Kaggle Grandmaster rules, rumored GPT-4 figures, and the false-promise title match stay open. c89: published_on is 12 days after index 77, and the description does not identify the earlier H2O GPT video. c62: the README says a user can chat with a trained model; the failed demo chat on a development build is not settled."
+  },
+  "transcript_text_pasted": false
+}
