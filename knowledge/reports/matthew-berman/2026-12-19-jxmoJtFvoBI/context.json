@@ -1,0 +1,268 @@
+{
+  "video_id": "jxmoJtFvoBI",
+  "oldest_first_index": 82,
+  "published_on": "2023-06-23",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-06-23T10:08:46-07:00. That instant is 2023-06-23T17:08:46Z, so the UTC calendar date is also 2023-06-23. The visible Uploaded at line is 2023-06-23 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "MPT30b - NEW Open-Source Foundational Model That Blows Me Away 🤯",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "MPT30b - NEW Open-Source Foundational Model That Blows Me Away 🤯",
+  "channel": "Matthew Berman",
+  "length_visible": "13:50",
+  "duration_metadata": "PT13M50S",
+  "jsonld_duration": "PT830S",
+  "length_note": "Visible length is 13:50, which is 830 seconds. Metadata duration PT13M50S and JSON-LD PT830S are also 830 seconds.",
+  "category": "Science & Technology",
+  "views": "46594",
+  "likes": "1625",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-19, not a 2023 snapshot.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "bit.ly/3OtbnQx",
+    "https://huggingface.co/mosaicml/mpt-30b",
+    "https://www.mosaicml.com/blog/mpt-30b",
+    "https://huggingface.co/mosaicml/mpt-30b-instruct",
+    "https://huggingface.co/mosaicml/mpt-30b-chat",
+    "https://www.patreon.com/join/TheBlokeAI",
+    "https://huggingface.co/TheBloke/mpt-30B-instruct-GGML",
+    "https://huggingface.co/TheBloke/mpt-30B-chat-GGML"
+  ],
+  "description_note": "The description says the video reviews MPT30b chat and instruct versions, calls the model open-source and commercially viable, and says it fits on a consumer-grade GPU. Labeled links include Blog Announcement https://www.mosaicml.com/blog/mpt-30b, Chat Version https://huggingface.co/mosaicml/mpt-30b-chat, and GGML Chat Version https://huggingface.co/TheBloke/mpt-30B-chat-GGML. The retrieved description does not print a KoboldCpp URL or a Hugging Face Space URL. Runpod is printed as bit.ly/3OtbnQx without a scheme.",
+  "queries": [
+    {
+      "query": "MosaicML MPT-30B announcement blog mpt-30b commercial license 8k context",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "snippets_used": false
+    }
+  ],
+  "tavily_searches": 1,
+  "tavily_note": "One Tavily search returned HTTP 432. No snippet was used. Further Tavily searches were not sent after the usage-limit failure. Primary URLs came from the watch-page description, from the recovered Databricks announcement URL, and from links printed on the opened TheBloke page.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=jxmoJtFvoBI",
+      "final_url": "https://www.youtube.com/watch?v=jxmoJtFvoBI",
+      "role": "watch page",
+      "http_status": 200,
+      "capture_path": "captures/watch.md",
+      "sha256": "1a22d2aa7127ee3f0ea483359c4ff8a509f75e7bfb3ff066fee9517e95b57ae2",
+      "capture_note": "HTTP 200. Transcript section omitted from the saved capture. Title, channel, Uploaded at, empty Published at, length, duration metadata, and description were kept."
+    },
+    {
+      "url": "https://www.mosaicml.com/blog/mpt-30b",
+      "final_url": "https://www.databricks.com/blog/tag/ai-research",
+      "role": "description announcement URL",
+      "http_status": 200,
+      "capture_path": "captures/blog-mpt-30b.md",
+      "sha256": "3de91c36ced2f7208cdd7aea62b502a49cd7fe6b21ada9d811853fb2da305ae4",
+      "capture_note": "Description URL https://www.mosaicml.com/blog/mpt-30b resolved to https://www.databricks.com/blog/tag/ai-research. Canonical URL on that retrieval is https://www.databricks.com/blog/category/research/ai-research. The saved body is an AI Research listing and does not contain the MPT-30B announcement text. Index 53 recorded that https://www.mosaicml.com/blog/mpt-7b resolved to https://www.databricks.com/blog/mpt-7b; this MPT-30B description URL did not resolve to the post."
+    },
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-30b-chat",
+      "final_url": "https://huggingface.co/mosaicml/mpt-30b-chat",
+      "role": "MPT-30B chat model card",
+      "http_status": 401,
+      "capture_path": "captures/hf-mpt-30b-chat.md",
+      "sha256": "7479f76e2b4bfe504102dcbafa0c0cf69be16f886bf254819dabe19b8d45fd7e",
+      "capture_note": "Failed open. HTTP 401 Unauthorized. Body title is 404 – Hugging Face and the text says the page cannot be found. Not replaced. License, model date, and the embedded original card were later read from the TheBloke GGML page."
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/mpt-30B-chat-GGML",
+      "final_url": "https://huggingface.co/TheBloke/mpt-30B-chat-GGML",
+      "role": "TheBloke MPT-30B chat GGML page",
+      "http_status": 200,
+      "capture_path": "captures/hf-thebloke-mpt-30b-chat-ggml.md",
+      "sha256": "399888c52a2a263e22b58b2c77d4b9f1cde4ea502a6606e24bbdcb008719d37e",
+      "capture_note": "HTTP 200. Sidebar license cc-by-nc-sa-4.0. The page embeds the original MosaicML MPT-30B-chat card, including CC-By-NC-SA-4.0, model date June 22, 2023, sequence length 8192, and a demo link to https://huggingface.co/spaces/mosaicml/mpt-30b-chat."
+    },
+    {
+      "url": "https://www.databricks.com/blog/mpt-30b",
+      "final_url": "https://www.databricks.com/blog/mpt-30b",
+      "role": "MPT-30B announcement recovered after the description URL missed the post",
+      "http_status": 200,
+      "capture_path": "captures/databricks-blog-mpt-30b.md",
+      "sha256": "d49404ae36e37837d9758286ff574d0cc9de6c255a3fa1eef98bf1458c99fb4d",
+      "capture_note": "HTTP 200. Title MPT-30B: Raising the bar for open-source foundation models. article:published_time Thu, 06/22/2023 - 09:54. article:modified_time Thu, 11/05/2026 - 16:41. Table 1, Table 2, and the data-mix figures are images; dataset names and WizardCoder's numeric score are not in the extracted text."
+    }
+  ],
+  "firecrawl_opens": 5,
+  "failed_opens": [
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-30b-chat",
+      "http_status": 401,
+      "reason": "Unauthorized response whose body is a Hugging Face 404 page."
+    },
+    {
+      "url": "https://www.mosaicml.com/blog/mpt-30b",
+      "http_status": 200,
+      "reason": "Resolved to the Databricks AI Research tag page rather than the MPT-30B post. The post was opened separately at https://www.databricks.com/blog/mpt-30b."
+    }
+  ],
+  "not_opened": [
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-30b",
+      "why": "Linked from the watch description as HuggingFace Page. Open budget was used on the watch page, the description announcement URL, the chat card, the TheBloke chat GGML page, and the recovered announcement."
+    },
+    {
+      "url": "https://huggingface.co/mosaicml/mpt-30b-instruct",
+      "why": "Linked from the watch description. Not opened."
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/mpt-30B-instruct-GGML",
+      "why": "Linked from the watch description. The chat GGML page was opened because that is the file family he ran."
+    },
+    {
+      "url": "https://github.com/LostRuins/koboldcpp",
+      "why": "Named on the opened TheBloke page as the recommended client. Not opened. Force version 500, CLBlast, the Windows exe, and the double-click bug stay open."
+    },
+    {
+      "url": "https://huggingface.co/spaces/mosaicml/mpt-30b-chat",
+      "why": "Linked from the embedded original card on the TheBloke page as Demo on Hugging Face Spaces. Not opened. The scored rubric, free-GPU token limit, and Snake cutoff stay open."
+    },
+    {
+      "url": "https://www.patreon.com/join/TheBlokeAI",
+      "why": "Linked from the watch description. The TheBloke page also prints a Patreon URL. Not opened."
+    }
+  ],
+  "captures": [
+    {"path": "captures/watch.md", "sha256": "1a22d2aa7127ee3f0ea483359c4ff8a509f75e7bfb3ff066fee9517e95b57ae2"},
+    {"path": "captures/blog-mpt-30b.md", "sha256": "3de91c36ced2f7208cdd7aea62b502a49cd7fe6b21ada9d811853fb2da305ae4"},
+    {"path": "captures/hf-mpt-30b-chat.md", "sha256": "7479f76e2b4bfe504102dcbafa0c0cf69be16f886bf254819dabe19b8d45fd7e"},
+    {"path": "captures/hf-thebloke-mpt-30b-chat-ggml.md", "sha256": "399888c52a2a263e22b58b2c77d4b9f1cde4ea502a6606e24bbdcb008719d37e"},
+    {"path": "captures/databricks-blog-mpt-30b.md", "sha256": "d49404ae36e37837d9758286ff574d0cc9de6c255a3fa1eef98bf1458c99fb4d"},
+    {"path": "captures/tavily-search-1.json", "sha256": "65b2c84fc3f28845f8c45ef9c5f5815e6ccdd66ac4a21b8ce44e5a31c2b9804a"}
+  ],
+  "support": {
+    "supports": [
+      {
+        "claim_ids": ["c2", "c5", "c10"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b", "https://www.youtube.com/watch?v=jxmoJtFvoBI"],
+        "note": "The recovered announcement title is MPT-30B: Raising the bar for open-source foundation models. It says MosaicML is expanding the Foundation Series with MPT-30B, an open-source model licensed for commercial use. The watch description links the Mosaic blog URL and names MosaicML. The post date is June 22, 2023, the day before published_on."
+      },
+      {
+        "claim_ids": ["c3", "c11"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b"],
+        "note": "The post names MPT-30B, uses 30e9 params in the FLOPs line, and says the model is significantly more powerful than MPT-7B and outperforms the original GPT-3. Figure 3's caption says models with 30 to 40 billion parameters. The embedded chat card on the TheBloke page lists n_parameters 29.95B."
+      },
+      {
+        "claim_ids": ["c8", "c9"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b"],
+        "note": "The post says since the launch of MPT-7B in May, and that the MPT-7B base, Instruct, Chat, and StoryWriter models have collectively been downloaded over 3M times."
+      },
+      {
+        "claim_ids": ["c12"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b"],
+        "note": "The post releases two fine-tuned variants, MPT-30B-Instruct and MPT-30B-Chat."
+      },
+      {
+        "claim_ids": ["c13", "c7"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b", "https://huggingface.co/TheBloke/mpt-30B-chat-GGML"],
+        "note": "The post says all MPT-30B models have an 8k token context window at training time, longer contexts via ALiBi, and FlashAttention. It compares 8k with 2k for LLaMa and Falcon. The embedded chat card lists sequence length 8192. The ChatGPT 4K comparison is not on these pages."
+      },
+      {
+        "claim_ids": ["c14", "c20"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b"],
+        "note": "The post says the MPT-30B family has strong coding abilities thanks to its pre-training data mixture, and Table 2 is captioned as zero-shot HumanEval pass@1. The table image itself was not read as text."
+      },
+      {
+        "claim_ids": ["c15"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b"],
+        "note": "The post says the model was extended to an 8k context window on NVIDIA H100 GPUs and that training later moved to H100s. It also says the earlier phase used A100 clusters. The caption's shorter line that they used H100s is supported, with that A100 phase also stated on the page."
+      },
+      {
+        "claim_ids": ["c16"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b"],
+        "note": "The post says the size was chosen to deploy on a single GPU, either 1x NVIDIA A100-80GB in 16-bit precision or 1x NVIDIA A100-40GB in 8-bit precision."
+      },
+      {
+        "claim_ids": ["c17", "c22", "c28", "c34"],
+        "urls": ["https://huggingface.co/TheBloke/mpt-30B-chat-GGML", "https://www.youtube.com/watch?v=jxmoJtFvoBI"],
+        "note": "The description links TheBloke GGML chat and instruct pages. The opened chat GGML page says the files are GGML format and tabulates q4_0, q4_1, q5_0, q5_1, and q8_0 with size and max RAM. q5_0 is 5-bit, 20.60 GB, 23.10 GB max RAM. q5_1 is the larger 5-bit file at 22.47 GB and 24.97 GB. The instruct GGML page was not opened."
+      },
+      {
+        "claim_ids": ["c24"],
+        "urls": ["https://huggingface.co/TheBloke/mpt-30B-chat-GGML", "https://www.youtube.com/watch?v=jxmoJtFvoBI"],
+        "note": "The TheBloke page links a Discord server and a Patreon page. The watch description links TheBloke Patreon. No opened page states that the speaker is a patron."
+      },
+      {
+        "claim_ids": ["c25", "c42", "c44"],
+        "urls": ["https://huggingface.co/TheBloke/mpt-30B-chat-GGML"],
+        "note": "The direct chat card returned 401. The TheBloke page prints a prompt template with <|im_start|> and <|im_end|> and the system line that the assistant gives helpful and honest answers. TheBloke says that template is based on the MPT 30B Chat Space code. The Mosaic card itself was not readable on this retrieval."
+      },
+      {
+        "claim_ids": ["c26"],
+        "urls": ["https://huggingface.co/TheBloke/mpt-30B-chat-GGML"],
+        "note": "The TheBloke page says these GGMLs are not compatible with llama.cpp or currently with text-generation-webui, and recommends KoboldCpp."
+      },
+      {
+        "claim_ids": ["c69"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b", "https://huggingface.co/TheBloke/mpt-30B-chat-GGML"],
+        "note": "The caption names no license identifier. The opened pages do: base Apache 2.0, Instruct commercial CC-By-SA-3.0, Chat non-commercial CC-By-NC-SA-4.0. This supports the later license check, not a caption-file claim."
+      }
+    ],
+    "contradicts": [
+      {
+        "claim_ids": ["c6"],
+        "urls": ["https://www.databricks.com/blog/mpt-30b", "https://huggingface.co/TheBloke/mpt-30B-chat-GGML"],
+        "note": "The announcement says MPT-30B is licensed for commercial use and that the base model is Apache 2.0. The same post says MPT-30B-Chat is a research artifact not meant for commercial use, with a non-commercial CC-By-NC-SA-4.0 license. The chat checkpoint he downloaded and scored is the non-commercial one. The watch description says commercially viable without naming the chat license."
+      },
+      {
+        "claim_ids": ["c32", "c46"],
+        "urls": ["https://www.youtube.com/watch?v=jxmoJtFvoBI"],
+        "note": "The caption says the KoboldCpp download link and the Hugging Face Space link will be in the description. The retrieved 2026 description does not print a KoboldCpp URL or a Space URL. That is the current description, not a 2023 snapshot."
+      }
+    ],
+    "leaves_open": [
+      {
+        "claim_ids": ["c7"],
+        "note": "8k context is on the announcement. No opened page states that this window is larger than most other open source models, or larger than a 4K ChatGPT model."
+      },
+      {
+        "claim_ids": ["c18"],
+        "note": "The announcement says Table 1 is the pre-training data mix from ten open-source corpora. The table is an image. The extracted text does not name C4, RedPajama, The Stack, Wikipedia, Semantic Scholar, or arXiv."
+      },
+      {
+        "claim_ids": ["c19"],
+        "note": "The announcement separately states an 8k window and strong coding ability. It does not say the 8k window is especially powerful for coding assignments."
+      },
+      {
+        "claim_ids": ["c21"],
+        "note": "The announcement says MPT-30B-Chat outperforms all models except WizardCoder and that Chat scores 37.2% on HumanEval. The extracted text does not print WizardCoder at 50. Table 2 is an image."
+      },
+      {
+        "claim_ids": ["c29"],
+        "note": "The description links the instruct GGML page. That page was not opened."
+      },
+      {
+        "claim_ids": ["c30", "c31", "c33", "c35", "c36", "c37", "c39"],
+        "note": "The TheBloke page names KoboldCpp, 8K context if set manually, and OpenCL GPU support. The KoboldCpp repository was not opened. Windows native availability, koboldcpp.exe, the double-click bug, Force version 500, CLBlast, and the 2K text-generation-webui limit stay open."
+      },
+      {
+        "claim_ids": ["c41", "c43"],
+        "note": "No opened page states that KoboldCpp should use instruct mode for the chat model, or a 2048 max-token setting."
+      },
+      {
+        "claim_ids": ["c46", "c47", "c48", "c49", "c50", "c51", "c52", "c53", "c54", "c55", "c56", "c57", "c58", "c59", "c60", "c61", "c62", "c63", "c64", "c71"],
+        "note": "The Mosaic chat Space was not opened. Rubric outcomes, the free-GPU token-limit suspicion, and the Snake cutoff stay transcript claims."
+      },
+      {
+        "claim_ids": ["c38", "c45", "c65", "c66", "c68", "c72"],
+        "note": "Local 4090 identification, the recording overload, closing remarks, the absence of a dollar amount in the caption, and the unused instruct rubric are transcript claims. The announcement does print cluster prices of $2.50 per A100-40GB hour and $5.00 per H100-80GB hour as of June 22, 2023; the caption itself has no dollar amount."
+      }
+    ]
+  },
+  "page_findings": [
+    "published_on is 2023-06-23 from datePublished and uploadDate 2023-06-23T10:08:46-07:00. Visible Uploaded at is 2023-06-23. Visible length 13:50 matches PT13M50S and JSON-LD PT830S.",
+    "The description announcement URL https://www.mosaicml.com/blog/mpt-30b resolved to https://www.databricks.com/blog/tag/ai-research, not to the post. The post was opened at https://www.databricks.com/blog/mpt-30b and is dated June 22, 2023.",
+    "The announcement says MPT-7B launched in May, the MPT-7B family was downloaded over 3M times, MPT-30B is commercially licensed and outperforms original GPT-3, and Instruct and Chat were released. Base license is Apache 2.0. Instruct is commercial CC-By-SA-3.0. Chat is non-commercial CC-By-NC-SA-4.0.",
+    "The announcement states 8k training context, ALiBi, FlashAttention, H100 use for the 8k extension after A100 training, and single-GPU deploy on A100-80GB at 16-bit or A100-40GB at 8-bit.",
+    "https://huggingface.co/mosaicml/mpt-30b-chat returned HTTP 401 with a 404 body. The TheBloke chat GGML page embeds the original card, lists q5_0 as 5-bit and smaller than q5_1, says the GGML files are not compatible with text-generation-webui, and recommends KoboldCpp.",
+    "KoboldCpp and the Mosaic chat Space were not opened. Dataset names in Table 1 and WizardCoder's numeric score were not in the announcement text because those tables are images."
+  ]
+}
