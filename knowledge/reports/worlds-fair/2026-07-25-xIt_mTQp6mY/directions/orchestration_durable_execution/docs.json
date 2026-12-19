@@ -1,0 +1,59 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "orchestration_durable_execution",
+  "run_id": "0121bd1e-06a9-49d8-b363-bb811a378baa",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "context7_adds_claim": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures named no package, library, or SDK. The extractor recorded an empty shortlist and named no package from a captured page.",
+  "named_but_not_queried": [
+    {
+      "name": "GitHub Actions",
+      "where": "intake/entities.json e27; scout.json orchestration.tools query strings; captures.json orchestration.tools",
+      "why": "The recording names GitHub Actions as a CI product. No capture named a package. GitHub Actions was not queried."
+    },
+    {
+      "name": "GitLab",
+      "where": "intake/entities.json e11; scout.json orchestration.tools query strings",
+      "why": "Named in intake as a CI host. No capture named a package."
+    },
+    {
+      "name": "CircleCI",
+      "where": "intake/entities.json e12; scout.json orchestration.tools query strings",
+      "why": "Named in intake as a CI host. No capture named a package."
+    },
+    {
+      "name": "Effect",
+      "where": "intake/entities.json e37; scout.json hunts.case_study query strings",
+      "why": "Intake records Effect as the migration target of an internal case study. Heard Effect was not equated to a package by a captured page. No capture named a package."
+    }
+  ],
+  "captures_checked": [
+    "directions/orchestration_durable_execution/captures.json",
+    "directions/orchestration_durable_execution/sources.jsonl",
+    "directions/orchestration_durable_execution/claims.jsonl",
+    "directions/orchestration_durable_execution/scout.json",
+    "directions/orchestration_durable_execution/findings.jsonl",
+    "directions/orchestration_durable_execution/snippets.jsonl",
+    "directions/orchestration_durable_execution/demos.jsonl"
+  ],
+  "captures_empty": true,
+  "scout_shortlist_empty": true,
+  "fetched": [],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "note": "captures.json captures is empty and fetched is empty. sources.jsonl cites only scout.json. claims c1 through c7 are insufficient. snippets.jsonl and demos.jsonl are empty. No captured page named a package, so resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered."
+}

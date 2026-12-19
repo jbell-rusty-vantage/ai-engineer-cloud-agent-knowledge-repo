@@ -1,0 +1,142 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-19T01:38:53Z",
+  "scout_shortlist_empty": true,
+  "tavily_http_status": 432,
+  "firecrawl_called": false,
+  "new_urls_opened": false,
+  "search_called": false,
+  "fetched": [],
+  "urls_fetched": [],
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "division": null,
+  "division_note": "Intake records that the recording says Kyle is co-founder of Human Layer. No lab, platform group, or subsidiary was spoken. Human Layer / HumanLayer is not a mega-company. No division was spoken. Heard Human Layer was not equated to printed catalog HumanLayer. No Tavily URL returned, so no page settled a division.",
+  "note": "Scout returned no URLs after Tavily HTTP 432. This extractor fetched no URL, did not Firecrawl packet URLs, and did not search. Captures record the empty shortlist. August packet URLs were not used as support.",
+  "name_separation": {
+    "heard_not_equated_to_printed": [
+      "Kyle was not equated to catalog Kyle Mistele",
+      "Jeff Huntley was not equated to packet Geoffrey Huntley",
+      "Human Layer was not equated to catalog HumanLayer",
+      "Claude code was not equated to catalog Claude Code",
+      "open claws and open claw were not equated to OpenClaw",
+      "AST grep was not equated to packet ast-grep",
+      "Effect was not equated to packet Effect-TS"
+    ]
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Ralph bash loop Jeff Huntley GitHub repository",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "locator": "scout.json hunts.repository; queries Ralph bash loop Jeff Huntley GitHub repository, Human Layer GitHub repository control loop, AST grep GitHub repository, ast-grep official documentation GitHub, Effect-TS GitHub repository"
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv control theory agent loop sensor setpoint controller actuator coding agent",
+      "http_status": 432,
+      "https_http_status": 432,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; queries arxiv control theory agent loop sensor setpoint controller actuator coding agent, arxiv.org Ralph bash loop coding agent, arxiv.org golden patterns coding agent control loop"
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Human Layer RPC API Effect migration case study",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; queries Human Layer RPC API Effect migration case study, Effect RPC API migration coding agent"
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Human Layer control loop demonstration golden patterns",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; queries Human Layer control loop demonstration golden patterns, xIt_mTQp6mY Loop Engineering from First Principles"
+    }
+  },
+  "orchestration": {
+    "division": null,
+    "strategy": {
+      "status": "insufficient",
+      "query": "Human Layer agent loop strategy control theory incremental",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "claim_ids": ["c5"]
+    },
+    "framework": {
+      "status": "insufficient",
+      "query": "Human Layer agent loop framework control theory",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "claim_ids": ["c6"]
+    },
+    "tools": {
+      "status": "insufficient",
+      "query": "Human Layer AST grep Effect Claude code tools",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "claim_ids": ["c7"]
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "intake_read": [
+    "intake/summary.md",
+    "intake/entities.json",
+    "intake/continuity.json"
+  ],
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false,
+  "captures": [
+    {
+      "path": "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "locator": "scout.json shortlist is empty; every query urls_returned is empty; HTTP 432"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "url": null,
+      "piece": "strategy",
+      "locator": "scout.json orchestration.strategy; query Human Layer agent loop strategy control theory incremental"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "url": null,
+      "piece": "framework",
+      "locator": "scout.json orchestration.framework; query Human Layer agent loop framework control theory"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "url": null,
+      "piece": "tools",
+      "locator": "scout.json orchestration.tools; query Human Layer AST grep Effect Claude code tools"
+    }
+  ]
+}

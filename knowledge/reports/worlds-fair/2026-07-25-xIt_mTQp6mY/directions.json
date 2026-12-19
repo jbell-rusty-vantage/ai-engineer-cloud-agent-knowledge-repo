@@ -1,0 +1,36 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "taxonomy_version": "1.0.0",
+  "application_domains": ["developer_platforms", "coding_assistants", "general_purpose"],
+  "continuity_gate": "intake/continuity.json exists; match_count 3; person_match_count 0; earlier HumanLayer catalog rows 8kMaTybvDUw, rmvDxxNubIg, and Ib5GBkD555M are company matches for Dex Horthy, a different person, with no ledger line and no committed bundle",
+  "dropped_facets": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "reason": "Packet confidence 35 percent. The talk is the loop architecture and the internal migration, not HumanLayer as a platform substrate. Exclusion assigns a single coding-agent product to coding_agents_software_engineering."
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "reason": "The feedback file is loaded into the actuator context. Exclusion assigns agent loop design to agent_architecture_harnesses."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened primary pages establish about the control-theory agent loop the recording describes: sensor, set point, measured error, controller, actuator, disturbance, remeasure, golden patterns, and Ralph as a bash loop, including strategy, framework, and tools as three separate pieces, without equating heard names to printed catalog spellings?",
+      "entity_ids": ["e1", "e2", "e8", "e16", "e17", "e18", "e20", "e31", "e37"],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What do opened primary pages establish about the coding-agent migration the recording describes: AST grep as the sensor, Effect as the target, handwritten golden patterns, a deterministic commit and pull request, and 150 RPC procedures at one per day taking 6 months?",
+      "entity_ids": ["e8", "e17", "e20", "e25", "e31", "e32", "e37"],
+      "depends_on": []
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "question": "What do opened primary pages establish about running the loop in CI: one daily GitHub Actions iteration, a version-controlled feedback file, a slash-iterate comment, and flow control that keeps at most one open labeled pull request?",
+      "entity_ids": ["e8", "e10", "e11", "e12", "e27", "e37"],
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened primary pages establish about the control-theory agent loop the recording describes: sensor, set point, measured error, controller, actuator, disturbance, remeasure, golden patterns, and Ralph as a bash loop, including strategy, framework, and tools as three separate pieces, without equating heard names to printed catalog spellings?",
+  "entity_ids": ["e1", "e2", "e8", "e16", "e17", "e18", "e20", "e31", "e37"],
+  "division": null,
+  "division_note": "Intake records that the recording says Kyle is co-founder of Human Layer. No lab, platform group, or subsidiary was spoken. Human Layer / HumanLayer is not a mega-company. No division was spoken. Heard Human Layer was not equated to printed catalog HumanLayer. No Tavily URL returned, so no page settled a division.",
+  "name_separation": {
+    "heard_not_equated_to_printed": [
+      "Kyle was not equated to catalog Kyle Mistele",
+      "Jeff Huntley was not equated to packet Geoffrey Huntley",
+      "Human Layer was not equated to catalog HumanLayer",
+      "Claude code was not equated to catalog Claude Code",
+      "open claws and open claw were not equated to OpenClaw",
+      "AST grep was not equated to packet ast-grep",
+      "Effect was not equated to packet Effect-TS"
+    ],
+    "printed_queries_kept_separate": [
+      "Kyle Mistele HumanLayer Loop Engineering from First Principles",
+      "Geoffrey Huntley Ralph",
+      "HumanLayer official site",
+      "ast-grep official documentation GitHub",
+      "Effect-TS GitHub repository"
+    ]
+  },
+  "queries": [
+    {
+      "query": "Human Layer control theory agent loop sensor set point controller actuator",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction"
+    },
+    {
+      "query": "Ralph bash loop Jeff Huntley GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "arxiv control theory agent loop sensor setpoint controller actuator coding agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper"
+    },
+    {
+      "query": "Human Layer GitHub repository control loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "AST grep GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "arxiv.org Ralph bash loop coding agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper"
+    },
+    {
+      "query": "Human Layer RPC API Effect migration case study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study"
+    },
+    {
+      "query": "Human Layer control loop demonstration golden patterns",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "Human Layer agent loop strategy control theory incremental",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy"
+    },
+    {
+      "query": "Human Layer agent loop framework control theory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework"
+    },
+    {
+      "query": "Human Layer AST grep Effect Claude code tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools"
+    },
+    {
+      "query": "Kyle co-founder Human Layer loop engineering",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e1_e8"
+    },
+    {
+      "query": "Kyle Mistele HumanLayer Loop Engineering from First Principles",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_catalog_spelling_separate"
+    },
+    {
+      "query": "Jeff Huntley Ralph bash loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e2_e16"
+    },
+    {
+      "query": "Geoffrey Huntley Ralph",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_packet_spelling_separate"
+    },
+    {
+      "query": "Claude code writing loops prompt Claude",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e17"
+    },
+    {
+      "query": "open claws loops write review merge release",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e18"
+    },
+    {
+      "query": "Effect RPC API migration coding agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e31_e37"
+    },
+    {
+      "query": "ast-grep official documentation GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_packet_spelling_separate"
+    },
+    {
+      "query": "Effect-TS GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_packet_spelling_separate"
+    },
+    {
+      "query": "arxiv.org golden patterns coding agent control loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper"
+    },
+    {
+      "query": "xIt_mTQp6mY Loop Engineering from First Principles",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "HumanLayer official site",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_catalog_spelling_separate"
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Ralph bash loop Jeff Huntley GitHub repository",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP and HTTPS returned HTTP 432 and no URL. Additional repository queries Human Layer GitHub repository control loop and AST grep GitHub repository also returned HTTP 432 and no URL. Printed-spelling queries ast-grep official documentation GitHub and Effect-TS GitHub repository were kept separate, returned HTTP 432, and were not equated to heard AST grep or Effect. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv control theory agent loop sensor setpoint controller actuator coding agent",
+      "http_status": 432,
+      "https_http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP and HTTPS returned HTTP 432 and no arXiv abs URL. Follow-up arXiv queries arxiv.org Ralph bash loop coding agent and arxiv.org golden patterns coding agent control loop also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Human Layer RPC API Effect migration case study",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP and HTTPS returned HTTP 432 and no case-study URL. Query Effect RPC API migration coding agent also returned HTTP 432 and no URL. Packet fold-repo and HumanLayer RPC-to-Effect printings were not opened and were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Human Layer control loop demonstration golden patterns",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP and HTTPS returned HTTP 432 and no demonstration URL. Query xIt_mTQp6mY Loop Engineering from First Principles also returned HTTP 432 and no URL. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "division": null,
+    "division_note": "Human Layer / HumanLayer is not a mega-company. No division was spoken. Strategy, framework, and tools stay separate hunts. No source was returned for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "query": "Human Layer agent loop strategy control theory incremental",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP and HTTPS returned HTTP 432 and no strategy URL. The control-theory loop terms sensor, set point, measured error, controller, actuator, disturbance, and remeasure were searched with the heard company string Human Layer. No page was returned to establish the strategy."
+    },
+    "framework": {
+      "status": "insufficient",
+      "query": "Human Layer agent loop framework control theory",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP and HTTPS returned HTTP 432 and no framework URL. Intake records Ralph as a bash loop and does not name a framework repository. No framework was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "query": "Human Layer AST grep Effect Claude code tools",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP and HTTPS returned HTTP 432 and no tools URL. Heard tools AST grep, Effect, and Claude code were searched without equating them to printed ast-grep, Effect-TS, or Claude Code. No tools page was returned."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 23,
+    "mcp_http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 23,
+    "https_call_count": 24,
+    "https_http_status": 432,
+    "https_note": "The first HTTPS probe used query Human Layer control theory agent loop sensor set point controller actuator and returned HTTP 432. The same 23 queries were then sent on HTTPS. Every HTTPS call returned HTTP 432 and no URL.",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit, with error This request exceeds your plan's set usage limit. tvly was not on PATH. The HTTPS API returned HTTP 432 on every query. No URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Heard names were not equated to printed catalog spellings. Firecrawl was not called. No snippets were written."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ]
+}

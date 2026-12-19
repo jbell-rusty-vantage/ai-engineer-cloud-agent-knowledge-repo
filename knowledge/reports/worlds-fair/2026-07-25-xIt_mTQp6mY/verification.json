@@ -1,0 +1,196 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "bundle_id": "2026-07-25-xIt_mTQp6mY",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-19T01:44:19Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript opening says the speaker's given name is Kyle and that he is co-founder of a company heard as Human Layer. It does not say Kyle Mistele, CTO, or the closed spelling HumanLayer."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The YouTube capture title is Loop Engineering from First Principles — Kyle Mistele, HumanLayer. The page says Uploaded at 2026-07-25 and Length 17:57. Those printed strings were not equated to the heard names in c1."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The talk-page speaker line prints Kyle Mistele and HumanLayer. The speaker-page heading is Kyle Mistele and the conference affiliation line is CTO · HumanLayer · 2026. Those printed strings were not equated to heard Kyle and Human Layer."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "Catalog line 852 published_on is 2026-07-25. queue.json storage_created_at is 2026-08-22T20:32:42.252Z and date_basis is catalog_published. Storage time is recorded separately from the publication date. The YouTube capture also prints Uploaded at 2026-07-25."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The storage transcript says current loops still produce 40,000-line pull requests, names Jeff Huntley and Ralph, and says Ralph works well if the user is not building on a team and not working on critical systems."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The talk-page essay names Geoff Huntley's Ralph and says Mistele sees its appeal especially in solo work and noncritical systems. The Ralph post byline is Geoffrey Huntley, dated 14 Jul 2025. Those printed given names were not equated to heard Jeff Huntley."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The storage transcript maps control theory onto a codebase with sensor, set point, measured error, controller, actuator, disturbance, and remeasure, and says control loops change a system incrementally."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The talk-page essay section Measure, correct and measure again restates sensor, set point, measured error, controller, actuator, disturbance, and measuring again, and names a thermostat, Kubernetes autoscaling, infrastructure-as-code, PostgreSQL autovacuum, and React's virtual DOM."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The storage transcript says they use AST grep as the sensor, that a scan produces about 50 keys per violation, and that they filter to four and sort deterministically."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The talk-page essay section Find old procedures—and stop adding new ones says Mistele chooses ast-grep, that ast-grep produced roughly 50 keys per violation, and that the team retained four fields and sorted the results deterministically. Printed ast-grep was not equated to heard AST grep."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The storage transcript says Human Layer is migrating its RPC API to Effect, that 150 RPC procedures at one per day would take 6 months, and that this is not a talk about Effect."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The talk-page essay says HumanLayer is migrating its RPC API to Effect, cites a backlog of 150 RPC procedures and roughly six months at one procedure per daily run, and calls that a planning estimate."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The storage transcript describes golden patterns written by hand, a daily CI iteration, a version-controlled markdown feedback file, a slash-iterate comment, and a shutdown if a labeled pull request is still open."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The talk-page essay describes handwritten golden patterns, a daily CI iteration, a Markdown feedback file, an /iterate comment, and a gate that permits at most one open pull request per loop."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The storage transcript says Boris Turney created Claude code, says open claws and later open claw, says the open code team shipped a renderer, says packwork, and says HypeScript. Those hearings were not equated to printed names."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The talk-page essay prints Boris Cherny, OpenClaw, OpenCode, Packwerk, TypeScript, and a Vite-based Next.js fork. Those printed strings were not equated to the heard strings in c15."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "Heard Kyle, Human Layer, Jeff Huntley, Boris Turney, open claw, open code, AST grep, Effect, packwork, and HypeScript remain separate from the printed catalog, YouTube, talk-page, speaker-page, and packet strings. The claim stays contested."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The Ralph post is titled Ralph Wiggum as a software engineer, by Geoffrey Huntley, dated 14 Jul 2025. The talk-page Resources list that URL under From the talk."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The ast-grep README capture and the re-opened README at a7a07ae6cb7cad74d6b0193a381e43290c8f973f say ast-grep is a CLI tool for code structural search, lint, and rewriting. The GitHub page title and description say Written in Rust. The commit list until 2026-07-26 starts with that hash on Jul 23, 2026."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The re-opened humanlayer/skills README at commit 39fb32786ae7a7cd864cf2c237148c38b1e4db07 lists design-control-loop and the command npx skills add humanlayer/skills --skill design-control-loop. The commit page says feat: add design-control-loop skill, committed Jun 30, 2026, with author login K-Mistele. The run capture skills.md is the later default-branch README and was not used as the talk-window file."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The re-opened design-control-loop SKILL.md at commit 39fb32786ae7a7cd864cf2c237148c38b1e4db07 defines set point, sensor, controller, actuator, and disturbances, and the Outputs section names a scheduled coding-agent workflow, a memory/feedback file, and an optional dampener. That file was absent from the run captures folder."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The storage transcript names no paper and no arXiv id. Direction scout paper hunts record Tavily HTTP 432 and no URL. No paper was opened. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The storage transcript describes an internal Human Layer migration of the RPC API to Effect and names no external customer. The speaker-page biography restates the remote-procedure-call migration to Effect and the ast-grep sensor."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The Factory news capture is titled HumanLayer is joining Factory and is dated November 4, 2026, after the catalog date 2026-07-25. The organization page and speaker page also state that later acquisition. The storage transcript does not mention Factory or an acquisition."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "Intake entities.json and all three direction scout files record Tavily MCP and Tavily HTTPS HTTP 432, with empty shortlists. The parent-pass files list the YouTube page, the talk page, the speaker page, the organization page, and the repositories and docs later opened. Captures for those pages are in the run directory."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "intake/continuity.json records match_count 3 and person_match_count 0. Catalog lines 322, 499, and 838 are earlier HumanLayer or Humanlayer rows for Dex Horthy: 8kMaTybvDUw, rmvDxxNubIg, and Ib5GBkD555M. The ledger has no Dex Horthy, Kyle Mistele, or HumanLayer line. Dex Horthy is a different person from Kyle. A shared surname was not used as a match."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The GitHub Actions schedule capture says the schedule event uses POSIX cron, runs on the default branch, and shows the example cron 15 4,5 * * *. The storage transcript recommends a daily workflow and does not speak a cron string."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The ast-grep Quick Start capture shows npm i @ast-grep/cli -g. The Context7 capture for /ast-grep/ast-grep version 0.45.3 shows npm install --global @ast-grep/cli from the 0.45.3 README."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The HumanLayer homepage capture titles the product The Multiplayer Coding Agent Workspace and shows brew install humanlayer/humanlayer/humanlayer. The storage transcript does not describe that product surface."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The fold README capture says Fold is an Effect-native, provider-agnostic, isomorphic agent core. The storage transcript does not name fold."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "The talk-page Resources list Ralph, Effect v3 introduction, ast-grep JSON output, ast-grep rule configuration, HumanLayer skills, and React Doctor."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The YouTube description says a sensor, often just Grep or a structural search, finds the smallest unmigrated piece, and that the loop is gated by deterministic CI like a single loop iteration in CircleCI. The storage transcript prefers AST grep over grep or rip grep. The claim stays contested."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The storage transcript names GitHub Actions, GitLab, and CircleCI as CI hosts. The talk-page essay Use existing CI names the same three."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "The opened skills README, the design-control-loop skill, and the humanlayer README are a public skill pack and a product monorepo. No opened page is a public repository of the internal RPC-migration workflow, the talk's ast-grep rule file, or the version-controlled violation baseline. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "The speaker-page biography says Kyle Mistele co-founded HumanLayer with Dex Horthy and served as its CTO. The storage transcript says co-founder and does not say CTO or Dex."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "The humanlayer README capture says HumanLayer runs coding agents including Claude Code, Codex, OpenCode, and Pi. The re-opened default-branch commit list starts with 08f6748f390ce95281da36eb2e568ae04f55b09f on Dec 6, 2026, after the talk."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "The storage transcript and talk-page essay support a control-loop strategy that improves code while humans still read it, and a framework of sensor, controller, actuator, dampener, and feedback. Opened pages name ast-grep, Effect, GitHub Actions, and the design-control-loop skill. No division was spoken. HumanLayer is not a mega-company."
+    },
+    {
+      "claim_id": "c39",
+      "reason": "The 12-factor-agents README capture is titled 12-Factor Agents - Principles for building reliable LLM applications and links the earlier talk 8kMaTybvDUw. The storage transcript does not name 12-factor agents."
+    },
+    {
+      "claim_id": "c40",
+      "reason": "Direction scout paper hunts remained insufficient after Tavily HTTP 432. The talk-page Resources list has no arXiv link. The claim stays insufficient."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c20",
+      "reason": "The talk-day commit 0c2db1564d2d706ec7ab93fefddeea4277447c08 is the first Effect main commit on Jul 25, 2026. The README at that commit says Effect is a library for building robust, maintainable, type-safe, and production grade applications in TypeScript, and the install lines are npm install effect@beta and npm install effect@latest. It does not say Effect is an ecosystem for building production-grade software in TypeScript, and it does not show npm install effect. Those two sentences are on the later default-branch capture, which the claim joins to the talk-day commit."
+    }
+  ],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The body npm i @ast-grep/cli -g is present in the ast-grep Quick Start capture at the cited path guide/quick-start.html. runnable true is supported for that copied line."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "The body npx skills add humanlayer/skills --skill design-control-loop is present in README.md at commit 39fb32786ae7a7cd864cf2c237148c38b1e4db07. runnable true is supported for that copied line."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The body on, schedule, and cron 15 4,5 * * * is present in the GitHub Actions schedule capture example. runnable true is supported for those copied lines."
+    },
+    {
+      "snippet_id": "sn5",
+      "reason": "The body brew install humanlayer/humanlayer/humanlayer is present in the homepage install block capture. runnable true is supported for that copied line."
+    }
+  ],
+  "rejected_snippets": [
+    {
+      "snippet_id": "sn3",
+      "reason": "The snippet cites path README.md at commit 0c2db1564d2d706ec7ab93fefddeea4277447c08 and body npm install effect. The README at that commit shows npm install effect@beta and npm install effect@latest. The body npm install effect is on the later default-branch capture, not at the cited commit."
+    }
+  ],
+  "notes": "Heard Kyle and Human Layer were not equated to printed Kyle Mistele and HumanLayer. Heard Jeff Huntley, Boris Turney, open claw, open code, AST grep, packwork, and HypeScript were not equated to the printed talk-page strings. The YouTube Grep sentence stays separate from the recording AST grep choice. Factory news is dated 2026-11-04, after the talk. No public internal migration-loop repository was opened. No paper abstract was used as a method source. HumanLayer was not treated as a mega-company parent, and no speaker match rests on a shared surname. Status stays draft. guide.md was not rewritten."
+}

@@ -1,0 +1,246 @@
+{
+  "video_id": "xIt_mTQp6mY",
+  "category_code": "orchestration_durable_execution",
+  "question": "What do opened primary pages establish about running the loop in CI: one daily GitHub Actions iteration, a version-controlled feedback file, a slash-iterate comment, and flow control that keeps at most one open labeled pull request?",
+  "entity_ids": ["e8", "e10", "e11", "e12", "e27", "e37"],
+  "organization_heard": "Human Layer",
+  "organization_printed": ["HumanLayer", "Humanlayer"],
+  "division": null,
+  "division_note": "Intake records that no division was spoken. The recording says Kyle is co-founder of Human Layer. Heard Human Layer was not equated to printed HumanLayer or Humanlayer by a page opened here. HumanLayer is not a mega-company in intake. GitHub, GitLab, and CircleCI are CI hosts, not the employer. GitHub Actions is a CI host, not the employer. Effect is the migration target, not the employer. No Tavily URL returned, so no page settled a division.",
+  "queries": [
+    {
+      "query": "Human Layer GitHub Actions daily loop CI one pull request",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "HumanLayer slash-iterate feedback file one open labeled pull request",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "Human Layer RPC API Effect migration GitHub Actions loop",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "site:arxiv.org coding agent loop CI GitHub Actions pull request",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "HumanLayer GitHub repository loop engineering CI",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "loop engineering control theory coding agent arxiv",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "Human Layer RPC API Effect migration case study",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "Human Layer loop engineering demonstration GitHub Actions daily iteration",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "Human Layer agent orchestration strategy CI loop flow control",
+      "hunt": "strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "Human Layer durable execution framework coding agent loop",
+      "hunt": "framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "GitHub Actions GitLab CircleCI scheduled workflow coding agent loop",
+      "hunt": "tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "GitHub Actions scheduled workflow cron documentation",
+      "hunt": "tools",
+      "tool": "tavily_search",
+      "include_domains": ["docs.github.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "GitLab CI scheduled pipelines documentation",
+      "hunt": "tools",
+      "tool": "tavily_search",
+      "include_domains": ["docs.gitlab.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    },
+    {
+      "query": "CircleCI scheduled workflows documentation",
+      "hunt": "tools",
+      "tool": "tavily_search",
+      "include_domains": ["circleci.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "https_called": true,
+      "https_http_status": 432,
+      "https_urls_returned": []
+    }
+  ],
+  "shortlist": [],
+  "urls": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "HumanLayer GitHub repository loop engineering CI",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "MCP tavily_search and the Tavily HTTPS API both returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository. Packet repository strings were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "site:arxiv.org coding agent loop CI GitHub Actions pull request",
+      "http_status": 432,
+      "https_http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "MCP tavily_search and the Tavily HTTPS API both returned HTTP 432 and no arXiv abs URL. A second arXiv-domain query loop engineering control theory coding agent arxiv also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Human Layer RPC API Effect migration case study",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "MCP tavily_search and the Tavily HTTPS API both returned HTTP 432 and no case-study URL. Related queries Human Layer GitHub Actions daily loop CI one pull request and Human Layer RPC API Effect migration GitHub Actions loop also returned HTTP 432 and no URL. The internal RPC-to-Effect migration named in intake has no opened primary page. Packet URLs were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Human Layer loop engineering demonstration GitHub Actions daily iteration",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "MCP tavily_search and the Tavily HTTPS API both returned HTTP 432 and no demonstration URL. The related query HumanLayer slash-iterate feedback file one open labeled pull request also returned HTTP 432 and no URL. The YouTube watch URL was not returned by Tavily and was not added."
+    }
+  },
+  "orchestration": {
+    "division": null,
+    "division_note": "No division was spoken. GitHub Actions is a CI host, not the employer. Strategy, framework, and tools stay separate hunts. Tavily returned nothing, so each piece is insufficient. None was filled from memory.",
+    "strategy": {
+      "status": "insufficient",
+      "query": "Human Layer agent orchestration strategy CI loop flow control",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "MCP tavily_search and the Tavily HTTPS API both returned HTTP 432 and no strategy URL. No opened page establishes the daily CI iteration, the version-controlled feedback file, the slash-iterate comment, or the one-open-labeled-PR flow control."
+    },
+    "framework": {
+      "status": "insufficient",
+      "query": "Human Layer durable execution framework coding agent loop",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "MCP tavily_search and the Tavily HTTPS API both returned HTTP 432 and no framework URL. Intake records that the recording recommends GitHub Actions, GitLab, CircleCI, or the team's existing CI. Those are CI hosts. No durable-execution framework name was returned by Tavily."
+    },
+    "tools": {
+      "status": "insufficient",
+      "query": "GitHub Actions GitLab CircleCI scheduled workflow coding agent loop",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "reason": "MCP tavily_search and the Tavily HTTPS API both returned HTTP 432 and no tools URL. Domain-filtered queries GitHub Actions scheduled workflow cron documentation, GitLab CI scheduled pipelines documentation, and CircleCI scheduled workflows documentation also returned HTTP 432 and no URL. GitHub Actions, GitLab, and CircleCI stay unresolved CI hosts. Packet URLs were not added."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 14,
+    "mcp_http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 14,
+    "https_http_status": 432,
+    "https_url_returned": false,
+    "firecrawl_called": false,
+    "note": "Every MCP tavily_search call returned HTTP 432, a plan usage limit, with error This request exceeds your plan's set usage limit. tvly was not on PATH. Every Tavily HTTPS call returned HTTP 432 and no URL. The shortlist is empty. Packet URLs were not invented onto the shortlist. Firecrawl was not called. No page was opened. No snippet was written."
+  }
+}
