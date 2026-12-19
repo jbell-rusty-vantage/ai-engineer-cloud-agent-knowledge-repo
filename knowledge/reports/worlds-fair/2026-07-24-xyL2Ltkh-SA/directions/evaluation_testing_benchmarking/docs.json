@@ -1,0 +1,66 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "4d9edf02-4b5a-44da-b3c2-dc0bf68a52a6",
+  "retrieved_at": "2026-12-19T06:39:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "no_package_named",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named. The YouTube Description, the X capture, and the LinkedIn capture name no installable package, library, or SDK. resolve-library-id and query-docs were not called. No new library was discovered.",
+  "youtube_transcript_section_used": false,
+  "captures_empty": false,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "LLM-as-judge",
+      "where": "captures/youtube.md Description speaker block; captures/youtube-metadata.json jsonLd description",
+      "why": "Printed as a system type Preetika works on. An evaluation method name is not an installable package, library, or SDK."
+    },
+    {
+      "name": "evals, prompts, agent trace logs, and seed-asset agent",
+      "where": "captures/youtube.md Description",
+      "why": "Printed talk subjects. None of these strings is a package, library, or SDK install name."
+    },
+    {
+      "name": "generative AI tools",
+      "where": "captures/youtube.md Description",
+      "why": "Printed as downstream tools that consume cleaned assets. No vendor, product, package, or SDK was named."
+    },
+    {
+      "name": "python, java, git, android studio, c, c++, html, and css",
+      "where": "captures/linkedin-danielbump.md Skills and Crezent Managed Marketing description",
+      "why": "Printed as personal career skills and internship languages. They are not named as packages for this talk's eval design. Context7 was not called for them."
+    },
+    {
+      "name": "Google, YouTube, Amazon, Hexagon Geospatial, and Georgia Institute of Technology",
+      "where": "captures/youtube.md Description; captures/x-danieljbump.md; captures/linkedin-danielbump.md",
+      "why": "Organization and school names. They are not packages, libraries, or SDKs."
+    }
+  ],
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "captures/youtube.md Description section only",
+    "captures/youtube-metadata.json",
+    "captures/x-danieljbump.md",
+    "captures/linkedin-danielbump.md"
+  ],
+  "note": "No capture named a package, so resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered. The YouTube auto-caption Transcript section was not used. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

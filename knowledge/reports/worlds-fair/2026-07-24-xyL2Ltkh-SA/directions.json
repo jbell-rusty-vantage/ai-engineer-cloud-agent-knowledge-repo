@@ -1,0 +1,44 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "taxonomy_version": "1.0.0",
+  "application_domains": ["media_creative", "general_purpose"],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0. Heard Daniel was not equated to printed Daniel Bump. Heard Pratika was not equated to printed Preetika Bhateja. Printed Chris Souza was not heard in the recording. Heard YouTube ads was not rewritten as the catalog cell Google. YouTube Ads is not Google DeepMind and is not the Google parent.",
+  "dropped_facets": [
+    {
+      "category_code": "prompting_llm_programming",
+      "reason": "The catalog title prints Prompts. The recording says early prompt tweaks can have large gains and that changing a prompt from one failing run is a trap in a non-deterministic system. It does not teach prompt design, structured output, few-shot patterns, or a compiler-style prompt system. Exclusion assigns the evaluation loop around prompts to evaluation_testing_benchmarking."
+    },
+    {
+      "category_code": "multimodal_realtime_systems",
+      "reason": "The recording says they do image and video models for YouTube ads. The subject is how those agents are evaluated, not a multimodal serving or realtime system. No model vendor or model id is spoken. Packet Imagen 4 was not equated to the heard image and video models."
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "reason": "Golden sets, scale raiders, and test-set refresh with prod data are evaluation artifacts. The talk does not describe a labeling platform, synthetic-data pipeline, or dataset product as its subject. Those artifacts stay inside evaluation_testing_benchmarking."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "Media and creative is an application domain on this video. It is not a research team. The evaluation methodology is the subject."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened primary pages establish about eval design in xyL2Ltkh-SA: vibing before scaled raiders, a small golden set with negative tests, rater rubrics and explanations, LLM raiders with disagreement monitoring, precision and recall, hill climbing, pattern-level golden-set coverage, and launch gatekeeping, without equating heard Pratika, Daniel, raiders, LMS judges, or EVO to printed Preetika Bhateja, Daniel Bump, raters, LLM-as-judge, or evals unless a captured page does so?",
+      "entity_ids": ["e1", "e2", "e4", "e16", "e17", "e18", "e19", "e20", "e22"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened primary pages establish about the agent foundation in xyL2Ltkh-SA: LLM friendly tools first, an independent critique agent with a remediation loop, capabilities plus guard rails plus evals, and image and video models for YouTube ads, naming the strategy, the framework, and the tools with the heard YouTube ads team kept distinct from printed Google, without equating heard seed-asset or Imagen 4 unless a captured page does so?",
+      "entity_ids": ["e4", "e9", "e10", "e11", "e14", "e15", "e20"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do opened primary pages establish about production reliability in xyL2Ltkh-SA: agent trace inspection beyond a categorical pass rate, the public parks disclaimer-removal example, disagreement sampling between a human or expert and an LLM rater, online evals, and refreshing a test set with prod data, without treating packet GroundEval or vendor observability products as the talk unless a captured page does so?",
+      "entity_ids": ["e4", "e16", "e19", "e21", "e22", "e24"],
+      "depends_on": []
+    }
+  ]
+}

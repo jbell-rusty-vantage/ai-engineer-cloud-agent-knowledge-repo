@@ -1,0 +1,198 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "run_id": "4d9edf02-4b5a-44da-b3c2-dc0bf68a52a6",
+  "category_code": "observability_reliability_llmops",
+  "retrieved_at": "2026-12-19T06:38:00Z",
+  "question": "What do opened primary pages establish about production reliability in xyL2Ltkh-SA: agent trace inspection beyond a categorical pass rate, the public parks disclaimer-removal example, disagreement sampling between a human or expert and an LLM rater, online evals, and refreshing a test set with prod data, without treating packet GroundEval or vendor observability products as the talk unless a captured page does so?",
+  "scout_path": "artifacts/runs/4d9edf02-4b5a-44da-b3c2-dc0bf68a52a6/directions/observability_reliability_llmops/scout.json",
+  "scout_sha256": "58de4b162386bae7db23c15c46b7c7aab7a8f23612b048b758288bea4ef91fd4",
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "context7_called": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "transcript_text_copied": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "url_returned": false,
+  "http_status": 432,
+  "shortlist": [
+    "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+  ],
+  "fetched": [],
+  "reused": [
+    "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+  ],
+  "urls_failed": [],
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "origin": "already_captured",
+      "tool": "parent_capture",
+      "rescraped": false,
+      "path": "captures/youtube.md",
+      "sidecar": "captures/youtube-metadata.json",
+      "sha256": "3e70de25cf63567d11461000aac37fb2e02bbd47b2c42cb77f13fb71716203ae",
+      "sidecar_sha256": "de99f4f0f8d0b33075488e6ee39e57cbfcf338afb34280fd838addaa038f9c7c",
+      "canonical_url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "title": "How Evals and Prompts Shape Agent Behavior — Preetika Bhateja & Daniel Bump, YouTube Ads",
+      "uploaded_at": "2026-07-24",
+      "datePublished_metadata": "2026-07-24T14:00:00-07:00",
+      "length": "19:29",
+      "locator": "captures/youtube.md heading How Evals and Prompts Shape Agent Behavior — Preetika Bhateja & Daniel Bump, YouTube Ads; Uploaded at 2026-07-24; Length 19:29; Description. The Transcript section is a YouTube auto-caption track and was not used as the storage transcript.",
+      "description_locator": "captures/youtube.md Description. Printed seed-asset agent, Google team, agent trace logs, Preetika Bhateja Product Manager Google/YouTube, LLM-as-judge, Daniel Bump Engineer Google, Chris Souza Google. Those printed strings were not equated to heard YouTube ads, heard Pratika, heard Daniel, heard LLM raiders, or the recording.",
+      "metadata_locator": "captures/youtube-metadata.json canonicalUrl, uploadDate 2026-07-24T14:00:00-07:00, jsonLd VideoObject name and description. Metadata is the same YouTube page, not a second source.",
+      "note": "Already captured by the parent. Tavily did not return this URL. The capture was present, so it was not re-scraped. Printed speaker social URLs in the description were not opened."
+    }
+  ],
+  "name_separation": {
+    "youtube_ads": "Heard YouTube ads and heard YouTube ads team were not equated to printed Google, Google/YouTube, or Google Ads. YouTube Ads is the division this talk is about. YouTube Ads is not Google DeepMind and is not the Google parent.",
+    "speakers": "Heard Pratika and heard Daniel were not equated to printed Preetika Bhateja and Daniel Bump. Printed Chris Souza was not heard in the recording.",
+    "llm_raters": "Heard LLM raiders, auto raiders, LMS judges, and LLM as a judge were not equated to printed LLM-as-judge. The YouTube description prints LLM-as-judge. That printed string does not rewrite the recording.",
+    "evals": "Heard EVO, eval, evals, golden set, and online evals were kept as heard strings. Printed Evals was not used to rewrite them.",
+    "parks_disclaimer": "Heard public parks ad and disclaimer were not rewritten from the packet disclaimer string.",
+    "seed_asset": "Printed seed-asset was not equated to the recording. The recording says image and video models for YouTube ads.",
+    "packet_products": "Packet GroundEval, Arize, LangChain, MLflow, and ZenML were not treated as the talk. Those packet URLs were not shortlisted and were not opened."
+  },
+  "package_names_found": [],
+  "named_standards_not_packages": [],
+  "docs_specialist_note": "No captured page named a package, library, or SDK. The YouTube description names no installable library. Context7 was not called. Packet LangChain, Arize, and MLflow pages were not opened.",
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "YouTube ads evals agent traces",
+        "GroundEval",
+        "YouTube ads image video models evals",
+        "LangChain agent evals",
+        "MLflow agent evaluation",
+        "Arize LLM observability"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "reason": "Scout repository queries returned HTTP 432 and no URL. No GitHub URL was shortlisted. Intake recorded that the recording names no GitHub owner or repository. Packet GroundEval, LangChain, MLflow, and Arize repository hunts were not treated as the talk. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "GroundEval arxiv",
+        "GroundEval 2606.22737",
+        "GroundEval",
+        "agent trace inspection evaluation pass rate",
+        "YouTube ads agent evals traces",
+        "arxiv 2606.22737"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "reason": "Scout paper queries returned HTTP 432 and no arXiv abs URL. No arXiv MCP tool was connected. Intake recorded that the recording names no paper and no arXiv id. Packet GroundEval DOI and abs URLs were not shortlisted and were not opened. No abstract was fetched. No PDF was saved. No method section was read. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "YouTube ads agent trace inspection pass rate",
+        "YouTube ads public parks ad disclaimer",
+        "YouTube ads LLM raiders disagreement sampling",
+        "YouTube ads auto raiders",
+        "YouTube ads LMS judges",
+        "YouTube ads LLM as a judge disagreement",
+        "YouTube ads online evals",
+        "YouTube ads refresh test set prod data",
+        "YouTube ads golden set online evals",
+        "YouTube ads EVO evals",
+        "YouTube ads image and video models agent traces",
+        "YouTube ads team production evals agent traces",
+        "seed-asset agent YouTube ads evaluation traces",
+        "YouTube Ads LLM-as-judge disagreement sampling",
+        "Arize LLM as a judge evaluators production",
+        "ZenML building production-grade evaluations for LLM-based agents",
+        "YouTube ads disclaimers can never be removed",
+        "YouTube ads categorical pass rate agent traces",
+        "YouTube ads human expert LLM rater sampling pipeline",
+        "paid by the community of parks disclaimer ad",
+        "YouTube ads online evaluation production data",
+        "YouTube ads spot-check LLM rater reasoning traces",
+        "YouTube ads team reliability capabilities guard rails evals"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Scout case-study queries returned HTTP 432 and no URL. No independent operator page, engineering blog, or public system URL was shortlisted. Packet ZenML URL was not returned and was not opened. Heard YouTube ads was not rewritten as Google. Packet GroundEval and vendor names were not treated as the talk. The reused YouTube page is the talk recording page. It is not an independent case-study page. Agent trace inspection beyond a categorical pass rate, the public parks disclaimer-removal example, disagreement sampling, online evals, and refreshing a test set with prod data have no opened independent case-study page."
+    },
+    "demonstration": {
+      "status": "already_captured_only",
+      "queries": [
+        "xyL2Ltkh-SA YouTube ads evals agent traces",
+        "How Evals and Prompts Shape Agent Behavior YouTube Ads",
+        "Preetika Bhateja Daniel Bump YouTube Ads evals traces",
+        "LangChain agent evals traces",
+        "MLflow AI agent evaluations",
+        "Arize agent observability traces",
+        "xyL2Ltkh-SA How Evals and Prompts Shape Agent Behavior",
+        "ai.engineer How Evals and Prompts Shape Agent Behavior YouTube Ads",
+        "langchain.com resources agent-evals",
+        "arize.com how to build LLM as a judge evaluators that hold up in production"
+      ],
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "reason": "Demonstration queries returned HTTP 432 and no URL. The YouTube page was already captured and was reused. Packet LangChain, Arize, and MLflow URLs were not returned and were not opened. No notebook, runnable example, or repository walk-through was shortlisted. The YouTube auto-caption Transcript section was not used as the storage transcript."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. Packet GroundEval https://doi.org/10.48550/arxiv.2606.22737 and https://arxiv.org/abs/2606.22737 were not shortlisted and were not fetched. No abstract was fetched. No PDF was saved.",
+    "case_study": "Packet ZenML URL https://www.zenml.io/llmops-database/building-production-grade-evaluations-for-llm-based-agents-at-scale was not shortlisted and was not fetched.",
+    "demonstration": "Packet LangChain https://www.langchain.com/resources/agent-evals, Arize https://arize.com/blog/how-to-build-llm-as-a-judge-evaluators-that-hold-up-in-production, and MLflow https://mlflow.org/articles/ai-agent-evaluations-a-developers-practical-guide were not shortlisted and were not fetched.",
+    "agent_orchestration": "This direction is observability_reliability_llmops. No separate strategy, framework, or tooling capture was invented."
+  },
+  "not_opened_packet_urls": [
+    {
+      "url": "https://doi.org/10.48550/arxiv.2606.22737",
+      "reason": "Packet GroundEval DOI lead. Tavily returned no URL. Not treated as the talk. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.22737",
+      "reason": "Packet GroundEval arXiv id lead. Tavily returned no arXiv abstract URL. Not treated as the talk. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.langchain.com/resources/agent-evals",
+      "reason": "Packet LangChain lead. Tavily returned no URL. Not treated as the talk. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arize.com/blog/how-to-build-llm-as-a-judge-evaluators-that-hold-up-in-production",
+      "reason": "Packet Arize lead. Tavily returned no URL. Not treated as the talk. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.zenml.io/llmops-database/building-production-grade-evaluations-for-llm-based-agents-at-scale",
+      "reason": "Packet ZenML lead. Tavily returned no URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://mlflow.org/articles/ai-agent-evaluations-a-developers-practical-guide",
+      "reason": "Packet MLflow lead from the technologies file. Tavily returned no URL. Not treated as the talk. Not shortlisted. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query_count": 45,
+    "https_called": true,
+    "https_http_status": 432,
+    "url_returned": false,
+    "firecrawl_called_by_scout": false,
+    "packet_urls_opened": false
+  },
+  "note": "Fetched no new URL. Reused the already captured YouTube page because the capture was present. Did not re-scrape. Did not search. Did not open packet GroundEval, LangChain, Arize, MLflow, or ZenML URLs. Did not call Context7. Did not treat the YouTube auto-caption Transcript section as the storage transcript. Transcript text was not copied into this file. Repository, paper, and case-study hunts remain insufficient."
+}

@@ -1,0 +1,176 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "category_code": "evaluation_testing_benchmarking",
+  "retrieved_at": "2026-12-19T06:38:11Z",
+  "question": "What do opened primary pages establish about eval design in xyL2Ltkh-SA: vibing before scaled raiders, a small golden set with negative tests, rater rubrics and explanations, LLM raiders with disagreement monitoring, precision and recall, hill climbing, pattern-level golden-set coverage, and launch gatekeeping, without equating heard Pratika, Daniel, raiders, LMS judges, or EVO to printed Preetika Bhateja, Daniel Bump, raters, LLM-as-judge, or evals unless a captured page does so?",
+  "scout_path": "artifacts/runs/4d9edf02-4b5a-44da-b3c2-dc0bf68a52a6/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "1a331d5dbcbeb49c74e7d168467aecd9fcda73e30d6336221990d7ec82412e5e",
+  "firecrawl_cli": "not used; user instruction said firecrawl CLI is not on PATH; MCP firecrawl_scrape was used",
+  "firecrawl_conversation_id": "f0445c27-531a-4896-800b-c85880e503a0",
+  "firecrawl_conversation_id_accepted": true,
+  "arxiv_mcp": "not connected",
+  "tavily_url_returned": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "github_fetched": false,
+  "pdf_committed": false,
+  "youtube_transcript_section_used": false,
+  "youtube_rescraped": false,
+  "shortlist_urls": [
+    "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+    "https://x.com/DanielJBump",
+    "https://www.linkedin.com/in/danielbump"
+  ],
+  "urls_fetched": [
+    "https://x.com/DanielJBump",
+    "https://www.linkedin.com/in/danielbump"
+  ],
+  "urls_reused": [
+    "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+  ],
+  "urls_failed": [],
+  "captures": [
+    {
+      "path": "captures/youtube.md",
+      "url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "reused": true,
+      "tool": "firecrawl",
+      "retrieved_at": "2026-12-19T06:32:38Z",
+      "http_status": null,
+      "http_outcome": "reused_existing_capture_not_refetched",
+      "locator": "Title How Evals and Prompts Shape Agent Behavior \u2014 Preetika Bhateja & Daniel Bump, YouTube Ads; Uploaded at 2026-07-24; Description speaker block prints X/Twitter https://x.com/DanielJBump and LinkedIn https://www.linkedin.com/in/danielbump. Watch-page Transcript section not used.",
+      "sha256": "3e70de25cf63567d11461000aac37fb2e02bbd47b2c42cb77f13fb71716203ae"
+    },
+    {
+      "path": "captures/youtube-metadata.json",
+      "url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "reused": true,
+      "tool": "firecrawl",
+      "retrieved_at": "2026-12-19T06:32:47Z",
+      "http_status": null,
+      "http_outcome": "reused_existing_capture_not_refetched",
+      "locator": "canonicalUrl; jsonLd name, author AI Engineer, uploadDate 2026-07-24T14:00:00-07:00; description speaker block prints the same X and LinkedIn URLs",
+      "sha256": "de99f4f0f8d0b33075488e6ee39e57cbfcf338afb34280fd838addaa038f9c7c"
+    },
+    {
+      "path": "captures/x-danieljbump.md",
+      "url": "https://x.com/DanielJBump",
+      "reused": false,
+      "tool": "firecrawl",
+      "retrieved_at": "2026-12-19T06:38:11Z",
+      "http_status": 200,
+      "http_outcome": "success",
+      "statusCode": 200,
+      "sourceURL": "https://x.com/DanielJBump",
+      "canonical_url": "https://x.com/DanielJBump",
+      "scrapeId": "01a28d05-7c50-7705-abd4-ddcd82da565e",
+      "contentType": "text/markdown",
+      "locator": "Heading Daniel Bump; username DanielJBump; url https://x.com/DanielJBump; description Generative Video @ Google",
+      "sha256": "95321b3b74a9eefda4e3bce668c87a38a4f88d2e83880069ec34a339caa73d8c"
+    },
+    {
+      "path": "captures/linkedin-danielbump.md",
+      "url": "https://www.linkedin.com/in/danielbump",
+      "reused": false,
+      "tool": "firecrawl",
+      "retrieved_at": "2026-12-19T06:38:11Z",
+      "http_status": 200,
+      "http_outcome": "success",
+      "statusCode": 200,
+      "sourceURL": "https://www.linkedin.com/in/danielbump",
+      "canonical_url": "https://www.linkedin.com/in/danielbump",
+      "scrapeId": "01a28d05-8b48-75cd-8d86-5d589bf24539",
+      "contentType": "text/markdown",
+      "data_build": "2026-12-10",
+      "locator": "Heading Daniel Bump; Generative Video at Google; Title Software Engineer; Company Google; Data build 2026-12-10; Employment History Google 2021-06 - now software engineer; Contact details LinkedIn https://www.linkedin.com/in/danielbump",
+      "sha256": "17185aaa3c96bfcbe523216de0f45f29fd82d74e8db5dd0b786b411210a3e7ad"
+    }
+  ],
+  "not_opened_printed_urls": [
+    {
+      "url": "https://www.ai.engineer/worldsfair/schedule?day=3&session=363",
+      "printed_on": "scout.json do_not_equate packet lead",
+      "reason": "Packet URL. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://www.zenml.io/llmops-database/building-production-grade-evaluations-for-llm-based-agents-at-scale",
+      "printed_on": "scout.json do_not_equate packet lead",
+      "reason": "Packet URL. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://google.com",
+      "printed_on": "https://www.linkedin.com/in/danielbump",
+      "reason": "Printed on the LinkedIn capture. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://www.linkedin.com/company/google",
+      "printed_on": "https://www.linkedin.com/in/danielbump",
+      "reason": "Printed on the LinkedIn capture. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://www.linkedin.com/company/amazon",
+      "printed_on": "https://www.linkedin.com/in/danielbump",
+      "reason": "Printed on the LinkedIn capture. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://amazon.com",
+      "printed_on": "https://www.linkedin.com/in/danielbump",
+      "reason": "Printed on the LinkedIn capture. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://www.linkedin.com/company/hexagon-sig",
+      "printed_on": "https://www.linkedin.com/in/danielbump",
+      "reason": "Printed on the LinkedIn capture. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://hexagongeospatial.com",
+      "printed_on": "https://www.linkedin.com/in/danielbump",
+      "reason": "Printed on the LinkedIn capture. Not on the scout shortlist. Not fetched."
+    },
+    {
+      "url": "https://www.linkedin.com/school/georgia-institute-of-technology",
+      "printed_on": "https://www.linkedin.com/in/danielbump",
+      "reason": "Printed on the LinkedIn capture. Not on the scout shortlist. Not fetched."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist has no GitHub URL; LinkedIn capture prints no GitHub URL"
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "locator": "scout.json hunts.paper; no arXiv abs URL on the shortlist; no arXiv MCP connected"
+    },
+    "case_study": {
+      "status": "insufficient",
+      "public_case_study_url": null,
+      "locator": "scout.json hunts.case_study; Tavily returned no URL; packet ZenML URL was not shortlisted and was not fetched"
+    },
+    "demonstration": {
+      "status": "already_captured_youtube_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "locator": "YouTube watch page Description. Watch-page Transcript section not used. No notebook or repository walk-through was captured. Packet schedule URL was not shortlisted and was not fetched."
+    }
+  },
+  "name_separation": {
+    "daniel": "Heard Daniel was not equated to printed Daniel Bump. The YouTube description, the X capture, and the LinkedIn capture print Daniel Bump. Those printed strings were recorded from opened pages. They were not used to rewrite the heard name.",
+    "pratika": "Heard Pratika was not equated to printed Preetika Bhateja. The YouTube title and description print Preetika Bhateja. No shortlisted identity URL for that printed name was fetched.",
+    "youtube_ads": "Heard YouTube ads and YouTube ads team were not rewritten as printed YouTube Ads or Google/YouTube.",
+    "raiders": "Heard scaled raiders, scale raiders, LLM raiders, auto raiders, and LMS judges were not equated to printed scale raters, scaled raters, LLM-as-judge, or LLM-as-Judge.",
+    "evo": "Heard eval, evals, EVO, golden set, and online evals were not equated to printed Evals.",
+    "x_description": "The X capture prints Generative Video @ Google. The YouTube description prints image and video generation and computer vision. Those strings were kept separate.",
+    "linkedin_headline": "The LinkedIn capture prints Generative Video at Google and Software Engineer at Google. The YouTube description prints Engineer, Google. Those strings were kept separate."
+  },
+  "note": "Fetched only scout shortlist URLs that were not already captured. YouTube was already captured and was not re-scraped. X and LinkedIn were captured with MCP firecrawl_scrape. No new URL was added. No packet URL was opened. No GitHub URL was on the shortlist. No PDF was saved. The YouTube auto-caption Transcript section was not treated as the storage transcript. No transcript text is in this file."
+}

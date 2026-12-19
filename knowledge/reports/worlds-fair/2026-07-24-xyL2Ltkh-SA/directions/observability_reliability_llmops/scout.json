@@ -1,0 +1,726 @@
+{
+  "video_id": "xyL2Ltkh-SA",
+  "run_id": "4d9edf02-4b5a-44da-b3c2-dc0bf68a52a6",
+  "category_code": "observability_reliability_llmops",
+  "question": "What do opened primary pages establish about production reliability in xyL2Ltkh-SA: agent trace inspection beyond a categorical pass rate, the public parks disclaimer-removal example, disagreement sampling between a human or expert and an LLM rater, online evals, and refreshing a test set with prod data, without treating packet GroundEval or vendor observability products as the talk unless a captured page does so?",
+  "entity_ids": ["e4", "e16", "e19", "e21", "e22", "e24"],
+  "do_not_equate": [
+    "Heard YouTube ads and heard YouTube ads team were not equated to printed Google, Google/YouTube, or Google Ads. YouTube Ads is the division this talk is about.",
+    "Heard LLM raiders, auto raiders, LMS judges, and LLM as a judge were not equated to printed LLM-as-judge. Those hearings were searched as separate queries.",
+    "Heard EVO, eval, evals, golden set, and online evals were kept as heard strings. Printed Evals was not used to rewrite them.",
+    "Heard public parks ad and disclaimer were not rewritten from the packet disclaimer string. The packet string was searched separately.",
+    "Packet GroundEval, Arize, LangChain, and MLflow were searched as printed packet names. They were not treated as the talk.",
+    "Printed Preetika Bhateja and Daniel Bump were not equated to heard Pratika or Daniel. Printed seed-asset was not equated to the recording.",
+    "Packet URLs were leads only. Tavily returned no URL, so those packet URLs were not shortlisted."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH",
+  "https_fallback": "called once after MCP HTTP 432; HTTPS also returned HTTP 432",
+  "firecrawl": "not called",
+  "query_count": 45,
+  "https_query_count": 1,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "YouTube ads agent trace inspection pass rate",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard YouTube ads and trace inspection beyond a pass rate."
+    },
+    {
+      "query": "YouTube ads public parks ad disclaimer",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard public parks ad and disclaimer. Packet disclaimer string was searched separately."
+    },
+    {
+      "query": "YouTube ads LLM raiders disagreement sampling",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard LLM raiders. Not equated to printed LLM-as-judge."
+    },
+    {
+      "query": "YouTube ads auto raiders",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard auto raiders. Not equated to printed LLM-as-judge."
+    },
+    {
+      "query": "YouTube ads LMS judges",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard LMS judges. Not equated to printed LLM-as-judge."
+    },
+    {
+      "query": "YouTube ads LLM as a judge disagreement",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard audience string LLM as a judge. Printed LLM-as-judge was searched separately."
+    },
+    {
+      "query": "YouTube ads online evals",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard online evals."
+    },
+    {
+      "query": "YouTube ads refresh test set prod data",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard refresh of a test set with prod data."
+    },
+    {
+      "query": "YouTube ads golden set online evals",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard golden set and online evals."
+    },
+    {
+      "query": "YouTube ads EVO evals",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard EVO. Not rewritten as printed evals."
+    },
+    {
+      "query": "YouTube ads image and video models agent traces",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard image and video models. Packet Imagen 4 was not added."
+    },
+    {
+      "query": "YouTube ads team production evals agent traces",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard YouTube ads team. Not rewritten as Google."
+    },
+    {
+      "query": "xyL2Ltkh-SA YouTube ads evals agent traces",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "How Evals and Prompts Shape Agent Behavior YouTube Ads",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog and YouTube title. Those printed names were not equated to heard speakers."
+    },
+    {
+      "query": "Preetika Bhateja Daniel Bump YouTube Ads evals traces",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog names searched separately. Heard Pratika and Daniel were not equated to these printed names."
+    },
+    {
+      "query": "seed-asset agent YouTube ads evaluation traces",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed YouTube-description seed-asset string. The recording does not say seed-asset. Not equated to heard image and video models."
+    },
+    {
+      "query": "YouTube Ads LLM-as-judge disagreement sampling",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed LLM-as-judge spelling searched separately from heard LLM raiders, auto raiders, LMS judges, and LLM as a judge."
+    },
+    {
+      "query": "GroundEval arxiv",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name GroundEval. Not treated as the talk."
+    },
+    {
+      "query": "GroundEval 2606.22737",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet GroundEval id. Not treated as the talk."
+    },
+    {
+      "query": "Arize LLM as a judge evaluators production",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name Arize. Not treated as the talk."
+    },
+    {
+      "query": "LangChain agent evals traces",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name LangChain. Not treated as the talk."
+    },
+    {
+      "query": "MLflow AI agent evaluations",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name MLflow. Not treated as the talk."
+    },
+    {
+      "query": "ZenML building production-grade evaluations for LLM-based agents",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet ZenML lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "YouTube ads evals agent traces",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "GroundEval",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name GroundEval repository hunt. Not treated as the talk."
+    },
+    {
+      "query": "GroundEval",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name GroundEval arXiv hunt. Not treated as the talk. No arXiv MCP tool was connected."
+    },
+    {
+      "query": "agent trace inspection evaluation pass rate",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "YouTube ads disclaimers can never be removed",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard no-remove instruction for disclaimers."
+    },
+    {
+      "query": "YouTube ads categorical pass rate agent traces",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard categorical pass rate versus traces."
+    },
+    {
+      "query": "YouTube ads human expert LLM rater sampling pipeline",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard disagreement sampling between a human or expert and an LLM rater."
+    },
+    {
+      "query": "YouTube ads image video models evals",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "YouTube ads agent evals traces",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Arize agent observability traces",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name Arize. Not treated as the talk."
+    },
+    {
+      "query": "LangChain agent evals",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name LangChain repository hunt. Not treated as the talk."
+    },
+    {
+      "query": "MLflow agent evaluation",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name MLflow repository hunt. Not treated as the talk."
+    },
+    {
+      "query": "xyL2Ltkh-SA How Evals and Prompts Shape Agent Behavior",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "ai.engineer How Evals and Prompts Shape Agent Behavior YouTube Ads",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "arxiv 2606.22737",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet arXiv id lead. Tavily returned no URL, so the packet DOI and abs URL were not shortlisted. Not treated as the talk."
+    },
+    {
+      "query": "paid by the community of parks disclaimer ad",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet disclaimer string searched separately. Heard public parks ad and disclaimer were not rewritten from this packet string."
+    },
+    {
+      "query": "YouTube ads online evaluation production data",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Online evals and production data. Heard online evals was also searched as its own query."
+    },
+    {
+      "query": "Arize LLM observability",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet name Arize repository hunt. Not treated as the talk."
+    },
+    {
+      "query": "YouTube ads spot-check LLM rater reasoning traces",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard spot-check of reasoning behind a final pass, with traces."
+    },
+    {
+      "query": "langchain.com resources agent-evals",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet LangChain lead. Tavily returned no URL, so the packet URL was not shortlisted. Not treated as the talk."
+    },
+    {
+      "query": "arize.com how to build LLM as a judge evaluators that hold up in production",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet Arize lead. Tavily returned no URL, so the packet URL was not shortlisted. Not treated as the talk."
+    },
+    {
+      "query": "YouTube ads team reliability capabilities guard rails evals",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard reliability as capabilities, guard rails, and evals, on the YouTube ads team."
+    }
+  ],
+  "https": {
+    "called": true,
+    "endpoint": "https://api.tavily.com/search",
+    "method": "POST",
+    "query": "YouTube ads agent trace inspection pass rate",
+    "search_depth": "advanced",
+    "max_results": 10,
+    "topic": "general",
+    "http_status": 432,
+    "urls": [],
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "HTTPS was called once after MCP HTTP 432. The key was not printed. HTTPS also returned HTTP 432 and no URL."
+  },
+  "already_captured": [
+    {
+      "url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "capture": "captures/youtube.md",
+      "note": "YouTube page already captured by the parent. Tavily did not return this URL. The YouTube title prints Preetika Bhateja and Daniel Bump. Those printed names were not equated to heard Pratika or Daniel. The description prints seed-asset and LLM-as-judge. Those printed strings were not equated to the recording."
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=xyL2Ltkh-SA",
+      "origin": "already_captured",
+      "query": null,
+      "kind": "demonstration",
+      "note": "Already captured YouTube page for xyL2Ltkh-SA. Not a Tavily result. Packet lead only if Tavily had returned it; listed here because the parent already captured it."
+    }
+  ],
+  "not_shortlisted": [
+    {
+      "url": "https://doi.org/10.48550/arxiv.2606.22737",
+      "reason": "Packet GroundEval DOI lead. Tavily returned no URL. Not treated as the talk. Not shortlisted."
+    },
+    {
+      "url": "https://arxiv.org/abs/2606.22737",
+      "reason": "Packet GroundEval arXiv id lead. Tavily returned no arXiv abstract URL. Not treated as the talk. Not shortlisted."
+    },
+    {
+      "url": "https://www.langchain.com/resources/agent-evals",
+      "reason": "Packet LangChain lead. Tavily returned no URL. Not treated as the talk. Not shortlisted."
+    },
+    {
+      "url": "https://arize.com/blog/how-to-build-llm-as-a-judge-evaluators-that-hold-up-in-production",
+      "reason": "Packet Arize lead. Tavily returned no URL. Not treated as the talk. Not shortlisted."
+    },
+    {
+      "url": "https://www.zenml.io/llmops-database/building-production-grade-evaluations-for-llm-based-agents-at-scale",
+      "reason": "Packet ZenML lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://mlflow.org/articles/ai-agent-evaluations-a-developers-practical-guide",
+      "reason": "Packet MLflow lead from the technologies file. Tavily returned no URL. Not treated as the talk. Not shortlisted."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "YouTube ads evals agent traces",
+        "GroundEval",
+        "YouTube ads image video models evals",
+        "LangChain agent evals",
+        "MLflow agent evaluation",
+        "Arize LLM observability"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. The recording names no GitHub owner. Packet GroundEval, LangChain, MLflow, and Arize repository hunts were not treated as the talk."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "queries": [
+        "GroundEval arxiv",
+        "GroundEval 2606.22737",
+        "GroundEval",
+        "agent trace inspection evaluation pass rate",
+        "YouTube ads agent evals traces",
+        "arxiv 2606.22737"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. Packet GroundEval was not treated as the talk. No arXiv MCP tool was connected. Context7 was not used as a paper source. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "YouTube ads agent trace inspection pass rate",
+        "YouTube ads public parks ad disclaimer",
+        "YouTube ads LLM raiders disagreement sampling",
+        "YouTube ads auto raiders",
+        "YouTube ads LMS judges",
+        "YouTube ads LLM as a judge disagreement",
+        "YouTube ads online evals",
+        "YouTube ads refresh test set prod data",
+        "YouTube ads golden set online evals",
+        "YouTube ads EVO evals",
+        "YouTube ads image and video models agent traces",
+        "YouTube ads team production evals agent traces",
+        "seed-asset agent YouTube ads evaluation traces",
+        "YouTube Ads LLM-as-judge disagreement sampling",
+        "Arize LLM as a judge evaluators production",
+        "ZenML building production-grade evaluations for LLM-based agents",
+        "YouTube ads disclaimers can never be removed",
+        "YouTube ads categorical pass rate agent traces",
+        "YouTube ads human expert LLM rater sampling pipeline",
+        "paid by the community of parks disclaimer ad",
+        "YouTube ads online evaluation production data",
+        "YouTube ads spot-check LLM rater reasoning traces",
+        "YouTube ads team reliability capabilities guard rails evals"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. Packet ZenML URL was not returned and was not shortlisted. Heard YouTube ads was not rewritten as Google. Packet GroundEval and vendor names were not treated as the talk."
+    },
+    "demonstration": {
+      "status": "already_captured_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=xyL2Ltkh-SA"
+      ],
+      "queries": [
+        "xyL2Ltkh-SA YouTube ads evals agent traces",
+        "How Evals and Prompts Shape Agent Behavior YouTube Ads",
+        "Preetika Bhateja Daniel Bump YouTube Ads evals traces",
+        "LangChain agent evals traces",
+        "MLflow AI agent evaluations",
+        "Arize agent observability traces",
+        "xyL2Ltkh-SA How Evals and Prompts Shape Agent Behavior",
+        "ai.engineer How Evals and Prompts Shape Agent Behavior YouTube Ads",
+        "langchain.com resources agent-evals",
+        "arize.com how to build LLM as a judge evaluators that hold up in production"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. The YouTube page was already captured and was shortlisted as already captured. Packet LangChain, Arize, and MLflow URLs were not returned and were not shortlisted."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "YouTube ads agent trace inspection pass rate",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "note": "MCP tavily_search returned HTTP 432 on all 45 queries and no URL. One HTTPS retry also returned HTTP 432. tvly was not on PATH. TAVILY_API_KEY was set; the key was not printed. No Tavily URL was returned. Already captured YouTube was shortlisted. Packet GroundEval, LangChain, Arize, MLflow, and ZenML URLs were not shortlisted. Firecrawl was not called. No page was opened by this scout."
+  },
+  "note": "MCP tavily_search returned HTTP 432 on every query. HTTPS returned HTTP 432 once. No Tavily URL was returned. Heard LLM raiders, auto raiders, LMS judges, LLM as a judge, EVO, public parks ad, and YouTube ads were searched separately from printed packet names GroundEval, Arize, LangChain, and MLflow. Those packet names were not treated as the talk. Packet URLs stayed leads. Firecrawl was not used."
+}
