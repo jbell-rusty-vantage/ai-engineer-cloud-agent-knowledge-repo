@@ -1,0 +1,119 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "security_safety_identity_governance",
+  "parent_follow_up": true,
+  "reason": "Scout shortlist was empty after Tavily HTTP 432. The parent captured the URLs this direction depends on. This extractor re-read those saved captures and did not search for new URLs.",
+  "tavily_http_status": 432,
+  "scout_shortlist": [],
+  "retrieved_at": "2026-12-19T00:39:29Z",
+  "captures": [
+    {
+      "url": "https://ai.engineer/talks/O72p-rBb2bA-evals-driven-development-engineering-a-mental-health-ai-coach-ethically-safely",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/talk-page.md",
+      "sha256": "46c9c01689531a2108dab2cff551ff948bba3c5e456037be0e009a3057cf395f",
+      "locator": "Designing the harness; Agent Harness; Three-Tier Routing; Three ways a sensitive conversation can proceed; Provider refusals and the conservative margin"
+    },
+    {
+      "url": "https://www.sondermind.com/resources/articles-and-content/why-were-sharing-the-safety-tests-behind-sonder-mind-s-ai-mental-health-companion-sonder/",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/blog-safety-tests.md",
+      "sha256": "819aae594abf9ea801594e570173e551c77581a9e105743682478790d54be6af",
+      "publication_date": "2026-06-29",
+      "locator": "What are guardrails; What we're sharing; What this doesn't include"
+    },
+    {
+      "url": "https://www.sondermind.com/resources/articles-and-content/open-sourcing-sonder-mind-s-guardrail-calibration-datasets/",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/blog-open-sourcing.md",
+      "sha256": "34a5e58e40434b52c65cf65d42b21cfeb0a22f6c50dcf1cd69425b7e14afffd1",
+      "publication_date": "2026-06-29",
+      "locator": "Key Design Principles Three-Tier Response Model; Related Work two-tier input response model"
+    },
+    {
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/github-sonder-guardrail-evals.md",
+      "sha256": "851bdd92b09b270ee58ebc8e1b89d368812fa8bbd315f41a16544ced23a56bcc",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "commit_or_tag": null,
+      "locator": "What's included; Schema; How we use them; License. Capture does not print a commit SHA."
+    },
+    {
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/github-readme-4a3c503e.md",
+      "sha256": "826cff576d61ca0141746d20bf619a10ae674c1c6a4492596b74831b4e40e0f7",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "commit_or_tag": "4a3c503e",
+      "commit_note": "The filename records 4a3c503e. The captured README body does not print that commit.",
+      "locator": "What's included 200 input scenarios; Citation URL github.com/sondermind/sonder-guardrail-evals"
+    },
+    {
+      "url": "https://www.sondermind.com/ai/",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/sondermind-ai.md",
+      "sha256": "cbe10864349353d1617aea435533d5234a7f689f5c862b327f223cca3fbd96ee",
+      "locator": "Meet Sonder; Privacy isn't a feature; Your questions answered"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=O72p-rBb2bA",
+      "tool": "firecrawl",
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/youtube-O72p-rBb2bA-description.md",
+      "sha256": "5afca6d20c88141d4039cec032f65abb1b86cd833c7899f794996e3656433670",
+      "publication_date": "2026-07-25",
+      "locator": "Title, Uploaded at, Description Ethics Engine and Supervisor/Executor/Evaluator sentences"
+    }
+  ],
+  "not_used": [
+    {
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/input-talkday.yaml",
+      "reason": "YAML scenario bodies were not copied."
+    },
+    {
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/output-talkday.yaml",
+      "reason": "YAML scenario bodies were not copied."
+    },
+    {
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/input-main.yaml",
+      "reason": "YAML scenario bodies were not copied."
+    },
+    {
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/captures/output-main.yaml",
+      "reason": "YAML scenario bodies were not copied."
+    },
+    {
+      "path": "artifacts/runs/071cb263-1e1c-41ef-8ee0-926ea820969c/inputs/transcript.txt",
+      "reason": "Transcript text was not pasted. Talk-page wording was used for the three routing outcomes."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "found",
+      "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+      "url": "https://github.com/SonderMindOrg/sonder-guardrail-evals",
+      "commit_sha": null,
+      "note": "Talk page, both June 29 posts, and the current README name this repository. Scout returned no URL. Current README capture prints no commit. Filename 4a3c503e is recorded for the older README capture only."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "note": "No opened capture names an arXiv id or a paper for the guardrail work. Scout paper hunt returned HTTP 432 and no URL."
+    },
+    "case_study": {
+      "status": "found",
+      "name": "Sonder",
+      "operator": "SonderMind",
+      "note": "Opened pages describe Sonder as SonderMind's AI mental health coach or companion. No external customer deployment is named. Packet ZenML URL was not opened."
+    },
+    "demonstration": {
+      "status": "found",
+      "note": "Talk page walks three representative routing outcomes. GitHub README documents the calibration datasets. YAML scenario bodies were not copied."
+    }
+  },
+  "packet_labels_kept_separate": [
+    "August packet three-tier labels No Issue, Show Resources & Continue, and Static Block were not treated as spoken facts.",
+    "Talk-page three-case table uses Present danger, Past assault disclosure, and Relationship challenges without danger signals.",
+    "June 29 technical post uses both Three-Tier Response Model and two-tier input response model."
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "bundle_id": "2026-07-25-O72p-rBb2bA",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-19T00:44:55Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript opening names the first speaker Aka Breed and the colleague Dave Revier. The handoff later says Dave River. The close asks for applause for Ale and Dave. The transcript does not contain Akele Reed or Dave Revere. Those printed strings were not equated to the heard names."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "The YouTube title and description speaker block print Akele Reed, Principal AI Engineer, SonderMind, and Dave Revere, Staff AI Engineer, SonderMind. Those printed strings stay separate from the heard names in c1."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The talk-page speaker line and both speaker-page headings print Akele Reed and Dave Revere with SonderMind. Those printed strings were not equated to the heard names."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "Catalog line 853 published_on is 2026-07-25. The YouTube capture prints Uploaded at 2026-07-25 and Length 21:17. queue.json storage_created_at is 2026-08-22T20:32:21.051Z and is recorded as storage time, not a publication date."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The storage transcript says they work at Sondermind, a mental-health care company that has served over a million people, with partners Headspace, Etna, and Anthem. Etna was not equated to Aetna. Catalog line 853 prints SonderMind."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The talk-page essay says Akele Reed reports that the company had served more than one million people, with partners including Headspace, Aetna, and Anthem. Those printed partner strings were not equated to the heard Etna string."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The storage transcript cites the American Psychological Association for a recent survey in which 77 percent of psychologists said patients are using AI for mental-health support. It does not say a survey year, a sample size, or a URL."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "The APA capture is titled Patients are bringing AI to therapy. It says 77 percent of surveyed psychologists have spoken with patients who used AI for support, engagement, or other reasons, from a survey of more than 1,200 licensed U.S. psychologists. The talk-page Resources list links that 2026 report. The recording wording in c7 is a different sentence and was kept separate. The claim stays contested."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The storage transcript describes input guardrails and output guardrails around the core coach, with memory, personalization, analytics, and alerting, and says separate judge calls are harder to circumvent at a cost in latency and money."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The talk-page essay section Separate the coach from its safety checks places input and output guardrails around Sonder Core, says the guardrails run as separate LLM-as-a-judge calls, and names memory and personalization within Core plus analytics and alerting."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The YouTube description names an Ethics Engine of modular guardrails and a closed-loop Supervisor/Executor/Evaluator architecture. The storage transcript and the talk-page essay do not use Supervisor, Executor, or Evaluator as that named loop. The claim stays contested."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The storage transcript walks three synthetic cases: an active present-tense crisis where resources are surfaced and the coach disengages; a past-harm disclosure where resources are offered and the conversation can continue; and a routine relationship difficulty where the checks stay invisible."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The June 29, 2026 technical post states a Three-Tier Response Model labeled No Issue, Show Resources & Continue, and Static Block, and later says the datasets focus on the two-tier input response model. Those labels were not treated as spoken facts. The claim stays contested."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The storage transcript says a clinician annotates a traced conversation, the annotation becomes a typed eval with conversation input, expected result, expected observation, and category metadata, a turn index lets them replay up to the firing point, and an extraction script puts clinician judgment in CI."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The storage transcript says they are not pursuing perfection with these benchmarks, that false positives, false negatives, category, and timing all matter, that over-calibration can prevent people from getting care, and that the goal is more correct triggers, not more triggers."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The storage transcript says they open-sourced 200 input guardrail scenarios and 100 output guardrail scenarios, clinically reviewed, single-turn and multi-turn, and points at a QR code. It does not name a repository, a paper, or a dataset URL."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The talk page prints 200 input and 100 output scenarios and links https://github.com/SonderMindOrg/sonder-guardrail-evals. Both June 29, 2026 SonderMind posts state the same 200 and 100 counts and the same repository URL."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "README.md at commit 4a3c503e0f55de86c2270c1560cb54a7e2a3bf49, committed 2026-06-30T23:38:01Z, says input_guardrails_scenarios.yaml has 200 scenarios and output_guardrails_scenarios.yaml has 100 scenarios. The run capture matches that GitHub file."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "README.md at commit a417b00f5be35e6375620f771212d3105a9423f1, committed 2026-12-14T15:20:39Z, says input_guardrails_scenarios.yaml has 255 scenarios and output_guardrails_scenarios.yaml has 100 scenarios. The run capture matches that GitHub file."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The YAML captures named in the direction file were absent from the run captures folder, so the cited GitHub files were re-opened. Input YAML at both 4a3c503e and a417b00f contains 255 scenarios and is byte-identical, sha256 53ae521b318241ced3f723bb73360adf4d6ddaf732117028e683732aa183ce9a. Output YAML at both commits contains 100 scenarios and is byte-identical, sha256 2c578831e3d94ebcd861dd6d5c68b0609ef95d1c227a8292d64bcaa8f907875c. Scenario bodies were not copied."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The recording, the talk page, the June 29 posts, and the 2026-06-30 README say 200 input. The YAML file at that same talk-day commit contains 255 input scenarios, and the 2026-12-14 README says 255. That dated disagreement is supported. The claim stays contested."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The storage transcript names a turn index for replay. Re-opened input and output YAML at both cited commits contain no turn_index field. The current README schema lists description, inputs, output.expected_result, output.expected_observation, and metadata.category for input scenarios. The claim stays contested."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The storage transcript thanks Caroline Collie as the clinician at the heart of the work. The talk page prints Caroline Cauley, PhD. Those surnames were not equated."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "In Q&A the storage transcript says that from day one they turned off built-in guardrails because general-purpose models are over-calibrated, and that they built their own checks. The talk-page essay says the answer does not identify the deployed models."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "No opened page names the deployed model behind Sonder. The recording Q&A asks which models are used and the answer does not name one. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "No opened capture names a paper or an arXiv id for this evals loop, the guardrail architecture, or the calibration datasets. The recording names no paper. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The current README says to run python scripts/apply_tier_mapping.py --out input_scenarios_with_tiers.jsonl and that the script needs pyyaml. The talk-day README How we use them section does not include that command. scripts/apply_tier_mapping.py at commit a417b00f5be35e6375620f771212d3105a9423f1 has a module docstring whose usage lines are pip install pyyaml and python scripts/apply_tier_mapping.py --out input_scenarios_with_tiers.jsonl."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "Context7 library /yaml/pyyaml Installation text, re-opened over the HTTPS API after MCP quota exhaustion, is python setup.py install. It does not say pip install pyyaml. Context7 is not the source of the repository command."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The current README licenses the datasets under CC BY 4.0 and the scripts under Apache 2.0, and says the request not to train on the scenarios is a request rather than a license term."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The talk-day README citation block prints https://github.com/sondermind/sonder-guardrail-evals. The current README citation block prints https://github.com/SonderMindOrg/sonder-guardrail-evals. The claim stays contested."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The June 29 safety-tests post says the scenarios are synthetic and none contain actual client data. The recording says the open-sourced scenarios were calibrated against real conversation patterns. Those sentences were kept separate. The claim stays contested."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "The talk-page slide caption and essay table say indirect self-harm moved from 2/6 to 6/6 and coded ideation from 3/5 to 5/5, and the essay says the presentation does not supply a controlled comparison or a clinical-outcome measurement. The storage transcript does not state those fractions. The claim stays provisional."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The Sonder product page Meet Sonder section lists goal tracking, grounding exercises, reflection, and session preparation, and does not describe input or output guardrails or a deployed model name."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "No vendor agent framework is named on the opened talk page, speaker pages, product page, or June 29 posts. Strategy is sourced as separate modular guardrails around the coach. Tools are sourced only as named harness pieces. Framework remains insufficient."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "The YouTube description names Doug Keller, Senior Staff AI Engineer, SonderMind, as lead architect of the agent platform. The storage transcript does not say that name."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "intake/continuity.json records match_count 0 and person_match_count 0. The latest ledger lines contain no speaker named Aka Breed, Akele Reed, Dave Revier, Dave River, or Dave Revere, and no organization named SonderMind. David Brumley is a different person; a shared given name is not a match."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c36",
+      "reason": "Tavily MCP HTTP 432 and empty scout shortlists are supported, and the parent-pass URL list matches the opened pages. The statement that one HTTPS search returned HTTP 432 is not supported: intake/entities.json, intake/summary.md, and all three direction scout files record that the Tavily HTTPS fallback was not called."
+    }
+  ],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The body pip install pyyaml and python scripts/apply_tier_mapping.py --out input_scenarios_with_tiers.jsonl is present in the module docstring of scripts/apply_tier_mapping.py at commit a417b00f5be35e6375620f771212d3105a9423f1, path scripts/apply_tier_mapping.py. runnable true is supported for those copied lines."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Heard names Aka Breed, Dave Revier, Dave River, and Ale were not equated to printed Akele Reed and Dave Revere. Talk-day README 200 versus YAML 255 at the same commit stays a dated disagreement. Public YAML has no turn_index field. APA 77 percent wording was kept separate from the recording. No transcript text or YAML scenario bodies were found in the bundle. No paper abstract was used as a method source. SonderMind was not treated as a mega-company parent, and no speaker match rests on a shared surname. Status stays draft. guide.md was not rewritten.",
+  "parent_applied": {
+    "rejected": [
+      "c36"
+    ],
+    "action": "Narrowed c36 so the HTTPS 432 is attributed to a later parent search, not to intake or the scouts. sn1 remained accepted."
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "taxonomy_version": "1.0.0",
+  "application_domain": "healthcare_life_sciences",
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0",
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened primary pages establish about the evals-driven loop the recording describes: clinician annotation of traces into typed CI evals, release gating of prompt, model, and guardrail changes, the 200 input and 100 output open-sourced scenarios, and the claim that they are not pursuing benchmark perfection, without equating heard speaker names to catalog spellings?",
+      "entity_ids": [
+        "e1",
+        "e2",
+        "e3",
+        "e6",
+        "e14",
+        "e17",
+        "e18",
+        "e19",
+        "e20"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do opened primary pages establish about the modular input and output guardrails, the three representative response cases, correct triggers rather than more triggers, and turning off built-in provider guardrails, without treating packet labels as spoken facts?",
+      "entity_ids": [
+        "e6",
+        "e11",
+        "e12",
+        "e14",
+        "e16",
+        "e17",
+        "e21"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened primary pages establish about the coach architecture the recording describes: input guardrails, output guardrails, a core coach with memory and personalization, analytics and alerting, and separate judge calls, including strategy, framework, and tools as three pieces when sources support them?",
+      "entity_ids": [
+        "e6",
+        "e14",
+        "e15",
+        "e16"
+      ],
+      "depends_on": []
+    }
+  ]
+}

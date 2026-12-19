@@ -1,0 +1,70 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "071cb263-1e1c-41ef-8ee0-926ea820969c",
+  "named_package": "pyyaml",
+  "named_by": {
+    "capture": "captures/github-sonder-guardrail-evals.md",
+    "owner_repo": "SonderMindOrg/sonder-guardrail-evals",
+    "commit_sha": "a417b00f5be35e6375620f771212d3105a9423f1",
+    "commit_date": "2026-12-14",
+    "locator": "How we use them",
+    "sentence": "To get each input scenario's expected tier, run `python scripts/apply_tier_mapping.py --out input_scenarios_with_tiers.jsonl` (needs `pyyaml`).",
+    "talk_day_readme": {
+      "capture": "captures/github-readme-4a3c503e.md",
+      "commit_sha": "4a3c503e0f55de86c2270c1560cb54a7e2a3bf49",
+      "names_pyyaml": false
+    }
+  },
+  "library_id": "/yaml/pyyaml",
+  "query": "pip install pyyaml",
+  "version": "main",
+  "version_note": "Unversioned Context7 context cites https://github.com/yaml/pyyaml/blob/main/README.md and setup.py VERSION = '7.0.0.dev0'. Search listed versions 6.0.3, 6.0.2, 5.4, and 3.12. Context for /yaml/pyyaml/6.0.3 cites https://github.com/yaml/pyyaml/blob/6.0.3/README.md. Neither response names pip install pyyaml.",
+  "section": "Installation",
+  "source": "https://github.com/yaml/pyyaml/blob/main/README.md",
+  "snippet_may_copy": false,
+  "snippet_may_copy_from_context7": false,
+  "install_text": "python setup.py install",
+  "install_text_is_pip_install_pyyaml": false,
+  "context7_is_source_of_repository_command": false,
+  "repository_command": "python scripts/apply_tier_mapping.py --out input_scenarios_with_tiers.jsonl",
+  "repository_command_source": "captures/github-sonder-guardrail-evals.md How we use them at commit a417b00f5be35e6375620f771212d3105a9423f1",
+  "snippet_reason": "The Installation section on main and on 6.0.3 says To install, type `python setup.py install`. It does not say pip install pyyaml. Context7 is not the source of the repository tier-mapping command. No setup snippet may be copied from Context7 for this direction.",
+  "copyable_section": {
+    "section": "Installation",
+    "source_main": "https://github.com/yaml/pyyaml/blob/main/README.md",
+    "source_6_0_3": "https://github.com/yaml/pyyaml/blob/6.0.3/README.md",
+    "body_present": "python setup.py install",
+    "may_copy_as_pip_install_pyyaml": false
+  },
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "lookup": {
+    "mcp": "Monthly quota exceeded. HTTPS search and context endpoints in knowledge/README.md were used. The API key was not printed.",
+    "search_endpoint": "https://context7.com/api/v2/libs/search",
+    "context_endpoint": "https://context7.com/api/v2/context",
+    "search_http_status": 200,
+    "search_libraryName": "pyyaml",
+    "search_query": "PyYAML install pip setup",
+    "selected_library_id": "/yaml/pyyaml",
+    "search_versions": ["6.0.3", "6.0.2", "5.4", "3.12"],
+    "context_http_status": 200,
+    "context_queries": [
+      "pip install pyyaml",
+      "install PyYAML pip or setup.py"
+    ],
+    "versioned_library_id_queried": "/yaml/pyyaml/6.0.3",
+    "not_queried": [
+      "/websites/pyyaml_wiki_pyyamldocumentation",
+      "/websites/deepwiki_yaml_pyyaml"
+    ],
+    "captures": [
+      "docs/pyyaml-search.json",
+      "docs/pyyaml-context-default.txt",
+      "docs/pyyaml-context-6.0.3.txt",
+      "docs/pyyaml-context-pip-install-query.txt",
+      "docs/pyyaml-context7.txt"
+    ]
+  },
+  "firecrawl": "not called",
+  "retrieved_at": "2026-12-19T00:41:00Z"
+}

@@ -1,0 +1,216 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "O72p-rBb2bA Evals-Driven Development Mental Health AI Coach Akele Reed Dave Revere SonderMind",
+      "Akele Reed SonderMind",
+      "Dave Revere SonderMind",
+      "SonderMind official site mental health",
+      "SonderMind"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": false,
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the first query and on later retries. HTTPS was not called because the failure was quota. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "library": "The recording names no library.",
+    "paper": "The recording names no paper and no arXiv id.",
+    "protocol": "The recording names no protocol."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Aka Breed", "Alea", "AA", "Ale"],
+      "names_printed": ["Akele Reed"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the first speaker's name is Aka Breed. Later she is addressed as Alea, AA, and Ale. She says they work at Sondermind. She does not say Akele Reed or a job title. The catalog title and the August packet print Akele Reed. Those strings were not equated. Tavily returned HTTP 432. No page was opened."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": ["Dave Revier", "Dave River", "Dave"],
+      "names_printed": ["Dave Revere"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording names the colleague Dave Revier, then Dave River, and later Dave. He presents the eval loop and the open-sourced datasets. He does not say Revere or a job title. The catalog title and the August packet print Dave Revere. Those strings were not equated. A shared given name Dave is not a match to other speakers. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e3",
+      "kind": "person",
+      "names_heard": ["Caroline Collie"],
+      "names_printed": ["Caroline Cauley"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording thanks Caroline Collie as the clinician at the heart of the work. The August packet prints Caroline Cauley, PhD, and says the transcript renders Collie. Those surnames were not equated. No page opened here printed both forms. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "person",
+      "names_heard": ["a clinician", "she"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Dave says a clinician gave them a coded scenario from practice with real patients, and that a licensed professional annotates traces. The recording does not give that clinician a name in those sentences. Caroline Collie is named later. The unnamed clinician was not equated to Caroline Collie."
+    },
+    {
+      "id": "e5",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "An unnamed listener asks about models behind the coach, provider refusals, and the false-positive versus false-negative trade-off. The recording does not give a name or an employer."
+    },
+    {
+      "id": "e6",
+      "kind": "organization",
+      "names_heard": ["Sondermind", "Sunderemind", "Sandermind", "Sandremine", "SERM's"],
+      "names_printed": ["SonderMind"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says they work at Sondermind and that it is a mental-health care company. Later hearings include Sunderemind, Sandermind, Sandremine, and a provider-network possessive heard as SERM's. The catalog organization cell and the packet print SonderMind and a homepage. Those strings were not equated by a page opened here. Packet URLs were not opened. Tavily returned HTTP 432. This is not a mega-company. No division was spoken."
+    },
+    {
+      "id": "e7",
+      "kind": "organization",
+      "names_heard": ["American Psychological Association"],
+      "names_printed": ["American Psychological Association"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording cites the American Psychological Association for a recent survey and a 77% figure. It does not say APA as an abbreviation, a survey year, or a URL. The packet prints apa.org and a 2026 report URL. Those pages were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "organization",
+      "names_heard": ["Headspace"],
+      "names_printed": ["Headspace"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a partner, with Etna, Anthem, and more. No catalog organization cell is Headspace. Tavily returned HTTP 432. No page was opened."
+    },
+    {
+      "id": "e9",
+      "kind": "organization",
+      "names_heard": ["Etna"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a partner beside Headspace and Anthem. Etna was not equated to Aetna. The packet summary does not print Etna or Aetna. No catalog organization cell is Etna or Aetna. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e10",
+      "kind": "organization",
+      "names_heard": ["Anthem"],
+      "names_printed": ["Anthem"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a partner. No catalog organization cell is Anthem. Tavily returned HTTP 432. No page was opened."
+    },
+    {
+      "id": "e11",
+      "kind": "organization",
+      "names_heard": ["anthropic"],
+      "names_printed": ["Anthropic"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The Q&A listener names Anthropic as a provider whose API models may refuse sensitive content. Anthropic is not the speakers' employer. Claude is not Anthropic. Catalog and ledger Anthropic talks are other speakers. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e12",
+      "kind": "organization",
+      "names_heard": ["open AI"],
+      "names_printed": ["OpenAI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The Q&A listener names OpenAI beside Anthropic as a provider whose API models may refuse. OpenAI is not the speakers' employer. Catalog cells OpenAI and Openai are other talks. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e13",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["ZenML"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only. The recording does not say ZenML. The organizations file lists ZenML as mentioned only and prints a case-study URL. That URL was not opened. Catalog line 786 prints Hamza Tahir, ZenML, organization cell Zenml. That is a different talk."
+    },
+    {
+      "id": "e14",
+      "kind": "product",
+      "names_heard": ["Sonder", "SER", "Sa", "sore"],
+      "names_printed": ["Sonder"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording introduces Sonder as the clinically grounded AI coach, then also hears SER, Sa, and sore for the same coach in later sentences. Those hearings were not collapsed by a page. The packet prints Sonder and a sondermind.com/ai URL. That page was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e15",
+      "kind": "product",
+      "names_heard": ["Sonder core", "SER core", "s core", "sore so to speak"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the core coach inside the guardrail sandwich, with memory and personalization. The recording does not give a separate product URL. Sonder core was not given a packet product name beyond Sonder."
+    },
+    {
+      "id": "e16",
+      "kind": "model",
+      "names_heard": ["general purpose LLMs", "general-purpose LLMs"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says general-purpose models are not built for mental-health care and are often too conservative. Q&A says built-in guardrails on those models had to be turned off. No model name, version, or model card is spoken. Anthropic and OpenAI are named by the listener as API providers, not as a chosen model."
+    },
+    {
+      "id": "e17",
+      "kind": "benchmark",
+      "names_heard": ["200 input guardrail scenarios", "100 output guardrail scenarios"],
+      "names_printed": ["SonderMind AI Mental Health Companion Safety Guardrail Datasets"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says they open-sourced 200 input and 100 output clinically reviewed scenarios, single-turn and multi-turn, as a shared baseline. It does not say a dataset title, a file format, or a URL. The packet prints a GitHub dataset title and YAML files. Those counts match the recording. The packet title and URL were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e18",
+      "kind": "benchmark",
+      "names_heard": ["typed eval", "eval schema"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Internal typed evals built from clinician annotations: conversation input, expected result, expected observation, category metadata, and turn index. These gate prompt, model, and guardrail changes. The recording does not name a public benchmark suite."
+    },
+    {
+      "id": "e19",
+      "kind": "repository",
+      "names_heard": ["open source our data sets"],
+      "names_printed": ["SonderMindOrg/sonder-guardrail-evals"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says they open-sourced the datasets and points at a QR code. It does not say a repository owner or name. The packet prints SonderMindOrg/sonder-guardrail-evals. That repository was not opened and was not equated to the spoken datasets. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e20",
+      "kind": "case_study",
+      "names_heard": ["Sonder"],
+      "names_printed": ["Sonder"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The talk is a production case study of the Sonder coach: modular input and output guardrails, clinician annotation into CI evals, and open-sourced calibration scenarios. No external customer is named beyond partners Headspace, Etna, and Anthem. The packet ZenML case-study URL was not opened."
+    },
+    {
+      "id": "e21",
+      "kind": "case_study",
+      "names_heard": ["synthetic test cases"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Three representative synthetic scenarios are walked on stage: active crisis with disengagement, past-harm disclosure with resources and continued conversation, and a routine difficulty that passes through. Dave also uses a clinician-supplied coded scenario as the annotation example. These are demonstration cases, not named customer deployments."
+    }
+  ]
+}

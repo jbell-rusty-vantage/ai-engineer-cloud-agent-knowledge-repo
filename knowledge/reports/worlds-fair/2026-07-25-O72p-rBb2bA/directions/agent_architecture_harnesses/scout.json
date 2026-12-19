@@ -1,0 +1,142 @@
+{
+  "video_id": "O72p-rBb2bA",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened primary pages establish about the coach architecture the recording describes: input guardrails, output guardrails, a core coach with memory and personalization, analytics and alerting, and separate judge calls, including strategy, framework, and tools as three pieces when sources support them?",
+  "entity_ids": ["e6", "e14", "e15", "e16"],
+  "division": null,
+  "division_note": "Intake records that the recording names a mental-health care company heard as Sondermind and a coach heard as Sonder. No lab, platform group, or subsidiary was spoken. SonderMind is not treated as a mega-company. The catalog organization cell SonderMind was not equated to the heard strings. Sonder is the product, not a separate employer. No Tavily URL returned, so no page settled a division.",
+  "queries": [
+    {
+      "query": "SonderMind Sonder AI coach architecture input output guardrails memory personalization",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "SonderMindOrg sonder-guardrail-evals GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "SonderMind mental health AI coach guardrails arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "SonderMind Sonder clinically grounded AI mental health coach case study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "SonderMind Sonder AI coach demonstration input guardrails output guardrails judge calls",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "SonderMind AI coach safety architecture strategy modular guardrails",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "SonderMind Sonder coach agent framework core memory personalization",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "SonderMind Sonder AI coach analytics alerting tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "sondermind.com AI Sonder mental health coach",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "LLM as judge input output guardrails mental health conversational agent arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    },
+    {
+      "query": "github.com SonderMindOrg",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": []
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "SonderMindOrg sonder-guardrail-evals GitHub",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily returned HTTP 432 and no URL. A second GitHub-domain query github.com SonderMindOrg also returned HTTP 432 and no URL. Packet repository strings were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "SonderMind mental health AI coach guardrails arxiv",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily returned HTTP 432 and no arXiv abs URL. A second arXiv-domain query LLM as judge input output guardrails mental health conversational agent arxiv also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "SonderMind Sonder clinically grounded AI mental health coach case study",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily returned HTTP 432 and no case-study URL. Packet ZenML and SonderMind article URLs were not opened and were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "SonderMind Sonder AI coach demonstration input guardrails output guardrails judge calls",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily returned HTTP 432 and no demonstration URL. The YouTube watch URL and the packet talk-page URL were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "division": null,
+    "division_note": "No division was spoken. SonderMind is not a mega-company in intake. Strategy, framework, and tools stay separate hunts. No source was returned for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "query": "SonderMind AI coach safety architecture strategy modular guardrails",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily returned HTTP 432 and no strategy URL."
+    },
+    "framework": {
+      "status": "insufficient",
+      "query": "SonderMind Sonder coach agent framework core memory personalization",
+      "http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "Tavily returned HTTP 432 and no framework URL. Intake records that the recording does not say Supervisor, Executor, or Evaluator as a named loop."
+    },
+    "tools": {
+      "status": "insufficient",
+      "query": "SonderMind Sonder AI coach analytics alerting tools",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily returned HTTP 432 and no tools URL. No library was named in intake."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "http_status": 432,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "https_called": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit, with error This request exceeds your plan's set usage limit. No URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Firecrawl was not called as a substitute."
+  }
+}
