@@ -1,0 +1,296 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Jason Lopatecki Arize AI Engineer World's Fair From Signal to PR",
+      "Jason Lopatecki Arize"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_http_status": 432,
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on both identity queries. HTTPS api.tavily.com/search returned HTTP 432 on the talk-page query. tvly was not on PATH. No page was scraped. Packet URLs were not opened. No YouTube capture was saved in this run, so the YouTube description was not read. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id.",
+    "library": "The recording names no installable library.",
+    "repository": "The recording names GitHub as the place Signal can create an issue. It names no GitHub owner or repository for Arize, Phoenix, or Signal.",
+    "protocol": "The recording names no protocol. Packet OpenInference and OpenTelemetry were not treated as spoken names."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["founder of Arise"],
+      "names_printed": ["Jason Lopatecki"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording does not say the speaker's name. The opening says founder of Arise, builder, and product person. The catalog title prints Jason Lopatecki, Arize. The August packet prints Jason Lopatecki, co-founder and CEO of Arize AI. Those strings were not equated. Heard founder was not equated to printed co-founder or CEO. A shared given name Jason is not a person match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": ["Aparna Dhinakaran"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only. Printed as co-founder and CPO of Arize AI. The recording does not say Aparna Dhinakaran. Catalog rows print Aparna Dhinkaran and Aparna Dhinakaran. Those printed strings were not equated to a heard speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e3",
+      "kind": "organization",
+      "names_heard": ["Arise", "a rise"],
+      "names_printed": ["Arize", "Arize AI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard employer string. The recording says founder of Arise, we do actually at Arise, and this is a rise, it's a platform. The catalog title prints Arize. The catalog organization cell prints Arize AI. Those three strings were kept separate. No captured source equates Arise, Arize, and Arize AI. Dynatrace is not Arize. Packet URL https://arize.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Arize"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Printed catalog title organization. The recording does not say Arize. Title organization Arize is not the same string as catalog cell Arize AI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e5",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Arize AI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Printed catalog organization cell and August packet canonical name. The recording does not say Arize AI. Catalog cell Arize AI is not the same string as title organization Arize. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e6",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Dynatrace"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet parent only. The recording does not say Dynatrace. No captured source says this talk is about Dynatrace. Dynatrace is not Arize. Packet URL https://www.dynatrace.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "organization",
+      "names_heard": ["Google Cloud"],
+      "names_printed": ["Google Cloud"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a skills target: skills for Pyroscope, Google Cloud, or whatnot, and demo skills for Google Cloud. Google Cloud is a mega-company division. The talk is not about Google Cloud as the employer. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "organization",
+      "names_heard": ["Uber"],
+      "names_printed": ["Uber"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard VPC customer example, from Uber to bookings. Not the speaker employer. Catalog talk 31GUkCBD-Uc is a different Uber talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e9",
+      "kind": "organization",
+      "names_heard": ["bookings"],
+      "names_printed": ["Booking.com", "Booking"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard VPC customer example. The August packet prints Booking and Booking.com. Those printed strings were not used to rewrite heard bookings. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e10",
+      "kind": "organization",
+      "names_heard": ["Tanthropic"],
+      "names_printed": ["Anthropic"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the provider some customers do not want production systems connected to. The August packet prints Anthropic. Heard Tanthropic was not equated to printed Anthropic. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e11",
+      "kind": "organization",
+      "names_heard": ["GitHub"],
+      "names_printed": ["GitHub"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the repo host Signal can hook up to and create an issue in. No owner or repository name is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e12",
+      "kind": "organization",
+      "names_heard": ["Daytona"],
+      "names_printed": ["Daytona"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard sandbox option beside Arise sandboxes. No URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e13",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["AI Engineer"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet conference organization. Printed URL https://www.ai.engineer/. The recording does not say AI Engineer. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e14",
+      "kind": "product",
+      "names_heard": ["Alex"],
+      "names_printed": ["Alyx"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in-product agent and assistant. The August packet prints Alyx. Heard Alex was not equated to printed Alyx. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e15",
+      "kind": "product",
+      "names_heard": ["signal", "Signal"],
+      "names_printed": ["Signal"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard next-generation automation that runs in the background, files issues, and is available in AX. Packet URLs https://arize.com/blog/from-signal-to-pr and the Signal tutorial were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e16",
+      "kind": "product",
+      "names_heard": ["AX", "SAS platform"],
+      "names_printed": ["AX", "Arize AX", "SaaS"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard AX, the SAS platform, also deployable VPC. Signal is in AX. The August packet prints SaaS and Arize AX. Heard SAS was not rewritten as SaaS. Packet URL https://arize.com/products/ax/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e17",
+      "kind": "product",
+      "names_heard": ["Phoenix"],
+      "names_printed": ["Phoenix"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard open-source product if you want to start tomorrow. Packet URLs https://arize.com/phoenix and https://github.com/Arize-ai/phoenix were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e18",
+      "kind": "product",
+      "names_heard": ["cloud code", "clouded session", "Claude"],
+      "names_printed": ["Claude Code"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard harness and session strings. The demo harness is cloud code. A clouded session can be resumed locally. Q&A says Claude and cloud code. The August packet prints Claude Code. Those hearings were not rewritten as Claude Code. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e19",
+      "kind": "product",
+      "names_heard": ["cursor"],
+      "names_printed": ["Cursor"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard local debugging harness beside cloud code. No URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e20",
+      "kind": "product",
+      "names_heard": ["cloud managed agents"],
+      "names_printed": ["Claude managed agents"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard sandbox option. Compared with Arise sandboxes. The recording does not say Claude managed agents as a printed product name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e21",
+      "kind": "product",
+      "names_heard": ["Arise sandbox", "Arise sandboxes"],
+      "names_printed": ["Arize sandboxes"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard sandbox option for VPC installs. Heard Arise was not rewritten as Arize. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e22",
+      "kind": "product",
+      "names_heard": ["Pyroscope"],
+      "names_printed": ["Pyroscope"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard skills target. Pyroscope skills find memory issues. Facets in Pyroscope support cohorting by customer. No URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e23",
+      "kind": "product",
+      "names_heard": ["Graphana UI"],
+      "names_printed": ["Grafana"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the old clicking-around observability UI. Heard Graphana was not rewritten as Grafana. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e24",
+      "kind": "protocol",
+      "names_heard": [],
+      "names_printed": ["OpenInference"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only. The recording does not say OpenInference. Packet URLs https://github.com/Arize-ai/openinference and https://arize-ai.github.io/openinference/spec were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e25",
+      "kind": "protocol",
+      "names_heard": [],
+      "names_printed": ["OpenTelemetry"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only, as the base of OpenInference and Phoenix. The recording does not say OpenTelemetry. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e26",
+      "kind": "product",
+      "names_heard": ["online evals", "elements a judge", "element as a judge", "LM as a judge"],
+      "names_printed": ["LLM-as-a-judge", "online evals"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard eval strings. Evals layered on production traces are called online evals. First-generation evals are heard as elements a judge. Later hearings include LM as a judge and element as a judge. The second audience question's setup says evals. The August packet prints LLM-as-a-judge. Those printed strings were not used to rewrite the hearings."
+    },
+    {
+      "id": "e27",
+      "kind": "case_study",
+      "names_heard": ["Alex", "stream canceled", "to-do update"],
+      "names_printed": ["Alyx stream-canceled bug"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Internal demo. Alex, the in-product assistant, hit a stream canceled event while calling to-do update. Signal produced a one or two line fix. Heard Alex and stream canceled were not rewritten as printed Alyx and stream-canceled. No public repository is spoken."
+    },
+    {
+      "id": "e28",
+      "kind": "case_study",
+      "names_heard": ["financial trading agent"],
+      "names_printed": ["Financial trading agent demo in AX"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Product demo. People ask stock-trading questions. Signal runs periodically and surfaces issues. The speaker would not recommend building a financial trading agent. No customer name is attached to this demo."
+    },
+    {
+      "id": "e29",
+      "kind": "case_study",
+      "names_heard": ["Uber", "bookings", "VPC"],
+      "names_printed": ["Uber", "Booking.com"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard enterprise VPC installs, from Uber to bookings. The August packet prints Booking.com and additional customers Wayfair, PagerDuty, and TripAdvisor. The recording does not say those extra names. Heard bookings was not rewritten as Booking.com."
+    },
+    {
+      "id": "e30",
+      "kind": "benchmark",
+      "names_heard": ["trace 10 times more", "log 10 times more", "10meg files"],
+      "names_printed": ["10x tracing", "10 megabytes"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard quantitative guidance. Trace 10 times more and log 10 times more. Some skill files are 10meg. Heard 10meg was not rewritten as 10 megabytes."
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "category_code": "coding_agents_software_engineering",
+  "run_id": "f02ca7a6-5694-4a4f-9b7f-7d17166b8724",
+  "retrieved_at": "2026-12-19T07:43:44Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. captures.json records captures [], fetched [], capture_count 0, scout_shortlist [], and scout_shortlist_empty true after Tavily HTTP 432. No opened page named a package, library, or SDK. Intake records that the recording names no installable library.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Signal and signal",
+      "where": "intake entity e15; directions.json entity_ids; scout.json queries Arize Signal tutorial GitHub issue pull request, Arize Signal GitHub repository, Arize Signal tutorial AX, and Arize Signal Claude Code sandbox Daytona; captures.json hunts.repository, hunts.demonstration, and hunts.case_study",
+      "why": "Heard product string for the background automation that files issues. Packet Signal tutorial URLs were not on the shortlist and were not fetched. No capture named an installable Signal package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "Alex and Alyx",
+      "where": "intake entity e14 names_heard Alex and names_printed Alyx; directions.json entity_ids; scout.json query Arize Alyx stream canceled fix; captures.json name_separation.alex",
+      "why": "Heard Alex was not equated to printed Alyx. No capture named an Alex or Alyx package. Packet Alyx spelling was not used as a Context7 library name."
+    },
+    {
+      "name": "cloud code, clouded session, Claude, and Claude Code",
+      "where": "intake entity e18; directions.json entity_ids; scout.json queries Claude Code official documentation Anthropic and Arize Signal Claude Code sandbox Daytona; captures.json name_separation.harness and hunts.demonstration.reason",
+      "why": "Heard cloud code, clouded session, and Claude were not rewritten as printed Claude Code. No capture named a Claude Code package. Claude Code docs were not queried."
+    },
+    {
+      "name": "cursor and Cursor",
+      "where": "intake entity e19; scout.json query Cursor docs coding agent official; captures.json name_separation.harness and hunts.demonstration.reason",
+      "why": "Heard cursor was not rewritten as printed Cursor. No capture named a Cursor package, library, or SDK. Cursor docs were not queried."
+    },
+    {
+      "name": "cloud managed agents and Claude managed agents",
+      "where": "intake entity e20; scout.json query Claude managed agents sandbox documentation; captures.json name_separation.harness and hunts.demonstration.reason",
+      "why": "Heard cloud managed agents were not rewritten as printed Claude managed agents. No capture named a managed-agents package. Those docs were not queried."
+    },
+    {
+      "name": "Daytona",
+      "where": "intake entity e12; scout.json query Arize Signal Claude Code sandbox Daytona; captures.json hunts.demonstration and hunts.repository",
+      "why": "Heard sandbox option. No URL was spoken. No capture named a Daytona package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "Arise sandboxes and Arize sandboxes",
+      "where": "intake entity e21; captures.json name_separation.arise",
+      "why": "Heard Arise was not rewritten as printed Arize. No capture named a sandbox package, library, or SDK."
+    },
+    {
+      "name": "Arise, Arize, and Arize AI",
+      "where": "intake entities e3, e4, and e5; scout.json queries Arize Signal GitHub repository and Arize blog from signal to PR; captures.json name_separation.arise",
+      "why": "Heard Arise was not equated to printed Arize or Arize AI. Catalog cell Arize AI is not title organization Arize. No capture named an Arize package, library, or SDK."
+    },
+    {
+      "name": "Dynatrace",
+      "where": "intake entity e6; directions.json entity_ids; scout.json query Dynatrace Arize Signal GitHub issue coding agent; captures.json name_separation.dynatrace and hunts.case_study.reason",
+      "why": "August packet parent only. The recording does not say Dynatrace. Dynatrace is not Arize. Packet Dynatrace URL was not opened. No capture named a Dynatrace package."
+    },
+    {
+      "name": "GitHub",
+      "where": "intake entity e11; captures.json hunts.repository.reason",
+      "why": "Heard as the repo host Signal can hook up to and create an issue in. Intake records that the recording names no owner or repository. No capture named a GitHub package, library, or SDK."
+    },
+    {
+      "name": "stream canceled and stream-canceled",
+      "where": "intake entity e27; scout.json query Arize Alyx stream canceled fix; captures.json name_separation.stream_canceled",
+      "why": "Heard stream canceled was not rewritten as printed stream-canceled. No capture named a package for the one-to-two-line fix."
+    },
+    {
+      "name": "Phoenix",
+      "where": "intake entity e17; captures.json note that packet URLs were not fetched",
+      "why": "Heard open-source product. Packet Phoenix URLs were not on this direction's shortlist and were not fetched. No capture named a Phoenix package, library, or SDK."
+    },
+    {
+      "name": "OpenInference and OpenTelemetry",
+      "where": "intake entities e24 and e25; intake absent_kinds.protocol",
+      "why": "August packet only. The recording does not say OpenInference or OpenTelemetry. Packet protocol URLs were not opened. No capture named either package."
+    },
+    {
+      "name": "from-signal-to-PR blog and Signal tutorial",
+      "where": "captures.json note; intake entity e15 notes",
+      "why": "Packet URLs named in intake. They were not on the scout shortlist and were not fetched. No capture from those pages named a package."
+    }
+  ],
+  "captures_checked": [
+    "directions/coding_agents_software_engineering/captures.json",
+    "directions/coding_agents_software_engineering/scout.json",
+    "directions/coding_agents_software_engineering/sources.jsonl",
+    "directions/coding_agents_software_engineering/claims.jsonl",
+    "directions/coding_agents_software_engineering/findings.jsonl",
+    "directions/coding_agents_software_engineering/snippets.jsonl",
+    "directions/coding_agents_software_engineering/demos.jsonl"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5"],
+  "note": "captures.json captures is empty and fetched is empty. capture_count is 0. scout.json shortlist is empty. Tavily MCP tavily_search and HTTPS api.tavily.com/search returned HTTP 432 and no URL. sources.jsonl cites only scout.json. claims c1 through c5 are insufficient. snippets.jsonl and demos.jsonl are empty. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Alex was not equated to printed Alyx. Heard stream canceled was not rewritten as printed stream-canceled. Heard cloud code, cursor, and cloud managed agents were not rewritten as printed Claude Code, Cursor, or Claude managed agents. Heard Arise was not equated to printed Arize or Arize AI. Dynatrace is not Arize. Packet URLs were not fetched. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

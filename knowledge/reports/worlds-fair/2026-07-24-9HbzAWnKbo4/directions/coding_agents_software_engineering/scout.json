@@ -1,0 +1,123 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "category_code": "coding_agents_software_engineering",
+  "question": "How does the talk go from a production signal to a GitHub issue or pull request, including the coding harness, sandboxes, and the one-to-two-line stream-canceled fix?",
+  "entity_ids": ["e6", "e14", "e15", "e18"],
+  "tavily": {
+    "succeeded": false,
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "urls_returned": 0,
+    "note": "Every query returned HTTP 432 on MCP tavily_search and again on HTTPS api.tavily.com/search. No snippet arrived. No page was opened. Firecrawl was not used. Packet URLs were not opened and were not added. No URL was invented."
+  },
+  "queries": [
+    {
+      "query": "Arize Signal tutorial GitHub issue pull request",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration", "repository", "case_study"]
+    },
+    {
+      "query": "Arize Alyx stream canceled fix",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study", "demonstration"]
+    },
+    {
+      "query": "Arize Signal Claude Code sandbox Daytona",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration", "repository"]
+    },
+    {
+      "query": "Claude Code official documentation Anthropic",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"]
+    },
+    {
+      "query": "Cursor docs coding agent official",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"]
+    },
+    {
+      "query": "Arize Signal GitHub repository",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["repository"]
+    },
+    {
+      "query": "Jason Lopatecki From Signal to PR arxiv",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["paper"]
+    },
+    {
+      "query": "Arize blog from signal to PR",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study", "demonstration"]
+    },
+    {
+      "query": "Dynatrace Arize Signal GitHub issue coding agent",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["case_study"]
+    },
+    {
+      "query": "Arize Signal tutorial AX",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"]
+    },
+    {
+      "query": "Claude managed agents sandbox documentation",
+      "mcp_status": 432,
+      "https_status": 432,
+      "url_count": 0,
+      "hunt": ["demonstration"]
+    }
+  ],
+  "urls": [],
+  "shortlist": [],
+  "hunt": {
+    "repository": {
+      "status": "insufficient",
+      "note": "Hunt targeted an official GitHub repository for Signal and the stream-canceled fix. Queries Arize Signal GitHub repository and Arize Signal tutorial GitHub issue pull request returned HTTP 432. No owner/repo was returned. Intake records that the recording names GitHub as the place Signal can create an issue and names no owner or repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "note": "Hunt targeted an arXiv abstract for this talk. Query Jason Lopatecki From Signal to PR arxiv returned HTTP 432. No arXiv abs URL was returned. Intake records that the recording names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "note": "Hunt targeted the stream-canceled fix writeup, the from-signal-to-PR blog, and Dynatrace as assigned entity e6. Queries Arize Alyx stream canceled fix, Arize blog from signal to PR, and Dynatrace Arize Signal GitHub issue coding agent returned HTTP 432. No case-study URL was returned. Intake keeps heard Alex and stream canceled separate from printed Alyx. The recording does not say Dynatrace. Dynatrace is not Arize."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "note": "Hunt targeted the Signal tutorial, Claude Code docs, Cursor docs, sandboxes, and Claude managed agents. Queries Arize Signal tutorial AX, Arize Signal tutorial GitHub issue pull request, Claude Code official documentation Anthropic, Cursor docs coding agent official, Arize Signal Claude Code sandbox Daytona, and Claude managed agents sandbox documentation returned HTTP 432. No demonstration URL was returned. Heard cloud code, cursor, and cloud managed agents were not rewritten as printed Claude Code, Cursor, or Claude managed agents."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "query_count": 11,
+  "url_count": 0
+}

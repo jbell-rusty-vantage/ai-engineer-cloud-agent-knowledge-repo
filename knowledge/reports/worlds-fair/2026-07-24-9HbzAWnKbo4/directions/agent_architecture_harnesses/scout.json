@@ -1,0 +1,633 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What strategy, framework, and tools does this talk describe for the inverted debugging loop and the self-improving agent, naming the employer division and keeping Alex separate from printed Alyx?",
+  "entity_ids": ["e4", "e5", "e6", "e7", "e12", "e13"],
+  "division": "Arise",
+  "division_note": "Intake records that the recording says founder of Arise, we do actually at Arise, and this is a rise, it's a platform. The recording does not say Arize, Arize AI, or Dynatrace. The catalog title prints Arize. The catalog organization cell prints Arize AI. Heard Arise was not rewritten as either printed string. Catalog cell Arize AI is not the same string as title organization Arize. Continuity records that Arize is not a mega-company division in the recording, and that no lab, platform group, or subsidiary was spoken. Dynatrace is packet parent only. Dynatrace is not Arize. Google Cloud is a heard skills target, not the employer. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled the employer string or a division.",
+  "name_separation": {
+    "heard_arise_not_equated_to_printed_arize": "Heard Arise and printed Arize were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_arise_not_equated_to_printed_arize_ai": "Heard Arise and printed Arize AI were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "printed_arize_not_equated_to_printed_arize_ai": "Printed catalog title organization Arize and printed catalog cell Arize AI were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_alex_not_equated_to_printed_alyx": "Heard Alex and printed Alyx were searched as separate queries. No Tavily URL returned. Heard Alex was not equated to printed Alyx.",
+    "dynatrace_not_arize": "Dynatrace was searched separately. The recording does not say Dynatrace. Dynatrace is not Arize. Packet Dynatrace URLs were not added.",
+    "google_cloud_not_employer": "Google Cloud was searched as a skills target. Google Cloud is not the employer of this talk. DeepMind is not Google.",
+    "heard_cloud_code_not_equated_to_printed_claude_code": "Heard cloud code and printed Claude Code were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_cursor_not_equated_to_printed_cursor_docs": "Heard cursor was searched separately from printed Cursor official docs. No Tavily URL returned.",
+    "heard_arise_sandbox_not_equated_to_printed_arize_sandbox": "Heard Arise sandbox and printed Arize sandbox were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_cloud_managed_agents_not_equated_to_printed_claude_managed_agents": "Heard cloud managed agents and printed Claude managed agents were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_bookings_not_equated_to_printed_booking_com": "Heard bookings and printed Booking.com were searched as separate queries. No Tavily URL returned. Those strings were not equated."
+  },
+  "queries": [
+    {
+      "query": "Arise inverted debugging loop self-improving agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard employer string Arise. Printed Arize and Arize AI were not added."
+    },
+    {
+      "query": "founder of Arise Signal inverted loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard founder of Arise. Printed Jason Lopatecki was not added."
+    },
+    {
+      "query": "Arize inverted debugging loop self-improving agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e4",
+      "note": "Printed catalog title organization Arize. Not equated to heard Arise or printed Arize AI."
+    },
+    {
+      "query": "Arize AI inverted debugging loop Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e5",
+      "note": "Printed catalog organization cell Arize AI. Not equated to heard Arise or printed Arize."
+    },
+    {
+      "query": "Alex in-product agent Arise",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_alex",
+      "note": "Heard Alex. Printed Alyx was not added."
+    },
+    {
+      "query": "Alyx Arize AI agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_alyx",
+      "note": "Printed Alyx. Not equated to heard Alex."
+    },
+    {
+      "query": "Arize Signal official docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Printed Arize Signal official docs hunt. Packet Signal URLs were not added."
+    },
+    {
+      "query": "From Signal to PR Anatomy of a Self-Improving Agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Printed catalog title. Printed speaker name was not added."
+    },
+    {
+      "query": "9HbzAWnKbo4",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "Arise inverted debugging loop strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for heard Arise. Printed Arize was not added."
+    },
+    {
+      "query": "Arize Signal agent orchestration strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy_printed",
+      "note": "Printed Arize Signal strategy string kept separate from heard Arise."
+    },
+    {
+      "query": "Arise Signal agent harness skills sandboxes",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard Arise framework hunt. Printed Arize was not added."
+    },
+    {
+      "query": "Arize Signal open box harness sandbox skills",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Printed Arize open-box harness hunt. Heard Arise was not substituted."
+    },
+    {
+      "query": "cloud code harness Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_cloud_code",
+      "note": "Heard cloud code. Printed Claude Code was not added."
+    },
+    {
+      "query": "Claude Code harness Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_claude_code",
+      "note": "Printed Claude Code. Not equated to heard cloud code."
+    },
+    {
+      "query": "Daytona sandbox agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e12",
+      "note": "Heard Daytona sandbox option."
+    },
+    {
+      "query": "Daytona official docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Official Daytona docs hunt. No URL was spoken."
+    },
+    {
+      "query": "Arise sandbox VPC",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_arise_sandbox",
+      "note": "Heard Arise sandbox. Printed Arize sandbox was not added."
+    },
+    {
+      "query": "Arize sandbox",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_arize_sandbox",
+      "note": "Printed Arize sandbox. Not equated to heard Arise sandbox."
+    },
+    {
+      "query": "Google Cloud skills debugging",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e7",
+      "note": "Heard Google Cloud as a skills target. Not the employer. DeepMind is not Google."
+    },
+    {
+      "query": "cursor local debugging harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_cursor",
+      "note": "Heard cursor local debugging harness. Printed Cursor official docs were searched separately."
+    },
+    {
+      "query": "Cursor official docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Printed Cursor official docs hunt. Heard cursor spelling was kept on the other query."
+    },
+    {
+      "query": "Claude Code official docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Printed Claude Code official docs hunt. Heard cloud code was not substituted."
+    },
+    {
+      "query": "cloud managed agents sandbox",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_cloud_managed_agents",
+      "note": "Heard cloud managed agents. Printed Claude managed agents was not added."
+    },
+    {
+      "query": "Pyroscope skills agent debugging",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard Pyroscope skills for memory issues and customer cohorting."
+    },
+    {
+      "query": "Dynatrace Arize",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e6",
+      "note": "Packet parent Dynatrace kept distinct from printed Arize. The recording does not say Dynatrace. Dynatrace is not Arize."
+    },
+    {
+      "query": "Dynatrace Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e6",
+      "note": "Dynatrace kept distinct from Signal. Packet Dynatrace URLs were not added."
+    },
+    {
+      "query": "AI Engineer World's Fair From Signal to PR",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e13",
+      "note": "Printed conference organization AI Engineer. The recording does not say AI Engineer."
+    },
+    {
+      "query": "Arize Signal GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed Arize Signal repository hunt. Intake records that the recording names no GitHub owner or repository."
+    },
+    {
+      "query": "Daytona GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Daytona repository hunt. No GitHub owner is spoken."
+    },
+    {
+      "query": "Arize-ai phoenix GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Packet Phoenix repository URL was a lead. Tavily returned no URL, so that packet URL was not shortlisted. Phoenix is heard as the open-source product line."
+    },
+    {
+      "query": "arxiv self-improving agent inverted debugging loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "arxiv Arize Signal agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Printed Arize Signal paper hunt. Heard Arise was not added."
+    },
+    {
+      "query": "financial trading agent Signal demo",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard financial trading agent demo. No customer name is attached."
+    },
+    {
+      "query": "Alex stream canceled Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard Alex and heard stream canceled. Printed Alyx was not added."
+    },
+    {
+      "query": "Alyx stream canceled Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study_printed",
+      "note": "Printed Alyx. Not equated to heard Alex."
+    },
+    {
+      "query": "Uber bookings VPC Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard Uber and heard bookings as VPC customers. Printed Booking.com was not added."
+    },
+    {
+      "query": "Uber Booking.com VPC Signal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study_printed",
+      "note": "Printed Booking.com kept separate from heard bookings."
+    },
+    {
+      "query": "Arize Signal skills traces filesystem",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Printed Arize Signal skills hunt. Packet traces-on-filesystem URLs were not added."
+    },
+    {
+      "query": "composable skills traces repo sandbox",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard composable skills, traces as files, and sandboxes."
+    },
+    {
+      "query": "ai.engineer From Signal to PR",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk-page hunt. The already captured YouTube description prints a talk-page URL. Tavily did not return that URL."
+    },
+    {
+      "query": "Arize Alyx official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_alyx",
+      "note": "Printed Alyx official hunt. Heard Alex was not added."
+    },
+    {
+      "query": "Signal AX inverted debugging loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard Signal in AX. Heard SAS was not rewritten as SaaS."
+    },
+    {
+      "query": "Arise Signal self-improving agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard Arise with heard Signal. Printed Arize was not added."
+    },
+    {
+      "query": "Claude managed agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_claude_managed_agents",
+      "note": "Printed Claude managed agents. Not equated to heard cloud managed agents."
+    },
+    {
+      "query": "AI Engineer official site ai.engineer",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e13",
+      "note": "Printed AI Engineer official site hunt. Packet URL https://www.ai.engineer/ was not added."
+    },
+    {
+      "query": "Arize AI official site",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e5",
+      "note": "Printed Arize AI official site hunt. Packet homepage URL was not added."
+    },
+    {
+      "query": "Arize official site",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e4",
+      "note": "Printed Arize official site hunt. Kept separate from printed Arize AI."
+    },
+    {
+      "query": "from signal to pr Arize blog",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Packet Signal blog URL was a lead. Tavily returned no URL, so that packet URL was not shortlisted."
+    },
+    {
+      "query": "Alex official Arise agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_alex",
+      "note": "Heard Alex official hunt. Printed Alyx was not added."
+    },
+    {
+      "query": "Arise Signal GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard Arise Signal repository hunt. Printed Arize was not added."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 51,
+    "mcp_calls": 51,
+    "https_calls": 1,
+    "total_tavily_calls": 52
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "already_captured_not_tavily": [
+    {
+      "url": "https://www.youtube.com/watch?v=9HbzAWnKbo4",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "demonstration",
+      "note": "Already captured YouTube page. Tavily did not return this URL. The printed title names Jason Lopatecki and Arize. The printed description names Arize, Signal, Alyx, Claude Code, Uber, and Booking. Those printed strings were not equated to heard Arise, heard Alex, heard cloud code, or heard bookings."
+    },
+    {
+      "url": "https://ai.engineer/talks/9HbzAWnKbo4-from-signal-to-pr-anatomy-of-a-self-improving-agent",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "demonstration",
+      "note": "Already captured YouTube description prints this talk-page URL. The page was not opened. Tavily did not return this URL."
+    },
+    {
+      "url": "https://www.youtube.com/@aiDotEngineer",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "entity_e13",
+      "note": "Already captured YouTube page prints this channel URL for AI Engineer. The page was not opened. Tavily did not return this URL. The recording does not say AI Engineer."
+    },
+    {
+      "url": "https://ai.engineer",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "entity_e13",
+      "note": "Already captured YouTube description prints this landing URL. The page was not opened. Tavily did not return this URL. Packet URL https://www.ai.engineer/ was not added as a Tavily result."
+    }
+  ],
+  "already_captured_not_shortlisted": [
+    {
+      "url": "https://www.linkedin.com/in/jason-lopatecki-9509941/",
+      "reason": "Already captured YouTube description prints this speaker URL. Speaker identity is outside this architecture hunt. The recording does not say Jason Lopatecki. Tavily did not return this URL."
+    },
+    {
+      "url": "https://arize.com/author/jason-lopatecki/",
+      "reason": "Already captured YouTube description prints this author URL. Speaker identity is outside this architecture hunt. Printed Arize was not equated to heard Arise. Tavily did not return this URL."
+    }
+  ],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://arize.com/blog/from-signal-to-pr",
+      "reason": "Packet lead for Signal. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arize.com/blog/debug-production-ai-agents-with-signal-tutorial",
+      "reason": "Packet lead for the Signal tutorial. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arize.com/docs/ax",
+      "reason": "Packet lead for AX docs and skills. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://arize.com/",
+      "reason": "Packet lead for printed Arize AI homepage. Tavily did not return this URL. Not shortlisted. Not opened. Heard Arise was not equated to printed Arize AI."
+    },
+    {
+      "url": "https://arize.com/products/ax/",
+      "reason": "Packet lead for AX. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.dynatrace.com/",
+      "reason": "Packet lead for Dynatrace parent. The recording does not say Dynatrace. Dynatrace is not Arize. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.ai.engineer/",
+      "reason": "Packet lead for printed AI Engineer. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://github.com/Arize-ai/phoenix",
+      "reason": "Packet lead for Phoenix. Tavily did not return this URL. Not shortlisted. Not opened. Phoenix is the heard open-source product line; this architecture hunt did not treat the packet repository as a Tavily result."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Arize Signal GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Follow-up queries Arise Signal GitHub, Daytona GitHub, and Arize-ai phoenix GitHub also returned HTTP 432 and no URL. Intake records that the recording names GitHub as the place Signal can create an issue and names no GitHub owner or repository. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv self-improving agent inverted debugging loop",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query arxiv Arize Signal agent also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "financial trading agent Signal demo",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up queries Alex stream canceled Signal, Alyx stream canceled Signal, Uber bookings VPC Signal, and Uber Booking.com VPC Signal also returned HTTP 432 and no URL. Heard Alex was not equated to printed Alyx. Heard bookings was not equated to printed Booking.com. The already captured YouTube page is listed as already captured, not as a Tavily case-study hit."
+    },
+    "demonstration": {
+      "status": "already_captured",
+      "query": "9HbzAWnKbo4",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=9HbzAWnKbo4",
+        "https://ai.engineer/talks/9HbzAWnKbo4-from-signal-to-pr-anatomy-of-a-self-improving-agent"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up queries From Signal to PR Anatomy of a Self-Improving Agent, ai.engineer From Signal to PR, and from signal to pr Arize blog also returned HTTP 432. The YouTube page was already captured in the run directory. The talk-page URL is printed on that capture and was not opened. Tavily did not return those URLs. Packet Signal blog URLs were not returned and were not shortlisted."
+    }
+  },
+  "orchestration": {
+    "division": "Arise",
+    "printed_employer_title": "Arize",
+    "printed_employer_cell": "Arize AI",
+    "packet_parent_not_spoken": "Dynatrace",
+    "skills_target_not_employer": "Google Cloud",
+    "division_note": "The heard employer string is Arise. The catalog title prints Arize. The catalog organization cell prints Arize AI. Those strings stay distinct. No lab or subsidiary was spoken. Dynatrace is not Arize. Google Cloud is a skills target, not the employer. Strategy, framework, and tools stay separate hunts. Tavily returned no URL for any of the three. Already captured YouTube URLs are candidate leads only. Packet Signal URLs were not returned and were not filled in from memory.",
+    "strategy": {
+      "status": "insufficient",
+      "candidate_url": true,
+      "query": "Arise inverted debugging loop strategy",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=9HbzAWnKbo4"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Query Arize Signal agent orchestration strategy also returned HTTP 432 and was kept separate from heard Arise. Intake records that the recording describes an inverted loop: the agent looks at traces and logs before a human looks, and puts up an issue with evidence. No Tavily page confirmed that strategy. The already captured YouTube page is a candidate strategy URL. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": true,
+      "query": "Arise Signal agent harness skills sandboxes",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=9HbzAWnKbo4"
+      ],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up queries Arize Signal open box harness sandbox skills, Arize Signal official docs, and Signal AX inverted debugging loop also returned HTTP 432. Intake records that the recording names Signal, an open approach, and a pick of harness, sandbox, and skills. Heard Signal was not confirmed on an opened official page. No named public framework was returned. No framework name was filled from memory. The already captured YouTube page is a candidate framework URL."
+    },
+    "tools": {
+      "status": "insufficient",
+      "candidate_url": true,
+      "query": "Daytona official docs",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=9HbzAWnKbo4"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up queries Daytona sandbox agent, Arise sandbox VPC, Arize sandbox, Google Cloud skills debugging, cursor local debugging harness, Cursor official docs, Claude Code official docs, cloud code harness Signal, Claude Code harness Signal, cloud managed agents sandbox, Claude managed agents, Pyroscope skills agent debugging, Arize Signal skills traces filesystem, and composable skills traces repo sandbox also returned HTTP 432. Heard tools named in intake are cloud code, cursor, cloud managed agents, Arise sandboxes, Daytona, Google Cloud skills, Pyroscope skills, GitHub issues, and AX. Printed Claude Code, Cursor, Claude managed agents, and Arize sandbox were searched separately and were not equated to the hearings. The already captured YouTube page is a candidate tools URL. Packet URLs were not returned and were not treated as tools for this direction."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 51,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "https_query_sent": "Arise inverted debugging loop self-improving agent",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "https_response_path": "directions/agent_architecture_harnesses/tavily/https-search.json",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH. The HTTPS API was called once and returned HTTP 432. The key was not printed. No Tavily URL was returned. The shortlist of Tavily URLs is empty. Packet leads that Tavily did not return were not shortlisted. Already captured YouTube and talk-page URLs that belong to this direction were listed separately. Heard Arise was not equated to printed Arize or printed Arize AI. Heard Alex was not equated to printed Alyx. Dynatrace is not Arize. Google Cloud is not the employer. Heard cloud code was not equated to printed Claude Code. Firecrawl was not called. No snippets were written. No page was opened by this scout."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": true,
+    "framework": true,
+    "tools": true
+  }
+}

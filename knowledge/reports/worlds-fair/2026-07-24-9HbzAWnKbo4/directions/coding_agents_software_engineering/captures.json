@@ -1,0 +1,121 @@
+{
+  "video_id": "9HbzAWnKbo4",
+  "category_code": "coding_agents_software_engineering",
+  "retrieved_at": "2026-12-19T07:42:02Z",
+  "question": "How does the talk go from a production signal to a GitHub issue or pull request, including the coding harness, sandboxes, and the one-to-two-line stream-canceled fix?",
+  "scout_path": "artifacts/runs/f02ca7a6-5694-4a4f-9b7f-7d17166b8724/directions/coding_agents_software_engineering/scout.json",
+  "scout_sha256": "fb3d29bb305bd73ce634dc716305a6ff78b524bc00a6dda7973366abfba48b96",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_query_count": 11,
+  "firecrawl_called": false,
+  "firecrawl_conversation_id": "3283bc9e-a638-4b22-8a77-88db0a65a273",
+  "firecrawl_conversation_id_used": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "github_fetched": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "youtube_rescraped": false,
+  "talk_page_fetched": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "urls_fetched": [],
+  "capture_count": 0,
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search and HTTPS api.tavily.com/search returned HTTP 432 on all 11 queries and no URL. This extractor fetched no URL, opened no packet URL, and did not search. Firecrawl was not called because no scout URL existed. Packet URLs named in intake, including the from-signal-to-PR blog, the Signal tutorial, https://arize.com/, and https://www.dynatrace.com/, were not on the shortlist and were not fetched. Existing run captures of the YouTube page and the talk page were not reused as direction sources because those URLs were not on the scout shortlist. Heard Alex was not equated to printed Alyx. Heard stream canceled was not rewritten as printed stream-canceled. Heard cloud code, cursor, and cloud managed agents were not rewritten as printed Claude Code, Cursor, or Claude managed agents. Heard Arise was not equated to printed Arize or Arize AI. Dynatrace is not Arize. The August packet is a lead and is not evidence.",
+  "name_separation": {
+    "alex": "Heard Alex was not equated to printed Alyx. No page was opened that could equate them.",
+    "stream_canceled": "Heard stream canceled was not rewritten as printed stream-canceled. No page was opened that could equate them.",
+    "harness": "Heard cloud code, cursor, and cloud managed agents were not rewritten as printed Claude Code, Cursor, or Claude managed agents. No page was opened that could equate them.",
+    "arise": "Heard Arise was not equated to printed Arize or Arize AI. Catalog cell Arize AI is not title organization Arize. No page was opened that could equate them.",
+    "dynatrace": "The recording does not say Dynatrace. Dynatrace is not Arize. Packet Dynatrace URL was not opened.",
+    "packet": "The August packet is a lead, not evidence. Packet URLs were not opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Arize Signal GitHub repository",
+        "Arize Signal tutorial GitHub issue pull request",
+        "Arize Signal Claude Code sandbox Daytona"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunt.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every repository query returned HTTP 432 and no URL. No scout URL was available. No owner/repo, README, commit, or example path was captured. Intake records that the recording names GitHub as the place Signal can create an issue and names no owner or repository. Packet repository URLs were not on the shortlist and were not fetched."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "Jason Lopatecki From Signal to PR arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunt.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "No arXiv MCP tool is connected. The paper query returned HTTP 432 and no arXiv abs URL. No scout URL was available. No abstract page was fetched. No PDF was saved. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Arize Alyx stream canceled fix",
+        "Arize blog from signal to PR",
+        "Dynatrace Arize Signal GitHub issue coding agent",
+        "Arize Signal tutorial GitHub issue pull request"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No scout URL was available. No public writeup of the stream-canceled fix, the from-signal-to-PR blog, or a Dynatrace deployment was captured. Heard Alex and stream canceled were not rewritten as printed Alyx and stream-canceled. The recording does not say Dynatrace. Dynatrace is not Arize. Packet case-study URLs were not on the shortlist and were not fetched."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Arize Signal tutorial AX",
+        "Arize Signal tutorial GitHub issue pull request",
+        "Claude Code official documentation Anthropic",
+        "Cursor docs coding agent official",
+        "Arize Signal Claude Code sandbox Daytona",
+        "Claude managed agents sandbox documentation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. No scout URL was available. No Signal tutorial, Claude Code docs, Cursor docs, sandbox docs, notebook, runnable example, or repository walk-through was captured. Heard cloud code, cursor, and cloud managed agents were not rewritten as printed Claude Code, Cursor, or Claude managed agents. Packet demonstration URLs were not on the shortlist and were not fetched."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is coding_agents_software_engineering. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "query_count": 11,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}
