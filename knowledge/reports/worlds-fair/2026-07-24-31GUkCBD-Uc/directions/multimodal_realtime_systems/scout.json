@@ -1,0 +1,541 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "category_code": "multimodal_realtime_systems",
+  "question": "What do opened primary pages establish about the multimodal food-photo system in 31GUkCBD-Uc: describing a photo with an LLM, routing enhance or skip, image-specific prompt generation, image editing, faithfulness to the original dish, merchant brand, marketplace diversity, and unnamed frontier image-editing models, without naming a model the recording does not name?",
+  "entity_ids": ["e5", "e8", "e9", "e10", "e11", "e12", "e19"],
+  "do_not_equate": [
+    "The recording names no model vendor or model id. No named image-editing model was searched as if it had been spoken.",
+    "Heard LLM was kept as the unnamed model asked to describe the photo. No vendor page was invented.",
+    "Heard lower latency smaller model was kept unnamed. No model id was searched.",
+    "Heard frontier models and frontier teams were kept unnamed. No vendor or model id was searched.",
+    "Heard image editing agent was not equated to the printed YouTube-description string food enhancement agent. Those strings were searched separately.",
+    "Heard Uber Eats was searched as the delivery-marketplace product. Packet Uber Eats URLs were not opened and were not shortlisted because Tavily returned no URL.",
+    "Printed YouTube title Building Closed-Loop Evals for a Multimodal Agent at Scale was searched separately from the printed talk-page title Building Closed-Loop Evals for a Multimodal Agent at Uber Scale.",
+    "Printed catalog speaker names were used only in a printed-title query. Heard Jay, Sonya, and Somya were not searched as this direction's system strings and were not equated to printed Soumya Gupta or Jai Chopra."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH",
+  "https_fallback": "called once after MCP HTTP 432; HTTPS also returned HTTP 432",
+  "firecrawl": "not called",
+  "query_count": 33,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "Uber Eats food photo enhancement",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Parent-assigned case-study query. Heard and printed Uber Eats food-photo strings."
+    },
+    {
+      "query": "multimodal food image editing evals",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Parent-assigned query. Printed evals spelling. Not used to rewrite heard e-bows."
+    },
+    {
+      "query": "Building Closed-Loop Evals for a Multimodal Agent at Scale",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed YouTube and catalog title. Searched separately from heard strings."
+    },
+    {
+      "query": "Building Closed-Loop Evals for a Multimodal Agent at Uber Scale",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed talk-page title. Searched separately from the YouTube title and from heard strings."
+    },
+    {
+      "query": "Uber Eats food photos delivery marketplace",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Uber Eats delivery-marketplace strings."
+    },
+    {
+      "query": "LLM describe photo food image structured output",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard LLM string. No vendor or model id was added."
+    },
+    {
+      "query": "image understanding and routing agents food photo enhance skip",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard image understanding and routing agents. Enhance or skip."
+    },
+    {
+      "query": "image editing agent food photo QA loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard image editing agent. Not equated to printed food enhancement agent."
+    },
+    {
+      "query": "Uber Eats food enhancement agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed YouTube-description string. Searched separately from heard image editing agent."
+    },
+    {
+      "query": "lower latency smaller model image routing food photo",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard lower latency smaller model. No model name was added."
+    },
+    {
+      "query": "frontier models image editing object coherence physics plausibility",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard frontier models. No vendor or model id was added."
+    },
+    {
+      "query": "food photo enhancement faithfulness original dish",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "merchant brand food photo enhancement packaging",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "marketplace diversity food photos one editing prompt",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "image-specific prompt generation food photo enhancement",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org food image editing",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "site:arxiv.org food photo enhancement",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "site:github.com food photo enhancement",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com food image editing evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber engineering food photo enhancement",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for an official engineering write-up. Packet engineering-blog URLs were not opened."
+    },
+    {
+      "query": "31GUkCBD-Uc multimodal agent food photo",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org multimodal food image editing",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "food image editing faithfulness arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. The title-plus-arxiv hunt used Tavily."
+    },
+    {
+      "query": "routing enhance or skip food image quality",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "AI Engineer World's Fair multimodal agent Uber food photos",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber Eats independent merchants food photography",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com Uber Eats image enhancement",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "multimodal LLM food photo description",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard LLM string. No vendor or model id was added."
+    },
+    {
+      "query": "Building Closed-Loop Evals for a Multimodal Agent at Scale Soumya Gupta Jai Chopra Uber",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog title with printed speaker names. Searched separately from heard Jay, Sonya, and Somya."
+    },
+    {
+      "query": "site:github.com food photo prompt generation image editing",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org image editing faithfulness evaluation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "Uber Eats official marketplace",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Product hunt for e5. Packet Uber Eats URLs were not opened."
+    },
+    {
+      "query": "food photo enhancement demonstration marketplace",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    }
+  ],
+  "https_retry": {
+    "query": "Uber Eats food photo enhancement",
+    "endpoint": "https://api.tavily.com/search",
+    "http_status": 432,
+    "urls": [],
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "already_captured": [
+    {
+      "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "why": "The parent already captured the YouTube page. The printed title and description name the food enhancement agent and Uber Eats merchants. This scout did not reopen the page. Tavily did not return this URL."
+    },
+    {
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/talk-page.md",
+      "why": "The parent already captured the talk page printed in the YouTube description. The page describes image understanding and routing, image-specific prompt generation, image editing, faithfulness, merchant brand, and marketplace diversity. This scout did not reopen the page. Tavily did not return this URL."
+    },
+    {
+      "url": "https://ai.engineer/topics/generative-media",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/talk-page.json",
+      "why": "The already captured talk-page JSON prints this topic URL. It is a topic index, not a repository, paper, or system page. Tavily did not return this URL."
+    },
+    {
+      "url": "https://ai.engineer/topics/vision-and-video",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/talk-page.json",
+      "why": "The already captured talk-page JSON prints this topic URL. It is a topic index, not a repository, paper, or system page. Tavily did not return this URL."
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+      "query": null,
+      "already_captured": true,
+      "kind": "demonstration",
+      "note": "Already captured YouTube page. Not a Tavily result."
+    },
+    {
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "query": null,
+      "already_captured": true,
+      "kind": "demonstration",
+      "note": "Already captured talk page. Not a Tavily result."
+    },
+    {
+      "url": "https://ai.engineer/topics/generative-media",
+      "query": null,
+      "already_captured": true,
+      "kind": "topic_index",
+      "note": "Printed on the already captured talk-page JSON. Not a Tavily result."
+    },
+    {
+      "url": "https://ai.engineer/topics/vision-and-video",
+      "query": null,
+      "already_captured": true,
+      "kind": "topic_index",
+      "note": "Printed on the already captured talk-page JSON. Not a Tavily result."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "site:github.com food photo enhancement",
+        "site:github.com food image editing evaluation",
+        "site:github.com Uber Eats image enhancement",
+        "site:github.com food photo prompt generation image editing"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. The recording names no GitHub owner. No repository was shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "queries": [
+        "site:arxiv.org food image editing",
+        "site:arxiv.org food photo enhancement",
+        "site:arxiv.org multimodal food image editing",
+        "food image editing faithfulness arxiv",
+        "site:arxiv.org image editing faithfulness evaluation"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. Context7 was not used as a paper source. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Uber Eats food photo enhancement",
+        "Uber Eats food enhancement agent",
+        "Uber engineering food photo enhancement",
+        "Uber Eats independent merchants food photography",
+        "Uber Eats official marketplace",
+        "food photo enhancement faithfulness original dish",
+        "merchant brand food photo enhancement packaging",
+        "marketplace diversity food photos one editing prompt"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. Packet Uber, Uber Eats, engineering-blog, and ZenML URLs were not returned and were not shortlisted. The already captured YouTube and talk pages remain the only opened primary pages for this production system."
+    },
+    "demonstration": {
+      "status": "already_captured_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ],
+      "queries": [
+        "Building Closed-Loop Evals for a Multimodal Agent at Scale",
+        "Building Closed-Loop Evals for a Multimodal Agent at Uber Scale",
+        "31GUkCBD-Uc multimodal agent food photo",
+        "AI Engineer World's Fair multimodal agent Uber food photos",
+        "Building Closed-Loop Evals for a Multimodal Agent at Scale Soumya Gupta Jai Chopra Uber",
+        "food photo enhancement demonstration marketplace",
+        "LLM describe photo food image structured output",
+        "image understanding and routing agents food photo enhance skip",
+        "image editing agent food photo QA loop",
+        "image-specific prompt generation food photo enhancement",
+        "routing enhance or skip food image quality",
+        "multimodal LLM food photo description",
+        "lower latency smaller model image routing food photo",
+        "frontier models image editing object coherence physics plausibility",
+        "multimodal food image editing evals",
+        "Uber Eats food photos delivery marketplace"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. The YouTube page and the talk page were already captured and are listed as already captured. No named image-editing model was searched."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "Uber Eats food photo enhancement",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "note": "MCP tavily_search returned HTTP 432 on all 33 queries and no URL. One HTTPS retry also returned HTTP 432. tvly was not on PATH. TAVILY_API_KEY was set; the key was not printed. No Tavily URL was returned. Already captured YouTube and talk-page URLs that belong to this direction are listed and marked already captured. Packet URLs that Tavily did not return were not shortlisted. Firecrawl was not called. No page was opened."
+  },
+  "note": "MCP tavily_search returned HTTP 432 on every query. HTTPS retry returned HTTP 432. No Tavily URL was returned. The recording names no model vendor; no named image model was searched. Printed talk titles were searched separately from heard strings. Heard image editing agent was searched separately from printed food enhancement agent. Packet URLs were not invented onto the shortlist. Firecrawl was not used."
+}

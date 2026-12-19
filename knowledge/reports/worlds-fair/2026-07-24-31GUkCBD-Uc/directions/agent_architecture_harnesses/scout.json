@@ -1,0 +1,533 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened primary pages establish about the multimodal agent pipeline in 31GUkCBD-Uc: image understanding and routing, image editing in a QA loop up to K iterations, publish-ready QA, a diagnoser, and auto-tuning with reflect and synthesize sub-agents, naming the strategy, the framework, and the tools with the heard computer vision team kept distinct from printed Applied AI, without equating heard Jay or Sonya to printed Jai Chopra or Soumya Gupta unless a captured page does so?",
+  "entity_ids": ["e1", "e2", "e4", "e8", "e9", "e10", "e11", "e12", "e13", "e14", "e15"],
+  "division": "computer vision team",
+  "division_note": "Intake records that the recording says the speakers are part of the computer vision team at Aruba. Later the recording says Uber. Heard Aruba was not equated to Uber. The YouTube description prints Uber's Applied AI team. The recording does not say Applied AI. Heard computer vision team was not equated to printed Applied AI. Uber is a mega-company. The parent name is not a substitute for the heard division. No Tavily URL returned, so no searched page settled the division.",
+  "name_separation": {
+    "jay_not_equated_to_jai_chopra": "Heard Jay and printed Jai Chopra were searched as separate queries. No Tavily URL returned. The already captured YouTube page and talk page print Jai Chopra. Those printed strings were not equated to heard Jay.",
+    "sonya_somya_not_equated_to_soumya_gupta": "Heard Sonya, heard Somya, and printed Soumya Gupta were searched as separate queries. Heard Sonya and heard Somya were not equated to each other as a settled spelling. Neither was equated to printed Soumya Gupta. The already captured YouTube page and talk page print Soumya Gupta.",
+    "computer_vision_team_not_equated_to_applied_ai": "Heard computer vision team and printed Applied AI were searched as separate queries. No Tavily URL returned. The already captured YouTube description prints Applied AI Engineer and Uber's Applied AI team. Those printed strings were not equated to the heard computer vision team.",
+    "heard_up_synthesize_not_equated_to_printed_synthesize": "Heard up synthesize agent and printed Synthesize were searched as separate queries. No Tavily URL returned. The already captured talk page prints Reflect and Synthesize. Those printed strings were not used to rewrite the heard up synthesize agent.",
+    "image_editing_agent_not_equated_to_food_enhancement_agent": "Heard image editing agent and QA agent were searched separately from printed food enhancement agent. No Tavily URL returned, so those strings were not equated."
+  },
+  "queries": [
+    {
+      "query": "computer vision team Aruba image understanding routing agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard division and heard Aruba. Not equated to Uber or Applied AI."
+    },
+    {
+      "query": "Jay Sonya computer vision team",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e1_e2",
+      "note": "Heard Jay and heard Sonya. Not equated to printed Jai Chopra or Soumya Gupta."
+    },
+    {
+      "query": "Somya diagnoser auto-tuning agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e2_e13",
+      "note": "Heard Somya. Not equated to heard Sonya or printed Soumya Gupta."
+    },
+    {
+      "query": "image understanding and routing agents multimodal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e11"
+    },
+    {
+      "query": "image editing agent QA agent loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e12",
+      "note": "Heard image editing agent and QA agent. Printed food enhancement agent was not substituted."
+    },
+    {
+      "query": "umbrella diagnosis agent auto-tuning",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e13"
+    },
+    {
+      "query": "diagnoser agent config auto-tuning",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e13"
+    },
+    {
+      "query": "prompt optimizer reflect agent up synthesize agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e14",
+      "note": "Heard reflect agent and heard up synthesize agent. Printed Synthesize was not substituted."
+    },
+    {
+      "query": "new agent store register agent version",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e15"
+    },
+    {
+      "query": "LLM describe photo structured output router enhance skip",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e8",
+      "note": "Heard LLM. No vendor or model id was assumed."
+    },
+    {
+      "query": "lower latency smaller model router image",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e9",
+      "note": "Heard lower latency smaller model. No model name was assumed."
+    },
+    {
+      "query": "frontier models image editing object coherence physics plausibility",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e10",
+      "note": "Heard frontier models. No vendor or model id was assumed."
+    },
+    {
+      "query": "publish-ready QA Swiss cheese model image",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction"
+    },
+    {
+      "query": "Jai Chopra Uber",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e1",
+      "note": "Printed Jai Chopra. Not equated to heard Jay."
+    },
+    {
+      "query": "Soumya Gupta Uber",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e2",
+      "note": "Printed Soumya Gupta. Not equated to heard Sonya or heard Somya."
+    },
+    {
+      "query": "Applied AI team Uber food enhancement",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e4",
+      "note": "Printed Applied AI team. Not equated to heard computer vision team."
+    },
+    {
+      "query": "food enhancement agent Uber Eats",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e12",
+      "note": "Printed food enhancement agent. Not equated to heard image editing agent."
+    },
+    {
+      "query": "Building Closed-Loop Evals for a Multimodal Agent at Scale",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Printed catalog and YouTube title."
+    },
+    {
+      "query": "31GUkCBD-Uc",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "Uber food photo enhancement agent GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "arxiv multimodal food photo enhancement agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "arxiv image editing QA loop agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper"
+    },
+    {
+      "query": "Uber Eats food photo enhancement production agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study"
+    },
+    {
+      "query": "computer vision team agent orchestration strategy multimodal pipeline",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for the heard division. Not equated to Applied AI."
+    },
+    {
+      "query": "Uber Applied AI agent orchestration strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy_printed",
+      "note": "Printed Applied AI strategy string kept separate from the heard computer vision team."
+    },
+    {
+      "query": "Jay computer vision team Aruba",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e1",
+      "note": "Heard Jay. Not equated to printed Jai Chopra."
+    },
+    {
+      "query": "Sonya computer vision team",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e2",
+      "note": "Heard Sonya. Not equated to heard Somya or printed Soumya Gupta."
+    },
+    {
+      "query": "Somya computer vision team",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e2",
+      "note": "Heard Somya. Not equated to heard Sonya or printed Soumya Gupta."
+    },
+    {
+      "query": "prompt optimizer Reflect Synthesize agent configuration store",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e14",
+      "note": "Printed Reflect and Synthesize. Kept separate from heard up synthesize agent."
+    },
+    {
+      "query": "config-driven auto-tuning agent framework diagnoser",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework"
+    },
+    {
+      "query": "image editing QA loop K iterations prompt generation tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools"
+    },
+    {
+      "query": "ai.engineer talks closed-loop evals multimodal agent Uber",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "ZenML AI-powered image enhancement food delivery marketplace",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Packet ZenML URL was a lead. Tavily returned no URL, so that packet URL was not shortlisted."
+    },
+    {
+      "query": "Uber engineering blog food photo enhancement agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Packet engineering-blog URLs were leads. Tavily returned no URL, so those packet URLs were not shortlisted."
+    },
+    {
+      "query": "github Uber Eats image enhancement agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "computer vision team Uber Eats multimodal agent pipeline",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e4",
+      "note": "Heard computer vision team with the later heard Uber Eats string. Heard Aruba was not rewritten as Uber."
+    },
+    {
+      "query": "image understanding routing image editing QA publish-ready QA diagnoser",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction"
+    },
+    {
+      "query": "Soumya Gupta LinkedIn Uber latest work",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e2",
+      "note": "Printed Soumya Gupta. Packet LinkedIn URL was not added. Heard Sonya and heard Somya were not substituted."
+    },
+    {
+      "query": "Uber official docs food enhancement agent framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework"
+    },
+    {
+      "query": "prompt optimizer agent reflect synthesize agent store tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools"
+    },
+    {
+      "query": "Jai Chopra Applied AI Uber",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_e1_e4",
+      "note": "Printed Jai Chopra and printed Applied AI. Not equated to heard Jay or heard computer vision team."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 41,
+    "mcp_calls": 41,
+    "https_calls": 1,
+    "total_tavily_calls": 42
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "demonstration",
+      "note": "Already captured YouTube page. Tavily did not return this URL. The printed title names Soumya Gupta, Jai Chopra, and Uber. Those printed strings were not equated to heard Jay, Sonya, Somya, or Aruba."
+    },
+    {
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/talk-page.md",
+      "belongs": "demonstration",
+      "note": "Already captured talk page. Tavily did not return this URL. The capture prints the pipeline stages, diagnoser, Reflect, Synthesize, and an agent configuration store. Printed speaker names on this page were not equated to heard Jay, Sonya, or Somya."
+    },
+    {
+      "url": "https://ai.engineer/speakers/soumya-gupta",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/talk-page.md",
+      "belongs": "entity_e2_printed",
+      "note": "Already captured talk page prints this speaker URL for Soumya Gupta. The page was not opened. Printed Soumya Gupta was not equated to heard Sonya or heard Somya."
+    },
+    {
+      "url": "https://ai.engineer/speakers/jai-chopra",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/talk-page.md",
+      "belongs": "entity_e1_printed",
+      "note": "Already captured talk page prints this speaker URL for Jai Chopra. The page was not opened. Printed Jai Chopra was not equated to heard Jay."
+    },
+    {
+      "url": "https://ai.engineer/orgs/uber",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/talk-page.md",
+      "belongs": "parent_company_printed",
+      "note": "Already captured talk page prints this organization URL for Uber. The page was not opened. Uber is the printed parent. Heard computer vision team was kept distinct from printed Applied AI. Heard Aruba was not equated to Uber."
+    },
+    {
+      "url": "https://x.com/guptasoumya12",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "entity_e2_printed",
+      "note": "Already captured YouTube description prints this URL for Soumya Gupta. The page was not opened. Printed Soumya Gupta was not equated to heard Sonya or heard Somya."
+    },
+    {
+      "url": "https://www.linkedin.com/in/guptasoumya12/",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "entity_e2_printed",
+      "note": "Already captured YouTube description prints this URL for Soumya Gupta. The page was not opened. Printed Soumya Gupta was not equated to heard Sonya or heard Somya."
+    },
+    {
+      "url": "https://x.com/jai_chopra",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "entity_e1_printed",
+      "note": "Already captured YouTube description prints this URL for Jai Chopra. The page was not opened. Printed Jai Chopra was not equated to heard Jay."
+    },
+    {
+      "url": "https://linkedin.com/in/jaichopra",
+      "query": null,
+      "already_captured": true,
+      "capture": "captures/youtube.md",
+      "belongs": "entity_e1_printed",
+      "note": "Already captured YouTube description prints this URL for Jai Chopra. The page was not opened. Printed Jai Chopra was not equated to heard Jay."
+    }
+  ],
+  "already_captured_not_shortlisted": [
+    {
+      "url": "https://arize.com/docs/ax/instrument/what-are-traces",
+      "reason": "Already captured on the talk page. This direction's entity ids do not include heard our eyes or printed Arize. Observability stays outside this hunt."
+    },
+    {
+      "url": "https://arize.com/docs/ax/concepts/evaluators/evaluating-agents",
+      "reason": "Already captured on the talk page as further reading. Not an architecture URL for this direction."
+    },
+    {
+      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-First-Quarter-2026/default.aspx",
+      "reason": "Already captured on the talk page as further reading. Marketplace financials are outside this pipeline hunt."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Uber food photo enhancement agent GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Follow-up query github Uber Eats image enhancement agent also returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv multimodal food photo enhancement agent",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query arxiv image editing QA loop agent also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Uber Eats food photo enhancement production agent",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Packet ZenML and engineering-blog queries also returned HTTP 432 and no URL. Those packet URLs were not shortlisted. The already captured talk page describes the production pipeline and is listed as an already captured demonstration, not as a Tavily case-study hit."
+    },
+    "demonstration": {
+      "status": "already_captured",
+      "query": "31GUkCBD-Uc",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. The YouTube page and the talk page were already captured in the run directory and belong to this pipeline hunt. Tavily did not return those URLs."
+    }
+  },
+  "orchestration": {
+    "division": "computer vision team",
+    "parent_company_printed": "Uber",
+    "printed_division_not_equated": "Applied AI",
+    "division_note": "The heard division is the computer vision team. The YouTube description prints Applied AI team. Those strings stay distinct. Strategy, framework, and tools stay separate hunts. Tavily returned no URL for any of the three. Already captured talk-page and YouTube URLs are candidate leads only.",
+    "strategy": {
+      "status": "candidate_already_captured",
+      "candidate_url": true,
+      "query": "computer vision team agent orchestration strategy multimodal pipeline",
+      "http_status": 432,
+      "urls": [
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Query Uber Applied AI agent orchestration strategy also returned HTTP 432. The already captured talk page and YouTube page belong to this pipeline hunt and are candidate strategy URLs. Heard computer vision team was not equated to printed Applied AI. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "candidate_already_captured",
+      "candidate_url": true,
+      "query": "config-driven auto-tuning agent framework diagnoser",
+      "http_status": 432,
+      "urls": [
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Query Uber official docs food enhancement agent framework also returned HTTP 432. No named public framework was returned. The already captured talk page describes config-driven auto-tuning, a diagnoser, Reflect, Synthesize, and an agent configuration store, and is a candidate framework URL. No framework name was filled from memory."
+    },
+    "tools": {
+      "status": "candidate_already_captured",
+      "candidate_url": true,
+      "query": "image editing QA loop K iterations prompt generation tools",
+      "http_status": 432,
+      "urls": [
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Query prompt optimizer agent reflect synthesize agent store tools also returned HTTP 432. Heard tools named in intake are an LLM, a lower latency smaller model, unnamed frontier image-editing models, a QA agent, a diagnoser, reflect and up synthesize sub-agents, and an agent store. No vendor or model id was assumed. The already captured talk page and YouTube page are candidate tools URLs. Already captured Arize URLs were not treated as tools for this direction."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 41,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "https_query_sent": "computer vision team Aruba image understanding routing agents",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH. The HTTPS API was called once and returned HTTP 432. The key was not printed. No Tavily URL was returned. Already captured YouTube and talk-page URLs that belong to this direction were listed and marked already captured. Packet URLs that Tavily did not return were not shortlisted. Heard Jay was not equated to printed Jai Chopra. Heard Sonya and heard Somya were not equated to printed Soumya Gupta. Heard computer vision team was not equated to printed Applied AI. Firecrawl was not called. No snippets were written. No page was opened."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study"
+  ],
+  "candidate_urls_present": {
+    "strategy": true,
+    "framework": true,
+    "tools": true
+  }
+}

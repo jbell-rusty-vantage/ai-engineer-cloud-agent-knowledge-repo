@@ -1,0 +1,46 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "taxonomy_version": "1.0.0",
+  "application_domains": ["media_creative", "enterprise_operations"],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0. Heard Jay was not equated to printed Jai Chopra. Heard Sonya and Somya were not equated to printed Soumya Gupta. Heard Aruba and Rue Ba were not equated to Uber. Heard computer vision team was not equated to printed Applied AI. Heard our eyes was not equated to Arize.",
+  "dropped_facets": [
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "The recording describes config-driven auto-tuning of agent prompts and configs against a golden dataset. It does not describe fine-tuning, preference optimization, or parameter updates. Exclusion assigns prompt-only adaptation away from post-training. The tuning loop stays inside observability_reliability_llmops and agent_architecture_harnesses."
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "reason": "Human labels are the golden source of truth for routing and enhancement evals. The talk does not describe a data platform, labeling product, or dataset pipeline as its subject. Those labels stay inside evaluation_testing_benchmarking."
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "reason": "The recording says logging at Uber and heard our eyes. The talk page later names Arize. The subject is one internal production agent, not a platform other teams build on. Observability of this system stays in observability_reliability_llmops."
+    }
+  ],
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened primary pages establish about closed-loop evals in 31GUkCBD-Uc: router confusion matrices with recall as the guardrail, human labels as the golden source of truth, pass at K, pairwise comparison of input versus output, QA gates on plating faithfulness and colors, Swiss cheese publish-ready QA, and failure modes including added shrimp, removed sushi source, generic ceramic bowl reward hacking, and unsure wonton counts, without equating heard names to printed spellings unless a captured page does so?",
+      "entity_ids": ["e1", "e2", "e5", "e16", "e17", "e18", "e20", "e21", "e22", "e23", "e24"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened primary pages establish about the multimodal agent pipeline in 31GUkCBD-Uc: image understanding and routing, image editing in a QA loop up to K iterations, publish-ready QA, a diagnoser, and auto-tuning with reflect and synthesize sub-agents, naming the strategy, the framework, and the tools with the heard computer vision team kept distinct from printed Applied AI, without equating heard Jay or Sonya to printed Jai Chopra or Soumya Gupta unless a captured page does so?",
+      "entity_ids": ["e1", "e2", "e4", "e8", "e9", "e10", "e11", "e12", "e13", "e14", "e15"],
+      "depends_on": []
+    },
+    {
+      "category_code": "multimodal_realtime_systems",
+      "question": "What do opened primary pages establish about the multimodal food-photo system in 31GUkCBD-Uc: describing a photo with an LLM, routing enhance or skip, image-specific prompt generation, image editing, faithfulness to the original dish, merchant brand, marketplace diversity, and unnamed frontier image-editing models, without naming a model the recording does not name?",
+      "entity_ids": ["e5", "e8", "e9", "e10", "e11", "e12", "e19"],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do opened primary pages establish about production loops in 31GUkCBD-Uc: flat JSON logging, heard our eyes, production sampling and drift, dog-fooding feedback, marketplace conversion sliced by geo device and dish type, diagnoser routing, config-driven auto-tuning, observability on guardrails, and rollback, without equating heard our eyes to Arize unless a captured page does so?",
+      "entity_ids": ["e3", "e5", "e7", "e13", "e14", "e15", "e19"],
+      "depends_on": []
+    }
+  ]
+}

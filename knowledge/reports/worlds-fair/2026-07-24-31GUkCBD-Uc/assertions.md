@@ -1,0 +1,40 @@
+# Assertions
+
+- `c1` is `asserted` from `s1`. Transcript text is not copied.
+- `c2` is `asserted` from `s3`, YouTube title, Uploaded at, and Speakers block.
+- `c3` is `contested` because the YouTube title prints at Scale and the talk-page heading prints at Uber Scale.
+- `c4` is `asserted` because `s1` says Jay, Sonya, and Somya and `s3`, `s4`, `s5`, and `s6` print Soumya Gupta and Jai Chopra. Those strings were not equated.
+- `c5` is `asserted` from `s1`. Heard Aruba and Rue Ba were not equated to Uber.
+- `c6` is `asserted` from `s2`. Storage time is not a publication date.
+- `c7` is `asserted` from `s1`, `s3`, `s5`, and `s6`. Heard computer vision team was not equated to printed Applied AI.
+- `c8` is `asserted` from `s1` as the speaker's figures.
+- `c9` is `asserted` from `s10`. The page prints Delivery 25,992 and a table header In millions, except percentages. It does not print the phrase million dollars. That quarterly figure is not the 90 billion run-rate sentence.
+- `c10` is `asserted` from `s1`.
+- `c11` is `asserted` from `s1`.
+- `c12` is `asserted` from `s4`.
+- `c13` is `asserted` from `s1`.
+- `c14` is `asserted` from `s4`.
+- `c15` is `asserted` from `s1` and `s4`.
+- `c16` is `asserted` from `s1`.
+- `c17` is `contested` because the talk-page essay and slide print pass at K and pass@k, and the essay says the aggregate definition is unspecified.
+- `c18` is `asserted` from `s1`.
+- `c19` is `asserted` from `s4`.
+- `c20` is `asserted` from `s1`. Heard source was not rewritten as sauce.
+- `c21` is `asserted` from `s4`.
+- `c22` is `asserted` from `s1` and `s4`.
+- `c23` is `asserted` from `s1`. Heard our eyes was not equated to Arize.
+- `c24` is `asserted` from `s4`. The talk-page Arize spelling does not rewrite the recording.
+- `c25` is `asserted` from `s8`. The docs do not say Uber uses that SDK.
+- `c26` is `asserted` from `s1`.
+- `c27` is `asserted` from `s4`.
+- `c28` is `asserted` from `s1`. After the model loop, the recording names dog-fooding and production conversion as two further loops.
+- `c29` is `asserted` from `s4`.
+- `c30` is `asserted` from `s1` and `s4`.
+- `c31` is `insufficient`. The repository hunt found no enhancement-agent repo.
+- `c32` is `insufficient`. No arXiv id was printed.
+- `c33` is `asserted` from `s12`.
+- `c34` is `provisional` from secondary `s11`.
+- `c35` is `asserted` from `s16` and `s17`. The docs do not show Uber installed those packages.
+- `c36` is `asserted` from continuity search recorded against the catalog and ledger.
+- `c37` is `asserted` from `s6`, `s3`, and `s1`.
+- `c38` is `asserted` from `s1` and `s4`.

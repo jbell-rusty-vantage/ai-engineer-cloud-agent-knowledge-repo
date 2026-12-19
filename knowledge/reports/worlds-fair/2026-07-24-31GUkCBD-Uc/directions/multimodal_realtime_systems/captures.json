@@ -1,0 +1,147 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "category_code": "multimodal_realtime_systems",
+  "retrieved_at": "2026-12-19T05:44:47Z",
+  "question": "What do opened primary pages establish about the multimodal food-photo system in 31GUkCBD-Uc: describing a photo with an LLM, routing enhance or skip, image-specific prompt generation, image editing, faithfulness to the original dish, merchant brand, marketplace diversity, and unnamed frontier image-editing models, without naming a model the recording does not name?",
+  "scout_path": "artifacts/runs/f8797c28-31ea-4c41-ac6e-f23fe6c2758e/directions/multimodal_realtime_systems/scout.json",
+  "scout_sha256": "3a5bb4d6ba1d1afda2e486f65ce3c993221ab18e125bf542aa42301cabf7399f",
+  "firecrawl_conversation_id": "19d58a29-fcf0-427b-a0d7-374ecdeb4b6c",
+  "firecrawl_called": true,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "transcript_pasted": false,
+  "named_image_model": false,
+  "shortlist": [
+    "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+    "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+    "https://ai.engineer/topics/generative-media",
+    "https://ai.engineer/topics/vision-and-video"
+  ],
+  "fetched": [
+    "https://ai.engineer/topics/generative-media",
+    "https://ai.engineer/topics/vision-and-video"
+  ],
+  "reused": [
+    "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+    "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+  ],
+  "captures": [
+    {
+      "capture_id": "cap1",
+      "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+      "path": "captures/youtube-description.md",
+      "parent_path": "captures/youtube.md",
+      "sha256": "9cf3958bb956a80c104d06253128ba2734449810a2687866c1ea47a68e86eedd",
+      "parent_sha256": "4aeaad87296a037e1834de0baf4a482836882fd4df9e9fabb2d1895c92fed665",
+      "http_status": 200,
+      "reused": true,
+      "locator": "Watch-page title and Description. Transcript omitted.",
+      "note": "Parent already captured this URL. This extractor reused that capture and saved a title-and-description copy. Transcript text was not pasted."
+    },
+    {
+      "capture_id": "cap2",
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "path": "captures/talk-page.md",
+      "parent_path": "captures/talk-page.md",
+      "sha256": "066d3ada52e22729b746d96bb8ecab4281838612f2a748c2965751710528d391",
+      "http_status": 200,
+      "reused": true,
+      "locator": "Talk-page title; Slide chapters; essay sections Route, edit, check; Preserve authenticity and marketplace diversity; Generate an image-specific edit; Catch overcorrection, incoherent objects, and uncertainty.",
+      "note": "Parent already captured this URL. The talk-page JSON prints topic URLs generative-media and vision-and-video. Those topic pages were fetched separately because they were on the shortlist and had not been captured as pages."
+    },
+    {
+      "capture_id": "cap2b",
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "path": "captures/talk-page.json",
+      "parent_path": "captures/talk-page.json",
+      "sha256": "e55a01954df4b80174ca961dcd9a00c9447ecee830a3756dc44524fdc46864d8",
+      "http_status": 200,
+      "reused": true,
+      "locator": "jsonLd VideoObject.about topic URLs https://ai.engineer/topics/generative-media and https://ai.engineer/topics/vision-and-video",
+      "note": "Parent talk-page JSON reused to record the printed topic URLs that the scout shortlisted."
+    },
+    {
+      "capture_id": "cap3",
+      "url": "https://ai.engineer/topics/generative-media",
+      "path": "captures/topic-generative-media.md",
+      "meta_path": "captures/topic-generative-media.meta.json",
+      "sha256": "bc5db5701fb4156d9e4bfeedd33587b266b9fc61ee6b6234c89d11c3c42160cc",
+      "http_status": 200,
+      "reused": false,
+      "tool": "firecrawl_scrape",
+      "locator": "Heading Generative media; Explore more talks table row Building Closed-Loop Evals for a Multimodal Agent at Uber Scale, Metadata candidate, Soumya Gupta, Jai Chopra, AI Engineer World's Fair 2026.",
+      "note": "Shortlisted topic index. Lists this talk as a metadata candidate. Does not describe the food-photo pipeline. Model names that appear in general topic prose were not treated as models named by this recording."
+    },
+    {
+      "capture_id": "cap4",
+      "url": "https://ai.engineer/topics/vision-and-video",
+      "path": "captures/topic-vision-and-video.md",
+      "meta_path": "captures/topic-vision-and-video.meta.json",
+      "sha256": "5e44aaf093b5d4ca704bb7b64f677cbf35af9f33f2f20dfc875c7450988acc04",
+      "http_status": 200,
+      "reused": false,
+      "tool": "firecrawl_scrape",
+      "locator": "Cited talk card Building Closed-Loop Evals for a Multimodal Agent at Uber Scale; Soumya Gupta \u00b7 Jai Chopra; Cited in this entry; Explore more talks table.",
+      "note": "Shortlisted topic index. Cites this talk for evaluation maintenance. Does not name an image-editing model for this system. Model names that appear in general topic prose were not treated as models named by this recording."
+    }
+  ],
+  "urls_failed": [],
+  "not_fetched": {
+    "packet_urls": "Packet Uber, Uber Eats, engineering-blog, and ZenML URLs were not on the shortlist and were not fetched.",
+    "speaker_social": "Speaker social URLs printed in the YouTube description were not on the shortlist and were not fetched.",
+    "arize": "Talk-page resource URLs for Arize were not on this direction shortlist and were not fetched. Heard our eyes was not equated to Arize.",
+    "further_reading": "Talk-page further-reading URLs were not on the shortlist and were not fetched."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "reason": "Scout repository queries returned HTTP 432 and no URL. No GitHub URL was on the shortlist. Opened pages name no owner/repo. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "reason": "Scout paper queries returned HTTP 432 and no arXiv abs URL. No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved. No arXiv MCP tool is connected. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "opened_talk_pages_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ],
+      "reason": "Scout case-study queries returned HTTP 432 and no additional URL. The opened YouTube description and talk page describe the production food-photo system for Uber Eats merchants. No official product homepage or engineering write-up was on the shortlist."
+    },
+    "demonstration": {
+      "status": "captured",
+      "urls": [
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ],
+      "reason": "The conference talk page and YouTube watch page are the opened demonstration pages. No notebook, runnable repository example, or named image-editing model demo was shortlisted."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper"
+  ],
+  "name_separation": {
+    "heard_jay": "Heard Jay was not equated to printed Jai Chopra.",
+    "heard_sonya_somya": "Heard Sonya and heard Somya were not equated to printed Soumya Gupta.",
+    "heard_llm": "Heard LLM was kept as the unnamed model. The talk page prints multimodal LLM. No vendor or model id was named.",
+    "heard_frontier": "Heard frontier models and frontier teams were kept unnamed. The talk page says underlying image-editing models and frontier model teams. No vendor or model id was named.",
+    "image_editing_agent": "Heard image editing agent was not equated to printed YouTube-description food enhancement agent.",
+    "titles": "Printed YouTube title at Scale was kept separate from printed talk-page title at Uber Scale.",
+    "topic_page_models": "General model names on the topic-index pages were not treated as models named by this recording."
+  },
+  "note": "Fetched only scout shortlist URLs. Reused parent YouTube and talk-page captures. Scraped the two shortlisted topic indexes with Firecrawl MCP. Did not search. Did not add URLs. Did not paste transcript text. Did not name an image model the recording does not name."
+}

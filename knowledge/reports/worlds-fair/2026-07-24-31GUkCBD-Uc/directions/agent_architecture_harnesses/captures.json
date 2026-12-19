@@ -1,0 +1,234 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "run_id": "f8797c28-31ea-4c41-ac6e-f23fe6c2758e",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-19T05:44:35Z",
+  "question": "What do opened primary pages establish about the multimodal agent pipeline in 31GUkCBD-Uc: image understanding and routing, image editing in a QA loop up to K iterations, publish-ready QA, a diagnoser, and auto-tuning with reflect and synthesize sub-agents, naming the strategy, the framework, and the tools with the heard computer vision team kept distinct from printed Applied AI, without equating heard Jay or Sonya to printed Jai Chopra or Soumya Gupta unless a captured page does so?",
+  "scout_path": "directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "17c62e9856060808552da0aaebeaba3f85c412a2bd0f06563380837bdd029ebf",
+  "firecrawl_conversationId": "19d58a29-fcf0-427b-a0d7-374ecdeb4b6c",
+  "firecrawl_called": true,
+  "search_called": false,
+  "new_urls_beyond_shortlist": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "division": {
+    "heard_kept_separate": "computer vision team",
+    "printed_jai_chopra_speaker_page": "Uber’s computer-vision team",
+    "printed_youtube_description": "Applied AI team",
+    "printed_soumya_speaker_page": "applied AI technical lead at Uber building computer-vision and generative systems",
+    "printed_soumya_linkedin": "ML Lead, Computer Vision at Uber; Machine Learning Engineer Computer Vision & Applied AI",
+    "printed_jai_linkedin_uber_interval": "senior product manager applied ai",
+    "note": "Heard computer vision team was not equated to printed Applied AI. Name the division the source names."
+  },
+  "name_separation": {
+    "jay_not_equated_to_jai_chopra": "Opened pages print Jai Chopra or jai. They do not print Jay. Printed Jai Chopra was not equated to heard Jay.",
+    "sonya_somya_not_equated_to_soumya_gupta": "Opened pages print Soumya Gupta. They do not print Sonya or Somya. Printed Soumya Gupta was not equated to heard Sonya or heard Somya.",
+    "computer_vision_team_not_equated_to_applied_ai": "YouTube description prints Applied AI team. Jai Chopra speaker page prints computer-vision team. Those strings stay distinct.",
+    "food_enhancement_agent_not_equated_to_image_editing_agent": "YouTube description prints food enhancement agent. Talk page prints editing agent and QA agent. Those strings were not equated."
+  },
+  "urls_reused": [
+    "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+    "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+  ],
+  "urls_fetched": [
+    "https://ai.engineer/speakers/soumya-gupta",
+    "https://ai.engineer/speakers/jai-chopra",
+    "https://ai.engineer/orgs/uber",
+    "https://x.com/guptasoumya12",
+    "https://www.linkedin.com/in/guptasoumya12/",
+    "https://x.com/jai_chopra",
+    "https://linkedin.com/in/jaichopra"
+  ],
+  "captured_urls": [
+    "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+    "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+    "https://ai.engineer/speakers/soumya-gupta",
+    "https://ai.engineer/speakers/jai-chopra",
+    "https://ai.engineer/orgs/uber",
+    "https://x.com/guptasoumya12",
+    "https://www.linkedin.com/in/guptasoumya12/",
+    "https://x.com/jai_chopra",
+    "https://linkedin.com/in/jaichopra"
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "claim_id": "c24",
+      "owner_repo": null,
+      "commit_sha": null,
+      "note": "No pipeline repository URL was shortlisted. LinkedIn-printed GitHub URLs were not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "claim_id": "c25",
+      "arxiv_id": null,
+      "pdf_url": null
+    },
+    "case_study": {
+      "status": "provisional",
+      "claim_id": "c26",
+      "urls": [
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ],
+      "note": "Talk page and speaker pages describe the production system. No independent case-study URL was shortlisted."
+    },
+    "demonstration": {
+      "status": "sourced",
+      "claim_id": "c27",
+      "urls": [
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ]
+    }
+  },
+  "orchestration": {
+    "strategy": {
+      "status": "sourced",
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "claim_ids": [
+        "c28"
+      ],
+      "urls": [
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+        "https://ai.engineer/speakers/jai-chopra",
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc"
+      ]
+    },
+    "framework": {
+      "status": "sourced",
+      "named_framework": null,
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "claim_ids": [
+        "c29"
+      ],
+      "urls": [
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+        "https://ai.engineer/speakers/soumya-gupta"
+      ],
+      "note": "Sourced as the talk's configuration-driven machinery. No public framework name was printed."
+    },
+    "tools": {
+      "status": "sourced",
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "claim_ids": [
+        "c30"
+      ],
+      "urls": [
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+        "https://ai.engineer/speakers/soumya-gupta"
+      ],
+      "note": "Named components only. No vendor or model id."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper"
+  ],
+  "claim_count": 31,
+  "captures": [
+    {
+      "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+      "tool": "firecrawl",
+      "reused": true,
+      "path": "captures/youtube.md",
+      "direction_extract": "directions/agent_architecture_harnesses/captures/youtube-description.md",
+      "sha256": "4aeaad87296a037e1834de0baf4a482836882fd4df9e9fabb2d1895c92fed665",
+      "locator": "Title and Description; transcript not copied"
+    },
+    {
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "tool": "firecrawl",
+      "reused": true,
+      "path": "captures/talk-page.md",
+      "direction_note": "directions/agent_architecture_harnesses/captures/talk-page.md",
+      "sha256": "066d3ada52e22729b746d96bb8ecab4281838612f2a748c2965751710528d391",
+      "locator": "Slide chapters and essay sections listed in the direction note"
+    },
+    {
+      "url": "https://ai.engineer/speakers/soumya-gupta",
+      "tool": "firecrawl",
+      "reused": false,
+      "path": "directions/agent_architecture_harnesses/captures/speaker-soumya-gupta.md",
+      "sha256": "693c9068745d5d1162c6f456c28967ca8cdcc2588052d9f67e2b0fcb0dc992b0",
+      "locator": "Conference affiliation and bio"
+    },
+    {
+      "url": "https://ai.engineer/speakers/jai-chopra",
+      "tool": "firecrawl",
+      "reused": false,
+      "path": "directions/agent_architecture_harnesses/captures/speaker-jai-chopra.md",
+      "sha256": "e188347618c5623e73dc4305d5cc8991701ba85e76df83a4c877e933253fa66b",
+      "locator": "Conference affiliation and computer-vision team sentence"
+    },
+    {
+      "url": "https://ai.engineer/orgs/uber",
+      "tool": "firecrawl",
+      "reused": false,
+      "path": "directions/agent_architecture_harnesses/captures/org-uber.md",
+      "sha256": "0d4474bf280bbbc05c04c10c1d73674172a5b394391c1daf22525e9b82c44b35",
+      "locator": "Talk listing and speaker titles"
+    },
+    {
+      "url": "https://x.com/guptasoumya12",
+      "tool": "firecrawl",
+      "reused": false,
+      "path": "directions/agent_architecture_harnesses/captures/x-guptasoumya12.md",
+      "sha256": "6eeee864d4a4a83c8f2c022c4c6f0198c1e6e475ee9e7498fde8142a8297b051",
+      "locator": "name and description"
+    },
+    {
+      "url": "https://www.linkedin.com/in/guptasoumya12/",
+      "tool": "firecrawl",
+      "reused": false,
+      "path": "directions/agent_architecture_harnesses/captures/linkedin-guptasoumya12.md",
+      "sha256": "2fb25b5399d29664e605aac3d8e61c77d54b1ddb44cf8f97b53139aeda14bc30",
+      "locator": "headline, title, Uber employment"
+    },
+    {
+      "url": "https://x.com/jai_chopra",
+      "tool": "firecrawl",
+      "reused": false,
+      "path": "directions/agent_architecture_harnesses/captures/x-jai-chopra.md",
+      "sha256": "0dd12379995830c9051164abc232b61462e31d7f92c0746f92c31f2c4c0b59b8",
+      "locator": "name and description"
+    },
+    {
+      "url": "https://linkedin.com/in/jaichopra",
+      "tool": "firecrawl",
+      "reused": false,
+      "path": "directions/agent_architecture_harnesses/captures/linkedin-jaichopra.md",
+      "sha256": "09eb5966eae3dec783bcf50bbf67da1b13f638cc9ef7ece63ccea209a07f6c2a",
+      "locator": "headline, Waymo row, Uber applied ai row"
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "strategy",
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "c1223f4b026e35bb3ac038663c99392dd239d7c3edbfb2b310b12767df2c2f69"
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "framework",
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "1c262600ad271ecfe38cdda6e35fc69233b709ad105879c03459740b471599e9"
+    },
+    {
+      "url": null,
+      "tool": "direct",
+      "piece": "tools",
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "05049cc76adafd68d92d5c38571c3ede10f370ea792867c737d558a219da2ae8"
+    }
+  ]
+}

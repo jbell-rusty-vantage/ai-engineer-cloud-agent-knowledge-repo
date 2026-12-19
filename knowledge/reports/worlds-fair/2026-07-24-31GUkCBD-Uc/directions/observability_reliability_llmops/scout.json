@@ -1,0 +1,560 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "run_id": "f8797c28-31ea-4c41-ac6e-f23fe6c2758e",
+  "category_code": "observability_reliability_llmops",
+  "question": "What do opened primary pages establish about production loops in 31GUkCBD-Uc: flat JSON logging, heard our eyes, production sampling and drift, dog-fooding feedback, marketplace conversion sliced by geo device and dish type, diagnoser routing, config-driven auto-tuning, observability on guardrails, and rollback, without equating heard our eyes to Arize unless a captured page does so?",
+  "entity_ids": ["e3", "e5", "e7", "e13", "e14", "e15", "e19"],
+  "do_not_equate": [
+    "Heard our eyes was not equated to printed Arize. Those strings were searched as separate queries. The talk-page capture prints Arize. That printed spelling is not the recording.",
+    "Heard Aruba and heard Rue Ba were not equated to printed Uber. Aruba was searched as its own string.",
+    "Heard dog dog feeding and heard dog fooding were not equated to printed dogfooding. Those hearings were searched as separate queries.",
+    "Heard up synthesize agent was not equated to printed synthesize. That hearing was searched as its own query.",
+    "Heard Jay, Sonya, and Somya were not equated to printed Jai Chopra or Soumya Gupta. This direction did not treat catalog speaker spellings as the recording.",
+    "Packet ZenML and Uber engineering-blog URLs were leads only. Tavily returned no URL, so those packet URLs were not shortlisted."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH",
+  "https_fallback": "called once after MCP HTTP 432; HTTPS also returned HTTP 432",
+  "firecrawl": "not called",
+  "query_count": 32,
+  "https_query_count": 1,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "heard our eyes Uber logging",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard our eyes. Not combined with printed Arize."
+    },
+    {
+      "query": "our eyes Uber logging",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard our eyes as its own query. Not equated to Arize."
+    },
+    {
+      "query": "Arize Uber observability",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Arize spelling searched separately from heard our eyes."
+    },
+    {
+      "query": "Uber Eats food photo enhancement flat JSON logging",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber Eats production sampling drift food photo agent",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber dog-fooding food photo enhancement feedback",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed dog-fooding spelling. Heard dog dog feeding and heard dog fooding were searched separately."
+    },
+    {
+      "query": "Uber Eats conversion geography device dish type food photo",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber diagnoser agent food photo enhancement",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber config-driven auto-tuning food photo agent",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber observability guardrails rollback food photo agent",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber Eats food photo enhancement",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber food photo enhancement multimodal agent",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber engineering blog food photo enhancement Uber Eats",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet engineering-blog lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "ZenML Uber AI-powered image enhancement food delivery marketplace",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet ZenML lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "Building Closed-Loop Evals for a Multimodal Agent at Scale Soumya Gupta Jai Chopra Uber",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog and YouTube title. Those printed names were not equated to heard Jay, Sonya, or Somya."
+    },
+    {
+      "query": "31GUkCBD-Uc closed-loop evals multimodal agent Uber",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Arize AX traces what are traces",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Arize docs string. Heard our eyes was not added to this query."
+    },
+    {
+      "query": "Arize evaluating agents documentation",
+      "hunt": "demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Arize docs string. Heard our eyes was not added to this query."
+    },
+    {
+      "query": "Arize LLM observability",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Arize repository hunt. Heard our eyes was not added to this query."
+    },
+    {
+      "query": "Aruba computer vision team food photo enhancement",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Aruba. Not equated to Uber."
+    },
+    {
+      "query": "Uber dog fooding food photo enhancement",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard dog fooding. Not equated to printed dogfooding."
+    },
+    {
+      "query": "Uber prompt optimizer reflect synthesize agent store",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed reflect and synthesize spellings from the talk page. Heard up synthesize agent was searched separately."
+    },
+    {
+      "query": "Deduping and Storing Images at Uber Eats",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet engineering-blog title lead. Tavily returned no URL, so the packet URL was not shortlisted."
+    },
+    {
+      "query": "at Uber we use our eyes",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard our eyes phrase. Not equated to Arize."
+    },
+    {
+      "query": "closed-loop evaluation multimodal agent production drift",
+      "hunt": "paper",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber Eats official site food delivery marketplace",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "up synthesize agent Uber food photo",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard up synthesize agent. Not equated to printed synthesize."
+    },
+    {
+      "query": "Uber Eats add to cart convert complete orders food photo",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Arize-ai observability traces",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Arize-ai repository hunt. Heard our eyes was not added to this query."
+    },
+    {
+      "query": "Uber computer vision team multimodal food photo agent",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber food photo enhancement agent",
+      "hunt": "repository",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Uber dog dog feeding food photo",
+      "hunt": "case_study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard dog dog feeding. Not equated to printed dogfooding."
+    }
+  ],
+  "https": {
+    "called": true,
+    "endpoint": "https://api.tavily.com/search",
+    "method": "POST",
+    "query": "heard our eyes Uber logging",
+    "search_depth": "advanced",
+    "max_results": 10,
+    "topic": "general",
+    "http_status": 432,
+    "urls": [],
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "HTTPS was called once after MCP HTTP 432. The key was not printed. HTTPS also returned HTTP 432 and no URL."
+  },
+  "already_captured": [
+    {
+      "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+      "capture": "captures/youtube.md",
+      "note": "YouTube page already captured. Tavily did not return this URL. The YouTube title prints Soumya Gupta and Jai Chopra. Those printed names were not equated to heard Jay, Sonya, or Somya."
+    },
+    {
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "capture": "captures/talk-page.md",
+      "note": "Talk page already captured. Tavily did not return this URL. The talk page prints Arize and links Arize docs. That printed spelling is not the recording. Heard our eyes was not equated to Arize by this scout."
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+      "origin": "already_captured",
+      "query": null,
+      "kind": "demonstration",
+      "note": "Already captured YouTube page for 31GUkCBD-Uc. Not a Tavily result."
+    },
+    {
+      "url": "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent",
+      "origin": "already_captured",
+      "query": null,
+      "kind": "demonstration",
+      "note": "Already captured talk page. Prints Arize URLs. Talk-page spelling is not the recording. Heard our eyes was not equated to Arize."
+    },
+    {
+      "url": "https://arize.com/docs/ax/instrument/what-are-traces",
+      "origin": "already_captured_talk_page_print",
+      "query": null,
+      "kind": "documentation",
+      "note": "Printed on the already captured talk page as Arize AX Tracing Concepts. Shortlisted as a printed URL already captured. Not returned by Tavily. Not equated to heard our eyes."
+    },
+    {
+      "url": "https://arize.com/docs/ax/concepts/evaluators/evaluating-agents",
+      "origin": "already_captured_talk_page_print",
+      "query": null,
+      "kind": "documentation",
+      "note": "Printed on the already captured talk page as Evaluating Agents. Shortlisted as a printed URL already captured. Not returned by Tavily. Not equated to heard our eyes."
+    }
+  ],
+  "not_shortlisted": [
+    {
+      "url": "https://www.zenml.io/llmops-database/ai-powered-image-enhancement-for-food-delivery-marketplace",
+      "reason": "Packet ZenML lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://www.uber.com/us/en/blog/deduping-and-storing-images-at-uber-eats/",
+      "reason": "Packet Uber engineering-blog lead. Tavily returned no URL. Not shortlisted."
+    },
+    {
+      "url": "https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-First-Quarter-2026/default.aspx",
+      "reason": "Printed on the talk page as a financial-results article. Outside this direction's production-loop question. Not shortlisted."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Uber Eats food photo enhancement",
+        "Arize LLM observability",
+        "Arize-ai observability traces",
+        "Uber food photo enhancement agent"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. The recording names no GitHub owner. Packet repository URLs were not returned and were not shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "queries": [
+        "Uber food photo enhancement multimodal agent",
+        "closed-loop evaluation multimodal agent production drift"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. Context7 was not used as a paper source. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "heard our eyes Uber logging",
+        "our eyes Uber logging",
+        "Arize Uber observability",
+        "Uber Eats food photo enhancement flat JSON logging",
+        "Uber Eats production sampling drift food photo agent",
+        "Uber dog-fooding food photo enhancement feedback",
+        "Uber Eats conversion geography device dish type food photo",
+        "Uber diagnoser agent food photo enhancement",
+        "Uber config-driven auto-tuning food photo agent",
+        "Uber observability guardrails rollback food photo agent",
+        "Uber engineering blog food photo enhancement Uber Eats",
+        "ZenML Uber AI-powered image enhancement food delivery marketplace",
+        "Aruba computer vision team food photo enhancement",
+        "Uber dog fooding food photo enhancement",
+        "Uber prompt optimizer reflect synthesize agent store",
+        "Deduping and Storing Images at Uber Eats",
+        "at Uber we use our eyes",
+        "Uber Eats official site food delivery marketplace",
+        "up synthesize agent Uber food photo",
+        "Uber Eats add to cart convert complete orders food photo",
+        "Uber computer vision team multimodal food photo agent",
+        "Uber dog dog feeding food photo"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. Packet ZenML and Uber engineering-blog URLs were not returned and were not shortlisted. Heard our eyes was not equated to printed Arize."
+    },
+    "demonstration": {
+      "status": "already_captured_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=31GUkCBD-Uc",
+        "https://ai.engineer/talks/31GUkCBD-Uc-building-closed-loop-evals-multimodal-agent"
+      ],
+      "queries": [
+        "Building Closed-Loop Evals for a Multimodal Agent at Scale Soumya Gupta Jai Chopra Uber",
+        "31GUkCBD-Uc closed-loop evals multimodal agent Uber",
+        "Arize AX traces what are traces",
+        "Arize evaluating agents documentation"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. The YouTube page and talk page were already captured and were shortlisted as already captured. Printed Arize doc URLs on the talk page were shortlisted as already captured prints. Those prints do not make heard our eyes equal Arize."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_query_sent": "heard our eyes Uber logging",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "note": "MCP tavily_search returned HTTP 432 on all 32 queries and no URL. One HTTPS retry also returned HTTP 432. tvly was not on PATH. TAVILY_API_KEY was set; the key was not printed. No Tavily URL was returned. Already captured YouTube, talk page, and talk-page Arize prints were shortlisted. Packet ZenML and Uber engineering-blog URLs were not shortlisted. Firecrawl was not called. No page was opened by this scout."
+  },
+  "note": "MCP tavily_search returned HTTP 432 on every query. HTTPS returned HTTP 432 once. No Tavily URL was returned. Heard our eyes was searched separately from printed Arize. The talk-page Arize spelling was not treated as the recording. Packet ZenML and Uber engineering-blog URLs stayed leads. Firecrawl was not used."
+}

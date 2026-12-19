@@ -1,0 +1,83 @@
+{
+  "video_id": "31GUkCBD-Uc",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "f8797c28-31ea-4c41-ac6e-f23fe6c2758e",
+  "retrieved_at": "2026-12-19T05:48:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "no_package_named",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named. captures.json, sources.jsonl, and claims.jsonl, plus the capture files they list, name no installable package, library, or SDK. resolve-library-id and query-docs were not called. No new library was discovered.",
+  "captures_empty": false,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Arize",
+      "where": "captures/talk-page.md essay logging paragraph and Resources; intake entity e7 names_printed; directions.json assigns Arize to observability_reliability_llmops",
+      "why": "The talk-page essay prints Arize as Uber's observability platform. That is a product name, not a package, library, or SDK install name. This direction did not open Arize docs. Heard our eyes was not equated to printed Arize. Observability of this system is a different direction."
+    },
+    {
+      "name": "JSON",
+      "where": "captures/talk-page.md essay section 03 illustrative JSON block; claims.jsonl c29",
+      "why": "JSON is a data format. The talk page says the field names illustrate a flat arrangement rather than reproduce Uber's schema. No JSON library or package was named."
+    },
+    {
+      "name": "LLM",
+      "where": "captures/talk-page.md essay section 03; intake entity e8",
+      "why": "Named as the model asked to describe a photo. No vendor, model id, or SDK package was named."
+    },
+    {
+      "name": "LanceDB and FiftyOne",
+      "where": "directions/evaluation_testing_benchmarking/captures/speaker-jai-chopra.md career paragraph",
+      "why": "Printed as earlier career products. They are not named as packages for this talk's eval design. Linked URLs were not opened."
+    },
+    {
+      "name": "H3 and SubmitQueue",
+      "where": "directions/evaluation_testing_benchmarking/captures/org-uber.md; captures.json not_opened_printed_urls https://github.com/uber/submitqueue",
+      "why": "Printed on the Uber organization page as unrelated Uber systems. SubmitQueue's GitHub URL was not shortlisted and was not fetched. Neither is a package for this eval direction."
+    },
+    {
+      "name": "https://github.com/guptasoumya and https://github.com/jaichopra",
+      "where": "LinkedIn captures; claims.jsonl c22, c24, c26; captures.json not_opened_printed_urls",
+      "why": "Personal GitHub profile URLs. They were not shortlisted, were not opened, and are not packages."
+    },
+    {
+      "name": "pass at K, pass@k, and pass-at-K",
+      "where": "captures/talk-page.md essay section 07 and slide chapter Generation Evals; speaker-soumya-gupta.md; claims.jsonl c7 and c18",
+      "why": "Printed metric spellings kept separate from each other and from heard pass at K. A metric name is not a package."
+    }
+  ],
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/sources.jsonl",
+    "directions/evaluation_testing_benchmarking/claims.jsonl",
+    "directions/evaluation_testing_benchmarking/scout.json",
+    "captures/youtube.md",
+    "captures/talk-page.md",
+    "directions/evaluation_testing_benchmarking/captures/speaker-soumya-gupta.md",
+    "directions/evaluation_testing_benchmarking/captures/speaker-jai-chopra.md",
+    "directions/evaluation_testing_benchmarking/captures/org-uber.md",
+    "directions/evaluation_testing_benchmarking/captures/x-guptasoumya12.md",
+    "directions/evaluation_testing_benchmarking/captures/linkedin-guptasoumya12.md",
+    "directions/evaluation_testing_benchmarking/captures/x-jai-chopra.md",
+    "directions/evaluation_testing_benchmarking/captures/linkedin-jaichopra.md"
+  ],
+  "note": "No capture named a package, so resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}
