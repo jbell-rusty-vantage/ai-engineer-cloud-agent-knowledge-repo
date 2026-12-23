@@ -1,0 +1,127 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "run_id": "d21e22f8-ea00-41a2-9ef8-db42d0610d26",
+  "category_code": "post_training_continual_learning",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T14:41:59Z",
+  "question": "What do opened sources establish about the post-training claim in O-CBZ3JtRvo: high-quality cyber data and benchmarks, fine-tuning or post-training open-source models per network and environment, and the speed constraint, without inventing a training recipe the talk does not name?",
+  "captures_path": "artifacts/runs/d21e22f8-ea00-41a2-9ef8-db42d0610d26/directions/post_training_continual_learning/captures.json",
+  "scout_path": "artifacts/runs/d21e22f8-ea00-41a2-9ef8-db42d0610d26/directions/post_training_continual_learning/scout.json",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": null,
+  "package_named_by_captures": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "no_package_named",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "mission_seeded": false,
+  "training_recipe_invented": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named by captures. captures.json records captures [], fetched [], capture_count 0, urls_fetched [], locators [], scout_shortlist [], scout_shortlist_empty true, owner_repo null, and commit_or_tag null after Tavily HTTP 432. No opened page named a package, library, or SDK. Intake records absent_kinds.library: the recording names no installable library. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Masov",
+      "where": "captures.json question; scout.json entity_ids b-masov; scout.json queries Masov Arithmetic post-training open-source models, Masov benchmark post-training data cyber, and Masov Arithmetic GitHub; intake entity b-masov",
+      "why": "Heard benchmark name. A benchmark name is not a package, library, or SDK. Scout queries returned HTTP 432 and no URL. No capture named a Masov package."
+    },
+    {
+      "name": "arithmetic",
+      "where": "captures.json name_separation.arithmetic; scout.json entity_ids o-arithmetic-heard; scout.json queries arithmetic post-trained each network and environment and arithmetic fine-tuning to understand protection cyber; intake entity o-arithmetic-heard",
+      "why": "Heard organization string. Heard arithmetic was not equated to printed Arithmetic. An organization name is not a package, library, or SDK. No capture named an arithmetic package."
+    },
+    {
+      "name": "Arithmetic",
+      "where": "captures.json name_separation.arithmetic; scout.json queries Uri Rolls Arithmetic post-training, Thom Wolf Arithmetic Masov fine-tuning, Arithmetic Masov documentation, and Arithmetic post-training data capable models across cyber; intake entity o-arithmetic-printed",
+      "why": "Printed catalog and packet organization string kept separate from heard arithmetic. No captured page named an Arithmetic package, library, or SDK."
+    },
+    {
+      "name": "Hugging Face",
+      "where": "captures.json name_separation.hugging_face; scout.json queries Hugging Face cyber defense post-training open-source models and huggingface.co fine-tuning cyber defense open-source; intake entity o-hugging-face-printed",
+      "why": "Printed catalog and packet organization string. The recording never says Hugging Face. Packet homepage https://huggingface.co/ was a lead and was not opened. An organization or site name is not a captured package. OV56RddyFuU was not treated as this video's evidence."
+    },
+    {
+      "name": "Thomas",
+      "where": "captures.json name_separation.thomas; scout.json entity_ids p-thomas; scout.json query Thomas arithmetic post-training open-source models cyber; intake entity p-thomas",
+      "why": "Heard person string. Heard Thomas was not equated to printed Thom Wolf. A person name is not a package, library, or SDK. No capture named a package."
+    },
+    {
+      "name": "Thom Wolf",
+      "where": "captures.json name_separation.thomas; scout.json query Thom Wolf Arithmetic Masov fine-tuning; intake entity p-thom-wolf-printed",
+      "why": "Printed catalog and packet person string kept separate from heard Thomas. A person name is not a package, library, or SDK."
+    },
+    {
+      "name": "Yuri and Fury",
+      "where": "captures.json name_separation.yuri_fury; scout.json do_not_equate; intake entities p-yuri and p-uri-rolls-printed",
+      "why": "Heard person strings. Heard Yuri and Fury were not equated to printed Uri Rolls. Person names are not packages, libraries, or SDKs."
+    },
+    {
+      "name": "post-training and fine-tuning",
+      "where": "captures.json question; captures.json name_separation.training_recipe; scout.json do_not_equate; scout.json name_resolution.training_recipe_named false",
+      "why": "Talk claim language. The talk names post-training, fine-tuning, high-quality data and benchmarks, and speed. It does not name SFT, LoRA, DPO, RLHF, or another training recipe. Those recipe names were not searched and were not added. Method language is not a captured package."
+    },
+    {
+      "name": "SFT, LoRA, DPO, and RLHF",
+      "where": "captures.json name_separation.training_recipe; scout.json do_not_equate",
+      "why": "Recipe names the talk does not use. They were not searched, were not added, and were not queried as libraries. No training recipe was invented."
+    },
+    {
+      "name": "open-source models",
+      "where": "captures.json question; scout.json queries Masov Arithmetic post-training open-source models and high-quality cyber data benchmarks post-training open-source models",
+      "why": "Talk claim language. No model id, package, library, or SDK was named by a capture. A scout query string is not a captured package."
+    },
+    {
+      "name": "https://huggingface.co/",
+      "where": "captures.json name_separation.hugging_face; captures.json not_on_shortlist.packet",
+      "why": "Packet homepage stayed a lead. Tavily returned no URL, so that packet URL was not shortlisted and was not opened. Packet names are not captures."
+    },
+    {
+      "name": "OV56RddyFuU",
+      "where": "captures.json name_separation.ov56rddyfuu; scout.json name_resolution.ov56rddyfuu_used_as_evidence false",
+      "why": "Earlier Hugging Face talk. It was not searched as this video's evidence and was not shortlisted. It did not name a package for this direction."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json site:github.com Masov Arithmetic and site:github.com Arithmetic cyber benchmark Masov",
+      "why": "Repository hunt host. Intake recorded that the recording names no GitHub owner or repository. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "do_not_equate": {
+    "yuri_fury": "Heard Yuri and Fury were not equated to printed Uri Rolls. No capture named a package under either string.",
+    "thomas": "Heard Thomas was not equated to printed Thom Wolf. No capture named a package under either string.",
+    "arithmetic": "Heard arithmetic was not rewritten as printed Arithmetic. No capture named a package under either string.",
+    "hugging_face": "The recording never says Hugging Face. Printed Hugging Face was not treated as a recording name. No capture named a Hugging Face package.",
+    "masov": "Heard Masov was kept as Masov. Packet MaskOff was not treated as this benchmark. No capture named a Masov package.",
+    "training_recipe": "The talk names post-training, fine-tuning, high-quality data and benchmarks, and speed. It does not name SFT, LoRA, DPO, RLHF, or another training recipe. No training recipe was invented and no recipe library was queried.",
+    "packet": "The August packet is a lead, not evidence. Packet URLs were not opened and did not name a package for Context7."
+  },
+  "captures_checked": [
+    "directions/post_training_continual_learning/captures.json",
+    "directions/post_training_continual_learning/scout.json"
+  ],
+  "note": "No package was named by captures. captures.json captures is empty, fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. No training recipe was invented. Heard Yuri, Fury, Thomas, and arithmetic remain separate from printed Uri Rolls, Thom Wolf, and Arithmetic. Printed Hugging Face was not treated as a recording name. Packet URLs were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

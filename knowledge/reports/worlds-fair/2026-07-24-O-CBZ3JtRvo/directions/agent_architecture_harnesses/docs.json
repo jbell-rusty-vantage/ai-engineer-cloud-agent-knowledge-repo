@@ -1,0 +1,102 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "d21e22f8-ea00-41a2-9ef8-db42d0610d26",
+  "retrieved_at": "2026-12-23T14:42:03Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named. This direction's captures named no package, library, or SDK. captures.json orchestration.framework.named_framework is null. capture_count is 0. fetched is empty. The scout shortlist is empty. Capture notes strategy.md, framework.md, and tools.md record insufficient hunts and name no installable package. Intake records that the recording names no installable library. Context7 was not called.",
+  "named_but_not_queried": [
+    {
+      "name": "Bach",
+      "where": "captures.json name_separation.heard_bach_kept_as_internal_orchestrator; captures/framework.md; captures/strategy.md; claims.jsonl c6 and c10; intake/entities.json prod-bach",
+      "why": "Heard internal orchestrator name. named_framework is null. No capture named Bach as a package, library, or SDK. Bach was not queried."
+    },
+    {
+      "name": "Masov",
+      "where": "captures.json name_separation.heard_masov_not_rewritten_as_maskoff; captures/tools.md; claims.jsonl c7; intake/entities.json b-masov",
+      "why": "Heard benchmark name. Packet MaskOff was not equated to Masov. A benchmark name is not a package named by a capture."
+    },
+    {
+      "name": "arithmetic",
+      "where": "captures.json division; captures/strategy.md; captures/framework.md; captures/tools.md; claims.jsonl c9",
+      "why": "Heard employer string. Kept distinct from printed Arithmetic. An organization string is not a package named by a capture."
+    },
+    {
+      "name": "Arithmetic",
+      "where": "captures.json printed_employer_cell; captures.json name_separation.heard_arithmetic_not_equated_to_printed_arithmetic; claims.jsonl c9",
+      "why": "Printed catalog organization cell. Kept distinct from heard arithmetic. Not a package named by a capture."
+    },
+    {
+      "name": "Hugging Face",
+      "where": "captures.json division_note; captures.json packet_leads_not_opened https://huggingface.co/; captures/strategy.md; claims.jsonl c9",
+      "why": "Printed on the catalog title and not spoken in the recording. Packet homepage was not opened. Not the division this harness talk is about. Not a package named by a capture."
+    },
+    {
+      "name": "model plus harness plus black-box tooling",
+      "where": "captures.json question; captures/strategy.md; captures/tools.md; claims.jsonl c5 and c7",
+      "why": "Intake lead for the recording's agent definition. Strategy and tools remain uncaptured. Not a package, library, or SDK."
+    },
+    {
+      "name": "keycloak, vault, broker",
+      "where": "intake/entities.json prod-keycloak, prod-vault, prod-broker, cs-keycloak-vault-broker",
+      "why": "Heard service names in an internal illustration recorded at intake. This direction's captures did not open a page that named those strings as packages. Heard keycloak was not equated to printed Keycloak. Heard vault was not equated to HashiCorp Vault. Not queried."
+    },
+    {
+      "name": "mythos",
+      "where": "intake/entities.json prod-mythos",
+      "why": "Heard product-like string at intake. This direction's captures did not name mythos as a package. Not queried."
+    },
+    {
+      "name": "GPT 5.5, opus",
+      "where": "intake/entities.json m-gpt-5-5 and m-opus",
+      "why": "Heard model strings at intake. Models are not installable packages named by this direction's captures. Heard opus was not rewritten as a printed vendor model. Not queried."
+    },
+    {
+      "name": "ARC-AGI-3, arc AGI 3",
+      "where": "intake/entities.json b-arc-agi-heard and b-arc-agi-3-printed; captures.json packet_leads_not_opened https://arcprize.org/arc-agi/3",
+      "why": "Heard and printed benchmark strings. Packet ARC Prize URL was not opened. A benchmark is not a package named by a capture."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/scout.json",
+    "directions/agent_architecture_harnesses/sources.jsonl",
+    "directions/agent_architecture_harnesses/claims.jsonl",
+    "directions/agent_architecture_harnesses/findings.jsonl",
+    "directions/agent_architecture_harnesses/snippets.jsonl",
+    "directions/agent_architecture_harnesses/demos.jsonl",
+    "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md"
+  ],
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "scout_shortlist_empty": true,
+  "fetched": [],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7", "c8", "c9", "c10"],
+  "note": "captures.json capture_count is 0, fetched is empty, and the four capture notes are extractor records with url null. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No framework was invented. Heard arithmetic was not equated to printed Arithmetic. Heard Bach remains an unresolved internal orchestrator name. Heard Masov was not rewritten as packet MaskOff. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false
+}

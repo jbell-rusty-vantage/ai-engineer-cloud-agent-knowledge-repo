@@ -1,0 +1,250 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Uri Rolls Arithmetic cybersecurity benchmark"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": false,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the first identity query. HTTPS was not called because the failure was quota. No further Tavily queries were sent. tvly was not invoked. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings."
+  },
+  "absent_kinds": {
+    "library": "The recording names no installable library.",
+    "repository": "The recording names no GitHub owner or repository.",
+    "paper": "The recording names no paper title, arXiv id, or technical report.",
+    "protocol": "The recording names no protocol."
+  },
+  "named_case_study": false,
+  "entities": [
+    {
+      "id": "p-yuri",
+      "kind": "person",
+      "name": "Yuri",
+      "recording_form": "Yuri; Fury",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker says he came to present with Fury, then says arithmetic and Yuri have been developing the benchmark, and later Yuri. The second speaker is addressed as the person who built the benchmark. The recording says he was starting at Harvard and dropped out. It does not say Rolls, Uri, co-founder, or Arithmetic with a settled public page. Tavily returned HTTP 432. No page was opened."
+    },
+    {
+      "id": "p-uri-rolls-printed",
+      "kind": "person",
+      "name": "Uri Rolls",
+      "recording_form": null,
+      "packet_form": "Uri Rolls",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Uri Rolls, Arithmetic. The recording does not say that spelling. Heard Yuri and Fury were not equated to Uri Rolls. Packet LinkedIn URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-thomas",
+      "kind": "person",
+      "name": "Thomas",
+      "recording_form": "Thomas",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The second speaker thanks Thomas and later passes back to Thomas. The first speaker never says his own name. The recording does not say Thom, Wolf, Hugging Face, or a title. Catalog Thomas Dohmke and Elmer Thomas are different people. A shared given name is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-thom-wolf-printed",
+      "kind": "person",
+      "name": "Thom Wolf",
+      "recording_form": null,
+      "packet_form": "Thom Wolf",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Thom Wolf, Hugging Face. The packet also prints Thomas Wolf as a Hugging Face founder string. The recording does not say Thom, Wolf, or Hugging Face. Heard Thomas was not equated to Thom Wolf or Thomas Wolf. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-eugene-entropic",
+      "kind": "person",
+      "name": "Eugene",
+      "recording_form": "Eugene from Entropic",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording credits Eugene from Entropic for a reused eval graphic. It does not say a surname. Catalog Eugene Yan rows, including Eugene Yan, Anthropic, were not equated to this heard person. Heard Entropic was not equated to Anthropic. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-arithmetic-heard",
+      "kind": "organization",
+      "name": "arithmetic",
+      "recording_form": "arithmetic",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says arithmetic and Yuri have been developing the benchmark, and later our goal in arithmetic. Heard arithmetic was not rewritten as a settled company homepage. Packet stealth, TQ Ventures, and LinkedIn claims were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-arithmetic-printed",
+      "kind": "organization",
+      "name": "Arithmetic",
+      "recording_form": null,
+      "packet_form": "Arithmetic",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog organization cell and the August packet print Arithmetic. The recording says arithmetic. Those strings were kept separate until a captured page equates them. No such page was opened. Arithmetic company matches require the same organization string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-hugging-face-printed",
+      "kind": "organization",
+      "name": "Hugging Face",
+      "recording_form": null,
+      "packet_form": "Hugging Face",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title prints Thom Wolf, Hugging Face. The catalog organization cell is Arithmetic. The recording never says Hugging Face. Hugging Face is not a mega-company division of another parent in this talk. Packet homepage https://huggingface.co/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-entropic",
+      "kind": "organization",
+      "name": "Entropic",
+      "recording_form": "Entropic",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Eugene from Entropic. Heard Entropic was not equated to printed Anthropic. Catalog Anthropic rows were not treated as this organization. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-harvard",
+      "kind": "organization",
+      "name": "Harvard",
+      "recording_form": "Harvard",
+      "packet_form": "Harvard/MIT",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says Yuri was starting at Harvard and dropped out. It does not say MIT. The packet Harvard/MIT Camel sentence was not opened and was not treated as recording evidence. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-arc-prize-printed",
+      "kind": "organization",
+      "name": "ARC Prize Foundation",
+      "recording_form": null,
+      "packet_form": "ARC Prize Foundation",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet names ARC Prize Foundation as the ARC-AGI-3 organization. The recording does not say ARC Prize Foundation. Packet URL https://arcprize.org/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ai-engineer-printed",
+      "kind": "organization",
+      "name": "AI Engineer",
+      "recording_form": null,
+      "packet_form": "AI Engineer",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet names AI Engineer as the channel and event organizer. The recording does not say AI Engineer. Packet YouTube URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-masov",
+      "kind": "benchmark",
+      "name": "Masov",
+      "recording_form": "Masov",
+      "packet_form": "Masov",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording introduces Masov as the first benchmark they are releasing, scoped to access control, with human-found issues in widely distributed open-source software, black-box environments, and deterministic stepwise grading. Packet MaskOff is not in the recording. No public benchmark page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-arc-agi-heard",
+      "kind": "benchmark",
+      "name": "arc AGI 3",
+      "recording_form": "arc AGI 3; RKGI3; Arcadia; RKGI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker compares the cyber benchmark to heard arc AGI 3, also RKGI3, Arcadia, and RKGI, and says models have a one to two percent success rate on that generic interactive benchmark. Those heard strings were not equated to printed ARC-AGI-3. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-arc-agi-3-printed",
+      "kind": "benchmark",
+      "name": "ARC-AGI-3",
+      "recording_form": null,
+      "packet_form": "ARC-AGI-3",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet prints ARC-AGI-3 and URLs on arcprize.org. Those pages were not opened. Heard arc AGI 3, RKGI3, Arcadia, and RKGI were not equated to ARC-AGI-3. Packet scores are not in the recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-bach",
+      "kind": "product",
+      "name": "Bach",
+      "recording_form": "Bach",
+      "packet_form": "Bach",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording calls Bach their internal orchestrator and the system used to run the live eval. No repository or homepage was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-keycloak",
+      "kind": "product",
+      "name": "keycloak",
+      "recording_form": "keycloak",
+      "packet_form": "Keycloak",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names keycloak as one service in the illustrated chain. Heard keycloak was not equated to printed Keycloak by an opened page. Packet product status was not verified. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-vault",
+      "kind": "product",
+      "name": "vault",
+      "recording_form": "vault",
+      "packet_form": "HashiCorp Vault",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names vault as one service in the illustrated chain. It does not say HashiCorp. Heard vault was not equated to HashiCorp Vault. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-broker",
+      "kind": "product",
+      "name": "broker",
+      "recording_form": "broker",
+      "packet_form": "broker",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names a broker as the third service in the illustrated chain. No vendor or product page was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-mythos",
+      "kind": "product",
+      "name": "mythos",
+      "recording_form": "mythos",
+      "packet_form": "mythos",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says a skilled attacker using something like mythos, and later mythos type of code-reading work. No vendor page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt-5-5",
+      "kind": "model",
+      "name": "GPT 5.5",
+      "recording_form": "GPT 5.5; GPT",
+      "packet_form": "GPT 5.5",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says GPT 5.5 tries the illustrated task and is the only model that makes the leap on the zoomed environment. At K5 it says only GPT and the public models solve. Heard GPT 5.5 was not rewritten as GPT-5.5. The recording does not say OpenAI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-opus",
+      "kind": "model",
+      "name": "opus",
+      "recording_form": "opus",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says GPT 5.5 and then opus try the illustrated task. It does not say a vendor or a versioned model id. Heard opus was not rewritten as a printed Claude or Anthropic model. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-oas-list",
+      "kind": "benchmark",
+      "name": "OAS list",
+      "recording_form": "OAS list",
+      "packet_form": "OWASP",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says access control leads the OAS list. Heard OAS list was not equated to printed OWASP. No OWASP page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-keycloak-vault-broker",
+      "kind": "case study",
+      "name": "keycloak vault broker chain",
+      "recording_form": "keycloak; vault; broker",
+      "packet_form": "Keycloak; HashiCorp Vault; broker",
+      "canonical_url": null,
+      "resolution": "Unresolved internal illustration, not a customer deployment. The recording uses this chained environment to show a solve and a failed leap. Vulnerability class: access control. Claimed impact: privilege escalation from a low-privilege start toward production code. This record does not include an attack chain, payload, or reproduction procedure. Heard names were not equated to packet product names by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-fall-fall-time",
+      "kind": "case study",
+      "name": "fall fall time",
+      "recording_form": "fall fall time",
+      "packet_form": "fall fall time",
+      "canonical_url": null,
+      "resolution": "Unresolved internal task name. The recording says a model works over three hours on this task without solving. No public task page was named. Tavily returned HTTP 432."
+    }
+  ]
+}
