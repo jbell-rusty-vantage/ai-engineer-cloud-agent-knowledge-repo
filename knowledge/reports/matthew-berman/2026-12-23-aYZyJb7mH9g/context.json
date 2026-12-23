@@ -1,0 +1,204 @@
+{
+  "video_id": "aYZyJb7mH9g",
+  "oldest_first_index": 87,
+  "published_on": "2023-06-30",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-06-30T08:11:41-07:00. That instant is 2023-06-30T15:11:41Z, so the UTC calendar date is also 2023-06-30. The visible Uploaded at line is 2023-06-30. The visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "MidJourney In Trouble? Open-Source and FREE AI Generator SDXL Is Stunning (Comparison)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "MidJourney In Trouble? Open-Source and FREE AI Generator SDXL Is Stunning (Comparison)",
+  "channel": "Matthew Berman",
+  "length_visible": "09:33",
+  "duration_metadata": "PT9M33S",
+  "jsonld_duration": "PT573S",
+  "length_note": "Visible length 09:33, metadata duration PT9M33S, and JSON-LD duration PT573S all equal 573 seconds. The player seek-slider aria-valuemax is 572, one second shorter.",
+  "category": "Science & Technology",
+  "views": "149293",
+  "likes": "3815",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-06-30 is the next calendar day after index 86 (2023-06-29). The description does not link an earlier video.",
+  "chapters": [
+    {"start": "0:00", "title": "Introduction to SDXL 0.9"},
+    {"start": "1:12", "title": "Visual quality comparison"},
+    {"start": "2:51", "title": "Technical architecture"},
+    {"start": "3:45", "title": "System requirements and access"},
+    {"start": "5:06", "title": "Platform features and pricing"},
+    {"start": "5:55", "title": "Mid-journey vs SDXL testing"},
+    {"start": "7:48", "title": "Advanced editing and conclusion"}
+  ],
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://stability-ai.squarespace.com/blog/sdxl-09-stable-diffusion",
+    "https://github.com/Stability-AI/generative-models",
+    "https://clipdrop.co/"
+  ],
+  "description_note": "The description says the new Stable Diffusion SDXL 0.9 is a huge leap forward in quality for open-source AI art generators, puts it on par with MidJourney, and calls it free, nearly unlimited, and completely open-source. It says the model can be run on most modern computers locally. Links labels are Blog Post, Github Repo, and Clipdrop. The description does not link DreamStudio, the Stability API, Midjourney, or a Hugging Face card. Official spellings on the description are SDXL 0.9, MidJourney, and Clipdrop.",
+  "queries": [
+    {
+      "query": "Stability AI announces SDXL Stable Diffusion XL 0.9 official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "Search failed",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "snippets_used": false,
+      "capture_path": "captures/tavily-search-1.json",
+      "sha256": "d23ded4fb3e1e09464f6985d4eda333a3f9e8875d62541a4d2463c46790dae51"
+    }
+  ],
+  "queries_not_sent": [
+    "Clipdrop SDXL 0.9 free 400 images per day",
+    "DreamStudio Stability API SDXL 0.9 June 26 2023",
+    "Stability-AI generative-models SDXL 0.9 research license",
+    "Midjourney free trial 2023"
+  ],
+  "tavily_searches": 1,
+  "tavily_note": "One Tavily search returned HTTP 432. No snippet was used. Further Tavily searches were not sent after the usage-limit failure. Primary URLs came from the watch-page description and from the official Midjourney homepage named by the research objectives.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=aYZyJb7mH9g",
+      "final_url": "https://www.youtube.com/watch?v=aYZyJb7mH9g",
+      "role": "watch page",
+      "http_status": 200,
+      "capture_path": "captures/watch.md",
+      "sha256": "880ca212529dbe222f31d2798a405223c00eea1b43b69c0956c8de327598d2a2",
+      "metadata_capture_path": "captures/watch-metadata.json",
+      "metadata_sha256": "bbc564460958b3135fc59c2609923d22d635037d5d27e9bd272f152f00e37790",
+      "capture_note": "HTTP 200. Transcript section omitted from the saved capture. Title, channel, Uploaded at, empty Published at, length, duration metadata, views, likes, category, description, and chapters were kept."
+    },
+    {
+      "url": "https://stability-ai.squarespace.com/blog/sdxl-09-stable-diffusion",
+      "final_url": "https://stability-ai.squarespace.com/news-updates/sdxl-09-stable-diffusion",
+      "canonical_url": "https://stability.ai/news-updates/sdxl-09-stable-diffusion",
+      "role": "Stability AI SDXL 0.9 announcement linked from the watch-page description",
+      "http_status": 200,
+      "capture_path": "captures/stability-sdxl-09.md",
+      "sha256": "c61d650e9ee2d8c97720e12862ee9d45e5ee0b6efdaea628938028837e990f68",
+      "page_published": "2023-06-22",
+      "datePublished": "2023-06-22T08:43:19+0000",
+      "dateModified": "2024-10-14T09:57:40+0000",
+      "capture_note": "Requested the description Squarespace blog URL. Metadata sourceURL is that blog URL. Final url is the Squarespace news-updates path. Canonical URL is https://stability.ai/news-updates/sdxl-09-stable-diffusion. Visible date June 22, 2023. Byline Joshua Lopez. dateModified is 2024-10-14."
+    },
+    {
+      "url": "https://clipdrop.co/",
+      "final_url": "https://clipdrop.co/",
+      "role": "Clipdrop homepage linked from the watch-page description",
+      "http_status": 200,
+      "capture_path": "captures/clipdrop.md",
+      "sha256": "596f2efab8c9c8474a43f56aa35d4ade1f81c1c402dd24076ae321096d5ab0a2",
+      "capture_note": "Current homepage, not a 2023-06-30 snapshot. Footer copyright is 2026. FAQ says InitML was acquired by Stability in February 2023 and later sold to Jasper.ai in February 2024. The page lists Text to image, Remove background, Cleanup, Uncrop, Image upscaler, and Relight. It does not print SDXL 0.9, 400 images per day, Imagine, or Enhance. Pricing and the announcement's https://clipdrop.co/stable-diffusion URL were not opened."
+    },
+    {
+      "url": "https://github.com/Stability-AI/generative-models",
+      "final_url": "https://github.com/Stability-AI/generative-models",
+      "role": "Stability AI GitHub repository linked from the watch-page description and the announcement",
+      "http_status": 200,
+      "capture_path": "captures/github-generative-models.md",
+      "sha256": "d8dd02c89e511c75560e38f29bf636255cb4ce625f988fc69669f1cea692c5e2",
+      "capture_note": "Current README, not a 2023-06-30 snapshot. News includes later 2023-2025 video and 4D releases. The June 22, 2023 note remains: SDXL-base-0.9 and SDXL-refiner-0.9 for research purposes, Hugging Face access by application, full release planned for July. LICENSE-SDXL0.9 and the Hugging Face cards were not opened."
+    },
+    {
+      "url": "https://www.midjourney.com/",
+      "final_url": "https://www.midjourney.com/home",
+      "role": "official Midjourney homepage named by the research objective; not linked in the description",
+      "http_status": 200,
+      "capture_path": "captures/midjourney.md",
+      "sha256": "3d607cd18c2a82684177f85ae148db0fe20a925b8f94720d64a3a4ca42ac925c",
+      "capture_note": "Requested https://www.midjourney.com/. Final url is https://www.midjourney.com/home. Canonical URL is https://www.midjourney.com/. The current page is an About / Projects homepage with Sign up and Log in. It does not state a free trial, a paid plan, or that Midjourney cannot be tested for free. JSON-LD legalName is Midjourney, Inc. foundingDate 2021, founder David Holz."
+    }
+  ],
+  "firecrawl_opens": 5,
+  "not_opened": [
+    "https://clipdrop.co/stable-diffusion",
+    "https://clipdrop.co/pricing",
+    "https://clipdrop.co/relight",
+    "https://dreamstudio.ai/",
+    "https://platform.stability.ai/",
+    "https://huggingface.co/stabilityai/stable-diffusion-xl-base-0.9",
+    "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-0.9",
+    "https://github.com/Stability-AI/generative-models/blob/main/model_licenses/LICENSE-SDXL0.9",
+    "https://stability.ai/blog/stable-diffusion-xl-beta-available-for-api-customers-and-dreamstudio-users",
+    "https://docs.midjourney.com/hc/en-us"
+  ],
+  "opens_not_taken_note": "The fifth open went to the Midjourney homepage because the free-trial claim had no opened page. DreamStudio, the Stability API, Clipdrop pricing, the Clipdrop Stable Diffusion page, Hugging Face 0.9 cards, and the SDXL 0.9 license file were not opened.",
+  "canonical_urls_file": "entities.context.json",
+  "claim_support": {
+    "supports": [
+      "c4",
+      "c5",
+      "c7",
+      "c14",
+      "c15",
+      "c16",
+      "c17",
+      "c18",
+      "c20",
+      "c23",
+      "c24",
+      "c25",
+      "c49",
+      "c53"
+    ],
+    "supports_note": "c4: the opened announcement first paragraph is Today, Stability AI announces SDXL 0.9. The heading is Stability AI launches SDXL 0.9: A Leap Forward in AI Image Generation. c5: the post says the beta was released in April, names April 13, and says 0.9 produces massively improved image and composition detail. c7 and c20: the post says SDXL 0.9 can run on a modern consumer GPU and lists Windows 10 or 11 or Linux, 16GB RAM, Nvidia GeForce RTX 20, and a minimum of 8GB VRAM. c14: the post names image-to-image, inpainting, and outpainting. c15 and c16: 3.5B base, 6.6B ensemble pipeline, beta 3.1B single model. c17: two CLIP models, one of the largest OpenCLIP models, OpenCLIP ViT-G/14, and 1024x1024. The GitHub June 22 note names OpenCLIP-ViT/G and CLIP-ViT/L and 1024^2. c18: a research blog will be released shortly. c23: research purposes only during a limited period before general open release. The post also says a non-commercial, research-only license. c24: code on GitHub, and the June 22 README note releases the 0.9 models for research. c25: full open release of SDXL 1.0 targeted for mid-July, timing TBC. c49: those spoken announcement figures match the opened post. c53 is settled by the watch page: published_on 2023-06-30.",
+    "contradicts_or_differs": [
+      "c6",
+      "c10",
+      "c11",
+      "c13",
+      "c22",
+      "c26",
+      "c44",
+      "c48"
+    ],
+    "contradicts_note": "c6 and c44 and c48: he calls the model open source and completely free. The announcement says SDXL 0.9 is provided for research purposes only during a limited period, under a non-commercial research-only license, with Hugging Face access by application. The GitHub README says the 0.9 weights are subject to a research license and that the later 1.0 weights use CreativeML Open RAIL++-M. The watch-page description also calls the model free, nearly unlimited, and completely open-source. c10, c11, and c13: the announcement wolf prompt is chilly nature documentary film photography, and the coffee prompt is pastel chilly dawn beach. The caption spellings Chile and chili are not the announcement spellings. c22: the announcement says Clipdrop access today on June 22, 2023, and that Stability AI API and DreamStudio customers will be able to access the model this Monday, 26th June. published_on is 2023-06-30, so three days earlier is 2023-06-27, not 2023-06-26. DreamStudio and the API pages were not opened. c26: official names on the opened pages are SDXL 0.9, SDXL-base-0.9, and SDXL-refiner-0.9. The pages do not print stability XL 0.9.",
+    "leaves_open": [
+      "c12",
+      "c21",
+      "c27",
+      "c28",
+      "c29",
+      "c30",
+      "c31",
+      "c38",
+      "c40",
+      "c46",
+      "c50",
+      "c51",
+      "c52"
+    ],
+    "leaves_open_note": "c12 and c52: no opened page scores hands or image quality against Midjourney. c21: the announcement does not call the RTX 20 card mid-range or say 8GB VRAM is a modern-game minimum. c27: the current Clipdrop homepage does not show the anime, skeleton, hyper-realism, or tilt-shift examples. c28, c29, c46, and c50: the current Clipdrop homepage does not state that SDXL generation is free or that the cap is 400 images per day. The FAQ says background removal and Cleanup downloads are free. The current Midjourney homepage does not state whether a free test existed on 2023-06-30. c30 and c38: the current Clipdrop homepage lists Remove background, Cleanup, Relight, Image upscaler, and Uncrop. It does not list Imagine or Enhance, and it is not a 2023 snapshot. c31: no Midjourney prompt gallery was opened. c40: the 400-per-day cap is not on an opened page. c51: the announcement gives June 26 for API and DreamStudio access; whether customers actually received the model that day, and whether that was three days before recording, is not shown on an opened DreamStudio or API page."
+  },
+  "page_statements": {
+    "watch": "Title matches the order file. Channel is Matthew Berman. published_on is 2023-06-30. Description links the Squarespace SDXL 0.9 blog, the generative-models GitHub repo, and clipdrop.co, and calls SDXL 0.9 free, nearly unlimited, and completely open-source.",
+    "stability_sdxl_09": "June 22, 2023 post by Joshua Lopez. Announces SDXL 0.9 after an April beta. States 3.5B base, 6.6B ensemble, beta 3.1B, two CLIP models including OpenCLIP ViT-G/14, 1024x1024, RTX 20 and 8GB VRAM, Clipdrop access that day, API and DreamStudio access Monday 26 June, research-only limited period, GitHub code, and SDXL 1.0 targeted for mid-July, timing TBC. License line is non-commercial, research-only.",
+    "clipdrop": "Current Clipdrop homepage lists Relight, Cleanup, Remove background, Image upscaler, Uncrop, and Text to image. It does not print SDXL 0.9 or 400 images per day. FAQ says some tools are free. Footer is Copyright 2026.",
+    "github_generative_models": "June 22, 2023 note releases SDXL-base-0.9 and SDXL-refiner-0.9 for research purposes, with Hugging Face application access and a planned July full release. Later July 26, 2023 note releases SDXL 1.0 under CreativeML Open RAIL++-M. 0.9 weights remain under a research license on this retrieval.",
+    "midjourney": "Current homepage is an About page with Sign up and Log in. It does not state a free-trial policy or a 2023 access rule."
+  },
+  "spoken_figures": {
+    "april_beta": "Announcement supports April, and names April 13.",
+    "parameters_3_5B_6_6B_3_1B": "Announcement supports 3.5B base, 6.6B ensemble pipeline, and beta 3.1B single model.",
+    "two_clip_models": "Announcement supports two CLIP models and OpenCLIP ViT-G/14. GitHub names OpenCLIP-ViT/G and CLIP-ViT/L.",
+    "resolution_1024": "Announcement supports 1024x1024. GitHub says 1024^2.",
+    "gpu_rtx20_8gb_16gb_ram": "Announcement supports Windows 10 or 11 or Linux, 16GB RAM, Nvidia GeForce RTX 20 equivalent or higher, and minimum 8GB VRAM. It also allows a compatible AMD card with 16GB VRAM on Linux.",
+    "research_only_window": "Announcement and GitHub support research-only access for 0.9.",
+    "mid_july_1_0_target": "Announcement supports a mid-July SDXL 1.0 target, timing TBC. GitHub later dates the 1.0 release July 26, 2023, after this video.",
+    "clipdrop_free_400_per_day": "Not stated on the opened Clipdrop homepage or the announcement.",
+    "dreamstudio_api_three_days_ago": "Announcement schedules API and DreamStudio access for Monday 26 June 2023. Three days before published_on 2023-06-30 is 2023-06-27. DreamStudio itself was not opened.",
+    "github_research_preview": "GitHub June 22 note supports a research-purpose 0.9 release with gated Hugging Face access, not a general open release.",
+    "midjourney_no_free_test": "Not stated on the opened Midjourney homepage."
+  },
+  "unsettled": [
+    "Whether Clipdrop offered SDXL 0.9 for free at 400 images per day on 2023-06-30.",
+    "Whether Midjourney could be tested for free on 2023-06-30.",
+    "Whether DreamStudio or Stability API customers actually received SDXL 0.9 on 2023-06-26, and whether that was three days before recording.",
+    "Clipdrop pricing, the Clipdrop Stable Diffusion page, DreamStudio, the Stability API, Hugging Face 0.9 cards, and LICENSE-SDXL0.9, because those pages were not opened.",
+    "Whether the compared Clipdrop and Midjourney images are equal in quality.",
+    "Harry Clark versus Harry Clarke, because no opened page names that prompt."
+  ],
+  "transcript_text_pasted": false
+}
