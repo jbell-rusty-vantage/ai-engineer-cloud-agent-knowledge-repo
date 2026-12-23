@@ -1,0 +1,225 @@
+{
+  "video_id": "418t26CVz-w",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "category_code": "inference_model_systems",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T21:40:30Z",
+  "question": "What do opened sources establish about the on-device inference claims in 418t26CVz-w: cloud round trips versus local computation, the three device axes of space, time, and energy, a 60 Hz frame window of 16 units, jank when planning misses that window, NPUs, and a constraint graph that penalizes time overruns more than the other axes?",
+  "scout_path": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/inference_model_systems/scout.json",
+  "scout_sha256": "32a3fb4c49c2ee7173441e52262068d3e8da995c00551ac4dacdccc2eb6c0469",
+  "https_response_path": null,
+  "https_response_sha256": null,
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 21 direction queries. HTTPS search was not called by this scout. Remaining unsent queries were not sent after the plan-limit stop. No URL was invented. Packet leads were not fetched.",
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 21,
+  "scout_sent_query_count": 21,
+  "scout_unsent_query_count": 4,
+  "url_returned": false,
+  "url_fetched": false,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "locators": [],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": false,
+  "captures_dir": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/inference_model_systems/captures/",
+  "division": "heard The New York Times",
+  "division_note": "The talk is about heard The New York Times. The recording never says NYT Games. No searched page settled a Games division. NYT Games is not automatically The New York Times parent. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "heard_the_new_york_times_not_equated_to_printed_nyt_games": "Heard The New York Times was kept as the employer string. Printed NYT Games was not used as this company. No scout URL was available, so no captured page equated heard The New York Times to printed NYT Games or to earlier catalog cell Nyt. NYT Games is not automatically The New York Times parent.",
+    "heard_arc_agi_score_not_equated_to_arc_agi": "Heard Arc AGI score was kept as the recording spelling. ARC-AGI, ARC-AGI-3, and catalog row 3XmFPwjG8pg were not substituted. No scout URL was available, so no captured page equated heard Arc AGI score to ARC-AGI.",
+    "packet_16_millisecond_not_treated_as_opened_source": "The recording's time claim is a 60 Hz frame window of 16 units. Packet 16-millisecond wording was not treated as an opened source. No scout URL was available.",
+    "division": "The talk is about heard The New York Times. The recording never says NYT Games. No searched page settled a Games division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft.",
+    "packet_urls_not_evidence": "Packet URLs, including https://www.nytimes.com/, https://www.nytco.com/about-us, and https://www.nytco.com/games, were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. Scout.json was the extractor input."
+  },
+  "packet_leads_not_opened": [
+    "https://www.nytimes.com/",
+    "https://www.nytco.com/about-us",
+    "https://www.nytco.com/games",
+    "https://www.youtube.com/watch?v=418t26CVz-w"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.nytimes.com/",
+      "reason": "Unconfirmed packet lead. Scout listed packet nytimes.com as a lead only. Tavily did not return it. shortlisted false. Packet leads are not scout-returned URLs. Not fetched."
+    },
+    {
+      "url": "https://www.nytco.com/about-us",
+      "reason": "Unconfirmed packet lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.nytco.com/games",
+      "reason": "Unconfirmed packet NYT Games lead. Scout did not shortlist this URL. Heard The New York Times was not equated to printed NYT Games. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=418t26CVz-w",
+      "reason": "Scout did not shortlist this URL. YouTube was not fetched. Not invented as a shortlist URL."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "on-device mobile inference NPU GitHub",
+        "The New York Times on-device GitHub",
+        "agentic Space Invaders GitHub"
+      ],
+      "unsent_queries": [
+        "Arc AGI score GitHub"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json queries hunt repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Repository hunt sent Tavily queries \"on-device mobile inference NPU GitHub\", \"The New York Times on-device GitHub\", and \"agentic Space Invaders GitHub\" with include_domains github.com. Every query returned HTTP 432 and no URL. Heard Arc AGI score repository query was not sent after repeated HTTP 432. ARC-AGI was not substituted. Intake records that the recording names no GitHub owner or repository path. Heard The New York Times was not equated to printed NYT Games. No owner/repo, commit, or tag was returned. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "paper_hunt": "not_found",
+      "queries": [
+        "on-device inference mobile NPU arxiv",
+        "Arc AGI score arxiv",
+        "on-device inference frame budget arxiv"
+      ],
+      "unsent_queries": [
+        "The New York Times arxiv on-device"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json queries hunt paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Paper hunt sent Tavily queries \"on-device inference mobile NPU arxiv\", \"Arc AGI score arxiv\", and \"on-device inference frame budget arxiv\" with include_domains arxiv.org. Every query returned HTTP 432 and no URL. Heard The New York Times paper query was not sent after repeated HTTP 432. Heard Arc AGI score was not equated to ARC-AGI. No arXiv abs URL was returned. No abstract page was fetched. No PDF was saved. No method section was read. Intake records that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "The New York Times on-device inference mobile games",
+        "on-device inference mobile case study NPU"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Case-study hunt sent Tavily queries \"The New York Times on-device inference mobile games\" and \"on-device inference mobile case study NPU\". Both returned HTTP 432 and no URL. Entity o-nyt-heard is the heard employer. Printed NYT Games was not searched as this company. Packet nytimes.com and nytco.com pages remain leads. No named deployment URL was returned. No case-study page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "agentic Space Invaders on-device local inference",
+        "418t26CVz-w",
+        "Local Agentic Theory For Mobile Games",
+        "Space Invaders agent perceive predict decide act on-device"
+      ],
+      "unsent_queries": [
+        "youtube 418t26CVz-w Local Agentic Theory For Mobile Games"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Demonstration hunt sent Tavily queries \"agentic Space Invaders on-device local inference\", \"418t26CVz-w\", \"Local Agentic Theory For Mobile Games\", and \"Space Invaders agent perceive predict decide act on-device\". Every query returned HTTP 432 and no URL. The talk-page hunt combining video id and printed title was not sent after repeated HTTP 432. Entity c-space-invaders-agent is the spoken demonstration. The YouTube page was not on the shortlist and was not fetched. No notebook, repo walk-through, or talk-page URL was returned."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries_sent": [
+        "on-device inference local computation versus cloud round trip mobile",
+        "mobile on-device inference NPU",
+        "60 Hz frame window 16 ms planning jank on-device",
+        "on-device agent space time energy constraint graph",
+        "Arc AGI score on-device game decisions",
+        "frame-budget planning on-device inference mobile",
+        "local versus cloud inference latency mobile",
+        "constraint graph penalize time overrun on-device",
+        "NPU on-device LLM inference documentation"
+      ],
+      "queries_unsent": [
+        "jank when planning misses 60 Hz frame window"
+      ],
+      "http_status": 432,
+      "https_http_status": null,
+      "urls": [],
+      "locator": "scout.json queries hunt docs; MCP HTTP 432; HTTPS not called; shortlist []; urls []; no scout URL was available",
+      "reason": "Official-docs and primary-source hunt sent Tavily queries covering cloud round trips versus local computation, NPUs, the 60 Hz frame window, space-time-energy axes, frame-budget planning, local versus cloud latency, the constraint graph time-overrun penalty, heard Arc AGI score, and NPU on-device LLM inference documentation. Every sent query returned HTTP 432 and no URL. The jank query was not sent after repeated HTTP 432. Heard Arc AGI score was not equated to ARC-AGI. Packet 16-millisecond wording was not treated as an opened source. No NPU, inference-engine, or frame-budget docs URL was returned. No official docs page was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for 418t26CVz-w was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://www.nytimes.com/, https://www.nytco.com/about-us, and https://www.nytco.com/games, stayed leads. None was opened.",
+    "agent_orchestration": "This direction is inference_model_systems. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": null,
+    "https_fallback": "not called",
+    "https_response_path": null,
+    "cli": "not invoked; tvly was not on PATH; MCP was connected",
+    "query_count": 21,
+    "mcp_attempt_count": 21,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Packet URLs named in scout.json, including https://www.nytimes.com/, https://www.nytco.com/about-us, and https://www.nytco.com/games, were leads only and were not fetched. Heard The New York Times stays separate from printed NYT Games. Heard Arc AGI score stays separate from ARC-AGI. No page was opened that could equate them. The August packet is a lead and is not evidence. No capture markdown was written. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

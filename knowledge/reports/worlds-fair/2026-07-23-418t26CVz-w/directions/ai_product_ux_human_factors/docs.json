@@ -1,0 +1,146 @@
+{
+  "video_id": "418t26CVz-w",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "category_code": "ai_product_ux_human_factors",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T21:41:23Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "packages_named_note": "captures.json captures is []. capture_count is 0. fetched is []. urls_fetched is []. locators is []. No captured page named a package, library, or SDK. WCAG 2.2 and WCAG 3.0 are accessibility standards, not software packages. They were not treated as captured packages.",
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "setup": "insufficient",
+  "configuration": "insufficient",
+  "code": "insufficient",
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "Context7 was not called because no captured package exists. MCP quota was not checked. The HTTPS API was not called. The key was not printed.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package, library, or SDK. This direction's captures.json records capture_count 0, captures [], fetched [], urls_fetched [], locators [], pages_opened false, pages_captured false, scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL, opened no packet URL, opened no guessed W3C URL, and wrote no capture markdown. Intake entities.json absent_kinds.library says the recording names no software library or package. WCAG 2.2 and WCAG 3.0 are standards, not software packages. Question strings, scout queries, packet leads, heard product names, and intake entity names were not treated as captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "tavily_http_status": 432,
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "WCAG 2.2",
+      "where": "captures.json question; captures.json entity_ids s-wcag-22-heard; captures.json name_separation.heard_wcag_22_not_given_a_w3c_url; scout.json queries WCAG 2.2 W3C Web Content Accessibility Guidelines and WCAG 2.2 perceivable operable understandable robust; intake/entities.json s-wcag-22-heard",
+      "why": "Heard accessibility standard. A standard is not a software package, library, or SDK. Intake records kind protocol. The recording never says W3C. No capture named a WCAG package. Guessed W3C URLs were not added. Not queried."
+    },
+    {
+      "name": "WCAG 3.0",
+      "where": "captures.json question; captures.json entity_ids s-wcag-30-heard; captures.json name_separation.heard_wcag_30_not_given_a_w3c_url; scout.json queries WCAG 3.0 W3C draft Web Content Accessibility Guidelines and WCAG 3.0 bronze silver gold scoring draft; intake/entities.json s-wcag-30-heard",
+      "why": "Heard draft accessibility standard. A standard is not a software package, library, or SDK. Intake records kind protocol. Bronze, silver, and gold scoring is a heard standard claim, not a package name. No capture named a WCAG package. Guessed W3C URLs were not added. Not queried."
+    },
+    {
+      "name": "W3C",
+      "where": "captures.json name_separation.heard_wcag_22_not_given_a_w3c_url; captures.json hunts.official_docs queries WCAG 2.2 site:w3.org and W3C Understanding WCAG 2.2; captures.json guessed_urls_not_added",
+      "why": "Organization string used in scout official-docs queries. The recording never says W3C. An organization name is not a package. Guessed W3C URLs were not added. Not queried."
+    },
+    {
+      "name": "mini crosswords",
+      "where": "captures.json question; captures.json entity_ids pr-mini-crosswords-heard; captures.json name_separation.heard_mini_crosswords_not_equated_to_packet_mini_crossword; scout.json queries mini crosswords accessibility WCAG mobile",
+      "why": "Heard product string. A product name is not a package, library, or SDK. Heard mini crosswords was not equated to packet Mini Crossword. No capture named a package. Not queried."
+    },
+    {
+      "name": "Mini Crossword",
+      "where": "captures.json question; captures.json name_separation.heard_mini_crosswords_not_equated_to_packet_mini_crossword; scout.json queries Mini Crossword NYT Games accessibility",
+      "why": "Packet product string kept separate from heard mini crosswords. Packet names are not captures. A product name is not a package. Not queried."
+    },
+    {
+      "name": "Joanne",
+      "where": "captures.json entity_ids p-joanne-heard; captures.json name_separation.heard_joanne_not_equated_to_printed_joanne_song; scout.json queries AI Engineer World's Fair Local Agentic Theory For Mobile Games Joanne accessibility",
+      "why": "Heard person string. A person name is not a package, library, or SDK. Heard Joanne was not equated to printed Joanne Song. Not queried."
+    },
+    {
+      "name": "Joanne Song",
+      "where": "captures.json name_separation.heard_joanne_not_equated_to_printed_joanne_song; intake/entities.json p-joanne-song-printed",
+      "why": "Printed catalog and packet string kept separate from heard Joanne. A person name is not a package. Not queried."
+    },
+    {
+      "name": "The New York Times",
+      "where": "captures.json division; captures.json division_note; intake/entities.json o-nyt-heard",
+      "why": "Heard employer string. An organization name is not a package, library, or SDK. Heard The New York Times was not equated to printed NYT Games. NYT Games is not automatically The New York Times parent. Not queried."
+    },
+    {
+      "name": "NYT Games",
+      "where": "captures.json division_note; captures.json not_opened https://www.nytco.com/games; scout.json queries Mini Crossword NYT Games accessibility",
+      "why": "Printed packet string. The recording never says NYT Games. NYT Games is not automatically The New York Times parent. An organization name is not a package. Packet URL was not opened. Not queried."
+    },
+    {
+      "name": "keyboard focus trap",
+      "where": "captures.json question; captures.json entity_ids c-focus-trap; scout.json queries keyboard focus trap accessibility github demonstration and keyboard focus trap exit route WCAG dialogue",
+      "why": "Heard demonstration description. A UI behavior is not a package, library, or SDK. No capture named a focus-trap package. Not queried."
+    },
+    {
+      "name": "live layout auditor",
+      "where": "captures.json question; captures.json entity_ids c-layout-auditor; scout.json queries layout auditor resize controls accessibility github and live layout auditor dynamically resizes controls accessibility",
+      "why": "Heard demonstration description. A UI auditor description is not a package, library, or SDK. No capture named a layout-auditor package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries WCAG 2.2 WCAG 3.0 accessibility github repository",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.nytimes.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead. Scout listed packet URLs as leads only. Tavily did not return this URL. Not fetched. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.nytco.com/about-us",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead. Scout did not shortlist this URL. Not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.nytco.com/games",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead for printed NYT Games. The recording never says NYT Games. Scout did not shortlist this URL. Not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "name_separation": {
+    "heard_joanne_not_equated_to_printed_joanne_song": "Heard Joanne was not equated to printed Joanne Song. Context7 was not used to equate them.",
+    "heard_mini_crosswords_not_equated_to_packet_mini_crossword": "Heard mini crosswords was not equated to packet Mini Crossword. Context7 was not used to equate them.",
+    "heard_wcag_22_not_given_a_w3c_url": "Heard WCAG 2.2 was not given a W3C URL. WCAG 2.2 is a standard, not a software package. Context7 was not queried for WCAG.",
+    "heard_wcag_30_not_given_a_w3c_url": "Heard WCAG 3.0 bronze, silver, and gold was not given a W3C URL. WCAG 3.0 is a standard, not a software package. Context7 was not queried for WCAG.",
+    "heard_the_new_york_times_not_equated_to_nyt_games": "Heard The New York Times was not equated to printed NYT Games. NYT Games is not automatically The New York Times parent. Context7 was not used to equate them.",
+    "packet_urls_are_leads": "Packet URLs were leads only. They were not opened and were not treated as named packages."
+  },
+  "captures_checked": [
+    "directions/ai_product_ux_human_factors/captures.json",
+    "directions/ai_product_ux_human_factors/scout.json",
+    "directions/ai_product_ux_human_factors/sources.jsonl",
+    "directions/ai_product_ux_human_factors/claims.jsonl",
+    "directions/ai_product_ux_human_factors/findings.jsonl",
+    "directions/ai_product_ux_human_factors/snippets.jsonl",
+    "directions/ai_product_ux_human_factors/demos.jsonl",
+    "intake/entities.json",
+    "directions.json"
+  ],
+  "claims_read": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "sources_read": ["s1", "s2"],
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "note": "captures.json captures is empty, urls_fetched is empty, fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. WCAG 2.2 and WCAG 3.0 are standards, not software packages. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard Joanne was kept separate from printed Joanne Song. Heard mini crosswords was kept separate from packet Mini Crossword. Guessed W3C URLs were not added. Packet URLs were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

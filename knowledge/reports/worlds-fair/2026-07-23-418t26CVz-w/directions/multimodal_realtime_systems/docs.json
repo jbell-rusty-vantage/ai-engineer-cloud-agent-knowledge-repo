@@ -1,0 +1,140 @@
+{
+  "video_id": "418t26CVz-w",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "category_code": "multimodal_realtime_systems",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T21:41:00Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. captures.json captures is []. capture_count is 0. pages_captured is false. fetched is []. urls_fetched is []. locators is []. owner_repo is null. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. sources.jsonl records only the failed scout search. claims.jsonl c1 through c6 are insufficient. snippets.jsonl and demos.jsonl are empty. No captured page named a package, library, or SDK. Intake entities.json absent_kinds.library says the recording names no software library or package, and that convolutional gaze estimation is heard as a technique, not as a named library. captures.json name_separation.no_paper_repo_or_product_url_invented records that the recording names no gaze-estimation library or handwriting SDK. Question strings, scout queries, packet leads, heard product names, and intake entity names were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "tavily_http_status": 432,
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Google Seema",
+      "where": "captures.json question; captures.json name_separation.heard_google_seema_not_equated_to_sima; scout.json entity_ids m-google-seema-heard; scout.json hunts.case_study; intake/entities.json m-google-seema-heard",
+      "why": "Heard model or agentic-framework string. Heard Google Seema was not equated to SIMA, Google DeepMind, or a settled Google product page. DeepMind is not Google. No capture named a Google Seema package, library, or SDK. Not queried."
+    },
+    {
+      "name": "SIMA",
+      "where": "captures.json name_separation.heard_google_seema_not_equated_to_sima; scout.json do_not_equate; claims.jsonl c5",
+      "why": "SIMA was not searched as an equivalent of heard Google Seema. No capture named SIMA as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Agentic Space Invaders",
+      "where": "captures.json question; captures.json name_separation.heard_space_invaders_and_layout_auditor_not_rewritten_from_packet; scout.json entity_ids c-space-invaders-agent; intake/entities.json c-space-invaders-agent and pr-space-invaders-heard",
+      "why": "Heard spoken demonstration. Packet on-device agentic Space Invaders player was not used to rewrite the heard string. No repository or product URL is named. A game or demonstration name is not a captured package. Not queried."
+    },
+    {
+      "name": "live layout auditor",
+      "where": "captures.json question; captures.json name_separation.heard_space_invaders_and_layout_auditor_not_rewritten_from_packet; scout.json entity_ids c-layout-auditor; intake/entities.json c-layout-auditor",
+      "why": "Heard spoken demonstration. Packet live layout auditor that dynamically resizes controls was not used to rewrite the heard string. No capture named a layout-auditor package, library, or SDK. Not queried."
+    },
+    {
+      "name": "The New York Times",
+      "where": "captures.json division; captures.json name_separation.heard_new_york_times_not_equated_to_printed_nyt_games; scout.json hunts.case_study; intake/entities.json o-nyt-heard",
+      "why": "Heard employer string. Heard The New York Times was not equated to printed NYT Games. NYT Games is not automatically The New York Times parent. An organization name is not a captured package. Not queried."
+    },
+    {
+      "name": "NYT Games",
+      "where": "captures.json division_note; captures.json name_separation.heard_new_york_times_not_equated_to_printed_nyt_games; captures.json packet_leads_not_opened https://www.nytco.com/games; intake/entities.json o-nyt-games-printed",
+      "why": "Printed packet and earlier-catalog-title string. The recording never says NYT Games. Packet URL https://www.nytco.com/games was not opened. A packet organization string is not a captured package. Not queried."
+    },
+    {
+      "name": "gaze estimation",
+      "where": "captures.json question; scout.json hunts.demonstration and hunts.repository; intake/entities.json absent_kinds.library",
+      "why": "Heard technique. Intake records that convolutional gaze estimation is heard as a technique, not as a named library. captures.json records that the recording names no gaze-estimation library. No capture named a gaze-estimation package or SDK. Not queried."
+    },
+    {
+      "name": "convolutional net",
+      "where": "captures.json question; scout.json hunts.demonstration convolutional net gaze data agent behavior",
+      "why": "Heard technique that can turn gaze data into agent behavior. A technique name is not a captured package, library, or SDK. Not queried."
+    },
+    {
+      "name": "handwriting",
+      "where": "captures.json question; scout.json hunts.demonstration on-device models handwriting; captures.json name_separation.no_paper_repo_or_product_url_invented",
+      "why": "Heard on-device input. captures.json records that the recording names no handwriting SDK. No capture named a handwriting package, library, or SDK. Not queried."
+    },
+    {
+      "name": "shaky taps",
+      "where": "captures.json question; scout.json hunts.demonstration on-device models shaky taps",
+      "why": "Heard on-device input. No capture named a package, library, or SDK for shaky taps. Not queried."
+    },
+    {
+      "name": "16-unit frame at 60 Hz",
+      "where": "captures.json question; captures.json name_separation.heard_16_unit_frame_not_equated_to_packet_16_millisecond; scout.json hunts.demonstration",
+      "why": "Heard realtime time claim. Packet 16-millisecond wording was searched separately and was not treated as an opened source. A frame-budget claim is not a captured package. Not queried."
+    },
+    {
+      "name": "16 millisecond frame budget",
+      "where": "captures.json name_separation.heard_16_unit_frame_not_equated_to_packet_16_millisecond; scout.json hunts.demonstration 16 millisecond frame budget 60 Hz mobile planning",
+      "why": "Packet restatement. Kept separate from heard 16-unit frame at 60 Hz. Packet wording was not used as a captured package. Not queried."
+    },
+    {
+      "name": "Local Agentic Theory For Mobile Games",
+      "where": "scout.json hunts.demonstration Local Agentic Theory For Mobile Games; captures.json hunts.demonstration",
+      "why": "Printed catalog title string. A talk title is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.nytimes.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead. Scout did not shortlist this URL. Not opened. A packet homepage URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.nytco.com/about-us",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead. Scout did not shortlist this URL. Not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.nytco.com/games",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead. Printed NYT Games was not equated to heard The New York Times. Not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/multimodal_realtime_systems/captures.json",
+    "directions/multimodal_realtime_systems/sources.jsonl",
+    "directions/multimodal_realtime_systems/claims.jsonl",
+    "directions/multimodal_realtime_systems/findings.jsonl",
+    "directions/multimodal_realtime_systems/snippets.jsonl",
+    "directions/multimodal_realtime_systems/demos.jsonl",
+    "directions/multimodal_realtime_systems/scout.json",
+    "intake/entities.json"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6"],
+  "sources_checked": ["s1"],
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "packet_used_as_evidence": false,
+  "note": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Google Seema was kept separate from SIMA. Heard The New York Times was not equated to printed NYT Games. Heard 16-unit frame at 60 Hz stays separate from packet 16-millisecond wording. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

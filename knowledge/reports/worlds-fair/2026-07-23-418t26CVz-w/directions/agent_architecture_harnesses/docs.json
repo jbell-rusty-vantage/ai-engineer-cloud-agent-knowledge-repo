@@ -1,0 +1,138 @@
+{
+  "video_id": "418t26CVz-w",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T21:41:25Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], page_opened false, page_captured false, and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md, captures/strategy.md, captures/framework.md, and captures/tools.md are insufficient notes with url null. orchestration.framework.named_framework is null. Intake entities.json absent_kinds.library says the recording names no software library or package. Finite state machines, reinforcement learning, in-context learning, constraint satisfaction, backtracking, and convolutional gaze estimation are heard as techniques, not as named libraries. Scout query strings, packet leads, the direction question, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "local agentic framework",
+      "where": "captures.json orchestration.framework; captures/framework.md; scout.json query local agentic framework mobile games on-device; scout.json note Intake records that the recording names a local agentic framework they worked on and names no installable library; intake/entities.json c-space-invaders-agent",
+      "why": "Heard unnamed framework string. orchestration.framework.named_framework is null. No capture named an installable library. A heard local agentic framework is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Google Seema",
+      "where": "captures.json name_separation.heard_google_seema_not_equated_to_sima; captures.json orchestration.framework related query Google Seema agentic framework; captures/framework.md; scout.json queries Google Seema and Google Seema agentic framework; intake/entities.json m-google-seema-heard",
+      "why": "Heard model or agentic-framework string. Heard Google Seema was not equated to SIMA. No opened page named Google Seema as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "SIMA",
+      "where": "captures.json name_separation.heard_google_seema_not_equated_to_sima; captures/framework.md; scout.json query Google SIMA",
+      "why": "Separate search string kept apart from heard Google Seema. Packet Google SIMA was not used as a heard string. No captured page equates them. A separate search string is not a captured package. Not queried."
+    },
+    {
+      "name": "AlphaGo",
+      "where": "captures.json hunts.paper; captures.json name_separation.alphago_alphazero_efficientzero_kept_as_heard_model_names; scout.json queries AlphaGo Mastering the game of Go arxiv, AlphaGo arxiv, and AlphaGo GitHub repository; intake/entities.json m-alphago-heard",
+      "why": "Heard model name. Intake records AlphaGo as a model. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "AlphaZero",
+      "where": "captures.json hunts.paper; captures.json hunts.repository related query AlphaZero GitHub repository; captures.json name_separation.alphago_alphazero_efficientzero_kept_as_heard_model_names; scout.json queries AlphaZero Mastering Chess and Shogi by Self-Play arxiv, AlphaZero arxiv, and AlphaZero GitHub repository; intake/entities.json m-alphazero-heard",
+      "why": "Heard model name. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "EfficientZero",
+      "where": "captures.json hunts.repository query EfficientZero GitHub repository; captures.json hunts.paper; captures.json name_separation.alphago_alphazero_efficientzero_kept_as_heard_model_names; scout.json queries EfficientZero GitHub repository, EfficientZero Mastering Atari Games with Limited Data arxiv, and EfficientZero arxiv; intake/entities.json m-efficientzero-heard",
+      "why": "Heard model name. Packet technologies print EfficientZero. A model name and a scout repository query are not a captured package. Not queried."
+    },
+    {
+      "name": "EfficientZero V2",
+      "where": "captures.json hunts.repository related query EfficientZero V2 GitHub repository; captures.json hunts.paper; captures.json name_separation.alphago_alphazero_efficientzero_kept_as_heard_model_names; scout.json queries EfficientZero V2 GitHub repository, EfficientZero V2 Mastering Discrete and Continuous Control arxiv, and EfficientZero V2 arxiv; intake/entities.json m-efficientzero-v2-heard",
+      "why": "Heard model name. Packet technologies print EfficientZero and do not print EfficientZero V2. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Space Invaders",
+      "where": "captures.json hunts.demonstration; captures.json hunts.repository related query on-device agentic Space Invaders GitHub; scout.json queries agentic Space Invaders perceive predict decide act, on-device agentic Space Invaders GitHub, Space Invaders on-device agent demonstration, and Space Invaders; intake/entities.json pr-space-invaders-heard",
+      "why": "Heard game used for the on-device agent demonstration. A game name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "mini crosswords",
+      "where": "captures.json name_separation.heard_mini_crosswords_not_equated_to_packet_mini_crossword; captures.json hunts.demonstration related query mini crosswords constraint satisfaction agent backtracking; scout.json queries mini crosswords constraint satisfaction agent backtracking and mini crosswords satisfaction graph backtracks demonstration; intake/entities.json pr-mini-crosswords-heard",
+      "why": "Heard puzzle name. Heard mini crosswords was not equated to packet Mini Crossword. A puzzle name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Mini Crossword",
+      "where": "captures.json name_separation.heard_mini_crosswords_not_equated_to_packet_mini_crossword; scout.json queries Mini Crossword constraint satisfaction agent and Mini Crossword",
+      "why": "Printed packet string kept separate from heard mini crosswords. A packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "The New York Times",
+      "where": "captures.json company; captures.json name_separation.heard_the_new_york_times_not_equated_to_nyt_games; captures/strategy.md; captures/framework.md; captures/tools.md; scout.json company; intake/entities.json o-nyt-heard",
+      "why": "Heard employer string. An organization name is not a package named by a capture. Heard The New York Times was not equated to printed NYT Games. NYT Games is not automatically The New York Times parent. Not queried."
+    },
+    {
+      "name": "NYT Games",
+      "where": "captures.json printed_nyt_games; captures.json name_separation.heard_the_new_york_times_not_equated_to_nyt_games; captures.json hunts.case_study related query NYT Games on-device agents; captures.json orchestration.framework related query NYT Games local agentic framework; scout.json queries NYT Games on-device agents and NYT Games local agentic framework; intake/entities.json o-nyt-games-printed",
+      "why": "Printed packet and earlier-catalog-title string. The recording never says NYT Games. A printed organization spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "reinforcement learning, in-context learning, constraint satisfaction, backtracking",
+      "where": "captures.json question; captures.json hunts.demonstration; intake/entities.json absent_kinds.library",
+      "why": "Intake records these as heard techniques, not as named libraries. This direction's captures did not name them as packages. Not queried."
+    },
+    {
+      "name": "https://www.nytimes.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json name_separation.packet_urls_not_evidence",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://www.nytco.com/about-us",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.nytco.com/games",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/scout.json",
+    "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], capture_count is 0, fetched is empty, and page_opened is false. The scout shortlist is empty after Tavily HTTP 432. Capture files are insufficient notes with url null. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No framework was invented. Heard Google Seema was not equated to SIMA. Heard mini crosswords was not equated to packet Mini Crossword. Heard The New York Times was not equated to printed NYT Games. NYT Games is not automatically The New York Times parent. Packet nytimes.com and nytco.com URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}
