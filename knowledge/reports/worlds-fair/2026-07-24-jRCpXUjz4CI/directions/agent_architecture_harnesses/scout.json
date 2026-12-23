@@ -1,0 +1,455 @@
+{
+  "video_id": "jRCpXUjz4CI",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What strategy, framework, and tools does jRCpXUjz4CI describe for Harbor rollouts and Harbor Exec map-reduce, naming the Harbor team and keeping heard Lot Institute separate from printed Laude Institute, and keeping heard codeex, codec, cursor CLI, fable 5, and modal separate from printed Codex, Cursor CLI, Claude Fable 5, and Modal unless a captured page equates them?",
+  "entity_ids": ["e1", "e11", "e26", "e27", "e29", "e30", "e33", "e41", "e52"],
+  "division": "Harbor team",
+  "division_note": "Intake records that the recording says the speaker is Alex Shaw and that he works at Lot Institute. The close says the Harbor team is hiring. The catalog title prints Alex Shaw + Ryan Marten, Terminal-Bench, Harbor, Laude Institute. The catalog organization cell prints Laude Institute. Heard Lot Institute was not equated to printed Laude Institute. The Harbor team is the division this direction hunts. Harbor is not treated as an undivided parent organization. Lot Institute and printed Laude Institute are not mega-companies. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled the Harbor team, Lot Institute, or printed Laude Institute.",
+  "name_separation": {
+    "heard_lot_institute_not_equated_to_printed_laude_institute": "Heard Lot Institute and printed Laude Institute were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "harbor_team_kept_distinct_from_parent": "Queries used Harbor team as the heard division. Printed Laude Institute was searched separately and was not treated as the Harbor team. Packet parent strings were not used to rewrite the hearing.",
+    "heard_codeex_not_equated_to_printed_codex": "Heard codeex and printed Codex were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_codec_not_equated_to_printed_codex": "Heard codec and printed Codex were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_cursor_cli_not_equated_to_printed_cursor_cli": "Heard cursor CLI and printed Cursor CLI were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_fable_5_not_equated_to_printed_claude_fable_5": "Heard fable 5 and printed Claude Fable 5 were searched as separate queries. No Tavily URL returned. The recording does not say Claude in the reduce-step sentence. Those strings were not equated.",
+    "heard_modal_not_equated_to_printed_modal": "Heard modal and printed Modal were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_lang_chain_not_equated_to_printed_langchain": "Heard lang chain deep agents and printed LangChain deep agents were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "packet_urls_not_added": "The August packet is a lead. Packet Harbor, Harbor Exec, GitHub, and docs URLs were not returned by Tavily and were not added to the shortlist."
+  },
+  "queries": [
+    {
+      "query": "Harbor agent evaluation framework official docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "First MCP retry after intake HTTP 432. Framework hunt. Packet docs URLs were not added."
+    },
+    {
+      "query": "Harbor Exec map-reduce agentic",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Second MCP retry. Harbor Exec map-reduce hunt."
+    },
+    {
+      "query": "Harbor team everything is a rollout",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt using the heard Harbor team. Printed Laude Institute was not added."
+    },
+    {
+      "query": "Harbor Exec official docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Harbor Exec docs hunt. Packet docs URLs were not added."
+    },
+    {
+      "query": "Harbor agent evaluation RL environment framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard Harbor framework description. Not equated to a named GitHub owner."
+    },
+    {
+      "query": "Harbor GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt. Intake records that the recording names no GitHub owner or repository. Packet repository URLs were not added."
+    },
+    {
+      "query": "arxiv Harbor agent evaluation framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Intake records that the recording names no paper and no arXiv id."
+    },
+    {
+      "query": "Harbor Exec map reduce codec sessions demo",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Heard codec sessions demo. Printed Codex was not added."
+    },
+    {
+      "query": "Lot Institute Harbor",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_heard_lot_institute",
+      "note": "Heard Lot Institute. Not equated to printed Laude Institute."
+    },
+    {
+      "query": "Laude Institute Harbor",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_printed_laude_institute",
+      "note": "Printed Laude Institute. Kept separate from heard Lot Institute and from the Harbor team."
+    },
+    {
+      "query": "Harbor rollouts agent evaluation strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for Harbor rollouts."
+    },
+    {
+      "query": "Harbor Exec agentic map reduce",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard Harbor Exec agentic map reduce."
+    },
+    {
+      "query": "Harbor framework parallel rollouts",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard open-source parallel rollout framework."
+    },
+    {
+      "query": "Harbor run codeex GPT 5.5",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard codeex in the harbor run demo. Printed Codex was not added."
+    },
+    {
+      "query": "Harbor Exec cursor CLI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard cursor CLI map agent. Printed Cursor CLI was not added."
+    },
+    {
+      "query": "Harbor Exec fable 5",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard fable 5 reduce model. Printed Claude Fable 5 was not added."
+    },
+    {
+      "query": "Harbor Exec modal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard modal sandbox host. Printed Modal was not added."
+    },
+    {
+      "query": "Harbor deep agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e33",
+      "note": "Heard deep agents. Printed LangChain was not added."
+    },
+    {
+      "query": "Harbor Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_codex",
+      "note": "Printed Codex. Not equated to heard codeex or heard codec."
+    },
+    {
+      "query": "Harbor Exec Cursor CLI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_cursor_cli",
+      "note": "Printed Cursor CLI. Not equated to heard cursor CLI."
+    },
+    {
+      "query": "Harbor Exec Claude Fable 5",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_claude_fable_5",
+      "note": "Printed Claude Fable 5. Not equated to heard fable 5."
+    },
+    {
+      "query": "Harbor Exec Modal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_modal",
+      "note": "Printed Modal. Not equated to heard modal."
+    },
+    {
+      "query": "Harbor Exec codec sessions",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e29",
+      "note": "Heard codec sessions. Printed Codex was not added."
+    },
+    {
+      "query": "Harbor team hiring",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e11",
+      "note": "Heard Harbor team hiring line. Parent organization strings were not added."
+    },
+    {
+      "query": "Alex Shaw Harbor team",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e1",
+      "note": "Heard speaker Alex Shaw with the Harbor team. Printed Laude Institute was not added."
+    },
+    {
+      "query": "Alex Shaw Lot Institute",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e1",
+      "note": "Heard Alex Shaw at Lot Institute. Printed Laude Institute was not added."
+    },
+    {
+      "query": "Harbor Exec GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Harbor Exec repository hunt. Packet GitHub URLs were not added."
+    },
+    {
+      "query": "arxiv Harbor Exec map reduce",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily for Harbor Exec map-reduce."
+    },
+    {
+      "query": "Everything Is a Rollout Alex Shaw Harbor jRCpXUjz4CI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk demonstration hunt. The YouTube watch URL was not returned by Tavily and was not added."
+    },
+    {
+      "query": "harborframework.com docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Packet domain string used as a search lead only. The packet URL was not added unless Tavily returned it. Tavily returned no URL."
+    },
+    {
+      "query": "Harbor Exec docs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Harbor Exec docs hunt. Packet docs URLs were not added."
+    },
+    {
+      "query": "lang chain deep agents Harbor",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e33",
+      "note": "Heard lang chain deep agents. Printed LangChain was not added."
+    },
+    {
+      "query": "Harbor Exec 32 sessions analysis.json feedback.md",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard Harbor Exec demo outputs. Packet tool names were not added."
+    },
+    {
+      "query": "Harbor official GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Official GitHub hunt. Packet owner/repo strings were not added."
+    },
+    {
+      "query": "Harbor Exec Codex CLI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_codex",
+      "note": "Printed Codex CLI. Not equated to heard codec."
+    },
+    {
+      "query": "Harbor codeex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e29",
+      "note": "Heard codeex. Printed Codex was not added."
+    },
+    {
+      "query": "Harbor Exec map reduce strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for Harbor Exec map-reduce."
+    },
+    {
+      "query": "Harbor team",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_e11",
+      "note": "Heard Harbor team. Kept distinct from printed Laude Institute."
+    },
+    {
+      "query": "LangChain deep agents Harbor",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_langchain",
+      "note": "Printed LangChain deep agents. Not equated to heard lang chain."
+    },
+    {
+      "query": "Harbor run 64 parallel terminal bench",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Heard harbor run demo with 64 in parallel. Printed Terminal-Bench was not added."
+    },
+    {
+      "query": "Harbor Exec Codex sessions",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_codex",
+      "note": "Printed Codex sessions. Not equated to heard codec sessions."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 41,
+    "mcp_calls": 41,
+    "https_calls": 1,
+    "total_tavily_calls": 42
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Harbor GitHub repository",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Follow-up queries Harbor Exec GitHub and Harbor official GitHub also returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv Harbor agent evaluation framework",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query arxiv Harbor Exec map reduce also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. Packet arXiv ids were not added. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Harbor Exec 32 sessions analysis.json feedback.md",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Query Harbor Exec map reduce codec sessions demo also returned HTTP 432 and no URL. Heard codec, cursor CLI, fable 5, and modal were not equated to printed Codex, Cursor CLI, Claude Fable 5, or Modal."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Everything Is a Rollout Alex Shaw Harbor jRCpXUjz4CI",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up query Harbor run 64 parallel terminal bench also returned HTTP 432 and no URL. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "division": "Harbor team",
+    "heard_employer_string": "Lot Institute",
+    "printed_employer_cell": "Laude Institute",
+    "division_note": "The heard division is the Harbor team. The recording says the speaker works at Lot Institute. The catalog prints Laude Institute. Those strings stay distinct. Strategy, framework, and tools stay separate hunts. No source was returned for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "query": "Harbor team everything is a rollout",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Follow-up queries Harbor rollouts agent evaluation strategy and Harbor Exec map reduce strategy also returned HTTP 432. The strategy hunt used the heard Harbor team and was not filled from printed Laude Institute or from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "query": "Harbor agent evaluation RL environment framework",
+      "http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up queries Harbor Exec official docs, Harbor framework parallel rollouts, Harbor Exec docs, and harborframework.com docs also returned HTTP 432. Harbor was not equated to a named GitHub repository. No framework was filled from memory. Packet docs URLs were not added."
+    },
+    "tools": {
+      "status": "insufficient",
+      "query": "Harbor Exec cursor CLI",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up heard queries Harbor run codeex GPT 5.5, Harbor Exec fable 5, Harbor Exec modal, Harbor Exec codec sessions, Harbor deep agents, and lang chain deep agents Harbor also returned HTTP 432. Printed Codex, Cursor CLI, Claude Fable 5, Modal, and LangChain were searched separately and were not equated to the hearings. No tools page was returned."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 41,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "https_query_sent": "Harbor agent evaluation framework official docs",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH and was not installed. The HTTPS API was called once as a Tavily retry and returned HTTP 432. The key was not printed. No Tavily URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Heard Lot Institute was not equated to printed Laude Institute. The Harbor team was kept distinct from printed Laude Institute. Heard codeex, codec, cursor CLI, fable 5, and modal were not equated to printed Codex, Cursor CLI, Claude Fable 5, or Modal. Firecrawl was not called. No snippets were written. No page was opened by this scout."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  }
+}

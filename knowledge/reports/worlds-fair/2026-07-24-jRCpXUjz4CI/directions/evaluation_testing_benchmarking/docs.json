@@ -1,0 +1,105 @@
+{
+  "video_id": "jRCpXUjz4CI",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "a384013f-facd-4a5f-9f8d-d3188a2b7373",
+  "retrieved_at": "2026-12-23T11:42:00Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. The extractor recorded an empty shortlist. captures.json captures is []. No captured page named a package, library, or SDK.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Harbor",
+      "where": "captures.json question; captures.json name_separation.harbor; scout.json do_not_equate; packet URLs harborframework.com, laude-institute/harbor, and pypi.org/project/harbor",
+      "why": "Heard Harbor was not equated to a packet homepage, docs URL, or GitHub owner. Packet URLs were leads only and were not fetched. No capture named this package. A scout query string is not a captured package."
+    },
+    {
+      "name": "harbor run and harbor servers",
+      "where": "captures.json name_separation.harbor_run; scout.json do_not_equate; scout.json demonstration queries",
+      "why": "Heard harbor run and heard harbor servers were not equated to a printed CLI or hosted product URL. No capture named a Harbor package."
+    },
+    {
+      "name": "laude-institute/harbor and harbor-framework/terminal-bench",
+      "where": "captures.json hunts.repository.reason; scout.json do_not_equate",
+      "why": "Packet-only repositories. They were not on the shortlist and were not fetched. No capture named these packages."
+    },
+    {
+      "name": "terminal bench 2.1",
+      "where": "captures.json name_separation.terminal_bench; scout.json do_not_equate",
+      "why": "Heard terminal bench 2.1 was not equated to printed Terminal-Bench or printed Terminal-Bench 2.1. No capture named a package."
+    },
+    {
+      "name": "Terminal-Bench and Terminal-Bench 2.1",
+      "where": "captures.json name_separation.terminal_bench; scout.json queries Terminal-Bench official tbench.ai and harbor-framework terminal-bench GitHub",
+      "why": "Printed packet spellings kept separate from the heard strings. Packet URLs were not fetched. No capture named this package."
+    },
+    {
+      "name": "codeex",
+      "where": "captures.json name_separation.codeex; scout.json do_not_equate",
+      "why": "Heard codeex was not equated to printed Codex. No capture named a package."
+    },
+    {
+      "name": "rampbench and aubench",
+      "where": "captures.json name_separation.rampbench_aubench; scout.json do_not_equate",
+      "why": "Heard rampbench and heard aubench were kept separate and were not equated to printed RampBench. No capture named a package."
+    },
+    {
+      "name": "RampBench",
+      "where": "scout.json hunts.case_study query RampBench; captures.json name_separation.rampbench_aubench",
+      "why": "Printed spelling kept separate from heard rampbench and heard aubench. No capture named a package."
+    },
+    {
+      "name": "Banker toolbench",
+      "where": "captures.json name_separation.banker_toolbench; scout.json do_not_equate",
+      "why": "Heard Banker toolbench was not equated to printed Banker Toolbench. No capture named a package."
+    },
+    {
+      "name": "Rune bench",
+      "where": "captures.json name_separation.rune_bench; scout.json do_not_equate",
+      "why": "Heard Rune bench was not equated to printed RuneBench. No capture named a package."
+    },
+    {
+      "name": "Sweet Atlas",
+      "where": "captures.json name_separation.sweet_atlas; scout.json do_not_equate",
+      "why": "Heard Sweet Atlas was not equated to a printed SWE Atlas spelling. No capture named a package."
+    },
+    {
+      "name": "Senior Sweet Bench",
+      "where": "captures.json name_separation.senior_sweet_bench; scout.json do_not_equate",
+      "why": "Heard Senior Sweet Bench was not equated to Senior SWE-bench. No capture named a package."
+    },
+    {
+      "name": "Frontier Suite and Frontier Code",
+      "where": "captures.json name_separation.frontier_suite_code; scout.json do_not_equate",
+      "why": "Heard Frontier Suite, heard Frontier Code, and printed packet spellings of those names match as strings in intake. No captured page equated them. No capture named a package."
+    }
+  ],
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/scout.json"
+  ],
+  "note": "captures.json captures is empty and fetched is empty. scout.json shortlist is empty. Tavily MCP returned HTTP 432 and no URL. No captured page named a package, so resolve-library-id and query-docs were not called. Harbor and every other library were not queried. Firecrawl was not called. No new library was discovered. No paper, case study, or revenue claim was established.",
+  "transcript_text_copied": false
+}
