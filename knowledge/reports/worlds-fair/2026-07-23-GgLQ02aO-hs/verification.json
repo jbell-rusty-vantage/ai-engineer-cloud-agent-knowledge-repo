@@ -1,0 +1,195 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "bundle_id": "2026-07-23-GgLQ02aO-hs",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-23T15:50:00Z",
+  "parent_correction": {
+    "claim_ids": ["c10", "c11", "c15", "c28"],
+    "note": "A previous verifier rejected c10, c11, c15, and c28. The parent corrected those four statements to follow the captures. This re-check accepted the corrected statements. Prior accepted claims were kept. Status stays draft."
+  },
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript welcome names Maxime Rivest and Isaac Miller across two lines. It later says DSPy, DSPy 4, DSPy Flex, and DSPy.flex, and it says DS9, the S bar, Aspire, Chip A, Jeppa, and Alex Zeng. It does not say GEPA, Stanford, Stanford NLP, cmpnd, Dropbox, Databricks, Omar Khattab, Alex Zhang, or DSPy 3.5. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "Catalog line 840 prints the claimed title, organization cell Stanford NLP, and published_on 2026-07-23."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The YouTube capture and a re-fetch print the claimed title, Uploaded at and Published at 2026-07-23, length 17:11, DSPy, Signature, DSPy 3.5, DSPy 4.0, Maxime Rivest as Core Contributor of DSPy, and Isaac Miller as Lead Maintainer of DSPy and Co-Founder of cmpnd. The YouTube transcript section was not used."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The recording does not equate heard DS9, Aspire, Chip A, Jeppa, Alex Zeng, or DSPy 4 to printed DSPy, GEPA, Alex Zhang, Alex L. Zhang, or DSPy 4.0. The YouTube description and talk page print those library, paper, and version strings separately."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The talk-page capture and a re-fetch name Maxime Rivest with DSPy and Isaac Miller with cmpnd. The essay prints DSPy, GEPA, Recursive Language Models, Better Together, Multi-Module GRPO, dspy.Flex, and qualitative learning. The production slide caption names Dropbox 10–100× more data, Shopify 550× cheaper, and Databricks 90× cheaper."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The Maxime Rivest speaker page prints Conference affiliation: Core Contributor · DSPy · 2026. The Isaac Miller speaker page prints Lead Maintainer of DSPy; Co-Founder · cmpnd · 2026."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "queue.json date_basis is catalog_published. selected.storage_created_at is 2026-08-22T20:35:24.453Z and is recorded as storage time, not a publication date. Catalog published_on and YouTube Uploaded at are 2026-07-23."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "intake/continuity.json records match_count 0 and person_match_count 0. Catalog organization cell Stanford NLP appears on line 840 only. Catalog lines 144 and 466 are Jeronim Morina at AXA Germany and Omar Khattab at Dspy. Shared given names were not treated as matches. Stanford is not Stanford NLP."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "Intake and direction scouts record Tavily MCP HTTP 432 and no Tavily URL. Parent-pass captures include the YouTube-named talk page and the pages that talk page named."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The recording frames a repeated task as a function with a contract on top of it. It names the three specification parts as what should happen, what must happen, and what good look like, and it says the goal is fully specified. It also describes farm-invoice tax extraction, keyboard grammar and clarity commands, inbox reply drafting with RLM, and a spec plus repository returning a PR. The corrected statement follows those recording phrases. Transcript text was not copied.",
+      "resolution": "Statement corrected to the recording phrases what good look like and the goal is fully specified. Corrected statement remains asserted."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The dspy.ai homepage capture and a re-fetch print heading Program, don't prompt, your LLMs. The body says DSPy is a Python framework for building AI systems. The page prints pip install -U dspy, python ≥ 3.10, Stanford NLP, github.com/stanfordnlp/dspy, and a Discord invite.",
+      "resolution": "Statement corrected to the homepage heading and the body sentence about building AI systems. Corrected statement remains asserted."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The stanfordnlp/dspy README prints pip install dspy. Re-check shows default-branch head ccdafe186e9aa958eeb2207636c6992515276200 dated 2026-12-23T14:16:37Z. The newest default-branch commit on or before 2026-07-23 is 96bae53d458d300b2cab49a5ddf30087498df952 dated 2026-07-16."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The installation-page capture and a re-fetch say install DSPy with pip install dspy or uv add dspy, and that DSPy works in Python 3.10+ environments."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The talk-page essay says a signature defines inputs and outputs, prints a TaxExtractor module with dspy.Predict and dspy.ChainOfThought, and says GEPA uses labeled examples and an equality metric to optimize the tax pipeline."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The recording names Shopify, 550 times cheaper, an expensive model to a cheap model, and the same evals. It says three case studies exist and names only Shopify. Dropbox and Databricks are absent from the recording. Transcript text was not copied.",
+      "resolution": "Statement corrected to the recording Shopify sentence, expensive-to-cheap model wording, same evals, and Shopify-only naming. Corrected statement remains asserted."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The use-cases capture and a re-fetch say Shopify scaled DSPy plus GEPA for structured metadata extraction across all Shopify shops, with about 550× cost reduction, and link a Shopify talk."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The recording Shopify 550 times cheaper sentence, the talk-page three-case slide, and the use-cases DSPy plus GEPA metadata-extraction sentence are three different texts. The claim stays contested."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The arXiv 2507.19457 capture and a re-fetch print the claimed title, submitted 25 Jul 2025, and an abstract that defines GEPA as Genetic-Pareto, a prompt optimizer that uses natural language reflection. The abstract was used for existence and that definition, not as the talk method."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The talk page links GEPA to arXiv 2507.19457 and says the slide uses GEPA on the tax pipeline. The recording says Chip A on metrics and the program, and Jeppa as a prompt optimizer out of Berkeley. Those heard strings were not equated to GEPA. The claim stays contested."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The arXiv 2512.24601 capture and a re-fetch print the claimed title, submitted 31 Dec 2025, authors Alex L. Zhang, Tim Kraska, and Omar Khattab, and an abstract that proposes RLMs as an inference paradigm over long prompts as an external environment. The abstract was used for existence and that proposal, not as a full method reading."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The recording credits Alex Zeng, a PhD student at MIT, with a recursive language models paper. The talk-page essay prints Alex Zhang. The arXiv abstract prints Alex L. Zhang. Those three strings were kept separate. The claim stays contested."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The RLM HTML v3 capture and a re-fetch say the method treats long prompts as part of an external environment and lets the LLM recursively call itself over snippets, and name code at https://github.com/alexzhang13/rlm. The abstract page says two orders of magnitude. The HTML abstract says more than an order of magnitude. The claim stays contested."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The arXiv 2407.10930 capture and a re-fetch print the claimed title, submitted 15 Jul 2024, and an abstract that names BetterTogether strategies."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The arXiv 2508.04660 capture and a re-fetch print the claimed title, submitted 6 Aug 2025, an author list that includes Isaac Miller, and an abstract that names Group Relative Policy Optimization (GRPO)."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The dspy.Flex capture and a re-fetch say Flex is a DSPy module whose implementation is optimizable code rather than a fixed prompt, constructed from a signature. Basic Usage constructs dspy.Flex(\"invoice: str -> total_cents: int\")."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The recording says DSPy Flex and DSPy.flex is a new kind of module and that a harness can be learned over time. The YouTube chapter heading prints Flex and qualitative learning. The Flex docs do not print the word harness."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The recording presents qualitative learning as a research question about turning textual feedback into evals, including production traces. The talk-page essay calls qualitative learning a research question and a DSPy 4 preview."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The recording says last mile learning and an incredibly smart model, and that intelligence is very different from being all-knowing. The talk-page capture and a re-fetch restate the local-context point under Intelligence still needs local context. Transcript text was not copied.",
+      "resolution": "Statement corrected to last mile learning and an incredibly smart model. Corrected statement remains asserted."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The recording invites the audience to DSPy and a Discord. The dspy.ai homepage and the stanfordnlp/dspy README link https://discord.gg/XCGy2WDCQB."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "Direction docs.json files record Context7 MCP Monthly quota exceeded. CONTEXT7_API_KEY was set. HTTPS re-open returned DSPy install, Signature, Evaluate, and Flex sections. Context7 does not establish what the speaker said."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The recording does not name Dropbox or Databricks. Those names appear on the talk-page production slide caption and on the DSPy use-cases page."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "The speaker page says early projects included extracting tax information from farm invoices. That sentence is not a repository locator. No farm-invoice repository capture is in the parent-pass folder. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The personal site links MetaKeyAI for human-computer interaction with voice, hotkeys, and the clipboard. The MetaKeyAI README describes an Electron and Python tool with clipboard management and text processing. The recording describes a keyboard grammar command and does not say MetaKeyAI. The claim stays provisional."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The DSPy organization page says DSPy was created by Omar Khattab and originated at Stanford NLP. The recording never says Omar Khattab or Stanford NLP. Catalog organization cell Stanford NLP is a printed catalog string."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "The cmpnd organization page says Flex was implemented during an internship at cmpnd and introduced in 2026. The recording says DSPy.flex and does not say cmpnd."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "The recording says both DSPy and DS9, the S bar, and Aspire. The YouTube title does not name a package. The description and talk page print DSPy. Heard DS9 and Aspire were not rewritten as DSPy. The claim stays contested."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "The YouTube description and speaker pages print employer strings DSPy and cmpnd. The recording never names an employer for either speaker."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "The talk-page essay code block is a reconstructed TaxExtractor example. It was not copied from a cited repository file, so it is not a runnable snippet."
+    },
+    {
+      "claim_id": "c39",
+      "reason": "The expanding-signatures capture and a re-fetch show dspy.Predict signature strings with typed inputs and outputs. That page is documentation of signatures, not the farm-invoice script from the talk."
+    },
+    {
+      "claim_id": "c40",
+      "reason": "The recording invites the audience to a Discord and names no invite URL. The docs Discord URL is a documentation locator."
+    }
+  ],
+  "rejected": [],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The body pip install dspy is present on the installation page at https://dspy.ai/current/getting-started/installation/. A re-fetch still shows that body. runnable true is supported."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "The body pip install dspy is present in README.md at commit ccdafe186e9aa958eeb2207636c6992515276200, path README.md. runnable true is supported."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "The body solve = dspy.Flex(\"invoice: str -> total_cents: int\") is present on the Flex docs page at https://dspy.ai/current/api/modules/Flex/. A re-fetch still shows that body. runnable true is supported."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Heard DS9, Aspire, Chip A, Jeppa, Alex Zeng, and DSPy 4 were not equated to printed DSPy, GEPA, Alex Zhang, Alex L. Zhang, or DSPy 4.0. Stanford is not Stanford NLP. arXiv abstracts were used for paper existence and the abstract definitions, not as talk methods. No mega-company parent was named in place of a division. Continuity person_match_count is 0; a shared surname or given name was not treated as a match. Parent correction of c10, c11, c15, and c28 was re-checked against the captures and cited locators. No snippet was dropped. Status stays draft. The bundle is not marked accepted. guide.md was not rewritten.",
+  "snippet_dropped": false
+}

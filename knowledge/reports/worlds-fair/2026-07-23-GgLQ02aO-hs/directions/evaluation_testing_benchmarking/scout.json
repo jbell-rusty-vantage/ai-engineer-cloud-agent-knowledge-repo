@@ -1,0 +1,303 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do opened sources establish about evaluation in GgLQ02aO-hs: what good looks like as a task pillar, Chip A on metrics and the program, Shopify 550 times cheaper while keeping the same evals, qualitative learning that turns production textual feedback into evals, and the unnamed benchmark the research ecosystem builds, keeping heard Chip A, Jeppa, Shopify, and DSPy 4 separate from printed GEPA, DSPy 4.0, and packet Shopify GEPA metadata extraction unless a captured page equates them?",
+  "entity_ids": [
+    "tech-chip-a",
+    "paper-jeppa",
+    "paper-gepa-printed",
+    "cs-shopify-550",
+    "cs-three-case-studies",
+    "tech-qualitative-learning",
+    "o-shopify"
+  ],
+  "do_not_equate": [
+    "Heard Chip A was not equated to printed GEPA. Those strings were searched as separate queries. No Tavily URL returned, so no captured page equated them.",
+    "Heard Jeppa was not equated to printed GEPA. Those strings were searched as separate queries. Intake records that the recording says Jeppa is a prompt optimizer out of Berkeley. No Tavily URL returned.",
+    "Heard Shopify and the heard Shopify 550 times cheaper claim were not equated to packet Shopify GEPA metadata extraction. The recording names Shopify, 550 times cheaper, and keeping the same evals. It does not say GEPA or metadata extraction. Packet GEPA metadata-extraction wording was not searched as a settled identity.",
+    "Heard DSPy 4 was not rewritten as printed DSPy 4.0. Those strings were searched as separate queries. No Tavily URL returned.",
+    "Heard qualitative learning matches the packet qualitative learning spelling as a string. Packet DSPy 4.0 preview status was not opened and was not treated as settled.",
+    "The recording says the research ecosystem builds a benchmark and names no benchmark. No printed benchmark name was substituted.",
+    "The recording says there are three case studies and names only Shopify. The other two stay unnamed. No packet case-study names were filled in.",
+    "Packet URLs, including https://dspy.ai/, https://github.com/stanfordnlp/dspy, https://dspy.ai/getting-started/gepa-optimization, https://dspy.ai/community/use-cases, https://www.cmpnd.ai/blog/separating-task-from-model.html, and https://www.shopify.com/, were leads only. Tavily returned no URL, so those strings were not shortlisted."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH and was not installed",
+  "https_fallback": "not called",
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "query_count": 8,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "Chip A metrics program",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_tech-chip-a", "demonstration"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Chip A. Printed GEPA was not substituted in this query. Intake records that the first speaker says Chip A can be used on metrics and on the program."
+    },
+    {
+      "query": "Jeppa prompt optimizer Berkeley arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_paper-jeppa", "paper"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Jeppa and heard Berkeley. Printed GEPA was not substituted. arxiv.org was searched through Tavily. No arXiv abs URL returned."
+    },
+    {
+      "query": "Shopify 550 times cheaper same evals",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_cs-shopify-550", "entity_o-shopify", "case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Shopify and the heard 550 times cheaper claim with the same evals. Packet GEPA metadata extraction was not substituted."
+    },
+    {
+      "query": "qualitative learning production textual feedback evals",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_tech-qualitative-learning", "paper", "demonstration"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard qualitative learning. Intake records that the recording frames it as turning production textual feedback into evals. Packet DSPy 4.0 preview status was not substituted."
+    },
+    {
+      "query": "GEPA arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_paper-gepa-printed", "paper"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet GEPA, kept separate from heard Chip A and heard Jeppa. arxiv.org was searched through Tavily. No arXiv abs URL returned. The recording does not say GEPA."
+    },
+    {
+      "query": "DSPy 4 qualitative learning",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_tech-qualitative-learning"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard DSPy 4. Printed DSPy 4.0 was not substituted in this query."
+    },
+    {
+      "query": "DSPy research ecosystem benchmark",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["benchmark"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Intake records that the recording says the research ecosystem builds a benchmark and names no benchmark. No printed benchmark name was added to this query."
+    },
+    {
+      "query": "DSPy 4.0 qualitative learning",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["printed_dspy_4_0"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet DSPy 4.0, kept separate from heard DSPy 4. No Tavily URL returned, so those version strings were not equated."
+    }
+  ],
+  "queries_not_sent": [
+    {
+      "query": "Chip A GitHub",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Repository hunt for heard Chip A was not sent."
+    },
+    {
+      "query": "Jeppa GitHub Berkeley",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Repository hunt for heard Jeppa was not sent."
+    },
+    {
+      "query": "site:arxiv.org Jeppa",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Domain-filtered arXiv hunt for heard Jeppa was not sent."
+    },
+    {
+      "query": "site:arxiv.org GEPA",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Domain-filtered arXiv hunt for printed GEPA was not sent."
+    },
+    {
+      "query": "GEPA GitHub",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Repository hunt for printed GEPA was not sent."
+    },
+    {
+      "query": "Shopify official homepage",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Organization URL hunt for heard Shopify was not sent. Packet homepage was not opened."
+    },
+    {
+      "query": "three case studies Shopify evals",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Hunt for entity cs-three-case-studies was not sent. The other two case studies stay unnamed."
+    },
+    {
+      "query": "Shopify GEPA metadata extraction",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Packet Shopify GEPA metadata extraction was a lead kept separate from the heard Shopify 550 claim and was not sent after plan_limit."
+    },
+    {
+      "query": "GgLQ02aO-hs",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Demonstration hunt for the assigned video_id was not sent. The YouTube watch URL was shortlisted because this session is assigned that video_id, not because Tavily returned it."
+    },
+    {
+      "query": "qualitative learning traces user actions product analytics evals",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Follow-up qualitative-learning hunt was not sent."
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "query": null,
+      "tavily_returned": false,
+      "reason": "This session is assigned video_id GgLQ02aO-hs. Tavily did not return this URL. It was not invented from a packet URL. No YouTube capture was saved in this scout pass. No page was scraped."
+    }
+  ],
+  "not_shortlisted": [
+    {
+      "url": "https://dspy.ai/",
+      "reason": "Packet documentation lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://github.com/stanfordnlp/dspy",
+      "reason": "Packet repository lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://dspy.ai/getting-started/gepa-optimization",
+      "reason": "Packet GEPA optimization lead. Printed GEPA was not equated to heard Chip A or heard Jeppa. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://dspy.ai/community/use-cases",
+      "reason": "Packet production use-cases lead, including packet Shopify GEPA metadata extraction. The recording does not say GEPA or metadata extraction. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/separating-task-from-model.html",
+      "reason": "Packet cmpnd blog lead for DSPy 4.0 qualitative learning. Heard DSPy 4 was not rewritten as DSPy 4.0. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://www.shopify.com/",
+      "reason": "Packet Shopify homepage lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Chip A GitHub",
+      "sent": false,
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Confirming Tavily queries returned HTTP 432 and no URL. Follow-up repository queries Chip A GitHub, Jeppa GitHub Berkeley, and GEPA GitHub were not sent after plan_limit. Packet repository URL https://github.com/stanfordnlp/dspy was not returned and was not added. Heard Chip A and heard Jeppa were not equated to printed GEPA."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "Jeppa prompt optimizer Berkeley arxiv",
+        "GEPA arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL for heard Jeppa or for printed GEPA. Those strings were searched separately. Follow-up queries site:arxiv.org Jeppa and site:arxiv.org GEPA were not sent after plan_limit. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. Context7 was not used. Intake records that the recording names no arXiv id. Heard Chip A was searched as Chip A metrics program and was not treated as a settled paper."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Shopify 550 times cheaper same evals",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. The heard Shopify 550 times cheaper claim with the same evals was searched. Packet Shopify GEPA metadata extraction was not substituted. Follow-up queries three case studies Shopify evals and Shopify official homepage were not sent after plan_limit. Only Shopify is named among the three case studies. Packet use-cases and homepage URLs were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Chip A metrics program",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Query qualitative learning production textual feedback evals also returned HTTP 432 and no URL. Query GgLQ02aO-hs was not sent after plan_limit. The assigned YouTube watch URL was shortlisted because this session is assigned that video_id. Tavily did not return it. No page was scraped."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "query": "DSPy research ecosystem benchmark",
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "reason": "Intake records that the recording says the research ecosystem builds a benchmark and names no benchmark. Tavily MCP returned HTTP 432 and no URL. No printed benchmark name was substituted."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 8,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "https_called": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Parent intake already observed HTTP 432. This direction still sent a confirming set of eight queries covering heard Chip A, heard Jeppa, Shopify 550 times cheaper with the same evals, qualitative learning, printed GEPA, heard DSPy 4, the unnamed research-ecosystem benchmark, and printed DSPy 4.0. Every call returned HTTP 432 and no URL. Further queries were not sent. HTTPS api.tavily.com/search was not called. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No snippet was written. Packet URLs were not opened and were not invented onto the shortlist. Heard Chip A, Jeppa, Shopify, and DSPy 4 were not equated to printed GEPA, DSPy 4.0, or packet Shopify GEPA metadata extraction. No transcript text is in this file. No mission was seeded."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "url_count": 1,
+  "note": "MCP tavily_search returned HTTP 432 on every sent query. status is plan_limit. No Tavily URL was returned. The shortlist contains only the assigned YouTube watch URL. Heard Chip A and heard Jeppa were searched separately from printed GEPA. Heard DSPy 4 was searched separately from printed DSPy 4.0. Heard Shopify 550 times cheaper with the same evals was searched separately from packet Shopify GEPA metadata extraction. Packet URLs stayed leads. Firecrawl was not used. No snippet was written."
+}

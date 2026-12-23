@@ -1,0 +1,189 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "category_code": "ai_platforms_developer_tooling",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "retrieved_at": "2026-12-23T15:41:33Z",
+  "role": "docs-specialist",
+  "status": "documented",
+  "context7_called": true,
+  "resolve_library_id_called": true,
+  "query_docs_called": true,
+  "https_api_called": true,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "quota_failed": true,
+  "quota_status": "Context7 MCP resolve-library-id for DSPy returned Monthly quota exceeded. CONTEXT7_API_KEY was set. The HTTPS API in knowledge/README.md was used. The key was not printed. HTTPS search returned HTTP 200. HTTPS context calls returned HTTP 200.",
+  "mcp": {
+    "resolve_library_id_called": true,
+    "query_docs_called": false,
+    "libraryName": "DSPy",
+    "query": "DSPy install setup pip install dspy version notes",
+    "result": "Monthly quota exceeded"
+  },
+  "https": {
+    "search_endpoint": "https://context7.com/api/v2/libs/search",
+    "context_endpoint": "https://context7.com/api/v2/context",
+    "type": "txt",
+    "search_http_status": 200,
+    "context_http_status": 200,
+    "search_libraryName": "DSPy",
+    "search_query": "DSPy install setup pip install dspy version notes"
+  },
+  "library_id": "/websites/dspy_ai",
+  "library_name": "DSPy",
+  "library_title": "DSPy",
+  "query": "DSPy getting started installation pip install dspy uv add dspy Python 3.10",
+  "version": null,
+  "version_described": "HTTPS search for /websites/dspy_ai listed versions as an empty array. Returned install sections cite https://dspy.ai/current/getting-started/installation/ and do not name a release number. /stanfordnlp/dspy search listed 3.5.0 among other tags. A context call with version=3.5.0 served blob/3.5.0 install text. A context call with version=4.0 returned: /stanfordnlp/dspy has no indexed documentation for version 4.0; current documentation is served instead. Unversioned /stanfordnlp/dspy sections cite blob/main.",
+  "versions_listed": {
+    "/websites/dspy_ai": [],
+    "/stanfordnlp/dspy": ["3.1.3", "2.4.17", "3.3.1", "3.5.0", "3.4.1", "3.0.4", "2.6.27"]
+  },
+  "section": "Install DSPy with pip",
+  "section_source": "https://dspy.ai/current/getting-started/installation/",
+  "setup_excerpt_locator": "https://dspy.ai/current/getting-started/installation/ section Install DSPy with pip",
+  "setup_section_found": true,
+  "setup_excerpt": "Install DSPy using pip. Requires Python 3.10+.\n\n```bash\npip install dspy\n```",
+  "snippet_may_copy": true,
+  "snippet_allowed": true,
+  "snippet_kind": "setup",
+  "also_on_same_installation_page": [
+    {
+      "section": "Setting up DSPy",
+      "section_source": "https://dspy.ai/current/getting-started/installation/",
+      "excerpt": "Install DSPy with `pip install dspy` or run `uv add dspy` to add DSPy to a virtual environment. DSPy works in Python 3.10+ environments."
+    },
+    {
+      "section": "Add DSPy with uv",
+      "section_source": "https://dspy.ai/current/getting-started/installation/",
+      "excerpt": "uv add dspy"
+    }
+  ],
+  "version_notes": {
+    "query": "DSPy 3.5 and DSPy 4.0 version notes changelog release",
+    "dspy_3_5": {
+      "printed_capture_string": "DSPy 3.5",
+      "section": "Upgrading from DSPy 3.4.1 to 3.5",
+      "section_source": "https://dspy.ai/current/community/upgrading-to-3-5/",
+      "excerpt": "Re-evaluate optimized programs. This release changes prompts, defaults and integration APIs, even when your Signature stays the same.",
+      "also_printed": "DSPy 3.5 LM migration > The 3.5 cutoff at https://dspy.ai/current/community/normalized-lm-api-migration/ prints: 3.4 was the transition release; 3.5 removed the old LM integration interfaces.",
+      "stanfordnlp_3_5_0_install": {
+        "library_id": "/stanfordnlp/dspy",
+        "version_requested": "3.5.0",
+        "section": "Install DSPy from PyPI",
+        "section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/README.md",
+        "excerpt": "pip install dspy"
+      }
+    },
+    "dspy_4_0": {
+      "printed_capture_string": "DSPy 4.0",
+      "indexed_docs_for_version_4_0": false,
+      "version_parameter_result": "/stanfordnlp/dspy has no indexed documentation for version 4.0; current documentation is served instead.",
+      "search_listed_4_0": false,
+      "mention_section": "BootstrapFewShotWithOptuna",
+      "mention_section_source": "https://dspy.ai/current/cheatsheet/",
+      "mention_excerpt": "Deprecated in DSPy 3.6 for removal in 4.0.",
+      "note": "The current docs mention 4.0 as a future removal target. They do not serve a DSPy 4.0 install section. Printed DSPy 4.0 on the YouTube description was not rewritten from heard DSPy 4. Context7 does not establish what the speaker said."
+    }
+  },
+  "libraries": [
+    {
+      "package": "DSPy",
+      "named_by": "captures.json packages_named DSPy; captures/youtube.md Description prints DSPy, DSPy 3.5, DSPy 4.0, and open-source Python. Chapter headings print DSPY.",
+      "library_id": "/websites/dspy_ai",
+      "library_title": "DSPy",
+      "branch": "_contextdev_",
+      "lastUpdateDate": "2026-12-22T19:00:30.430Z",
+      "versions_listed": [],
+      "query": "DSPy getting started installation pip install dspy uv add dspy Python 3.10",
+      "version": null,
+      "section": "Install DSPy with pip",
+      "section_source": "https://dspy.ai/current/getting-started/installation/",
+      "setup_excerpt": "pip install dspy",
+      "snippet_may_copy": true
+    },
+    {
+      "package": "DSPy",
+      "named_by": "Same captured DSPy name. Queried for versioned install and version notes because search listed 3.5.0.",
+      "library_id": "/stanfordnlp/dspy",
+      "library_title": "DSPy",
+      "branch": "main",
+      "lastUpdateDate": "2026-11-26T02:30:54.952Z",
+      "versions_listed": ["3.1.3", "2.4.17", "3.3.1", "3.5.0", "3.4.1", "3.0.4", "2.6.27"],
+      "query": "DSPy install setup pip install dspy",
+      "version": "main",
+      "version_note": "Unversioned context cites blob/main. version=3.5.0 cites blob/3.5.0. version=4.0 is not indexed.",
+      "section": "Install DSPy from PyPI",
+      "section_source": "https://github.com/stanfordnlp/dspy/blob/main/README.md",
+      "setup_excerpt": "pip install dspy",
+      "snippet_may_copy": true,
+      "note": "Same install command as the official docs installation page. The snippet section selected for this direction is Install DSPy with pip on /websites/dspy_ai."
+    }
+  ],
+  "not_selected": [
+    {
+      "id": "/websites/deepwiki_stanfordnlp_dspy",
+      "title": "DSPy (DeepWiki)",
+      "reason": "Third-party DeepWiki copy. Not queried."
+    },
+    {
+      "id": "/llmstxt/dspy_ai_llms_txt",
+      "title": "DSPy",
+      "reason": "llms.txt index with 1 snippet. Not queried."
+    },
+    {
+      "id": "/dx-corp/dspy-0to1-guide",
+      "title": "DSPy 0-to-1 Guide",
+      "reason": "Third-party tutorial. The capture did not name this guide. Not queried."
+    }
+  ],
+  "named_but_not_queried": [
+    {
+      "name": "DSPY",
+      "where": "captures/youtube.md Chapters",
+      "why": "Printed chapter spelling. Kept separate from description spelling DSPy. Context7 was queried for DSPy, the package name in packages_named."
+    },
+    {
+      "name": "Signature",
+      "where": "captures/youtube.md Description",
+      "why": "Printed DSPy concept. Not a separate package."
+    },
+    {
+      "name": "RLMs",
+      "where": "captures/youtube.md Description",
+      "why": "Printed string. Heard RLM and RLLMs were not equated to printed RLMs. Not resolved as a separate library."
+    },
+    {
+      "name": "Skills",
+      "where": "captures/youtube.md Description",
+      "why": "Printed string. Not a captured package name."
+    },
+    {
+      "name": "cmpnd",
+      "where": "captures/youtube.md Description Speakers",
+      "why": "Printed employer string. Not a package. Not queried."
+    },
+    {
+      "name": "GEPA",
+      "where": "captures.json name_separation.jeppa; packet dspy.ai/getting-started/gepa-optimization",
+      "why": "Heard Jeppa was not equated to printed GEPA. The captured YouTube page prints neither. Packet GEPA URL was not opened. GEPA was not queried."
+    },
+    {
+      "name": "stanfordnlp/dspy packet URL",
+      "where": "captures.json not_opened_packet_urls https://github.com/stanfordnlp/dspy",
+      "why": "Packet repository lead. Not opened by the extractor. Context7 search for the captured name DSPy returned /stanfordnlp/dspy, which was queried for version notes."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/captures/youtube.md",
+    "directions/ai_platforms_developer_tooling/captures/youtube.json",
+    "directions/ai_platforms_developer_tooling/scout.json"
+  ],
+  "packages_named": ["DSPy"],
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "note": "The captured YouTube description named DSPy, DSPy 3.5, and DSPy 4.0. Context7 was queried only for DSPy install/setup and version notes. MCP was over quota; HTTPS search selected /websites/dspy_ai for the installation section and /stanfordnlp/dspy for versioned docs. snippet_allowed is true for pip install dspy from Install DSPy with pip at https://dspy.ai/current/getting-started/installation/. DSPy 4.0 has no indexed Context7 documentation. Firecrawl was not called. No new library was discovered. No mission was seeded. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. Heard DSPy 4 was not rewritten as printed DSPy 4.0. Heard Jeppa was not equated to GEPA."
+}

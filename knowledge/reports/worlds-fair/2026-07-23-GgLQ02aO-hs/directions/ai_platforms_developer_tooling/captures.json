@@ -1,0 +1,302 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T15:39:47Z",
+  "question": "What do opened sources establish about DSPy as developer infrastructure in GgLQ02aO-hs: open-source Python, DSPy 4 versus packet DSPy 4.0, one-line adoption of RLM / RLLMs, Jeppa, Better together, and multi-module GRPO, the recursive language models paper credited to heard Alex Zeng, and the Discord invite, keeping heard Alex Zeng, DSPy 4, RLM, and Jeppa separate from printed DSPy 4.0, GEPA, cmpnd, and Omar Khattab unless a captured page equates them?",
+  "scout_path": "artifacts/runs/e8979151-6807-4a50-9de5-97cf3290ed37/directions/ai_platforms_developer_tooling/scout.json",
+  "scout_sha256": "34c72b03733a01b04992c305b88d0cfa0b9a293b623f7e7d390c9c56f67a1a13",
+  "scout_shortlist": [
+    "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+  ],
+  "scout_url_count": 1,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "firecrawl_called": true,
+  "firecrawl_tool": "mcp firecrawl_scrape",
+  "firecrawl_cli_used": false,
+  "firecrawl_conversation_id": "353b5a09-03b9-4d7f-b83b-284257dafb47",
+  "search_called": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_fetched": true,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "pdf_committed": false,
+  "youtube_transcript_section_used": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "fetched": [
+    "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+  ],
+  "urls_fetched": [
+    "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+  ],
+  "urls_failed": [],
+  "capture_count": 1,
+  "packages_named": [
+    "DSPy"
+  ],
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "captures": [
+    {
+      "path": "captures/youtube.md",
+      "sidecar": "captures/youtube.json",
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "reused": false,
+      "tool": "firecrawl",
+      "origin": "scout_shortlist",
+      "retrieved_at": "2026-12-23T15:39:47Z",
+      "http_status": 200,
+      "http_outcome": "fetched",
+      "canonical_url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "firecrawl_canonicalUrl": "https://www.youtube.com/undefined",
+      "title": "The Unreasonable Effectiveness of Separating the Task from the Model — Maxime Rivest & Isaac Miller",
+      "channel": "AI Engineer",
+      "uploaded_at": "2026-07-23",
+      "published_at": "2026-07-23",
+      "length": "17:11",
+      "sha256": "2160dca7bc129fc1753ef20720ee15261acd79c0aaf5588823fa0042ed126e88",
+      "sidecar_sha256": "bf07865f74dd85fc124c1796299c606dd0f030e5aba7d068b9b1fe5dbf8bd11a",
+      "scrapeId": "01a2a38e-25be-71ef-a691-ef04f5b73dea",
+      "locator": "captures/youtube.md heading The Unreasonable Effectiveness of Separating the Task from the Model — Maxime Rivest & Isaac Miller; Uploaded by AI Engineer; Uploaded at 2026-07-23; Published at 2026-07-23; Length 17:11; Description. The Transcript section is a YouTube auto-caption track and was not used as the storage transcript.",
+      "title_locator": "captures/youtube.md heading The Unreasonable Effectiveness of Separating the Task from the Model — Maxime Rivest & Isaac Miller. captures/youtube.json title prints the same title plus ' - YouTube'.",
+      "channel_locator": "captures/youtube.md Uploaded by AI Engineer, channel URL https://www.youtube.com/@aiDotEngineer printed and not opened.",
+      "description_locator": "captures/youtube.md Description. Printed DSPy, Signature, RLMs, Skills, DSPy 3.5, DSPy 4.0, Maxime Rivest, Isaac Miller, open-source Python, and cmpnd. Those printed strings were not equated to heard DSPy 4, RLM, RLLMs, Jeppa, or Alex Zeng.",
+      "upload_date_locator": "captures/youtube.md Uploaded at 2026-07-23 and Published at 2026-07-23. Catalog published_on 2026-07-23 is a separate printed catalog date.",
+      "chapters_locator": "captures/youtube.md Chapters. Printed headings Introduction to DSPY, Defining the task boundary, Specifying tasks with DSPY, Enterprise and ecosystem impact, Flex and qualitative learning, AGI and the last mile, Evolution of AI programming, Closing and community invite. Chapter spelling DSPY was kept separate from description spelling DSPy.",
+      "speaker_info_locator": "captures/youtube.md Description Speakers prints https://x.com/MaximeRivest, https://linkedin.com/in/maximerivest, https://maximerivest.com, https://x.com/isaacbmiller1, and https://www.linkedin.com/in/miller-isaac/. Those URLs were recorded as printed locators. They were not on the shortlist and were not opened by this extractor.",
+      "talk_page_locator": "captures/youtube.md Description prints https://ai.engineer/talks/GgLQ02aO-hs-the-unreasonable-effectiveness-of-separating-the-task-from-the-model. That URL was not on the shortlist and was not opened.",
+      "metadata_locator": "captures/youtube.json sourceURL https://www.youtube.com/watch?v=GgLQ02aO-hs; statusCode 200; uploaded_at 2026-07-23; published_at 2026-07-23; channel AI Engineer. Firecrawl metadata.canonicalUrl printed https://www.youtube.com/undefined and was not used as the locator URL. Metadata is the same YouTube page, not a second source.",
+      "note": "Shortlisted YouTube watch URL fetched with MCP firecrawl_scrape. Tavily did not return this URL. The printed excerpt omits the Transcript section. Packet URLs were not opened."
+    }
+  ],
+  "locators": [
+    {
+      "field": "printed_title",
+      "locator": "captures/youtube.md heading The Unreasonable Effectiveness of Separating the Task from the Model — Maxime Rivest & Isaac Miller",
+      "printed": "The Unreasonable Effectiveness of Separating the Task from the Model — Maxime Rivest & Isaac Miller"
+    },
+    {
+      "field": "printed_channel",
+      "locator": "captures/youtube.md Uploaded by AI Engineer",
+      "printed": "AI Engineer"
+    },
+    {
+      "field": "printed_description",
+      "locator": "captures/youtube.md Description",
+      "printed_strings": [
+        "DSPy",
+        "Signature",
+        "RLMs",
+        "Skills",
+        "DSPy 3.5",
+        "DSPy 4.0",
+        "Maxime Rivest",
+        "Isaac Miller",
+        "open-source Python",
+        "cmpnd"
+      ]
+    },
+    {
+      "field": "upload_date",
+      "locator": "captures/youtube.md Uploaded at 2026-07-23; Published at 2026-07-23",
+      "printed": "2026-07-23"
+    },
+    {
+      "field": "printed_chapters",
+      "locator": "captures/youtube.md Chapters",
+      "printed_strings": [
+        "Introduction to DSPY",
+        "Defining the task boundary",
+        "Specifying tasks with DSPY",
+        "Enterprise and ecosystem impact",
+        "Flex and qualitative learning",
+        "AGI and the last mile",
+        "Evolution of AI programming",
+        "Closing and community invite"
+      ]
+    },
+    {
+      "field": "speaker_info_urls",
+      "locator": "captures/youtube.md Description Speakers",
+      "printed_urls": [
+        "https://x.com/MaximeRivest",
+        "https://linkedin.com/in/maximerivest",
+        "https://maximerivest.com",
+        "https://x.com/isaacbmiller1",
+        "https://www.linkedin.com/in/miller-isaac/"
+      ],
+      "opened": false
+    }
+  ],
+  "name_separation": {
+    "alex_zeng": "Heard Alex Zeng was not equated to another author spelling. The captured YouTube title, description, and chapter headings do not print Alex Zeng.",
+    "dspy_4": "Heard DSPy 4 was not rewritten as printed DSPy 4.0. The captured description prints DSPy 4.0 and DSPy 3.5. It does not print DSPy 4. Those printed strings were recorded from the opened page and were not used to rewrite the heard string.",
+    "rlm": "Heard RLM and heard RLLMs were not equated to printed RLMs. The captured description prints RLMs. It does not print RLM or RLLMs. Heard recursive language models was not equated to a printed paper page. The captured page does not print recursive language models.",
+    "jeppa": "Heard Jeppa was not equated to printed GEPA. The captured YouTube title, description, and chapter headings print neither Jeppa nor GEPA.",
+    "cmpnd": "Printed cmpnd appears on the captured YouTube description as Isaac Miller, Co-Founder, cmpnd. The recording never says cmpnd. Printed cmpnd was recorded from the opened page and was not treated as a spoken employer.",
+    "omar_khattab": "Printed Omar Khattab was not equated to the unnamed creator of DSPy. The captured YouTube title, description, and chapter headings do not print Omar Khattab.",
+    "dspy_spelling": "The captured description prints DSPy. Printed chapter headings print DSPY. Those printed strings were recorded separately.",
+    "better_together_grpo": "Heard Better together and heard multi-module GRPO were not found on the captured YouTube title, description, or chapter headings.",
+    "discord": "The captured YouTube description does not print a Discord invite URL. Chapter heading Closing and community invite does not print Discord."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "urls": [],
+      "locator": "scout.json hunts.repository; shortlist has no GitHub URL; captured YouTube description prints no GitHub URL",
+      "reason": "Scout repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Packet stanfordnlp/dspy was not returned and was not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; no arXiv abs URL on the shortlist; no arXiv MCP connected; captured YouTube page prints no arXiv URL",
+      "reason": "Scout paper queries returned HTTP 432 and no arXiv abs URL. No abstract was fetched. No PDF was saved. No method section was read. Context7 was not used as a paper source. Heard recursive language models and heard Alex Zeng were not equated to a printed paper page."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "public_case_study_url": null,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; Tavily returned no URL; captured YouTube description prints no case-study URL",
+      "reason": "No case-study URL was shortlisted. Packet use-case URLs were not opened. The captured description does not print Shopify or a case-study URL."
+    },
+    "demonstration": {
+      "status": "youtube_watch_page_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+      ],
+      "locator": "captures/youtube.md Title, Uploaded by AI Engineer, Uploaded at 2026-07-23, Published at 2026-07-23, Description, and Chapters. Watch-page Transcript section not used. No notebook or repository walk-through was captured.",
+      "reason": "The assignment-permitted YouTube watch URL was the only shortlisted demonstration URL. It was fetched. Packet talk-page and docs URLs were not shortlisted and were not opened. No notebook, runnable example, or repository walk-through was shortlisted."
+    },
+    "official_docs": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.official_docs; shortlist has no docs URL; packet dspy.ai URLs were not opened",
+      "reason": "Heard DSPy 4 returned HTTP 432 and no docs URL. Packet dspy.ai URLs were not shortlisted and were not opened. The captured YouTube description prints DSPy 4.0 and does not print a documentation URL."
+    },
+    "discord_invite": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "captures/youtube.md Description; scout.json insufficient discord_invite",
+      "reason": "No Discord invite URL was shortlisted. The captured YouTube description prints no Discord invite URL."
+    }
+  },
+  "not_opened_printed_urls": [
+    {
+      "url": "https://www.youtube.com/@aiDotEngineer",
+      "printed_on": "captures/youtube.md Uploaded by",
+      "reason": "Printed channel URL. Not on the shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://x.com/MaximeRivest",
+      "printed_on": "captures/youtube.md Description Speakers",
+      "reason": "Printed speaker-info URL. Not on the shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://linkedin.com/in/maximerivest",
+      "printed_on": "captures/youtube.md Description Speakers",
+      "reason": "Printed speaker-info URL. Not on the shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://maximerivest.com",
+      "printed_on": "captures/youtube.md Description Speakers",
+      "reason": "Printed speaker-info URL. Not on the shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://x.com/isaacbmiller1",
+      "printed_on": "captures/youtube.md Description Speakers",
+      "reason": "Printed speaker-info URL. Not on the shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://www.linkedin.com/in/miller-isaac/",
+      "printed_on": "captures/youtube.md Description Speakers",
+      "reason": "Printed speaker-info URL. Not on the shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://ai.engineer/talks/GgLQ02aO-hs-the-unreasonable-effectiveness-of-separating-the-task-from-the-model",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed talk-page URL. Not on the shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://ai.engineer",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed conference landing URL. Not on the shortlist. Not opened by this extractor."
+    }
+  ],
+  "not_opened_packet_urls": [
+    {
+      "url": "https://dspy.ai/",
+      "reason": "Packet DSPy documentation lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://github.com/stanfordnlp/dspy",
+      "reason": "Packet DSPy repository lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://dspy.ai/getting-started/gepa-optimization",
+      "reason": "Packet GEPA optimization lead. Heard Jeppa was not equated to printed GEPA. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://dspy.ai/community/use-cases",
+      "reason": "Packet DSPy use-case lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.cmpnd.ai/",
+      "reason": "Packet cmpnd homepage lead. Printed cmpnd appears on the YouTube description. The packet homepage was not on the shortlist and was not opened."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/separating-task-from-model.html",
+      "reason": "Packet cmpnd blog lead for DSPy 4.0. Heard DSPy 4 was not rewritten as printed DSPy 4.0. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/rlms-in-dspy.html",
+      "reason": "Packet cmpnd RLM blog lead. Heard RLM and recursive language models were not equated to this printed page. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://blog.isaacbmiller.com/posts/rlm",
+      "reason": "Packet RLM blog lead. Heard RLM was not equated to this printed page. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://nlp.stanford.edu/",
+      "reason": "Packet Stanford NLP homepage lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://hai.stanford.edu/research/dspy-compiling-declarative-language-model-calls-into-state-of-the-art-pipelines",
+      "reason": "Packet Stanford HAI DSPy lead. Not on the shortlist. Not opened."
+    }
+  ],
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist.",
+    "demonstration": "The YouTube watch URL was the only shortlisted demonstration URL. Printed talk-page URL was not fetched.",
+    "agent_orchestration": "This direction is ai_platforms_developer_tooling. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "official_docs",
+    "discord_invite"
+  ],
+  "note": "Fetched only the scout shortlist URL https://www.youtube.com/watch?v=GgLQ02aO-hs with MCP firecrawl_scrape. Did not search. Did not open packet URLs. Did not open printed speaker-info, channel, or talk-page URLs. Did not call Context7. Did not treat the YouTube auto-caption Transcript section as the storage transcript. Transcript text was not copied into this file or into captures/youtube.md. Repository, paper, case-study, official-docs, and Discord-invite hunts remain insufficient. Heard Alex Zeng, DSPy 4, RLM, RLLMs, and Jeppa were kept separate from printed DSPy 4.0, GEPA, cmpnd, and Omar Khattab. No mission was seeded. No guide was written. No PDF was committed. Nothing was committed."
+}

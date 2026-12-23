@@ -1,0 +1,91 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "category_code": "prompting_llm_programming",
+  "tool": "firecrawl_scrape",
+  "cli": "not invoked; firecrawl was not on PATH",
+  "conversation_id": "c95e9c61-946b-47c7-abee-b432fdc2ca9d",
+  "onlyMainContent": true,
+  "shortlist_urls": [
+    "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+  ],
+  "urls_fetched": [
+    "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+  ],
+  "urls_failed": [],
+  "urls_not_fetched": [
+    {
+      "url": "https://x.com/MaximeRivest",
+      "reason": "Named in the YouTube description. Not on the scout shortlist. Not opened."
+    },
+    {
+      "url": "https://linkedin.com/in/maximerivest",
+      "reason": "Named in the YouTube description. Not on the scout shortlist. Not opened."
+    },
+    {
+      "url": "https://maximerivest.com",
+      "reason": "Named in the YouTube description. Not on the scout shortlist. Not opened."
+    },
+    {
+      "url": "https://x.com/isaacbmiller1",
+      "reason": "Named in the YouTube description. Not on the scout shortlist. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/in/miller-isaac/",
+      "reason": "Named in the YouTube description. Not on the scout shortlist. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/talks/GgLQ02aO-hs-the-unreasonable-effectiveness-of-separating-the-task-from-the-model",
+      "reason": "Named in the YouTube description. Not on the scout shortlist. Not opened."
+    },
+    {
+      "url": "https://ai.engineer",
+      "reason": "Named in the YouTube description. Not on the scout shortlist. Not opened."
+    }
+  ],
+  "capture_count": 1,
+  "package_or_library_named": true,
+  "packages_or_libraries_named": [
+    "DSPy"
+  ],
+  "package_or_library_note": "The watch-page description names DSPy, DSPy 3.5, and DSPy 4.0. Chapter headings print DSPY. The title does not name a package. Heard DS9 and Aspire were not printed on the title, description, or chapter headings.",
+  "arxiv_mcp": "not connected",
+  "github_captures": [],
+  "arxiv_captures": [],
+  "environment_verify": {
+    "command": "npm run verify:environment",
+    "exit_code": 1,
+    "detail": "Node 24+ is required; found v22.24.0. Firecrawl MCP scrape still succeeded."
+  },
+  "captures": [
+    {
+      "source_id": "s1",
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "kind": "demonstration",
+      "origin": "assigned_video_id",
+      "status": "captured",
+      "http_status": 200,
+      "locator": "https://www.youtube.com/watch?v=GgLQ02aO-hs \u2014 watch page title, description, channel, upload date, and chapter headings; Transcript section omitted",
+      "retrieved_at": "2026-12-23T15:39:23Z",
+      "sha256": "97ff9bd7b5f3dfa4f59b8fd9d37822a37578ab8ae36efe348a0feca54673e07d",
+      "path": "artifacts/runs/e8979151-6807-4a50-9de5-97cf3290ed37/directions/prompting_llm_programming/captures/youtube-GgLQ02aO-hs.md",
+      "title": "The Unreasonable Effectiveness of Separating the Task from the Model \u2014 Maxime Rivest & Isaac Miller",
+      "channel": "AI Engineer",
+      "channel_url": "https://www.youtube.com/@aiDotEngineer",
+      "upload_date": "2026-07-23",
+      "upload_date_iso": "2026-07-23T10:45:06-07:00",
+      "description_present": true,
+      "youtube_auto_captions_returned": true,
+      "youtube_auto_captions_saved": false,
+      "youtube_auto_captions_are_storage_transcript": false,
+      "publisher": "AI Engineer",
+      "tier": "primary",
+      "publication_date": "2026-07-23",
+      "event_date": "2026-07-23",
+      "tool": "firecrawl",
+      "firecrawl_scrape_id": "01a2a38e-0a5f-7647-bf31-ea7bc8f288b5",
+      "onlyMainContent": true
+    }
+  ],
+  "note": "Fetched only the scout shortlist URL. YouTube auto-captions were returned by Firecrawl and omitted from saved bytes. Packet URLs were not opened. No mission was seeded. No guide was written. No transcript text is in the saved capture."
+}
