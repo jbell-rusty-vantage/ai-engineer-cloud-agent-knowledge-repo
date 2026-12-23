@@ -1,0 +1,146 @@
+{
+  "video_id": "jRCpXUjz4CI",
+  "run_id": "a384013f-facd-4a5f-9f8d-d3188a2b7373",
+  "category_code": "post_training_continual_learning",
+  "retrieved_at": "2026-12-23T11:40:48Z",
+  "question": "What do opened primary pages establish about using Harbor rollout trajectories and rewards for SFT, reinforcement learning, the heard Tinker integration, and heard Jeepa or evolutionary hill climbing in jRCpXUjz4CI, without equating heard Jeepa to printed GEPA unless a captured page does so?",
+  "scout_path": "artifacts/runs/a384013f-facd-4a5f-9f8d-d3188a2b7373/directions/post_training_continual_learning/scout.json",
+  "scout_sha256": "ac48b8ab6d7bfecce7ac2dab507a87fb81697fddaf770b43e1322f047d6b589a",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 20,
+  "scout_attempt_count": 21,
+  "firecrawl_cli_on_path": false,
+  "firecrawl_called": false,
+  "firecrawl_mcp_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_fetched": false,
+  "packet_urls_opened": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "context7_called": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "transcript_text_copied": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "urls_fetched": [],
+  "capture_count": 0,
+  "page_captured": false,
+  "capture_markdown_written": false,
+  "capture_markdown_dir": "artifacts/runs/a384013f-facd-4a5f-9f8d-d3188a2b7373/captures/post_training_continual_learning/",
+  "note": "No scout URL was available. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 20 queries and no URL. The first query Harbor training SFT trajectories rewards was retried once more and again returned HTTP 432. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no talk page, opened no GitHub page, opened no arXiv page, and did not search. Packet URLs named in scout.json, including https://www.harborframework.com/ and GitHub Harbor repositories, were leads only and were not opened. Packet GEPA URLs and packet Terminal-Bench paper URLs were not opened and were not added. No new URL was invented. Firecrawl was not called because no scout URL existed. Heard Jeepa was not equated to printed GEPA. Heard after query was not equated to printed AfterQuery. Heard Tinker was not equated to a printed organization or product name. The August packet is a lead and is not evidence. Claims that cannot be supported because no page was opened are insufficient. They are not asserted from the transcript or the packet.",
+  "name_separation": {
+    "jeepa": "Heard Jeepa was not equated to printed GEPA. The scout query Jeepa GEPA returned HTTP 432 and no page. No scout URL was available, so no captured page equated those strings.",
+    "gepa": "Printed GEPA was not added as a URL. Packet GEPA URLs were not opened. No captured page equated heard Jeepa to printed GEPA.",
+    "after_query": "Heard after query was not equated to printed AfterQuery. Those strings were searched as separate queries. No scout URL was available, so no captured page equated them.",
+    "afterquery": "Printed AfterQuery was searched separately from heard after query. No scout URL was available, so no captured page equated those strings.",
+    "tinker": "Heard Tinker was not equated to a printed organization or product name. No scout URL was available, so no captured page settled identity.",
+    "harbor": "Heard Harbor was searched as Harbor. Packet homepage https://www.harborframework.com/ and GitHub Harbor repositories were leads only. Tavily returned no URL, so those strings were not shortlisted and were not fetched.",
+    "packet": "The August packet is a lead, not evidence. Packet URLs were not opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Harbor agent evaluation framework GitHub",
+        "Tinker GitHub reinforcement learning",
+        "site:github.com Harbor training SFT RL",
+        "Harbor training SFT trajectories rewards"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json insufficient.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. Packet Harbor repository URLs were not returned and were not shortlisted. No README or example path was captured. No repository URL was invented."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "Harbor SFT reinforcement learning trajectories arxiv",
+        "site:arxiv.org Harbor reinforcement learning",
+        "Jeepa arxiv",
+        "Jeepa Harbor evolutionary hill climbing",
+        "Jeepa context text-based optimization",
+        "Jeepa GEPA"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json insufficient.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Heard Jeepa was not equated to printed GEPA. Packet GEPA URLs and packet Terminal-Bench paper URLs were not opened. Context7 was not used as a paper source. Firecrawl paper tools were not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Tinker Harbor integration reinforcement learning",
+        "Tinker Harbor",
+        "Tinker docs Harbor",
+        "after query Harbor post-training",
+        "AfterQuery Harbor post-training"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json insufficient.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every case-study query returned HTTP 432 and no URL. The recording says Tinker launched an integration with Harbor and that after query post-trained a model using Harbor. Heard after query was not equated to printed AfterQuery. Heard Tinker was not equated to a printed organization or product name. No named deployment, customer, or internal system page was opened. No case-study URL was invented."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Harbor training SFT trajectories rewards",
+        "Harbor framework reinforcement learning docs",
+        "Harbor SFT",
+        "harborframework.com training SFT RL",
+        "Tinker post-training documentation",
+        "Harbor evolutionary hill climbing"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json insufficient.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration and docs query returned HTTP 432 and no URL. Harbor training docs and Tinker docs were preferred hunts. Packet homepage and docs URLs were not opened and were not shortlisted. No notebook, runnable example, or repository walk-through was captured. No demonstration URL was invented."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for jRCpXUjz4CI was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs stayed leads. None was opened. Packet GEPA URLs and packet Terminal-Bench paper URLs were not added.",
+    "agent_orchestration": "This direction is post_training_continual_learning. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_query_count": 20,
+    "mcp_attempt_count": 21,
+    "https_called": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  }
+}

@@ -1,0 +1,572 @@
+{
+  "video_id": "jRCpXUjz4CI",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Alex Shaw Harbor Laude Institute Terminal-Bench",
+      "Ryan Marten Harbor Laude Institute Terminal-Bench",
+      "Laude Institute official site laude.org",
+      "Harbor agent evaluation framework harborframework.com",
+      "Terminal-Bench official tbench.ai",
+      "Everything Is a Rollout Alex Shaw Harbor jRCpXUjz4CI",
+      "Alex Shaw Harbor Laude Institute"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "extract_called": true,
+    "extract_urls": ["https://www.youtube.com/watch?v=jRCpXUjz4CI"],
+    "extract_http_status": 432,
+    "https_called": false,
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the identity queries and on a retry. MCP tavily_extract returned HTTP 432 on the YouTube watch URL. HTTPS was not called because the failure was quota. tvly was not on PATH and was not installed. No page was scraped. Packet URLs were not opened. The YouTube page was not opened. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search."
+  },
+  "absent_kinds": {
+    "protocol": "The recording names no protocol. It does not say MCP or Model Context Protocol.",
+    "paper": "The recording names no paper and no arXiv id. Packet Terminal-Bench paper URLs were not opened.",
+    "repository": "The recording names no GitHub owner or repository. Packet Harbor and Terminal-Bench repository URLs were not opened."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Alex Shaw"],
+      "names_printed": ["Alex Shaw"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the speaker's name is Alex Shaw and that he works at Lot Institute. The catalog title prints Alex Shaw. Those speaker strings match. Heard Lot Institute was not equated to printed Laude Institute. The packet title Founding Member of Technical Staff was not heard. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "An unnamed introducer is thanked at the open. No name is given."
+    },
+    {
+      "id": "e3",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": ["Ryan Marten"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Printed catalog co-speaker. The recording does not say Ryan Marten. Catalog also prints Ryan Marten, Bespoke Labs, on liG97YXaTSA. Those rows were not merged. Packet employment at Laude Institute was not heard. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "person",
+      "names_heard": ["France Chalet", "Francois", "Francois's"],
+      "names_printed": ["François Chollet"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard tweet author. The recording says France Chalet, then Francois and Francois's tweet. The August packet prints François Chollet. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e5",
+      "kind": "person",
+      "names_heard": ["Stay Sassy Sassy"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard tweet author, with two A's. No printed catalog name. Identity unresolved."
+    },
+    {
+      "id": "e6",
+      "kind": "person",
+      "names_heard": ["Satcha Nadella"],
+      "names_printed": ["Satya Nadella"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in a quote from the applied compute podcast. The August packet prints Satya Nadella. Those strings were not equated. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "person",
+      "names_heard": ["Swix"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as saying his team at Cognition migrated all their valves to harbor. No surname is spoken. Heard Swix was not equated to a printed Swyx spelling."
+    },
+    {
+      "id": "e8",
+      "kind": "person",
+      "names_heard": ["Kevin Goo"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the creator of auto agent. No organization is spoken. Catalog Kevin Hou, Google DeepMind, is a different printed name and was not merged."
+    },
+    {
+      "id": "e9",
+      "kind": "organization",
+      "names_heard": ["Lot Institute"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard employer. The recording says the speaker works at Lot Institute. Heard Lot Institute was not equated to printed Laude Institute. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e10",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Laude Institute"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Printed catalog organization cell and packet employer. The recording does not say Laude Institute. Packet URL https://www.laude.org/ was not opened. Catalog organization cell Laude Institute appears on this row only. Laude Institute is not a mega-company. AWS is not Amazon."
+    },
+    {
+      "id": "e11",
+      "kind": "organization",
+      "names_heard": ["Harbor team"],
+      "names_printed": ["Harbor"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard hiring line: the Harbor team is growing. The packet treats Harbor as a product organization under Laude Institute. Those parent strings were not equated. This is the team the close of the talk is about."
+    },
+    {
+      "id": "e12",
+      "kind": "organization",
+      "names_heard": ["ramp"],
+      "names_printed": ["Ramp"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as recently announcing rampbench. Catalog organization cell Ramp appears on earlier and later rows. Heard ramp was not equated to printed Ramp by a page opened here. Ramp is not Lot Institute."
+    },
+    {
+      "id": "e13",
+      "kind": "organization",
+      "names_heard": ["HubSpot"],
+      "names_printed": ["HubSpot"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a developer-first product example for the agents-using-your-product eval type. Catalog search for HubSpot hits no row."
+    },
+    {
+      "id": "e14",
+      "kind": "organization",
+      "names_heard": ["Stripe"],
+      "names_printed": ["Stripe"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a developer-first product example. Catalog organization cell Stripe appears on earlier rows. Stripe is not Lot Institute."
+    },
+    {
+      "id": "e15",
+      "kind": "organization",
+      "names_heard": ["data bricks"],
+      "names_printed": ["Databricks"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a machine-learning company worth hundreds of billions. The packet prints Databricks as a founder affiliation. Heard data bricks was not equated to printed Databricks. Databricks is not Lot Institute."
+    },
+    {
+      "id": "e16",
+      "kind": "organization",
+      "names_heard": ["applied compute"],
+      "names_printed": ["Applied Compute"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the applied compute podcast. Catalog organization cell Applied Compute appears on other rows. Heard applied compute was not equated to printed Applied Compute."
+    },
+    {
+      "id": "e17",
+      "kind": "organization",
+      "names_heard": ["Cognition"],
+      "names_printed": ["Cognition"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as Swix's team, which migrated valves to harbor, and as releasing Frontier Code. Catalog organization cell Cognition appears on earlier and later rows. Cognition is not Lot Institute."
+    },
+    {
+      "id": "e18",
+      "kind": "organization",
+      "names_heard": ["Scale"],
+      "names_printed": ["Scale"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as launching Sweet Atlas on Harbor. Catalog organization cell Scale AI appears on no row. Heard Scale was not equated to Scale AI or Scalekit."
+    },
+    {
+      "id": "e19",
+      "kind": "organization",
+      "names_heard": ["pool side"],
+      "names_printed": ["Poolside"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as using Harbor for model-training evaluations. Catalog cells print Poolside and Poolside, Inc. Heard pool side was not equated to those printed cells."
+    },
+    {
+      "id": "e20",
+      "kind": "organization",
+      "names_heard": ["lang chain"],
+      "names_printed": ["LangChain"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as integrating deep agents and sandboxes into Harbor. Catalog cells print LangChain and Langchain. Heard lang chain was not equated to those printed cells."
+    },
+    {
+      "id": "e21",
+      "kind": "organization",
+      "names_heard": ["Snorkel"],
+      "names_printed": ["Snorkel"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as releasing Senior Sweet Bench that day. Catalog cells print Snorkel and Snorkel AI. Heard Snorkel was not equated to Snorkel AI. Snorkel is not Lot Institute."
+    },
+    {
+      "id": "e22",
+      "kind": "organization",
+      "names_heard": ["handshake"],
+      "names_printed": ["Handshake"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the builder of Banker toolbench. Catalog search for Handshake hits no row. Heard handshake was not equated to a printed Handshake spelling by a page opened here."
+    },
+    {
+      "id": "e23",
+      "kind": "organization",
+      "names_heard": ["after query"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as post-training a model using Harbor. Heard after query was not equated to a printed AfterQuery spelling."
+    },
+    {
+      "id": "e24",
+      "kind": "organization",
+      "names_heard": ["modal"],
+      "names_printed": ["Modal"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the Harbor Exec demo sandbox host. Catalog organization cell Modal appears on earlier and later rows. Heard modal was not equated to printed Modal by a page opened here. Modal is not Lot Institute."
+    },
+    {
+      "id": "e25",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Stanford University", "Stanford"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only organization. The recording does not say Stanford. Packet Terminal-Bench URL was not opened. Catalog cells Stanford and Stanford NLP are other speakers."
+    },
+    {
+      "id": "e26",
+      "kind": "product",
+      "names_heard": ["Harbor", "harbor"],
+      "names_printed": ["Harbor"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as an agent evaluation and RL environment framework, an environment format, a parallel rollout framework, and a registry. Packet URLs https://www.harborframework.com/ and GitHub Harbor repos were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e27",
+      "kind": "product",
+      "names_heard": ["Harbor Exec"],
+      "names_printed": ["Harbor Exec"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as the launched feature for agentic map reduce. The recording says it is going to go away kind of soon."
+    },
+    {
+      "id": "e28",
+      "kind": "product",
+      "names_heard": ["harbor run", "harbor servers"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard command-line and hosted-launch strings in the eval demo. No URL is spoken."
+    },
+    {
+      "id": "e29",
+      "kind": "product",
+      "names_heard": ["codeex", "codec"],
+      "names_printed": ["Codex", "Codex CLI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in the terminal bench demo and in the Harbor Exec session input. The August packet prints Codex and Codex CLI. Those strings were not equated. OpenAI is not named in the recording. Codex is a division of OpenAI on later ledger lines. This talk is not about OpenAI."
+    },
+    {
+      "id": "e30",
+      "kind": "product",
+      "names_heard": ["cursor CLI"],
+      "names_printed": ["Cursor CLI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the cheap and fast map agent. Heard cursor CLI was not equated to printed Cursor CLI or to catalog organization Cursor."
+    },
+    {
+      "id": "e31",
+      "kind": "product",
+      "names_heard": ["Tinker"],
+      "names_printed": ["Tinker"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as launching an integration with Harbor for reinforcement learning. Catalog search for Tinker hits no row."
+    },
+    {
+      "id": "e32",
+      "kind": "product",
+      "names_heard": ["auto agent"],
+      "names_printed": ["Auto Agent"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a self-optimizing agent created by Kevin Goo that takes a Harboral. Heard auto agent was not equated to printed Auto Agent by a page opened here."
+    },
+    {
+      "id": "e33",
+      "kind": "product",
+      "names_heard": ["deep agents"],
+      "names_printed": ["deep agents"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a lang chain integration into Harbor, with their sandboxes."
+    },
+    {
+      "id": "e34",
+      "kind": "product",
+      "names_heard": ["Twitter"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The speaker points to his Twitter for hiring and says the docs link is there. No handle or URL is spoken."
+    },
+    {
+      "id": "e35",
+      "kind": "product",
+      "names_heard": ["obsidian"],
+      "names_printed": ["Obsidian"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as an example corpus for agentic map reduce over notes. Catalog search for Obsidian hits no row."
+    },
+    {
+      "id": "e36",
+      "kind": "library",
+      "names_heard": ["Harbor"],
+      "names_printed": ["Harbor"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording calls Harbor an open-source framework. It does not name a package, import path, or PyPI project. Packet PyPI URL was not opened."
+    },
+    {
+      "id": "e37",
+      "kind": "repository",
+      "names_heard": [],
+      "names_printed": ["laude-institute/harbor", "harbor-framework/terminal-bench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only repositories. The recording names Harbor and terminal bench and does not name a GitHub owner. Packet URLs were not opened."
+    },
+    {
+      "id": "e38",
+      "kind": "paper",
+      "names_heard": [],
+      "names_printed": ["arXiv:2601.11868"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Packet-only paper. The recording names no paper and no arXiv id. Packet paper URLs were not opened."
+    },
+    {
+      "id": "e39",
+      "kind": "model",
+      "names_heard": ["GPT1"],
+      "names_printed": ["GPT-1"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named in the 2018 scene-setting. Heard GPT1 was not equated to a printed GPT-1 model card."
+    },
+    {
+      "id": "e40",
+      "kind": "model",
+      "names_heard": ["GPT 5.5"],
+      "names_printed": ["GPT 5.5"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named in the 2026 phone-number example and in the terminal bench demo. No model card URL is spoken."
+    },
+    {
+      "id": "e41",
+      "kind": "model",
+      "names_heard": ["fable 5", "Fable"],
+      "names_printed": ["Claude Fable 5"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the Harbor Exec reduce model. The August packet prints Claude Fable 5. The recording does not say Claude in that reduce-step sentence. Heard fable 5 was not equated to Claude Fable 5."
+    },
+    {
+      "id": "e42",
+      "kind": "benchmark",
+      "names_heard": ["terminal bench 2.1"],
+      "names_printed": ["Terminal-Bench", "Terminal-Bench 2.1"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named in the live harbor run demo. The catalog title prints Terminal-Bench. Heard terminal bench 2.1 was not equated to printed Terminal-Bench or Terminal-Bench 2.1. Packet URLs were not opened."
+    },
+    {
+      "id": "e43",
+      "kind": "benchmark",
+      "names_heard": ["rampbench", "aubench"],
+      "names_printed": ["RampBench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a ramp announcement built off an internal codebase. Heard rampbench and aubench were kept separate and were not equated to printed RampBench."
+    },
+    {
+      "id": "e44",
+      "kind": "benchmark",
+      "names_heard": ["Frontier Suite"],
+      "names_printed": ["Frontier Suite"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as an ultra long horizon software engineering benchmark built on Harbor. No builder organization is named in that sentence."
+    },
+    {
+      "id": "e45",
+      "kind": "benchmark",
+      "names_heard": ["Banker toolbench"],
+      "names_printed": ["Banker Toolbench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as an investment banking benchmark built by handshake on Harbor."
+    },
+    {
+      "id": "e46",
+      "kind": "benchmark",
+      "names_heard": ["Rune bench"],
+      "names_printed": ["RuneBench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a benchmark for how well agents can play Runescape. Heard Rune bench was not equated to printed RuneBench."
+    },
+    {
+      "id": "e47",
+      "kind": "benchmark",
+      "names_heard": ["Sweet Atlas"],
+      "names_printed": ["Sweet Atlas"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as Scale's suite launched on Harbor. Heard Sweet Atlas was not equated to a printed SWE Atlas spelling."
+    },
+    {
+      "id": "e48",
+      "kind": "benchmark",
+      "names_heard": ["Frontier Code"],
+      "names_printed": ["Frontier Code"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a Cognition Harbor benchmark released recently."
+    },
+    {
+      "id": "e49",
+      "kind": "benchmark",
+      "names_heard": ["Senior Sweet Bench"],
+      "names_printed": ["Senior Sweet Bench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a Snorkel benchmark released that day, measuring agents under ambiguity with behavioral feedback. Heard Senior Sweet Bench was not equated to Senior SWE-bench."
+    },
+    {
+      "id": "e50",
+      "kind": "case_study",
+      "names_heard": ["rampbench", "aubench"],
+      "names_printed": ["RampBench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Named as a company eval built off ramp's internal codebase so they can pick a coding agent or model for internal use cases."
+    },
+    {
+      "id": "e51",
+      "kind": "case_study",
+      "names_heard": ["64 in parallel", "terminal bench 2.1", "codeex", "GPT 5.5"],
+      "names_printed": ["Terminal-Bench 2.1", "Codex", "GPT 5.5"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Live eval demo. The recording also mentions a launch command for harbor servers and 10,000 overnight rollouts."
+    },
+    {
+      "id": "e52",
+      "kind": "case_study",
+      "names_heard": ["Harbor Exec", "codec sessions", "cursor CLI", "fable 5", "modal"],
+      "names_printed": ["Harbor Exec", "Codex", "Cursor CLI", "Claude Fable 5", "Modal"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Live map-reduce demo over codec sessions from the June 20s, limited to 32, writing analysis.json and feedback.md. Heard names were not equated to the packet printings."
+    },
+    {
+      "id": "e53",
+      "kind": "case_study",
+      "names_heard": ["Tinker"],
+      "names_printed": ["Tinker"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a launched Harbor integration used for reinforcement learning from rollout rewards and trajectories."
+    },
+    {
+      "id": "e54",
+      "kind": "case_study",
+      "names_heard": ["Cognition", "Swix"],
+      "names_printed": ["Cognition"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard claim that Swix's team at Cognition migrated all their valves to harbor."
+    },
+    {
+      "id": "e55",
+      "kind": "case_study",
+      "names_heard": ["Scale", "Sweet Atlas"],
+      "names_printed": ["Scale", "Sweet Atlas"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard claim that Scale launched Sweet Atlas on Harbor."
+    },
+    {
+      "id": "e56",
+      "kind": "case_study",
+      "names_heard": ["pool side"],
+      "names_printed": ["Poolside"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard claim that pool side uses Harbor for all of their evaluations for model training."
+    },
+    {
+      "id": "e57",
+      "kind": "case_study",
+      "names_heard": ["lang chain", "deep agents"],
+      "names_printed": ["LangChain", "deep agents"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard claim that lang chain integrated deep agents and their sandboxes into Harbor."
+    },
+    {
+      "id": "e58",
+      "kind": "case_study",
+      "names_heard": ["Snorkel", "Senior Sweet Bench"],
+      "names_printed": ["Snorkel", "Senior Sweet Bench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard claim that Snorkel released Senior Sweet Bench that day."
+    },
+    {
+      "id": "e59",
+      "kind": "case_study",
+      "names_heard": ["handshake", "Banker toolbench"],
+      "names_printed": ["Handshake", "Banker Toolbench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard claim that handshake built Banker toolbench on Harbor."
+    },
+    {
+      "id": "e60",
+      "kind": "case_study",
+      "names_heard": ["after query"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard claim that after query post-trained a model using Harbor."
+    }
+  ]
+}

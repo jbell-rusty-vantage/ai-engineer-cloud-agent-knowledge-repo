@@ -1,0 +1,117 @@
+{
+  "video_id": "jRCpXUjz4CI",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "a384013f-facd-4a5f-9f8d-d3188a2b7373",
+  "retrieved_at": "2026-12-23T11:41:35Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package. captures.json records captures [], fetched [], scout_shortlist [], capture_count 0, page_captured false, and scout_shortlist_empty true after Tavily HTTP 432. No opened page named a package, library, or SDK.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Harbor",
+      "where": "captures.json question; captures.json orchestration.framework; scout.json query Harbor agent evaluation framework official docs",
+      "why": "Heard framework and product string. The framework capture named_framework is null. Harbor was not equated to a named GitHub repository. No captured page named an installable Harbor package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "Harbor Exec",
+      "where": "captures.json question; scout.json query Harbor Exec official docs; captures.json hunts.case_study",
+      "why": "Heard map-reduce string. No capture opened a Harbor Exec page. No captured page named a Harbor Exec package, library, or SDK."
+    },
+    {
+      "name": "codeex",
+      "where": "captures.json name_separation.heard_codeex_not_equated_to_printed_codex; scout.json query Harbor run codeex GPT 5.5",
+      "why": "Heard tool string. Heard codeex was not equated to printed Codex. The tools capture opened no page. No captured page named a package."
+    },
+    {
+      "name": "Codex",
+      "where": "captures.json name_separation.heard_codeex_not_equated_to_printed_codex; scout.json query Harbor Codex",
+      "why": "Printed spelling kept separate from heard codeex and heard codec. The query returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "codec",
+      "where": "captures.json name_separation.heard_codec_not_equated_to_printed_codex; scout.json query Harbor Exec codec sessions",
+      "why": "Heard sessions string. Heard codec was not equated to printed Codex. No captured page named a package."
+    },
+    {
+      "name": "cursor CLI",
+      "where": "captures.json name_separation.heard_cursor_cli_not_equated_to_printed_cursor_cli; scout.json query Harbor Exec cursor CLI",
+      "why": "Heard tools-hunt string. Heard cursor CLI was not equated to printed Cursor CLI. The tools capture opened no page. No captured page named a package."
+    },
+    {
+      "name": "Cursor CLI",
+      "where": "scout.json printed-spelling query Harbor Exec Cursor CLI; captures.json name_separation",
+      "why": "Printed spelling kept separate from heard cursor CLI. The query returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "fable 5",
+      "where": "captures.json name_separation.heard_fable_5_not_equated_to_printed_claude_fable_5; scout.json query Harbor Exec fable 5",
+      "why": "Heard reduce-model string. The recording does not say Claude in the reduce-step sentence. Heard fable 5 was not equated to printed Claude Fable 5. No captured page named a package."
+    },
+    {
+      "name": "Claude Fable 5",
+      "where": "scout.json printed-spelling query Harbor Exec Claude Fable 5; captures.json name_separation",
+      "why": "Printed spelling kept separate from heard fable 5. The query returned HTTP 432 and no URL. No captured page named this model or package."
+    },
+    {
+      "name": "modal",
+      "where": "captures.json name_separation.heard_modal_not_equated_to_printed_modal; scout.json query Harbor Exec modal",
+      "why": "Heard sandbox-host string. Heard modal was not equated to printed Modal. No captured page named a package."
+    },
+    {
+      "name": "Modal",
+      "where": "scout.json printed-spelling query Harbor Exec Modal; captures.json name_separation",
+      "why": "Printed spelling kept separate from heard modal. The query returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "lang chain deep agents",
+      "where": "captures.json name_separation.heard_lang_chain_not_equated_to_printed_langchain; scout.json query lang chain deep agents Harbor",
+      "why": "Heard tools string. Heard lang chain deep agents was not equated to printed LangChain deep agents. No captured page named a package."
+    },
+    {
+      "name": "LangChain deep agents",
+      "where": "scout.json printed-spelling query LangChain deep agents Harbor; captures.json name_separation",
+      "why": "Printed spelling kept separate from heard lang chain. The query returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "GPT 5.5",
+      "where": "scout.json query Harbor run codeex GPT 5.5; captures.json orchestration.tools locator",
+      "why": "Heard model string in a scout tools query. No captured page named a GPT 5.5 package, library, or SDK."
+    },
+    {
+      "name": "terminal bench",
+      "where": "scout.json query Harbor run 64 parallel terminal bench; captures.json hunts.demonstration",
+      "why": "Heard demonstration string. Printed Terminal-Bench was not added. No captured page named a terminal-bench package."
+    },
+    {
+      "name": "harborframework.com",
+      "where": "scout.json query harborframework.com docs; captures.json orchestration.framework locator",
+      "why": "Packet domain string used as a search lead only. The packet URL was not opened. No captured page named a package from that domain."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/scout.json"
+  ],
+  "transcript_text_copied": false
+}

@@ -1,0 +1,92 @@
+{
+  "video_id": "jRCpXUjz4CI",
+  "category_code": "post_training_continual_learning",
+  "run_id": "a384013f-facd-4a5f-9f8d-d3188a2b7373",
+  "retrieved_at": "2026-12-23T11:41:46Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "no_package_named",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No captured package was named. This direction's captures.json records capture_count 0, captures [], urls_fetched [], fetched [], and scout_shortlist []. Tavily MCP tavily_search returned HTTP 432 on all 20 scout queries and no URL. The extractor fetched no URL and opened no page. No package, library, or SDK was named by a capture. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Harbor",
+      "where": "captures.json name_separation.harbor; scout.json queries Harbor training SFT trajectories rewards, Harbor framework reinforcement learning docs, Harbor SFT, Harbor agent evaluation framework GitHub, Harbor evolutionary hill climbing, and site:github.com Harbor training SFT RL; intake entity e26 product and e36 library",
+      "why": "Heard and printed framework string. Intake recorded that the recording calls Harbor an open-source framework and does not name a package, import path, or PyPI project. A scout query string and an intake entity are not a captured package. Packet homepage https://www.harborframework.com/ and GitHub Harbor repositories were leads only and were not opened. No capture named a package."
+    },
+    {
+      "name": "Tinker",
+      "where": "captures.json name_separation.tinker; scout.json queries Tinker Harbor integration reinforcement learning, Tinker Harbor, Tinker docs Harbor, Tinker GitHub reinforcement learning, and Tinker post-training documentation; intake entities e31 product and e53 case_study",
+      "why": "Heard Tinker was not equated to a printed organization or product name. A scout query string is not a captured package. No capture named a Tinker package, library, or SDK."
+    },
+    {
+      "name": "Jeepa",
+      "where": "captures.json name_separation.jeepa; scout.json queries Jeepa Harbor evolutionary hill climbing, Jeepa context text-based optimization, Jeepa arxiv, and Jeepa GEPA",
+      "why": "Heard method string. Heard Jeepa was not equated to printed GEPA. The scout query Jeepa GEPA returned HTTP 432 and no page. No capture named a Jeepa package, library, or SDK."
+    },
+    {
+      "name": "GEPA",
+      "where": "captures.json name_separation.gepa; scout.json query Jeepa GEPA; packet/04-technologies.json and packet/03-organizations.md",
+      "why": "Printed packet method string kept separate from heard Jeepa. Packet GEPA URLs were not opened. Packet names are not captures. No capture named a GEPA package."
+    },
+    {
+      "name": "after query",
+      "where": "captures.json name_separation.after_query; scout.json query after query Harbor post-training; intake entity e60 case_study",
+      "why": "Heard after query was not equated to printed AfterQuery. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "AfterQuery",
+      "where": "captures.json name_separation.afterquery; scout.json query AfterQuery Harbor post-training",
+      "why": "Printed AfterQuery was searched separately from heard after query. No captured page named a package."
+    },
+    {
+      "name": "SkyRL",
+      "where": "packet/04-technologies.json RL optimization frameworks (SkyRL, GEPA); packet/03-organizations.md",
+      "why": "Packet framework lead. The packet is a lead and is not evidence. Packet URLs were not opened. Not a package named by a capture."
+    },
+    {
+      "name": "https://www.harborframework.com/ and https://www.harborframework.com/docs",
+      "where": "captures.json name_separation.harbor and name_separation.packet; scout.json query harborframework.com training SFT RL; packet homepage and docs URLs",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures."
+    },
+    {
+      "name": "laude-institute/harbor and harbor-framework/terminal-bench",
+      "where": "intake entity e37 packet-only repositories; captures.json hunts.repository",
+      "why": "Packet-only repositories. Intake recorded that the recording names no GitHub owner or repository. Packet URLs were not opened. No owner, repository, or package was named by a capture."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json site:github.com Harbor training SFT RL",
+      "why": "Repository hunt host. Intake recorded that the recording names no GitHub owner or repository. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "captures_checked": [
+    "directions/post_training_continual_learning/captures.json",
+    "directions/post_training_continual_learning/scout.json"
+  ],
+  "note": "captures.json captures is empty, urls_fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard Jeepa was not equated to printed GEPA. Heard after query was not equated to printed AfterQuery. Heard Tinker was not equated to a printed organization or product name. Packet Harbor, GEPA, SkyRL, and Terminal-Bench URLs were not queried. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "transcript_text_copied": false
+}

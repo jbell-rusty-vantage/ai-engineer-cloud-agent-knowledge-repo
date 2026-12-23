@@ -1,0 +1,47 @@
+{
+  "video_id": "jRCpXUjz4CI",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "evaluation_testing_benchmarking",
+  "application_domain_facets": [
+    "developer_platforms",
+    "general_purpose",
+    "coding_assistants"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording uses terminal-bench and coding-agent demos as evaluation cases. Taxonomy exclusion assigns a system talk whose core is coding to coding agents, and assigns measurement of those runs to evaluation_testing_benchmarking. Coding assistants stays an application-domain facet."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "Harbor Exec map-reduce and overnight harbor-server rollouts are rollout uses. The talk does not specify queues, retries, checkpoints, or a durable workflow engine. Exclusion assigns in-memory agent loops to agent_architecture_harnesses and measurement to evaluation_testing_benchmarking."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0. Heard Alex Shaw at Lot Institute. Catalog prints Alex Shaw, Ryan Marten, and Laude Institute. Heard Lot Institute was not equated to printed Laude Institute. Ryan Marten was not heard. Earlier catalog row liG97YXaTSA prints Ryan Marten at Bespoke Labs and was not merged.",
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened primary pages establish about Harbor as an evaluation framework in jRCpXUjz4CI: environment format of instruction, sandbox, and verifier; rollout loop of sandbox, agent, trajectory, verifier, and reward; four company eval types; terminal bench 2.1 demo; and community benches heard as rampbench or aubench, Frontier Suite, Banker toolbench, Rune bench, Sweet Atlas, Frontier Code, and Senior Sweet Bench, without equating heard spellings to printed packet names unless a captured page does so?",
+      "entity_ids": ["e1", "e9", "e10", "e11", "e26", "e28", "e42", "e43", "e44", "e45", "e46", "e47", "e48", "e49", "e50", "e51"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, framework, and tools does jRCpXUjz4CI describe for Harbor rollouts and Harbor Exec map-reduce, naming the Harbor team and keeping heard Lot Institute separate from printed Laude Institute, and keeping heard codeex, codec, cursor CLI, fable 5, and modal separate from printed Codex, Cursor CLI, Claude Fable 5, and Modal unless a captured page equates them?",
+      "entity_ids": ["e1", "e11", "e26", "e27", "e29", "e30", "e33", "e41", "e52"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do opened primary pages establish about using Harbor rollout trajectories and rewards for SFT, reinforcement learning, the heard Tinker integration, and heard Jeepa or evolutionary hill climbing in jRCpXUjz4CI, without equating heard Jeepa to printed GEPA unless a captured page does so?",
+      "entity_ids": ["e26", "e31", "e53", "e60"],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened primary pages establish about Harbor as a developer platform in jRCpXUjz4CI: open-source parallel rollout framework, registry of about three or 400 Aval sets, harbor run and harbor servers, and integrations heard as lang chain deep agents, Cognition, Scale, pool side, Snorkel, handshake, and after query, without equating heard spellings to printed names unless a captured page does so?",
+      "entity_ids": ["e11", "e17", "e18", "e19", "e20", "e21", "e22", "e23", "e26", "e28", "e36", "e37"],
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "video_id": "jRCpXUjz4CI",
+  "category_code": "ai_platforms_developer_tooling",
+  "run_id": "a384013f-facd-4a5f-9f8d-d3188a2b7373",
+  "retrieved_at": "2026-12-23T11:41:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. captures.json captures is []. capture_count is 0. pages_captured is false. No captured page named a package, library, or SDK. Harbor and the other strings in the direction question, scout queries, and packet leads were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "named_but_not_queried": [
+    {
+      "name": "Harbor",
+      "where": "captures.json question; scout.json queries; captures.json hunts",
+      "why": "Direction question and scout query string. No capture named Harbor as a package. Packet Harbor docs, registry, GitHub, and homepage URLs were leads only and were not opened. Not queried."
+    },
+    {
+      "name": "laude-institute/harbor",
+      "where": "captures.json note; captures.json hunts.repository.reason",
+      "why": "Packet owner/repo string. Not returned, not shortlisted, and not captured. Not treated as a captured package."
+    },
+    {
+      "name": "harbor-framework/terminal-bench",
+      "where": "captures.json note; captures.json hunts.repository.reason",
+      "why": "Packet owner/repo string. Not returned, not shortlisted, and not captured. Not treated as a captured package."
+    },
+    {
+      "name": "lang chain",
+      "where": "captures.json name_separation.lang_chain; scout.json do_not_equate",
+      "why": "Heard spelling. Not equated to printed LangChain. No captured page named a package."
+    },
+    {
+      "name": "LangChain",
+      "where": "captures.json hunts.case_study queries; captures.json name_separation.lang_chain",
+      "why": "Printed spelling kept separate from heard lang chain. Scout queries returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "pool side",
+      "where": "captures.json name_separation.pool_side; scout.json do_not_equate",
+      "why": "Heard spelling. Not equated to printed Poolside. No captured page named a package."
+    },
+    {
+      "name": "Poolside",
+      "where": "captures.json hunts.case_study queries; captures.json name_separation.pool_side",
+      "why": "Printed spelling kept separate from heard pool side. Scout queries returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "after query",
+      "where": "captures.json name_separation.after_query; scout.json do_not_equate",
+      "why": "Heard spelling. Not equated to printed AfterQuery. No captured page named a package."
+    },
+    {
+      "name": "AfterQuery",
+      "where": "captures.json hunts.case_study queries; captures.json name_separation.after_query",
+      "why": "Printed spelling kept separate from heard after query. Scout queries returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "handshake",
+      "where": "captures.json name_separation.handshake; scout.json do_not_equate",
+      "why": "Heard spelling. Not equated to a printed Handshake spelling. No captured page named a package."
+    },
+    {
+      "name": "Cognition",
+      "where": "captures.json question; captures.json hunts.case_study queries",
+      "why": "Named in the direction question and scout queries. No captured page named a Cognition package."
+    },
+    {
+      "name": "Scale",
+      "where": "captures.json question; captures.json hunts.case_study queries",
+      "why": "Named in the direction question and scout queries. No captured page named a Scale package."
+    },
+    {
+      "name": "Snorkel",
+      "where": "captures.json question; captures.json hunts.case_study queries",
+      "why": "Named in the direction question and scout queries. No captured page named a Snorkel package."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/scout.json"
+  ],
+  "fetched": [],
+  "transcript_text_copied": false,
+  "note": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered. No library docs were retrieved."
+}
