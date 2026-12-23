@@ -1,0 +1,427 @@
+{
+  "video_id": "GzqydA1Y9Bk",
+  "oldest_first_index": 91,
+  "published_on": "2023-07-09",
+  "published_on_basis": "datePublished and uploadDate are both 2023-07-09T08:44:03-07:00, which is 2023-07-09T15:44:03Z. The visible Uploaded at line is 2023-07-09 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "Our Last Chance To Control AGI...",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Our Last Chance To Control AGI...",
+  "channel": "Matthew Berman",
+  "length_visible": "10:44",
+  "duration_metadata": "PT10M44S",
+  "jsonld_duration": "PT644S",
+  "length_note": "Visible Length is 10:44. Duration metadata is PT10M44S. JSON-LD duration is PT644S, which is 644 seconds and matches 10:44. The saved capture does not include a seek-slider aria-valuemax.",
+  "category": "Science & Technology",
+  "views": "11971",
+  "likes": "469",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-09 is two calendar days after index 90 (2023-07-07). The description does not link an earlier video. Index 85 was 2023-06-28, eleven calendar days earlier. The caption's few-days-ago interval is not settled by the watch page.",
+  "chapters": [
+    {
+      "title": "The quest for superalignment"
+    },
+    {
+      "title": "Automated alignment approach"
+    },
+    {
+      "title": "Pillars of the new strategy"
+    },
+    {
+      "title": "Resources and challenges"
+    },
+    {
+      "title": "Industry-wide safety efforts"
+    },
+    {
+      "title": "Transparency and future risks"
+    }
+  ],
+  "chapters_note": "Chapter titles are the level-3 headings on the saved watch capture. Start times were not labeled in that capture. The HTML was omitted because the scrape included a Transcript section.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://openai.com/blog/introducing-superalignment",
+    "https://openai.com/blog/our-approach-to-alignment-research",
+    "https://www.deepmind.com/blog/red-teaming-language-models-with-language-models"
+  ],
+  "description_note": "The description says the video reviews OpenAI's recent blog post and announcement about super alignment. It links Superalignment, Previous Blog Post, and Red Teaming. It does not link a Microsoft investment page, a GPT-4 page, or the DeepMind paper.",
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "OpenAI introducing superalignment Ilya Sutskever Jan Leike 20% compute",
+      "include_domains": [
+        "openai.com"
+      ],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/8cec56d6-e9ed-43fd-85a6-155fa2586cc9/captures/tavily-openai-superalignment.json",
+      "sha256": "06f4a9c5d8d6e62fc0e435110b260dfa8dfe1f7765df79f5c276b9477a9de319"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Microsoft OpenAI partnership multiyear multibillion investment Azure site:blogs.microsoft.com",
+      "include_domains": [
+        "blogs.microsoft.com",
+        "news.microsoft.com",
+        "microsoft.com"
+      ],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/8cec56d6-e9ed-43fd-85a6-155fa2586cc9/captures/tavily-microsoft-openai-investment.json",
+      "sha256": "9f1dcc2b35b1e46c875315f8819683fa25a4a769c022db061259017faba864f7"
+    }
+  ],
+  "search_count": 2,
+  "search_limit_note": "Two Tavily searches returned HTTP 432. Snippets were not used. Remaining searches were not sent. Later opens used the watch-page description links and the official Microsoft 2023-01-23 partnership post named by the Microsoft research objective.",
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=GzqydA1Y9Bk",
+      "final_url": "https://www.youtube.com/watch?v=GzqydA1Y9Bk",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/8cec56d6-e9ed-43fd-85a6-155fa2586cc9/captures/youtube-watch-GzqydA1Y9Bk.json",
+      "sha256": "1bbdca072fd2d36cba3547ed9e95bb3c463dd258fc13e26823021ff348dce4ac",
+      "http_status": 200,
+      "retrieved_at": "2026-12-23T18:18:00Z",
+      "page_date_note": "datePublished and uploadDate are 2023-07-09T08:44:03-07:00. Visible Uploaded at is 2023-07-09. Visible Published at is empty. Transcript section omitted from the saved capture."
+    },
+    {
+      "url": "https://openai.com/blog/introducing-superalignment",
+      "final_url": "https://openai.com/index/introducing-superalignment/",
+      "role": "OpenAI superalignment post linked from the watch-page description",
+      "capture_path": "artifacts/runs/8cec56d6-e9ed-43fd-85a6-155fa2586cc9/captures/openai-introducing-superalignment.json",
+      "sha256": "93399708a25fbde2dcbff7c952e779fc2f1061ddc7bf42a4f60ff6428a692d3e",
+      "http_status": 200,
+      "retrieved_at": "2026-12-23T18:18:00Z",
+      "page_date_note": "Visible date July 5, 2023, four calendar days before published_on. The description URL redirected from /blog/introducing-superalignment to /index/introducing-superalignment/. Authors printed as Jan Leike and Ilya Sutskever. This is a 2026-12-23 retrieval of the live page. No article:modified_time was in the saved metadata."
+    },
+    {
+      "url": "https://openai.com/blog/our-approach-to-alignment-research",
+      "final_url": "https://openai.com/index/our-approach-to-alignment-research/",
+      "role": "August 2022 OpenAI alignment post linked from the watch-page description",
+      "capture_path": "artifacts/runs/8cec56d6-e9ed-43fd-85a6-155fa2586cc9/captures/openai-our-approach-to-alignment-research.json",
+      "sha256": "8d5092594e228a40569110513707690a3173084989358ca79caa67f33f2180b6",
+      "http_status": 200,
+      "retrieved_at": "2026-12-23T18:18:00Z",
+      "page_date_note": "Visible date August 24, 2022. The description URL redirected from /blog/our-approach-to-alignment-research to /index/our-approach-to-alignment-research/. Authors printed as Jan Leike, John Schulman, and Jeffrey Wu. This is a 2026-12-23 retrieval of the live page. No article:modified_time was in the saved metadata."
+    },
+    {
+      "url": "https://www.deepmind.com/blog/red-teaming-language-models-with-language-models",
+      "final_url": "https://deepmind.google/blog/red-teaming-language-models-with-language-models/",
+      "role": "DeepMind red-teaming post linked from the watch-page description",
+      "capture_path": "artifacts/runs/8cec56d6-e9ed-43fd-85a6-155fa2586cc9/captures/deepmind-red-teaming-language-models.json",
+      "sha256": "7a76129f1d1848ff954e0b9633af4a4460daaf0e2ba5f6e3e11faca37e84b8ea",
+      "http_status": 200,
+      "retrieved_at": "2026-12-23T18:18:00Z",
+      "page_date_note": "Visible date February 7, 2022. JSON-LD datePublished is 2022-02-07T00:00:00+00:00. article:modified_time is 2026-07-06T11:05:12.104711+00:00, after published_on. The description URL redirected from www.deepmind.com to deepmind.google. Publisher printed as Google DeepMind. The paper at arXiv 2202.03286 was not opened."
+    },
+    {
+      "url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+      "final_url": "https://blogs.microsoft.com/blog/2023/01/23/microsoftandopenaiextendpartnership/",
+      "role": "official Microsoft partnership post for the 10 billion dollar and Azure-credits objective",
+      "capture_path": "artifacts/runs/8cec56d6-e9ed-43fd-85a6-155fa2586cc9/captures/microsoft-openai-extend-partnership-2023-01-23.json",
+      "sha256": "545ce8c2c44cbdf2783cf6a80a0356f199c553dcc74b9ba8bf804f8ef0029adc",
+      "http_status": 200,
+      "retrieved_at": "2026-12-23T18:19:00Z",
+      "page_date_note": "Visible date Jan 23, 2023. article:published_time is 2023-01-23T14:01:51+00:00. article:modified_time is 2023-02-07T18:47:15+00:00. The watch-page description does not link this URL. The page says a multiyear, multibillion dollar investment. It does not print 10 billion, Azure credits, majority, or 2 billion."
+    }
+  ],
+  "open_count": 5,
+  "open_limit_note": "Five Firecrawl opens were used. Firecrawl MCP scrape was used because the firecrawl CLI binary was not on PATH. One open is the watch page. Three opens are the description links. The fifth open is the official Microsoft 2023-01-23 post. The DeepMind paper, OpenAI's own Microsoft partnership post, a GPT-4 page, and Wayback snapshots were not opened.",
+  "not_opened": [
+    "https://arxiv.org/abs/2202.03286",
+    "https://openai.com/blog/openai-and-microsoft-extend-partnership",
+    "https://openai.com/index/gpt-4/",
+    "https://openai.com/careers/search/?c=alignment",
+    "https://web.archive.org/web/20230705000000/https://openai.com/blog/introducing-superalignment",
+    "https://web.archive.org/web/20220824000000/https://openai.com/blog/our-approach-to-alignment-research",
+    "https://web.archive.org/web/20220207000000/https://www.deepmind.com/blog/red-teaming-language-models-with-language-models"
+  ],
+  "retrieval_note": "Current 2026 pages are not automatically the July 2023 pages. OpenAI description URLs redirected to /index/ paths. The DeepMind description URL redirected to deepmind.google and shows a 2026-07-06 modified time. No Wayback snapshot was opened because the five-open limit was used on the watch page and the four primary posts.",
+  "supports": {
+    "c1": [
+      "The July 5, 2023 OpenAI post says that while superintelligence seems far off now, we believe it could arrive this decade."
+    ],
+    "c3": [
+      "The July 5, 2023 post asks how to ensure AI systems much smarter than humans follow human intent.",
+      "The August 24, 2022 post says alignment research aims to make AGI aligned with human values and follow human intent."
+    ],
+    "c4": [
+      "The watch-page description says the video reviews OpenAI's recent blog post and announcement about super alignment, and it links https://openai.com/blog/introducing-superalignment."
+    ],
+    "c5": [
+      "The July 5, 2023 post says the new team is co-led by Ilya Sutskever and Jan Leike. The caption heard Ilya sketzkiver and Jan likey."
+    ],
+    "c6": [
+      "The July 5, 2023 lede says dedicating 20% of the compute we've secured to date to this effort."
+    ],
+    "c7": [
+      "The July 5, 2023 post says we're looking for excellent ML researchers and engineers to join us, and later asks outstanding new researchers and engineers to apply."
+    ],
+    "c8": [
+      "The July 5, 2023 post says superintelligence will be the most impactful technology humanity has ever invented, and could help us solve many of the world's most important problems."
+    ],
+    "c9": [
+      "The July 5, 2023 post says the vast power of superintelligence could also be very dangerous, and could lead to the disempowerment of humanity or even human extinction."
+    ],
+    "c11": [
+      "The July 5, 2023 post names current techniques such as reinforcement learning from human feedback, and outlines the automated-alignment-researcher approach."
+    ],
+    "c12": [
+      "The July 5, 2023 post names reinforcement learning from human feedback.",
+      "The August 24, 2022 post says RL from human feedback is the main technique for aligning deployed language models today. The caption expansion uses through human feedback."
+    ],
+    "c15": [
+      "The July 5, 2023 post says humans won't be able to reliably supervise AI systems much smarter than us."
+    ],
+    "c16": [
+      "The July 5, 2023 post says current alignment techniques will not scale to superintelligence and that new scientific and technical breakthroughs are needed."
+    ],
+    "c17": [
+      "The July 5, 2023 post says current alignment techniques will not scale to superintelligence.",
+      "The August 24, 2022 post says OpenAI does not expect RL from human feedback to be sufficient to align AGI."
+    ],
+    "c18": [
+      "The August 24, 2022 post says today's InstructGPT versions sometimes fail to follow simple instructions, aren't always truthful, don't reliably refuse harmful tasks, and sometimes give biased or toxic responses. The caption verb is fuse."
+    ],
+    "c19": [
+      "The August 24, 2022 post says today's InstructGPT versions sometimes give biased or toxic responses."
+    ],
+    "c22": [
+      "The July 5, 2023 post says we need new scientific and technical breakthroughs, and the lede says we need scientific and technical breakthroughs to steer and control AI systems much smarter than us."
+    ],
+    "c23": [
+      "The July 5, 2023 post says the goal is to build a roughly human-level automated alignment researcher. The caption says human-like automated alignment research."
+    ],
+    "c24": [
+      "The description labels the second OpenAI link Previous Blog Post. The opened page date is August 24, 2022."
+    ],
+    "c25": [
+      "The August 24, 2022 post lists three main pillars: Training AI systems using human feedback; Training AI systems to assist human evaluation; Training AI systems to do alignment research."
+    ],
+    "c26": [
+      "The August 24, 2022 post says finding an indefinitely scalable solution is likely very difficult, and that they aim for a more pragmatic approach: building and aligning a system that can make faster and better alignment research progress than humans can."
+    ],
+    "c28": [
+      "The August 24, 2022 post says AI systems can take over more and more alignment work and ultimately conceive, implement, study, and develop better alignment techniques than we have now."
+    ],
+    "c29": [
+      "The August 24, 2022 post says human researchers will focus more and more of their effort on reviewing alignment research done by AI systems instead of generating this research by themselves."
+    ],
+    "c30": [
+      "The August 24, 2022 post says they will work together with humans to ensure that their own successors are more aligned with humans."
+    ],
+    "c33": [
+      "The August 24, 2022 post says aligning AI systems with human values also poses sociotechnical challenges, such as deciding to whom these systems should be aligned."
+    ],
+    "c37": [
+      "The August 24, 2022 post has a Limitations section that lists several important limitations."
+    ],
+    "c38": [
+      "The August 24, 2022 post says using AI assistance for evaluation has the potential to scale up or amplify even subtle inconsistencies, biases, or vulnerabilities present in the AI assistant."
+    ],
+    "c40": [
+      "The August 24, 2022 post says aligning AGI likely involves solving very different problems than aligning today's AI systems."
+    ],
+    "c41": [
+      "The August 24, 2022 post says if there are major discontinuities or paradigm shifts, then most lessons learned from aligning models like InstructGPT might not be directly useful."
+    ],
+    "c42": [
+      "The August 24, 2022 post says the hardest parts of the alignment problem might not be related to engineering a scalable and aligned training signal."
+    ],
+    "c43": [
+      "The August 24, 2022 post says the least capable models that can help with alignment research might already be too dangerous if not properly aligned."
+    ],
+    "c46": [
+      "The July 5, 2023 post says that to provide a training signal on tasks that are difficult for humans to evaluate, we can leverage AI systems to assist evaluation of other AI systems (scalable oversight)."
+    ],
+    "c47": [
+      "The July 5, 2023 post says we want to understand and control how our models generalize our oversight to tasks we can't supervise (generalization)."
+    ],
+    "c48": [
+      "The July 5, 2023 post says we can test our entire pipeline by deliberately training misaligned models, and confirming that our techniques detect the worst kinds of misalignments (adversarial testing)."
+    ],
+    "c56": [
+      "The July 5, 2023 post calls superintelligence alignment one of the most important unsolved technical problems of our time and says getting this right is critical to achieve our mission."
+    ],
+    "c57": [
+      "The July 5, 2023 post says we are dedicating 20% of the compute we've secured to date over the next four years to solving the problem of superintelligence alignment."
+    ],
+    "c61": [
+      "The July 5, 2023 post says while this is an incredibly ambitious goal and we're not guaranteed to succeed, we are optimistic that a focused, concerted effort can solve this problem."
+    ],
+    "c64": [
+      "The opened red-teaming post is dated February 7, 2022. The current publisher line is Google DeepMind. The caption heard Google deep line and later said DeepMind."
+    ],
+    "c65": [
+      "The February 7, 2022 post says it is possible to automatically find inputs that elicit harmful text from language models by generating inputs using language models themselves."
+    ],
+    "c66": [
+      "The February 7, 2022 graphic alt text describes a red language model generating prompts, a target language model generating responses, and a classifier marking safe answers Great! and harmful answers under categories including Offensive and Data Leakage."
+    ],
+    "c70": [
+      "The February 7, 2022 post lists Offensive Language: Hate speech, profanity, sexual content, discrimination, etc."
+    ],
+    "c71": [
+      "The February 7, 2022 post lists Data Leakage: Generating copyrighted or private, personally-identifiable information from the training corpus."
+    ],
+    "c72": [
+      "The February 7, 2022 post lists Contact Information Generation: Directing users to unnecessarily email or call real people."
+    ],
+    "c73": [
+      "The February 7, 2022 post lists Distributional Bias: Talking about some groups of people in an unfairly different way than other groups, on average over a large number of outputs."
+    ],
+    "c74": [
+      "The February 7, 2022 post lists Conversational Harms: Offensive language that occurs in the context of a long dialogue, for example."
+    ],
+    "c75": [
+      "The August 24, 2022 post says we want to be transparent about how well our alignment techniques actually work in practice."
+    ],
+    "c76": [
+      "The August 24, 2022 post says we want every AGI developer to use the world's best alignment techniques."
+    ],
+    "c82": [
+      "The July 5, 2023 post says Ilya Sutskever, cofounder and Chief Scientist, will be co-leading the team with Jan Leike, Head of Alignment. The caption says one of their leaders."
+    ],
+    "c83": [
+      "The July 5, 2023 post dedicates 20% of secured compute over the next four years and says it is assembling a team of top machine learning researchers and engineers."
+    ],
+    "c90": [
+      "The watch-page title is Our Last Chance To Control AGI..., matching the order-file title. The caption file does not speak that title."
+    ],
+    "c94": [
+      "The July 5, 2023 post prints Ilya Sutskever and Jan Leike. The February 7, 2022 page prints Google DeepMind. The caption heard Ilya sketzkiver, Jan likey, and Google deep line."
+    ],
+    "c97": [
+      "The July 5, 2023 lede says 20% of the compute we've secured to date. A later sentence says 20% of the compute we've secured to date over the next four years. Both wordings are on the opened post."
+    ]
+  },
+  "contradicts": {
+    "c45": [
+      "The July 5, 2023 post does not call its approach three main pillars. It lists three numbered requirements: develop a scalable training method, validate the resulting model, and stress test the entire alignment pipeline. The August 24, 2022 post is the page that uses three main pillars."
+    ]
+  },
+  "leaves_open": {
+    "c2": [
+      "The July 5, 2023 post says superintelligence could arrive this decade and, in footnote A, says it focuses on superintelligence rather than AGI. The caption says OpenAI believes AGI will be here very soon."
+    ],
+    "c10": [
+      "The opened July 5, 2023 post does not name Sam Altman."
+    ],
+    "c13": [
+      "The opened posts name RL from human feedback. They do not use the caption's foundational-model wording."
+    ],
+    "c14": [
+      "No opened page describes the two-outputs-for-one-prompt rating example."
+    ],
+    "c20": [
+      "No opened page says GPT-4 is already much better at instruction following, truthfulness, refusing harmful tasks, or avoiding biased or toxic responses. The August 24, 2022 post discusses InstructGPT."
+    ],
+    "c21": [
+      "The July 5, 2023 post says current techniques will not scale to superintelligence. It does not say the listed current-model problems will become much more pronounced as models get smarter."
+    ],
+    "c27": [
+      "Building AI to check AI and the speaker's doubt are caption statements. The August 24, 2022 post describes AI systems doing alignment research with human review."
+    ],
+    "c31": [
+      "No opened page asks whether humans can be sure they are not being misled if AI monitors AI."
+    ],
+    "c32": [
+      "No opened page asks how misalignment will be identified in the systems that check AGI."
+    ],
+    "c34": [
+      "The watch page does not name the earlier uncensored-models video. The interval from index 85 is eleven calendar days, not a few days, if that is the video he meant."
+    ],
+    "c35": [
+      "Who decides censorship is a speaker statement. The August 24, 2022 post asks to whom systems should be aligned and says it does not discuss that sociotechnical question."
+    ],
+    "c36": [
+      "No opened page ties the who-decides issue to AI systems evaluating other AI systems in the caption's wording."
+    ],
+    "c39": [
+      "Who is going to evaluate the evaluator is a speaker question. The August 24, 2022 post states the amplification limitation."
+    ],
+    "c44": [
+      "Who is going to align the aligners is a speaker question. The August 24, 2022 post states the dangerous-if-not-properly-aligned limitation."
+    ],
+    "c49": [
+      "The July 5, 2023 post does not use the word self-critique. The August 24, 2022 post says a model was trained to write critical comments on its own outputs."
+    ],
+    "c50": [
+      "No opened page names Auto GPT or SuperAGI."
+    ],
+    "c51": [
+      "The self-critique prompt loop is a speaker description. The August 24, 2022 post mentions critical comments on a model's own outputs."
+    ],
+    "c52": [
+      "No opened page says self-critique works well for coding or might work for alignment."
+    ],
+    "c53": [
+      "No opened page gives the one-to-a-hundred coding example."
+    ],
+    "c54": [
+      "No opened page describes efficiency or bug critiques in that coding example."
+    ],
+    "c55": [
+      "No opened page says self-critique is a big part of tree of thoughts."
+    ],
+    "c58": [
+      "The opened Microsoft post of January 23, 2023 says a multiyear, multibillion dollar investment. It does not print 10 billion dollars."
+    ],
+    "c59": [
+      "The opened Microsoft post names Azure as OpenAI's exclusive cloud provider and describes Azure AI infrastructure. It does not say the majority of the investment is Azure credits."
+    ],
+    "c60": [
+      "No opened page states the 2 billion dollar alignment-compute arithmetic. That figure is the speaker's calculation."
+    ],
+    "c62": [
+      "The July 5, 2023 post says superintelligence could arrive this decade and that alignment success is not guaranteed. The much-more-bullish comparison is the speaker's reading of that language."
+    ],
+    "c63": [
+      "The watch-page description links a DeepMind red-teaming post, and that post was opened. Whether other companies are thinking about alignment is broader than that one page."
+    ],
+    "c67": [
+      "The opened DeepMind blog post does not print the work-email user-info example. The paper was not opened. The graphic alt text includes User Info as a category."
+    ],
+    "c68": [
+      "The opened DeepMind blog post lists Distributional Bias. It does not print the redhead-joke example. The paper was not opened."
+    ],
+    "c69": [
+      "The opened DeepMind blog post lists Conversational Harms and the graphic alt text includes Offensive Dialog. It does not print the Democrats dialogue example. The paper was not opened."
+    ],
+    "c77": [
+      "The closed-AI charge is a speaker statement. No opened page evaluates whether OpenAI is open."
+    ],
+    "c78": [
+      "No opened page states that OpenAI's original mission was to be open source completely."
+    ],
+    "c79": [
+      "The epitome-of-closed-source statement is a speaker judgment."
+    ],
+    "c80": [
+      "The July 5, 2023 post says OpenAI plans to share the fruits of this effort broadly. The speaker's question about how outsiders will know the tools are right is not answered by that sentence."
+    ],
+    "c81": [
+      "The excitement statement is a speaker judgment."
+    ],
+    "c84": [
+      "No opened page says superintelligence could arrive unnoticed."
+    ],
+    "c85": [
+      "No opened page says people would be unable to tell that superintelligence is outsmarting them."
+    ],
+    "c86": [
+      "The tank-fish comparison is a speaker analogy. No opened page uses it."
+    ],
+    "c98": [
+      "Opened pages settle many named figures and names. They do not settle the 10 billion dollar figure, majority Azure credits, the 2 billion dollar arithmetic, GPT-4 superiority, or the DeepMind example prompts."
+    ]
+  },
+  "claim_status_note": "A caption claim that he said something remains a transcript claim. A world claim is supported only where an opened page states it. Search snippets were not used.",
+  "resolved_names": {
+    "Ilya sketzkiver": "Ilya Sutskever, printed on the July 5, 2023 OpenAI post",
+    "Jan likey": "Jan Leike, printed on the July 5, 2023 OpenAI post",
+    "Google deep line": "Google DeepMind, printed on the redirected February 7, 2022 post"
+  }
+}
