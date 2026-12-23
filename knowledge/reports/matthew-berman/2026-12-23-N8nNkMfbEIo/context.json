@@ -1,0 +1,75 @@
+{
+  "video_id": "N8nNkMfbEIo",
+  "oldest_first_index": 85,
+  "published_on": "2023-06-28",
+  "published_on_basis": "The saved watch capture has no datePublished, uploadDate, or duration metadata. The visible Uploaded at line is 2023-06-28. The visible Published at line is empty. A scrape timezone field reads America/New_York. published_on follows the visible Uploaded at date. Storage created_at was not used.",
+  "watch_title": "AI Censorship - Should I Have Done This?",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "AI Censorship - Should I Have Done This?",
+  "channel": "Matthew Berman",
+  "length_visible": "05:02",
+  "duration_metadata": null,
+  "jsonld_duration": null,
+  "length_note": "Visible length 05:02 is 302 seconds. The saved HTML has no duration string and no JSON-LD duration block.",
+  "category": "Science & Technology",
+  "views": "7012",
+  "likes": "378",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-06-28 is the next calendar day after index 84 (2023-06-27). The description does not link index 67, index 72, index 77, or index 84.",
+  "chapters": [
+    {"title": "Introduction to AI censorship", "start": "0:00"},
+    {"title": "Benefits of unrestricted AI", "start": "0:58"},
+    {"title": "Risks and responsible use", "start": "2:19"},
+    {"title": "Ethical considerations and call", "start": "3:38"}
+  ],
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V"
+  ],
+  "description_note": "The description discusses censorship of AI and large language models, says he explains his thinking for publishing videos showing how to use uncensored models, and addresses valid concerns about doing so. It does not link an earlier video, a model card, a paper, a repository, or a policy page. The listed URLs are the newsletter, channel, Twitter, Discord, Patreon, and a sponsorship short link.",
+  "queries": [
+    {
+      "query": "Matthew Berman AI Censorship Should I Have Done This N8nNkMfbEIo",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "snippets_used": false
+    }
+  ],
+  "queries_not_sent": [
+    "uncensored large language model output restrictions 2023",
+    "Matthew Berman uncensored models Wizard-Vicuna Nous Hermes",
+    "United States Constitution freedom of speech",
+    "AI company content policy who decides censorship"
+  ],
+  "tavily_searches": 1,
+  "tavily_note": "One Tavily search returned HTTP 432. No snippet was used. Further Tavily searches were not sent after the usage-limit failure. The transcript names no lab, model card, paper, price, or official repository. Primary URLs were taken from the watch page.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=N8nNkMfbEIo",
+      "final_url": "https://www.youtube.com/watch?v=N8nNkMfbEIo",
+      "role": "watch page",
+      "http_status": 200,
+      "capture_path": "captures/watch.md",
+      "sha256": "72144347b49549640d0babde828b6be5603c35f25d1374698ded987a841b8739",
+      "capture_note": "HTTP 200. Transcript section omitted from the saved capture. Title, channel, Uploaded at, empty Published at, length, views, likes, category, chapters, and description were kept. datePublished, uploadDate, and duration were absent from the saved HTML. Metadata canonicalUrl was https://www.youtube.com/undefined; sourceURL and url were the watch URL."
+    }
+  ],
+  "opens_not_taken": [
+    "Earlier uncensored-model watch pages already on the timeline, because this description does not link them and the transcript does not name them.",
+    "Newsletter, Twitter, Discord, Patreon, and sponsorship URLs, because they are channel links rather than a primary page for a model, paper, price, or policy claim.",
+    "A Constitution or statute page, because the research question is what this video adds to the timeline, and the transcript's freedom-of-speech line is an opinion claim rather than a citation of a named legal page."
+  ],
+  "firecrawl_opens": 1,
+  "claim_support": {
+    "supported": ["c100", "c101", "c102", "c103", "c104", "c105", "c106", "c107"],
+    "contradicted": [],
+    "left_open": ["c190", "c191", "c192", "c193", "c194"]
+  },
+  "notes": "The concrete page claim is the watch page itself: title, channel, Uploaded at 2023-06-28, empty Published at, length 05:02, and a description that discusses publishing videos about uncensored models without naming a model or linking a primary technical page. No second Firecrawl open was taken because the transcript and the description name no lab, vendor, paper, model card, or repository."
+}
