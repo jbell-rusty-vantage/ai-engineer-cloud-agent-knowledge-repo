@@ -1,0 +1,265 @@
+{
+  "video_id": "mOf-PP4mVjA",
+  "run_id": "76e51d7d-0f55-4dfa-98ed-01960ed7d490",
+  "category_code": "agent_architecture_harnesses",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T22:39:16Z",
+  "question": "What do opened sources establish about the video-worker harness claims in mOf-PP4mVjA: a stateless model versus a video worker inside a deterministic system; seven capabilities of memory, task planning, retrieval, expert tools, operating envelope, output contract, and evaluation; and the strategy, framework, and tools named for running that worker, with the division kept as heard Twelve Labs?",
+  "scout_path": "artifacts/runs/76e51d7d-0f55-4dfa-98ed-01960ed7d490/directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "eab1312f60f84037d0aaa8496e649639d0c0eabb1d1760917a6bccb39e0d0a60",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on 40 direction queries. This scout did not call HTTPS. tvly was not on PATH according to the scout. No URL was invented. Packet leads were not fetched.",
+  "scout_http_status": 432,
+  "tavily_http_status": 432,
+  "scout_query_count": 40,
+  "url_returned": false,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "new_urls_beyond_shortlist": false,
+  "packet_urls_opened": false,
+  "packet_used_as_evidence": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_mcp_connected": false,
+  "youtube_opened": false,
+  "talk_page_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "tag": null,
+  "fetched": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "page_fetched": false,
+  "packages_named": [],
+  "package_named_by_capture": false,
+  "transcript_text_copied": false,
+  "transcript_read": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "company": "Twelve Labs",
+  "division": "Twelve Labs",
+  "printed_twelvelabs_title": "TwelveLabs",
+  "printed_twelvelabs_cell": "Twelvelabs",
+  "division_note": "Heard affiliation is Twelve Labs. Intake records that the speaker says he works at Twelve Labs, a series B startup. Heard Twelve Labs is the division this talk is about. Twelve Labs is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Heard Twelve Labs was not equated to printed TwelveLabs or to printed Twelvelabs. Heard Two Labs and heard two labs were not equated to heard Twelve Labs. Catalog cell Twelvelabs is a printed string, not a resolved division. No scout URL was available, so no captured page settled a division.",
+  "name_separation": {
+    "heard_twelve_labs_not_equated_to_printed_twelvelabs": "Heard Twelve Labs was searched as the recording string. Printed TwelveLabs and printed Twelvelabs were searched as separate strings. No scout URL was available. Heard Twelve Labs was not equated to printed TwelveLabs or to printed Twelvelabs. No captured page equates them because no page was opened.",
+    "heard_two_labs_not_equated_to_twelve_labs": "Heard Two Labs and heard two labs were searched as recording strings. Heard Twelve Labs was searched separately. No scout URL was available. Heard Two Labs was not equated to heard Twelve Labs. No captured page equates them because no page was opened.",
+    "packet_urls_not_evidence": "Packet URLs, including https://docs.twelvelabs.io/, https://twelvelabs.io/, https://playground.twelvelabs.io/, https://www.twelvelabs.io/jockey, and https://www.youtube.com/watch?v=mOf-PP4mVjA, were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. scout.json, intake summary, entities, continuity, directions.json, and packet leads were the extractor inputs for recording why the shortlist is empty."
+  },
+  "note": "No scout URL was available. The scout shortlist is empty after Tavily HTTP 432. This extractor fetched no URL, did not call Firecrawl, did not open packet URLs, and did not search. Strategy, framework, and tools stay separate insufficient notes. None was filled from memory or from the August packet. No framework was invented. Heard Twelve Labs was not equated to printed TwelveLabs or Twelvelabs. Heard Two Labs was not equated to heard Twelve Labs. Packet URLs including https://docs.twelvelabs.io/, https://twelvelabs.io/, https://playground.twelvelabs.io/, https://www.twelvelabs.io/jockey, and https://www.youtube.com/watch?v=mOf-PP4mVjA were not opened. No YouTube capture was saved in this run, so none was reused. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written. No package was named by a capture.",
+  "packet_leads_not_opened": [
+    "https://docs.twelvelabs.io/",
+    "https://docs.twelvelabs.io/docs/concepts/models",
+    "https://docs.twelvelabs.io/llms.txt",
+    "https://docs.twelvelabs.io/_mcp/server",
+    "https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx",
+    "https://docs.twelvelabs.io/docs/concepts/models/pegasus",
+    "https://playground.twelvelabs.io/",
+    "https://twelvelabs.io/",
+    "https://playground.twelvelabs.io/get-started?option=jockey&path=agent",
+    "https://www.twelvelabs.io/jockey",
+    "https://www.youtube.com/watch?v=mOf-PP4mVjA"
+  ],
+  "already_captured_not_tavily": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Jockey video agent GitHub repository",
+      "related_queries": [
+        "Twelve Labs video worker GitHub repository",
+        "Twelve Labs GitHub",
+        "Two Labs GitHub"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; query Jockey video agent GitHub repository; follow-up queries Twelve Labs video worker GitHub repository, Twelve Labs GitHub, and Two Labs GitHub; MCP tavily_search HTTP 432; urls []; shortlist empty; no scout URL was available. Intake records that the recording names no GitHub owner or repository path. Packet repository URLs were not opened.",
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. No GitHub URL was shortlisted. No README or example path was captured. No owner/repo was invented."
+    },
+    "paper": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Twelve Labs video agent arxiv",
+      "related_queries": [
+        "video worker harness memory task planning arxiv",
+        "Twelve Labs video understanding arxiv",
+        "Jockey video agent arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; query Twelve Labs video agent arxiv; follow-up queries video worker harness memory task planning arxiv, Twelve Labs video understanding arxiv, and Jockey video agent arxiv; MCP tavily_search HTTP 432; arxiv_abs_url null; no scout URL was available. No arXiv MCP tool is connected. No abstract page was fetched. No PDF was saved. Intake records that the recording names no paper and no arXiv id.",
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. No arXiv abs URL was invented from memory."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Jockey video agent case study",
+      "related_queries": [],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; query Jockey video agent case study; MCP tavily_search HTTP 432; urls []; no scout URL was available. Packet case-study URLs were not opened. Heard Twelve Labs was not equated to printed TwelveLabs or Twelvelabs. Heard Two Labs was not equated to heard Twelve Labs.",
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. No named deployment, customer, or internal-system page was opened. Intake records spoken Jockey demos and no named customer."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Jockey 2022 World Cup video agent demo",
+      "related_queries": [
+        "Jockey traffic camera video agent demo",
+        "Jockey Adidas advertising video agent demo",
+        "mOf-PP4mVjA",
+        "Video Has No Memory Here's How We Built One"
+      ],
+      "http_status": 432,
+      "tavily_urls": [],
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; query Jockey 2022 World Cup video agent demo; follow-up queries Jockey traffic camera video agent demo, Jockey Adidas advertising video agent demo, mOf-PP4mVjA, and Video Has No Memory Here's How We Built One; MCP tavily_search HTTP 432; urls []; no YouTube capture was saved in this run; the YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added.",
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. No demonstration page was captured."
+    }
+  },
+  "orchestration": {
+    "required": true,
+    "required_reason": "The direction is agent_architecture_harnesses. The talk describes a video worker inside a deterministic harness. Strategy, framework, and tools were hunted. The division is heard Twelve Labs. Heard Two Labs was not equated to Twelve Labs.",
+    "company": "Twelve Labs",
+    "division": "Twelve Labs",
+    "printed_twelvelabs_not_spoken": "TwelveLabs; Twelvelabs",
+    "heard_two_labs_not_equated": "Two Labs; two labs",
+    "division_note": "Heard Twelve Labs is the division this talk is about. Twelve Labs is not a mega-company parent with a named cloud division. Heard Two Labs stays a separate string. Printed TwelveLabs and printed Twelvelabs stay separate strings. Strategy, framework, and tools stay separate hunts. No scout URL was available for any of the three. Strategy, framework, and tools remain uncaptured. None was filled from memory or from the August packet.",
+    "strategy": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "Twelve Labs video worker strategy",
+      "related_queries": [
+        "Twelve Labs agent orchestration video worker",
+        "TwelveLabs video worker strategy",
+        "Two Labs video worker strategy"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "44f1b84df78b63ccdbd7356641fdac7fd2b462950ed2c3989ec2a7358eb1b6b4",
+      "claim_ids": ["c5"],
+      "locator": "scout.json orchestration.strategy; query Twelve Labs video worker strategy; follow-up queries Twelve Labs agent orchestration video worker, TwelveLabs video worker strategy, and Two Labs video worker strategy; MCP tavily_search HTTP 432; urls []; no scout URL was available. Strategy remains uncaptured. Separate note captures/strategy.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "Twelve Labs video agent harness framework",
+      "related_queries": [
+        "Two Labs video agent harness framework"
+      ],
+      "http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "d4c9c135a3083068a8d4ae5196fd0425db391ed736182d447c7a4eb66341ddc6",
+      "claim_ids": ["c6"],
+      "locator": "scout.json orchestration.framework; query Twelve Labs video agent harness framework; follow-up query Two Labs video agent harness framework; MCP tavily_search HTTP 432; named_framework null; urls []; no scout URL was available. Framework remains uncaptured. No framework was invented. Separate note captures/framework.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. No named public framework was returned. No framework name was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "Twelve Labs Jockey zoom frame comparison metadata enrichment",
+      "related_queries": [
+        "Two Labs Jockey expert tools",
+        "Twelve Labs Jockey tools"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "1924f04779cee5d3c3e312cc9663a988fa62d3f7bd4cdace1cbb8e26e56b965c",
+      "claim_ids": ["c7"],
+      "locator": "scout.json orchestration.tools; query Twelve Labs Jockey zoom frame comparison metadata enrichment; follow-up queries Two Labs Jockey expert tools and Twelve Labs Jockey tools; MCP tavily_search HTTP 432; urls []; no scout URL was available. Tools remain uncaptured. Separate note captures/tools.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. No tools page was returned."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "Strategy, framework, and tools remain uncaptured. No missing orchestration piece was invented.",
+    "packet_urls": "Packet docs.twelvelabs.io, twelvelabs.io, playground.twelvelabs.io, Jockey, and YouTube URLs were not on the shortlist. They were not fetched."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_called_by_this_scout": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "query_count": 40,
+    "url_returned": false,
+    "firecrawl_called": false
+  },
+  "captures": [
+    {
+      "path": "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "e46cdd80ca7dcd0434eee5d7ba6277a2f451092d0c9cea899503503c7517d089",
+      "locator": "scout.json shortlist is empty; every query urls_returned is empty; HTTP 432"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "url": null,
+      "piece": "strategy",
+      "tool": "direct",
+      "sha256": "44f1b84df78b63ccdbd7356641fdac7fd2b462950ed2c3989ec2a7358eb1b6b4",
+      "locator": "strategy.md; scout.json orchestration.strategy; no scout URL was available; public strategy source insufficient"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "url": null,
+      "piece": "framework",
+      "tool": "direct",
+      "sha256": "d4c9c135a3083068a8d4ae5196fd0425db391ed736182d447c7a4eb66341ddc6",
+      "locator": "framework.md; scout.json orchestration.framework; named_framework null; no scout URL was available; public framework source insufficient"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "url": null,
+      "piece": "tools",
+      "tool": "direct",
+      "sha256": "1924f04779cee5d3c3e312cc9663a988fa62d3f7bd4cdace1cbb8e26e56b965c",
+      "locator": "tools.md; scout.json orchestration.tools; no scout URL was available; public tools source insufficient"
+    }
+  ]
+}

@@ -1,0 +1,276 @@
+{
+  "video_id": "mOf-PP4mVjA",
+  "run_id": "76e51d7d-0f55-4dfa-98ed-01960ed7d490",
+  "category_code": "retrieval_search_knowledge",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T22:39:33Z",
+  "question": "What do opened sources establish about the search and retrieval claims in mOf-PP4mVjA: search recovering relevant moments from a large library without continuity; Marengo vector embeddings; time scaling over years of footage and space scaling across camera angles; and search responses as a heard product surface, keeping heard search responses separate from packet search responses API unless a captured page equates them?",
+  "entity_ids": [
+    "m-marengo-heard",
+    "pr-search-responses-heard",
+    "pr-jockey-heard",
+    "c-world-cup-jockey"
+  ],
+  "scout_path": "artifacts/runs/76e51d7d-0f55-4dfa-98ed-01960ed7d490/directions/retrieval_search_knowledge/scout.json",
+  "scout_sha256": "cf37598241ba8c2686f21299f7238541a01f410f652a1495e1be60cea4f300ca",
+  "https_response_path": null,
+  "https_response_sha256": null,
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on twenty-five direction queries. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. Further Tavily queries were not sent. No URL was invented. Packet leads were not fetched. YouTube was not fetched. Guessed docs were not fetched.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 25,
+  "scout_mcp_attempt_count": 25,
+  "scout_https_query_count": 0,
+  "scout_unsent_query_count": 3,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "guessed_docs_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "fetched": [],
+  "urls_failed": [],
+  "packages_named": [],
+  "package_named_by_capture": false,
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/76e51d7d-0f55-4dfa-98ed-01960ed7d490/directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; urls []; Tavily HTTP 432; no scout URL was available"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/76e51d7d-0f55-4dfa-98ed-01960ed7d490/directions/retrieval_search_knowledge/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. HTTPS was not called. Packet leads, the YouTube watch URL, and guessed docs are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages.",
+  "name_separation": {
+    "heard_search_responses_not_equated_to_packet_search_responses_api": "Heard search responses and packet search responses API stay separate. No scout URL was available, so no captured page equated them.",
+    "heard_marengo_kept": "Heard Marengo stays the spoken model name. Packet encoder spelling was not used to rewrite the heard coder string. No scout URL was available, so no captured page settled the identity.",
+    "heard_twelve_labs_not_equated_to_printed_twelvelabs": "Heard Twelve Labs, printed TwelveLabs, and printed Twelvelabs stay separate. No scout URL was available, so no captured page equated them.",
+    "heard_jockey_kept": "Heard Jockey stays the spoken video agent product. Packet Jockey URLs were not opened. No scout URL was available.",
+    "packet_urls_not_scout_results": "August packet URLs, including https://docs.twelvelabs.io/, https://twelvelabs.io/, https://playground.twelvelabs.io/, https://www.twelvelabs.io/jockey, and https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "youtube_url_not_invented": "The YouTube watch URL for mOf-PP4mVjA was not returned by Tavily. It was not added from the catalog or packet. It was not opened.",
+    "twelve_labs_not_a_mega_company_division": "Heard Twelve Labs is the firm this talk is about. Twelve Labs is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No searched page settled a division."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Marengo GitHub video embeddings",
+        "Jockey video agent GitHub search moments",
+        "Twelve Labs GitHub Marengo search",
+        "github.com twelvelabs Marengo embeddings"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake records that the recording names no GitHub owner or path. Heard Marengo, heard Jockey, heard Twelve Labs, and printed twelvelabs stayed separate strings."
+    },
+    "paper": {
+      "status": "not_found",
+      "queries": [
+        "Marengo video embeddings arxiv",
+        "arxiv video retrieval embeddings moment search Marengo"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Jockey video agent case study World Cup search"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "The case-study query returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. Intake records that the recording names no customer. Packet URLs were not returned and were not opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Jockey 2022 World Cup Qatar video search",
+        "Jockey 67 videos 2022 World Cup near misses",
+        "mOf-PP4mVjA Video Has No Memory",
+        "Marengo video search notebook example"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured. A slide claim without a repo or paper stays provisional."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "Marengo vector embeddings video search",
+        "Twelve Labs search recovering relevant moments video library",
+        "search responses Twelve Labs video",
+        "search responses API TwelveLabs",
+        "Twelve Labs time scaling years of footage video search",
+        "Twelve Labs space scaling camera angles video search",
+        "Marengo multimodal embedding coder vector embeddings",
+        "TwelveLabs Marengo embeddings documentation",
+        "Twelvelabs search responses API",
+        "Marengo spatial-temporal relations vector embeddings",
+        "video search moments without continuity large library",
+        "Twelve Labs documentation search embeddings Marengo",
+        "docs.twelvelabs.io Marengo search embeddings",
+        "Jockey search responses video agent"
+      ],
+      "http_status": 432,
+      "https_http_status": null,
+      "urls": [],
+      "locator": "scout.json hunts.docs; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every docs query returned HTTP 432 and no URL. Packet docs.twelvelabs.io URLs were not opened and were not shortlisted. Guessed docs URLs were not added. No official docs page was captured. Heard search responses and packet search responses API stayed separate. Heard Twelve Labs and printed TwelveLabs and Twelvelabs stayed separate."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for mOf-PP4mVjA was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://docs.twelvelabs.io/, https://twelvelabs.io/, https://playground.twelvelabs.io/, https://www.twelvelabs.io/jockey, and https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx, stayed leads. None was opened.",
+    "guessed_docs": "Guessed docs URLs were not added and were not fetched.",
+    "agent_orchestration": "This direction is retrieval_search_knowledge. No separate strategy, framework, or tooling capture was invented."
+  },
+  "packet_leads_not_opened": [
+    "https://docs.twelvelabs.io/",
+    "https://docs.twelvelabs.io/docs/concepts/models",
+    "https://docs.twelvelabs.io/llms.txt",
+    "https://docs.twelvelabs.io/_mcp/server",
+    "https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx",
+    "https://docs.twelvelabs.io/docs/concepts/models/pegasus",
+    "https://playground.twelvelabs.io/",
+    "https://playground.twelvelabs.io/get-started?option=jockey&path=agent",
+    "https://twelvelabs.io/",
+    "https://www.twelvelabs.io/jockey"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=mOf-PP4mVjA",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://docs.twelvelabs.io/",
+      "reason": "Packet homepage lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://docs.twelvelabs.io/docs/concepts/models",
+      "reason": "Packet models documentation lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://docs.twelvelabs.io/llms.txt",
+      "reason": "Packet llms.txt lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://docs.twelvelabs.io/_mcp/server",
+      "reason": "Packet MCP server lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx",
+      "reason": "Packet Marengo documentation lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://docs.twelvelabs.io/docs/concepts/models/pegasus",
+      "reason": "Packet Pegasus documentation lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://playground.twelvelabs.io/",
+      "reason": "Packet playground lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://playground.twelvelabs.io/get-started?option=jockey&path=agent",
+      "reason": "Packet Jockey playground lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://twelvelabs.io/",
+      "reason": "Packet homepage lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://www.twelvelabs.io/jockey",
+      "reason": "Packet Jockey product lead. Scout did not shortlist this URL. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called; skill and knowledge/README.md do not document a Tavily HTTPS fallback for this plan limit",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH; global CLI was not installed",
+    "query_count": 25,
+    "mcp_attempt_count": 25,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "captures": [
+    {
+      "path": "directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "696f71130442b47f4603490c7f359fb691dded216b969d6efd7019aae12c9a5d",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432"
+    }
+  ],
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no guessed docs URL, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages. Packet URLs were not opened. Heard search responses was not equated to packet search responses API. Heard Marengo was kept as the spoken model name. Heard Twelve Labs was not equated to printed TwelveLabs or printed Twelvelabs. Heard Jockey was kept as the spoken video agent product. No page was opened that could equate those strings. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No package was named by a capture. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

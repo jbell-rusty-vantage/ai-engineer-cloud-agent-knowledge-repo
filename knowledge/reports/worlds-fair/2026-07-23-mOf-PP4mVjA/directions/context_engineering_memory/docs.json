@@ -1,0 +1,194 @@
+{
+  "video_id": "mOf-PP4mVjA",
+  "category_code": "context_engineering_memory",
+  "run_id": "76e51d7d-0f55-4dfa-98ed-01960ed7d490",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T22:40:39Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], packages_named_by_captures [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null and states that no capture named a package. claims.jsonl c9 and findings.jsonl f8 record that no capture named a package. Intake entities.json absent_kinds.library says the recording names no software library or package. Scout query strings, packet leads, the direction question, heard product names, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Twelve Labs",
+      "where": "captures.json entity_ids o-twelve-labs-heard; captures.json hunts.repository; captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs_or_twelvelabs; scout.json company; intake/entities.json o-twelve-labs-heard",
+      "why": "Heard firm string. The speaker says he works at Twelve Labs. Heard Twelve Labs was not equated to printed TwelveLabs or printed Twelvelabs. No capture named a Twelve Labs package, library, or SDK. An organization name is not a captured package. Not queried."
+    },
+    {
+      "name": "TwelveLabs",
+      "where": "captures.json hunts.repository; captures.json hunts.paper; captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs_or_twelvelabs; scout.json queries TwelveLabs video memory GitHub repository; intake/entities.json o-twelvelabs-printed-title",
+      "why": "Printed catalog title and packet string. Heard Twelve Labs was not equated to printed TwelveLabs. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Twelvelabs",
+      "where": "captures.json hunts.repository; captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs_or_twelvelabs; scout.json queries Twelvelabs video memory GitHub repository; intake/entities.json o-twelvelabs-printed-cell",
+      "why": "Printed catalog organization-cell string. Heard Twelve Labs was not equated to printed Twelvelabs. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Two Labs",
+      "where": "captures.json name_separation.heard_two_labs_not_equated_to_heard_twelve_labs; scout.json name_separation.heard_two_labs_not_equated_to_heard_twelve_labs; intake/entities.json o-two-labs-heard",
+      "why": "Heard string. Heard Two Labs and two labs were not equated to heard Twelve Labs or to printed TwelveLabs or Twelvelabs. No capture named a Two Labs package. Not queried."
+    },
+    {
+      "name": "two labs",
+      "where": "captures.json name_separation.heard_two_labs_not_equated_to_heard_twelve_labs; scout.json name_separation.heard_two_labs_not_equated_to_heard_twelve_labs; intake/entities.json o-two-labs-heard",
+      "why": "Heard lowercase string, kept separate from heard Two Labs and from heard Twelve Labs. No capture named a two labs package. Not queried."
+    },
+    {
+      "name": "special-temporal context store",
+      "where": "captures.json entity_ids pr-special-temporal-context-store-heard; captures.json hunts.repository; captures.json name_separation.heard_special_temporal_not_equated_to_packet_spatial_temporal; scout.json queries special-temporal context store GitHub; intake/entities.json pr-special-temporal-context-store-heard",
+      "why": "Heard store string. Heard special-temporal was not equated to packet spatial-temporal. No capture named a special-temporal context store package, library, or SDK. A heard product name is not a captured package. Not queried."
+    },
+    {
+      "name": "spatial-temporal context store",
+      "where": "captures.json name_separation.heard_special_temporal_not_equated_to_packet_spatial_temporal; scout.json name_separation.heard_special_temporal_not_equated_to_packet_spatial_temporal; intake/entities.json pr-special-temporal-context-store-heard packet_form",
+      "why": "Packet store spelling. Heard special-temporal context store was not equated to packet spatial-temporal context store. A packet product name is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "knowledge style",
+      "where": "captures.json entity_ids pr-knowledge-style-heard; captures.json hunts.repository; captures.json name_separation.heard_knowledge_style_not_equated_to_packet_knowledge_store; scout.json queries Twelve Labs knowledge style GitHub repository; intake/entities.json pr-knowledge-style-heard",
+      "why": "Heard product-surface string. Heard knowledge style was not equated to packet knowledge store. No capture named a knowledge style package, library, or SDK. A heard product name is not a captured package. Not queried."
+    },
+    {
+      "name": "knowledge store",
+      "where": "captures.json name_separation.heard_knowledge_style_not_equated_to_packet_knowledge_store; scout.json name_separation.heard_knowledge_style_not_equated_to_packet_knowledge_store; intake/entities.json pr-knowledge-style-heard packet_form",
+      "why": "Packet product spelling. Heard knowledge style was not equated to packet knowledge store. A packet product name is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "Corpus digest",
+      "where": "captures.json entity_ids pr-corpus-digest-heard; captures.json hunts.repository; captures.json name_separation.heard_corpus_digest_kept; scout.json queries Twelve Labs Corpus digest GitHub repository; intake/entities.json pr-corpus-digest-heard",
+      "why": "Heard product-surface string. Heard Corpus digest was not equated to packet corpus digest. No capture named a Corpus digest package, library, or SDK. A heard product name is not a captured package. Not queried."
+    },
+    {
+      "name": "corpus digest",
+      "where": "captures.json name_separation.heard_corpus_digest_kept; scout.json name_separation.heard_corpus_digest_kept; intake/entities.json pr-corpus-digest-heard packet_form",
+      "why": "Packet product spelling. Heard Corpus digest was not equated to packet corpus digest. A packet product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Jockey",
+      "where": "captures.json packet_leads_not_opened https://www.twelvelabs.io/jockey; captures.json not_opened; scout.json name_separation.packet_urls_not_evidence; intake/entities.json pr-jockey-heard",
+      "why": "Heard product string and packet Jockey lead. This direction's entity_ids do not include Jockey. Packet Jockey URL was not opened. No capture named a Jockey package, library, or SDK. A product name is not a captured package. Not queried."
+    },
+    {
+      "name": "Marengo",
+      "where": "captures.json packet_leads_not_opened https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx; captures.json not_opened; intake/entities.json m-marengo-heard",
+      "why": "Heard model string and packet Marengo docs lead. This direction's entity_ids do not include Marengo. Packet Marengo docs URL was not opened. A model name is not a captured package. Not queried."
+    },
+    {
+      "name": "Pegasus",
+      "where": "captures.json packet_leads_not_opened https://docs.twelvelabs.io/docs/concepts/models/pegasus; captures.json not_opened; intake/entities.json m-pegasus-heard",
+      "why": "Heard model string and packet Pegasus docs lead. This direction's entity_ids do not include Pegasus. Packet Pegasus docs URL was not opened. A model name is not a captured package. Not queried."
+    },
+    {
+      "name": "vector search",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Heard technique. Intake records that vector search, OCR, and API exposure are heard as techniques or interfaces, not as named libraries. A technique is not a captured package. Not queried."
+    },
+    {
+      "name": "OCR",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Heard technique. Intake records this as a technique, not a named library. A technique is not a captured package. Not queried."
+    },
+    {
+      "name": "API exposure",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Heard interface. Intake records this as an interface, not a named library. An interface is not a captured package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Twelve Labs video memory GitHub repository",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_not_evidence",
+      "why": "Packet docs lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://twelvelabs.io/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://playground.twelvelabs.io/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet playground lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.twelvelabs.io/jockey",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet Jockey lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/docs/concepts/models",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet models-docs lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/llms.txt",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet llms.txt lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/_mcp/server",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet MCP-server lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet Marengo docs lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/docs/concepts/models/pegasus",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet Pegasus docs lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/context_engineering_memory/captures.json",
+    "directions/context_engineering_memory/captures/empty-shortlist.md",
+    "directions/context_engineering_memory/scout.json",
+    "directions/context_engineering_memory/sources.jsonl",
+    "directions/context_engineering_memory/claims.jsonl",
+    "directions/context_engineering_memory/findings.jsonl",
+    "directions/context_engineering_memory/snippets.jsonl",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], packages_named_by_captures is [], package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty after Tavily HTTP 432. The empty-shortlist note is a status record with url null, not a captured source page. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Twelve Labs was not equated to printed TwelveLabs or printed Twelvelabs. Heard Two Labs and two labs were not equated to heard Twelve Labs. Heard special-temporal context store was not equated to packet spatial-temporal context store. Heard knowledge style was not equated to packet knowledge store. Heard Corpus digest was not equated to packet corpus digest. Packet URLs were not opened and were not treated as named packages. Intake records that the recording names no software library or package. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}
