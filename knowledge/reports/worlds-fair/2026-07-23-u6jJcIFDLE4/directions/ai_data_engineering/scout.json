@@ -1,0 +1,334 @@
+{
+  "video_id": "u6jJcIFDLE4",
+  "run_id": "39fb5e3d-99a6-4b33-a660-1ea9dbef734b",
+  "category_code": "ai_data_engineering",
+  "question": "What do opened sources establish about the data-pipeline claims in u6jJcIFDLE4: signal detection moved out of the agent into a deterministic statistical pipeline with guardrails, thresholds, and prioritization that queues anomalies before the agent investigates, plus the spoken TRX and KPI relations the graph uses?",
+  "entity_ids": [
+    "c-pharma-commercial-analytics",
+    "c-v1-incoherent-packet",
+    "pr-knowledge-graph"
+  ],
+  "name_separation": {
+    "heard_zs_not_equated_to_printed_zs_or_zs_associates": "Heard ZS, printed catalog cell Zs, and printed ZS Associates stay separate. Queries used those strings on separate searches. No Tavily URL returned. No captured page equates them.",
+    "printed_zs_cell_not_heard_zs": "Catalog organization cell Zs is a printed string. Heard affiliation is ZS. The printed-cell query was not rewritten as heard ZS.",
+    "printed_zs_associates_not_heard_zs": "Catalog title and August packet print ZS Associates. The recording says ZS and never says Associates. The printed ZS Associates query was kept separate from the heard ZS query.",
+    "packet_zaidyn_not_the_pipeline": "The recording never says Zaidyn. Packet Zaidyn URLs were not opened, were not treated as discovered, and were not used as this direction's pipeline identity.",
+    "packet_urls_not_shortlisted": "August packet URLs, including https://zs.com/, Zaidyn pages, and the Databricks brand-analytics PDF, are leads only. Tavily did not return them. They are absent from the shortlist.",
+    "zs_not_a_mega_company_division": "Heard ZS is the firm this talk is about. ZS is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled a division."
+  },
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH; global CLI was not installed",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "called once; HTTPS HTTP 432",
+  "https_http_status": 432,
+  "https_detail": "{\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}}",
+  "https_response_path": "artifacts/runs/39fb5e3d-99a6-4b33-a660-1ea9dbef734b/directions/ai_data_engineering/tavily-https-01.json",
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "packet_urls_treated_as_discovered": false,
+  "transcript_read": false,
+  "query_count": 11,
+  "mcp_attempt_count": 10,
+  "https_attempt_count": 1,
+  "unique_query_count": 10,
+  "url_returned": false,
+  "shortlist": [],
+  "shortlist_count": 0,
+  "urls": [],
+  "url_count": 0,
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "stop_reason": "Intake already observed MCP HTTP 432. This direction sent ten MCP tavily_search queries covering the deterministic pipeline, TRX and KPI relations, the V1 packet, repository, arXiv, heard ZS, printed Zs, printed ZS Associates, and the catalog talk title. Every MCP call returned HTTP 432, a plan usage limit, and no URL. One HTTPS POST to https://api.tavily.com/search with the first exact query returned HTTP 432 and no URL. Further Tavily queries were not sent. No URL was invented. Packet URLs were not added to the shortlist.",
+  "queries": [
+    {
+      "query": "deterministic statistical pipeline signal detection pharma commercial analytics agent",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for signal detection moved into a deterministic statistical pipeline with guardrails, thresholds, and prioritization that queues anomalies before the agent investigates. MCP returned HTTP 432. HTTPS fallback used the same exact query and returned HTTP 432. Packet URLs were not added."
+    },
+    {
+      "query": "TRX KPI prescriptions pharma commercial analytics",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-pharma-commercial-analytics",
+        "pr-knowledge-graph"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for the spoken TRX metric, glossed in intake as the number of prescriptions a doctor writes, and related pharma commercial KPIs. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "pharma knowledge graph KPI relations geographic payers brands",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for spoken KPI relations the graph uses: geographic entities, payers, accounts, brands, KPIs, and how one KPI drives another. Graph-as-control-plane architecture belongs to retrieval_search_knowledge; this query stays on the data relations. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "anomaly detection thresholds guardrails queue agent investigates KPI",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for a technical showcase of an automated KPI scan that queues anomalies before an agent investigates. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "prescriptions dropped 18 percent payer lower tier send more sales reps",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-v1-incoherent-packet",
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for a public case or demonstration of the V1 incoherent packet: a prescription drop, a payer tier change, and a more-reps action. Intake records hedges around territory, four weeks, and the 18 percent figure. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "deterministic statistical signal detection pipeline github",
+      "hunt": "repository",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt. Intake records that the recording names no GitHub owner, repository path, or unnamed repo. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "pharmaceutical KPI anomaly detection time series arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Search of arxiv.org through Tavily returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "ZS pharma commercial analytics deterministic signal detection pipeline",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard firm string ZS kept separate from printed Zs and printed ZS Associates. MCP returned HTTP 432. No URL returned. Heard ZS was not rewritten as printed ZS Associates."
+    },
+    {
+      "query": "Zs pharma commercial analytics deterministic signal detection pipeline",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog organization cell Zs searched separately from heard ZS. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "ZS Associates pharma commercial analytics deterministic signal detection pipeline",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog title and packet string ZS Associates searched separately from heard ZS and printed Zs. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Why We Killed Our Multi-Agent Pipeline u6jJcIFDLE4",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "c-pharma-commercial-analytics",
+        "c-v1-incoherent-packet",
+        "pr-knowledge-graph"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for a public talk page or demonstration of this video_id and catalog title. Printed speaker surnames were not added to this query. MCP returned HTTP 432. No YouTube or talk URL returned."
+    }
+  ],
+  "unsent_queries": [
+    {
+      "query": "TRX national decline region territory payer account KPI",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-pharma-commercial-analytics"
+      ],
+      "sent": false,
+      "note": "Spoken TRX decline and source-localization dimensions named in intake. Not sent after MCP HTTP 432 and one HTTPS HTTP 432."
+    },
+    {
+      "query": "secondary tertiary KPI relations how one KPI drives another pharma",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-knowledge-graph"
+      ],
+      "sent": false,
+      "note": "Spoken secondary and tertiary KPI relations. Not sent after the plan limit."
+    },
+    {
+      "query": "pharma commercial analytics case study brand performance field force patient journey",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "sent": false,
+      "note": "Case-study hunt for a named deployment. Intake records that the speakers do not name a customer. Not sent after the plan limit."
+    },
+    {
+      "query": "pharma KPI anomaly scan demonstration notebook github",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": false,
+      "note": "Demonstration hunt for a notebook or runnable KPI scan. Not sent after the plan limit."
+    },
+    {
+      "query": "pharma knowledge graph KPI relations github",
+      "hunt": "repository",
+      "entity_ids": [
+        "pr-knowledge-graph"
+      ],
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": false,
+      "note": "Repository hunt for the spoken graph KPI relations. Packet Zaidyn was not used as this query. Not sent after the plan limit."
+    },
+    {
+      "query": "knowledge graph KPI hypothesis testing pharma arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "pr-knowledge-graph"
+      ],
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": false,
+      "note": "Paper hunt for KPI relations used as testable edges. arXiv MCP is not connected. Not sent after the plan limit."
+    }
+  ],
+  "hunt_notes": {
+    "repositories": "Looked for an official GitHub repository for the deterministic signal pipeline or the graph KPI relations. Intake records that the recording names no GitHub owner or path. Tavily returned no URL. Repository hunt is insufficient.",
+    "papers": "Looked for a paper and an arXiv abstract URL on pharmaceutical KPI anomaly detection. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily returned no arXiv URL. Paper hunt is not_found.",
+    "case_studies": "Looked for a named deployment of pharma commercial analytics for top pharma clients, and for a public account of the V1 incoherent packet. Intake records that no customer is named. Tavily returned no URL. Heard ZS, printed Zs, and printed ZS Associates were queried separately. Case-study hunt is insufficient.",
+    "demonstrations": "Looked for a technical showcase of the anomaly queue, the V1 packet, and this video_id. Tavily returned no URL. Demonstration hunt is insufficient. A slide claim without a repo or paper stays provisional.",
+    "docs": "Looked for official docs on the deterministic statistical pipeline, spoken TRX, and spoken KPI relations. Tavily returned no URL. Docs hunt is insufficient. Packet zs.com and Zaidyn URLs were not opened and were not shortlisted.",
+    "name_separation": "Heard ZS was not equated to printed Zs or printed ZS Associates. Packet Zaidyn was not treated as the pipeline or the graph. No captured page equated those strings because no page was opened.",
+    "packet_leads": "August packet URLs, including https://zs.com/, https://www.zs.com/products/zaidyn-platform/commercial, https://zaidyn.zs.com/solutions/industry/pharmaceuticals, https://www.zs.com/industry-insights/pharmaceuticals-biotech, https://www.zs.com/insights/agentic-ai-life-sciences-commercialization, and the Databricks brand-analytics PDF, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "tools_not_used": "Firecrawl was not called. tavily_extract was not called. Context7 was not called. No page was scraped. No snippets were written. The transcript was not read.",
+    "scope": "This direction covers the deterministic signal pipeline, guardrails, thresholds, prioritization, the anomaly queue, spoken TRX, and spoken KPI relations. Agent-loop topology belongs to agent_architecture_harnesses. Graph-as-control-plane architecture belongs to retrieval_search_knowledge. Platform identity belongs to ai_platforms_developer_tooling."
+  }
+}

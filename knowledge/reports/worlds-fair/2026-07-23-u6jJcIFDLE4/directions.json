@@ -1,0 +1,90 @@
+{
+  "video_id": "u6jJcIFDLE4",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "healthcare_life_sciences",
+    "data_and_analytics"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording uses Cloud Code as a rebuild observation: an empty directory, bash, and a database. The subject is the pharma analytics agent system, not a coding-agent product. Heard Cloud Code was not equated to packet Claude Code."
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "reason": "Context loss at multi-agent handoffs is a diagnosed failure. The rebuild uses a knowledge graph as a control plane, not a memory window or compaction system. Taxonomy exclusion sends document retrieval and indexes to retrieval_search_knowledge and the agent loop to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording says a deterministic scan queues a signal and the agent wakes. Workflows, retries, checkpoints, and a durable execution runtime are not the subject. The in-process agent loop belongs in agent_architecture_harnesses."
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "The 18 percent packet, 50-plus turns, and 20 to 30 minutes versus three or four weeks are spoken claims about one internal rebuild. Evaluation methodology is not the subject."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "The talk is an engineering rebuild account. Product UX without the agent system is not a separate team."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0; organization_match_count 0. Heard Subbiah, Abhilash, and ZS were not equated to printed Subbiah Sethuraman, Abhilash Asokan, Zs, or ZS Associates. Heard Sufiyan and Subair were not merged with Subbiah. Zep AI is not ZS. Later same-day rows are not earlier matches.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": "not called by intake",
+    "cli": "tvly not on PATH according to intake",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Packet URLs remain leads until a scout returns them."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the platform claims in u6jJcIFDLE4: a ZS AI-engineering rebuild of a pharma commercial analytics agent system, packet leads zs.com and Zaidyn, and any public platform, SDK, or developer surface the talk depends on, keeping heard ZS, Subbiah, Abhilash, and Cloud Code separate from printed Zs, ZS Associates, Subbiah Sethuraman, Abhilash Asokan, and Claude Code unless a captured page equates them?",
+      "entity_ids": [
+        "p-subbiah-heard",
+        "p-subbiah-sethuraman-printed",
+        "p-abhilash-heard",
+        "p-abhilash-asokan-printed",
+        "o-zs-heard",
+        "o-zs-printed-cell",
+        "o-zs-associates-printed",
+        "pr-zaidyn-packet",
+        "pr-cloud-code-heard",
+        "pr-claude-code-printed"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about the harness claims in u6jJcIFDLE4: a V1 one-agent-per-analyst-step pipeline with an orchestrator, then a rebuild that consolidates reasoning into one agent, keeps parallelism, and spawns sub-agents for focused lookups, including the required orchestration hunt for strategy, framework, and tools with the division named as AI engineering at heard ZS?",
+      "entity_ids": [
+        "o-zs-heard",
+        "pr-cloud-code-heard",
+        "pr-claude-code-printed",
+        "c-v1-incoherent-packet",
+        "c-cloud-code-observation",
+        "c-knowledge-graph-loop"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "retrieval_search_knowledge",
+      "question": "What do opened sources establish about the knowledge-graph claims in u6jJcIFDLE4: a pharma graph of geographic entities, payers, accounts, brands, and KPIs used as a control plane rather than a lookup layer, where every edge is a hypothesis the agent tests against data?",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-knowledge-graph-loop",
+        "c-pharma-commercial-analytics"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "question": "What do opened sources establish about the data-pipeline claims in u6jJcIFDLE4: signal detection moved out of the agent into a deterministic statistical pipeline with guardrails, thresholds, and prioritization that queues anomalies before the agent investigates, plus the spoken TRX and KPI relations the graph uses?",
+      "entity_ids": [
+        "c-pharma-commercial-analytics",
+        "c-v1-incoherent-packet",
+        "pr-knowledge-graph"
+      ],
+      "depends_on": []
+    }
+  ]
+}

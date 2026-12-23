@@ -1,0 +1,323 @@
+{
+  "video_id": "u6jJcIFDLE4",
+  "run_id": "39fb5e3d-99a6-4b33-a660-1ea9dbef734b",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened sources establish about the harness claims in u6jJcIFDLE4: a V1 one-agent-per-analyst-step pipeline with an orchestrator, then a rebuild that consolidates reasoning into one agent, keeps parallelism, and spawns sub-agents for focused lookups, including the required orchestration hunt for strategy, framework, and tools with the division named as AI engineering at heard ZS?",
+  "entity_ids": [
+    "o-zs-heard",
+    "pr-cloud-code-heard",
+    "pr-claude-code-printed",
+    "c-v1-incoherent-packet",
+    "c-cloud-code-observation",
+    "c-knowledge-graph-loop"
+  ],
+  "company": "ZS",
+  "division": "AI engineering at ZS",
+  "division_note": "Heard affiliation is ZS. The second speaker says director of AI engineering at ZS. The first speaker gives a garbled AI-engineering line at ZS. Catalog title prints ZS Associates. Catalog organization cell prints Zs. August packet prints ZS Associates and Zs. Heard ZS was not equated to printed Zs or printed ZS Associates by a returned page. The division this harness talk is about is AI engineering at heard ZS. ZS is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Catalog cell Zs is not used as a resolved division. No Tavily URL returned, so no searched page settled the division or equated the printed company spellings.",
+  "name_separation": {
+    "heard_zs_not_equated_to_printed_zs_or_zs_associates": "Heard ZS was searched as the company string. Printed Zs and printed ZS Associates were searched as separate strings. No Tavily URL returned. Those strings were not equated.",
+    "heard_cloud_code_not_equated_to_printed_claude_code": "Heard Cloud Code was searched as the recording tool string. Printed packet Claude Code was searched as a separate string. No Tavily URL returned. Heard Cloud Code was not equated to printed Claude Code.",
+    "claude_code_not_anthropic": "Printed Claude Code was searched as a product string. Intake records that the recording never says Anthropic or Claude. No Tavily URL returned. Claude Code was not rewritten as Anthropic.",
+    "zs_not_mega_company_cloud_division": "ZS was searched as the heard firm. No cloud division was searched as the speaker company. AWS was not searched. AWS is not Amazon. ZS is not a mega-company parent with a named cloud division.",
+    "packet_urls_not_evidence": "Packet URLs, including https://zs.com/ and Zaidyn pages, were leads for other directions. Tavily did not return them. They were not shortlisted and were not opened. The recording never says Zaidyn.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. Intake summary, entities, continuity, directions.json, packet, and catalog were the scout inputs."
+  },
+  "queries": [
+    {
+      "query": "ZS AI engineering multi-agent pipeline orchestrator rebuild one agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "First MCP query for this direction. Heard ZS and AI engineering. Printed Zs and printed ZS Associates were not substituted. HTTP 432, plan usage limit, no URL."
+    },
+    {
+      "query": "ZS AI engineering agent orchestration strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for heard ZS AI engineering. Printed company spellings were not substituted."
+    },
+    {
+      "query": "ZS killed multi-agent pipeline consolidates reasoning one agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for the heard rebuild: kill the multi-agent pipeline and consolidate reasoning into one agent."
+    },
+    {
+      "query": "ZS AI engineering agent harness framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for heard ZS AI engineering. Intake records that the recording names no installable library."
+    },
+    {
+      "query": "ZS one agent sub-agents focused lookups parallelism",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for the heard rebuild: one reasoning agent, kept parallelism, sub-agents for focused lookups."
+    },
+    {
+      "query": "Cloud Code bash database empty directory agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for heard Cloud Code, bash, the database, and the empty directory. Printed Claude Code was not substituted."
+    },
+    {
+      "query": "Claude Code official documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Printed packet Claude Code tools hunt. Kept separate from heard Cloud Code."
+    },
+    {
+      "query": "ZS AI engineering agent tools bash database",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for heard ZS AI engineering, bash, and the database."
+    },
+    {
+      "query": "Zs multi-agent pipeline",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_catalog_spelling_separate",
+      "note": "Printed catalog organization cell Zs. Kept separate from heard ZS."
+    },
+    {
+      "query": "ZS Associates multi-agent pipeline",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_catalog_spelling_separate",
+      "note": "Printed catalog title and packet string ZS Associates. Kept separate from heard ZS."
+    },
+    {
+      "query": "ZS AI engineering agent GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard ZS AI engineering. Intake records that the recording names no GitHub owner or repository path."
+    },
+    {
+      "query": "Cloud Code GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard Cloud Code. Printed Claude Code was not substituted."
+    },
+    {
+      "query": "Claude Code GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for printed packet Claude Code. Kept separate from heard Cloud Code."
+    },
+    {
+      "query": "arxiv multi-agent pipeline orchestrator single agent sub-agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt on arxiv.org through Tavily. No arXiv MCP tool is connected. Firecrawl was not used."
+    },
+    {
+      "query": "arxiv knowledge graph control plane agent hypothesis",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for the knowledge-graph control-plane loop named in this direction's entity c-knowledge-graph-loop."
+    },
+    {
+      "query": "ZS AI engineering pharma commercial analytics agent rebuild",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for the heard ZS AI engineering rebuild of pharma commercial analytics agents. No customer name was spoken."
+    },
+    {
+      "query": "multi-agent information packet payer coverage send more sales reps",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for entity c-v1-incoherent-packet. Packet wording was a lead. No packet artifact URL was returned."
+    },
+    {
+      "query": "u6jJcIFDLE4 Why We Killed Our Multi-Agent Pipeline",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for the talk page. Catalog title is a printed string. The YouTube watch URL was not returned and was not added."
+    },
+    {
+      "query": "Cloud Code empty directory observation sub-agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for entity c-cloud-code-observation. Heard Cloud Code was not equated to printed Claude Code."
+    },
+    {
+      "query": "AI engineering at ZS agent strategy framework tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "orchestration",
+      "note": "Combined orchestration hunt naming the division AI engineering at heard ZS. Strategy, framework, and tools remain separate recorded hunts."
+    },
+    {
+      "query": "V1 one-agent-per-analyst-step pipeline orchestrator",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for the V1 one-agent-per-analyst-step pipeline with an orchestrator."
+    },
+    {
+      "query": "knowledge graph loop agent investigation 50 turns",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for entity c-knowledge-graph-loop. The 50-plus turns line is a spoken claim, not a named benchmark."
+    },
+    {
+      "query": "ZS AI engineering Cloud Code observation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt pairing heard ZS AI engineering with heard Cloud Code. Printed Claude Code was not substituted."
+    },
+    {
+      "query": "ZS AI engineering strategy consolidate reasoning one agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Follow-up strategy hunt for heard ZS AI engineering consolidating reasoning into one agent."
+    },
+    {
+      "query": "ZS AI engineering framework single agent sub-agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Follow-up framework hunt for heard ZS AI engineering single agent and sub-agents."
+    },
+    {
+      "query": "ZS AI engineering tools Cloud Code bash",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Follow-up tools hunt for heard ZS AI engineering, heard Cloud Code, and bash. Printed Claude Code was not substituted."
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "ZS AI engineering agent GitHub repository",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Follow-up queries Cloud Code GitHub repository and Claude Code GitHub repository also returned HTTP 432 and no URL. Heard Cloud Code was not equated to printed Claude Code. Intake records that the recording names no GitHub owner or repository path. No repository was filled from memory. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv multi-agent pipeline orchestrator single agent sub-agents",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query arxiv knowledge graph control plane agent hypothesis also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "ZS AI engineering pharma commercial analytics agent rebuild",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up queries multi-agent information packet payer coverage send more sales reps and knowledge graph loop agent investigation 50 turns also returned HTTP 432 and no URL. Packet case-study URLs were not opened and were not added. No customer name was spoken."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "u6jJcIFDLE4 Why We Killed Our Multi-Agent Pipeline",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up queries Cloud Code empty directory observation sub-agents and ZS AI engineering Cloud Code observation also returned HTTP 432 and no URL. Heard Cloud Code was not equated to printed Claude Code. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "company": "ZS",
+    "division": "AI engineering at ZS",
+    "division_note": "Heard division is AI engineering at ZS. Printed Zs and printed ZS Associates stay separate. ZS is not a mega-company parent with a named cloud division. AWS is not Amazon. Strategy, framework, and tools stay separate hunts. No source was returned for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "query": "ZS AI engineering agent orchestration strategy",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Follow-up queries ZS killed multi-agent pipeline consolidates reasoning one agent and ZS AI engineering strategy consolidate reasoning one agent also returned HTTP 432 and no URL. The V1 orchestrated one-agent-per-step pipeline and the rebuild that consolidates reasoning into one agent were searched with heard ZS. No page was returned to establish the strategy. Strategy was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "query": "ZS AI engineering agent harness framework",
+      "http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up queries ZS one agent sub-agents focused lookups parallelism and ZS AI engineering framework single agent sub-agents also returned HTTP 432 and no URL. Intake records one-agent-per-step V1, an orchestrator, a rebuild that consolidates reasoning, kept parallelism, and sub-agents for focused lookups. No framework was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "query": "Cloud Code bash database empty directory agent",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up queries Claude Code official documentation, ZS AI engineering agent tools bash database, and ZS AI engineering tools Cloud Code bash also returned HTTP 432 and no URL. Heard Cloud Code was not equated to printed Claude Code. Claude Code was not rewritten as Anthropic. No tools page was returned."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 26,
+    "mcp_http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit, detail This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. tvly was not on PATH and was not installed. HTTPS was not called. No URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Heard ZS was not equated to printed Zs or printed ZS Associates. Heard Cloud Code was not equated to printed Claude Code. Firecrawl was not called. No snippets were written. No page was opened. The transcript was not read."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "stopped": true,
+  "stopped_reason": "Tavily MCP returned HTTP 432 and no URL on every query. The CLI was not installed. HTTPS was not called. The shortlist is empty. The scout stopped."
+}
