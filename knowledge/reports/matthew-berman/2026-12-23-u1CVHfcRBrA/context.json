@@ -1,0 +1,271 @@
+{
+  "video_id": "u1CVHfcRBrA",
+  "oldest_first_index": 95,
+  "published_on": "2023-07-13",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-07-13T07:56:20-07:00. That instant is 2023-07-13T14:56:20Z, so the UTC calendar date is also 2023-07-13. The visible Uploaded at line is 2023-07-13 and the visible Published at line is empty. HTML dateText is Jul 13, 2023. publishDate and uploadDate in raw HTML match. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "How AI Killed Reddit",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How AI Killed Reddit",
+  "channel": "Matthew Berman",
+  "length_visible": "00:49",
+  "duration_metadata": "PT0M50S",
+  "jsonld_duration": "PT50S",
+  "length_seconds": 49,
+  "approx_duration_ms": 49099,
+  "seek_aria_valuemax": 49,
+  "length_note": "Visible length is 00:49, which is 49 seconds and matches seek-slider aria-valuemax 49 and raw HTML lengthSeconds 49. approxDurationMs is 49099. Metadata duration PT0M50S and JSON-LD PT50S are 50 seconds. Those duration strings do not match the visible length. JSON-LD @id and canonicalUrl are the shorts URL https://www.youtube.com/shorts/u1CVHfcRBrA.",
+  "category": "Science & Technology",
+  "views": "23586",
+  "likes": "598",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-13 is the next calendar day after index 94 (2023-07-12). The description says the Reddit Meltdown happened last week and links index 80 Sj46OWK8cxg, whose published_on is 2023-06-21. The opened Apollo page says Apollo shut down on June 30, 2023, thirteen calendar days before this upload.",
+  "chapters": [],
+  "chapters_note": "The saved watch markdown and HTML extract show no chapter titles or start times.",
+  "description_urls": [
+    "https://www.youtube.com/watch?v=Sj46OWK8cxg"
+  ],
+  "description_urls_opened": [],
+  "description_note": "The description says Watch full story here and links https://www.youtube.com/watch?v=Sj46OWK8cxg. It says the video explores the Reddit Meltdown that happened last week and the future implications of how AI is changing the internet. It names AI and Artificial Intelligence. It says Artificial Intelligence requires vast amounts of data, which means data is becoming increasingly valuable, and asks what that means for platforms that have historically shared their data with 3rd party developers. The description does not name OpenAI, Apollo, Twitter, a Reddit API price, or a per-request API price. Channel, Patreon, Discord, and merch links appear in page chrome and were not treated as description research links. The linked index 80 watch page was not opened; this pass does not crawl the channel.",
+  "description_names_ai": true,
+  "description_names_openai": false,
+  "description_names_apollo": false,
+  "description_names_reddit_api_price": false,
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "Reddit API pricing 2023 official announcement redditinc",
+      "include_domains": ["redditinc.com", "reddit.com", "support.reddithelp.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/tavily-reddit-api-pricing.json",
+      "sha256": "40ed960a936ae91401ebb0a841c4ecafd7657248223963cd8adc32dfc3199c6d"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Apollo app shutdown Reddit API 20 million apolloapp.io",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/tavily-apollo-shutdown.json",
+      "sha256": "0561fe4a4189107f884d5ea91b645ea3b8208be1991d303fce01e9137de3d80e"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Twitter API paid pricing 2023 official developer blog",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/tavily-twitter-api-pricing.json",
+      "sha256": "76d42e697a9da94960637b54919b66a7cc04789e4aaa7acee336da435651f6e7"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "site:web.archive.org Reddit addressing the community about changes to our API 2023",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/tavily-wayback-reddit-api.json",
+      "sha256": "670f3103c7473c31a94974d8056d0259d8d34977342f10bda73a0176fd8b2b21"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "apolloapp.io Apollo will close down June 30 Reddit API",
+      "include_domains": ["apolloapp.io", "blog.apolloapp.io", "christianselig.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/tavily-apolloapp.json",
+      "sha256": "ba76ad26d320432c60efa3f4ced1b95111427be151d44aa110a833bc5806b993"
+    }
+  ],
+  "tavily_searches": 5,
+  "tavily_note": "Five Tavily searches returned HTTP 432. No snippet was used. No OpenAI-Reddit deal search was sent, because the watch-page description does not name OpenAI. Later opens used the watch page, a Wayback request for the official Reddit API post named in index 80, the Apollo official site named by the research objective, a Wayback request for the Twitter API product page named in index 80, and https://www.redditinc.com/.",
+  "opens": [
+    {
+      "url": "https://www.youtube.com/watch?v=u1CVHfcRBrA",
+      "final_url": "https://www.youtube.com/watch?v=u1CVHfcRBrA",
+      "role": "watch page",
+      "http_status": 200,
+      "formats": ["markdown", "html", "rawHtml", "links"],
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/watch.md",
+      "sha256": "39115f739710cd435e6c9230faccc9db21910ec2c9ab81d120e2e432fc5e293c",
+      "companion_capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/watch.json",
+      "companion_sha256": "e04f7e721db0cbf5c9000d22f528b5d60d831ea78fb309144867c17bf6adb7f1",
+      "html_extract_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/watch.html",
+      "html_extract_sha256": "73001d844bd6d76548b508b9fad25e943565cc8167fa7a1f75a2006a97ebe89e",
+      "page_states": "HTTP 200. Title How AI Killed Reddit. Channel Matthew Berman. Uploaded at 2023-07-13. Published at empty. Length 00:49. Views 23586. Likes 598. datePublished and uploadDate 2023-07-13T07:56:20-07:00. duration PT0M50S. JSON-LD duration PT50S. Seek-slider aria-valuemax 49. lengthSeconds 49. No chapters. Description names AI and Artificial Intelligence and links index 80. Description does not name OpenAI, Apollo, or a Reddit API price. Watch-page transcript section omitted from the saved capture.",
+      "supports": ["c12", "c13", "c15", "c16", "c21"],
+      "contradicts": [],
+      "leaves_open": ["c16", "c17"]
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://www.reddit.com/r/reddit/comments/145bram/addressing_the_community_about_changes_to_our_api/",
+      "final_url": "https://web.archive.org/web/20240110055859/https://www.reddit.com/r/reddit/comments/145bram/addressing_the_community_about_changes_to_our_api/",
+      "role": "Wayback snapshot of the official Reddit API community post named in index 80",
+      "http_status": 403,
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/wayback-reddit-api-post.md",
+      "sha256": "47f9f3e77cec5e7dfdcac005f8b2aca2baf469cbf92f43e8fd7611cc6fae1dd2",
+      "companion_capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/wayback-reddit-api-post.json",
+      "companion_sha256": "f207329fd4df07b0d8b50dcf024447b6136b5864669ca515b77b01e5d18573dd",
+      "page_states": "HTTP 403. The /web/2023/ request resolved to snapshot 20240110055859, after published_on. The archived body is Reddit's blocked-request page headed whoa there, pardner, not the API announcement. The Wayback toolbar lists 450 captures from 9 Jun 2023 to 12 Oct 2026. The announcement text, a free-to-paid change, and a unit price are not on this capture. Live reddit.com was not reopened. Index 80 recorded that Firecrawl does not support reddit.com.",
+      "supports": [],
+      "contradicts": [],
+      "leaves_open": ["c1", "c18"]
+    },
+    {
+      "url": "https://apolloapp.io/",
+      "final_url": "https://apolloapp.io/",
+      "role": "Apollo official site named by the research objective",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/apolloapp.md",
+      "sha256": "14837fc877641d56d043aa7de70632b5e689b0e94aa8bc072766c60bb2fb98e3",
+      "companion_capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/apolloapp.json",
+      "companion_sha256": "6815ed391c5b11ec3ae30de1a2cb48fc9dfcda85afef9ab98638f6bb68149d12",
+      "page_states": "HTTP 200. Current Apollo for Reddit page, not a 2023-07-13 snapshot. Heading January 2015 – June 2023. The page says Apollo shut down on June 30, 2023 due to Reddit making drastic and sudden increases to API pricing for developers. Metadata description says Apollo was a reddit app that shut down on June 30, 2023 because of Reddit's drastic and sudden price increases. The note is signed Christian (u/iamthatis). Review quotes call Apollo a Reddit client and a designed social feed app. The opened page does not print 20 million, a yearly run cost, OpenAI, or a comparison that Apollo is much better than Reddit's native app. Scrape metadata canonicalUrl is a YouTube watch URL and was not used as the Apollo canonical URL.",
+      "supports": ["c4", "c7", "c19"],
+      "contradicts": [],
+      "leaves_open": ["c5", "c6", "c18", "c19"]
+    },
+    {
+      "url": "https://web.archive.org/web/2023/https://developer.twitter.com/en/products/twitter-api",
+      "final_url": "https://web.archive.org/web/20240104061546/https://developer.twitter.com/en/products/twitter-api",
+      "role": "Wayback snapshot of the official Twitter API product page named in index 80",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/wayback-twitter-api.md",
+      "sha256": "359f81ec775ab960f10eb70db895e403d20d24adb458b2e4f1830316e9a7504c",
+      "companion_capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/wayback-twitter-api.json",
+      "companion_sha256": "ce355ab10788fdca743623266e26c3cabc8422f43dc26c5d31aee46a11ebb555",
+      "page_states": "HTTP 200. The /web/2023/ request resolved to snapshot 20240104061546, after published_on 2023-07-13. Heading X API. Metadata title Twitter API | Products. Access plans: Free, for write-only use cases and testing, Free; Basic $100 per month; Pro $5,000 per month; Enterprise monthly subscription tiers. The page does not print a date when charging started, and it does not say the charge began a few months before 2023-07-13. Live twitter.com and developer.twitter.com were not reopened. Index 80 recorded that Firecrawl does not support twitter.com.",
+      "supports": ["c9"],
+      "contradicts": [],
+      "leaves_open": ["c9", "c20"]
+    },
+    {
+      "url": "https://www.redditinc.com/",
+      "final_url": "https://redditinc.com/",
+      "role": "Official Reddit Inc homepage",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/redditinc-home.md",
+      "sha256": "51f6a269836b7820458d6813e805822412c118a34ab522b728bb06a835f9f956",
+      "companion_capture_path": "artifacts/runs/15ad5e6c-9569-4df7-ac91-f7497e4880e6/captures/redditinc-home.json",
+      "companion_sha256": "9863a28703781587c0b7e315f630cfb47b5e3692fc2958393cd321182deadff2",
+      "page_states": "HTTP 200. Current Reddit Inc homepage, not a 2023-07-13 snapshot. Title Reddit Inc Homepage. Heading The heart of the internet. Numbers line As of September 30, 2026. Visible news cards are Data Licensing Update December 17, 2026, Expanding Safeguards for Teens on Reddit December 07, 2026, Introducing Reddit Reviews November 10, 2026, and The People's Fashion Index November 05, 2026. Footer copyright 2026. The opened homepage does not state that the Reddit API moved from free to paid, does not print an API unit price, and does not name Apollo, Twitter, or OpenAI. Those news posts were not opened.",
+      "supports": [],
+      "contradicts": [],
+      "leaves_open": ["c1", "c18"]
+    }
+  ],
+  "firecrawl_opens": 5,
+  "pages_not_opened": [
+    "https://www.youtube.com/watch?v=Sj46OWK8cxg",
+    "https://www.reddit.com/r/reddit/comments/145bram/addressing_the_community_about_changes_to_our_api/",
+    "https://www.reddit.com/r/apolloapp/comments/144f6xm/apollo_will_close_down_on_june_30th_reddits_new/",
+    "https://developer.twitter.com/en/products/twitter-api",
+    "https://redditinc.com/news",
+    "https://redditinc.com/news/data-licensing-update",
+    "https://support.reddithelp.com/hc/en-us",
+    "a 2023 Wayback snapshot of the Twitter API page dated on or before 2023-07-13",
+    "a Wayback snapshot of the Apollo author's Reddit shutdown post"
+  ],
+  "research_objectives": {
+    "1_watch_page": "Settled. Title How AI Killed Reddit matches the order-file title. Channel Matthew Berman. published_on 2023-07-13. Visible length 00:49. Description names AI and Artificial Intelligence. Description does not name OpenAI, Apollo, or a Reddit API price.",
+    "2_caption_coverage": "Settled as complete relative to the watch page. Visible length 00:49 can hold a 24-line caption. The stored object is 877 bytes and 24 lines. The watch-page transcript is also 24 lines and ends on the same silo close. The stored caption is not a truncated remainder of a longer upload. Tokenization differs on the dollar figure and on siled versus siloed. The watch-page transcript, like the stored caption, does not name AI or OpenAI.",
+    "3_reddit_api_free_to_paid": "Not settled as a free-to-paid change. The Wayback Reddit post returned a blocked-request page. The current redditinc.com homepage does not state API pricing. The Apollo official page says Reddit made drastic and sudden increases to API pricing for developers, which supports a price increase and does not say the API had been free.",
+    "4_apollo_shutdown_and_20_million": "Partly settled. apolloapp.io says Apollo shut down on June 30, 2023 due to Reddit API price increases, signed Christian (u/iamthatis). No opened page states the on-the-order-of 20 million dollars per year figure.",
+    "5_twitter_api_charge": "Partly settled. The January 4, 2024 Wayback snapshot of the Twitter API products page lists paid Basic and Pro plans. That snapshot is after published_on and does not state when charging started or that it began a few months before this upload."
+  },
+  "findings": [
+    "Watch page title is How AI Killed Reddit. Channel is Matthew Berman. published_on is 2023-07-13. Visible length is 00:49.",
+    "The description names AI and Artificial Intelligence. It does not name OpenAI. It links index 80 as the full story.",
+    "The 24-line stored caption matches a 49-second upload and is not shorter than the spoken video.",
+    "apolloapp.io says Apollo shut down on June 30, 2023 because of Reddit API price increases. It does not state 20 million dollars per year.",
+    "The Wayback Reddit API post capture is a blocked-request page. redditinc.com does not state a free-to-paid API change.",
+    "A January 4, 2024 Twitter API snapshot lists Free, Basic at $100 per month, Pro at $5,000 per month, and Enterprise. It does not date the start of charging."
+  ],
+  "supports": {
+    "c4": [
+      "apolloapp.io is headed Apollo for Reddit and describes Apollo as a reddit app."
+    ],
+    "c7": [
+      "apolloapp.io says Apollo shut down on June 30, 2023."
+    ],
+    "c9": [
+      "The January 4, 2024 Twitter API products snapshot lists paid Basic and Pro plans. That supports paid API access on that later date."
+    ],
+    "c12": [
+      "The watch-page title and description do not change the caption-file limit in c12. The stored caption still does not name OpenAI."
+    ],
+    "c13": [
+      "The watch-page title is How AI Killed Reddit. The caption-file limit in c13 is unchanged."
+    ],
+    "c15": [
+      "Visible length 00:49, lengthSeconds 49, and a 24-line watch-page transcript support that the 24-line stored caption is the complete spoken short."
+    ],
+    "c16": [
+      "The watch-page title is How AI Killed Reddit, and the description names AI and Artificial Intelligence. The caption-file limit in c16 is unchanged."
+    ],
+    "c19": [
+      "apolloapp.io says Apollo shut down on June 30, 2023 due to Reddit API price increases."
+    ],
+    "c21": [
+      "The watch page supplies published_on 2023-07-13."
+    ]
+  },
+  "contradicts_or_differs": {
+    "c13": [
+      "The watch-page title and description contain AI. The stored caption does not. The caption-file limit in c13 is unchanged."
+    ],
+    "c15": [
+      "The stored caption last token is siled. The watch-page transcript last token is siloed. The stored caption is still a 24-line complete short, not a truncated long video."
+    ]
+  },
+  "leaves_open": {
+    "c1": [
+      "No opened official Reddit page states that the API moved from free to paid a few weeks before this upload."
+    ],
+    "c2": [
+      "The Apollo page is a third-party Reddit client. No opened page surveys third-party developers building on Reddit data."
+    ],
+    "c3": [
+      "apolloapp.io says Reddit API price increases caused the shutdown. It does not state that many third-party developers lost a financial case to continue."
+    ],
+    "c5": [
+      "Review quotes on apolloapp.io praise Apollo as a Reddit client. No opened page states that Apollo is much better than Reddit's native app."
+    ],
+    "c6": [
+      "No opened page states an Apollo run cost on the order of 20 million dollars per year."
+    ],
+    "c8": [
+      "No opened page states that the Apollo shutdown is only the start."
+    ],
+    "c9": [
+      "The opened Twitter snapshot does not say charging started a few months before 2023-07-13."
+    ],
+    "c10": [
+      "No opened page states that Reddit and Twitter are not the last companies to charge for proprietary data access."
+    ],
+    "c11": [
+      "The watch-page description says data is becoming increasingly valuable. No opened page states that more proprietary-data companies will shut access down and become highly siloed."
+    ],
+    "c16": [
+      "The title and description name AI. Whether AI killed Reddit is not established by an opened primary page."
+    ],
+    "c17": [
+      "The description does not name OpenAI. No opened page states that OpenAI or a named AI product caused the Reddit API change."
+    ],
+    "c18": [
+      "Whether Reddit's API actually moved from free to paid is not settled. The Apollo page states price increases. The Reddit announcement capture is a block page. redditinc.com does not state the change."
+    ],
+    "c19": [
+      "The shutdown is on apolloapp.io. The 20 million dollar yearly figure is not on an opened page."
+    ],
+    "c20": [
+      "Whether Twitter started charging a few months before this upload is not settled. The opened snapshot is 2024-01-04 and does not date the start of charging."
+    ]
+  },
+  "claim_support": {
+    "supports": ["c4", "c7", "c9", "c12", "c13", "c15", "c16", "c19", "c21"],
+    "contradicts_or_differs": ["c13", "c15"],
+    "leaves_open": ["c1", "c2", "c3", "c5", "c6", "c8", "c9", "c10", "c11", "c16", "c17", "c18", "c19", "c20"]
+  },
+  "entities_canonical_url_updates": {
+    "Reddit": "https://redditinc.com/",
+    "Apollo": "https://apolloapp.io/",
+    "Twitter API": "https://developer.twitter.com/en/products/twitter-api",
+    "author of Apollo": "https://apolloapp.io/"
+  },
+  "caption_coverage_note": "The stored caption appears complete relative to the watch-page length. Visible length is 00:49. lengthSeconds is 49. seek-slider aria-valuemax is 49. The stored object is 877 bytes and 24 caption lines. The watch-page transcript is also 24 lines and ends on the same silo close. A 24-line caption can be the whole 49-second short. The stored object is not shorter than the upload. Tokenization differs on the dollar figure and on siled versus siloed. The watch-page transcript does not name AI or OpenAI. Duration metadata PT0M50S and JSON-LD PT50S are one second longer than the visible length.",
+  "retrieval_note": "Current 2026 pages are not automatically the July 2023 pages. apolloapp.io is a current shutdown notice. redditinc.com is a current homepage with 2026 news cards. The Twitter API capture is a 2024-01-04 snapshot, after published_on. The Reddit API Wayback capture resolved to 2024-01-10 and is a blocked-request page. Live reddit.com and twitter.com were not reopened after index 80 recorded that Firecrawl does not support those sites. No OpenAI page was opened.",
+  "retrieved_at": "2026-12-23T22:14:15Z"
+}
