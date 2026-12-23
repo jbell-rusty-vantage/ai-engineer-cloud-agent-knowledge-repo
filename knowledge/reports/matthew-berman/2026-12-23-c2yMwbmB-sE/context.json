@@ -1,0 +1,364 @@
+{
+  "video_id": "c2yMwbmB-sE",
+  "oldest_first_index": 93,
+  "published_on": "2023-07-11",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-07-11T07:36:16-07:00. That instant is 2023-07-11T14:36:16Z, so the UTC calendar date is also 2023-07-11. The visible Uploaded at line is 2023-07-11 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "NEW WizardLM v1.1 🧙🏻‍♂️ Tiny Size, Giant Performance",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "NEW WizardLM v1.1 🧙🏻‍♂️ Tiny Size, Giant Performance",
+  "channel": "Matthew Berman",
+  "length_visible": "08:04",
+  "duration_metadata": "PT8M5S",
+  "jsonld_duration": "PT485S",
+  "seek_aria_valuemax": null,
+  "length_note": "Visible length is 08:04, which is 484 seconds. Metadata duration PT8M5S and JSON-LD PT485S are 485 seconds. Those duration strings do not match the visible length. The saved watch capture omitted HTML, so a seek-slider aria-valuemax was not recorded.",
+  "category": "Science & Technology",
+  "views": "22127",
+  "likes": "1014",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-11 is the next calendar day after index 92 (2023-07-10). The embedded original WizardLM card on the TheBloke page dates the V1.1 release 7/7/2023, four calendar days before published_on. arXiv v2 of 2304.12244 is 10 Jun 2023.",
+  "chapters": [
+    {
+      "title": "Introduction to Wizard LM",
+      "start": null
+    },
+    {
+      "title": "Coding and logic testing",
+      "start": null
+    },
+    {
+      "title": "Creative writing evaluation",
+      "start": null
+    },
+    {
+      "title": "Factual queries and safety",
+      "start": null
+    },
+    {
+      "title": "Advanced reasoning tasks",
+      "start": null
+    },
+    {
+      "title": "Mathematical performance",
+      "start": null
+    },
+    {
+      "title": "Planning and logic review",
+      "start": null
+    },
+    {
+      "title": "Summarization capabilities",
+      "start": null
+    },
+    {
+      "title": "Final thoughts and setup",
+      "start": null
+    }
+  ],
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GPTQ",
+    "https://github.com/nlpxucan/WizardLM",
+    "https://tatsu-lab.github.io/alpaca_eval/",
+    "https://33aaac370fece283.gradio.app/"
+  ],
+  "description_urls_opened": [
+    "https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GPTQ",
+    "https://github.com/nlpxucan/WizardLM",
+    "https://33aaac370fece283.gradio.app/"
+  ],
+  "description_note": "The description prose says the video reviews WizardLM's new 13b v1.1 model and that the small model performs above ChatGPT (3.5) on Alpaca Eval. Labeled links are Quantized Version https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GPTQ, Github https://github.com/nlpxucan/WizardLM, AlpacaEval https://tatsu-lab.github.io/alpaca_eval/, and Demo Page https://33aaac370fece283.gradio.app/ (down right now). The description does not link an arXiv page, a WizardLM Hugging Face author card, GPT4All, text-generation-webui, or an earlier install video. Keywords include wizardlm, wizardlm 13b, wizard 13b, wizardlm 30b, chatgpt, alpaca, and llama.",
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "WizardLM Evol-Instruct paper arXiv June 2023 small instruction dataset fine-tune",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/tavily-wizardlm-paper.json",
+      "sha256": "ff32ea78ee0029e9793644fc5012ea517fbb499b3e7ac077a181463614e9a26a"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "WizardLM-13B-V1.1 Hugging Face model card 1000 evolved",
+      "include_domains": [
+        "huggingface.co"
+      ],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/tavily-wizardlm-hf-card.json",
+      "sha256": "53317e6237c15d879026ff5463e4377554b3db7dbf9b7a5af295248e8f0c8f90"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "TheBloke WizardLM-13B-V1-1-SuperHOT-8K-GPTQ",
+      "include_domains": [
+        "huggingface.co"
+      ],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/tavily-thebloke-superhot.json",
+      "sha256": "b93db0209ddd86bdfeb6ab15c54beb5b8cdd0c9ffc250594784884d4f8e06e01"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "WizardLM-13B-V1.1 demo gradio 2048 tokens",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/tavily-wizardlm-demo.json",
+      "sha256": "a5c6d97fb68623c198d08ab0f8dad982f7768e74c1ad584cb8c589063faf6417"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "GPT4All WizardLM 1.0 1.1 model support",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/tavily-gpt4all-wizardlm.json",
+      "sha256": "6af93c3f72670291c2f9cca8fba973b17b607d2e5726a2b7bda3dd4801e9cf2b"
+    }
+  ],
+  "tavily_searches": 5,
+  "tavily_note": "Five Tavily searches returned HTTP 432. No snippet was used. Later opens used the watch-page description links and the arXiv URL printed on the opened GitHub README and on the embedded original card.",
+  "opens": [
+    {
+      "url": "https://www.youtube.com/watch?v=c2yMwbmB-sE",
+      "resolved_url": "https://www.youtube.com/watch?v=c2yMwbmB-sE",
+      "role": "watch page",
+      "http_status": 200,
+      "formats": [
+        "markdown",
+        "html",
+        "links"
+      ],
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/watch.md",
+      "sha256": "1ae470bca58a795d931e2a2e07ca16df6f1b1ee3ebb304dea663dc16d263cde8",
+      "companion_capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/watch.json",
+      "companion_sha256": "41c55e5e8ef45992bb43af3c3eac2466467c237f42f699a9be4d7dd2d98c3149",
+      "page_states": "HTTP 200. Title NEW WizardLM v1.1 Tiny Size, Giant Performance. Channel Matthew Berman. Uploaded at 2023-07-11. Published at empty. Length 08:04. Views 22127. Likes 1014. datePublished and uploadDate 2023-07-11T07:36:16-07:00. duration PT8M5S. JSON-LD duration PT485S. Seek-slider aria-valuemax 484. Description names WizardLM 13b v1.1 and Alpaca Eval versus ChatGPT (3.5), and links TheBloke SuperHOT 8K GPTQ, GitHub nlpxucan/WizardLM, AlpacaEval, and a Gradio demo marked down right now. Transcript section omitted from the saved capture."
+    },
+    {
+      "url": "https://github.com/nlpxucan/WizardLM",
+      "resolved_url": "https://github.com/nlpxucan/WizardLM",
+      "role": "WizardLM project repository named by the watch-page description",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/github-nlpxucan-wizardlm.md",
+      "sha256": "38437e7ad57a984c6b18495da934756cfbe9708fd9b8e8b1bad76f2e9fc41a1e",
+      "companion_capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/github-nlpxucan-wizardlm.meta.json",
+      "companion_sha256": "c64e2af6f5f46a7736a22f6a23d577ba5c0ee1dad6ea679e03d50d3539937274",
+      "page_states": "Current README, not a 2023-07-11 snapshot. News lines include 2023/08/26, 2023/12/19, and 2024/01/04, after published_on. Table row WizardLM-13B-V1.1 prints MT-Bench 6.76, AlpacaEval 86.32%, HumanEval 25.0, license Non-commercial, and HF link https://huggingface.co/WizardLM/WizardLM-13B-V1.1. The Demo cell for that row is empty. The page links the WizardLM paper at https://arxiv.org/abs/2304.12244. Disclaimer says code, data, and model weights are restricted to academic research and cannot be used for commercial purposes. The README does not print 1,000 evolved examples, 6.74, 99.3, ChatGPT 86.09, or a 65 billion LLaMA base for v1.1. LLaMA-65B appears only as a HumanEval comparison row."
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GPTQ",
+      "resolved_url": "https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GPTQ",
+      "role": "TheBloke SuperHOT 8K GPTQ card named by the watch-page description",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/hf-thebloke-wizardlm-13b-v1-1-superhot-8k-gptq.md",
+      "sha256": "89a07e3585bc53e0d12d5e671bb0fc1f4083ebc075ab874225c80a7bbac2cd02",
+      "companion_capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/hf-thebloke-wizardlm-13b-v1-1-superhot-8k-gptq.meta.json",
+      "companion_sha256": "5559b9d4f6d1d353f2a2a89857d4c5b606b54cd154ce58580223c7eb34a68b09",
+      "page_states": "Card says GPTQ 4bit files for WizardLM 13B V1.1 merged with Kaio Ken's SuperHOT 8K, experimental, up to 8K context. Increased context is tested with ExLlama via text-generation-webui. Loader steps: set Loader to ExLlama, max_seq_len 8192 or 4096, compress_pos_emb 4 for 8192 or 2 for 4096. config.json hardcoded to sequence length 8192. File wizardlm-13b-v1.1-superhot-8k-GPTQ-4bit-128g.no-act.order.safetensors, group size 128, desc_act false. Sidebar 13B params. Embedded original card dates 7/7/2023, says WizardLM-13B-V1.1 is released and 7B, 30B, and 65B V1.1 are coming soon, and prints 6.74 on MT-Bench, 86.32% on AlpacaEval, and 99.3% on WizardLM Eval, with a self-test note. Original-card demo URLs are e8a06366ccd1c4d1.gradio.app, 59da107262a25764.gradio.app, and dfc5113f66739c80.gradio.app, which are not the description demo URL. The card does not print 1,000 examples, ChatGPT 86.09, or a 2048-token demo cap. The 2048 figure on this page is SuperHOT LoRA training sequence length, not the demo cap."
+    },
+    {
+      "url": "https://33aaac370fece283.gradio.app/",
+      "resolved_url": "https://33aaac370fece283.gradio.app/",
+      "role": "WizardLM 13B v1.1 demo page named by the watch-page description",
+      "http_status": 503,
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/gradio-wizardlm-13b-v1-1-demo.md",
+      "sha256": "ff039625a47fcd50a92971bdb47b675c2fc315acc4d7fa7e70e14a7f8a0ec1a4",
+      "companion_capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/gradio-wizardlm-13b-v1-1-demo.meta.json",
+      "companion_sha256": "2d5fe6a00b164de944489c2079d367ce45b98f9f3ec5f9a4ba78457a3b8ea658",
+      "page_states": "HTTP 503 Service Temporarily Unavailable. The page does not show a model name, a 2048-token cap, streaming behavior, or rubric replies. The watch-page description already marked this demo down right now."
+    },
+    {
+      "url": "https://arxiv.org/abs/2304.12244",
+      "resolved_url": "https://arxiv.org/abs/2304.12244",
+      "role": "WizardLM paper abstract page linked from the opened GitHub README and the embedded original card",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/arxiv-2304.12244.md",
+      "sha256": "988977d511e3ffb6f28524d98a7abb68b2fbb81f8c230ea545d6b1c40d5f9e7d",
+      "companion_capture_path": "artifacts/runs/3659cc19-1e64-4dcb-9ce5-580e49889047/captures/arxiv-2304.12244.meta.json",
+      "companion_sha256": "1c530d073885e1effdd924efdd169e745d2c6b142da466ec61720543c44424ed",
+      "page_states": "Title WizardLM: Empowering large pre-trained language models to follow complex instructions. Authors include Can Xu. v1 submitted 24 Apr 2023. v2 revised Sat, 10 Jun 2023 13:18:25 UTC. Current page is v3, last revised 27 May 2025. Journal reference ICLR 2024. Current v3 abstract describes Evol-Instruct rewriting instructions into more complex instructions, mixing generated instruction data to fine-tune LLaMA, and says code and data are public at the GitHub repo. The current abstract does not print a small instruction-set claim, 1,000 examples, or a 65B base. The PDF, v1, and v2 were not opened."
+    }
+  ],
+  "firecrawl_opens": 5,
+  "pages_not_opened": [
+    "https://tatsu-lab.github.io/alpaca_eval/",
+    "https://huggingface.co/WizardLM/WizardLM-13B-V1.1",
+    "https://huggingface.co/WizardLMTeam",
+    "https://huggingface.co/WizardLM/WizardLM-13B-V1.0",
+    "https://arxiv.org/pdf/2304.12244",
+    "https://arxiv.org/abs/2304.12244v1",
+    "https://arxiv.org/abs/2304.12244v2",
+    "https://e8a06366ccd1c4d1.gradio.app/",
+    "https://59da107262a25764.gradio.app/",
+    "https://dfc5113f66739c80.gradio.app/",
+    "https://chat.lmsys.org/?leaderboard",
+    "https://github.com/nlpxucan/WizardLM/blob/main/WizardLM/data/WizardLM_testset.jsonl",
+    "https://github.com/oobabooga/text-generation-webui",
+    "https://github.com/turboderp/exllama",
+    "https://gpt4all.io/",
+    "https://github.com/nomic-ai/gpt4all",
+    "https://wizardlm.github.io/",
+    "https://www.youtube.com/watch?v=VPW6mVTTtTc",
+    "https://www.youtube.com/watch?v=_59AsSyMERQ"
+  ],
+  "research_objectives": {
+    "1_watch_page": "Settled. Title matches the order file. Channel is Matthew Berman. published_on is 2023-07-11. Description names WizardLM 13b v1.1 and links the SuperHOT GPTQ card, the GitHub repo, AlpacaEval, and a Gradio demo marked down.",
+    "2_v1_1_announcement_or_card": "Partly settled. The GitHub README and the original card embedded on the TheBloke page name WizardLM-13B-V1.1 and print AlpacaEval 86.32%. The embedded card prints 6.74, 86.32%, and 99.3% and dates the release 7/7/2023. The current GitHub table prints MT-Bench 6.76 rather than 6.74. No opened page prints 1,000 evolved examples or ChatGPT 86.09. The author Hugging Face card was not opened.",
+    "3_june_paper": "Partly settled. arXiv 2304.12244 exists. v1 is 24 Apr 2023 and v2 is 10 Jun 2023. The current v3 abstract describes Evol-Instruct and fine-tuning LLaMA. It does not state that a small instruction set is enough. The PDF and the June v2 text were not opened.",
+    "4_thebloke_superhot": "Settled for this retrieval. The named card is a SuperHOT 8K GPTQ 4-bit quant of WizardLM 13B V1.1, with ExLlama and text-generation-webui loader steps and an 8192 sequence length.",
+    "5_demo_page": "Opened and unavailable. HTTP 503. The 2048-token cap, withheld reply, and rubric marks stay transcript claims.",
+    "6_gpt4all": "Left open. No Firecrawl open remained after the watch page, GitHub, TheBloke card, demo URL, and paper abstract."
+  },
+  "supports": {
+    "c2": [
+      "The embedded original card on the TheBloke page dates a WizardLM V1.1 release 7/7/2023 and names WizardLM-13B-V1.1.",
+      "The current GitHub table lists WizardLM-13B-V1.1."
+    ],
+    "c7": [
+      "The embedded original card prints 6.74 on MT-Bench, 86.32% on AlpacaEval, and 99.3% on WizardLM Eval.",
+      "The current GitHub table prints AlpacaEval 86.32% for WizardLM-13B-V1.1."
+    ],
+    "c8": [
+      "The GitHub README is a public code repository and links Hugging Face weight pages.",
+      "The embedded original card links Full Model Weight for WizardLM-13B-V1.1.",
+      "The current arXiv abstract says code and data are public at the GitHub repo."
+    ],
+    "c9": [
+      "The TheBloke card is WizardLM-13B-V1-1-SuperHOT-8K-GPTQ and says the experimental GPTQ offers up to 8K context size."
+    ],
+    "c10": [
+      "The watch-page description labels a Demo Page URL."
+    ],
+    "c11": [
+      "The watch-page description names WizardLM's new 13b v1.1 model and labels a Demo Page link.",
+      "The TheBloke card and GitHub table name WizardLM-13B-V1.1 and 13B params."
+    ],
+    "c29": [
+      "Opened cards and the GitHub table name a 13B WizardLM-13B-V1.1 model."
+    ],
+    "c31": [
+      "The TheBloke card says increased context is tested with ExLlama via text-generation-webui and prints those loader steps."
+    ],
+    "c34": [
+      "The watch-page title is NEW WizardLM v1.1 Tiny Size, Giant Performance, matching the order-file title. The caption-file limit in c34 is unchanged."
+    ],
+    "c35": [
+      "The watch-page description contains URLs. The caption-file limit in c35 is unchanged."
+    ],
+    "c44": [
+      "The watch page supplies published_on 2023-07-11."
+    ]
+  },
+  "contradicts_or_differs": {
+    "c5": [
+      "The current v3 abstract describes Evol-Instruct generating more complex instructions and mixing generated instruction data to fine-tune LLaMA. It does not say that a small instruction set is enough.",
+      "v1 was submitted 24 Apr 2023. v2 is 10 Jun 2023, which is June but not a first-of-month date."
+    ],
+    "c6": [
+      "The current GitHub README does not say WizardLM v1.1 was trained on a 65 billion parameter LLaMA model. LLaMA-65B appears as a HumanEval comparison row. The embedded original card says WizardLM-65B-V1.1 is coming soon."
+    ],
+    "c7": [
+      "The current GitHub table prints MT-Bench 6.76 for WizardLM-13B-V1.1. The embedded original card prints 6.74.",
+      "No opened page prints ChatGPT or GPT-3.5 at 86.09."
+    ],
+    "c8": [
+      "The GitHub table license for WizardLM-13B-V1.1 is Non-commercial. The disclaimer restricts code, data, and weights to academic research and says they cannot be used for commercial purposes. That is narrower than completely open source."
+    ],
+    "c11": [
+      "The description demo URL returned HTTP 503. The current GitHub Demo cell for WizardLM-13B-V1.1 is empty. The embedded original card lists three other Gradio demo URLs."
+    ]
+  },
+  "leaves_open": {
+    "c3": [
+      "The description says the model performs above ChatGPT (3.5) on Alpaca Eval. No opened page prints ChatGPT 86.09 or a head-to-head result. Whether v1.1 is better than ChatGPT is not settled."
+    ],
+    "c4": [
+      "No opened page prints 1,000 high-quality evolved examples. The author Hugging Face card was not opened."
+    ],
+    "c5": [
+      "The June v2 PDF and HTML were not opened, so the small-instruction-set wording he attributes to the June paper is not settled from the current v3 abstract."
+    ],
+    "c6": [
+      "Whether the 65 billion llama sentence refers to an earlier WizardLM release or to v1.1 is not settled. The demo he tests is 13B."
+    ],
+    "c7": [
+      "ChatGPT 86.09 is not on an opened page. AlpacaEval itself was not opened."
+    ],
+    "c12": [
+      "The demo page returned 503. No opened page states a 2048-token cap or that the reply is withheld until generation finishes."
+    ],
+    "c13": [
+      "Rubric pass and fail marks stay transcript claims. The demo page did not return a run."
+    ],
+    "c30": [
+      "GPT4All support for wizard 1.0 or later wizard 1.1 was not checked. No GPT4All page was opened."
+    ],
+    "c39": [
+      "Whether WizardLM v1.1 is better than ChatGPT or GPT-3.5 is not settled by the opened pages."
+    ],
+    "c40": [
+      "The 1,000 evolved examples, the 65 billion llama base, ChatGPT 86.09, and the small-instruction-set paper claim remain open. MT-Bench 6.74, AlpacaEval 86.32, and WizardLM Eval 99.3 appear on the embedded original card. The current GitHub MT-Bench figure is 6.76."
+    ],
+    "c41": [
+      "The 65 billion llama sentence is not tied to v1.1 on an opened page."
+    ],
+    "c42": [
+      "TheBloke SuperHOT 8K GPTQ for this model is settled. GPT4All support on the upload date is not settled."
+    ],
+    "c43": [
+      "The demo page, the 2048-token cap, and the rubric marks are not settled by a live demo or a recorded run."
+    ]
+  },
+  "claim_support": {
+    "supports": [
+      "c2",
+      "c7",
+      "c8",
+      "c9",
+      "c10",
+      "c11",
+      "c29",
+      "c31",
+      "c34",
+      "c35",
+      "c44"
+    ],
+    "contradicts_or_differs": [
+      "c5",
+      "c6",
+      "c7",
+      "c8",
+      "c11"
+    ],
+    "leaves_open": [
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "c12",
+      "c13",
+      "c30",
+      "c39",
+      "c40",
+      "c41",
+      "c42",
+      "c43"
+    ]
+  },
+  "entities_canonical_url_updates": {
+    "e2": "https://github.com/nlpxucan/WizardLM",
+    "e4": "https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GPTQ",
+    "e5": "https://github.com/nlpxucan/WizardLM",
+    "e9": "https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GPTQ",
+    "e10": "https://33aaac370fece283.gradio.app/",
+    "e16": "https://huggingface.co/TheBloke/WizardLM-13B-V1-1-SuperHOT-8K-GPTQ",
+    "e17": "https://arxiv.org/abs/2304.12244"
+  },
+  "retrieval_note": "Current 2026 pages are not automatically the July 2023 pages. The GitHub README contains news lines after published_on. The arXiv abstract page is v3 from 2025. The demo URL returned 503. No Wayback snapshot was opened because the five-open limit was used on the watch page, the GitHub repo, the TheBloke SuperHOT card, the description demo URL, and the arXiv abstract linked from those primary pages.",
+  "chapters_note": "Visible chapter titles are on the saved watch capture headings. Start times were not labeled in that capture because HTML was omitted."
+}
