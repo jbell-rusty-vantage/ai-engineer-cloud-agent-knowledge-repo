@@ -1,0 +1,468 @@
+{
+  "video_id": "rFEbz93G9U8",
+  "oldest_first_index": 90,
+  "published_on": "2023-07-07",
+  "published_on_basis": "datePublished and uploadDate are both 2023-07-07T08:10:36-07:00, which is 2023-07-07T15:10:36Z. The visible Uploaded at line is 2023-07-07 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "How To Install Quivr 🏹 - Chat With ANY Document from ANYWHERE! (PDF, CSV, PPT, TXT)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How To Install Quivr 🏹 - Chat With ANY Document from ANYWHERE! (PDF, CSV, PPT, TXT)",
+  "channel": "Matthew Berman",
+  "length_visible": "11:01",
+  "duration_metadata": "PT11M1S",
+  "jsonld_duration": "PT661S",
+  "length_note": "Visible Length is 11:01. Duration metadata is PT11M1S. JSON-LD duration is PT661S, which is 661 seconds and matches 11:01. The player seek-slider aria-valuemax is 660, and aria-valuetext says 11 Minutes 0 Seconds.",
+  "category": "Science & Technology",
+  "views": "106009",
+  "likes": "3559",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-07 is three calendar days after index 89 (2023-07-04). The description does not link an earlier video.",
+  "chapters": [
+    {"title": "Introduction to Quivr", "start": "0:00"},
+    {"title": "Quivr feature demonstration", "start": "0:41"},
+    {"title": "Setting up prerequisites", "start": "2:53"},
+    {"title": "Configuring environment", "start": "3:48"},
+    {"title": "Database migration", "start": "6:27"},
+    {"title": "Running the application", "start": "7:35"},
+    {"title": "Testing the local setup", "start": "8:26"}
+  ],
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/StanGirard/quivr"
+  ],
+  "description_note": "The description prints two updates: a local DB implementation is coming soon, and supabase can in fact be run locally. It spells the author Stand Girard. It lists PPT, TXT, CSV, PDF, Word and more, ChatGPT and local models, and username-and-password publishing. The only product link is Quivr - https://github.com/StanGirard/quivr. The description does not print quiver.app, quivr.app, superbass.com, or supabase.com. Keywords include privategpt.",
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "Quivr GitHub official repository second brain",
+      "include_domains": ["github.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/65bbde39-997b-4913-b695-2e53c45de86b/captures/tavily-quivr-github.json",
+      "sha256": "abd4be2a6f76e367565bcd29028b97a7cb6c6df7df7d46473725139190a45fe3"
+    }
+  ],
+  "search_count": 1,
+  "search_limit_note": "One Tavily search returned HTTP 432. Snippets were not used. Remaining searches were not sent. Later opens used the watch-page description link and official pages for the research objectives.",
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=rFEbz93G9U8",
+      "final_url": "https://www.youtube.com/watch?v=rFEbz93G9U8",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/65bbde39-997b-4913-b695-2e53c45de86b/captures/youtube-watch-rFEbz93G9U8.json",
+      "sha256": "255321253088815888376a4f9652f050d9c972f7ef5c4cc6ab09d30e5f851c57",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-07-07T08:10:36-07:00. Visible Uploaded at is 2023-07-07. Visible Published at is empty. Transcript section omitted from the saved capture."
+    },
+    {
+      "url": "https://github.com/StanGirard/quivr",
+      "final_url": "https://github.com/The-Vibe-Company/quivr",
+      "role": "current official repository named by the watch-page description",
+      "capture_path": "artifacts/runs/65bbde39-997b-4913-b695-2e53c45de86b/captures/github-stangirard-quivr.json",
+      "sha256": "a79d7a3946e07b5835ccaef1b733e138d7c4411cfd1b14a4689c29e1e6c5cf7d",
+      "http_status": 200,
+      "page_date_note": "Current main retrieval. Latest commit shown is Dec 12, 2026. Latest release shown is v2.29.1 on Dec 10, 2026. This is not a 2023-07-07 snapshot. The current README does not print Supabase, localhost:3000, or the 2023 second-brain About line."
+    },
+    {
+      "url": "https://quiver.app",
+      "final_url": "https://forsale.godaddy.com/forsale/quiver.app",
+      "role": "hosted-site URL named in the caption as quiver.app",
+      "capture_path": "artifacts/runs/65bbde39-997b-4913-b695-2e53c45de86b/captures/quiver-app.json",
+      "sha256": "9e9aaba1cf3119ae0d3eeae2cb71952f84b9ae64358a714d0f9e9e602a0b727f",
+      "http_status": 200,
+      "page_date_note": "No publication date. The retrieval is a GoDaddy sale page. Copyright line is 2026. JSON-LD offer price is 49999.00 USD."
+    },
+    {
+      "url": "https://supabase.com",
+      "final_url": "https://supabase.com/",
+      "role": "official Supabase product page for the Super Bass research objective",
+      "capture_path": "artifacts/runs/65bbde39-997b-4913-b695-2e53c45de86b/captures/supabase-com.json",
+      "sha256": "c7228470a1b37a5c8691aff8426c97bcee89bcaa51896281e87a47eaf80c7ff4",
+      "http_status": 200,
+      "page_date_note": "No publication date on the homepage. Current retrieval, not a 2023-07-07 snapshot."
+    },
+    {
+      "url": "https://web.archive.org/web/20230707000000/https://github.com/StanGirard/quivr",
+      "final_url": "https://web.archive.org/web/20230706141030/https://github.com/StanGirard/quivr",
+      "role": "Wayback snapshot of the description GitHub URL near published_on",
+      "capture_path": "artifacts/runs/65bbde39-997b-4913-b695-2e53c45de86b/captures/wayback-20230706-stangirard-quivr.json",
+      "sha256": "dac5e57fb18fe5c8486627aba38ea1747c61e8ada36f3f5c6343f57b5eb7f66b",
+      "http_status": 200,
+      "page_date_note": "Requested 20230707000000. Wayback resolved to capture 20230706141030, one calendar day before published_on. Latest commit shown is Jul 6, 2023, f352005. Release v0.0.31 is dated Jul 6, 2023."
+    }
+  ],
+  "open_count": 5,
+  "open_limit_note": "Five Firecrawl opens were used. Firecrawl MCP scrape was used because the firecrawl CLI binary was not on PATH. One open is the watch page. The GitHub URL is the description link. quiver.app is the hosted URL named in the caption. supabase.com is the official product page for the Super Bass objective. The fifth open is a Wayback snapshot because the live README is a later rewrite. quivr.app, brain.quivr.app, superbass.com, the LICENSE file, docker-compose.yml, and the Docker homepage were not opened.",
+  "not_opened": [
+    "https://quivr.app/",
+    "https://brain.quivr.app/",
+    "https://superbass.com",
+    "https://supabase.com/pricing",
+    "https://github.com/StanGirard/quivr/blob/main/LICENSE",
+    "https://github.com/StanGirard/quivr/blob/main/docker-compose.yml",
+    "https://github.com/StanGirard/quivr/tree/main/scripts",
+    "https://www.docker.com/",
+    "https://docs.quivr.thevibecompany.co/"
+  ],
+  "supports": {
+    "c1": [
+      "July 6, 2023 README heading is Quivr - Your Second Brain, Empowered by Generative AI."
+    ],
+    "c3": [
+      "Watch-page title and description print Quivr.",
+      "July 6, 2023 README says follow these instructions to get a copy of the project up and running on your local machine."
+    ],
+    "c4": [
+      "July 6, 2023 README File Compatibility list includes PDF, Powerpoint, Csv, and Video.",
+      "The same README Key Features line says Text, images, code snippets."
+    ],
+    "c5": [
+      "July 6, 2023 README says Quivr can handle almost any type of data you throw at it, and the getting-started steps run on a local machine."
+    ],
+    "c6": [
+      "July 6, 2023 README says Open source and free to use.",
+      "The same snapshot About line names GPT 3.5/4 and Private.",
+      "Watch-page description says it supports both ChatGPT and local models."
+    ],
+    "c9": [
+      "Watch-page title prints Quivr. The caption heard quiver."
+    ],
+    "c14": [
+      "July 6, 2023 README heading and About line both use Second Brain."
+    ],
+    "c16": [
+      "July 6, 2023 repository homepage link is quivr.app."
+    ],
+    "c23": [
+      "July 6, 2023 About line names GPT 3.5/4, Private, Anthropic, VertexAI."
+    ],
+    "c27": [
+      "July 6, 2023 About line is Dump all your files and chat with it using your Generative AI Second Brain using LLMs."
+    ],
+    "c28": [
+      "That About line names GPT 3.5/4, Private, Anthropic, VertexAI, and Embeddings."
+    ],
+    "c31": [
+      "July 6, 2023 README prerequisites require a Supabase account.",
+      "Watch-page description Update 2 says supabase can in fact be run locally."
+    ],
+    "c35": [
+      "July 6, 2023 README Prerequisites list Docker and Docker Compose."
+    ],
+    "c36": [
+      "July 6, 2023 README says you'll need a Supabase account."
+    ],
+    "c37": [
+      "Supabase homepage description says Start for free.",
+      "Supabase homepage heading is Open source from day one.",
+      "Supabase homepage says every project is a full Postgres database."
+    ],
+    "c38": [
+      "July 6, 2023 snapshot shows the GitHub clone panel."
+    ],
+    "c39": [
+      "July 6, 2023 README prints git clone https://github.com/StanGirard/Quivr.git && cd Quivr."
+    ],
+    "c43": [
+      "Supabase homepage has Start your project linking to dashboard sign-up, and the description says Start for free."
+    ],
+    "c45": [
+      "July 6, 2023 README prerequisites name Supabase Project API key and Supabase Project URL.",
+      "The same README names JWT_SECRET_KEY."
+    ],
+    "c46": [
+      "July 6, 2023 README Step 2 - Bis prints cp .backend_env.example backend/.env and cp .frontend_env.example frontend/.env.",
+      "The snapshot file list includes .backend_env.example and .frontend_env.example."
+    ],
+    "c48": [
+      "July 6, 2023 README Step 3 says update the backend/.env and frontend/.env file."
+    ],
+    "c49": [
+      "July 6, 2023 README prerequisites name Supabase Project URL."
+    ],
+    "c50": [
+      "July 6, 2023 README names supabase_service_key in the Supabase dashboard under Project Settings -> API."
+    ],
+    "c52": [
+      "July 6, 2023 README says JWT_SECRET_KEY can be found under Project Settings -> API -> JWT Settings -> JWT Secret."
+    ],
+    "c53": [
+      "July 6, 2023 About line names Private beside GPT 3.5/4, Anthropic, and VertexAI."
+    ],
+    "c58": [
+      "July 6, 2023 README names frontend/.env."
+    ],
+    "c59": [
+      "July 6, 2023 README says use the anon public key found in the Project API keys section.",
+      "Supabase homepage React snippet uses SUPABASE_URL and SUPABASE_ANON_KEY."
+    ],
+    "c60": [
+      "July 6, 2023 README calls that value the anon public key."
+    ],
+    "c61": [
+      "July 6, 2023 README prerequisites name Supabase Project URL."
+    ],
+    "c63": [
+      "July 6, 2023 README Step 4 says run migration scripts on the Supabase database via the web interface (SQL Editor -> New query).",
+      "The same step says choose create_scripts if first time. The scripts folder and migration.sh are in the snapshot file list."
+    ],
+    "c64": [
+      "July 6, 2023 README names SQL Editor -> New query.",
+      "Supabase homepage dashboard line names SQL Editor."
+    ],
+    "c66": [
+      "July 6, 2023 file list includes docker-compose.yml."
+    ],
+    "c67": [
+      "July 6, 2023 README Step 5 prints docker compose -f docker-compose.yml up --build."
+    ],
+    "c70": [
+      "July 6, 2023 README Step 6 says navigate to localhost:3000 in your browser."
+    ],
+    "c93": [
+      "Watch-page title lists TXT. July 6, 2023 README File Compatibility list includes Text. Watch-page description lists TXT."
+    ],
+    "c96": [
+      "Watch-page title, description, current repository, and July 6, 2023 snapshot all print Quivr."
+    ],
+    "c97": [
+      "Watch-page description Update 2 prints supabase.",
+      "July 6, 2023 README links https://supabase.com/ and names Supabase.",
+      "Opened homepage prints Supabase."
+    ],
+    "c99": [
+      "July 6, 2023 snapshot matches clone owner StanGirard, two example env files, backend/.env and frontend/.env, SQL Editor, docker-compose.yml, localhost:3000, Apache-2.0, and the About-line model list.",
+      "Current repository license sidebar prints MIT license, which is a later retrieval."
+    ],
+    "c101": [
+      "Watch page datePublished and uploadDate are 2023-07-07T08:10:36-07:00. Visible Uploaded at is 2023-07-07."
+    ],
+    "c103": [
+      "Watch-page title lists PDF, CSV, PPT, TXT. Description lists PPT, TXT, CSV, PDF, Word. July 6, 2023 README lists Text, Markdown, PDF, Powerpoint, Excel (Not Yet), Csv, Word, Audio, Video."
+    ]
+  },
+  "contradicts": {
+    "c4": [
+      "July 6, 2023 File Compatibility list does not print pictures. It prints images only in the Universal Data Acceptance sentence. It also lists Markdown, Word, Audio, and Excel (Not Yet)."
+    ],
+    "c17": [
+      "The caption names quiver.app. July 6, 2023 repository homepage link is quivr.app. The description does not print either host. Current https://quiver.app resolves to a GoDaddy sale page."
+    ],
+    "c39": [
+      "Caption directory form is CD quiver. July 6, 2023 README clone line ends with cd Quivr."
+    ],
+    "c43": [
+      "Caption host is superbass.com. Opened official page is supabase.com. superbass.com was not opened."
+    ],
+    "c63": [
+      "Caption names a creation script. July 6, 2023 README names migration scripts, migration.sh, and create_scripts."
+    ],
+    "c98": [
+      "Current https://quiver.app is a GoDaddy sale page titled quiver.app is for sale, not a hosted Quivr app.",
+      "Watch-page description does not link quiver.app or quivr.app."
+    ],
+    "c99": [
+      "Current live README clone URL is https://github.com/The-Vibe-Company/quivr.git and the launch command is make dev. That page does not print localhost:3000 or Supabase."
+    ]
+  },
+  "leaves_open": {
+    "c2": [
+      "Best-project praise is a transcript claim. No opened page ranks Quivr against other document-chat apps."
+    ],
+    "c7": [
+      "Setup difficulty is a transcript claim."
+    ],
+    "c8": [
+      "Local interface and upload demo were not reproduced from a page."
+    ],
+    "c10": [
+      "Constitution upload is a transcript claim."
+    ],
+    "c11": [
+      "Chat-tab question is a transcript claim."
+    ],
+    "c12": [
+      "Constitution reply is a transcript claim."
+    ],
+    "c13": [
+      "Access to all documents is a transcript claim."
+    ],
+    "c15": [
+      "Central chat with any documents is a transcript claim."
+    ],
+    "c18": [
+      "Caption contains no URL. That remains a caption fact. The watch page does contain URLs."
+    ],
+    "c19": [
+      "Explore-tab demo is a transcript claim."
+    ],
+    "c20": [
+      "July 6, 2023 README does not print the word brains."
+    ],
+    "c21": [
+      "No opened page says production ready."
+    ],
+    "c22": [
+      "Server-with-personal-and-work-documents line is a transcript claim."
+    ],
+    "c24": [
+      "July 6, 2023 README does not print temperature or token count."
+    ],
+    "c25": [
+      "July 6, 2023 README does not print an API-key creation step for coding on top of Quivr."
+    ],
+    "c26": [
+      "GitHub repo on screen is a transcript claim. The description does link the repo."
+    ],
+    "c29": [
+      "Setup was not straightforward is a transcript claim."
+    ],
+    "c30": [
+      "Readme demo upload is a transcript claim."
+    ],
+    "c32": [
+      "Demo question about Quivr is a transcript claim."
+    ],
+    "c33": [
+      "Demo model, temperature, and token controls are transcript claims."
+    ],
+    "c34": [
+      "Uploaded-file list in the demo is a transcript claim."
+    ],
+    "c40": [
+      "July 6, 2023 README says OS Compatible: Ubuntu 22 or upper. It does not print a Mac or Windows match. Current README names Linux x86-64 or macOS on Apple Silicon."
+    ],
+    "c41": [
+      "Prompt showing quiver is a transcript claim."
+    ],
+    "c42": [
+      "Caption does not speak the clone URL. July 6, 2023 README prints https://github.com/StanGirard/Quivr.git."
+    ],
+    "c44": [
+      "Project name quiver 2 and generated password are transcript claims. Supabase homepage does not print those dashboard steps."
+    ],
+    "c47": [
+      "Running the copy commands is a transcript claim."
+    ],
+    "c51": [
+      "Key rotation before publishing is a transcript claim."
+    ],
+    "c54": [
+      "OpenAI key named quiver is a transcript claim. platform.openai.com was not opened."
+    ],
+    "c55": [
+      "July 6, 2023 README does not print Google authentication env fields."
+    ],
+    "c56": [
+      "Standard login and password is a transcript claim. Description says username and password."
+    ],
+    "c57": [
+      "July 6, 2023 About line names Private. The opened README does not print a private-true local model path."
+    ],
+    "c65": [
+      "Success, no rows returned is a transcript claim. The README does not print that success line."
+    ],
+    "c68": [
+      "First build takes longer is a transcript claim."
+    ],
+    "c69": [
+      "Docker must already be running is a transcript claim."
+    ],
+    "c71": [
+      "Server waiting for commands is a transcript claim."
+    ],
+    "c72": [
+      "Browser open of localhost 3000 is a transcript claim. The README does print that URL."
+    ],
+    "c73": [
+      "Already logged in from an earlier instance is a transcript claim."
+    ],
+    "c74": [
+      "Full featured and production login line is a transcript claim. Description says published on the web with a username and password."
+    ],
+    "c75": [
+      "Google login skip is a transcript claim."
+    ],
+    "c76": [
+      "Email verification signup is a transcript claim."
+    ],
+    "c77": [
+      "Confirmation email and later login are transcript claims."
+    ],
+    "c78": [
+      "Brain named test is a transcript claim."
+    ],
+    "c79": [
+      "Chunking and embedding demo is a transcript claim."
+    ],
+    "c80": [
+      "File uploaded successfully is a transcript claim."
+    ],
+    "c81": [
+      "Explore tab showing the document is a transcript claim."
+    ],
+    "c82": [
+      "Second Constitution reply is a transcript claim."
+    ],
+    "c83": [
+      "Anything can be dropped in is a transcript claim. README says almost any type of data."
+    ],
+    "c84": [
+      "July 6, 2023 topics include whisper and audio. The opened README File Compatibility list includes Audio. It does not print a microphone button."
+    ],
+    "c85": [
+      "Settings model, temperature, and tokens remain a transcript claim."
+    ],
+    "c86": [
+      "Chat history is a transcript claim."
+    ],
+    "c87": [
+      "Internet behind authorization is a transcript claim. Description says published on the web with a username and password."
+    ],
+    "c88": [
+      "Like and subscribe close is a transcript claim."
+    ],
+    "c89": [
+      "Caption states no dollar amount, license identifier, GitHub owner, or publication date. Those remain caption facts. Pages print Apache-2.0 on the 2023 snapshot, MIT on the current repo, owner StanGirard, and published_on 2023-07-07."
+    ],
+    "c90": [
+      "Heard spellings remain caption facts."
+    ],
+    "c91": [
+      "Heard command forms remain caption facts. The 2023 README prints the matching compose command and localhost:3000."
+    ],
+    "c92": [
+      "Caption does not name Pinecone or PrivateGPT. Watch-page keywords include privategpt. July 6, 2023 topics include privategpt and gpt4all."
+    ],
+    "c94": [
+      "Caption does not say this video continues an earlier upload. Description does not link an earlier video."
+    ],
+    "c95": [
+      "Caption names no specific local, Anthropic, or Vertex model id. July 6, 2023 README Vertex note names PaLM from GCP."
+    ],
+    "c100": [
+      "Docker homepage was not opened, so Docker free is unsettled. Local-model path without an API key is not printed on the opened README. Windows versus Mac is unsettled. Constitution replies were not checked."
+    ],
+    "c102": [
+      "Caption does not name Pinecone. July 6, 2023 README names Supabase, not Pinecone. Topics include vectorstore."
+    ],
+    "c104": [
+      "Transcript object metadata is not a watch-page fact."
+    ]
+  },
+  "page_facts": [
+    "Watch title matches the order-file title and prints Quivr.",
+    "published_on is 2023-07-07 from datePublished and uploadDate.",
+    "Description links https://github.com/StanGirard/quivr and does not link quiver.app or quivr.app.",
+    "Description Update 2 prints supabase.",
+    "July 6, 2023 snapshot About line matches the second-brain wording he reads, including GPT 3.5/4, Private, Anthropic, VertexAI, and Embeddings.",
+    "July 6, 2023 README prints the two env copy commands, backend/.env, frontend/.env, Supabase Project Settings API and JWT Secret, SQL Editor New query, docker compose -f docker-compose.yml up --build, and localhost:3000.",
+    "July 6, 2023 license is Apache-2.0. Current repository license sidebar is MIT.",
+    "July 6, 2023 file list includes PDF, Powerpoint, Csv, Text, Video, Word, Audio, Markdown. Excel is Not Yet. Pictures are not a named compatibility row.",
+    "Current https://quiver.app is a GoDaddy sale page, not a hosted Quivr site.",
+    "Supabase homepage prints Sign in, Start your project, Start for free, Open source from day one, SQL Editor, SUPABASE_URL, and SUPABASE_ANON_KEY. It does not print JWT secret, service key, or superbass.com."
+  ]
+}
