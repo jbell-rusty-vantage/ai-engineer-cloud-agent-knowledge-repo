@@ -1,0 +1,114 @@
+{
+  "video_id": "u6jJcIFDLE4",
+  "category_code": "retrieval_search_knowledge",
+  "run_id": "39fb5e3d-99a6-4b33-a660-1ea9dbef734b",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T19:40:00Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null, not a captured source page. owner_repo is null. Intake entities.json absent_kinds.library says the recording names no software library or package. Scout query strings, packet leads, the direction question, heard knowledge graph, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "knowledge graph",
+      "where": "captures.json question; captures.json entity_ids pr-knowledge-graph; scout.json question; intake/entities.json pr-knowledge-graph",
+      "why": "Heard system string. The speakers describe a pharma graph of geographic entities, payers, accounts, brands, and KPIs used as a control plane. No capture named a package, library, or SDK for that graph. A heard system name is not a captured package. Not queried."
+    },
+    {
+      "name": "ZS",
+      "where": "captures.json name_separation.heard_zs_not_equated_to_printed_zs_or_zs_associates; scout.json queries ZS knowledge graph pharma commercial analytics control plane payers brands KPIs; intake/entities.json o-zs-heard",
+      "why": "Heard organization string. Heard ZS was not equated to printed Zs or printed ZS Associates. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Zs",
+      "where": "captures.json name_separation.heard_zs_not_equated_to_printed_zs_or_zs_associates; intake/entities.json o-zs-printed-cell",
+      "why": "Printed catalog organization cell. Kept separate from heard ZS. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "ZS Associates",
+      "where": "captures.json name_separation.heard_zs_not_equated_to_printed_zs_or_zs_associates; scout.json queries ZS Associates pharma commercial analytics knowledge graph and github.com ZS Associates knowledge graph; intake/entities.json o-zs-associates-printed",
+      "why": "Printed catalog and packet string. The recording says ZS and never says Associates. Heard ZS was not equated to printed ZS Associates. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Zaidyn",
+      "where": "captures.json name_separation.packet_zaidyn_not_the_knowledge_graph; captures.json packet_leads_not_opened; captures/empty-shortlist.md; scout.json unsent query Zaidyn knowledge graph pharma commercial analytics; intake/entities.json pr-zaidyn-packet",
+      "why": "Packet product lead. The recording never says Zaidyn. Packet Zaidyn URLs were not opened and were not treated as the knowledge graph. A packet product name is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "Databricks",
+      "where": "captures.json packet_leads_not_opened https://www.zs.com/content/dam/global/master/pdfs/generative-ai-and-databricks-building-a-gen-ai-assistant-for-brand-analytics.pdf; captures/empty-shortlist.md; scout.json unsent query ZS Associates generative AI Databricks brand analytics knowledge graph",
+      "why": "Packet Databricks brand-analytics PDF lead. The PDF URL was not shortlisted and was not opened. A packet host or product name is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "Zep AI",
+      "where": "captures.json name_separation.zep_ai_is_not_zs; captures.json not_on_shortlist.zep; captures/empty-shortlist.md; scout.json unsent query Daniel Chalef Zep AI knowledge graph",
+      "why": "Zep AI is not ZS. Same-day catalog talk H7puB0RwJMM is a different company and a different talk. No Zep URL was on the shortlist. No Zep page was opened. A different company's name is not a package named by this direction's captures. Not queried. No new library was discovered from that talk."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries GitHub pharma knowledge graph and github.com ZS Associates knowledge graph",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://zs.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.zs.com/products/zaidyn-platform/commercial",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet Zaidyn product lead. The recording never says Zaidyn. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://zaidyn.zs.com/solutions/industry/pharmaceuticals",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet Zaidyn pharmaceuticals lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=u6jJcIFDLE4",
+      "where": "captures.json not_opened; captures.json not_on_shortlist.youtube",
+      "why": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. It was not opened. A talk URL is not a package named by a capture. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/retrieval_search_knowledge/captures.json",
+    "directions/retrieval_search_knowledge/scout.json",
+    "directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+    "intake/entities.json"
+  ],
+  "note": "captures.json capture_count is 0 and fetched is empty. The scout shortlist is empty after Tavily HTTP 432. The capture file is a status note with url null. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard ZS was not equated to printed Zs or printed ZS Associates. Zep AI is not ZS. Packet Zaidyn was not treated as the knowledge graph and was not treated as a named package. Packet Databricks brand-analytics PDF was not opened and was not treated as a named package. Packet URLs were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

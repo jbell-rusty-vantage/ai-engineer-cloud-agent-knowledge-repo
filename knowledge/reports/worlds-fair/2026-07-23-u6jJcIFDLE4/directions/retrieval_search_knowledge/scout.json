@@ -1,0 +1,365 @@
+{
+  "video_id": "u6jJcIFDLE4",
+  "run_id": "39fb5e3d-99a6-4b33-a660-1ea9dbef734b",
+  "category_code": "retrieval_search_knowledge",
+  "question": "What do opened sources establish about the knowledge-graph claims in u6jJcIFDLE4: a pharma graph of geographic entities, payers, accounts, brands, and KPIs used as a control plane rather than a lookup layer, where every edge is a hypothesis the agent tests against data?",
+  "entity_ids": [
+    "pr-knowledge-graph",
+    "c-knowledge-graph-loop",
+    "c-pharma-commercial-analytics"
+  ],
+  "name_separation": {
+    "heard_zs_not_equated_to_printed_zs_or_zs_associates": "Heard ZS, printed catalog cell Zs, and printed ZS Associates stay separate. Queries used heard ZS and printed ZS Associates as distinct strings. No Tavily URL returned. No captured page equates them.",
+    "zep_ai_is_not_zs": "Zep AI is not ZS. Same-day catalog row H7puB0RwJMM, Citation Needed: Provenance for LLM-Built Knowledge Graphs — Daniel Chalef, Zep AI, is a different company and a different talk. That talk was not searched as this company's source. No Zep URL was added.",
+    "packet_zaidyn_not_the_knowledge_graph": "The recording never says Zaidyn. Packet Zaidyn URLs were not opened and were not treated as the knowledge graph. Tavily did not return them. They are absent from the shortlist.",
+    "packet_urls_not_scout_results": "August packet URLs, including https://zs.com/, Zaidyn pages, and the Databricks brand-analytics PDF, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "youtube_url_not_invented": "The YouTube watch URL for u6jJcIFDLE4 was queried by video id and printed title. Tavily did not return it. It was not added from the catalog or packet."
+  },
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "called once; HTTPS HTTP 432",
+  "https_http_status": 432,
+  "https_detail": "{\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}}",
+  "https_response_path": "artifacts/runs/39fb5e3d-99a6-4b33-a660-1ea9dbef734b/directions/retrieval_search_knowledge/tavily-https-01.json",
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "packet_urls_treated_as_discovered": false,
+  "query_count": 13,
+  "mcp_attempt_count": 12,
+  "https_attempt_count": 1,
+  "unique_query_count": 12,
+  "url_returned": false,
+  "url_count": 0,
+  "shortlist": [],
+  "shortlist_count": 0,
+  "urls": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "stop_reason": "Intake already observed MCP HTTP 432. This direction sent twelve MCP tavily_search queries. Each returned HTTP 432, a plan usage limit, and no URL. One HTTPS POST to https://api.tavily.com/search with the first query returned HTTP 432 and no URL. Further Tavily queries were not sent. No URL was invented. Packet URLs were not added to the shortlist. Zep AI was not treated as this company's source.",
+  "queries": [
+    {
+      "query": "ZS knowledge graph pharma commercial analytics control plane payers brands KPIs",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard ZS hunt for the pharma knowledge graph as a control plane over payers, brands, and KPIs. Printed ZS Associates was not substituted. MCP returned HTTP 432. HTTPS fallback used the same exact query and returned HTTP 432."
+    },
+    {
+      "query": "Why We Killed Our Multi-Agent Pipeline Subbiah Sethuraman Abhilash Asokan knowledge graph",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-knowledge-graph-loop"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog title and printed speaker strings, kept separate from heard Subbiah and heard Abhilash. Demonstration hunt for a talk page or showcase of the knowledge-graph loop. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "arxiv knowledge graph control plane agent edge hypothesis test against data",
+      "hunt": "paper",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-knowledge-graph-loop"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt on arxiv.org through Tavily. arXiv MCP is not connected. Intake records that the recording names no paper and no arXiv id. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "GitHub pharma knowledge graph geographic payers accounts brands KPIs agent",
+      "hunt": "repository",
+      "entity_ids": [
+        "pr-knowledge-graph"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for a public graph of geographic entities, payers, accounts, brands, and KPIs. Intake records that the recording names no GitHub owner or path. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "ZS Associates pharma commercial analytics knowledge graph geographic entities payers accounts brands KPIs",
+      "hunt": "case_study",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed ZS Associates case-study hunt, kept separate from heard ZS. Looked for a named deployment of the pharma commercial analytics graph. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "knowledge graph control plane not lookup layer every edge is a hypothesis agent tests against data",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-knowledge-graph-loop"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Claim hunt for a graph used as a control plane rather than a lookup layer, with every edge tested as a hypothesis. MCP returned HTTP 432. No URL returned. Zep results were not requested as this company's source."
+    },
+    {
+      "query": "arxiv.org knowledge graph agent hypothesis testing pharma commercial analytics",
+      "hunt": "paper",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Second paper hunt without a domain filter, after the arxiv.org-filtered query also returned HTTP 432. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "github.com ZS Associates knowledge graph pharma agent investigation loop",
+      "hunt": "repository",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-knowledge-graph-loop"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Second repository hunt without a domain filter, using printed ZS Associates. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "u6jJcIFDLE4 Why We Killed Our Multi-Agent Pipeline knowledge graph",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-knowledge-graph-loop"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for the talk page of this video_id. MCP returned HTTP 432. The YouTube URL was not returned and was not added."
+    },
+    {
+      "query": "pharma knowledge graph TRX decline source localization payer hypothesis agent loop",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "c-knowledge-graph-loop",
+        "c-pharma-commercial-analytics"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for the spoken investigation loop: national TRX decline, source localization, payer hypotheses, and tests against data. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "ZS Associates agentic AI life sciences commercialization knowledge graph",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-pharma-commercial-analytics",
+        "pr-knowledge-graph"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt using printed ZS Associates and life-sciences commercialization wording. Packet insight URLs were not used as this query and were not added. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "paper knowledge graph guided agent investigation hypotheses edges evaluate against data",
+      "hunt": "paper",
+      "entity_ids": [
+        "pr-knowledge-graph",
+        "c-knowledge-graph-loop"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt for graph-guided investigation in which edges are hypotheses evaluated against data. MCP returned HTTP 432. No paper URL returned."
+    }
+  ],
+  "unsent_queries": [
+    {
+      "query": "Zaidyn knowledge graph pharma commercial analytics",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-knowledge-graph"
+      ],
+      "sent": false,
+      "note": "Packet product lead. The recording never says Zaidyn. Packet Zaidyn URLs were not treated as the knowledge graph. Not sent after MCP HTTP 432 and one HTTPS HTTP 432."
+    },
+    {
+      "query": "ZS Associates generative AI Databricks brand analytics knowledge graph",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-pharma-commercial-analytics"
+      ],
+      "sent": false,
+      "note": "Packet PDF lead for brand analytics. Not sent after the plan limit. The packet PDF URL was not opened and was not shortlisted."
+    },
+    {
+      "query": "Daniel Chalef Zep AI knowledge graph",
+      "hunt": "docs",
+      "entity_ids": [],
+      "sent": false,
+      "note": "Not sent. Zep AI is not ZS. Same-day catalog talk H7puB0RwJMM is not this company's source."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "GitHub pharma knowledge graph geographic payers accounts brands KPIs agent",
+        "github.com ZS Associates knowledge graph pharma agent investigation loop"
+      ],
+      "urls": [],
+      "note": "Looked for an official repository, a paper code repo, and a demonstration repo for the pharma knowledge graph. Intake records that the recording names no GitHub owner or path. Tavily returned no URL. Repository hunt is insufficient."
+    },
+    "paper": {
+      "status": "not_found",
+      "queries": [
+        "arxiv knowledge graph control plane agent edge hypothesis test against data",
+        "arxiv.org knowledge graph agent hypothesis testing pharma commercial analytics",
+        "paper knowledge graph guided agent investigation hypotheses edges evaluate against data"
+      ],
+      "arxiv_abs_url": null,
+      "urls": [],
+      "note": "Looked for a paper and an arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily search of arxiv.org returned HTTP 432 and no URL. Paper hunt is not_found."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "ZS Associates pharma commercial analytics knowledge graph geographic entities payers accounts brands KPIs",
+        "ZS Associates agentic AI life sciences commercialization knowledge graph"
+      ],
+      "urls": [],
+      "note": "Looked for a named deployment, customer, or internal system of the pharma commercial analytics graph. Speakers do not name a customer. Tavily returned no URL. Case-study hunt is insufficient."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Why We Killed Our Multi-Agent Pipeline Subbiah Sethuraman Abhilash Asokan knowledge graph",
+        "u6jJcIFDLE4 Why We Killed Our Multi-Agent Pipeline knowledge graph",
+        "pharma knowledge graph TRX decline source localization payer hypothesis agent loop"
+      ],
+      "urls": [],
+      "note": "Looked for a notebook, runnable example, conference demo, or talk page of the knowledge-graph investigation loop. Tavily returned no URL. Demonstration hunt is insufficient. A slide claim without a repo or paper stays provisional."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "ZS knowledge graph pharma commercial analytics control plane payers brands KPIs",
+        "knowledge graph control plane not lookup layer every edge is a hypothesis agent tests against data"
+      ],
+      "urls": [],
+      "note": "Looked for official docs that the graph of geographic entities, payers, accounts, brands, and KPIs is a control plane rather than a lookup layer. Tavily returned no URL. Docs hunt is insufficient. Packet Zaidyn URLs were not opened and were not shortlisted."
+    }
+  },
+  "hunt_notes": {
+    "repositories": "Looked for official GitHub repositories for the pharma knowledge graph. Intake records that the recording names no GitHub owner or path. Tavily returned no URL. Repository hunt is insufficient.",
+    "papers": "Looked for a paper and an arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily returned no arXiv URL. Paper hunt is not_found.",
+    "case_studies": "Looked for a named deployment of pharma commercial analytics using the graph. Tavily returned no URL. Case-study hunt is insufficient.",
+    "demonstrations": "Looked for a technical showcase of the control-plane loop. Tavily returned no URL. Demonstration hunt is insufficient.",
+    "docs": "Looked for official documentation of the graph as a control plane. Tavily returned no URL. Docs hunt is insufficient.",
+    "name_separation": "Heard ZS was not equated to printed Zs or printed ZS Associates. Zep AI is not ZS. Same-day Zep knowledge-graph talk H7puB0RwJMM was not treated as this company's source. Packet Zaidyn was not treated as the graph. No captured page equated those strings because no page was opened.",
+    "packet_leads": "August packet URLs, including https://zs.com/, https://www.zs.com/products/zaidyn-platform/commercial, https://zaidyn.zs.com/solutions/industry/pharmaceuticals, https://www.zs.com/industry-insights/pharmaceuticals-biotech, https://www.zs.com/insights/agentic-ai-life-sciences-commercialization, and the Databricks brand-analytics PDF, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "tools_not_used": "Firecrawl was not called. tavily_extract was not called. Context7 was not called. No page was scraped. No snippets were written."
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "video_id": "u6jJcIFDLE4",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "39fb5e3d-99a6-4b33-a660-1ea9dbef734b",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T19:38:09Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], page_opened false, page_captured false, and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md, captures/strategy.md, captures/framework.md, and captures/tools.md are insufficient notes with url null. orchestration.framework.named_framework is null. Intake entities.json absent_kinds.library says the recording names no software library or package. Packet Claude Code and heard Cloud Code are not capture-named packages: captures.json does not name them from an opened page. Scout query strings, packet leads, the direction question, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Cloud Code",
+      "where": "captures.json name_separation.heard_cloud_code_not_equated_to_printed_claude_code; captures.json orchestration.tools; captures/tools.md; scout.json queries Cloud Code bash database empty directory agent and Cloud Code GitHub repository; intake/entities.json pr-cloud-code-heard",
+      "why": "Heard tool string. Heard Cloud Code was not equated to printed Claude Code. No opened page named Cloud Code as a package, library, or SDK. Packet Claude Code and heard Cloud Code are not capture-named packages unless captures.json names them from an opened page. Not queried."
+    },
+    {
+      "name": "Claude Code",
+      "where": "captures.json name_separation.heard_cloud_code_not_equated_to_printed_claude_code; captures.json name_separation.claude_code_not_anthropic; captures.json orchestration.tools related query Claude Code official documentation; scout.json queries Claude Code official documentation and Claude Code GitHub repository; intake/entities.json pr-claude-code-printed",
+      "why": "Printed packet string kept separate from heard Cloud Code. Intake records that the recording never says Anthropic or Claude. Claude Code was not rewritten as Anthropic. No opened page named Claude Code as a package. A packet spelling and a scout query string are not a captured package. Not queried."
+    },
+    {
+      "name": "bash",
+      "where": "captures.json orchestration.tools; captures/tools.md; scout.json queries Cloud Code bash database empty directory agent and ZS AI engineering agent tools bash database; intake/entities.json pr-bash and absent_kinds.library",
+      "why": "Heard as a tool given with the database, not as a named library. Intake records that bash is heard as a tool given to Cloud Code, not as a named library. No capture named bash as a package. Not queried."
+    },
+    {
+      "name": "knowledge graph",
+      "where": "captures.json hunts.paper related query arxiv knowledge graph control plane agent hypothesis; captures.json hunts.case_study related query knowledge graph loop agent investigation 50 turns; scout.json entity_ids c-knowledge-graph-loop; intake/entities.json pr-knowledge-graph",
+      "why": "Heard internal system string. No product URL or repository was opened. An internal system name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "ZS",
+      "where": "captures.json company; captures.json division; captures.json name_separation.heard_zs_not_equated_to_printed_zs_or_zs_associates; scout.json company; intake/entities.json o-zs-heard",
+      "why": "Heard firm string. The division this harness talk is about is AI engineering at heard ZS. An organization name is not a package named by a capture. Heard ZS was not equated to printed Zs or printed ZS Associates. Not queried."
+    },
+    {
+      "name": "Zs",
+      "where": "captures.json printed_employer_cell; captures.json name_separation.heard_zs_not_equated_to_printed_zs_or_zs_associates; scout.json queries Zs multi-agent pipeline; intake/entities.json o-zs-printed-cell",
+      "why": "Printed catalog organization cell. Kept separate from heard ZS. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "ZS Associates",
+      "where": "captures.json printed_company_title; captures.json name_separation.heard_zs_not_equated_to_printed_zs_or_zs_associates; scout.json queries ZS Associates multi-agent pipeline; intake/entities.json o-zs-associates-printed",
+      "why": "Printed catalog title and packet string. Kept separate from heard ZS. A catalog or packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Zaidyn",
+      "where": "captures.json packet_leads_not_opened; captures.json name_separation.packet_urls_not_scout_results; intake/entities.json pr-zaidyn-packet",
+      "why": "Packet lead. The recording never says Zaidyn. Packet URLs were not opened. A packet product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Databricks",
+      "where": "captures.json packet_leads_not_opened https://www.zs.com/content/dam/global/master/pdfs/generative-ai-and-databricks-building-a-gen-ai-assistant-for-brand-analytics.pdf",
+      "why": "Printed on an unopened packet PDF lead. The PDF was not fetched. A packet URL string is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://zs.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json name_separation.packet_urls_not_scout_results",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.zs.com/products/zaidyn-platform/commercial",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://zaidyn.zs.com/solutions/industry/pharmaceuticals",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=u6jJcIFDLE4",
+      "where": "captures.json packet_leads_not_opened; captures.json hunts.demonstration",
+      "why": "Talk-page lead. Tavily did not return this URL. It was not opened. A YouTube URL is not a package named by a capture. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/scout.json",
+    "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], capture_count is 0, fetched is empty, and page_opened is false. The scout shortlist is empty after Tavily HTTP 432. Capture files are insufficient notes with url null. No captured page named a package, so resolve-library-id and query-docs were not called. Packet Claude Code and heard Cloud Code were not treated as capture-named packages. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No framework was invented. Heard ZS was not equated to printed Zs or printed ZS Associates. Heard Cloud Code was not equated to printed Claude Code. Claude Code was not rewritten as Anthropic. Packet zs.com, Zaidyn, Databricks PDF, and YouTube URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

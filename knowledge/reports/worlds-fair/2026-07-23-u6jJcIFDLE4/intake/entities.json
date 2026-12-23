@@ -1,0 +1,194 @@
+{
+  "video_id": "u6jJcIFDLE4",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Subbiah Sethuraman ZS Associates",
+      "Abhilash Asokan ZS Associates AI engineering",
+      "ZS Associates official site zs.com"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the identity queries. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "library": "The recording names no software library or package. bash is heard as a tool given to Cloud Code, not as a named library.",
+    "repository": "The recording names no GitHub owner, repository path, or unnamed repo.",
+    "paper": "The recording names no paper and no arXiv id.",
+    "model": "The recording names no model. It says language model and LLM as generic terms. Heard Cloud Code was not equated to packet Claude Code and was not treated as a named model.",
+    "protocol": "The recording names no protocol.",
+    "benchmark": "The recording names no benchmark. The 18 percent, 50-plus turns, 20 to 30 minutes, and three or four weeks lines are spoken claims about one internal packet and one rebuild, not a named benchmark."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-subbiah-heard",
+      "kind": "person",
+      "name": "Subbiah",
+      "recording_form": "Subbiah",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker says he is Subbiah and then a garbled line about AI engineering at ZS. He never says a surname. Heard Subbiah was not equated to printed Subbiah Sethuraman by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-subbiah-sethuraman-printed",
+      "kind": "person",
+      "name": "Subbiah Sethuraman",
+      "recording_form": null,
+      "packet_form": "Subbiah Sethuraman",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Subbiah Sethuraman. The recording says Subbiah. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-abhilash-heard",
+      "kind": "person",
+      "name": "Abhilash",
+      "recording_form": "Abhilash",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The second speaker says he is Abhilash and director of AI engineering at ZS. He never says a surname. Heard Abhilash was not equated to printed Abhilash Asokan by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-abhilash-asokan-printed",
+      "kind": "person",
+      "name": "Abhilash Asokan",
+      "recording_form": null,
+      "packet_form": "Abhilash Asokan",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Abhilash Asokan. The recording says Abhilash. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-sufiyan-heard",
+      "kind": "person",
+      "name": "Sufiyan",
+      "recording_form": "Sufiyan",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard address. The second speaker thanks Sufiyan. Heard Sufiyan was not equated to heard Subbiah or to printed Subbiah Sethuraman. Two unresolved people were not merged. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-subair-heard",
+      "kind": "person",
+      "name": "Subair",
+      "recording_form": "Subair",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard reference. The second speaker refers to what Subair was mentioning. Heard Subair was not equated to heard Subbiah or to printed Subbiah Sethuraman. Two unresolved people were not merged. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-zs-heard",
+      "kind": "organization",
+      "name": "ZS",
+      "recording_form": "ZS",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard firm name. Both speakers place themselves at ZS. The first speaker says ZS is a tech firm working with top companies, including top pharmas. Heard ZS was not equated to printed Zs or printed ZS Associates by an opened page. This is the company the talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-zs-printed-cell",
+      "kind": "organization",
+      "name": "Zs",
+      "recording_form": null,
+      "packet_form": "Zs",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell and packet featured organization. Packet homepage https://zs.com/ was not opened. Heard ZS was not equated to printed Zs. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-zs-associates-printed",
+      "kind": "organization",
+      "name": "ZS Associates",
+      "recording_form": null,
+      "packet_form": "ZS Associates",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title and packet string. The recording says ZS and never says Associates. Heard ZS was not equated to printed ZS Associates. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-cloud-code-heard",
+      "kind": "product",
+      "name": "Cloud Code",
+      "recording_form": "Cloud Code; cloud code; cloud",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard tool. The second speaker says they went back to Cloud Code, opened an empty directory, and observed it with bash and the database. Heard Cloud Code was not equated to packet Claude Code. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-claude-code-printed",
+      "kind": "product",
+      "name": "Claude Code",
+      "recording_form": null,
+      "packet_form": "Claude Code",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The recording says Cloud Code, cloud code, and cloud. Those heard strings were not equated to printed Claude Code. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-bash",
+      "kind": "product",
+      "name": "bash",
+      "recording_form": "bash",
+      "packet_form": "bash",
+      "canonical_url": null,
+      "resolution": "Unresolved. The second speaker says they gave Cloud Code bash and the database. bash is not the speaker organization. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-knowledge-graph",
+      "kind": "product",
+      "name": "knowledge graph",
+      "recording_form": "knowledge graph",
+      "packet_form": "pharma knowledge graph",
+      "canonical_url": null,
+      "resolution": "Unresolved heard system. The speakers say they built a knowledge graph of geographic entities, payers, accounts, brands, and KPIs and used it as a control plane. No product URL or repository was opened. Packet Zaidyn URLs were not treated as that graph. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-zaidyn-packet",
+      "kind": "product",
+      "name": "Zaidyn",
+      "recording_form": null,
+      "packet_form": "zaidyn.zs.com",
+      "canonical_url": null,
+      "resolution": "Unresolved packet lead. The recording never says Zaidyn. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-pharma-commercial-analytics",
+      "kind": "case_study",
+      "name": "Pharma commercial analytics for top pharma clients",
+      "recording_form": "pharma commercial domain; top pharmas; brand performance; field force; patient journey",
+      "packet_form": "agentic system for pharma commercial analytics",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken deployment domain. The speakers say they built the system for some of the top pharmas and do not name a customer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-v1-incoherent-packet",
+      "kind": "case_study",
+      "name": "V1 multi-agent information packet",
+      "recording_form": "prescriptions have dropped 18%; payer moved it to a lower tier; send more sales reps",
+      "packet_form": "prescriptions dropped 18% because a payer moved the drug to a lower tier",
+      "canonical_url": null,
+      "resolution": "Unresolved internal demonstration. The first speaker describes a generated packet whose cause was a payer tier change and whose action was more reps. No packet artifact URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-cloud-code-observation",
+      "kind": "case_study",
+      "name": "Empty-directory Cloud Code observation",
+      "recording_form": "plain empty directory; Cloud Code; bash and the database; actual signal",
+      "packet_form": "opened an empty directory, gave Claude Code bash and database access",
+      "canonical_url": null,
+      "resolution": "Unresolved rebuild demonstration. Heard Cloud Code was not equated to packet Claude Code. No session artifact URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-knowledge-graph-loop",
+      "kind": "case_study",
+      "name": "Knowledge-graph investigation loop",
+      "recording_form": "50 plus turns; 20 30 minutes; three or four weeks; TRX declining at a national level",
+      "packet_form": "loop runs 50+ turns and produces in 20-30 minutes what an analyst did in 3-4 weeks",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken outcome claim for the rebuilt loop. The recording does not present those figures as a named benchmark. Tavily returned HTTP 432."
+    }
+  ]
+}

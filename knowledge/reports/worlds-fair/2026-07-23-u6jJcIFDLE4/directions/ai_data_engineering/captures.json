@@ -1,0 +1,229 @@
+{
+  "video_id": "u6jJcIFDLE4",
+  "run_id": "39fb5e3d-99a6-4b33-a660-1ea9dbef734b",
+  "category_code": "ai_data_engineering",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T19:37:11Z",
+  "question": "What do opened sources establish about the data-pipeline claims in u6jJcIFDLE4: signal detection moved out of the agent into a deterministic statistical pipeline with guardrails, thresholds, and prioritization that queues anomalies before the agent investigates, plus the spoken TRX and KPI relations the graph uses?",
+  "scout_path": "artifacts/runs/39fb5e3d-99a6-4b33-a660-1ea9dbef734b/directions/ai_data_engineering/scout.json",
+  "scout_sha256": "95d5d86b51f314de019e154cc05a868de667c3945677652c9f6b1bf35ce07f6f",
+  "https_response_path": "artifacts/runs/39fb5e3d-99a6-4b33-a660-1ea9dbef734b/directions/ai_data_engineering/tavily-https-01.json",
+  "https_response_sha256": "53f5af4c2dece2c0a62647e79ce4331a198bd6dd074989bfde2b65ac5b45e27e",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on 10 direction queries covering the deterministic pipeline, TRX and KPI relations, the V1 packet, repository, arXiv, heard ZS, printed Zs, printed ZS Associates, and the catalog talk title. One HTTPS POST to https://api.tavily.com/search with the first exact query returned HTTP 432 and no URL. Remaining queries were not sent. No URL was invented. Packet leads were not fetched.",
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "https_http_status": 432,
+  "scout_query_count": 11,
+  "scout_sent_query_count": 10,
+  "scout_mcp_attempt_count": 10,
+  "scout_https_attempt_count": 1,
+  "url_returned": false,
+  "url_fetched": false,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "locators": [],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/39fb5e3d-99a6-4b33-a660-1ea9dbef734b/directions/ai_data_engineering/captures/",
+  "capture_files": [
+    "artifacts/runs/39fb5e3d-99a6-4b33-a660-1ea9dbef734b/directions/ai_data_engineering/captures/empty-shortlist.md"
+  ],
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. HTTPS search returned HTTP 432. Packet leads are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture.",
+  "division": "ZS",
+  "division_note": "Heard ZS is the firm this talk is about. ZS is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "heard_zs_not_equated_to_printed_zs_or_zs_associates": "Heard ZS, printed catalog cell Zs, and printed ZS Associates stay separate. No scout URL was available, so no captured page equated them.",
+    "printed_zs_cell_not_heard_zs": "Catalog organization cell Zs is a printed string. Heard affiliation is ZS. No scout URL was available, so no captured page equated them.",
+    "printed_zs_associates_not_heard_zs": "Catalog title and August packet print ZS Associates. The recording says ZS. No scout URL was available, so no captured page equated them.",
+    "packet_zaidyn_not_the_pipeline": "The recording never says Zaidyn. Packet Zaidyn URLs were not opened, were not treated as discovered, and were not used as this direction's pipeline identity.",
+    "packet_urls_not_shortlisted": "August packet URLs, including https://zs.com/, Zaidyn pages, and the Databricks brand-analytics PDF, are leads only. Tavily did not return them. They are absent from the shortlist. They were not fetched.",
+    "zs_not_a_mega_company_division": "Heard ZS is the firm this talk is about. ZS is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division."
+  },
+  "packet_leads_not_opened": [
+    "https://zs.com/",
+    "https://www.zs.com/products/zaidyn-platform/commercial",
+    "https://zaidyn.zs.com/solutions/industry/pharmaceuticals",
+    "https://www.zs.com/industry-insights/pharmaceuticals-biotech",
+    "https://www.zs.com/insights/agentic-ai-life-sciences-commercialization"
+  ],
+  "not_opened": [
+    {
+      "url": "https://zs.com/",
+      "reason": "Unconfirmed packet lead. Scout listed packet zs.com as a lead only. Tavily did not return it. shortlisted false. Packet leads are not scout-returned URLs. Not fetched."
+    },
+    {
+      "url": "https://www.zs.com/products/zaidyn-platform/commercial",
+      "reason": "Unconfirmed packet Zaidyn lead. The recording never says Zaidyn. Scout did not shortlist this URL. Not opened. Not used as this direction's pipeline identity."
+    },
+    {
+      "url": "https://zaidyn.zs.com/solutions/industry/pharmaceuticals",
+      "reason": "Unconfirmed packet Zaidyn lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.zs.com/industry-insights/pharmaceuticals-biotech",
+      "reason": "Packet resource URL. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.zs.com/insights/agentic-ai-life-sciences-commercialization",
+      "reason": "Packet resource URL. Scout did not shortlist this URL. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "deterministic statistical signal detection pipeline github"
+      ],
+      "unsent_queries": [
+        "pharma knowledge graph KPI relations github"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json queries hunt repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "The sent repository query returned HTTP 432 and no URL. The graph KPI-relations repository query was not sent after the plan-limit stop. No GitHub URL was shortlisted. No README or example path was captured. Intake recorded that the recording names no GitHub owner, repository path, or unnamed repo."
+    },
+    "paper": {
+      "status": "insufficient",
+      "paper_hunt": "not_found",
+      "queries": [
+        "pharmaceutical KPI anomaly detection time series arxiv"
+      ],
+      "unsent_queries": [
+        "knowledge graph KPI hypothesis testing pharma arxiv"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json queries hunt paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. The sent paper query returned HTTP 432 and no arXiv abs URL. The graph KPI-hypothesis paper query was not sent after the plan-limit stop. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "prescriptions dropped 18 percent payer lower tier send more sales reps",
+        "ZS pharma commercial analytics deterministic signal detection pipeline",
+        "Zs pharma commercial analytics deterministic signal detection pipeline",
+        "ZS Associates pharma commercial analytics deterministic signal detection pipeline"
+      ],
+      "unsent_queries": [
+        "pharma commercial analytics case study brand performance field force patient journey"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "The sent case-study queries returned HTTP 432 and no URL. Heard ZS, printed Zs, and printed ZS Associates were queried separately. The named-deployment query was not sent after the plan-limit stop. No named deployment, customer, or internal system page was opened. Intake recorded that no customer is named. Packet case-study URLs were not returned and were not opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "anomaly detection thresholds guardrails queue agent investigates KPI",
+        "Why We Killed Our Multi-Agent Pipeline u6jJcIFDLE4"
+      ],
+      "unsent_queries": [
+        "pharma KPI anomaly scan demonstration notebook github"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "The sent demonstration queries returned HTTP 432 and no URL. The notebook query was not sent after the plan-limit stop. No YouTube or talk URL was returned. The YouTube page was not on the shortlist and was not fetched. Packet demonstration URLs were not returned and were not opened. No notebook, runnable example, or repository walk-through was captured. A slide claim without a repo or paper stays provisional."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries_sent": [
+        "deterministic statistical pipeline signal detection pharma commercial analytics agent",
+        "TRX KPI prescriptions pharma commercial analytics",
+        "pharma knowledge graph KPI relations geographic payers brands"
+      ],
+      "queries_unsent": [
+        "TRX national decline region territory payer account KPI",
+        "secondary tertiary KPI relations how one KPI drives another pharma"
+      ],
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt docs; MCP HTTP 432; HTTPS HTTP 432 on the first exact query; shortlist []; urls []; no scout URL was available",
+      "reason": "The sent official-docs queries returned HTTP 432 and no URL. HTTPS fallback used the first exact query and returned HTTP 432. Remaining docs queries were not sent after the plan-limit stop. Packet zs.com and Zaidyn URLs were not opened and were not shortlisted. No official docs page was captured. Spoken TRX and spoken KPI relations have no opened source."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "No YouTube URL was on the scout shortlist. This extractor did not fetch a YouTube page.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://zs.com/, Zaidyn pages, and the Databricks brand-analytics PDF, stayed leads. None was opened.",
+    "agent_orchestration": "This direction is ai_data_engineering. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "https_response_path": "artifacts/runs/39fb5e3d-99a6-4b33-a660-1ea9dbef734b/directions/ai_data_engineering/tavily-https-01.json",
+    "cli": "not invoked; tvly was not on PATH; global CLI was not installed",
+    "query_count": 11,
+    "mcp_attempt_count": 10,
+    "https_attempt_count": 1,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Packet URLs named in scout.json, including https://zs.com/, Zaidyn pages, and the Databricks brand-analytics PDF, were leads only and were not fetched. Heard ZS was not equated to printed Zs or printed ZS Associates. Packet Zaidyn was not treated as the pipeline. No page was opened that could equate them. The August packet is a lead and is not evidence. empty-shortlist.md records the empty shortlist. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}
