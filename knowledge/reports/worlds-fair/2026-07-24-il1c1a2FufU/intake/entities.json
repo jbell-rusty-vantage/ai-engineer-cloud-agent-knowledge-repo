@@ -1,0 +1,691 @@
+{
+  "video_id": "il1c1a2FufU",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "parent_prior_query": "Jason Liu OpenAI Codex Setting Yourself Up for Success AI Engineer",
+    "parent_prior_http_status": 432,
+    "retry_query": "Jason Liu OpenAI Codex Setting Yourself Up for Success AI Engineer",
+    "retry_http_status": 432,
+    "retry_detail": "This request exceeds your plan's set usage limit.",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "https_called_this_intake": false,
+    "extract_called": false,
+    "results_returned": false,
+    "note": "Parent reported MCP tavily_search HTTP 432 and HTTPS api.tavily.com/search HTTP 432. This intake retried MCP tavily_search once on the same query and received HTTP 432 again. No further Tavily queries were sent. No page was scraped. Packet URLs were not opened. canonical_url is a parent-captured printed URL only when the YouTube description or talk page already printed that URL. Talk-page resource URLs stay leads. Identities stay unresolved because search did not settle them."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper and no arXiv id. The talk page lists a speech and smartphone typing study as further reading. That paper was not named in the recording.",
+    "benchmark": "The recording names no benchmark. It says like 100% test coverage after rewrite experiments, without naming a benchmark."
+  },
+  "entities": [
+    {
+      "id": "p-jason",
+      "kind": "person",
+      "names_heard": ["Jason"],
+      "names_printed": ["Jason Liu"],
+      "organization_heard": "OpenAI",
+      "division_heard": "DX team",
+      "canonical_url": "https://ai.engineer/speakers/jason-liu",
+      "canonical_url_source": "talk page speaker link, parent-captured",
+      "printed_urls": [
+        {"url": "https://ai.engineer/speakers/jason-liu", "page": "talk page"},
+        {"url": "https://x.com/jxnlco", "page": "YouTube description"},
+        {"url": "https://www.linkedin.com/in/jxnlco", "page": "YouTube description"},
+        {"url": "https://jxnl.co/", "page": "YouTube description"}
+      ],
+      "unresolved": true,
+      "notes": "The recording says I'm Jason and I work at OpenAI. It does not say Jason Liu. Printed Jason Liu is on the catalog, YouTube, and talk page. Tavily returned HTTP 432, so search did not settle the identity. Heard Jason was not equated to printed Jason Liu beyond the shared given name."
+    },
+    {
+      "id": "p-charlie",
+      "kind": "person",
+      "names_heard": ["Charlie"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a colleague whose PR reviews became a review skill, as a meeting name in a voice-memo example, as a Slack user-id example, and as the person Jason throws a privacy question to. Surname not spoken. Tavily did not settle the identity."
+    },
+    {
+      "id": "p-dominic",
+      "kind": "person",
+      "names_heard": ["Dominic"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in review my code like Dominic. Surname not spoken. Not equated to Dominik Kundel. Tavily did not settle the identity."
+    },
+    {
+      "id": "p-james",
+      "kind": "person",
+      "names_heard": ["James"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the person who works on the browser in a support-triage example. Surname not spoken. Unresolved."
+    },
+    {
+      "id": "p-swix",
+      "kind": "person",
+      "names_heard": ["Swix"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as preferring god thread for the chief of staff thread. Unresolved."
+    },
+    {
+      "id": "p-dylan",
+      "kind": "person",
+      "names_heard": ["Dylan"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a possible name inside a messy voice-memo example. Not identified as a real attendee or colleague."
+    },
+    {
+      "id": "o-openai",
+      "kind": "organization",
+      "names_heard": ["OpenAI"],
+      "names_printed": ["OpenAI", "OpenAI Codex"],
+      "division": "Codex",
+      "canonical_url": "https://ai.engineer/orgs/openai",
+      "canonical_url_source": "talk page org link, parent-captured",
+      "printed_urls": [
+        {"url": "https://ai.engineer/orgs/openai", "page": "talk page"}
+      ],
+      "packet_leads": [
+        {"url": "https://openai.com/", "status": "lead", "note": "August packet. Not opened."}
+      ],
+      "unresolved": true,
+      "notes": "The recording says OpenAI as the employer and as the place with admin MCP and Slack limits. The talk is about Codex, not all of OpenAI. Packet openai.com URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-codex",
+      "kind": "organization",
+      "names_heard": ["Codex", "Codeex", "codecs", "codeex", "Codus"],
+      "names_printed": ["Codex", "OpenAI Codex"],
+      "parent": "OpenAI",
+      "division": "Codex",
+      "canonical_url": null,
+      "packet_leads": [
+        {"url": "https://openai.com/codex", "status": "lead"},
+        {"url": "https://developers.openai.com/codex", "status": "lead"}
+      ],
+      "unresolved": true,
+      "notes": "Division this talk is about. Heard spellings stay separate from printed Codex except where the recording says Codex. Packet product URLs were not opened. Talk page title prints OpenAI Codex. No talk-page Codex product URL was treated as a settled canonical URL."
+    },
+    {
+      "id": "prod-codex-app",
+      "kind": "product",
+      "names_heard": ["Codeex app", "Codex application", "Codex app", "desktop app"],
+      "names_printed": ["Codex app"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the work is done in the Codeex app and that slides are served in the inapp browser of the Codeex application. Packet dates for the desktop app were not heard."
+    },
+    {
+      "id": "prod-codex-cli",
+      "kind": "product",
+      "names_heard": ["codec cli", "CLI"],
+      "names_printed": ["Codex CLI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard codec cli and CLI. Printed Codex CLI was not equated except as a lead. The recording prefers the desktop app for appshot work."
+    },
+    {
+      "id": "prod-appshots",
+      "kind": "product",
+      "names_heard": ["appshots", "appshot", "Appshot", "app shots"],
+      "names_printed": ["Appshots"],
+      "canonical_url": null,
+      "talk_page_leads": [
+        {"url": "https://learn.chatgpt.com/docs/appshots", "status": "lead", "note": "Talk-page updates-since-the-talk documentation. Not a recording fact."}
+      ],
+      "unresolved": true,
+      "notes": "Heard as image plus accessibility tree of the app. Talk-page docs URL is a lead."
+    },
+    {
+      "id": "prod-computer-use",
+      "kind": "product",
+      "names_heard": ["computer use"],
+      "names_printed": ["Computer Use"],
+      "canonical_url": null,
+      "talk_page_leads": [
+        {"url": "https://learn.chatgpt.com/docs/computer-use", "status": "lead"}
+      ],
+      "unresolved": true,
+      "notes": "Heard computer use, including locked use. Talk-page docs URL is a lead."
+    },
+    {
+      "id": "prod-chrome-extension",
+      "kind": "product",
+      "names_heard": ["Chrome extension", "browser extension"],
+      "names_printed": ["Chrome extension"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as controlling the Chrome app in the background."
+    },
+    {
+      "id": "prod-inapp-browser",
+      "kind": "product",
+      "names_heard": ["inapp browser", "in app browser"],
+      "names_printed": ["in-app browser"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as serving the slides on local host."
+    },
+    {
+      "id": "prod-remote-control",
+      "kind": "product",
+      "names_heard": ["remote control"],
+      "names_printed": ["Remote Control"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as controlling a local or remote computer, paired from the iOS app by QR code."
+    },
+    {
+      "id": "prod-plugins",
+      "kind": "product",
+      "names_heard": ["plugins", "plugin"],
+      "names_printed": ["Plugins"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a library of skills, installed from the sidebar."
+    },
+    {
+      "id": "prod-skills",
+      "kind": "product",
+      "names_heard": ["skills", "skill"],
+      "names_printed": ["skills"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a couple of files and some scripts."
+    },
+    {
+      "id": "prod-slack",
+      "kind": "product",
+      "names_heard": ["Slack"],
+      "names_printed": ["Slack"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a plugin, a message surface, and an MCP upload limit."
+    },
+    {
+      "id": "prod-gmail",
+      "kind": "product",
+      "names_heard": ["Gmail"],
+      "names_printed": ["Gmail"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a plugin and as a connector that may not send mail."
+    },
+    {
+      "id": "prod-teams",
+      "kind": "product",
+      "names_heard": ["Teams"],
+      "names_printed": ["Teams"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard next to Slack and Gmail as a plugin people may install."
+    },
+    {
+      "id": "prod-notion",
+      "kind": "product",
+      "names_heard": ["Notion"],
+      "names_printed": ["Notion"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a plugin he uses."
+    },
+    {
+      "id": "prod-linear",
+      "kind": "product",
+      "names_heard": ["Linear"],
+      "names_printed": ["Linear"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a plugin he uses."
+    },
+    {
+      "id": "prod-obsidian",
+      "kind": "product",
+      "names_heard": ["Obsidian", "Obsidian Brain"],
+      "names_printed": ["Obsidian"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard Obsidian as a plugin he uses, and Obsidian Brain in an audience question. Those two heard strings were kept."
+    },
+    {
+      "id": "prod-chrome",
+      "kind": "product",
+      "names_heard": ["Chrome"],
+      "names_printed": ["Chrome"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the browser the extension controls."
+    },
+    {
+      "id": "prod-safari",
+      "kind": "product",
+      "names_heard": ["Safari"],
+      "names_printed": ["Safari"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the browser that leads to computer use for forms."
+    },
+    {
+      "id": "prod-imovie",
+      "kind": "product",
+      "names_heard": ["iMovie", "iMovies"],
+      "names_printed": ["iMovie"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a computer-use editing example and a short-film heartbeat case."
+    },
+    {
+      "id": "prod-twitter",
+      "kind": "product",
+      "names_heard": ["Twitter"],
+      "names_printed": ["Twitter"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as DMs, support, monitors, and a place he will share more."
+    },
+    {
+      "id": "prod-github",
+      "kind": "product",
+      "names_heard": ["GitHub"],
+      "names_printed": ["GitHub"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the place the personal template lives, as a curated skill topic, and as where he reviews code."
+    },
+    {
+      "id": "prod-linkedin",
+      "kind": "product",
+      "names_heard": ["LinkedIn"],
+      "names_printed": ["LinkedIn"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in the meeting-prep loop that checked a person's LinkedIn."
+    },
+    {
+      "id": "prod-imessage",
+      "kind": "product",
+      "names_heard": ["iMessage"],
+      "names_printed": ["iMessage"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a CRM source and as the boarding-pass delivery path."
+    },
+    {
+      "id": "prod-google-drive",
+      "kind": "product",
+      "names_heard": ["Google Drive"],
+      "names_printed": ["Google Drive"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the connector used to reshare the iMovie export."
+    },
+    {
+      "id": "prod-google-sheets",
+      "kind": "product",
+      "names_heard": ["Google Sheets"],
+      "names_printed": ["Google Sheets"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as project tractors updated with loops."
+    },
+    {
+      "id": "prod-docusign",
+      "kind": "product",
+      "names_heard": ["docuign", "docu signed"],
+      "names_printed": ["DocuSign"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard docuign and docu signed. Printed DocuSign on the talk page was not equated by search."
+    },
+    {
+      "id": "prod-excel",
+      "kind": "product",
+      "names_heard": ["Excel spreadsheets"],
+      "names_printed": ["Excel"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard Excel spreadsheets in the artifacts list."
+    },
+    {
+      "id": "prod-ios-app",
+      "kind": "product",
+      "names_heard": ["iOS app"],
+      "names_printed": ["iOS app"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the phone app used to scan a QR code and enter codecs."
+    },
+    {
+      "id": "prod-chatgpt-heard",
+      "kind": "product",
+      "names_heard": ["chatbt", "Chad GBT"],
+      "names_printed": ["ChatGPT"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard chatbt and Chad GBT. Printed ChatGPT was not equated. The recording does not say ChatGPT."
+    },
+    {
+      "id": "o-amazon",
+      "kind": "organization",
+      "names_heard": ["Amazon"],
+      "names_printed": ["Amazon"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in the refund wait-list case. Amazon is not the employer. AWS is not named."
+    },
+    {
+      "id": "o-jetblue",
+      "kind": "organization",
+      "names_heard": ["JetBlue"],
+      "names_printed": ["JetBlue"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a Chrome page that appears during flight check-in."
+    },
+    {
+      "id": "o-openclaw",
+      "kind": "organization",
+      "names_heard": ["open claw", "openclaw"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in an audience comparison and as a house-automation trial. Not equated to a canonical organization. Tavily did not settle it."
+    },
+    {
+      "id": "o-hermes",
+      "kind": "organization",
+      "names_heard": ["Hermes agent", "Hermes agents"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard next to open claw in an audience question. Not equated to Hermes Agent or Nous Research."
+    },
+    {
+      "id": "prod-conductor",
+      "kind": "product",
+      "names_heard": ["conductor"],
+      "names_printed": ["Conductor"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a tool whose latest skills he has not tried. Printed Conductor on the talk page was not equated by search."
+    },
+    {
+      "id": "prod-vercel-skills",
+      "kind": "product",
+      "names_heard": ["Versel's skills"],
+      "names_printed": ["Vercel"],
+      "canonical_url": null,
+      "talk_page_leads": [
+        {"url": "https://vercel.com/blog/introducing-react-best-practices", "status": "lead"}
+      ],
+      "unresolved": true,
+      "notes": "Heard Versel's skills tool. Printed Vercel was not equated. Talk-page React Best Practices URL is a lead."
+    },
+    {
+      "id": "lib-react",
+      "kind": "library",
+      "names_heard": ["React", "use memo"],
+      "names_printed": ["React"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard React best practices skill and use memo in React."
+    },
+    {
+      "id": "lib-playwright",
+      "kind": "library",
+      "names_heard": ["playright"],
+      "names_printed": ["Playwright"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard playright code. Printed Playwright was not equated."
+    },
+    {
+      "id": "lib-remotion",
+      "kind": "library",
+      "names_heard": ["reotion"],
+      "names_printed": ["Remotion"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard reotion. Printed Remotion was not equated."
+    },
+    {
+      "id": "lib-rich",
+      "kind": "library",
+      "names_heard": ["rich terminal library"],
+      "names_printed": ["Rich"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard rich terminal library rewritten in Rust. Printed Rich on the talk page was not equated by search."
+    },
+    {
+      "id": "lib-uv",
+      "kind": "library",
+      "names_heard": ["UV"],
+      "names_printed": ["uv"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard UV rewritten in TypeScript. Printed uv was not equated."
+    },
+    {
+      "id": "repo-personal-monorepo",
+      "kind": "repository",
+      "names_heard": ["JXML/personal monorreo template", "personal monorreo template", "personal monor repo"],
+      "names_printed": ["Jason Liu's Personal Codex Vault", "personal-monorepo-template"],
+      "canonical_url": null,
+      "talk_page_leads": [
+        {"url": "https://github.com/jxnl/personal-monorepo-template", "status": "lead", "note": "Talk-page resource. Recording does not say this URL. Heard JXML was not equated to jxnl."}
+      ],
+      "unresolved": true,
+      "notes": "The talk depends on this template. The recording names GitHub and the heard path. The talk-page GitHub URL is a lead, not a Tavily result."
+    },
+    {
+      "id": "repo-openai-skills",
+      "kind": "repository",
+      "names_heard": ["OpenAI curated skills", "skill installer skill"],
+      "names_printed": ["OpenAI Skills Catalog"],
+      "canonical_url": null,
+      "talk_page_leads": [
+        {"url": "https://github.com/openai/skills", "status": "lead"}
+      ],
+      "unresolved": true,
+      "notes": "The recording says the skill installer lists OpenAI curated skills. It does not say github.com/openai/skills. That talk-page URL is a lead."
+    },
+    {
+      "id": "site-skillset",
+      "kind": "product",
+      "names_heard": ["skill set.sh SH"],
+      "names_printed": ["skills.sh", "Skillset.sh"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard skill set.sh SH. Talk-page printed skills.sh and Skillset.sh were not equated."
+    },
+    {
+      "id": "article-codex-maxxing",
+      "kind": "product",
+      "names_heard": ["codeex maxing", "three x's"],
+      "names_printed": ["Codex-maxxing"],
+      "canonical_url": null,
+      "talk_page_leads": [
+        {"url": "https://jxnl.co/writing/2026/05/10/codex-maxxing/", "status": "lead"}
+      ],
+      "unresolved": true,
+      "notes": "The recording says to Google codeex maxing and three x's. It does not say the talk-page URL."
+    },
+    {
+      "id": "proto-mcp",
+      "kind": "protocol",
+      "names_heard": ["MCP server", "MCP"],
+      "names_printed": ["MCP"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard MCP server for Slack file upload and for email send limits at OpenAI. The recording does not say Model Context Protocol."
+    },
+    {
+      "id": "proto-agents-md",
+      "kind": "protocol",
+      "names_heard": ["agents MD", "HSMD", "agent MD", "agent dot", "agents MD files"],
+      "names_printed": ["AGENTS.md"],
+      "canonical_url": null,
+      "packet_leads": [
+        {"url": "https://agents.md/", "status": "lead"}
+      ],
+      "unresolved": true,
+      "notes": "Heard file names for repo and project instructions. Printed AGENTS.md is packet and talk-page spelling. Packet agents.md URL was not opened."
+    },
+    {
+      "id": "model-55",
+      "kind": "model",
+      "names_heard": ["55", "55 models", "five five"],
+      "names_printed": ["GPT-5.5"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard 55 and five five. Printed GPT-5.5 was not equated."
+    },
+    {
+      "id": "model-53-spark",
+      "kind": "model",
+      "names_heard": ["53 spark", "Spark"],
+      "names_printed": ["GPT-5.3-Codex-Spark"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard 53 spark and Spark. Printed GPT-5.3-Codex-Spark was not equated."
+    },
+    {
+      "id": "model-54",
+      "kind": "model",
+      "names_heard": ["45 54", "54"],
+      "names_printed": ["GPT-5.4"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard 45 54 came out and old automations on 54. Printed GPT-5.4 was not equated."
+    },
+    {
+      "id": "model-gpt-latest",
+      "kind": "model",
+      "names_heard": ["GPT latest"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a requested alias so old automations would not stay on 54."
+    },
+    {
+      "id": "case-flight-checkin",
+      "kind": "case_study",
+      "names_heard": ["flight check in", "JetBlue", "boarding pass", "iMessage"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Personal Spark computer-use loop: check in, download boarding pass, send on iMessage."
+    },
+    {
+      "id": "case-imovie-film",
+      "kind": "case_study",
+      "names_heard": ["short film in iMovie", "Google Drive connector"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Bike-ride feedback loop that exported iMovie and reshared through Google Drive."
+    },
+    {
+      "id": "case-amazon-refund",
+      "kind": "case_study",
+      "names_heard": ["Amazon", "75 minute wait list", "$400"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heartbeat with changing cadence and a stopping condition, ending in about $400 on his credit card."
+    },
+    {
+      "id": "case-dx-triage",
+      "kind": "case_study",
+      "names_heard": ["developer experience triage", "browser feedback", "James"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Support loop using Appshot, Slack, Twitter, and hourly checks."
+    },
+    {
+      "id": "case-wednesday-powerpoint",
+      "kind": "case_study",
+      "names_heard": ["PowerPoint every Wednesday night"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Internal shipping brief later posted to Slack."
+    },
+    {
+      "id": "case-docusign-fax",
+      "kind": "case_study",
+      "names_heard": ["docuign", "fax my medical records"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Desktop appshot workflow the CLI cannot do."
+    },
+    {
+      "id": "skill-write-like-me",
+      "kind": "product",
+      "names_heard": ["write like me"],
+      "names_printed": ["Write Like Me"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a favorite skill he does not include in the workshop setup."
+    },
+    {
+      "id": "skill-loop",
+      "kind": "product",
+      "names_heard": ["loop skill", "loop"],
+      "names_printed": ["loop"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a slash-command skill in the monor repo, equivalent to keep an eye on this."
+    },
+    {
+      "id": "skill-ultra-goal",
+      "kind": "product",
+      "names_heard": ["Ultra Goal", "ultra goal"],
+      "names_printed": ["Ultra Goal"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a skill that stores the goal in a goal MD file."
+    },
+    {
+      "id": "skill-check-notes",
+      "kind": "product",
+      "names_heard": ["check notes"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as an early skill used about 150,000 times and not mentioned for two three months."
+    },
+    {
+      "id": "agents-sdk-heard",
+      "kind": "product",
+      "names_heard": ["agents SDK", "agency SDK"],
+      "names_printed": ["Agents SDK"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard agents SDK in a voice-memo example and as a vault project, and agency SDK as a pinned thread. Printed Agents SDK on YouTube was not equated."
+    },
+    {
+      "id": "paper-speech-typing",
+      "kind": "paper",
+      "names_heard": [],
+      "names_printed": ["Speech and Smartphone Typing Study"],
+      "canonical_url": null,
+      "talk_page_leads": [
+        {"url": "https://hci.stanford.edu/research/speech/paper/speech_paper.pdf", "status": "lead", "note": "Talk-page further reading. The recording says talking is about three times faster than typing and does not name this paper."}
+      ],
+      "unresolved": true,
+      "notes": "Not a recording entity. Listed only because the talk page printed it as further reading."
+    }
+  ]
+}

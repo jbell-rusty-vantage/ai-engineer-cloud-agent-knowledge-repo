@@ -1,0 +1,467 @@
+{
+  "video_id": "il1c1a2FufU",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "category_code": "tools_protocols_integrations",
+  "question": "What do opened sources establish about Codex tools and integrations in il1c1a2FufU: skills and plugins, Slack Gmail Teams Notion Linear connectors, Chrome extension, computer use, appshots, MCP email limits, and skill discovery heard as skill set.sh SH and Versel's skills tool, without equating heard playright, reotion, or Versel to printed Playwright, Remotion, or Vercel unless a captured page does so?",
+  "entity_ids": [
+    "o-codex",
+    "prod-skills",
+    "prod-plugins",
+    "prod-appshots",
+    "prod-computer-use",
+    "prod-chrome-extension",
+    "prod-inapp-browser",
+    "proto-mcp",
+    "repo-openai-skills",
+    "site-skillset",
+    "prod-vercel-skills",
+    "lib-playwright",
+    "lib-remotion"
+  ],
+  "division": "Codex",
+  "division_note": "Intake records that the recording says Jason works at OpenAI and later that he is on the DX team. The work he demonstrates is the Codex app, also heard as Codeex, codecs, codeex, and Codus. Codex is the division. Codex is not all of OpenAI. Heard Codeex, codeex, and Codus were searched separately from printed Codex. No Tavily URL returned, so no page settled the division or equated those spellings.",
+  "do_not_equate": {
+    "playright_not_equated_to_playwright": "Heard playright and printed Playwright were searched as separate queries. No Tavily URL returned, so those strings were not equated. The talk page prints Playwright. That printed string was a lead only.",
+    "reotion_not_equated_to_remotion": "Heard reotion and printed Remotion were searched as separate queries. No Tavily URL returned, so those strings were not equated. The talk page prints Remotion. That printed string was a lead only.",
+    "versel_not_equated_to_vercel": "Heard Versel's skills tool and Versel were searched separately from printed Vercel skills tool and Vercel React Best Practices. No Tavily URL returned, so Versel was not equated to Vercel. Talk-page URL https://vercel.com/blog/introducing-react-best-practices was not added.",
+    "skill_set_sh_not_equated_to_printed_sites": "Heard skill set.sh SH was searched separately from printed skills.sh, Skillset.sh, and packet skillset.sh. No Tavily URL returned, so those strings were not equated.",
+    "codeex_not_equated_to_codex": "Heard Codeex, codeex, and Codus were searched separately from printed Codex. The recording also says Codex. Heard variants stay heard except where the recording itself says Codex. No Tavily URL returned.",
+    "appshots_printed_forms_kept_separate": "Heard appshots was searched separately from printed AppShots and Computer Use documentation wording. No Tavily URL returned. Talk-page docs URLs were not added.",
+    "inapp_browser_not_equated_to_in_app_browser": "Heard inapp browser was searched separately from printed in-app browser. No Tavily URL returned.",
+    "mcp_not_expanded": "Heard MCP server and MCP were searched. The recording does not say Model Context Protocol. No Tavily URL returned, so MCP was not expanded from a captured page.",
+    "openai_skills_url_not_added": "The recording says OpenAI curated skills and skill installer skill. It does not say github.com/openai/skills. That talk-page URL was searched as a printed lead and was not added to the shortlist because Tavily returned no URL.",
+    "packet_and_talk_page_urls_not_added": "Packet URLs including https://openai.com/codex, https://developers.openai.com/codex, https://learn.chatgpt.com/docs/appshots, https://developers.openai.com/codex/app/computer-use, and https://developers.openai.com/codex/plugins were not returned by Tavily and were not added. Talk-page resource URLs were not added."
+  },
+  "queries": [
+    {
+      "query": "OpenAI Codex skills plugins",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Retry after intake HTTP 432. Printed Codex. Skills and plugins hunt."
+    },
+    {
+      "query": "OpenAI Codex Slack Gmail Teams Notion Linear plugins",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "connectors",
+      "note": "Heard Slack, Gmail, Teams, Notion, and Linear connectors."
+    },
+    {
+      "query": "OpenAI Codex Chrome extension",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_prod-chrome-extension"
+    },
+    {
+      "query": "OpenAI Codex computer use",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_prod-computer-use",
+      "note": "Heard computer use. Printed Computer Use was not substituted in this query."
+    },
+    {
+      "query": "OpenAI Codex appshots",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_prod-appshots",
+      "note": "Heard appshots. Printed Appshots and AppShots were not substituted in this query."
+    },
+    {
+      "query": "OpenAI Codex MCP email send limits",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_proto-mcp",
+      "note": "Heard MCP. Model Context Protocol was not substituted."
+    },
+    {
+      "query": "OpenAI Codex in-app browser",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_in_app_browser",
+      "note": "Printed in-app browser kept separate from heard inapp browser."
+    },
+    {
+      "query": "skill set.sh SH Codex skills",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_site-skillset",
+      "note": "Heard skill set.sh SH. Printed skills.sh, Skillset.sh, and skillset.sh were not substituted."
+    },
+    {
+      "query": "Versel's skills tool Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_prod-vercel-skills",
+      "note": "Heard Versel's skills tool. Printed Vercel was not substituted."
+    },
+    {
+      "query": "Versel skills tool",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_versel",
+      "note": "Heard Versel spelling. Printed Vercel was not substituted."
+    },
+    {
+      "query": "skills.sh Codex skills",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_skills.sh",
+      "note": "Talk-page printed skills.sh. Kept separate from heard skill set.sh SH."
+    },
+    {
+      "query": "Skillset.sh Codex skills",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_Skillset.sh",
+      "note": "Talk-page printed Skillset.sh. Kept separate from heard skill set.sh SH."
+    },
+    {
+      "query": "skillset.sh Codex skills",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "packet_skillset.sh",
+      "note": "Packet printed skillset.sh. Kept separate from heard skill set.sh SH."
+    },
+    {
+      "query": "Vercel skills tool Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_vercel",
+      "note": "Printed Vercel kept separate from heard Versel."
+    },
+    {
+      "query": "npx skills find Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_npx_skills_find",
+      "note": "Talk-page printed npx skills find. The recording does not say that command."
+    },
+    {
+      "query": "Codex playright skill",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_lib-playwright",
+      "note": "Heard playright. Printed Playwright was not substituted."
+    },
+    {
+      "query": "Codex reotion skill",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_lib-remotion",
+      "note": "Heard reotion. Printed Remotion was not substituted."
+    },
+    {
+      "query": "Codex Playwright skill",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_playwright",
+      "note": "Printed Playwright kept separate from heard playright."
+    },
+    {
+      "query": "Codex Remotion skill",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_remotion",
+      "note": "Printed Remotion kept separate from heard reotion."
+    },
+    {
+      "query": "OpenAI curated skills GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard OpenAI curated skills. No repository URL was returned."
+    },
+    {
+      "query": "github.com/openai/skills",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Talk-page printed repository lead. The recording does not say this URL. The URL was not added because Tavily returned no result."
+    },
+    {
+      "query": "Codex skill installer OpenAI curated skills",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_repo-openai-skills",
+      "note": "Heard skill installer and OpenAI curated skills."
+    },
+    {
+      "query": "arxiv OpenAI Codex skills plugins computer use",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "arxiv Codex appshots computer use MCP",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Second paper hunt. No arXiv abs URL returned."
+    },
+    {
+      "query": "OpenAI Codex MCP cannot send email non OpenAI recipient",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard OpenAI MCP email limit. Codex division kept distinct from parent OpenAI."
+    },
+    {
+      "query": "OpenAI Codex computer use flight check-in boarding pass",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard computer-use flight check-in case."
+    },
+    {
+      "query": "il1c1a2FufU Full Workshop Setting Yourself Up for Success Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk demonstration hunt. The YouTube watch URL and talk-page URL were not returned by Tavily and were not added."
+    },
+    {
+      "query": "OpenAI Codex Chrome extension background Twitter DMs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Heard Chrome extension background work, including Twitter DMs."
+    },
+    {
+      "query": "OpenAI Codex appshots accessibility tree Slack channel ID",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Heard appshot image plus accessibility tree."
+    },
+    {
+      "query": "OpenAI Codex Slack plugin",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "connectors"
+    },
+    {
+      "query": "OpenAI Codex Gmail plugin",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "connectors"
+    },
+    {
+      "query": "OpenAI Codex Teams plugin",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "connectors"
+    },
+    {
+      "query": "OpenAI Codex Notion plugin",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "connectors"
+    },
+    {
+      "query": "OpenAI Codex Linear plugin",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "connectors"
+    },
+    {
+      "query": "OpenAI Codex MCP Slack file upload external channels",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_proto-mcp",
+      "note": "Heard MCP Slack upload and external Slack channel limits."
+    },
+    {
+      "query": "Codeex skills plugins",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex",
+      "note": "Heard Codeex. Printed Codex was not substituted."
+    },
+    {
+      "query": "codeex computer use Chrome extension",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex",
+      "note": "Heard codeex. Printed Codex was not substituted."
+    },
+    {
+      "query": "site:github.com OpenAI Codex skills plugins",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "OpenAI Codex AppShots Computer Use documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_appshots_computer_use",
+      "note": "Talk-page printed AppShots and Computer Use. Kept separate from heard appshots and computer use."
+    },
+    {
+      "query": "Codex inapp browser",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_inapp_browser",
+      "note": "Heard inapp browser. Printed in-app browser was not substituted."
+    },
+    {
+      "query": "Codex skill installer skill GitHub playright reotion",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_skill_discovery",
+      "note": "Heard skill installer skill, playright, and reotion. Printed Playwright and Remotion were not substituted."
+    },
+    {
+      "query": "Codex skill-installer GitHub Playwright Remotion",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_skill_discovery",
+      "note": "Talk-page printed skill-installer, Playwright, and Remotion. Kept separate from heard playright and reotion."
+    },
+    {
+      "query": "OpenAI Skills Catalog Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_openai_skills_catalog",
+      "note": "Talk-page printed OpenAI Skills Catalog. The recording says OpenAI curated skills."
+    },
+    {
+      "query": "Vercel React Best Practices skill Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_vercel",
+      "note": "Talk-page printed Vercel React Best Practices. Heard Versel was not equated. Talk-page URL was not added."
+    },
+    {
+      "query": "OpenAI Codex plugins documentation Slack Gmail",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_prod-plugins"
+    },
+    {
+      "query": "Codus Chrome extension computer use",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codus",
+      "note": "Heard Codus. Printed Codex was not substituted."
+    },
+    {
+      "query": "arxiv.org OpenAI Codex MCP connectors computer use",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt without include_domains. No arXiv abs URL returned."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 47,
+    "mcp_calls": 47,
+    "https_calls": 0,
+    "total_tavily_calls": 47
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "OpenAI curated skills GitHub repository",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Related queries github.com/openai/skills and site:github.com OpenAI Codex skills plugins also returned HTTP 432 and no URL. No Tavily result printed a GitHub repository. Talk-page URL https://github.com/openai/skills was not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv OpenAI Codex skills plugins computer use",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up queries arxiv Codex appshots computer use MCP and arxiv.org OpenAI Codex MCP connectors computer use also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "OpenAI Codex MCP cannot send email non OpenAI recipient",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Query OpenAI Codex computer use flight check-in boarding pass also returned HTTP 432 and no URL. Codex was kept distinct from parent OpenAI."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "il1c1a2FufU Full Workshop Setting Yourself Up for Success Codex",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Queries OpenAI Codex Chrome extension background Twitter DMs and OpenAI Codex appshots accessibility tree Slack channel ID also returned HTTP 432 and no URL. The YouTube watch URL and talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 47,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "https_called": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH. HTTPS api.tavily.com/search was not called. No URL was returned. The shortlist is empty. Packet and talk-page URLs were not invented onto the shortlist. Heard playright, reotion, Versel, and skill set.sh SH were not equated to printed Playwright, Remotion, Vercel, skills.sh, Skillset.sh, or skillset.sh. Heard Codeex, codeex, and Codus were not equated to printed Codex. Firecrawl was not called. No snippets were written."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ]
+}

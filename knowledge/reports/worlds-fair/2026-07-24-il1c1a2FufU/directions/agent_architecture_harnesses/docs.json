@@ -1,0 +1,98 @@
+{
+  "video_id": "il1c1a2FufU",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named by captures, so Context7 was not called. captures.json records captures [], fetched [], urls_fetched [], scout_shortlist [], and scout_shortlist_empty true after Tavily HTTP 432. No opened page named a package, library, or SDK.",
+  "note": "no package was named by captures, so Context7 was not called",
+  "named_but_not_queried": [
+    {
+      "name": "Codex CLI",
+      "where": "scout.json query Codex CLI computer use; captures.json name_separation.codec_cli_not_equated_to_codex_cli",
+      "why": "Printed Codex CLI kept separate from heard codec cli. A scout query string is not a captured package. No capture named an installable Codex CLI package."
+    },
+    {
+      "name": "codec cli",
+      "where": "scout.json query codec cli computer use; captures.json name_separation.codec_cli_not_equated_to_codex_cli",
+      "why": "Heard codec cli was not equated to printed Codex CLI. No captured page named a codec cli package, library, or SDK."
+    },
+    {
+      "name": "Agents SDK",
+      "where": "scout.json query Agents SDK OpenAI Codex; captures.json name_separation.agents_sdk_heard_not_equated_to_printed_agents_sdk",
+      "why": "Printed Agents SDK kept separate from heard agents SDK and agency SDK. No capture named an Agents SDK package."
+    },
+    {
+      "name": "agents SDK",
+      "where": "scout.json query agents SDK Codex pinned thread; captures.json name_separation.agents_sdk_heard_not_equated_to_printed_agents_sdk",
+      "why": "Heard agents SDK was not equated to printed Agents SDK. No captured page named an agents SDK package, library, or SDK."
+    },
+    {
+      "name": "agency SDK",
+      "where": "scout.json query agency SDK Codex pinned thread; captures.json name_separation.agents_sdk_heard_not_equated_to_printed_agents_sdk",
+      "why": "Heard agency SDK was not equated to printed Agents SDK. No captured page named an agency SDK package, library, or SDK."
+    },
+    {
+      "name": "Codex app",
+      "where": "scout.json entity_ids include prod-codex-app; queries Codex app computer-control harness framework and Codex app computer use appshots Chrome extension",
+      "why": "Product and framework hunt strings. No captured page named a Codex app package, library, or SDK."
+    },
+    {
+      "name": "Chrome extension",
+      "where": "scout.json orchestration.tools query Codex app computer use appshots Chrome extension; captures.json orchestration.tools",
+      "why": "Heard tools-hunt string. The tools capture opened no page. No captured page named a Chrome extension package."
+    },
+    {
+      "name": "loop skill",
+      "where": "scout.json entity_ids include skill-loop; query loop skill Ultra Goal Codex",
+      "why": "Heard skill string. No captured page named a loop skill package, library, or SDK."
+    },
+    {
+      "name": "Ultra Goal",
+      "where": "scout.json entity_ids include skill-ultra-goal; queries loop skill Ultra Goal Codex and Ultra Goal goal MD Codex skill",
+      "why": "Heard Ultra Goal and goal MD. Printed AGENTS.md was not substituted. No captured page named an Ultra Goal package."
+    },
+    {
+      "name": "jxnl personal-monorepo-template",
+      "where": "scout.json query jxnl personal-monorepo-template GitHub; captures.json name_separation.jxml_monorreo_not_equated_to_jxnl_personal_monorepo_template",
+      "why": "Printed repository string kept separate from heard JXML personal monorreo template. Talk-page GitHub URL was not opened. No capture named this repository as a package."
+    },
+    {
+      "name": "JXML personal monorreo template",
+      "where": "scout.json query JXML personal monorreo template GitHub; captures.json hunts.repository",
+      "why": "Heard repository string. No captured page named a JXML personal monorreo template package."
+    },
+    {
+      "name": "OpenAI curated skills",
+      "where": "scout.json query OpenAI curated skills GitHub repository; captures.json hunts.repository.related_queries",
+      "why": "Heard repository string. Talk-page github.com/openai/skills was not added unless Tavily returned it. No capture named an OpenAI curated skills package."
+    },
+    {
+      "name": "Codex",
+      "where": "scout.json division Codex; captures.json division Codex",
+      "why": "Division and product string. Heard Codeex, codecs, codeex, and Codus stay separate from printed Codex. No captured page named a Codex package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/scout.json"
+  ],
+  "transcript_text_copied": false
+}

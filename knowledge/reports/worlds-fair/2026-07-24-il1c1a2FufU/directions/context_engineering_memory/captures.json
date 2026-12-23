@@ -1,0 +1,171 @@
+{
+  "video_id": "il1c1a2FufU",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "category_code": "context_engineering_memory",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T12:41:57Z",
+  "question": "What do opened sources establish about context and memory in il1c1a2FufU: compaction on long threads, the personal monor repo vault, per-project agents MD files, git diff of memory, and built-in memories, without equating heard JXML, monorreo, HSMD, or agents MD to printed jxnl, personal-monorepo-template, or AGENTS.md unless a captured page does so?",
+  "scout_path": "artifacts/runs/16d9c014-7e5a-43c7-b3b1-982ba2dfc36d/directions/context_engineering_memory/scout.json",
+  "scout_sha256": "6cf32989db6d544a4c3e5efb6531413efb5abe7191787b93e324d2cc9d951547",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 49,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_fetched": false,
+  "packet_urls_opened": false,
+  "talk_page_github_lead_opened": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "capture_count": 0,
+  "capture_markdown_written": false,
+  "url_fetched": false,
+  "arxiv_id": null,
+  "owner_repo": null,
+  "commit_or_tag": null,
+  "locators": [],
+  "not_opened": [
+    {
+      "url": "https://github.com/jxnl/personal-monorepo-template",
+      "reason": "Talk-page GitHub lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://agents.md/",
+      "reason": "Packet lead for printed AGENTS.md. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://openai.com/codex",
+      "reason": "Packet lead for Codex. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://developers.openai.com/codex",
+      "reason": "Packet lead for Codex docs. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    }
+  ],
+  "do_not_equate": {
+    "heard_JXML_not_equated_to_printed_jxnl": "Heard JXML was not equated to printed jxnl. No page was opened that could equate them.",
+    "heard_monorreo_and_monor_repo_not_equated_to_printed_personal_monorepo_template": "Heard personal monorreo template, personal monor repo, and monor repo vault were not equated to printed personal-monorepo-template. No page was opened that could equate them.",
+    "heard_HSMD_not_equated_to_printed_AGENTS_md": "Heard HSMD was not equated to printed AGENTS.md. No page was opened that could equate them.",
+    "heard_agents_MD_not_equated_to_printed_AGENTS_md": "Heard agents MD, agents MD files, agent MD, and agent dot were not equated to printed AGENTS.md. No page was opened that could equate them.",
+    "heard_product_spellings_not_equated_to_printed_Codex": "Heard Codeex, codecs, codeex, and Codus stay separate from printed Codex except where the recording itself says Codex. No page was opened that could equate them.",
+    "heard_write_like_me_not_equated_to_printed_Write_Like_Me": "Heard write like me was not equated to printed Write Like Me. No page was opened that could equate them.",
+    "heard_Obsidian_Brain_kept_separate_from_heard_Obsidian": "Heard Obsidian and heard Obsidian Brain were kept separate. No page was opened that could attach a canonical URL.",
+    "heard_codeex_maxing_not_equated_to_printed_Codex_maxxing": "Heard codeex maxing was not equated to printed Codex-maxxing. No page was opened that could equate them.",
+    "printed_Jason_Liu_not_equated_to_heard_Jason": "Printed Jason Liu was not rewritten from heard Jason. No page was opened that could equate them.",
+    "talk_page_github_url_is_a_printed_lead": "Talk-page URL https://github.com/jxnl/personal-monorepo-template is a printed lead. It was not a scout result and was not opened.",
+    "packet_agents_md_url_is_a_lead": "Packet URL https://agents.md/ is a lead. It was not a scout result and was not opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Scout shortlist named no GitHub URL. Tavily returned HTTP 432 and no URL. Talk-page URL https://github.com/jxnl/personal-monorepo-template was not shortlisted and was not fetched. No README or example path was captured. Heard JXML was not equated to printed jxnl. Heard monorreo and monor repo were not equated to printed personal-monorepo-template."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "Scout shortlist named no arXiv abstract URL. Tavily returned HTTP 432 and no arXiv abs URL. No arXiv MCP tool is connected. No abstract page was fetched. No PDF was saved or committed."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Scout shortlist named no case-study URL. Tavily returned HTTP 432 and no URL. No case-study page was fetched."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Scout shortlist named no demonstration URL. Tavily returned HTTP 432 and no URL. Parent-captured YouTube and talk-page URLs were not on the shortlist and were not fetched."
+    },
+    "compaction": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.compaction; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Scout shortlist named no compaction URL. No opened source established compaction on long threads."
+    },
+    "personal_vault": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.personal_vault; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Scout shortlist named no personal-vault URL. No opened source established the personal vault."
+    },
+    "agents_md_files": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.agents_md_files; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Scout shortlist named no per-project instruction-file URL. Packet https://agents.md/ was not opened. No opened source established per-project instruction files."
+    },
+    "git_diff_of_memory": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.git_diff_of_memory; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Scout shortlist named no git-diff-of-memory URL. No opened source established git diff of memory."
+    },
+    "built_in_memories": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.built_in_memories; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Scout shortlist named no built-in-memories URL. Packet Codex docs URLs were not opened. No opened source established built-in memories."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is context_engineering_memory. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "compaction",
+    "personal_vault",
+    "agents_md_files",
+    "git_diff_of_memory",
+    "built_in_memories"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "https_called": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "query_count": 49,
+    "url_returned": false,
+    "firecrawl_called": false
+  },
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 49 calls and no URL. This extractor fetched no URL, opened no packet URL, opened no talk-page GitHub lead, opened no YouTube page, opened no talk page, opened no GitHub page, opened no arXiv page, and did not search. Packet URLs named in scout.json, including https://agents.md/, https://openai.com/codex, and https://developers.openai.com/codex, were leads only and were not opened. Talk-page GitHub lead https://github.com/jxnl/personal-monorepo-template was not on the shortlist and was not opened. No new URL was added. Firecrawl was not called because no scout URL existed. No capture markdown was written. No PDF was committed. No transcript text is in this file. No mission was seeded. Heard JXML, monorreo, HSMD, and agents MD were not equated to printed jxnl, personal-monorepo-template, or AGENTS.md. The August packet is a lead and is not evidence. Claims that cannot be supported because no page was opened are insufficient."
+}

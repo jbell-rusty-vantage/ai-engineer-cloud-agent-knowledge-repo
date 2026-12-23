@@ -1,0 +1,150 @@
+{
+  "video_id": "il1c1a2FufU",
+  "category_code": "tools_protocols_integrations",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "retrieved_at": "2026-12-23T12:43:00Z",
+  "role": "docs-specialist",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "no_package_named",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named by captures. captures.json captures is []. capture_count is 0. fetched is []. scout_shortlist is []. scout_shortlist_empty is true after Tavily HTTP 432. No opened page named a package, library, or SDK. resolve-library-id and query-docs were not called.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "named_but_not_queried": [
+    {
+      "name": "playright",
+      "where": "captures.json name_separation.playright_not_equated_to_playwright; scout.json do_not_equate; scout.json entity_ids lib-playwright",
+      "why": "Heard spelling. Not equated to printed Playwright. No capture named a package."
+    },
+    {
+      "name": "Playwright",
+      "where": "captures.json name_separation.playright_not_equated_to_playwright; scout.json query Codex Playwright skill",
+      "why": "Printed spelling kept separate from heard playright. Scout queries returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "reotion",
+      "where": "captures.json name_separation.reotion_not_equated_to_remotion; scout.json do_not_equate; scout.json entity_ids lib-remotion",
+      "why": "Heard spelling. Not equated to printed Remotion. No capture named a package."
+    },
+    {
+      "name": "Remotion",
+      "where": "captures.json name_separation.reotion_not_equated_to_remotion; scout.json query Codex Remotion skill",
+      "why": "Printed spelling kept separate from heard reotion. Scout queries returned HTTP 432 and no URL. No captured page named this package."
+    },
+    {
+      "name": "Versel",
+      "where": "captures.json name_separation.versel_not_equated_to_vercel; scout.json do_not_equate; scout.json entity_ids prod-vercel-skills",
+      "why": "Heard spelling. Not equated to printed Vercel. No capture named a package."
+    },
+    {
+      "name": "Vercel",
+      "where": "captures.json name_separation.versel_not_equated_to_vercel; scout.json query Vercel skills tool Codex",
+      "why": "Printed spelling kept separate from heard Versel. Talk-page URL https://vercel.com/blog/introducing-react-best-practices was not on the shortlist and was not fetched. No captured page named a Vercel package."
+    },
+    {
+      "name": "skill set.sh SH",
+      "where": "captures.json name_separation.skill_set_sh_not_equated_to_printed_sites; scout.json do_not_equate; scout.json entity_ids site-skillset",
+      "why": "Heard spelling. Not equated to printed skills.sh, Skillset.sh, or packet skillset.sh. No capture named a package."
+    },
+    {
+      "name": "skills.sh",
+      "where": "captures.json name_separation.skill_set_sh_not_equated_to_printed_sites; scout.json query skills.sh Codex skills",
+      "why": "Talk-page printed string kept separate from heard skill set.sh SH. Scout queries returned HTTP 432 and no URL. No captured page named this site or package."
+    },
+    {
+      "name": "Skillset.sh",
+      "where": "captures.json name_separation.skill_set_sh_not_equated_to_printed_sites; scout.json query Skillset.sh Codex skills",
+      "why": "Talk-page printed string kept separate from heard skill set.sh SH. Scout queries returned HTTP 432 and no URL. No captured page named this site or package."
+    },
+    {
+      "name": "skillset.sh",
+      "where": "captures.json name_separation.skill_set_sh_not_equated_to_printed_sites; scout.json query skillset.sh Codex skills",
+      "why": "Packet printed string kept separate from heard skill set.sh SH. Scout queries returned HTTP 432 and no URL. No captured page named this site or package."
+    },
+    {
+      "name": "npx skills find",
+      "where": "scout.json query npx skills find Codex",
+      "why": "Talk-page printed command. The recording does not say that command. Scout queries returned HTTP 432 and no URL. No capture named a skills package."
+    },
+    {
+      "name": "Codeex",
+      "where": "captures.json name_separation.codeex_not_equated_to_codex; scout.json do_not_equate",
+      "why": "Heard spelling. Not equated to printed Codex except where the recording itself says Codex. No capture named a package."
+    },
+    {
+      "name": "Codex",
+      "where": "captures.json question; scout.json division; scout.json entity_ids o-codex",
+      "why": "Division and product name in the direction question and scout. Packet URLs https://openai.com/codex and https://developers.openai.com/codex were leads only and were not fetched. No captured page named an installable Codex package, library, or SDK."
+    },
+    {
+      "name": "MCP",
+      "where": "captures.json name_separation.mcp_not_expanded; scout.json entity_ids proto-mcp",
+      "why": "Heard MCP was not expanded to Model Context Protocol. No captured page named an MCP package, library, or SDK."
+    },
+    {
+      "name": "openai/skills",
+      "where": "captures.json name_separation.openai_skills_url_not_added; captures.json hunts.repository; scout.json entity_ids repo-openai-skills",
+      "why": "Talk-page printed repository lead. The recording says OpenAI curated skills and does not say github.com/openai/skills. The URL was not shortlisted and was not fetched. A repository lead is not a captured package."
+    },
+    {
+      "name": "skills",
+      "where": "scout.json entity_ids prod-skills; captures.json question",
+      "why": "Named in the direction question and scout entity ids. No captured page named an installable skills package."
+    },
+    {
+      "name": "plugins",
+      "where": "scout.json entity_ids prod-plugins; captures.json question",
+      "why": "Named in the direction question and scout entity ids. Packet URL https://developers.openai.com/codex/plugins was a lead only and was not fetched. No captured page named a plugins package."
+    },
+    {
+      "name": "Slack Gmail Teams Notion Linear connectors",
+      "where": "captures.json question; scout.json connector queries",
+      "why": "Named in the direction question and scout queries. Scout queries returned HTTP 432 and no URL. No captured page named a connector package, library, or SDK."
+    },
+    {
+      "name": "Chrome extension",
+      "where": "scout.json entity_ids prod-chrome-extension; captures.json question",
+      "why": "Named in the direction question and scout. No captured page named a Chrome extension package."
+    },
+    {
+      "name": "computer use",
+      "where": "scout.json entity_ids prod-computer-use; captures.json question",
+      "why": "Heard computer use. Packet URL https://developers.openai.com/codex/app/computer-use was a lead only and was not fetched. No captured page named a computer-use package."
+    },
+    {
+      "name": "appshots",
+      "where": "captures.json name_separation.appshots_printed_forms_kept_separate; scout.json entity_ids prod-appshots",
+      "why": "Heard appshots kept separate from printed AppShots. Packet URL https://learn.chatgpt.com/docs/appshots was a lead only and was not fetched. No captured page named an appshots package."
+    },
+    {
+      "name": "inapp browser",
+      "where": "captures.json name_separation.inapp_browser_not_equated_to_in_app_browser; scout.json entity_ids prod-inapp-browser",
+      "why": "Heard inapp browser kept separate from printed in-app browser. No captured page named a package."
+    }
+  ],
+  "captures_checked": [
+    "directions/tools_protocols_integrations/captures.json",
+    "directions/tools_protocols_integrations/scout.json"
+  ],
+  "fetched": [],
+  "transcript_text_copied": false,
+  "note": "No package was named by captures. captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. resolve-library-id and query-docs were not called. Firecrawl was not called. No new library was discovered. No library docs were retrieved. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said."
+}
