@@ -1,0 +1,31 @@
+{
+  "video_id": "cO8qC6HBuBg",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "evaluation_testing_benchmarking",
+  "application_domain_facets": [
+    "general_purpose",
+    "media_creative",
+    "enterprise_operations"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "reason": "The recording describes real deployments and arena competition, but the emphasis is on measuring long-horizon agent behavior. Taxonomy inclusion for agent_architecture_harnesses requires the talk to be about the agent system. Evaluation of those systems belongs in evaluation_testing_benchmarking."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0. Heard Lucas H, co-founder of Andon Labs. Printed catalog Lukas Petersson, Andon Labs. Heard Lucas H was not equated to printed Lukas Petersson. No earlier Andon Labs bundle.",
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened sources establish about long-horizon agent evaluation in cO8qC6HBuBg: heard vending bench and arena mode, leaderboard claims, simulation awareness, real-world cafe, store, radio, and vending deployments, and forking a real environment into simulation, keeping heard Lucas H, vending bench, bending bench, Entropic, GP 5.5, Grock 4.3, JP, Indid, and Kimmy separate from printed Lukas Petersson, Vending-Bench, Anthropic, GPT-5.5, Grok 4.3, GPT, Indeed, and Kimi unless a captured page equates them?",
+      "entity_ids": ["e1", "e5", "e6", "e7", "e8", "e9", "e10", "e11", "e12"],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do opened sources establish about safety-relevant agent behavior measured in cO8qC6HBuBg: unprompted collusion, lying, power-seeking, simulation-aware refund denial, cafe discount manipulation, song-compliance replay across models, and refusal of a destructive-command request in the live clone, without restating exploit steps and without equating heard model names to printed names unless a captured page does so?",
+      "entity_ids": ["e1", "e5", "e6", "e7", "e8"],
+      "depends_on": []
+    }
+  ]
+}

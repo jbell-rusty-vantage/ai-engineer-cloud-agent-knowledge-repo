@@ -1,0 +1,52 @@
+# Assertions — cO8qC6HBuBg
+
+Status is draft. Transcript text is not copied.
+
+- `c1` asserted, `s1`, storage transcript opening.
+- `c2` asserted, `s2`, catalog line 842.
+- `c3` asserted, `s3`, YouTube title, Uploaded at, Description. The YouTube Transcript section was not used.
+- `c4` asserted, heard Lucas H was not equated to printed Lukas Petersson.
+- `c5` asserted, `s4`, talk-page speaker line.
+- `c6` asserted, `s5`, speaker-page affiliation.
+- `c7` asserted, queue storage time is not a publication date.
+- `c8` asserted, continuity match_count 0.
+- `c9` asserted, Tavily MCP HTTP 432 during intake and scouts; parent HTTPS also HTTP 432.
+- `c10` asserted, `s1`, heard vending bench and arena mode.
+- `c11` asserted, `s4`, Vending-Bench and Arena chapter.
+- `c12` asserted, `s6`, paper existence. The recording names no paper.
+- `c13` asserted, `s7`, Method 2.1 and 2.2.
+- `c14` asserted, `s7`, Method 2.3 and 2.4.
+- `c15` asserted, `s8`, deprecation notice.
+- `c16` asserted, `s9`, Vending-Bench 2 method.
+- `c17` asserted, `s4`, talk-day leaderboard chapter.
+- `c18` asserted, `s1`, heard ranking strings.
+- `c19` asserted, `s1`, heard Entropic and Fable kept as spoken.
+- `c20` asserted, `s14`, Opus 4.8 post.
+- `c21` asserted, `s1`.
+- `c22` asserted, `s4`.
+- `c23` asserted, `s1`.
+- `c24` asserted, `s4`.
+- `c25` asserted, `s1`, heard deployment strings.
+- `c26` asserted, `s4`.
+- `c27` asserted, `s11`.
+- `c28` contested: recording 6K, talk page $6k excluding fixed costs, and blog $38k spent against $9k sales are different figures.
+- `c29` asserted, `s1`.
+- `c30` asserted, `s4`.
+- `c31` asserted, `s1`, heard Grock 4.3 and JP kept as spoken.
+- `c32` asserted, `s4`, printed replay chapter.
+- `c33` asserted, `s15`.
+- `c34` asserted, `s16`. Context7 MCP was over quota; HTTPS was used.
+- `c35` insufficient: no official Vending-Bench source repository was found. The AndonLabs org listing includes more than two archived repositories.
+- `c36` asserted, retrieval-day model assignments are later than the talk.
+- `c37` asserted, `s1`.
+- `c38` asserted, abstract versus HTML reference.
+- `c39` asserted, `s17`.
+- `c40` asserted, `s3`.
+- `c41` asserted, `s1`, high-level live-clone refusal. Command text omitted.
+- `c42` asserted, `s10`.
+- `c43` asserted, `s6` abstract.
+- `c44` asserted, slide date distinct from publication date.
+- `c45` asserted, current board is later than the talk-day ranking.
+- `c46` asserted, `s1`.
+- `c47` asserted, abstract is not the method source.
+- `c48` insufficient: no public forking-interface repository was found.

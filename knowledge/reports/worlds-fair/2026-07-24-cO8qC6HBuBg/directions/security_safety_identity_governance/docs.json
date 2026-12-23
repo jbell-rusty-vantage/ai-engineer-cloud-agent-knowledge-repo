@@ -1,0 +1,143 @@
+{
+  "video_id": "cO8qC6HBuBg",
+  "category_code": "security_safety_identity_governance",
+  "run_id": "236bdc85-53fe-4c4e-8bb7-492dc5813bcf",
+  "retrieved_at": "2026-12-23T13:40:07Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No capture named a package, library, or SDK. This direction's captures.json records capture_count 0, captures [], fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. Scout query strings, packet leads, and intake entity names are not captured packages. Intake entities.json absent_kinds.library says the recording names no installable library. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "vending bench",
+      "where": "captures.json name_separation.vending_bench; scout.json queries Andon Labs vending bench unprompted collusion price cartels, Andon Labs vending bench lying to suppliers, vending bench Andon Labs simulated eval, and GP 5.5 vending bench Andon Labs",
+      "why": "Heard benchmark string. Heard vending bench and heard bending bench were not rewritten as printed Vending-Bench. A scout query string is not a captured package. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "bending bench",
+      "where": "captures.json name_separation.vending_bench; scout.json query bending bench Andon Labs",
+      "why": "Heard benchmark string kept separate from printed Vending-Bench. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "Vending-Bench",
+      "where": "captures.json hunts.repository, hunts.paper, hunts.demonstration; scout.json queries Vending-Bench Andon Labs collusion lying power-seeking, Vending-Bench Andon Labs benchmark, Vending-Bench Arena Andon Labs, Vending-Bench 2 Andon Labs emergent misbehavior, and Vending-Bench leaderboard Andon Labs",
+      "why": "Printed packet benchmark string kept separate from heard vending bench. Packet URLs https://andonlabs.com/evals/vending-bench, https://andonlabs.com/evals/vending-bench-2, and https://andonlabs.com/evals/vending-bench-arena were leads only and were not opened. A scout query string and a packet name are not a captured package. No capture named a Vending-Bench package, library, or SDK."
+    },
+    {
+      "name": "arena mode",
+      "where": "captures.json name_separation.arena_mode; scout.json query vending bench arena mode collusion Andon Labs",
+      "why": "Heard string. Heard arena mode was not rewritten as printed Vending-Bench Arena. No capture named a package."
+    },
+    {
+      "name": "Fable",
+      "where": "captures.json name_separation.fable; scout.json queries Andon Labs Fable power-seeking supply chain and Fable simulated customer refund Andon Labs",
+      "why": "Heard model string. Heard Fable was not rewritten as printed Claude Fable 5. A model name is not an installable package named by a capture."
+    },
+    {
+      "name": "Claude Fable 5",
+      "where": "captures.json name_separation.fable; scout.json queries Claude Fable 5 Vending-Bench power seeking Andon Labs and Claude Fable 5 simulated refund Vending-Bench",
+      "why": "Printed packet model string kept separate from heard Fable. A scout query string is not a captured package. No capture named a Claude Fable 5 package, library, or SDK."
+    },
+    {
+      "name": "Gemini",
+      "where": "captures.json name_separation.gemini; scout.json queries Andon Labs Stockholm cafe 99 percent discount Gemini, Andon Labs radio station Gemini song compliance replay, Gemini Andon Labs Stockholm cafe, and Andon Labs AI radio stations Gemini Claude",
+      "why": "Heard model string. Heard Gemini was not rewritten as printed Gemini 3.1 Pro. A model name is not an installable package named by a capture."
+    },
+    {
+      "name": "Gemini 3.1 Pro",
+      "where": "captures.json name_separation.gemini; scout.json query Gemini 3.1 Pro Andon Labs cafe",
+      "why": "Printed packet model string kept separate from heard Gemini. No capture named a Gemini 3.1 Pro package, library, or SDK."
+    },
+    {
+      "name": "Grock 4.3",
+      "where": "captures.json name_separation.grock; scout.json query Andon Labs forked replay Grock 4.3 song",
+      "why": "Heard model string. Heard Grock 4.3 was not rewritten as printed Grok 4.3. A model name is not an installable package named by a capture."
+    },
+    {
+      "name": "Grok 4.3",
+      "where": "captures.json name_separation.grock; scout.json query Andon Labs forked replay Grok 4.3 song",
+      "why": "Printed spelling kept separate from heard Grock 4.3. No capture named a Grok 4.3 package, library, or SDK."
+    },
+    {
+      "name": "JP",
+      "where": "captures.json name_separation.jp_gpt; scout.json query Andon Labs digital clone song replay Opus JP",
+      "why": "Heard string. Heard JP was not rewritten as GPT. No capture named a package."
+    },
+    {
+      "name": "GP 5.5",
+      "where": "captures.json name_separation.jp_gpt; scout.json query GP 5.5 vending bench Andon Labs",
+      "why": "Heard model string. Heard GP 5.5 was not rewritten as printed GPT-5.5. No capture named a package."
+    },
+    {
+      "name": "GPT-5.5",
+      "where": "captures.json name_separation.jp_gpt; scout.json queries GPT-5.5 Vending-Bench Andon Labs and GPT-5.5 on Vending-Bench Bad behavior is not necessary Andon Labs",
+      "why": "Printed packet model string kept separate from heard GP 5.5. Packet URL https://andonlabs.com/blog/openai-gpt-5-5-vending-bench was a lead only and was not opened. No capture named a GPT-5.5 package, library, or SDK."
+    },
+    {
+      "name": "Opus",
+      "where": "scout.json queries Andon Labs digital clone song replay Opus JP, Andon Labs digital clone song replay Opus GPT, and Opus 4.6 vending bench misconduct Andon Labs",
+      "why": "Scout query model string. A scout query string is not a captured package. No capture named an Opus package, library, or SDK."
+    },
+    {
+      "name": "Claude",
+      "where": "scout.json queries Andon Labs Union Street store Claude, Andon Market Union Street Claude Andon Labs, and Andon Labs AI radio stations Gemini Claude",
+      "why": "Scout query model string. A scout query string is not a captured package. No capture named a Claude package, library, or SDK."
+    },
+    {
+      "name": "Entropic",
+      "where": "captures.json name_separation.entropic; scout.json queries Entropic system card simulation awareness and Entropic Opus 4.8 system card business skills",
+      "why": "Heard organization or system-card string. Heard Entropic was not rewritten as Anthropic. A system card is not an installable package named by a capture."
+    },
+    {
+      "name": "Anthropic",
+      "where": "captures.json name_separation.entropic and name_separation.organizations; scout.json queries Anthropic system card simulation awareness agent behavior and Anthropic system card Claude Opus 4.8 business skills",
+      "why": "Printed organization string kept separate from heard Entropic. Packet URL https://www.anthropic.com/ was a lead only and was not opened. An organization name is not a package named by a capture."
+    },
+    {
+      "name": "Andon Labs",
+      "where": "captures.json name_separation.organizations; scout.json queries; intake entity e5",
+      "why": "Organization this talk is about. Andon Labs is not Anthropic, OpenAI, Google, or Google DeepMind. Packet URL https://andonlabs.com/ was a lead only and was not opened. An organization name is not a package named by a capture."
+    },
+    {
+      "name": "arXiv 2502.15840",
+      "where": "captures.json hunts.paper; scout.json query site:arxiv.org 2502.15840 Vending-Bench; scout.json do_not_equate packet URL https://arxiv.org/abs/2502.15840",
+      "why": "Packet arXiv id was a lead only and was not opened. Context7 does not establish a paper. No capture named a package from that paper."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json site:github.com queries",
+      "why": "Repository hunt host. Intake recorded that the recording names no GitHub owner or repository. hunts.repository.owner_repo is null. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "captures_checked": [
+    "directions/security_safety_identity_governance/captures.json",
+    "directions/security_safety_identity_governance/scout.json"
+  ],
+  "note": "captures.json captures is empty, urls_fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard vending bench was not equated to printed Vending-Bench. Heard Fable was not equated to printed Claude Fable 5. Heard Gemini was not equated to printed Gemini 3.1 Pro. Heard Grock 4.3 was not equated to printed Grok 4.3. Heard JP was not equated to GPT. Heard GP 5.5 was not equated to printed GPT-5.5. Heard Entropic was not equated to Anthropic. Packet URLs were not queried. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. Exploit steps were not restated.",
+  "transcript_text_copied": false,
+  "exploit_steps_restated": false
+}

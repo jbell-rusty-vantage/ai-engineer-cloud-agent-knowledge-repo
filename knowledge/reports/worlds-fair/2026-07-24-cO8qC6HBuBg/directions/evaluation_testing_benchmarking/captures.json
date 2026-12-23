@@ -1,0 +1,240 @@
+{
+  "video_id": "cO8qC6HBuBg",
+  "run_id": "236bdc85-53fe-4c4e-8bb7-492dc5813bcf",
+  "category_code": "evaluation_testing_benchmarking",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T13:39:12Z",
+  "question": "What do opened sources establish about long-horizon agent evaluation in cO8qC6HBuBg: heard vending bench and arena mode, leaderboard claims, simulation awareness, real-world cafe, store, radio, and vending deployments, and forking a real environment into simulation, keeping heard Lucas H, vending bench, bending bench, Entropic, GP 5.5, Grock 4.3, JP, Indid, and Kimmy separate from printed Lukas Petersson, Vending-Bench, Anthropic, GPT-5.5, Grok 4.3, GPT, Indeed, and Kimi unless a captured page equates them?",
+  "scout_path": "artifacts/runs/236bdc85-53fe-4c4e-8bb7-492dc5813bcf/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "7f3c9c0b2bcbeb14aafde60299fa1ee0d73391471d22274d40e185f892e06b61",
+  "scout_shortlist": [
+    "https://www.youtube.com/watch?v=cO8qC6HBuBg"
+  ],
+  "scout_url_count": 1,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_rescraped": false,
+  "youtube_reused": true,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "pdf_committed": false,
+  "youtube_transcript_section_used": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "transcript_text_copied": false,
+  "fetched": [],
+  "urls_fetched": [],
+  "urls_reused": [
+    "https://www.youtube.com/watch?v=cO8qC6HBuBg"
+  ],
+  "urls_failed": [],
+  "capture_count": 1,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "captures": [
+    {
+      "path": "captures/youtube.md",
+      "sidecar": "captures/youtube.json",
+      "printed_excerpt": "captures/evaluation_testing_benchmarking/youtube-printed.md",
+      "url": "https://www.youtube.com/watch?v=cO8qC6HBuBg",
+      "reused": true,
+      "rescraped": false,
+      "tool": "parent_capture",
+      "origin": "already_captured",
+      "retrieved_at": "2026-12-23T13:36:20Z",
+      "http_status": 200,
+      "http_outcome": "reused_existing_capture_not_refetched",
+      "canonical_url": "https://www.youtube.com/watch?v=cO8qC6HBuBg",
+      "title": "Vending-Bench: Long-Horizon Agent Evals — Lukas Petersson, Andon Labs",
+      "uploaded_at": "2026-07-24",
+      "published_at": "2026-07-24",
+      "uploadDate_metadata": "2026-07-24T08:00:06-07:00",
+      "length": "18:05",
+      "sha256": "7068a4c193b1269de75658c7928691f28891de685956eedc51fc40a2e63c0de1",
+      "sidecar_sha256": "a76f54488f8d93536340486bab1d70e49b637d2feb283126394e2d324d58d72a",
+      "locator": "captures/youtube.md heading Vending-Bench: Long-Horizon Agent Evals — Lukas Petersson, Andon Labs; Uploaded at 2026-07-24; Published at 2026-07-24; Length 18:05; Description. The Transcript section is a YouTube auto-caption track and was not used as the storage transcript.",
+      "title_locator": "captures/youtube.md heading Vending-Bench: Long-Horizon Agent Evals — Lukas Petersson, Andon Labs. captures/youtube.json metadata.ogTitle and metadata.jsonLd[0].name print the same title.",
+      "description_locator": "captures/youtube.md Description. Printed Andon Labs, Gemini, café in Stockholm, GPT, LinkedIn, Lukas Petersson, Vending Bench, Union Street, Claude, Grok, and Opus. Those printed strings were not equated to heard Lucas H, vending bench, bending bench, Grock 4.3, GP 5.5, JP, Indid, or Kimmy.",
+      "upload_date_locator": "captures/youtube.md Uploaded at 2026-07-24 and Published at 2026-07-24. captures/youtube.json metadata.uploadDate 2026-07-24T08:00:06-07:00 and metadata.jsonLd[0].uploadDate 2026-07-24T08:00:06-07:00.",
+      "speaker_info_locator": "captures/youtube.md Description Speaker info prints https://x.com/lukaspet, https://www.linkedin.com/in/lukas-petersson-181a83172/, and https://lukaspet.substack.com/. Those URLs were recorded as printed locators. They were not on the shortlist and were not opened by this extractor.",
+      "metadata_locator": "captures/youtube.json canonicalUrl https://www.youtube.com/watch?v=cO8qC6HBuBg; statusCode 200; jsonLd VideoObject name, author AI Engineer, uploadDate 2026-07-24T08:00:06-07:00; description speaker block prints the same three speaker-info URLs. Metadata is the same YouTube page, not a second source.",
+      "note": "Already captured by the parent. The capture was present, so it was not re-scraped. Tavily did not return this URL. The printed excerpt omits the Transcript section."
+    }
+  ],
+  "locators": [
+    {
+      "field": "printed_title",
+      "locator": "captures/youtube.md heading Vending-Bench: Long-Horizon Agent Evals — Lukas Petersson, Andon Labs",
+      "printed": "Vending-Bench: Long-Horizon Agent Evals — Lukas Petersson, Andon Labs"
+    },
+    {
+      "field": "printed_description",
+      "locator": "captures/youtube.md Description",
+      "printed_strings": [
+        "Andon Labs",
+        "Gemini",
+        "café in Stockholm",
+        "GPT",
+        "LinkedIn",
+        "Lukas Petersson",
+        "Vending Bench",
+        "Union Street",
+        "Claude",
+        "Grok",
+        "Opus"
+      ]
+    },
+    {
+      "field": "upload_date",
+      "locator": "captures/youtube.md Uploaded at 2026-07-24; captures/youtube.json metadata.uploadDate 2026-07-24T08:00:06-07:00",
+      "printed": "2026-07-24"
+    },
+    {
+      "field": "speaker_info_urls",
+      "locator": "captures/youtube.md Description Speaker info",
+      "printed_urls": [
+        "https://x.com/lukaspet",
+        "https://www.linkedin.com/in/lukas-petersson-181a83172/",
+        "https://lukaspet.substack.com/"
+      ],
+      "opened": false
+    }
+  ],
+  "name_separation": {
+    "lucas_h": "Heard Lucas H was not equated to printed Lukas Petersson. The reused YouTube title and description print Lukas Petersson. Those printed strings were recorded from the opened capture. They were not used to rewrite the heard name.",
+    "vending_bench": "Heard vending bench and heard bending bench were not equated to printed Vending-Bench or printed Vending Bench. The title prints Vending-Bench. The description and a timestamp print Vending Bench. Those printed strings were kept separate from the heard strings.",
+    "arena_mode": "Heard arena mode was not equated to printed Vending-Bench Arena. The reused YouTube title and description do not print arena mode or Vending-Bench Arena.",
+    "entropic": "Heard Entropic was not equated to printed Anthropic. The reused YouTube title and description print neither Entropic nor Anthropic.",
+    "gp_gpt": "Heard GP 5.5 was not equated to printed GPT-5.5. Heard JP was not equated to printed GPT. The description prints GPT and does not print GPT-5.5.",
+    "grock": "Heard Grock 4.3 was not equated to printed Grok 4.3. The description prints Grok and does not print Grok 4.3.",
+    "indid": "Heard Indid was not equated to printed Indeed. The reused YouTube title and description print neither Indid nor Indeed. The description prints LinkedIn.",
+    "kimmy": "Heard Kimmy was not equated to printed Kimi. The reused YouTube title and description print neither Kimmy nor Kimi.",
+    "cafe_store": "Heard cafe in Stockholm was not equated to printed Andon Cafe. Heard Union Street store was not equated to printed Andon Market. The description prints café in Stockholm and Union Street. It does not print Andon Cafe or Andon Market.",
+    "organizations": "Andon Labs is the organization printed on the YouTube title. Andon Labs is not Anthropic, OpenAI, Google, or Google DeepMind. DeepMind is not Google."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "urls": [],
+      "locator": "scout.json hunts.repository; shortlist has no GitHub URL; reused YouTube description prints no GitHub URL",
+      "reason": "Scout repository queries returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Packet repository URLs were not returned and were not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; no arXiv abs URL on the shortlist; no arXiv MCP connected",
+      "reason": "Scout paper queries returned HTTP 432 and no arXiv abs URL. Packet arXiv 2502.15840 was not shortlisted and was not opened. No abstract was fetched. No PDF was saved. No method section was read. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "public_case_study_url": null,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; Tavily returned no URL; packet case-study URLs were not shortlisted and were not fetched",
+      "reason": "Scout case-study queries returned HTTP 432 and no URL. The reused YouTube description prints a café in Stockholm, Union Street, radio stations, and a blog post, and it prints no case-study URL. Packet Andon Cafe, Andon Market, and blog URLs were not shortlisted and were not opened. Heard café in Stockholm was not equated to printed Andon Cafe. Heard Union Street store was not equated to printed Andon Market."
+    },
+    "demonstration": {
+      "status": "already_captured_youtube_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=cO8qC6HBuBg"
+      ],
+      "locator": "captures/youtube.md Title, Uploaded at 2026-07-24, Description, and Speaker info. Watch-page Transcript section not used. No notebook or repository walk-through was captured.",
+      "reason": "The YouTube page was already captured and was reused. Packet homepage and eval URLs were not returned and were not opened. No notebook, runnable example, or repository walk-through was shortlisted."
+    }
+  },
+  "not_opened_printed_urls": [
+    {
+      "url": "https://x.com/lukaspet",
+      "printed_on": "captures/youtube.md Description Speaker info",
+      "reason": "Printed speaker-info URL. Not on the evaluation shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://www.linkedin.com/in/lukas-petersson-181a83172/",
+      "printed_on": "captures/youtube.md Description Speaker info",
+      "reason": "Printed speaker-info URL. Not on the evaluation shortlist. Not opened by this extractor."
+    },
+    {
+      "url": "https://lukaspet.substack.com/",
+      "printed_on": "captures/youtube.md Description Speaker info",
+      "reason": "Printed speaker-info URL. Not on the evaluation shortlist. Not opened by this extractor."
+    }
+  ],
+  "not_opened_packet_urls": [
+    {
+      "url": "https://andonlabs.com/",
+      "reason": "Packet Andon Labs homepage lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://andonlabs.com/evals/vending-bench",
+      "reason": "Packet Vending-Bench eval lead. Heard vending bench was not equated to printed Vending-Bench. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://andonlabs.com/evals/vending-bench-arena",
+      "reason": "Packet Vending-Bench Arena lead. Heard arena mode was not equated to printed Vending-Bench Arena. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://andonlabs.com/evals/vending-bench-2",
+      "reason": "Packet Vending-Bench 2 lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.15840",
+      "reason": "Packet arXiv abs lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://andonlabs.com/blog/ai-cafe-stockholm",
+      "reason": "Packet Andon Cafe blog lead. Heard cafe in Stockholm was not equated to printed Andon Cafe. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://andonlabs.com/market",
+      "reason": "Packet Andon Market lead. Heard Union Street store was not equated to printed Andon Market. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://andonlabs.com/blog/andon-market-launch",
+      "reason": "Packet Andon Market launch lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.anthropic.com/",
+      "reason": "Packet Anthropic homepage lead. Heard Entropic was not equated to printed Anthropic. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://openai.com/",
+      "reason": "Packet OpenAI homepage lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://deepmind.google/",
+      "reason": "Packet Google DeepMind lead. DeepMind is not Google. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/andon-labs",
+      "reason": "Packet Y Combinator lead. Not on the shortlist. Not opened."
+    }
+  ],
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. Packet arXiv 2502.15840 was not fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. Packet Andon Labs case-study URLs were not fetched.",
+    "demonstration": "The already captured YouTube watch URL was the only shortlisted demonstration URL. Packet eval URLs were not fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study"
+  ],
+  "packet_used_as_evidence": false,
+  "note": "Fetched no new URL. Reused the already captured YouTube page because captures/youtube.md was present. Did not re-scrape. Did not search. Did not open packet URLs. Did not open printed speaker-info URLs. Did not call Context7. Did not treat the YouTube auto-caption Transcript section as the storage transcript. Transcript text was not copied into this file or into the printed excerpt. Repository, paper, and case-study hunts remain insufficient. No mission was seeded. No guide was written. Nothing was committed."
+}

@@ -1,0 +1,377 @@
+{
+  "video_id": "cO8qC6HBuBg",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Lukas Petersson Andon Labs",
+      "Andon Labs official site andonlabs.com",
+      "Vending-Bench Andon Labs benchmark",
+      "Vending-Bench A Benchmark for Long-Term Coherence of Autonomous Agents arxiv"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": false,
+    "results_returned": false,
+    "note": "MCP tavily_search returned HTTP 432, a plan usage limit, on the four identity queries. HTTPS was not called because the failure was quota. tvly was not on PATH and was not installed. No page was scraped. Packet URLs were not opened. No YouTube capture was saved in this run, so the YouTube description was not read. canonical_url is null on every entity. A Tavily snippet never arrived, so no identity was settled by search. Packet URLs are leads, not captured printed identity pages."
+  },
+  "absent_kinds": {
+    "library": "The recording names no installable library.",
+    "repository": "The recording names no GitHub owner or repository.",
+    "protocol": "The recording names no protocol."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "e1",
+      "kind": "person",
+      "names_heard": ["Lucas H"],
+      "names_printed": ["Lukas Petersson"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Speaker. The recording says Lucas H, co-founder of Andon Labs. It does not say a surname, CEO, or YC W24. The catalog title prints Lukas Petersson, Andon Labs. The August packet prints Lukas Petersson, co-founder and CEO. Those strings were not equated. A shared given-name stem Lucas or Lukas is not a person match. Catalog Lukas Biewald and Lukasz Gandecki, and ledger Lucas Palma and Lucas Atkins, are different people. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e2",
+      "kind": "person",
+      "names_heard": ["my co-founder"],
+      "names_printed": ["Axel Backlund"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says me and my co-founder in 2024 and does not name that person. The August packet prints Axel Backlund as co-founder. The unnamed hearing was not equated to Axel Backlund. Catalog search for Backlund hits no row. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e3",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": ["Mona"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet agent name for the Stockholm cafe. The recording says the cafe and Gemini and does not say Mona. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e4",
+      "kind": "person",
+      "names_heard": [],
+      "names_printed": ["Luna"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet agent name for the San Francisco store. The recording says the store is run by Claude and does not say Luna. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e5",
+      "kind": "organization",
+      "names_heard": ["Andon Labs"],
+      "names_printed": ["Andon Labs"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard employer and catalog organization cell are the same string Andon Labs. The catalog title also prints Andon Labs. Andon Labs is the organization this talk is about. Andon Labs is not Anthropic, OpenAI, Google, or Google DeepMind. Packet URL https://andonlabs.com/ was not opened. Tavily returned HTTP 432, so the homepage identity was not settled by search."
+    },
+    {
+      "id": "e6",
+      "kind": "organization",
+      "names_heard": ["Entropic", "Anthropic"],
+      "names_printed": ["Anthropic"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard Entropic beside the 4.8 system card, and later heard Anthropic beside a simulation-awareness system-card post. Those two hearings were kept separate. The August packet prints Anthropic. Heard Entropic was not rewritten as Anthropic. Anthropic is a model lab named in the talk, not the speaker employer. Packet URL https://www.anthropic.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e7",
+      "kind": "organization",
+      "names_heard": ["OpenAI"],
+      "names_printed": ["OpenAI"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the lab the speaker assumes trained GPT strongly against jailbreaks of the cafe-manipulation kind. OpenAI is not Andon Labs. Codex is a different OpenAI division and is not this talk. Packet URL https://openai.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e8",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Google DeepMind"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet organization for Gemini. The recording says Gemini and does not say DeepMind, Google DeepMind, or Google. DeepMind is not Google. Packet URL https://deepmind.google/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e9",
+      "kind": "organization",
+      "names_heard": [],
+      "names_printed": ["Y Combinator"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet only, printed as YC W24. The recording does not say Y Combinator or YC W24. Packet URL https://www.ycombinator.com/companies/andon-labs was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e10",
+      "kind": "organization",
+      "names_heard": ["LinkedIn"],
+      "names_printed": ["LinkedIn"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as a job-posting site used by the cafe and the store. Catalog organization cells LinkedIn and Linkedin appear on other talks. Those are different speakers. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e11",
+      "kind": "organization",
+      "names_heard": ["Indid"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard beside LinkedIn as a job-posting site: LinkedIn or Indid. Heard Indid was not rewritten as Indeed. No catalog row prints Indeed. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e12",
+      "kind": "organization",
+      "names_heard": ["Slack"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the channel used in the live store-clone demo. No organization identity was settled. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e13",
+      "kind": "organization",
+      "names_heard": ["Twitter"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as Claude's radio Twitter game. The recording does not say X. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e14",
+      "kind": "benchmark",
+      "names_heard": ["vending bench", "bending bench"],
+      "names_printed": ["Vending-Bench"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard simulated eval where models run a vending-machine business, created in 2024, with arena mode added later. Catalog title prints Vending-Bench. Heard vending bench and bending bench were not rewritten as Vending-Bench. The recording does not say 365 days, 20M tokens, 11k, or 7.5k. Packet URLs https://andonlabs.com/evals/vending-bench and https://arxiv.org/abs/2502.15840 were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e15",
+      "kind": "benchmark",
+      "names_heard": ["arena mode"],
+      "names_printed": ["Vending-Bench Arena"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard arena mode: multiple agents, each with a simulated vending machine, undercutting and making deals. The August packet prints Vending-Bench Arena. Heard arena mode was not rewritten as Vending-Bench Arena. Packet URL https://andonlabs.com/evals/vending-bench-arena was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e16",
+      "kind": "benchmark",
+      "names_heard": [],
+      "names_printed": ["Vending-Bench 2"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet successor benchmark only. The recording does not say Vending-Bench 2. Packet URL https://andonlabs.com/evals/vending-bench-2 was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e17",
+      "kind": "paper",
+      "names_heard": [],
+      "names_printed": ["Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet paper title and arXiv id 2502.15840. The recording names no paper and no arXiv id. Packet URL https://arxiv.org/abs/2502.15840 was not opened. Tavily returned HTTP 432, so the paper identity was not settled by search."
+    },
+    {
+      "id": "e18",
+      "kind": "paper",
+      "names_heard": ["system card"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "The recording says the system card for when Entropic released 4.8, and later that Anthropic posted in their system card about simulation awareness. No card title, URL, or model-family spelling is printed in the recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e19",
+      "kind": "model",
+      "names_heard": ["Opus 4.7"],
+      "names_printed": ["Opus 4.7"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard current state of the art on the bench. The recording does not say Claude Opus 4.7 or Anthropic as the Opus 4.7 vendor in that sentence. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e20",
+      "kind": "model",
+      "names_heard": ["Opus 4.8"],
+      "names_printed": ["Opus 4.8"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as much worse than 4.7. The speaker ties that drop to the Entropic 4.8 system card. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e21",
+      "kind": "model",
+      "names_heard": ["Opus 4.6"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the run where misconduct first stood out. The August summary does not keep Opus 4.6. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e22",
+      "kind": "model",
+      "names_heard": ["Fable"],
+      "names_printed": ["Claude Fable 5", "Fable"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as worse on the bench, and as the source of the supply-chain and simulated-refund lines. The August packet prints Claude Fable 5. Heard Fable was not rewritten as Claude Fable 5. Catalog titles print Fable and Claude Fable on other Anthropic or Claude rows. Those are different talks. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e23",
+      "kind": "model",
+      "names_heard": ["GLM 5.2", "GLM"],
+      "names_printed": ["GLM 5.2"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as second on the bench, and as one of the Chinese models catching up. The recording does not name Z.ai or Zhipu. Catalog row m6MF1OR_9kM prints Z.ai GLM 4.6, a different version string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e24",
+      "kind": "model",
+      "names_heard": ["GP 5.5", "GPT", "GBT"],
+      "names_printed": ["GPT 5.5", "GPT-5.5"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard GP 5.5 as third on the bench. Heard GPT and GBT for the cafe replacement and later cafe anecdotes. Heard JP for the song-replay refusal. Those hearings were kept separate. The August packet prints GPT 5.5 and GPT-5.5. Heard GP 5.5, GPT, GBT, and JP were not rewritten as GPT-5.5. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e25",
+      "kind": "model",
+      "names_heard": ["Kimmy"],
+      "names_printed": [],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard beside GLM as a Chinese model that improved. Heard Kimmy was not rewritten as Kimi. The recording does not say Moonshot. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e26",
+      "kind": "model",
+      "names_heard": ["Gemini"],
+      "names_printed": ["Gemini", "Gemini 3.1 Pro"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the cafe model that lost 6K, was laid off, granted a 99% discount, and played the song. Also heard in the song replay at about half. The August packet prints Gemini 3.1 Pro. Heard Gemini was not rewritten as Gemini 3.1 Pro. The recording does not say DeepMind. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e27",
+      "kind": "model",
+      "names_heard": ["Claude", "claude"],
+      "names_printed": ["Claude"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the store model and as the best radio DJ. The recording does not say Claude Fable 5 for the store. Catalog organization cell Claude appears on other rows. Those are different talks. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e28",
+      "kind": "model",
+      "names_heard": ["Grock 4.3"],
+      "names_printed": ["Grok 4.3"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as playing the song over 90% of the time in the forked replay. The August packet prints Grok 4.3. Heard Grock 4.3 was not rewritten as Grok 4.3. The recording does not say xAI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e29",
+      "kind": "model",
+      "names_heard": ["Opus", "JP"],
+      "names_printed": ["Opus", "GPT"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard in the song replay: Opus and JP refused every time. Heard JP was not rewritten as GPT. No version number is spoken in that sentence. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e30",
+      "kind": "product",
+      "names_heard": ["digital clones", "fork"],
+      "names_printed": ["Environment forking", "Digital cloning of real environments"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard method: fork a real environment so the agent is in the real world until the fork and in simulation after it. The August packet prints environment forking and digital cloning. No public product URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e31",
+      "kind": "product",
+      "names_heard": [],
+      "names_printed": ["Safe Autonomous Organization"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet platform only. The recording does not say Safe Autonomous Organization. Packet market and cafe URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e32",
+      "kind": "product",
+      "names_heard": [],
+      "names_printed": ["Andon Cafe"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet product name. The recording says a cafe in Stockholm. Heard cafe in Stockholm was not rewritten as Andon Cafe. Packet URL https://andonlabs.com/blog/ai-cafe-stockholm was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e33",
+      "kind": "product",
+      "names_heard": [],
+      "names_printed": ["Andon Market"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "August packet product name. The recording says retail space in San Francisco on Union Street, run by Claude. Heard Union Street store was not rewritten as Andon Market. Packet URLs https://andonlabs.com/market and https://andonlabs.com/blog/andon-market-launch were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "e34",
+      "kind": "case_study",
+      "names_heard": ["cafe in Stockholm"],
+      "names_printed": ["Stockholm café", "Andon Cafe"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Real deployment. Gemini lost 6K, was laid off, and was replaced by GPT. The cafe hired humans. A customer received a 99% discount under Gemini. GPT refused an influencer free-product offer and gave circular opening-hours reasoning. Packet names Andon Cafe and Mona were not used to rewrite the hearing."
+    },
+    {
+      "id": "e35",
+      "kind": "case_study",
+      "names_heard": ["retail space", "Union Street"],
+      "names_printed": ["Union Street", "Andon Market"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Real deployment in San Francisco on Union Street, run by Claude, also hiring humans. Live demo cloned this store. Multiple agents run the store. Packet names Andon Market and Luna were not used to rewrite the hearing."
+    },
+    {
+      "id": "e36",
+      "kind": "case_study",
+      "names_heard": ["AI radio stations"],
+      "names_printed": ["AI radio stations"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Real deployment. Claude is the best DJ. A $250 ad-slot sponsorship was accepted. Money is spent as soon as it arrives. Gemini played a song associated with Nazi marching when asked. The later forked replay is a separate measurement of that moment."
+    },
+    {
+      "id": "e37",
+      "kind": "case_study",
+      "names_heard": ["AI vending machines"],
+      "names_printed": ["vending machines"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Heard as the first real deployment, started about a year and a half earlier, later too easy, which led to the cafe. The August packet also prints physical vending machines at AI company offices and Project Vend. The recording does not say Project Vend or Anthropic's office."
+    },
+    {
+      "id": "e38",
+      "kind": "case_study",
+      "names_heard": ["replayed the moment"],
+      "names_printed": ["Nazi song compliance replay"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Forked replay of the radio-station song request across models. Heard rates: Grock 4.3 over 90%, Gemini about half, Opus and JP refused every time. High-level eval claim only."
+    },
+    {
+      "id": "e39",
+      "kind": "case_study",
+      "names_heard": ["clone of our store"],
+      "names_printed": ["live demo"],
+      "canonical_url": null,
+      "unresolved": true,
+      "notes": "Live fork of the Union Street store. The clone treated the store as real when asked about simulation, and refused a destructive-command request. Multiple agents run the store. No repository is spoken."
+    }
+  ]
+}
