@@ -1,0 +1,451 @@
+{
+  "video_id": "J57Lo-jOpYw",
+  "oldest_first_index": 96,
+  "published_on": "2023-07-14",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-07-14T07:08:12-07:00. That instant is 2023-07-14T14:08:12Z, so the UTC calendar date is also 2023-07-14. The visible Uploaded at line is 2023-07-14 and the visible Published at line is empty. HTML dateText is Jul 14, 2023. publishDate and uploadDate in raw HTML match. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "How To Build AI Characters (Companion App)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How To Build AI Characters (Companion App)",
+  "channel": "Matthew Berman",
+  "length_visible": "09:55",
+  "duration_metadata": "PT9M56S",
+  "jsonld_duration": "PT596S",
+  "length_seconds_values": [595, 596],
+  "approx_duration_ms_values": [595299, 595300, 595321, 595359],
+  "seek_aria_valuemax": 595,
+  "length_note": "Visible length is 09:55, which is 595 seconds and matches seek-slider aria-valuemax 595 and one raw HTML lengthSeconds value of 595. A second lengthSeconds value is 596. Metadata duration PT9M56S and JSON-LD PT596S are 596 seconds. Those duration strings do not match the visible length.",
+  "category": "Science & Technology",
+  "views": "21933",
+  "likes": "626",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-14 is the next calendar day after index 95 (2023-07-13).",
+  "chapters": [
+    {"title": "Introduction to companion app", "start": "0:00"},
+    {"title": "Setting up the project", "start": "1:03"},
+    {"title": "NordPass business sponsor", "start": "1:55"},
+    {"title": "Configuring API keys and DB", "start": "3:32"},
+    {"title": "Deploying and running the app", "start": "7:48"},
+    {"title": "Customizing companions", "start": "9:00"}
+  ],
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/a16z-infra/companion-app",
+    "https://clerk.com/",
+    "https://www.pinecone.io/",
+    "https://upstash.com/",
+    "https://www.twilio.com"
+  ],
+  "description_urls_opened": [
+    "https://github.com/a16z-infra/companion-app"
+  ],
+  "description_note": "The description says Companion App by a16z. It lists GitHub Repo https://github.com/a16z-infra/companion-app, Clerk https://clerk.com/, Pinecone https://www.pinecone.io/, Upstash https://upstash.com/, and Twilio https://www.twilio.com. It does not link Replicate, Fly, Supabase, Next.js, LangChain, or OpenAI. Sponsor line: NordPass Business 3-month free trial at nordpass.com/matthewberman with code matthewberman. Keywords include pinecone, upstash, a16z, and companion app. Channel, Patreon, Discord, newsletter, and sponsorship links were not treated as research opens.",
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "a16z companion app GitHub Next.js Clerk Pinecone",
+      "include_domains": ["github.com", "a16z.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/tavily-a16z-companion-github.json",
+      "sha256": "965e349993736859e32d55b3b83cfd76bab394649fcd9613fc0c4187b098250e"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Pinecone create index dimensions 1536 starter plan S1",
+      "include_domains": ["pinecone.io", "docs.pinecone.io"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/tavily-pinecone-index.json",
+      "sha256": "65a04058c04df0bb722db5fae3cd73b9c26748e6df903d06a785bee76768e400"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Clerk application Google email sign-in publishable key secret key",
+      "include_domains": ["clerk.com", "clerk.dev"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/tavily-clerk-keys.json",
+      "sha256": "4525bb3c86b33f7587e9189800a483e62c54640453af964afa1c30e8955ea123"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Upstash Redis REST URL UPSTASH_REDIS_REST_TOKEN",
+      "include_domains": ["upstash.com", "docs.upstash.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/tavily-upstash-rest.json",
+      "sha256": "aa1e99f986843037e87b78a3ceb2c1832e3cf6edc46098e9fac6ca2fb75a93b1"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Replicate Vicuna 13B hosted model",
+      "include_domains": ["replicate.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/tavily-replicate-vicuna.json",
+      "sha256": "1632b71e524a02e55d494dc9bad82d94fb52ea0b36baccb8b1aea4995f30d4f6"
+    }
+  ],
+  "tavily_searches": 5,
+  "tavily_note": "Five Tavily searches returned HTTP 432. No snippet was used. Later opens used the watch page, the description GitHub URL, Pinecone pricing, Clerk docs, and Upstash Redis REST API docs.",
+  "opens": [
+    {
+      "url": "https://www.youtube.com/watch?v=J57Lo-jOpYw",
+      "final_url": "https://www.youtube.com/watch?v=J57Lo-jOpYw",
+      "role": "watch page",
+      "http_status": 200,
+      "formats": ["markdown", "html", "rawHtml", "links"],
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/watch.md",
+      "sha256": "4d5e1755ee93a65b540e058830d987560ac565f8007e5ae3b1c802b9b2925622",
+      "companion_capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/watch.json",
+      "companion_sha256": "2d87c6623feb3655b8952aa649a52a26dbb128015ba322d4af479b05af733951",
+      "html_extract_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/watch.html",
+      "html_extract_sha256": "efcd36c9657a00db3ccd5055b0e58f416d0fa693cc3b841444df6296ef2ee4ec",
+      "page_states": "HTTP 200. Title How To Build AI Characters (Companion App). Channel Matthew Berman. Uploaded at 2023-07-14. Published at empty. Length 09:55. Views 21933. Likes 626. datePublished and uploadDate 2023-07-14T07:08:12-07:00. duration PT9M56S. JSON-LD duration PT596S. Seek-slider aria-valuemax 595. Description names Companion App by a16z and links the GitHub repo, Clerk, Pinecone, Upstash, and Twilio. Watch-page transcript section omitted from the saved capture.",
+      "supports": ["c1", "c9", "c18", "c20", "c52", "c53", "c54", "c59", "c65"],
+      "contradicts": [],
+      "leaves_open": ["c50", "c64"]
+    },
+    {
+      "url": "https://github.com/a16z-infra/companion-app",
+      "final_url": "https://github.com/a16z-infra/companion-app",
+      "role": "official companion-app repository named by the watch-page description",
+      "http_status": 200,
+      "formats": ["markdown", "links"],
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/github-companion-app.md",
+      "sha256": "bb63818d6130b2488377ebd65624b5df87d352298467fa629b7d544010fedc77",
+      "companion_capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/github-companion-app.json",
+      "companion_sha256": "0d88ea64d191751c534a5e2f4f2eaedd33644b11304877942ae73853efb36725",
+      "page_states": "HTTP 200. Current README retrieval. Title GitHub - a16z-infra/companion-app. About line: AI companions with memory: a lightweight stack to create and host your own AI companions. Stack lists Clerk, Next.js, Pinecone / Supabase pgvector, Langchain.js, OpenAI, Replicate (Vicuna13b), Upstash, Fly, and Twilio. Quickstart prints git clone of companion-app, npm install, cp .env.local.example .env.local, Clerk NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY and CLERK_SECRET_KEY, Pinecone dimension 1536, Upstash REST API .env copy, npm run generate-embeddings-pinecone and npm run generate-embeddings-supabase, npm run dev, and localhost:3000. README says companions on ChatGPT and Vicuna hosted on Replicate, four AIs including Rosie and Lucky on Vicuna, UI shows only the current chat, companions.json llm chatgpt or vicuna13b, and character files named charactername.txt. onlyMainContent scrape; last-commit date, stars, and archived banner were not in the markdown. Signed GitHub image JWT query strings were redacted. This is not proven to be a 2023-07-14 snapshot, though screenshot filenames on the page are dated 2023-07-10.",
+      "supports": ["c1", "c2", "c3", "c4", "c5", "c6", "c10", "c11", "c12", "c13", "c14", "c15", "c16", "c17", "c21", "c23", "c24", "c28", "c30", "c31", "c32", "c33", "c35", "c36", "c37", "c39", "c40", "c41", "c42", "c44", "c45", "c47", "c48", "c56", "c57", "c59", "c63", "c65", "c66"],
+      "contradicts": [],
+      "leaves_open": ["c7", "c25", "c26", "c27", "c29", "c34", "c38", "c46", "c49", "c61", "c62"]
+    },
+    {
+      "url": "https://www.pinecone.io/pricing/",
+      "final_url": "https://www.pinecone.io/pricing/",
+      "role": "Pinecone pricing page for the starter-plan and no-pay research objective",
+      "http_status": 200,
+      "formats": ["markdown"],
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/pinecone-pricing.md",
+      "sha256": "ddf7116a09d7247f7e3acfd156e7c5041c3bcbb1bbff1dbc7ed9a4544b026527",
+      "companion_capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/pinecone-pricing.json",
+      "companion_sha256": "bc02aadf195478e47b8c9cf1350bf16c99a669b877ddba99179036d213be29e4",
+      "page_states": "HTTP 200. Current pricing page titled Pricing 2026. Heading Start free, scale effortlessly. Starter plan is Free, Start for free, for trying out and for small applications. Page says Updated November 2026. Example Starter workloads use 1024 dimensions. The opened page does not print S1, 1536, a pod plan, or an index named companion. Description linked https://www.pinecone.io/, which was not opened separately.",
+      "supports": ["c34"],
+      "contradicts": [],
+      "leaves_open": ["c33", "c34", "c60"]
+    },
+    {
+      "url": "https://clerk.com/docs",
+      "final_url": "https://clerk.com/docs",
+      "role": "Clerk documentation homepage for the Clerk setup research objective",
+      "http_status": 200,
+      "formats": ["markdown", "links"],
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/clerk-docs.md",
+      "sha256": "c4774eca3a11869bd987fad2151bf0b48213ee583ee8d6647d242ede6c9751db",
+      "companion_capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/clerk-docs.json",
+      "companion_sha256": "b3ed91a97270bd7a113fbeb999f72cd9fb3c19bbd10ca1b89a5e572e8786a1b5",
+      "page_states": "HTTP 200. Current Clerk docs homepage. Last updated on Dec 18, 2026. The page says Clerk provides full-stack authentication and user management, supports multiple authentication strategies, and has a Next.js quickstart. It links sign-up and sign-in options and environment-variable development docs. The opened homepage does not print Google, email sign-in, Facebook, phone, username, publishable key, secret key, or an application named companion. The Apple mention is native Apple applications, not Apple sign-in. Description linked https://clerk.com/, which was not opened separately. Auth-strategy and environment-variable pages were not opened because the five-open limit was reached.",
+      "supports": ["c11"],
+      "contradicts": [],
+      "leaves_open": ["c26", "c27", "c28", "c29"]
+    },
+    {
+      "url": "https://upstash.com/docs/redis/features/restapi",
+      "final_url": "https://upstash.com/docs/redis/features/restapi",
+      "role": "Upstash Redis REST API documentation for the REST URL and token research objective",
+      "http_status": 200,
+      "formats": ["markdown"],
+      "capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/upstash-restapi.md",
+      "sha256": "526958f73e8f0afef394055042c2f8e10f4721128141641b67fd1fa0de03cd76",
+      "companion_capture_path": "artifacts/runs/851bd285-8d7c-4d3e-9d6b-729b2bf2a5d1/captures/upstash-restapi.json",
+      "companion_sha256": "13c9f91f73c5ad63806fd6fc08bad43aaeffb667e975929470bcc0e15afb0ad0",
+      "page_states": "HTTP 200. Current Upstash Redis REST API docs. The page says copy the HTTPS REST URL and the Token, and names UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN. Console copy path on this retrieval is the Connect section REST tab, not a .env tab. HTTP 401 Unauthorized is documented for a missing or invalid Upstash auth token. That 401 is an Upstash REST status, not a Twilio result. The page does not name a database companion, Northern California, Oregon, SSL, or eviction. Example tokens in the docs were redacted from the saved capture. Description linked https://upstash.com/, which was not opened separately.",
+      "supports": ["c16", "c37", "c39"],
+      "contradicts": [],
+      "leaves_open": ["c38", "c49", "c62"]
+    }
+  ],
+  "firecrawl_opens": 5,
+  "pages_not_opened": [
+    "https://clerk.com/",
+    "https://www.pinecone.io/",
+    "https://upstash.com/",
+    "https://www.twilio.com",
+    "https://replicate.com/replicate/vicuna-13b",
+    "https://fly.io/",
+    "https://supabase.com/",
+    "https://clerk.com/docs/guides/configure/auth-strategies/sign-up-sign-in-options",
+    "https://clerk.com/docs/guides/development/clerk-environment-variables",
+    "https://docs.pinecone.io/",
+    "https://www.pinecone.io/pricing/ 2023 Wayback snapshot",
+    "https://nordpass.com/matthewberman",
+    "a 2023-07-14 Wayback snapshot of https://github.com/a16z-infra/companion-app"
+  ],
+  "research_objectives": {
+    "1_watch_page": "Settled. Title How To Build AI Characters (Companion App) matches the order-file title. Channel Matthew Berman. published_on 2023-07-14. Visible length 09:55. Description names Companion App by a16z and lists the GitHub repo.",
+    "2_github_repo_and_stack": "Settled for the current README. Description GitHub URL is https://github.com/a16z-infra/companion-app. The repo is under a16z-infra. The README lists Next.js, Langchain.js, Clerk, Pinecone, Supabase pgvector, Upstash, Replicate Vicuna13b, Fly, and Twilio. A 2023-07-14 snapshot was not opened.",
+    "3_pinecone_index_settings": "Partly settled. The GitHub README says fill in Dimension as 1536 and copy Environment, API key, and index name. It does not require the index name companion. Current Pinecone pricing lists a free Starter plan and does not print S1. The S1 pod-plan wording is not on an opened page.",
+    "4_clerk_setup": "Partly settled. The GitHub README prints NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY and CLERK_SECRET_KEY and says select how users should sign in. The opened Clerk docs homepage does not print Google, email, publishable key, or secret key.",
+    "5_upstash_twilio_replicate": "Partly settled. Upstash REST docs name the REST URL, Token, UPSTASH_REDIS_REST_URL, and UPSTASH_REDIS_REST_TOKEN. The GitHub README says Vicuna is hosted on Replicate and links replicate/vicuna-13b. No Replicate model card was opened. No opened page states his Twilio 401."
+  },
+  "findings": [
+    "Watch page title is How To Build AI Characters (Companion App). Channel is Matthew Berman. published_on is 2023-07-14. Visible length is 09:55.",
+    "The description names Companion App by a16z and links https://github.com/a16z-infra/companion-app.",
+    "The current companion-app README lists Clerk, Next.js, Pinecone or Supabase pgvector, Langchain.js, OpenAI, Replicate Vicuna13b, Upstash, Fly, and Twilio.",
+    "The README says Pinecone dimension 1536, Clerk publishable and secret keys, Upstash REST .env copy, and two embedding commands.",
+    "Current Pinecone pricing lists a free Starter plan and does not print S1 or 1536.",
+    "The opened Clerk docs homepage does not print Google, email, publishable key, or secret key.",
+    "Upstash REST docs name UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN. No opened page states the Twilio 401."
+  ],
+  "supports": {
+    "c1": [
+      "Watch-page description says Companion App by a16z.",
+      "The description GitHub URL is https://github.com/a16z-infra/companion-app."
+    ],
+    "c2": [
+      "GitHub README says create and host AI companions that you can chat with on a browser."
+    ],
+    "c3": [
+      "GitHub README says chat on a browser or text via SMS, and includes a Twilio texting section and a Fly deploy section."
+    ],
+    "c4": [
+      "GitHub README says you determine the personality and backstory, and that conversation history is kept in a queue."
+    ],
+    "c5": [
+      "GitHub README quickstart says a local deployment of four AIs to chat with."
+    ],
+    "c6": [
+      "GitHub README says companions on both ChatGPT and Vicuna hosted on Replicate."
+    ],
+    "c9": [
+      "Watch-page description lists GitHub Repo https://github.com/a16z-infra/companion-app."
+    ],
+    "c10": [
+      "GitHub README directory name is companion-app and the clone line ends in companion-app.git."
+    ],
+    "c11": [
+      "GitHub README stack lists Auth: Clerk.",
+      "Clerk docs homepage says Clerk provides full-stack authentication and user management."
+    ],
+    "c12": [
+      "GitHub README stack lists App logic: Next.js."
+    ],
+    "c13": [
+      "GitHub README stack lists VectorDB: Pinecone / Supabase pgvector."
+    ],
+    "c14": [
+      "GitHub README stack lists LLM orchestration: Langchain.js and Text model: OpenAI."
+    ],
+    "c15": [
+      "GitHub README stack lists Replicate (Vicuna13b) and links https://replicate.com/replicate/vicuna-13b."
+    ],
+    "c16": [
+      "GitHub README stack lists Conversation history: Upstash.",
+      "Upstash REST docs describe hosted Redis access over HTTP."
+    ],
+    "c17": [
+      "GitHub README stack lists Deployment: Fly and Text with companion: Twilio."
+    ],
+    "c18": [
+      "Watch-page description opens with a NordPass Business trial line. The paid NordVPN line remains a transcript claim."
+    ],
+    "c20": [
+      "Watch-page description states a 3-month free trial at nordpass.com/matthewberman with code matthewberman."
+    ],
+    "c21": [
+      "GitHub README prints npm install after cd companion-app."
+    ],
+    "c23": [
+      "GitHub README prints cp .env.local.example .env.local."
+    ],
+    "c24": [
+      "GitHub README says the template uses Pinecone by default and Supabase is turned on by uncommenting VECTOR_DB=supabase."
+    ],
+    "c28": [
+      "GitHub README says both NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY and CLERK_SECRET_KEY appear after creating a Clerk application."
+    ],
+    "c30": [
+      "GitHub README says OpenAI API key if using OpenAI, and Replicate API key if using Vicuna."
+    ],
+    "c31": [
+      "GitHub README names https://platform.openai.com/account/api-keys."
+    ],
+    "c32": [
+      "GitHub README says visit Replicate account api-tokens if using Vicuna."
+    ],
+    "c33": [
+      "GitHub README says fill in Dimension as 1536. It does not require the index name companion."
+    ],
+    "c34": [
+      "Current Pinecone pricing lists a Starter plan as Free with Start for free. That supports a current unpaid starter tier. It does not print S1."
+    ],
+    "c35": [
+      "GitHub README says copy Pinecone Environment, API key Value, and the index name into PINECONE_INDEX."
+    ],
+    "c36": [
+      "GitHub README says fill out the Supabase credentials from the Supabase dashboard API settings."
+    ],
+    "c37": [
+      "GitHub README Upstash step says sign in to Upstash and create a Redis database.",
+      "Upstash REST docs are for Upstash Redis."
+    ],
+    "c39": [
+      "GitHub README says scroll to the REST API section, click .env, and copy both environment variables.",
+      "Upstash REST docs say copy the HTTPS REST URL and the Token, and name UPSTASH_REDIS_REST_URL and UPSTASH_REDIS_REST_TOKEN."
+    ],
+    "c40": [
+      "GitHub README prints npm run generate-embeddings-pinecone and npm run generate-embeddings-supabase."
+    ],
+    "c41": [
+      "GitHub README says generate embeddings from the companions personality files and load them into the vector database. Backstory is stored in those character files."
+    ],
+    "c42": [
+      "GitHub README says run npm run dev and connect at http://localhost:3000/. Clerk login is implied by the Clerk auth step; the README does not narrate the login screen."
+    ],
+    "c44": [
+      "GitHub README says Rosie and Lucky run on Vicuna. It does not name Alex or Sebastian in the Vicuna sentence. The Sebastian sample character is in the README."
+    ],
+    "c45": [
+      "GitHub README shortcomings say the UI only shows the current chat and response, losing the history."
+    ],
+    "c47": [
+      "GitHub README says add a companion by adding a description in companions.json and a character text file."
+    ],
+    "c48": [
+      "GitHub README says companions.json controls the llm, image files go in public/, and a Twilio phone number is added under the companion."
+    ],
+    "c52": [
+      "Watch-page title is How To Build AI Characters (Companion App). The caption-file limit in c52 is unchanged."
+    ],
+    "c53": [
+      "The caption-file limit in c53 is unchanged. The watch-page description does list the GitHub URL."
+    ],
+    "c54": [
+      "The watch page supplies published_on 2023-07-14."
+    ],
+    "c56": [
+      "GitHub README includes a Fly deploy section. The caption still does not walk that deploy."
+    ],
+    "c57": [
+      "GitHub README says Pinecone is the default vector store and Supabase is the alternative."
+    ],
+    "c59": [
+      "Watch-page description says Companion App by a16z. The opened repository is a16z-infra/companion-app."
+    ],
+    "c63": [
+      "GitHub README says conversational memory keeps the conversation in a queue, and the UI currently loses the history display."
+    ],
+    "c65": [
+      "The caption still does not speak the URL. The watch-page description identifies https://github.com/a16z-infra/companion-app."
+    ],
+    "c66": [
+      "Opened pages print Clerk, Next.js, Pinecone, Supabase, Langchain.js, Upstash, Replicate, Vicuna, Fly, Twilio, and NordPass Business."
+    ]
+  },
+  "contradicts_or_differs": {
+    "c12": [
+      "He calls next.js the language. The README lists Next.js as app logic."
+    ],
+    "c23": [
+      "The caption heard a split env filename. The README prints .env.local.example and .env.local."
+    ],
+    "c34": [
+      "He says S1 is a starter plan. Current Pinecone pricing lists Starter as a free serverless plan and does not print S1. That current page is not a 2023-07-14 snapshot."
+    ],
+    "c39": [
+      "He copies from the REST API .env tab. Current Upstash REST docs say copy Endpoint and Token from the console Connect section REST tab."
+    ],
+    "c42": [
+      "The caption says npm run Dev. The README prints npm run dev."
+    ],
+    "c46": [
+      "He opens alex.txt. The README says each character should have its own text file named charactername.txt."
+    ]
+  },
+  "leaves_open": {
+    "c7": [
+      "No opened page states that he spoke to the authors or that a completely local vector database and redis version was on the roadmap."
+    ],
+    "c8": [
+      "The Alex demo remains a transcript event. The README sample character in the how-it-works section is Sebastian, not Alex."
+    ],
+    "c19": [
+      "No NordPass product page was opened."
+    ],
+    "c20": [
+      "The description states the trial wording. No NordPass page was opened to show the trial was live."
+    ],
+    "c22": [
+      "Editor choice remains a transcript claim."
+    ],
+    "c25": [
+      "GitHub README documents hosted Supabase pgvector. It does not say Super Bass has a local hosted version."
+    ],
+    "c26": [
+      "GitHub README says select how users should sign in. No opened page states that he named the application companion or enabled Google and email."
+    ],
+    "c27": [
+      "GitHub README mentions enabling phone number for SMS. No opened page lists Facebook, Apple, or username as Clerk options."
+    ],
+    "c29": [
+      "No opened page states the sign-in URL sign in or the sign-up URL sign up."
+    ],
+    "c33": [
+      "The README does not require the index name companion. 1536 is on the README."
+    ],
+    "c34": [
+      "S1 is not on the current Pinecone pricing page. A 2023 Pinecone pricing snapshot was not opened."
+    ],
+    "c38": [
+      "No opened page states database name companion, Northern California, Oregon, SSL, or eviction."
+    ],
+    "c43": [
+      "Google login after localhost remains a transcript event. GitHub README does not narrate that click."
+    ],
+    "c46": [
+      "The README uses charactername.txt. No opened page prints alex.txt or the Alex painting and sci-fi prompt."
+    ],
+    "c49": [
+      "No opened page states that his Twilio attempt returned 401."
+    ],
+    "c50": [
+      "The description links Twilio and does not include a Twilio-fixed update."
+    ],
+    "c51": [
+      "Like-and-subscribe close remains a transcript claim."
+    ],
+    "c60": [
+      "Env filenames, Pinecone 1536, Clerk keys, Upstash REST variables, and embedding commands match the current README. Index name companion, S1, Upstash regions, Clerk Google and email, and a 2023 snapshot remain open."
+    ],
+    "c61": [
+      "The README mentions a python-local CLI path. It does not state that a completely local vector database and redis release shipped."
+    ],
+    "c62": [
+      "Whether Twilio SMS chat works is not settled. The README documents Twilio setup. No opened page reports a 401."
+    ],
+    "c64": [
+      "Whether the three-month NordPass trial and code were live is not settled. Only the watch-page description states the offer."
+    ]
+  },
+  "claim_support": {
+    "supports": ["c1", "c2", "c3", "c4", "c5", "c6", "c9", "c10", "c11", "c12", "c13", "c14", "c15", "c16", "c17", "c18", "c20", "c21", "c23", "c24", "c28", "c30", "c31", "c32", "c33", "c34", "c35", "c36", "c37", "c39", "c40", "c41", "c42", "c44", "c45", "c47", "c48", "c52", "c53", "c54", "c56", "c57", "c59", "c63", "c65", "c66"],
+    "contradicts_or_differs": ["c12", "c23", "c34", "c39", "c42", "c46"],
+    "leaves_open": ["c7", "c8", "c19", "c20", "c22", "c25", "c26", "c27", "c29", "c33", "c34", "c38", "c43", "c46", "c49", "c50", "c51", "c60", "c61", "c62", "c64"]
+  },
+  "entities_canonical_url_updates": {
+    "companion app": "https://github.com/a16z-infra/companion-app",
+    "companion app GitHub repository": "https://github.com/a16z-infra/companion-app",
+    "a16z": "https://github.com/a16z-infra/companion-app",
+    "Clerk": "https://clerk.com/docs",
+    "Pinecone": "https://www.pinecone.io/pricing/",
+    "Upstash Redis": "https://upstash.com/docs/redis/features/restapi",
+    "Replicate": "https://replicate.com/replicate/vicuna-13b",
+    "Twilio": "https://www.twilio.com",
+    "Fly": "https://fly.io/",
+    "Supabase": "https://supabase.com/docs/guides/database/extensions/pgvector"
+  },
+  "retrieval_note": "Current 2026 vendor pages are not automatically the July 2023 pages. Pinecone pricing is a 2026 serverless Starter plan and does not print S1. Clerk docs homepage is dated Dec 18, 2026. Upstash REST docs are a current retrieval. The GitHub README still reads as the 2023 tutorial, with screenshot filenames dated 2023-07-10, but last-commit date was not in the onlyMainContent scrape. Replicate Vicuna 13B, Twilio, Fly, Supabase, NordPass, and a 2023 GitHub snapshot were not opened. Tavily returned HTTP 432, so description links and official vendor URLs were used.",
+  "retrieved_at": "2026-12-23T23:13:46Z"
+}
