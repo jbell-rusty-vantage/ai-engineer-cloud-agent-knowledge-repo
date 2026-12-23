@@ -1,0 +1,247 @@
+{
+  "video_id": "i7cI3C6_x78",
+  "oldest_first_index": 89,
+  "published_on": "2023-07-04",
+  "published_on_basis": "datePublished and uploadDate are both 2023-07-04T08:39:38-07:00, which is 2023-07-04T15:39:38Z. The visible Uploaded at line is 2023-07-04 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows datePublished. Storage created_at was not used.",
+  "watch_title": "How To Install DragGAN - Futuristic AI Image Manipulation (Never Seen Anything Like This!)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "How To Install DragGAN - Futuristic AI Image Manipulation (Never Seen Anything Like This!)",
+  "channel": "Matthew Berman",
+  "length_visible": "09:01",
+  "duration_metadata": "PT9M1S",
+  "jsonld_duration": "PT541S",
+  "length_note": "Visible Length is 09:01. Duration metadata is PT9M1S. JSON-LD duration is PT541S, which is 541 seconds and matches 09:01. The player seek-slider aria-valuemax is 540, and aria-valuetext says 9 Minutes 0 Seconds.",
+  "category": "Science & Technology",
+  "views": "30267",
+  "likes": "861",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-04 is two calendar days after index 88 (2023-07-02). The description does not link an earlier video.",
+  "chapters": [
+    {"title": "Introduction to Drag Your Gan", "start": "0:00"},
+    {"title": "Video sponsor message", "start": "0:26"},
+    {"title": "Project demo and setup", "start": "0:44"},
+    {"title": "Cloning the repository", "start": "1:10"},
+    {"title": "Installing dependencies", "start": "2:04"},
+    {"title": "Environment configuration", "start": "3:34"},
+    {"title": "Downloading pre-trained models", "start": "4:27"},
+    {"title": "Troubleshooting GUI issues", "start": "5:05"},
+    {"title": "Using Drag Your Gan", "start": "5:39"}
+  ],
+  "description_urls": [
+    "http://bit.ly/matthewberm",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/XingangPan/DragGAN",
+    "https://arxiv.org/abs/2305.10973"
+  ],
+  "description_note": "The description asks viewers to click the Rosebud link http://bit.ly/matthewberm. It says DragGAN is point-based AI image manipulation, that this is the official code, and that install is confusing and buggy. Links are labeled DragGAN Github and Research Paper. Keywords include draggan colab. The description does not print conda, CUDA, scipy, gui.sh, Gradio, MPS, or ffhq.",
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "DragGAN official GitHub repository environment.yml stylegan3",
+      "include_domains": ["github.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/c15b7aa4-b8b8-42ed-9184-307714578302/captures/tavily-draggan-github.json",
+      "sha256": "e351f82bd21d84ec7c1172f60e006e82260d9d541b2beb8e770884c7bd6e1118"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Rosebud AI powered journaling app official site",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/c15b7aa4-b8b8-42ed-9184-307714578302/captures/tavily-rosebud.json",
+      "sha256": "74a9bf7bbbc20be42d6c6b54009757140e1213d7632aefdd78c399e975f1ee4a"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "DragGAN gui.sh segmentation fault GitHub issue",
+      "include_domains": ["github.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used. Further searches were not sent.",
+      "capture_path": "artifacts/runs/c15b7aa4-b8b8-42ed-9184-307714578302/captures/tavily-draggan-gui-issue.json",
+      "sha256": "2b0d8e976bf90bee1882a9db7480ffd2edaad7e5e7e1a08d3aed35575bd68234"
+    }
+  ],
+  "search_count": 3,
+  "search_limit_note": "Three Tavily searches returned HTTP 432. Snippets were not used. Remaining searches were not sent. Later opens used URLs printed on the watch-page description or on the opened repository page.",
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=i7cI3C6_x78",
+      "final_url": "https://www.youtube.com/watch?v=i7cI3C6_x78",
+      "role": "watch page",
+      "capture_path": "artifacts/runs/c15b7aa4-b8b8-42ed-9184-307714578302/captures/youtube-watch-i7cI3C6_x78.json",
+      "sha256": "89a47351e1c50710df78278bfbcbe9f4b60de174e8ab9ee094a2a1442fcfe1f2",
+      "http_status": 200,
+      "page_date_note": "datePublished and uploadDate are 2023-07-04T08:39:38-07:00. Visible Uploaded at is 2023-07-04. Visible Published at is empty. Transcript section omitted from the saved capture."
+    },
+    {
+      "url": "https://github.com/XingangPan/DragGAN",
+      "final_url": "https://github.com/XingangPan/DragGAN",
+      "role": "official DragGAN repository named by the watch-page description",
+      "capture_path": "artifacts/runs/c15b7aa4-b8b8-42ed-9184-307714578302/captures/github-xingangpan-draggan.json",
+      "sha256": "c5a6af608676586d2e06f2443644bbd8ea747382cd06a890eec790aab844f091",
+      "http_status": 200,
+      "page_date_note": "Current main retrieval. Latest commit shown is Oct 11, 2023. README.md last commit shown is Jul 10, 2023, after published_on, with message fix requirements.txt name for README.md. This is not a 2023-07-04 snapshot."
+    },
+    {
+      "url": "https://github.com/XingangPan/DragGAN/blob/main/environment.yml",
+      "final_url": "https://github.com/XingangPan/DragGAN/blob/main/environment.yml",
+      "role": "environment.yml named by the repository",
+      "capture_path": "artifacts/runs/c15b7aa4-b8b8-42ed-9184-307714578302/captures/github-draggan-environment.yml.json",
+      "sha256": "6e7acc63248fff945b3b1597c6792b9c9e168f0411e5db4942477cb4ba9a8a36",
+      "http_status": 200,
+      "page_date_note": "Repo file table dates this file Jun 29, 2023, before published_on."
+    },
+    {
+      "url": "http://bit.ly/matthewberm",
+      "final_url": "https://next.rosebud.app/today",
+      "role": "Rosebud product page behind the description sponsor link",
+      "capture_path": "artifacts/runs/c15b7aa4-b8b8-42ed-9184-307714578302/captures/rosebud-bitly-matthewberm.json",
+      "sha256": "5c36090e4442bb23322534ead2045a931dbf65f7989949ba7e4d259c8768b941",
+      "http_status": 200,
+      "page_date_note": "No publication date on the welcome page. Metadata description is Your AI-powered interactive journal."
+    },
+    {
+      "url": "https://github.com/XingangPan/DragGAN/blob/main/requirements.txt",
+      "final_url": "https://github.com/XingangPan/DragGAN/blob/main/requirements.txt",
+      "role": "requirements.txt named by the repository",
+      "capture_path": "artifacts/runs/c15b7aa4-b8b8-42ed-9184-307714578302/captures/github-draggan-requirements.txt.json",
+      "sha256": "8642ad7a03222a92bd78064f3505d6cc895db8938d463cfd7c0f9233d1277ec9",
+      "http_status": 200,
+      "page_date_note": "Latest commit shown is Jun 29, 2023, Update scipy version, before published_on."
+    }
+  ],
+  "open_count": 5,
+  "open_limit_note": "Five Firecrawl opens were used. Firecrawl MCP scrape was used because the firecrawl CLI binary was not on PATH. One open is the watch page. The GitHub URL and the Rosebud bit.ly URL are description links. environment.yml and requirements.txt are files named by the opened repository. The arXiv paper, the project page, Colab, and issue pages were not opened.",
+  "not_opened": [
+    "https://arxiv.org/abs/2305.10973",
+    "https://vcai.mpi-inf.mpg.de/projects/DragGAN/",
+    "https://colab.research.google.com/drive/1mey-IXPwQC_qSthI5hO-LTX7QL4ivtPh?usp=sharing",
+    "https://huggingface.co/spaces/radames/DragGan",
+    "https://github.com/XingangPan/DragGAN/issues",
+    "https://github.com/NVlabs/stylegan3#requirements",
+    "https://github.com/XingangPan/DragGAN/blob/main/scripts/download_model.py",
+    "https://github.com/XingangPan/DragGAN/blob/main/scripts/gui.sh",
+    "https://rosebud.app/",
+    "https://forwardfuture.ai/",
+    "Wayback snapshot of the README on or before 2023-07-04"
+  ],
+  "supports": {
+    "c1": [
+      "Watch-page description says DragGAN is a point-based AI image manipulation.",
+      "README title is Drag Your GAN: Interactive Point-based Manipulation on the Generative Image Manifold."
+    ],
+    "c2": [
+      "Watch-page description says this is the official code for it.",
+      "Repository About line is Official Code for DragGAN (SIGGRAPH 2023)."
+    ],
+    "c5": [
+      "Description says click the link to start journaling today with Rosebud."
+    ],
+    "c6": [
+      "Opened Rosebud page metadata description is Your AI-powered interactive journal."
+    ],
+    "c8": [
+      "Description prints http://bit.ly/matthewberm after the Rosebud journaling line.",
+      "That URL resolved to https://next.rosebud.app/today with heading Welcome to Rosebud."
+    ],
+    "c12": [
+      "The opened repository is Public."
+    ],
+    "c18": [
+      "The opened GitHub page has a Code control. The caption does not speak the clone URL."
+    ],
+    "c19": [
+      "The repository name on the opened page is DragGAN."
+    ],
+    "c20": [
+      "README install uses environment.yml.",
+      "The repository lists environment.yml."
+    ],
+    "c22": [
+      "README prints conda env create -f environment.yml. The caption heard conda end create-f environment.yml."
+    ],
+    "c25": [
+      "environment.yml line 14 is cudatoolkit=11.1.",
+      "README Mac path greps out nvidia and cuda lines."
+    ],
+    "c26": [
+      "environment.yml pins cudatoolkit=11.1."
+    ],
+    "c28": [
+      "Current environment.yml still lists scipy=1.11.1 under conda dependencies with a single equals.",
+      "Current requirements.txt lists scipy>=1.11.1."
+    ],
+    "c29": [
+      "README prints conda env create -f environment.yml."
+    ],
+    "c30": [
+      "README prints conda activate stylegan3.",
+      "environment.yml name is stylegan3."
+    ],
+    "c31": [
+      "Current README prints pip install -r requirements.txt.",
+      "The repository file table shows README.md last commit Jul 10, 2023, after published_on, with message fix requirements.txt name for README.md."
+    ],
+    "c33": [
+      "README MacOS path prints export PYTORCH_ENABLE_MPS_FALLBACK=1."
+    ],
+    "c34": [
+      "README prints export PYTORCH_ENABLE_MPS_FALLBACK=1. The caption heard export Pi torch enable MPS fallback equals one."
+    ],
+    "c35": [
+      "README prints python scripts/download_model.py."
+    ],
+    "c38": [
+      "README prints sh scripts/gui.sh."
+    ],
+    "c42": [
+      "README prints python visualizer_drag_gradio.py.",
+      "The repository lists visualizer_drag_gradio.py.",
+      "environment.yml pip section includes gradio==3.35.2."
+    ],
+    "c66": [
+      "The watch-page title contains DragGAN. The caption file does not contain that joined spelling."
+    ],
+    "c69": [
+      "Description and repository identify official DragGAN code."
+    ],
+    "c71": [
+      "The description names a Rosebud link. The opened bit.ly URL landed on a Rosebud page."
+    ],
+    "c72": [
+      "Watch page datePublished and uploadDate are 2023-07-04T08:39:38-07:00."
+    ],
+    "c73": [
+      "The description names https://github.com/XingangPan/DragGAN. The opened page is that repository."
+    ]
+  },
+  "contradicts": {
+    "c1": "Caption says any image. The README says this GUI supports editing GAN-generated images, and that a real image needs GAN inversion first.",
+    "c6": "Caption says AI powered journally app that helps self-reflect and create a personalized path to fulfillment. The opened Rosebud page shows Welcome to Rosebud and a metadata description Your AI-powered interactive journal. It does not print journally, self-reflect, or fulfillment.",
+    "c28": "Caption says move scipy from conda dependencies into the PIP area and change a single equals to a double equals. Current environment.yml still has scipy=1.11.1 in conda dependencies, and current requirements.txt already has scipy>=1.11.1."
+  },
+  "leaves_open": [
+    "c3, c16, c17, c70: whether documentation was wrong in many areas, whether a setup script was broken, and whether the project was buggy. The current README does not say that. A 2023-07-04 README snapshot was not opened.",
+    "c11 and c74: whether the lab version is the Colab badge, the Hugging Face space, OpenXLab, or another demo. The README names those demos. None of those demo pages was opened. Watch-page keywords include draggan colab.",
+    "c21: whether an earlier command tried to set the Python version. Current environment.yml says python >= 3.8. No earlier file revision was opened.",
+    "c23: which two packages conda could not find. No install log was opened.",
+    "c26: whether CUDA 11.1 could not be found, and whether 11.3.1 was used. Opened files pin 11.1 only. The NVlabs/stylegan3 requirements page was not opened.",
+    "c27: whether a Cuda command lists available versions. No CUDA toolkit page was opened.",
+    "c31 on published_on: the Jul 10, 2023 README commit message supports a later filename fix. The README text on 2023-07-04 was not opened.",
+    "c32: whether pip install -r requirements.txt printed an ignorable error.",
+    "c36, c37, c44, c58: pretrained subject names including lions, dogs, horses, elephants, cats, car, humans, and ffhq. download_model.py was not opened. The README download section does not list those subject names.",
+    "c39, c40, c41: gui.sh segmentation fault, python 3.9 quit, and an open issue. The README still prints sh scripts/gui.sh. It does not name a specific issue URL. No issue page was opened.",
+    "c43: whether the local page title was draggan.",
+    "c48: the step-100 counter stall.",
+    "c51: Windows GPU versus CPU-only run. README Windows GUI line is .\\scripts\\gui.bat. No Windows issue page was opened.",
+    "c52: Metal on OS X. README Mac path is Silicon M1/M2 MPS fallback, not Metal.",
+    "c15 Windows path: README gives gui.bat for Windows and says the Gradio demo is universal for Windows and Linux.",
+    "Paper claims: https://arxiv.org/abs/2305.10973 was named by the description and was not opened.",
+    "Index 62 project page https://vcai.mpi-inf.mpg.de/projects/DragGAN/ was named by the repository About link and was not reopened.",
+    "Rosebud marketing copy beyond the welcome page was not opened.",
+    "Current README, stars, and demo badges are a 2026-12-23 retrieval, not a 2023-07-04 snapshot. environment.yml and requirements.txt file dates on the repo page are Jun 29, 2023."
+  ]
+}
