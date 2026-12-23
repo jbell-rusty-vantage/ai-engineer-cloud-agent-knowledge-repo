@@ -1,0 +1,319 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "category_code": "security_safety_identity_governance",
+  "question": "What do opened sources establish about the security claims in -I5W5QVAT8E: the next-six-months security frame, the lethal trifecta attributed to heard Simon Wilson, private data, untrusted content through ingestion MCP or email, external communication including web-search payloads, sandboxes, and governance visibility, keeping heard Simon Wilson separate from printed Simon Willison unless a captured page equates them?",
+  "entity_ids": [
+    "p-simon-wilson",
+    "concept-lethal-trifecta",
+    "proto-mcp",
+    "o-notion"
+  ],
+  "do_not_equate": [
+    "Heard Simon Wilson was not equated to printed Simon Willison. Those strings were searched as separate queries. No Tavily URL returned, so no captured page equated them.",
+    "The recording attributes the lethal trifecta to heard Simon Wilson. Catalog Simon Willison was searched only as a printed string. Packet spelling Simon Wilson matches the recording spelling as a string.",
+    "Heard MCP was searched as the untrusted-content path named beside ingestion and email. No MCP specification page was named in the recording.",
+    "Notion is the company of this talk. Notion is not a mega-company parent unless a source says a division. No Tavily URL returned.",
+    "Packet URL https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/ is an unconfirmed packet lead. Tavily did not return it. It was not treated as a Tavily result and was not shortlisted.",
+    "Other packet README URLs were outside this direction's question and were not added.",
+    "No jailbreak procedure, exploit step, payload recipe, or reproduction query was sent. Web-search payloads were searched only as the heard external-communication claim."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; assignment named Tavily only and MCP tavily_search is connected",
+  "https_fallback": "not called; parent already recorded HTTPS HTTP 432",
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "query_count": 16,
+  "mcp_attempt_count": 16,
+  "url_returned": false,
+  "shortlist_count": 0,
+  "queries": [
+    {
+      "query": "lethal trifecta Simon Wilson private data untrusted content",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_p-simon-wilson", "entity_concept-lethal-trifecta", "case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Simon Wilson and the heard lethal-trifecta legs private data and untrusted content. Printed Simon Willison was not substituted."
+    },
+    {
+      "query": "Simon Willison lethal trifecta",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_p-simon-willison-printed", "entity_concept-lethal-trifecta"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog string Simon Willison searched separately. Heard Simon Wilson was not rewritten in this query."
+    },
+    {
+      "query": "site:github.com lethal trifecta LLM agents",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["repository"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for the lethal trifecta. No GitHub URL returned."
+    },
+    {
+      "query": "site:arxiv.org lethal trifecta private data untrusted content",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["paper"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arXiv was searched through Tavily. No arXiv MCP tool was connected. No abs URL returned."
+    },
+    {
+      "query": "Notion AI security sandbox governance visibility",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_o-notion", "case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Notion plus the heard sandbox and governance-visibility claims."
+    },
+    {
+      "query": "MCP untrusted content ingestion email private data",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_proto-mcp", "case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard MCP listed beside ingestion and email as an untrusted-content path."
+    },
+    {
+      "query": "LLM agents web search payloads external communication",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard external-communication claim including payloads in web search. Searched at a high defensive level. No payload recipe was queried."
+    },
+    {
+      "query": "AI agent sandboxes deterministic security demonstration",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["demonstration"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard sandboxes and computers as a determinism and security path."
+    },
+    {
+      "query": "Simon Wilson lethal trifecta",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_p-simon-wilson"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Simon Wilson searched as the recording spelling. Printed Simon Willison was not substituted."
+    },
+    {
+      "query": "next six months AI security more than capability",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard next-six-months security frame. The recording says the next six months are about security more than capability."
+    },
+    {
+      "query": "Notion AI agents security lethal trifecta case study",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_o-notion", "case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Named Notion case-study hunt for the security close of this talk."
+    },
+    {
+      "query": "site:github.com MCP untrusted content prompt injection",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_proto-mcp", "repository"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard MCP as an untrusted-content path. High-level defensive search only."
+    },
+    {
+      "query": "site:arxiv.org prompt injection private data external communication agents",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["paper"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt for the lethal-trifecta legs. arXiv searched through Tavily. No abs URL returned."
+    },
+    {
+      "query": "Model Context Protocol official specification security",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_proto-mcp"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Official-docs hunt for MCP. The recording names MCP and does not name a specification page."
+    },
+    {
+      "query": "Notion AI governance visibility who uses the data",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_o-notion", "case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard governance visibility, who uses the data, maintainability, and control."
+    },
+    {
+      "query": "site:github.com AI agent sandbox security demo",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["repository", "demonstration"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository and demonstration hunt for heard sandboxes."
+    }
+  ],
+  "shortlist": [],
+  "unconfirmed_packet_leads": [
+    {
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Packet lead only. Tavily did not return this URL. It was not treated as a Tavily result. The packet host prints simonwillison. Heard Simon Wilson was not equated to printed Simon Willison."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "site:github.com lethal trifecta LLM agents",
+        "site:github.com MCP untrusted content prompt injection",
+        "site:github.com AI agent sandbox security demo"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "queries": [
+        "site:arxiv.org lethal trifecta private data untrusted content",
+        "site:arxiv.org prompt injection private data external communication agents"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. Context7 was not used as a paper source. Firecrawl paper tools were not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "lethal trifecta Simon Wilson private data untrusted content",
+        "Notion AI security sandbox governance visibility",
+        "MCP untrusted content ingestion email private data",
+        "LLM agents web search payloads external communication",
+        "next six months AI security more than capability",
+        "Notion AI agents security lethal trifecta case study",
+        "Notion AI governance visibility who uses the data"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. Notion remains the company of this talk. Heard Simon Wilson was not equated to printed Simon Willison."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "AI agent sandboxes deterministic security demonstration",
+        "site:github.com AI agent sandbox security demo"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. The recording names sandboxes and computers. No demonstration URL was returned."
+    }
+  },
+  "insufficient_leads": "Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on every query. No result URL arrived. The packet lethal-trifecta URL was listed only as an unconfirmed packet lead and was not shortlisted. No page was scraped. Firecrawl was not called. No URL was invented. Heard Simon Wilson was kept separate from printed Simon Willison."
+}

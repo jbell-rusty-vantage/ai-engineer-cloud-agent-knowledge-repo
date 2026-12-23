@@ -1,0 +1,643 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "category_code": "ai_platforms_developer_tooling",
+  "question": "What do opened sources establish about the platform claims in -I5W5QVAT8E: model agnosticism, Notion auto model handling about 75 percent of traffic, AI Switzerland, cost per capability per second across trajectories, Parallel as web search provider, open-weight models for moderate tasks, workers / CLI / CSV-to-PDF / SQL as CPU paths, and vendor pricing exhibits, keeping heard Sarah, opus, Kimmy 26, GPT 52, GLM 52, Verscell, and BE 10 separate from printed Sarah Sachs, Opus, Kimi, GPT-5.2, GLM, Vercel, and BE10 unless a captured page equates them?",
+  "entity_ids": [
+    "p-sarah-heard",
+    "p-sarah-sachs-printed",
+    "o-notion",
+    "prod-auto-model",
+    "o-parallel",
+    "prod-workers",
+    "m-kimmy-26",
+    "m-gpt-52",
+    "m-glm-52"
+  ],
+  "name_separation": {
+    "heard_sarah_not_equated_to_printed_sarah_sachs": "Heard Sarah and printed Sarah Sachs were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_opus_not_equated_to_printed_opus": "Heard opus and printed Opus were searched as separate queries. No Tavily URL returned. Those strings were not equated. The recording does not say Anthropic for this model name.",
+    "heard_kimmy_26_not_equated_to_printed_kimi": "Heard Kimmy 26 and printed Kimi were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_gpt_52_not_equated_to_printed_gpt_5_2": "Heard GPT 52 and printed GPT-5.2 were searched as separate queries. No Tavily URL returned. Those strings were not equated. The recording does not say OpenAI in that sentence.",
+    "heard_glm_52_not_equated_to_printed_glm": "Heard GLM 52 and printed GLM were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_verscell_not_equated_to_printed_vercel": "Heard Verscell and printed Vercel were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_be_10_not_equated_to_printed_be10": "Heard BE 10 and printed BE10 were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "notion_not_a_mega_company_parent": "Notion is the company of this talk. Notion is not a mega-company parent unless a source says a division. No Tavily URL returned, so no searched page settled a division page."
+  },
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "called once; HTTPS HTTP 432",
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "query_count": 25,
+  "mcp_attempt_count": 25,
+  "https_attempt_count": 1,
+  "url_returned": false,
+  "shortlist_count": 0,
+  "stopped": true,
+  "stop_reason": "Parent already observed MCP HTTP 432 and HTTPS HTTP 432. This direction sent 25 MCP tavily_search queries and one HTTPS search. Every call returned HTTP 432, a plan usage limit, and no URL. Further queries were not sent. No URL was invented.",
+  "queries": [
+    {
+      "query": "Notion auto model 75 percent traffic",
+      "hunt": "case_study",
+      "entity_ids": ["prod-auto-model", "o-notion"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for Notion auto model handling about 75 percent of traffic. Packet URLs were not added."
+    },
+    {
+      "query": "Notion workers GitHub",
+      "hunt": "repository",
+      "entity_ids": ["prod-workers", "o-notion"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard workers. Intake records that the recording names no GitHub owner or repository."
+    },
+    {
+      "query": "cost per capability per second arxiv",
+      "hunt": "paper",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt for the heard cost-per-capability-per-second phrase plus arxiv. No arXiv MCP tool was connected. arxiv.org was searched through Tavily. Context7 was not used as a paper source. No arXiv abstract URL was returned. Intake records that the recording names no paper and no arXiv id."
+    },
+    {
+      "query": "Notion Parallel web search provider",
+      "hunt": "case_study",
+      "entity_ids": ["o-parallel", "o-notion"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for Parallel as web search provider. Heard Parallel was not equated to a homepage."
+    },
+    {
+      "query": "Notion workers CSV PDF CLI SQL",
+      "hunt": "demonstration",
+      "entity_ids": ["prod-workers"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for workers, CLI, CSV-to-PDF, and SQL as CPU paths."
+    },
+    {
+      "query": "Sarah Notion AI engineering",
+      "hunt": "person_heard",
+      "entity_ids": ["p-sarah-heard"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Sarah. Printed Sarah Sachs was not added to this query."
+    },
+    {
+      "query": "Sarah Sachs Notion",
+      "hunt": "person_printed",
+      "entity_ids": ["p-sarah-sachs-printed"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog and packet string Sarah Sachs. Not equated to heard Sarah."
+    },
+    {
+      "query": "Kimmy 26",
+      "hunt": "model_heard",
+      "entity_ids": ["m-kimmy-26"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Kimmy 26. Printed Kimi was not added."
+    },
+    {
+      "query": "Kimi",
+      "hunt": "model_printed",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Kimi, kept separate from heard Kimmy 26."
+    },
+    {
+      "query": "GPT 52",
+      "hunt": "model_heard",
+      "entity_ids": ["m-gpt-52"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard GPT 52. Printed GPT-5.2 was not added."
+    },
+    {
+      "query": "GPT-5.2",
+      "hunt": "model_printed",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed GPT-5.2, kept separate from heard GPT 52."
+    },
+    {
+      "query": "GLM 52",
+      "hunt": "model_heard",
+      "entity_ids": ["m-glm-52"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard GLM 52. Printed GLM was not added. Catalog Z.ai GLM 4.6 was not used to rewrite the heard string."
+    },
+    {
+      "query": "GLM",
+      "hunt": "model_printed",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed GLM, kept separate from heard GLM 52."
+    },
+    {
+      "query": "opus Notion",
+      "hunt": "model_heard",
+      "entity_ids": ["o-notion"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard opus with Notion. Printed Opus was not added."
+    },
+    {
+      "query": "Opus Notion",
+      "hunt": "model_printed",
+      "entity_ids": ["o-notion"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Opus, kept separate from heard opus."
+    },
+    {
+      "query": "Notion AI Switzerland model agnostic",
+      "hunt": "official_docs",
+      "entity_ids": ["o-notion", "prod-auto-model"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for heard AI Switzerland and model agnosticism at Notion."
+    },
+    {
+      "query": "Notion open-weight models moderate tasks",
+      "hunt": "case_study",
+      "entity_ids": ["o-notion"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for open-weight models for moderate tasks."
+    },
+    {
+      "query": "Verscell",
+      "hunt": "organization_heard",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Verscell, named in this direction's separation list. Printed Vercel was not added."
+    },
+    {
+      "query": "Vercel",
+      "hunt": "organization_printed",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Vercel, kept separate from heard Verscell."
+    },
+    {
+      "query": "BE 10",
+      "hunt": "organization_heard",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard BE 10, named in this direction's separation list. Printed BE10 was not added."
+    },
+    {
+      "query": "BE10",
+      "hunt": "organization_printed",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed BE10, kept separate from heard BE 10."
+    },
+    {
+      "query": "Notion vendor pricing reasoning model output tokens",
+      "hunt": "case_study",
+      "entity_ids": ["o-notion"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for vendor pricing exhibits: same per-token price with more output tokens, and a later upgrade that costs more. The recording declines to name vendors."
+    },
+    {
+      "query": "Parallel web search GitHub",
+      "hunt": "repository",
+      "entity_ids": ["o-parallel"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for Parallel as web search provider. Intake records that the recording names no GitHub owner or repository."
+    },
+    {
+      "query": "Kimmy 26 arxiv",
+      "hunt": "paper",
+      "entity_ids": ["m-kimmy-26"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt for heard Kimmy 26 on arxiv.org. Printed Kimi was not added. No arXiv abstract URL was returned."
+    },
+    {
+      "query": "Notion auto model official docs",
+      "hunt": "official_docs",
+      "entity_ids": ["prod-auto-model", "o-notion"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Official-docs hunt for Notion auto model. Packet Notion URLs were not added."
+    }
+  ],
+  "queries_not_sent_after_432": [
+    {
+      "query": "GPT 52 arxiv",
+      "reason": "Further paper hunt for heard GPT 52. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "GLM 52 arxiv",
+      "reason": "Further paper hunt for heard GLM 52. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "cost per capability per second trajectories",
+      "reason": "Further hunt for trajectory-level cost per capability per second. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "Notion model agnosticism",
+      "reason": "Further hunt for model agnosticism. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "-I5W5QVAT8E",
+      "reason": "Demonstration hunt for this video id. Not sent after the confirming set returned HTTP 432. The packet YouTube URL was not added as a Tavily result."
+    }
+  ],
+  "shortlist": [],
+  "urls": [],
+  "unconfirmed_packet_leads": [
+    {
+      "url": "https://www.youtube.com/watch?v=-I5W5QVAT8E",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead for this video. Tavily did not return this URL. It was not treated as a Tavily result."
+    },
+    {
+      "url": "https://notion.com/",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead for the Notion homepage. Tavily did not return this URL. It was not treated as a Tavily result."
+    },
+    {
+      "url": "https://www.notion.com/blog/speed-structure-and-smarts-the-notion-ai-way",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead for a Notion AI blog page. Tavily did not return this URL. It was not treated as a Tavily result."
+    },
+    {
+      "url": "https://developers.notion.com/llms.txt",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead for Notion developer docs. Tavily did not return this URL. It was not treated as a Tavily result."
+    },
+    {
+      "url": "https://www.notion.com/product",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead for a Notion product page. Tavily did not return this URL. It was not treated as a Tavily result."
+    },
+    {
+      "url": "https://www.notion.com/releases/2026-08-14",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead dated after catalog published_on 2026-07-23. Tavily did not return this URL. It was not treated as a Tavily result."
+    },
+    {
+      "url": "https://orply.com/articles/ai-engineer/notion-s-token-town-sarah-sachs-notion-42fa6f52",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead for a talk recap. The packet URL prints Sarah Sachs. Heard Sarah was not equated to printed Sarah Sachs. Tavily did not return this URL. It was not treated as a Tavily result."
+    },
+    {
+      "url": "https://techcrunch.com/2026/06/07/notion-restores-access-to-anthropic-after-service-disruption/?utm_source=dlvr.it&utm_medium=twitter",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead about Notion and Anthropic access. The recording does not say Anthropic. Tavily did not return this URL. It was not treated as a Tavily result."
+    },
+    {
+      "url": "https://theagenttimes.com/articles/notion-restores-anthropic-access-after-disruption-tests-mult-6a1db66b",
+      "source": "drive-packet/README.md",
+      "tavily_returned": false,
+      "opened": false,
+      "shortlisted": false,
+      "note": "Unconfirmed packet lead about Notion and Anthropic access. The recording does not say Anthropic. Tavily did not return this URL. It was not treated as a Tavily result."
+    }
+  ],
+  "packet_urls_outside_this_question": [
+    {
+      "url": "https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta",
+      "reason": "Packet agent-API URL. Outside this direction's platform-claims question. Not added."
+    },
+    {
+      "url": "https://www.createwith.com/tool/notion/updates/notion-launches-agent-orchestration-with-external-agents-api-and-sdk",
+      "reason": "Packet agent-orchestration URL. Outside this direction's platform-claims question. Not added."
+    },
+    {
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "reason": "Packet lethal-trifecta URL. Outside this direction's platform-claims question. Not added."
+    },
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQF9zH7yar0VPA/feedshare-image-high-res/B4EZ646q.vKQAU-/0/1781218848989?e=2147483647&v=beta&t=gY0WrH5kOJnZ_Mtv5l5FMOdNlUIbBh9hcQSoEHlIACs",
+      "reason": "Packet image URL with no platform-claim label in the README. Not added."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "owner_repo": null,
+      "queries": [
+        "Notion workers GitHub",
+        "Parallel web search GitHub"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. No owner/repo, commit, or example path was returned."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "queries": [
+        "cost per capability per second arxiv",
+        "Kimmy 26 arxiv"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. arxiv.org was searched through Tavily. Context7 was not used as a paper source. Firecrawl paper tools were not used. Heard Kimmy 26 was not equated to printed Kimi."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Notion auto model 75 percent traffic",
+        "Notion Parallel web search provider",
+        "Notion open-weight models moderate tasks",
+        "Notion vendor pricing reasoning model output tokens"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. Intake records Notion auto model routing, Parallel as web search provider, open-weight models for moderate tasks, and unnamed vendor pricing exhibits as named cases. No public case page was returned."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Notion workers CSV PDF CLI SQL"
+      ],
+      "note": "The demonstration query returned HTTP 432 and no URL. No notebook, CLI walk-through, or repository demonstration URL was returned. The packet YouTube URL was not returned by Tavily and was not shortlisted."
+    },
+    "official_docs": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Notion AI Switzerland model agnostic",
+        "Notion auto model official docs"
+      ],
+      "note": "Official-docs queries returned HTTP 432 and no URL. Packet Notion URLs were not returned and were not shortlisted."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 25,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "https_query_sent": "Notion auto model 75 percent traffic",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "https_response_path": "directions/ai_platforms_developer_tooling/tavily/https-search.json",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. Parent already observed MCP and HTTPS HTTP 432. This scout attempted 25 direction queries plus one HTTPS search and stopped after that confirming set. tvly was not on PATH and was not installed. The key was not printed. No Tavily URL was returned. The shortlist of Tavily URLs is empty. Packet leads that Tavily did not return were listed separately and were not shortlisted. Heard Sarah, opus, Kimmy 26, GPT 52, GLM 52, Verscell, and BE 10 were kept separate from printed Sarah Sachs, Opus, Kimi, GPT-5.2, GLM, Vercel, and BE10. Firecrawl was not called. No snippets were written. No page was opened by this scout."
+  },
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "reason": "Queries Notion workers GitHub and Parallel web search GitHub returned HTTP 432. urls is empty. No owner/repo was returned."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "reason": "Queries cost per capability per second arxiv and Kimmy 26 arxiv returned HTTP 432 and no arXiv URL."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "reason": "Queries Notion auto model 75 percent traffic, Notion Parallel web search provider, Notion open-weight models moderate tasks, and Notion vendor pricing reasoning model output tokens returned HTTP 432 and no case-study URL."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "reason": "Query Notion workers CSV PDF CLI SQL returned HTTP 432 and no demonstration URL."
+    },
+    {
+      "kind": "official_docs",
+      "status": "insufficient",
+      "reason": "Queries Notion AI Switzerland model agnostic and Notion auto model official docs returned HTTP 432 and no official docs URL."
+    }
+  ],
+  "insufficient_leads": "Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on every query. HTTPS search returned HTTP 432. No result URL arrived. Packet URLs were listed only as unconfirmed packet leads and were not shortlisted. No page was scraped. Firecrawl was not called. No URL was invented. Heard Sarah, opus, Kimmy 26, GPT 52, GLM 52, Verscell, and BE 10 were kept separate from printed Sarah Sachs, Opus, Kimi, GPT-5.2, GLM, Vercel, and BE10.",
+  "note": "MCP tavily_search returned HTTP 432 on every query in this direction. query_count is 25. url_returned is false. shortlist_count is 0. tvly was not on PATH and was not installed. HTTPS Tavily search returned HTTP 432. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No page was scraped. No snippet was written. Packet files were leads, not evidence. Packet URLs were not shortlisted. No mission was seeded. No transcript text is in this file."
+}

@@ -1,0 +1,139 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T16:38:20Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because this direction's captures named no library or SDK. captures.json captures is []. capture_count is 0. pages_captured is false. fetched is empty. urls_fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No captured page named a package, library, or SDK. Intake records that the recording names no software library, and that CLI and SQL are heard as task kinds, not as named libraries. Question strings, scout queries, packet leads, and intake product or model names were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "named_but_not_queried": [
+    {
+      "name": "Notion",
+      "where": "captures.json division; captures.json question; scout.json queries; captures.json packet_leads_not_opened https://notion.com/ and https://developers.notion.com/llms.txt",
+      "why": "Company of this talk. Packet homepage and developer-docs URLs were leads only and were not opened. No capture named a Notion package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Notion auto model",
+      "where": "captures.json question; scout.json queries Notion auto model 75 percent traffic and Notion auto model official docs; intake/entities.json prod-auto-model",
+      "why": "Heard product routing claim in the direction question and scout queries. No captured page named an installable package. Not queried."
+    },
+    {
+      "name": "Parallel",
+      "where": "captures.json question; scout.json queries Notion Parallel web search provider and Parallel web search GitHub; intake/entities.json o-parallel",
+      "why": "Heard web search provider. Scout recorded that heard Parallel was not equated to a homepage. No capture named a Parallel package or SDK. Not queried."
+    },
+    {
+      "name": "workers / CLI / CSV-to-PDF / SQL",
+      "where": "captures.json question; scout.json query Notion workers CSV PDF CLI SQL; intake/entities.json prod-workers; intake/entities.json absent_kinds.library",
+      "why": "Heard CPU-path task kinds. Intake records that CLI and SQL are task kinds, not named libraries. No capture named a workers, CLI, or SQL package. Not queried."
+    },
+    {
+      "name": "opus",
+      "where": "captures.json name_separation.heard_opus_not_equated_to_printed_opus; scout.json query opus Notion",
+      "why": "Heard model string. Kept separate from printed Opus. The recording does not say Anthropic for this model name. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Opus",
+      "where": "captures.json name_separation.heard_opus_not_equated_to_printed_opus; scout.json query Opus Notion",
+      "why": "Printed model string kept separate from heard opus. Scout queries returned HTTP 432 and no URL. No captured page named this as a package. Not queried."
+    },
+    {
+      "name": "Kimmy 26",
+      "where": "captures.json name_separation.heard_kimmy_26_not_equated_to_printed_kimi; scout.json query Kimmy 26; intake/entities.json m-kimmy-26",
+      "why": "Heard model string. Not equated to printed Kimi. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Kimi",
+      "where": "captures.json name_separation.heard_kimmy_26_not_equated_to_printed_kimi; scout.json query Kimi",
+      "why": "Printed model string kept separate from heard Kimmy 26. Scout queries returned HTTP 432 and no URL. No captured page named this as a package. Not queried."
+    },
+    {
+      "name": "GPT 52",
+      "where": "captures.json name_separation.heard_gpt_52_not_equated_to_printed_gpt_5_2; scout.json query GPT 52; intake/entities.json m-gpt-52",
+      "why": "Heard model string. Not equated to printed GPT-5.2. The recording does not say OpenAI in that sentence. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GPT-5.2",
+      "where": "captures.json name_separation.heard_gpt_52_not_equated_to_printed_gpt_5_2; scout.json query GPT-5.2",
+      "why": "Printed model string kept separate from heard GPT 52. Scout queries returned HTTP 432 and no URL. No captured page named this as a package. Not queried."
+    },
+    {
+      "name": "GLM 52",
+      "where": "captures.json name_separation.heard_glm_52_not_equated_to_printed_glm; scout.json query GLM 52; intake/entities.json m-glm-52",
+      "why": "Heard model string. Not equated to printed GLM. Catalog Z.ai GLM 4.6 was not used to rewrite the heard string. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GLM",
+      "where": "captures.json name_separation.heard_glm_52_not_equated_to_printed_glm; scout.json query GLM",
+      "why": "Printed model string kept separate from heard GLM 52. Scout queries returned HTTP 432 and no URL. No captured page named this as a package. Not queried."
+    },
+    {
+      "name": "Verscell",
+      "where": "captures.json name_separation.heard_verscell_not_equated_to_printed_vercel; scout.json query Verscell; intake/entities.json o-verscell",
+      "why": "Heard organization string. Not equated to printed Vercel. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Vercel",
+      "where": "captures.json name_separation.heard_verscell_not_equated_to_printed_vercel; scout.json query Vercel; intake/entities.json o-vercel-printed",
+      "why": "Printed catalog organization string kept separate from heard Verscell. Scout queries returned HTTP 432 and no URL. No captured page named a Vercel package or SDK. Not queried."
+    },
+    {
+      "name": "BE 10",
+      "where": "captures.json name_separation.heard_be_10_not_equated_to_printed_be10; scout.json query BE 10",
+      "why": "Heard organization string. Not equated to printed BE10. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "BE10",
+      "where": "captures.json name_separation.heard_be_10_not_equated_to_printed_be10; scout.json query BE10",
+      "why": "Printed organization string kept separate from heard BE 10. Scout queries returned HTTP 432 and no URL. No captured page named this as a package. Not queried."
+    },
+    {
+      "name": "AI Switzerland",
+      "where": "captures.json question; scout.json query Notion AI Switzerland model agnostic",
+      "why": "Heard phrase in the direction question and official-docs hunt. No captured page named this as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "open-weight models",
+      "where": "captures.json question; scout.json query Notion open-weight models moderate tasks",
+      "why": "Heard model-class claim. Not an installable package named by a capture. Not queried."
+    },
+    {
+      "name": "Notion agent API and SDK",
+      "where": "scout.json packet_urls_outside_this_question https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta and https://www.createwith.com/tool/notion/updates/notion-launches-agent-orchestration-with-external-agents-api-and-sdk",
+      "why": "Packet URLs listed as outside this direction's platform-claims question. Not shortlisted, not opened, and not named by a capture. Not treated as a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "intake/entities.json"
+  ],
+  "transcript_text_copied": false,
+  "note": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Sarah, opus, Kimmy 26, GPT 52, GLM 52, Verscell, and BE 10 were kept separate from printed Sarah Sachs, Opus, Kimi, GPT-5.2, GLM, Vercel, and BE10. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

@@ -1,0 +1,295 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "category_code": "evaluation_testing_benchmarking",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T16:37:24Z",
+  "question": "What do opened sources establish about evaluation claims in -I5W5QVAT8E: trajectory-level evals versus single-call latency or cost, the posted Parallel review, the stale-on-purpose benchmark, tool-error and latency measurement, eval expertise exchanged with labs, and Philip at BE 10's gap-closing slide, keeping heard Philip and BE 10 separate from printed BE10 and from other catalog Philips unless a captured page equates them?",
+  "scout_path": "artifacts/runs/f021f34f-5780-4814-92ad-970b80b6e47a/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "fe4c98da7218cf80fff0c6d1edec016e98fced66db7ab93916c4da1025b43c6d",
+  "scout_shortlist": [
+    "https://www.youtube.com/watch?v=-I5W5QVAT8E"
+  ],
+  "scout_url_count": 1,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "firecrawl_called": true,
+  "firecrawl_cli": "not used; MCP firecrawl_scrape was used",
+  "firecrawl_tool": "mcp firecrawl_scrape",
+  "firecrawl_conversation_id": "4ed3c407-928b-4959-a450-31aecc5b20a0",
+  "firecrawl_scrape_id": "01a2a3c3-4d13-7419-b899-44a0988c3c74",
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_fetched": true,
+  "youtube_rescraped": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "pdf_committed": false,
+  "youtube_transcript_section_used": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "transcript_text_copied": false,
+  "storage_transcript_copied": false,
+  "youtube_named_title": true,
+  "youtube_named_speaker": true,
+  "fetched": [
+    "https://www.youtube.com/watch?v=-I5W5QVAT8E"
+  ],
+  "urls_fetched": [
+    "https://www.youtube.com/watch?v=-I5W5QVAT8E"
+  ],
+  "urls_failed": [],
+  "capture_count": 1,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "packages_named": [],
+  "packages_named_note": "The opened YouTube title and description name no software library, package, GitHub owner/repo, or install command. No package was invented.",
+  "captures": [
+    {
+      "path": "captures/youtube.md",
+      "sidecar": "captures/youtube.json",
+      "url": "https://www.youtube.com/watch?v=-I5W5QVAT8E",
+      "reused": false,
+      "rescraped": false,
+      "tool": "mcp firecrawl_scrape",
+      "retrieved_at": "2026-12-23T16:37:24Z",
+      "http_status": 200,
+      "http_outcome": "fetched",
+      "canonical_url": "https://www.youtube.com/watch?v=-I5W5QVAT8E",
+      "title": "Notion's Token Town — Sarah Sachs, Notion",
+      "channel": "AI Engineer",
+      "uploaded_at": "2026-07-23",
+      "published_at": "2026-07-23",
+      "uploadDate_metadata": "2026-07-23T10:30:06-07:00",
+      "length": "23:55",
+      "sha256": "748cde8ddf45e9f5e634b9aee0b1ec47225e2224e5394eb8a5e3e1a695e5fc94",
+      "sidecar_sha256": "35725b12f89acd5353aeaff327ae1672183b8b70b22933dc9554239443284ed0",
+      "locator": "captures/youtube.md heading Notion's Token Town — Sarah Sachs, Notion; Uploaded by AI Engineer; Uploaded at 2026-07-23; Published at 2026-07-23; Length 23:55; Description. The Transcript section is a YouTube auto-caption track and was omitted. It was not used as the storage transcript.",
+      "title_locator": "captures/youtube.md heading Notion's Token Town — Sarah Sachs, Notion. captures/youtube.json ogTitle and jsonLd.name print the same title.",
+      "channel_locator": "captures/youtube.md Uploaded by AI Engineer, channel URL https://www.youtube.com/@aiDotEngineer. captures/youtube.json jsonLd.author AI Engineer.",
+      "description_locator": "captures/youtube.md Description. Printed Sarah Sachs, Notion, AI Switzerland, Opus, cost per capability per second, open weight models, lethal trifecta, and AI Anna Wintour. Those printed strings were recorded from the opened description. The description does not print Parallel, trajectory, eval, benchmark, latency, tool error, Philip, BE 10, or BE10.",
+      "upload_date_locator": "captures/youtube.md Uploaded at 2026-07-23 and Published at 2026-07-23. captures/youtube.json uploadDate 2026-07-23T10:30:06-07:00, datePublished 2026-07-23T10:30:06-07:00, startDate 2026-07-23T17:30:06+00:00, endDate 2026-07-23T17:56:01+00:00.",
+      "speaker_info_locator": "captures/youtube.md Description Speaker info block prints https://x.com/sarahmsachs and https://www.linkedin.com/in/sarahmsachs/. Those URLs were recorded as printed locators. They were not on the shortlist and were not opened.",
+      "talk_page_locator": "captures/youtube.md Description prints no ai.engineer talk-page URL. No talk-page URL was opened.",
+      "metadata_locator": "captures/youtube.json canonicalUrl https://www.youtube.com/watch?v=-I5W5QVAT8E; statusCode 200; jsonLd VideoObject name, author AI Engineer, uploadDate 2026-07-23T10:30:06-07:00. Metadata is the same YouTube page, not a second source.",
+      "note": "Tavily did not return this URL. The scout shortlisted it because this session is assigned video_id -I5W5QVAT8E. The saved markdown omits the Transcript section."
+    }
+  ],
+  "locators": [
+    {
+      "field": "printed_title",
+      "locator": "captures/youtube.md heading Notion's Token Town — Sarah Sachs, Notion",
+      "printed": "Notion's Token Town — Sarah Sachs, Notion"
+    },
+    {
+      "field": "printed_speaker",
+      "locator": "captures/youtube.md heading Notion's Token Town — Sarah Sachs, Notion; captures/youtube.md Description sentence Sarah Sachs, who leads AI engineering at Notion",
+      "printed": "Sarah Sachs"
+    },
+    {
+      "field": "printed_channel",
+      "locator": "captures/youtube.md Uploaded by AI Engineer; captures/youtube.json jsonLd.author AI Engineer",
+      "printed": "AI Engineer"
+    },
+    {
+      "field": "printed_description",
+      "locator": "captures/youtube.md Description",
+      "printed_strings": [
+        "Sarah Sachs",
+        "Notion",
+        "AI Switzerland",
+        "Opus",
+        "cost per capability per second",
+        "open weight models",
+        "lethal trifecta",
+        "AI Anna Wintour"
+      ],
+      "absent_from_description": [
+        "Parallel",
+        "trajectory",
+        "eval",
+        "benchmark",
+        "latency",
+        "tool error",
+        "Philip",
+        "BE 10",
+        "BE10"
+      ]
+    },
+    {
+      "field": "upload_date",
+      "locator": "captures/youtube.md Uploaded at 2026-07-23; Published at 2026-07-23; captures/youtube.json uploadDate 2026-07-23T10:30:06-07:00",
+      "printed": "2026-07-23"
+    },
+    {
+      "field": "speaker_info_urls",
+      "locator": "captures/youtube.md Description Speaker info block",
+      "printed_urls": [
+        "https://x.com/sarahmsachs",
+        "https://www.linkedin.com/in/sarahmsachs/"
+      ],
+      "opened": false
+    },
+    {
+      "field": "printed_talk_page_url",
+      "locator": "captures/youtube.md Description",
+      "printed_urls": [],
+      "opened": false
+    },
+    {
+      "field": "chapter_headings",
+      "locator": "captures/youtube.md Description Timestamps",
+      "printed": [
+        "13:25 - The auto model and the model agnostic playbook",
+        "15:04 - Open weight models for the middle"
+      ],
+      "note": "Chapter headings print the model-agnostic playbook and open weight models. They do not print Parallel, trajectory evals, a posted benchmark, Philip, BE 10, or BE10."
+    }
+  ],
+  "name_separation": {
+    "philip_be_10": "Heard Philip at BE 10 was not equated to printed Philip at BE10. The opened YouTube title and description print neither Philip, BE 10, nor BE10. No captured page equated them.",
+    "be_10": "Heard BE 10 was not equated to printed BE10. The opened YouTube title and description print neither string. No surname is spoken in this capture. No captured page attached a person or organization URL for BE 10 or BE10.",
+    "catalog_philips": "Heard Philip was not equated to catalog Philip Rathle, Philipp Krenn, Philip Kiely, or Philipp Schmid. The opened YouTube title and description print no Philip. A shared given name is not a match.",
+    "parallel": "Heard Parallel was not equated to a homepage. The opened YouTube title and description print no Parallel. No Parallel URL was shortlisted or opened.",
+    "notion": "The opened YouTube title and description print Notion. Heard Notion matches that printed spelling as a string. Packet homepage https://notion.com/ was not opened. Notion is the company named on this page. No division page was opened.",
+    "sarah": "Heard Sarah was not equated to printed Sarah Sachs by this capture. The opened YouTube title and description print Sarah Sachs. Those printed strings were recorded. They were not used to rewrite the heard Sarah string. This direction did not search the speaker identity.",
+    "anna_wintour": "Heard Anna Winter was not equated to printed Anna Wintour. The opened YouTube description timestamp prints AI Anna Wintour. That printed string was recorded. It was not used to rewrite the heard Anna Winter string.",
+    "opus": "Heard opus was not equated to printed Opus by this capture. The opened YouTube description prints Opus. That printed string was recorded.",
+    "benchmark": "The recording says a benchmark they posted and that it is stale on purpose. It names no public benchmark. The opened YouTube title and description name no benchmark. No printed benchmark name was substituted.",
+    "trajectory_evals": "The recording says trajectory-level evals change the Parallel cost and latency reading. The opened YouTube description prints cost per capability per second. It does not print trajectory, eval, Parallel, latency, or a posted review.",
+    "tool_errors_latency": "The recording says not to rely only on external benchmarks, and to measure tool errors and actual latency. The opened YouTube description prints none of those strings.",
+    "eval_expertise_labs": "The recording says eval expertise is exchanged with labs instead of huge commits. The opened YouTube description does not print eval expertise, labs, or commits.",
+    "organizations": "AI Engineer is the channel printed on the YouTube page. Notion is printed in the title and description. Notion is not a mega-company parent unless a source says a division."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "urls": [],
+      "locator": "scout.json hunts.repository; shortlist has no GitHub URL; opened YouTube description prints no GitHub URL",
+      "reason": "Scout repository queries returned HTTP 432 and no URL. Follow-up repository queries were not sent after plan_limit. No GitHub URL was shortlisted. No README or example path was captured. Intake records that the recording names no GitHub owner or repository. Heard BE 10 was not equated to printed BE10."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; no arXiv abs URL on the shortlist; no arXiv MCP connected",
+      "reason": "Scout paper queries returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Context7 was not used as a paper source. Intake records that the recording names no paper and no arXiv id. The opened YouTube description names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "public_case_study_url": null,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; Tavily returned no URL; opened YouTube description prints no Parallel review URL",
+      "reason": "Scout case-study queries returned HTTP 432 and no URL. The opened YouTube description prints no Parallel name, no posted review, and no eval-expertise exchange with labs. Packet URLs were not shortlisted and were not opened."
+    },
+    "demonstration": {
+      "status": "youtube_watch_page_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=-I5W5QVAT8E"
+      ],
+      "locator": "captures/youtube.md Title, Uploaded by AI Engineer, Uploaded at 2026-07-23, Published at 2026-07-23, Description. Watch-page Transcript section omitted and not used. No notebook or repository walk-through was captured.",
+      "reason": "The assigned YouTube watch URL was the only shortlisted URL. It was fetched with MCP firecrawl_scrape. The page named the title Notion's Token Town — Sarah Sachs, Notion and the speaker Sarah Sachs. Packet documentation and talk-page URLs were not returned and were not opened. No notebook, runnable example, or repository walk-through was shortlisted. The opened description does not print Philip at BE 10 or a gap-closing slide."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "named_benchmark": null,
+      "urls": [],
+      "locator": "scout.json hunts.benchmark; opened YouTube title and description name no benchmark",
+      "reason": "Intake records that the recording says they posted a benchmark and that it is stale on purpose, and names no public benchmark. Scout Tavily returned HTTP 432 and no URL. The opened YouTube description names no benchmark. No printed benchmark name was substituted."
+    }
+  },
+  "not_opened_printed_urls": [
+    {
+      "url": "https://www.youtube.com/@aiDotEngineer",
+      "printed_on": "captures/youtube.md Uploaded by",
+      "reason": "Printed channel URL. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://x.com/sarahmsachs",
+      "printed_on": "captures/youtube.md Description Speaker info block",
+      "reason": "Printed speaker-info URL. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/in/sarahmsachs/",
+      "printed_on": "captures/youtube.md Description Speaker info block",
+      "reason": "Printed speaker-info URL. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://i.ytimg.com/vi_webp/-I5W5QVAT8E/maxresdefault.webp",
+      "printed_on": "captures/youtube.md Thumbnail",
+      "reason": "Printed thumbnail URL. Not on the shortlist. Not opened."
+    }
+  ],
+  "not_opened_packet_urls": [
+    {
+      "url": "https://notion.com/",
+      "reason": "Packet Notion homepage lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.notion.com/blog/speed-structure-and-smarts-the-notion-ai-way",
+      "reason": "Packet Notion implementation lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta",
+      "reason": "Packet Notion agent API lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://developers.notion.com/llms.txt",
+      "reason": "Packet Notion docs lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.notion.com/releases/2026-08-14",
+      "reason": "Packet Notion release lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.notion.com/product",
+      "reason": "Packet Notion product lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.createwith.com/tool/notion/updates/notion-launches-agent-orchestration-with-external-agents-api-and-sdk",
+      "reason": "Packet agent-orchestration lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://orply.com/articles/ai-engineer/notion-s-token-town-sarah-sachs-notion-42fa6f52",
+      "reason": "Packet talk-recap lead. Printed Sarah Sachs was not equated to heard Sarah. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "reason": "Packet lethal-trifecta lead. Outside this evaluation question. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://techcrunch.com/2026/06/07/notion-restores-access-to-anthropic-after-service-disruption/?utm_source=dlvr.it&utm_medium=twitter",
+      "reason": "Packet Anthropic-access lead. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://theagenttimes.com/articles/notion-restores-anthropic-access-after-disruption-tests-mult-6a1db66b",
+      "reason": "Packet Anthropic-access lead. Not on the shortlist. Not opened."
+    }
+  ],
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. Packet URLs were not fetched.",
+    "demonstration": "The assigned YouTube watch URL was the only shortlisted demonstration URL. Packet documentation URLs were not fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "benchmark"
+  ],
+  "packet_used_as_evidence": false,
+  "note": "Fetched only the scout shortlist URL https://www.youtube.com/watch?v=-I5W5QVAT8E with MCP firecrawl_scrape. Did not search. Did not open packet URLs. Did not open printed speaker-info or channel URLs. Did not call Context7. Did not treat the YouTube auto-caption Transcript section as the storage transcript. Transcript text was not copied into this file or into the saved markdown. Repository, paper, case-study, and benchmark hunts remain insufficient. The opened title and description name Sarah Sachs and Notion. They do not print Parallel, trajectory-level evals, a posted benchmark, tool errors, Philip, BE 10, or BE10. Heard Philip at BE 10 was not equated to printed BE10 or to catalog Philips. No mission was seeded. No guide was written. Nothing was committed."
+}

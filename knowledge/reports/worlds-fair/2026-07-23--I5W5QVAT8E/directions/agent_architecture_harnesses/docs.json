@@ -1,0 +1,124 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "retrieved_at": "2026-12-23T16:38:16Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No package was named. This direction's captures named no package, library, or SDK. captures.json packages_named is []. captures.json capture_count is 0. captures.json captures is []. captures.json fetched is []. The scout shortlist is empty. orchestration.framework.named_framework is null. Intake records that the recording names no software library. Context7 was not called.",
+  "named_but_not_queried": [
+    {
+      "name": "Claude",
+      "where": "captures.json question; captures.json orchestration.tools; captures.json name_separation.heard_claude_not_equated_to_anthropic; scout.json orchestration.tools; intake/entities.json prod-claude",
+      "why": "Heard product string in the Notion document demo. The recording does not say Anthropic. No capture named Claude as a package, library, or SDK. Claude was not rewritten as Anthropic. Not queried."
+    },
+    {
+      "name": "Claude Code",
+      "where": "captures.json question; captures.json orchestration.tools; captures.json name_separation.heard_claude_not_equated_to_anthropic; scout.json orchestration.tools; intake/entities.json prod-claude-code",
+      "why": "Heard product string used as a comparison in the demo. The recording does not say Anthropic. No capture named Claude Code as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Codeex",
+      "where": "captures.json question; captures.json name_separation.heard_codeex_not_equated_to_printed_codeex_or_codex; scout.json orchestration.tools; intake/entities.json prod-codeex",
+      "why": "Heard product string in the demo. Heard Codeex was not equated to printed CodeEx or printed Codex. The recording does not say OpenAI. No capture named Codeex as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "CodeEx",
+      "where": "captures.json name_separation.heard_codeex_not_equated_to_printed_codeex_or_codex; scout.json name_separation.heard_codeex_not_equated_to_printed_codeex_or_codex; intake/entities.json prod-codeex-printed",
+      "why": "Printed packet string. Kept separate from heard Codeex. A packet spelling is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Codex",
+      "where": "captures.json name_separation.heard_codeex_not_equated_to_printed_codeex_or_codex; scout.json queries Codex Notion agent review; intake/entities.json prod-codex-printed",
+      "why": "Printed catalog string. Kept separate from heard Codeex. A scout query string is not a captured package. Not queried."
+    },
+    {
+      "name": "Decagon",
+      "where": "captures.json question; captures.json orchestration.tools; scout.json orchestration.tools; intake/entities.json o-decagon",
+      "why": "Heard demo-partner organization. Decagon is not the speaker company of this talk. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "manage agent",
+      "where": "captures.json question; captures.json name_separation.heard_manage_agent_not_rewritten_as_settled_product; captures.json orchestration.framework; scout.json orchestration.framework; intake/entities.json prod-manage-agent",
+      "why": "Heard launch string. named_framework is null. Heard manage agent was not rewritten as a settled product page. Packet agent-API URLs were not opened. No capture named a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Notion",
+      "where": "captures.json division; captures.json orchestration.printed_employer_cell; scout.json division; intake/entities.json o-notion-heard and o-notion-printed",
+      "why": "Heard and printed company string. Catalog organization cell Notion stays the company string. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "engineering teams for AI",
+      "where": "captures.json division; captures.json orchestration.heard_team_string; scout.json division",
+      "why": "Heard team string for the speaker at Notion. A division candidate is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Verscell",
+      "where": "captures.json question; captures.json name_separation.heard_verscell_not_equated_to_printed_vercel; scout.json hunts.case_study; intake/entities.json o-verscell",
+      "why": "Heard organization string for a staging-to-shipping factory case. Heard Verscell was not equated to printed Vercel. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Vercel",
+      "where": "captures.json name_separation.heard_verscell_not_equated_to_printed_vercel; scout.json queries Vercel staging to shipping software factory; intake/entities.json o-vercel-printed",
+      "why": "Printed catalog organization string. Kept separate from heard Verscell. A scout query string is not a captured package. Not queried."
+    },
+    {
+      "name": "Rejieve",
+      "where": "captures.json question; captures.json name_separation.heard_rejieve_not_rewritten; scout.json hunts.case_study; intake/entities.json p-rejieve",
+      "why": "Heard person string for an internal Notion factory view. Heard Rejieve was not rewritten. A person string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "MJ, TL",
+      "where": "captures.json question; captures.json orchestration.tools; intake/entities.json p-mj and p-tl",
+      "why": "Heard person or role strings in the demo. Person strings are not packages named by a capture. Not queried."
+    },
+    {
+      "name": "Notion agent APIs and SDK",
+      "where": "captures.json packet_leads_not_opened https://www.createwith.com/tool/notion/updates/notion-launches-agent-orchestration-with-external-agents-api-and-sdk, https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta, and https://developers.notion.com/llms.txt; captures.json name_separation.packet_notion_urls_not_evidence; scout.json packet_leads_not_returned",
+      "why": "Packet leads. Tavily did not return those URLs. They were not shortlisted and were not opened. A packet URL is not a package named by a capture. Not queried. No new library was discovered from those leads."
+    },
+    {
+      "name": "CLI, SQL",
+      "where": "intake/entities.json absent_kinds.library; intake/entities.json prod-cli",
+      "why": "Intake records CLI and SQL as heard task kinds, not as named libraries. This direction's captures did not name them as packages. Not queried."
+    },
+    {
+      "name": "MCP",
+      "where": "directions.json dropped_facets tools_protocols_integrations; intake/entities.json proto-mcp",
+      "why": "Heard protocol string in the lethal-trifecta section. Taxonomy exclusion sent protocol design elsewhere. This direction's captures did not name MCP as a package, library, or SDK. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/scout.json",
+    "directions/agent_architecture_harnesses/tavily/https-search.json"
+  ],
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "scout_shortlist_empty": true,
+  "fetched": [],
+  "note": "captures.json packages_named is [], capture_count is 0, captures is [], and fetched is empty. The scout shortlist is empty after Tavily HTTP 432. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No framework was invented. Heard Codeex was not equated to printed CodeEx or printed Codex. Heard Verscell was not equated to printed Vercel. Claude was not rewritten as Anthropic. Packet Notion agent-API and SDK URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false
+}
