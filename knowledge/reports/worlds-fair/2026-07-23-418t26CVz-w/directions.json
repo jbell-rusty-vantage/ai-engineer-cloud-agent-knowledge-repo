@@ -1,0 +1,117 @@
+{
+  "video_id": "418t26CVz-w",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "media_creative",
+    "general_purpose"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "The recording says the agentic loop uses local tool calls and device functions. Tool calling is part of the harness, not a protocol-design talk. Taxonomy exclusion sends the agent loop that uses tools to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording describes a perceive-predict-decide-act loop and a 16-unit frame budget. Workflows, queues, retries, and a durable execution runtime are not the subject."
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "The Arc AGI score and a request for honest benchmarks are closing asides. Evaluation methodology is not the subject. Taxonomy exclusion says a system talk that merely reports one score is not primarily this category."
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "reason": "Long-term memory of one person's habits is named as remaining work. Memory systems and context packing are not the subject."
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "Reinforcement learning is the contrast class: AlphaGo, AlphaZero, EfficientZero, and EfficientZero V2 change weights. The talk's subject is the agentic loop, not a post-training recipe."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "Jank when planning misses the frame window is a device-budget claim. Production tracing, quality monitors, and LLMOps are not the subject."
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "reason": "Privacy of on-device computation is named as a local-inference benefit. Prompt injection, authz, and governance controls are not the subject. Accessibility standards stay with the product-UX direction."
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording names no coding agent, IDE loop, or software-engineering product."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0; organization_match_count 0. Earlier catalog row P_uhFGH4J9Y prints Shafik Quoraishee, NYT Games, and organization cell Nyt, published_on 2025-07-05. Heard Shafiq was not equated to printed Shafik Quoraishee. Heard The New York Times was not equated to printed Nyt or printed NYT Games. NYT Games is not automatically The New York Times parent. Name the earlier catalog talk. Do not retell it. Olive Song is a different person. A shared surname is not a match.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": "not called by intake",
+    "cli": "tvly not on PATH according to intake",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Packet URLs remain leads until a scout returns them."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the platform claims in 418t26CVz-w: experimental on-device agents for mobile puzzle playability, a local agentic framework the speakers say they worked on, and any public platform, SDK, repository, or developer surface the talk depends on, keeping heard Shafiq, Joanne, The New York Times, Wordle Bot, mini crosswords, and connections separate from printed Shafik Quoraishee, Joanne Song, NYT Games, Nyt, Wordle, Mini Crossword, and Connections unless a captured page equates them?",
+      "entity_ids": [
+        "p-shafiq-heard",
+        "p-joanne-heard",
+        "p-shafik-quoraishee-printed",
+        "p-joanne-song-printed",
+        "o-nyt-heard",
+        "o-nyt-games-printed",
+        "o-nyt-cell-earlier",
+        "pr-wordle-bot-heard",
+        "c-connections-talk-last-year"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about the agent-harness claims in 418t26CVz-w: reinforcement learning that changes weights versus an agentic loop that reasons over game state with language models, in-context learning, and local tool calls; the Space Invaders perceive-predict-decide-act loop; and the mini-crossword constraint-satisfaction agent that backtracks, keeping heard Google Seema separate from SIMA unless a captured page equates them?",
+      "entity_ids": [
+        "m-alphago-heard",
+        "m-alphazero-heard",
+        "m-efficientzero-heard",
+        "m-efficientzero-v2-heard",
+        "m-google-seema-heard",
+        "pr-space-invaders-heard",
+        "pr-mini-crosswords-heard",
+        "c-space-invaders-agent",
+        "c-mini-crossword-solver"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "inference_model_systems",
+      "question": "What do opened sources establish about the on-device inference claims in 418t26CVz-w: cloud round trips versus local computation, the three device axes of space, time, and energy, a 60 Hz frame window of 16 units, jank when planning misses that window, NPUs, and a constraint graph that penalizes time overruns more than the other axes?",
+      "entity_ids": [
+        "o-nyt-heard",
+        "c-space-invaders-agent",
+        "b-arc-agi-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "multimodal_realtime_systems",
+      "question": "What do opened sources establish about the multimodal and realtime claims in 418t26CVz-w: gaze estimation, a convolutional net that can turn gaze data into agent behavior, on-device models that watch eye gaze, shaky taps, and handwriting, and planning that must finish inside a 16-unit frame at 60 Hz?",
+      "entity_ids": [
+        "c-space-invaders-agent",
+        "c-layout-auditor",
+        "m-google-seema-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "question": "What do opened sources establish about the accessibility and product claims in 418t26CVz-w: WCAG 2.2 pillars, draft WCAG 3.0 moving from binary pass or fail toward bronze, silver, and gold, input-tolerance and step-granularity dials, a keyboard focus-trap exit, and a live layout auditor that resizes controls, keeping heard mini crosswords separate from packet Mini Crossword unless a captured page equates them?",
+      "entity_ids": [
+        "s-wcag-22-heard",
+        "s-wcag-30-heard",
+        "pr-mini-crosswords-heard",
+        "c-focus-trap",
+        "c-layout-auditor",
+        "p-joanne-heard"
+      ],
+      "depends_on": []
+    }
+  ]
+}

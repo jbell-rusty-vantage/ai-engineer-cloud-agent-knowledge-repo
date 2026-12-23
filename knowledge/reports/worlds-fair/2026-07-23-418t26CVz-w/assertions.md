@@ -1,0 +1,34 @@
+# Assertions
+
+- `c1` asserted from the transcript: the first speaker never says his own name; the second speaker says Shafiq; the first speaker says Joanne.
+- `c2` asserted from catalog line 834.
+- `c3` asserted: heard and printed identity strings were kept separate.
+- `c4` asserted from the YouTube capture.
+- `c5` asserted from the talk page.
+- `c6` contested: catalog date, YouTube upload date, storage time, and the talks-page July 2nd sentence stay distinct.
+- `c7` asserted from catalog row `P_uhFGH4J9Y` and `intake/continuity.json`.
+- `c8` asserted from the intake and scout Tavily records.
+- `c9`–`c15` asserted from the transcript locators named in `claims.jsonl`.
+- `c16` asserted from the YouTube description.
+- `c17`–`c19` asserted from the talk page.
+- `c20` asserted from the Shafik Quoraishee speaker page.
+- `c21` asserted from the Joanne Song speaker page.
+- `c22` asserted from the personal site: Staff Games Engineer, and work on The New York Times Crosswords, Connections, Strands and Wordle.
+- `c23` asserted from the arXiv 2111.00210 abstract page. The abstract is existence, not the agent loop.
+- `c24` asserted from the arXiv 2403.00564 abstract page.
+- `c25` asserted from GitHub repository metadata. The commit is dated 2022-08-04, earlier than the talk.
+- `c26` asserted from the EfficientZero README at that commit.
+- `c27` asserted from the DeepMind SIMA article.
+- `c28` asserted from WCAG 2.2.
+- `c29` asserted from the WCAG 3.0 Working Draft retrieved after the talk.
+- `c30` asserted from the WCAG 3.0 explainer.
+- `c31` asserted from the ARC-AGI README.
+- `c32` asserted from Android Slow rendering.
+- `c33` asserted from the talk page slide description and the intake transcript summary.
+- `c34` asserted from LiteRT getting-started docs.
+- `c35` asserted from Context7 HTTPS. Context7 does not establish what the speaker said.
+- `c36` insufficient: no demo repository was found.
+- `c37` contested: July 2nd versus YouTube Uploaded at 2026-07-23.
+- `c38` asserted from the organization page and the transcript.
+- `c39` asserted: heard Arc AGI score was not equated to printed ARC-AGI strings.
+- `c40` asserted from the parent-pass notes.

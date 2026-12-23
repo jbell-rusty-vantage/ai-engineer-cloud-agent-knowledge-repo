@@ -1,0 +1,291 @@
+{
+  "video_id": "418t26CVz-w",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "category_code": "agent_architecture_harnesses",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T21:40:05Z",
+  "question": "What do opened sources establish about the agent-harness claims in 418t26CVz-w: reinforcement learning that changes weights versus an agentic loop that reasons over game state with language models, in-context learning, and local tool calls; the Space Invaders perceive-predict-decide-act loop; and the mini-crossword constraint-satisfaction agent that backtracks, keeping heard Google Seema separate from SIMA unless a captured page equates them?",
+  "scout_path": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "23c087279fde57a701b068d64b6b27a76d211bf58212a14ffa3cb146de698f37",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on 36 direction queries. This scout did not call HTTPS. tvly was not on PATH according to the scout. No URL was invented. Packet leads were not fetched.",
+  "scout_http_status": 432,
+  "tavily_http_status": 432,
+  "scout_query_count": 36,
+  "url_returned": false,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "new_urls_beyond_shortlist": false,
+  "packet_urls_opened": false,
+  "packet_used_as_evidence": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_mcp_connected": false,
+  "youtube_opened": false,
+  "talk_page_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "tag": null,
+  "fetched": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "page_fetched": false,
+  "packages_named": [],
+  "transcript_text_copied": false,
+  "transcript_read": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "company": "The New York Times",
+  "division": null,
+  "printed_nyt_games": "NYT Games",
+  "division_note": "Heard employer is The New York Times. Intake records that the speakers say they work at The New York Times. The recording never says NYT Games or Nyt. Heard The New York Times was not equated to printed NYT Games or to earlier catalog cell Nyt by a captured page. NYT Games is not automatically The New York Times parent. This talk is experimental on-device puzzle agents, not a description of how a large company runs agents at scale. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. The speakers are not presented as Google employees. Heard Google Seema was not equated to Google, DeepMind, or SIMA. No scout URL was available, so no captured page settled a division.",
+  "name_separation": {
+    "heard_google_seema_not_equated_to_sima": "Heard Google Seema was searched as the recording string. SIMA and Google SIMA were searched as separate strings. No scout URL was available. Heard Google Seema was not equated to SIMA. Packet concepts print Google Seema. Packet Google SIMA was not used as a heard string. No captured page equates them because no page was opened.",
+    "heard_mini_crosswords_not_equated_to_packet_mini_crossword": "Heard mini crosswords was searched as the recording string. Packet Mini Crossword was searched as a separate string. No scout URL was available. Heard mini crosswords was not equated to packet Mini Crossword. Packet NYT mini crossword adds a printed brand the recording does not say.",
+    "heard_the_new_york_times_not_equated_to_nyt_games": "Heard The New York Times was searched as the employer string. Printed NYT Games was searched as a separate string. No scout URL was available. Those strings were not equated. NYT Games is not automatically The New York Times parent.",
+    "alphago_alphazero_efficientzero_kept_as_heard_model_names": "AlphaGo, AlphaZero, EfficientZero, and EfficientZero V2 were searched as heard model names plus arxiv. Packet technologies print EfficientZero and do not print EfficientZero V2. No arXiv abs URL was returned. No arXiv abs URL was invented from memory.",
+    "packet_urls_not_evidence": "Packet URLs, including https://www.nytimes.com/, https://www.nytco.com/about-us, and https://www.nytco.com/games, were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. scout.json, intake summary, entities, continuity, directions.json, and packet leads were the extractor inputs for recording why the shortlist is empty."
+  },
+  "note": "No scout URL was available. The scout shortlist is empty after Tavily HTTP 432. This extractor fetched no URL, did not call Firecrawl, did not open packet URLs, and did not search. Strategy, framework, and tools stay separate insufficient notes. None was filled from memory or from the August packet. No framework was invented. Heard Google Seema was not equated to SIMA. Heard mini crosswords was not equated to packet Mini Crossword. Heard The New York Times was not equated to printed NYT Games. NYT Games is not automatically The New York Times parent. Packet URLs including https://www.nytimes.com/, https://www.nytco.com/about-us, and https://www.nytco.com/games were not opened. No YouTube capture was saved in this run, so none was reused. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written.",
+  "packet_leads_not_opened": [
+    "https://www.nytimes.com/",
+    "https://www.nytco.com/about-us",
+    "https://www.nytco.com/games"
+  ],
+  "already_captured_not_tavily": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "EfficientZero GitHub repository",
+      "related_queries": [
+        "EfficientZero V2 GitHub repository",
+        "AlphaZero GitHub repository",
+        "on-device agentic Space Invaders GitHub",
+        "AlphaGo GitHub repository"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; query EfficientZero GitHub repository; follow-up queries EfficientZero V2 GitHub repository, AlphaZero GitHub repository, on-device agentic Space Invaders GitHub, and AlphaGo GitHub repository; MCP tavily_search HTTP 432; urls []; shortlist empty; no scout URL was available. Intake records that the recording names no GitHub owner or repository path. Packet repository URLs were not opened.",
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. No GitHub URL was shortlisted. No README or example path was captured. No owner/repo was invented."
+    },
+    "paper": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "AlphaGo Mastering the game of Go arxiv",
+      "related_queries": [
+        "AlphaZero Mastering Chess and Shogi by Self-Play arxiv",
+        "EfficientZero Mastering Atari Games with Limited Data arxiv",
+        "EfficientZero V2 Mastering Discrete and Continuous Control arxiv",
+        "AlphaGo arxiv",
+        "AlphaZero arxiv",
+        "EfficientZero arxiv",
+        "EfficientZero V2 arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "papers": [
+        {
+          "heard_name": "AlphaGo",
+          "entity_id": "m-alphago-heard",
+          "arxiv_abs_url": null,
+          "http_status": 432
+        },
+        {
+          "heard_name": "AlphaZero",
+          "entity_id": "m-alphazero-heard",
+          "arxiv_abs_url": null,
+          "http_status": 432
+        },
+        {
+          "heard_name": "EfficientZero",
+          "entity_id": "m-efficientzero-heard",
+          "arxiv_abs_url": null,
+          "http_status": 432
+        },
+        {
+          "heard_name": "EfficientZero V2",
+          "entity_id": "m-efficientzero-v2-heard",
+          "arxiv_abs_url": null,
+          "http_status": 432
+        }
+      ],
+      "locator": "scout.json hunts.paper; query AlphaGo Mastering the game of Go arxiv; follow-up queries AlphaZero, EfficientZero, and EfficientZero V2 arxiv titles and bare arxiv queries; MCP tavily_search HTTP 432; arxiv_abs_url null; no scout URL was available. No arXiv MCP tool is connected. No abstract page was fetched. No PDF was saved. Intake records that the recording names no paper and no arXiv id.",
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. No arXiv abs URL was invented from memory."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "The New York Times experimental on-device puzzle agents",
+      "related_queries": [
+        "Agentic Space Invaders The New York Times",
+        "mini crosswords constraint satisfaction The New York Times",
+        "NYT Games on-device agents"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; query The New York Times experimental on-device puzzle agents; follow-up queries Agentic Space Invaders The New York Times and mini crosswords constraint satisfaction The New York Times; printed NYT Games on-device agents kept separate; MCP tavily_search HTTP 432; urls []; no scout URL was available. Packet case-study URLs were not opened. Heard The New York Times was not equated to printed NYT Games.",
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. No named deployment, customer, or internal-system page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "agentic Space Invaders perceive predict decide act",
+      "related_queries": [
+        "mini crosswords constraint satisfaction agent backtracking",
+        "418t26CVz-w",
+        "Local Agentic Theory For Mobile Games",
+        "Space Invaders on-device agent demonstration",
+        "mini crosswords satisfaction graph backtracks demonstration"
+      ],
+      "http_status": 432,
+      "tavily_urls": [],
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; query agentic Space Invaders perceive predict decide act; follow-up queries mini crosswords constraint satisfaction agent backtracking, 418t26CVz-w, Local Agentic Theory For Mobile Games, Space Invaders on-device agent demonstration, and mini crosswords satisfaction graph backtracks demonstration; MCP tavily_search HTTP 432; urls []; no YouTube capture was saved in this run; the YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added. Heard mini crosswords was not equated to packet Mini Crossword.",
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. No demonstration page was captured."
+    }
+  },
+  "orchestration": {
+    "required": false,
+    "required_reason": "Agent orchestration at scale is required only if the talk describes how a large company runs agents. Intake records experimental on-device puzzle agents. The recording does not describe company-scale agent operations. Strategy, framework, and tools were still hunted. NYT Games is not automatically The New York Times parent.",
+    "company": "The New York Times",
+    "division": null,
+    "printed_nyt_games_not_spoken": "NYT Games",
+    "division_note": "Heard employer is The New York Times. The recording never says NYT Games. Printed NYT Games stays a separate string. Strategy, framework, and tools stay separate hunts. No scout URL was available for any of the three. Strategy, framework, and tools remain uncaptured. None was filled from memory or from the August packet.",
+    "strategy": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "The New York Times on-device agent strategy",
+      "related_queries": [
+        "reinforcement learning changes weights versus agentic loop language models in-context learning local tool calls"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "39190241abaeabd0ba596650bd5b45c3566b8d7823ead1401f2a94ea32542bc9",
+      "claim_ids": ["c5"],
+      "locator": "scout.json orchestration.strategy; query The New York Times on-device agent strategy; follow-up query reinforcement learning changes weights versus agentic loop language models in-context learning local tool calls; MCP tavily_search HTTP 432; urls []; no scout URL was available. Strategy remains uncaptured. Separate note captures/strategy.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "local agentic framework mobile games on-device",
+      "related_queries": [
+        "The New York Times local agentic framework",
+        "Google Seema agentic framework",
+        "NYT Games local agentic framework"
+      ],
+      "http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "bdf45b71929f72174507537498764b18dcd31fa5a4cec51bb3f0338feed3aa5c",
+      "claim_ids": ["c6"],
+      "locator": "scout.json orchestration.framework; query local agentic framework mobile games on-device; follow-up queries The New York Times local agentic framework, Google Seema agentic framework, and NYT Games local agentic framework; MCP tavily_search HTTP 432; named_framework null; urls []; no scout URL was available. Framework remains uncaptured. No framework was invented. Heard Google Seema was not equated to SIMA. Separate note captures/framework.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. No named public framework was returned. No framework name was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "agentic loop local tool calls device functions game state",
+      "related_queries": [
+        "The New York Times on-device agent local tool calls"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "7702dd612fa902298f4ac912d7ee5273797cd504b8fb34f0ce1e19cb74877923",
+      "claim_ids": ["c7"],
+      "locator": "scout.json orchestration.tools; query agentic loop local tool calls device functions game state; follow-up query The New York Times on-device agent local tool calls; MCP tavily_search HTTP 432; urls []; no scout URL was available. Tools remain uncaptured. Separate note captures/tools.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. No tools page was returned."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "Strategy, framework, and tools remain uncaptured. No missing orchestration piece was invented.",
+    "packet_urls": "Packet nytimes.com and nytco.com URLs were not on the shortlist. They were not fetched."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_called_by_this_scout": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "query_count": 36,
+    "url_returned": false,
+    "firecrawl_called": false
+  },
+  "captures": [
+    {
+      "path": "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "82d441784e103e27adf1272b3441d5ab5d2df9201c89a514bdd8f2823abbbfb5",
+      "locator": "scout.json shortlist is empty; every query urls_returned is empty; HTTP 432"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "url": null,
+      "piece": "strategy",
+      "tool": "direct",
+      "sha256": "39190241abaeabd0ba596650bd5b45c3566b8d7823ead1401f2a94ea32542bc9",
+      "locator": "strategy.md; scout.json orchestration.strategy; no scout URL was available; public strategy source insufficient"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "url": null,
+      "piece": "framework",
+      "tool": "direct",
+      "sha256": "bdf45b71929f72174507537498764b18dcd31fa5a4cec51bb3f0338feed3aa5c",
+      "locator": "framework.md; scout.json orchestration.framework; named_framework null; no scout URL was available; public framework source insufficient; heard Google Seema not equated to SIMA"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "url": null,
+      "piece": "tools",
+      "tool": "direct",
+      "sha256": "7702dd612fa902298f4ac912d7ee5273797cd504b8fb34f0ce1e19cb74877923",
+      "locator": "tools.md; scout.json orchestration.tools; no scout URL was available; public tools source insufficient"
+    }
+  ]
+}

@@ -1,0 +1,501 @@
+{
+  "video_id": "418t26CVz-w",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened sources establish about the agent-harness claims in 418t26CVz-w: reinforcement learning that changes weights versus an agentic loop that reasons over game state with language models, in-context learning, and local tool calls; the Space Invaders perceive-predict-decide-act loop; and the mini-crossword constraint-satisfaction agent that backtracks, keeping heard Google Seema separate from SIMA unless a captured page equates them?",
+  "entity_ids": [
+    "m-alphago-heard",
+    "m-alphazero-heard",
+    "m-efficientzero-heard",
+    "m-efficientzero-v2-heard",
+    "m-google-seema-heard",
+    "pr-space-invaders-heard",
+    "pr-mini-crosswords-heard",
+    "c-space-invaders-agent",
+    "c-mini-crossword-solver"
+  ],
+  "company": "The New York Times",
+  "division": null,
+  "division_note": "Heard employer is The New York Times. Intake records that the speakers say they work at The New York Times. The recording never says NYT Games or Nyt. Heard The New York Times was not equated to printed NYT Games or to earlier catalog cell Nyt by a returned page. NYT Games is not automatically The New York Times parent. This talk is experimental on-device puzzle agents, not a description of how a large company runs agents at scale. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. The speakers are not presented as Google employees. Heard Google Seema was not equated to Google, DeepMind, or SIMA. No Tavily URL returned, so no searched page settled a division.",
+  "name_separation": {
+    "heard_google_seema_not_equated_to_sima": "Heard Google Seema was searched as the recording string. SIMA and Google SIMA were searched as separate strings. No Tavily URL returned. Heard Google Seema was not equated to SIMA. Packet concepts print Google Seema. Packet Google SIMA was not used as a heard string.",
+    "heard_mini_crosswords_not_equated_to_packet_mini_crossword": "Heard mini crosswords was searched as the recording string. Packet Mini Crossword was searched as a separate string. No Tavily URL returned. Heard mini crosswords was not equated to packet Mini Crossword. Packet NYT mini crossword adds a printed brand the recording does not say.",
+    "heard_the_new_york_times_not_equated_to_nyt_games": "Heard The New York Times was searched as the employer string. Printed NYT Games was searched as a separate string. No Tavily URL returned. Those strings were not equated. NYT Games is not automatically The New York Times parent.",
+    "alphago_alphazero_efficientzero_kept_as_heard_model_names": "AlphaGo, AlphaZero, EfficientZero, and EfficientZero V2 were searched as heard model names plus arxiv. Packet technologies print EfficientZero and do not print EfficientZero V2. No Tavily URL returned. No arXiv abs URL was invented from memory.",
+    "packet_urls_not_evidence": "Packet URLs, including https://www.nytimes.com/, https://www.nytco.com/about-us, and https://www.nytco.com/games, were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. Intake summary, entities, continuity, directions.json, packet, and catalog were the scout inputs."
+  },
+  "queries": [
+    {
+      "query": "AlphaGo Mastering the game of Go arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for heard AlphaGo. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. HTTP 432, plan usage limit, no URL. No arXiv abs URL was invented."
+    },
+    {
+      "query": "AlphaZero Mastering Chess and Shogi by Self-Play arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for heard AlphaZero. No arXiv abs URL returned."
+    },
+    {
+      "query": "EfficientZero Mastering Atari Games with Limited Data arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for heard EfficientZero. Packet technologies print EfficientZero. No arXiv abs URL returned."
+    },
+    {
+      "query": "EfficientZero V2 Mastering Discrete and Continuous Control arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for heard EfficientZero V2. Packet technologies print only EfficientZero. No arXiv abs URL returned."
+    },
+    {
+      "query": "Google Seema",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_heard_google_seema",
+      "note": "Heard Google Seema. SIMA was not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "Google SIMA",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_or_alternate_sima_separate",
+      "note": "SIMA searched as a separate string. Heard Google Seema was not equated to SIMA. No captured page equates them because no URL returned."
+    },
+    {
+      "query": "agentic Space Invaders perceive predict decide act",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for entity c-space-invaders-agent and the heard perceive-predict-decide-act loop."
+    },
+    {
+      "query": "mini crosswords constraint satisfaction agent backtracking",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for heard mini crosswords and entity c-mini-crossword-solver. Packet Mini Crossword was not substituted."
+    },
+    {
+      "query": "Mini Crossword constraint satisfaction agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "packet_mini_crossword_separate",
+      "note": "Packet Mini Crossword searched as a separate string. Heard mini crosswords was not equated to packet Mini Crossword."
+    },
+    {
+      "query": "reinforcement learning changes weights versus agentic loop language models in-context learning local tool calls",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for the heard contrast: reinforcement learning that changes weights versus an agentic loop with language models, in-context learning, and local tool calls."
+    },
+    {
+      "query": "418t26CVz-w",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk video id hunt. The YouTube watch URL was not returned by Tavily and was not added."
+    },
+    {
+      "query": "Local Agentic Theory For Mobile Games",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Printed catalog title hunt. Catalog title is a printed string. No talk-page URL returned."
+    },
+    {
+      "query": "EfficientZero GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard EfficientZero. Intake records that the recording names no GitHub owner or repository path. No repository URL invented."
+    },
+    {
+      "query": "EfficientZero V2 GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard EfficientZero V2. No repository URL returned."
+    },
+    {
+      "query": "AlphaZero GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard AlphaZero. No repository URL returned."
+    },
+    {
+      "query": "on-device agentic Space Invaders GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for the spoken Space Invaders demonstration. Intake records that no repository is named."
+    },
+    {
+      "query": "The New York Times experimental on-device puzzle agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt using heard The New York Times. Printed NYT Games was not substituted."
+    },
+    {
+      "query": "NYT Games on-device agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_nyt_games_separate",
+      "note": "Printed packet and earlier-catalog-title string NYT Games. Kept separate from heard The New York Times. NYT Games is not automatically The New York Times parent."
+    },
+    {
+      "query": "local agentic framework mobile games on-device",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for the heard local agentic framework. Intake records that the recording names a local agentic framework they worked on and names no installable library."
+    },
+    {
+      "query": "The New York Times on-device agent strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for heard The New York Times. This talk is experimental on-device puzzle agents. Printed NYT Games was not substituted."
+    },
+    {
+      "query": "The New York Times local agentic framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt pairing heard The New York Times with the heard local agentic framework."
+    },
+    {
+      "query": "agentic loop local tool calls device functions game state",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for the heard local tool calls and device functions in the agentic loop."
+    },
+    {
+      "query": "Space Invaders on-device agent demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for heard Space Invaders as the on-device agent showcase."
+    },
+    {
+      "query": "mini crosswords satisfaction graph backtracks demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for the heard satisfaction graph and backtracking. Packet Mini Crossword was not substituted."
+    },
+    {
+      "query": "AlphaGo arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Follow-up paper hunt for heard AlphaGo without a domain filter. No arXiv abs URL returned."
+    },
+    {
+      "query": "AlphaZero arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Follow-up paper hunt for heard AlphaZero without a domain filter. No arXiv abs URL returned."
+    },
+    {
+      "query": "EfficientZero arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Follow-up paper hunt for heard EfficientZero without a domain filter. No arXiv abs URL returned."
+    },
+    {
+      "query": "EfficientZero V2 arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Follow-up paper hunt for heard EfficientZero V2 without a domain filter. No arXiv abs URL returned."
+    },
+    {
+      "query": "AlphaGo GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard AlphaGo. No repository URL returned."
+    },
+    {
+      "query": "Space Invaders",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_pr-space-invaders-heard",
+      "note": "Heard Space Invaders product hunt. No product URL returned."
+    },
+    {
+      "query": "Google Seema agentic framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for heard Google Seema as a generalist model or agentic framework under consideration. SIMA was not substituted."
+    },
+    {
+      "query": "NYT Games local agentic framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_nyt_games_separate",
+      "note": "Printed NYT Games framework hunt. Kept separate from heard The New York Times."
+    },
+    {
+      "query": "The New York Times on-device agent local tool calls",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt pairing heard The New York Times with heard local tool calls."
+    },
+    {
+      "query": "Agentic Space Invaders The New York Times",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for entity c-space-invaders-agent with heard The New York Times."
+    },
+    {
+      "query": "mini crosswords constraint satisfaction The New York Times",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for entity c-mini-crossword-solver. Heard mini crosswords was kept. Packet Mini Crossword was not substituted."
+    },
+    {
+      "query": "Mini Crossword",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "packet_mini_crossword_separate",
+      "note": "Packet Mini Crossword product string. Kept separate from heard mini crosswords."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 36,
+    "mcp_calls": 36,
+    "https_calls": 0,
+    "total_tavily_calls": 36
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "already_captured_not_tavily": [],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://www.nytimes.com/",
+      "reason": "Packet homepage lead for printed The New York Times. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.nytco.com/about-us",
+      "reason": "Packet about-page lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.nytco.com/games",
+      "reason": "Packet games-page lead for printed NYT Games. The recording never says NYT Games. NYT Games is not automatically The New York Times parent. Tavily did not return this URL. Not shortlisted. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "EfficientZero GitHub repository",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Follow-up queries EfficientZero V2 GitHub repository, AlphaZero GitHub repository, on-device agentic Space Invaders GitHub, and AlphaGo GitHub repository also returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository path. No repository was filled from memory."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "AlphaGo Mastering the game of Go arxiv",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "papers": [
+        {
+          "heard_name": "AlphaGo",
+          "entity_id": "m-alphago-heard",
+          "query": "AlphaGo Mastering the game of Go arxiv",
+          "follow_up_query": "AlphaGo arxiv",
+          "arxiv_abs_url": null,
+          "http_status": 432
+        },
+        {
+          "heard_name": "AlphaZero",
+          "entity_id": "m-alphazero-heard",
+          "query": "AlphaZero Mastering Chess and Shogi by Self-Play arxiv",
+          "follow_up_query": "AlphaZero arxiv",
+          "arxiv_abs_url": null,
+          "http_status": 432
+        },
+        {
+          "heard_name": "EfficientZero",
+          "entity_id": "m-efficientzero-heard",
+          "query": "EfficientZero Mastering Atari Games with Limited Data arxiv",
+          "follow_up_query": "EfficientZero arxiv",
+          "arxiv_abs_url": null,
+          "http_status": 432
+        },
+        {
+          "heard_name": "EfficientZero V2",
+          "entity_id": "m-efficientzero-v2-heard",
+          "query": "EfficientZero V2 Mastering Discrete and Continuous Control arxiv",
+          "follow_up_query": "EfficientZero V2 arxiv",
+          "arxiv_abs_url": null,
+          "http_status": 432
+        }
+      ],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL for AlphaGo, AlphaZero, EfficientZero, or EfficientZero V2. Follow-up queries AlphaGo arxiv, AlphaZero arxiv, EfficientZero arxiv, and EfficientZero V2 arxiv also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. No arXiv abs URL was invented from memory."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "The New York Times experimental on-device puzzle agents",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up queries Agentic Space Invaders The New York Times and mini crosswords constraint satisfaction The New York Times also returned HTTP 432 and no URL. Printed NYT Games was searched separately and was not equated to heard The New York Times. Packet case-study URLs were not opened and were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "agentic Space Invaders perceive predict decide act",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up queries mini crosswords constraint satisfaction agent backtracking, 418t26CVz-w, Local Agentic Theory For Mobile Games, Space Invaders on-device agent demonstration, and mini crosswords satisfaction graph backtracks demonstration also returned HTTP 432. Heard mini crosswords was not equated to packet Mini Crossword. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "required": false,
+    "required_reason": "Agent orchestration at scale is required only if the talk describes how a large company runs agents. Intake records experimental on-device puzzle agents. The recording does not describe company-scale agent operations. Strategy, framework, and tools were still hunted. NYT Games is not automatically The New York Times parent.",
+    "company": "The New York Times",
+    "division": null,
+    "printed_nyt_games_not_spoken": "NYT Games",
+    "division_note": "Heard employer is The New York Times. The recording never says NYT Games. Printed NYT Games stays a separate string. No source was returned for strategy, framework, or tools.",
+    "strategy": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "The New York Times on-device agent strategy",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Follow-up query reinforcement learning changes weights versus agentic loop language models in-context learning local tool calls also returned HTTP 432. Intake records the heard contrast between weight-changing reinforcement learning and an agentic loop. No Tavily page confirmed that strategy. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "local agentic framework mobile games on-device",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up queries The New York Times local agentic framework, Google Seema agentic framework, and NYT Games local agentic framework also returned HTTP 432. Intake records a local agentic framework they worked on and heard Google Seema as a model under consideration. Heard Google Seema was not equated to SIMA. Printed NYT Games was not treated as the heard employer. No named public framework was returned. No framework name was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "agentic loop local tool calls device functions game state",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up query The New York Times on-device agent local tool calls also returned HTTP 432. Intake records local tool calls and device functions as part of the heard agentic loop. No Tavily page listed the tools. The tools piece was not filled from memory."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 36,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "mcp_documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "https_note": "This scout attempted Tavily through MCP tavily_search only. Intake already recorded MCP HTTP 432. The skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit, so HTTPS was not called.",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit, detail This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. tvly was not on PATH and was not installed. HTTPS was not called. The key was not printed. No Tavily URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Heard Google Seema was not equated to SIMA. Heard mini crosswords was not equated to packet Mini Crossword. Heard The New York Times was not equated to printed NYT Games. No arXiv abs URL was invented. Firecrawl was not called. No snippets were written. No page was opened. The transcript was not read."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  },
+  "hunts_happened": {
+    "repository": true,
+    "paper": true,
+    "case_study": true,
+    "demonstration": true,
+    "strategy": true,
+    "framework": true,
+    "tools": true,
+    "alphago_arxiv": true,
+    "alphazero_arxiv": true,
+    "efficientzero_arxiv": true,
+    "efficientzero_v2_arxiv": true,
+    "google_seema_kept_separate_from_sima": true,
+    "mini_crosswords_kept_separate_from_mini_crossword": true
+  },
+  "stopped": true,
+  "stopped_reason": "Tavily MCP returned HTTP 432 and no URL on every query. The CLI was not installed. HTTPS was not called. The shortlist is empty. The scout stopped."
+}

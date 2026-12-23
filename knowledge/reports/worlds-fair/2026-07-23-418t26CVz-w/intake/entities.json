@@ -1,0 +1,281 @@
+{
+  "video_id": "418t26CVz-w",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Shafik Quoraishee New York Times",
+      "Joanne Song New York Times Games",
+      "Local Agentic Theory For Mobile Games Shafik Quoraishee Joanne Song"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the identity queries. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "library": "The recording names no software library or package. Finite state machines, reinforcement learning, in-context learning, constraint satisfaction, backtracking, and convolutional gaze estimation are heard as techniques, not as named libraries.",
+    "repository": "The recording names no GitHub owner, repository path, or unnamed repo. Last year's connections talk is said to be on YouTube. No repository is named.",
+    "paper": "The recording names no paper and no arXiv id."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-shafiq-heard",
+      "kind": "person",
+      "name": "Shafiq",
+      "recording_form": "Shafiq",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker never says his own name. The second speaker later says Shafiq. The recording never says Shafik or Quoraishee. Heard Shafiq was not equated to printed Shafik Quoraishee by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-joanne-heard",
+      "kind": "person",
+      "name": "Joanne",
+      "recording_form": "Joanne",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker hands the second half to Joanne. The recording never says Song. Heard Joanne was not equated to printed Joanne Song by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-shafik-quoraishee-printed",
+      "kind": "person",
+      "name": "Shafik Quoraishee",
+      "recording_form": null,
+      "packet_form": "Shafik Quoraishee",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Shafik Quoraishee. The recording says Shafiq and never says Quoraishee. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-joanne-song-printed",
+      "kind": "person",
+      "name": "Joanne Song",
+      "recording_form": null,
+      "packet_form": "Joanne Song",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Joanne Song. The recording says Joanne and never says Song. No opened page attaches a person URL. Olive Song is a different person. A shared surname is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-nyt-heard",
+      "kind": "organization",
+      "name": "The New York Times",
+      "recording_form": "The New York Times",
+      "packet_form": "The New York Times",
+      "canonical_url": null,
+      "resolution": "Unresolved heard employer. The speakers say they work at The New York Times. Heard The New York Times matches the catalog organization cell and the packet featured name as a spelling. Packet NYT Games was not spoken. Heard The New York Times was not equated to printed NYT Games or to earlier catalog cell Nyt by an opened page. This is the company the talk is about. Packet homepage https://www.nytimes.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-nyt-games-printed",
+      "kind": "organization",
+      "name": "NYT Games",
+      "recording_form": null,
+      "packet_form": "NYT Games",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet and earlier-catalog-title string. The August packet says the speakers are from NYT Games. Earlier catalog title P_uhFGH4J9Y prints NYT Games. The recording never says NYT Games. NYT Games is not automatically The New York Times parent. Packet URL https://www.nytco.com/games was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-nyt-cell-earlier",
+      "kind": "organization",
+      "name": "Nyt",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell on earlier row P_uhFGH4J9Y. This recording never says Nyt. Printed Nyt was not equated to heard or printed The New York Times, or to printed NYT Games, by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-google-heard",
+      "kind": "organization",
+      "name": "Google",
+      "recording_form": "Google Seema",
+      "packet_form": "Google Seema",
+      "canonical_url": null,
+      "resolution": "Unresolved heard organization token inside the model or framework name Google Seema. The speakers are not presented as Google employees. Heard Google Seema was not equated to Google DeepMind, SIMA, or a settled product page. DeepMind is not Google. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-alphago-heard",
+      "kind": "model",
+      "name": "AlphaGo",
+      "recording_form": "AlphaGo",
+      "packet_form": "AlphaGo",
+      "canonical_url": null,
+      "resolution": "Unresolved heard model name in the reinforcement-learning history. The speaker groups AlphaGo, AlphaZero, and the Alpha series. No opened page attaches a model URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-alphazero-heard",
+      "kind": "model",
+      "name": "AlphaZero",
+      "recording_form": "AlphaZero",
+      "packet_form": "AlphaZero",
+      "canonical_url": null,
+      "resolution": "Unresolved heard model name in the reinforcement-learning history. No opened page attaches a model URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-efficientzero-heard",
+      "kind": "model",
+      "name": "EfficientZero",
+      "recording_form": "EfficientZero",
+      "packet_form": "EfficientZero",
+      "canonical_url": null,
+      "resolution": "Unresolved heard model. The speaker calls EfficientZero and EfficientZero V2 sample-efficient reinforcement-learning models. Packet technologies print EfficientZero. No opened page attaches a model or paper URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-efficientzero-v2-heard",
+      "kind": "model",
+      "name": "EfficientZero V2",
+      "recording_form": "EfficientZero V2",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model. Named with EfficientZero as a sample-efficient reinforcement-learning model. Packet technologies print only EfficientZero. No opened page attaches a model or paper URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-google-seema-heard",
+      "kind": "model",
+      "name": "Google Seema",
+      "recording_form": "Google Seema",
+      "packet_form": "Google Seema",
+      "canonical_url": null,
+      "resolution": "Unresolved heard generalist model or agentic framework. The first speaker names Google Seema among models under consideration. Heard Google Seema was not equated to SIMA or to a settled Google product page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-wordle-bot-heard",
+      "kind": "product",
+      "name": "Wordle Bot",
+      "recording_form": "Wordle Bot",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The first speaker says Wordle Bot is not an AI feature. Packet organizations print Wordle, not Wordle Bot. Heard Wordle Bot was not equated to packet Wordle. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-wordle-packet",
+      "kind": "product",
+      "name": "Wordle",
+      "recording_form": null,
+      "packet_form": "Wordle",
+      "canonical_url": null,
+      "resolution": "Unresolved packet lead. The recording says Wordle Bot and never says Wordle as a standalone game name. Packet Wordle was not equated to heard Wordle Bot. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-pac-man-heard",
+      "kind": "product",
+      "name": "Pac-Man",
+      "recording_form": "Pac-Man",
+      "packet_form": "Pac-Man",
+      "canonical_url": null,
+      "resolution": "Unresolved heard game used as a finite-state-machine history example. No opened page attaches a product URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-space-invaders-heard",
+      "kind": "product",
+      "name": "Space Invaders",
+      "recording_form": "Space Invaders",
+      "packet_form": "Space Invaders",
+      "canonical_url": null,
+      "resolution": "Unresolved heard game used for the on-device agent demonstration. No opened page attaches a product URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-mini-crosswords-heard",
+      "kind": "product",
+      "name": "mini crosswords",
+      "recording_form": "mini crosswords",
+      "packet_form": "Mini Crossword",
+      "canonical_url": null,
+      "resolution": "Unresolved heard puzzle name. The first speaker shows a constraint-satisfaction agent for the mini crosswords. The second speaker uses a mobile crossword as an accessibility example. Heard mini crosswords was not equated to packet Mini Crossword. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-connections-heard",
+      "kind": "product",
+      "name": "connections",
+      "recording_form": "connections",
+      "packet_form": "Connections",
+      "canonical_url": null,
+      "resolution": "Unresolved heard puzzle name. The first speaker points to last year's World Fair talk on connections. Heard connections was not equated to packet Connections or to earlier catalog title New York Times' Connections. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-games-app-packet",
+      "kind": "product",
+      "name": "Games app",
+      "recording_form": null,
+      "packet_form": "Games app",
+      "canonical_url": null,
+      "resolution": "Unresolved packet lead. The recording never says Games app. Packet URL https://www.nytco.com/games was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "s-wcag-22-heard",
+      "kind": "protocol",
+      "name": "WCAG 2.2",
+      "recording_form": "WCAG 2.2",
+      "packet_form": "WCAG 2.2",
+      "canonical_url": null,
+      "resolution": "Unresolved heard accessibility standard. The second speaker grounds the design in WCAG 2.2 and names perceivable, operable, understandable, and robust. The recording never says W3C. No opened page attaches a standard URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "s-wcag-30-heard",
+      "kind": "protocol",
+      "name": "WCAG 3.0",
+      "recording_form": "WCAG 3.0",
+      "packet_form": "WCAG 3.0 graded scoring",
+      "canonical_url": null,
+      "resolution": "Unresolved heard accessibility standard. The second speaker says WCAG 3.0 is still in draft and is moving from binary pass or fail to bronze, silver, and gold. No opened page attaches a standard URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-arc-agi-heard",
+      "kind": "benchmark",
+      "name": "Arc AGI score",
+      "recording_form": "Arc AGI score",
+      "packet_form": "Arc AGI score",
+      "canonical_url": null,
+      "resolution": "Unresolved heard benchmark. The first speaker says they need to consider the Arc AGI score because base model intelligence is not yet enough for the hardest future game decisions. Heard Arc AGI score was not equated to ARC-AGI, ARC-AGI-3, or catalog row 3XmFPwjG8pg. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-space-invaders-agent",
+      "kind": "case_study",
+      "name": "Agentic Space Invaders",
+      "recording_form": "agentic version of Space Invaders; perceive, predict, decide, act",
+      "packet_form": "on-device agentic Space Invaders player",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The first speaker shows an agentic Space Invaders built on a local agentic framework they worked on. No repository or product URL is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-mini-crossword-solver",
+      "kind": "case_study",
+      "name": "Mini-crossword constraint-satisfaction agent",
+      "recording_form": "constraint satisfaction agent; mini crosswords; satisfaction graph; backtracks",
+      "packet_form": "constraint satisfaction agent solving the NYT mini crossword",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The first speaker shows an agent that fills the mini crosswords with a satisfaction graph and backtracking. Packet NYT mini crossword adds a printed brand the recording does not say. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-focus-trap",
+      "kind": "case_study",
+      "name": "Broken dialogue focus trap",
+      "recording_form": "broken dialogue; keyboard trap; focus path; exit route",
+      "packet_form": "agent detecting a broken dialogue keyboard trap",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The second speaker simulates a broken dialogue that traps keyboard or switch users, and says the agent can flag the loop and inject an exit on the device. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-layout-auditor",
+      "kind": "case_study",
+      "name": "Live layout auditor",
+      "recording_form": "live layout auditor; dynamically resizes the controls",
+      "packet_form": "live layout auditor that dynamically resizes controls",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The second speaker says the agent measures the interface, catches violations, and resizes controls for limited dexterity. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-connections-talk-last-year",
+      "kind": "case_study",
+      "name": "Last year's connections talk",
+      "recording_form": "last year's World Fair talk that I did on connections",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken reference. The first speaker says last year's connections talk is on YouTube and covers a solver, including reinforcement-learning solvers. He names no video id. Heard connections was not equated to earlier catalog row P_uhFGH4J9Y by an opened page. Tavily returned HTTP 432."
+    }
+  ]
+}

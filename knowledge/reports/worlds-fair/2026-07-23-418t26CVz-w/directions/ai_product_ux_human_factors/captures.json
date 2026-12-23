@@ -1,0 +1,224 @@
+{
+  "video_id": "418t26CVz-w",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "category_code": "ai_product_ux_human_factors",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T21:40:00Z",
+  "question": "What do opened sources establish about the accessibility and product claims in 418t26CVz-w: WCAG 2.2 pillars, draft WCAG 3.0 moving from binary pass or fail toward bronze, silver, and gold, input-tolerance and step-granularity dials, a keyboard focus-trap exit, and a live layout auditor that resizes controls, keeping heard mini crosswords separate from packet Mini Crossword unless a captured page equates them?",
+  "entity_ids": [
+    "s-wcag-22-heard",
+    "s-wcag-30-heard",
+    "pr-mini-crosswords-heard",
+    "c-focus-trap",
+    "c-layout-auditor",
+    "p-joanne-heard"
+  ],
+  "scout_path": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/ai_product_ux_human_factors/scout.json",
+  "scout_sha256": "0e97b870bd29eceb1b629ee2012b1fd5290aa60c7dce702ed35ac85225d7b2d9",
+  "https_response_path": null,
+  "https_response_sha256": null,
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 25 direction queries. HTTPS search was not called by this scout. No URL was invented. Guessed W3C URLs were not added. Packet leads were not fetched.",
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 25,
+  "scout_sent_query_count": 25,
+  "url_returned": false,
+  "url_fetched": false,
+  "page_fetched": false,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "guessed_w3c_urls_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "locators": [],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": false,
+  "captures_dir": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/ai_product_ux_human_factors/captures/",
+  "division": "Heard employer The New York Times",
+  "division_note": "The speakers say they work at The New York Times. The recording never says NYT Games. Heard The New York Times was not equated to printed NYT Games or to earlier catalog cell Nyt. NYT Games is not automatically The New York Times parent. The talk uses the parent name The New York Times as the employer string and never names a Games division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "heard_joanne_not_equated_to_printed_joanne_song": "Heard Joanne and printed Joanne Song stay separate. The recording says Joanne and never says Song. No scout URL was available, so no captured page equated them.",
+    "heard_mini_crosswords_not_equated_to_packet_mini_crossword": "Heard mini crosswords and packet Mini Crossword stay separate. Those strings were searched as separate queries. No scout URL was available, so no captured page equated them.",
+    "heard_wcag_22_not_given_a_w3c_url": "Heard WCAG 2.2 was not given a W3C URL. The recording never says W3C. No Tavily result arrived. Guessed W3C URLs were not added.",
+    "heard_wcag_30_not_given_a_w3c_url": "Heard WCAG 3.0 bronze, silver, and gold was not given a W3C URL. No Tavily result arrived. Guessed W3C URLs were not added.",
+    "packet_urls_are_leads": "Packet URLs were leads only. Tavily returned no URL, so those strings were not shortlisted as Tavily results and were not opened.",
+    "olive_song_is_a_different_person": "Olive Song is a different person. A shared surname is not a match. No scout URL was available.",
+    "division": "Heard employer is The New York Times. NYT Games is not automatically The New York Times parent. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No searched page settled a division."
+  },
+  "packet_leads_not_opened": [
+    "https://www.nytimes.com/",
+    "https://www.nytco.com/about-us",
+    "https://www.nytco.com/games"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.nytimes.com/",
+      "reason": "Unconfirmed packet lead. Scout listed packet URLs as leads only. Tavily did not return this URL. shortlisted false. Packet leads are not scout-returned URLs. Not fetched."
+    },
+    {
+      "url": "https://www.nytco.com/about-us",
+      "reason": "Unconfirmed packet lead. Scout did not shortlist this URL. Not invented as a shortlist URL. Not opened."
+    },
+    {
+      "url": "https://www.nytco.com/games",
+      "reason": "Unconfirmed packet lead for printed NYT Games. The recording never says NYT Games. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=418t26CVz-w",
+      "reason": "Scout did not shortlist this URL. YouTube was not fetched. Not invented as a shortlist URL."
+    }
+  ],
+  "guessed_urls_not_added": "No W3C WCAG 2.2 or WCAG 3.0 URL was guessed or added. The scout recorded that heard WCAG 2.2 and heard WCAG 3.0 were not given a W3C URL. This extractor did not invent those URLs.",
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "WCAG 2.2 WCAG 3.0 accessibility github repository",
+        "keyboard focus trap accessibility github demonstration",
+        "layout auditor resize controls accessibility github"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunt repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "MCP tavily_search returned HTTP 432 and no URLs. Companion repository queries for a keyboard focus-trap demonstration and a layout auditor also returned HTTP 432. No GitHub repository URL was returned. No README, commit, tag, or example path was captured. Intake recorded that the recording names no GitHub owner or repository path."
+    },
+    "paper": {
+      "status": "insufficient",
+      "paper_hunt": "not_found",
+      "queries": [
+        "WCAG 3.0 arxiv.org bronze silver gold",
+        "WCAG 2.2 arxiv.org accessibility guidelines"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunt paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. MCP tavily_search for WCAG 3.0 arxiv.org and WCAG 2.2 arxiv.org both returned HTTP 432 and no URLs. No arXiv abstract URL was returned. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "mobile crossword accessibility case study tiny grid cells timers",
+        "mini crosswords accessibility WCAG mobile",
+        "Mini Crossword NYT Games accessibility"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "MCP tavily_search returned HTTP 432 and no URLs. Heard mini crosswords and packet Mini Crossword were searched as separate queries. Neither query returned a case-study URL. The two product strings were not equated. No named deployment, customer, or internal-system page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Local Agentic Theory For Mobile Games accessibility layout auditor focus trap",
+        "418t26CVz-w Local Agentic Theory For Mobile Games WCAG",
+        "keyboard focus trap exit route WCAG dialogue",
+        "live layout auditor dynamically resizes controls accessibility",
+        "AI Engineer World's Fair Local Agentic Theory For Mobile Games Joanne accessibility"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "MCP tavily_search returned HTTP 432 and no URLs. Talk-id, World's Fair, focus-trap, and layout-auditor demonstration queries also returned HTTP 432. No demonstration, notebook, talk-page, or public accessibility writeup URL was returned. The YouTube page was not on the shortlist and was not fetched. Heard Joanne was not equated to printed Joanne Song. A slide claim without a repo or paper stays provisional."
+    },
+    "official_docs": {
+      "status": "insufficient",
+      "queries": [
+        "WCAG 2.2 W3C Web Content Accessibility Guidelines",
+        "WCAG 2.2 perceivable operable understandable robust",
+        "WCAG 3.0 W3C draft Web Content Accessibility Guidelines",
+        "WCAG 3.0 bronze silver gold scoring draft",
+        "WCAG 2.2 site:w3.org",
+        "WCAG 3.0 site:w3.org",
+        "W3C Understanding WCAG 2.2",
+        "W3C WCAG 3.0 Working Draft"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt official_docs; shortlist []; Tavily HTTP 432; urls []; no scout URL was available; guessed W3C URLs were not added",
+      "reason": "Preferred W3C WCAG 2.2 and WCAG 3.0 queries, including site:w3.org filters, returned HTTP 432 and no URLs. No official standard page was returned. Known W3C URLs were not invented. No official docs page was captured. Heard WCAG 2.2 pillars and heard draft WCAG 3.0 bronze, silver, and gold have no opened primary page."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "official_docs": "No official docs URL was on the shortlist. None was fetched. Guessed W3C URLs were not added.",
+    "youtube": "The YouTube watch URL for 418t26CVz-w was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://www.nytimes.com/, https://www.nytco.com/about-us, and https://www.nytco.com/games, stayed leads. None was opened.",
+    "agent_orchestration": "This direction is ai_product_ux_human_factors. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "official_docs"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "https_fallback": "not called",
+    "https_response_path": null,
+    "cli": "tvly is on PATH after environment verify; assignment required MCP tavily_search; CLI was not invoked",
+    "query_count": 25,
+    "mcp_attempt_count": 25,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "guessed_w3c_urls_added": false
+  },
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no guessed W3C URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Packet URLs named in intake and the August packet, including https://www.nytimes.com/, https://www.nytco.com/about-us, and https://www.nytco.com/games, were leads only and were not fetched. Heard Joanne stays separate from printed Joanne Song. Heard mini crosswords stays separate from packet Mini Crossword. No page was opened that could equate them. The August packet is a lead and is not evidence. No capture markdown was written. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

@@ -1,0 +1,89 @@
+{
+  "video_id": "418t26CVz-w",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "category_code": "inference_model_systems",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T21:41:24Z",
+  "question": "What do opened sources establish about the on-device inference claims in 418t26CVz-w: cloud round trips versus local computation, the three device axes of space, time, and energy, a 60 Hz frame window of 16 units, jank when planning misses that window, NPUs, and a constraint graph that penalizes time overruns more than the other axes?",
+  "captures_path": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/inference_model_systems/captures.json",
+  "scout_path": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/inference_model_systems/scout.json",
+  "libraries": [],
+  "packages": [],
+  "package_named_by_captures": false,
+  "package_named_by_capture": null,
+  "library_ids_queried": [],
+  "library_queried": false,
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "mission_seeded": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "note": "no package was named by captures",
+  "reason": "No package was named by captures, so Context7 was not called. captures.json records captures [], fetched [], capture_count 0, urls_fetched [], scout_shortlist [], scout_urls [], scout_shortlist_empty true, owner_repo null, and locators [] after Tavily HTTP 432. No opened page named a package, library, or SDK. A scout query string is not a captured package.",
+  "named_but_not_queried": [
+    {
+      "name": "NPU",
+      "where": "scout.json queries mobile on-device inference NPU, on-device inference mobile NPU arxiv, on-device mobile inference NPU GitHub, on-device inference mobile case study NPU, and NPU on-device LLM inference documentation; captures.json hunts.docs and hunts.repository",
+      "why": "Hardware hunt string. No capture named an NPU package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "NPUs",
+      "where": "captures.json question; scout.json question and hunt_notes.docs",
+      "why": "Hardware term in the direction question. No capture named an NPUs package, library, or SDK."
+    },
+    {
+      "name": "Arc AGI score",
+      "where": "scout.json entity_ids b-arc-agi-heard; captures.json name_separation.heard_arc_agi_score_not_equated_to_arc_agi",
+      "why": "Heard benchmark string. Heard Arc AGI score was not equated to ARC-AGI, ARC-AGI-3, or catalog row 3XmFPwjG8pg. No capture named an Arc AGI score package, library, or SDK."
+    },
+    {
+      "name": "ARC-AGI",
+      "where": "captures.json name_separation.heard_arc_agi_score_not_equated_to_arc_agi; hunts.paper.reason",
+      "why": "Printed benchmark string kept separate from heard Arc AGI score. ARC-AGI was not substituted. No capture named an ARC-AGI package."
+    },
+    {
+      "name": "The New York Times",
+      "where": "captures.json division heard The New York Times; scout.json entity_ids o-nyt-heard; queries The New York Times on-device GitHub and The New York Times on-device inference mobile games",
+      "why": "Heard employer string. No capture named a The New York Times package, library, or SDK. Heard The New York Times was not equated to printed NYT Games."
+    },
+    {
+      "name": "NYT Games",
+      "where": "captures.json name_separation.heard_the_new_york_times_not_equated_to_printed_nyt_games; packet_leads_not_opened https://www.nytco.com/games",
+      "why": "Printed division string. Heard The New York Times was not equated to printed NYT Games. NYT Games is not automatically The New York Times parent. Packet nytco.com/games was a lead and was not opened. No capture named an NYT Games package."
+    },
+    {
+      "name": "Space Invaders",
+      "where": "scout.json entity_ids c-space-invaders-agent; captures.json hunts.demonstration; queries agentic Space Invaders GitHub and agentic Space Invaders on-device local inference",
+      "why": "Spoken demonstration string. No capture named a Space Invaders package, library, or SDK."
+    },
+    {
+      "name": "inference-engine",
+      "where": "scout.json hunt_notes.docs; captures.json hunts.docs.reason",
+      "why": "Scout docs hunt used inference-engine as a category, not as a named package. No capture named an inference-engine package, library, or SDK. No new library was discovered."
+    }
+  ],
+  "captures_checked": [
+    "directions/inference_model_systems/captures.json",
+    "directions/inference_model_systems/scout.json",
+    "directions/inference_model_systems/sources.jsonl",
+    "directions/inference_model_systems/claims.jsonl",
+    "directions/inference_model_systems/findings.jsonl",
+    "directions/inference_model_systems/snippets.jsonl",
+    "directions/inference_model_systems/demos.jsonl"
+  ],
+  "division": "heard The New York Times",
+  "transcript_text_copied": false
+}

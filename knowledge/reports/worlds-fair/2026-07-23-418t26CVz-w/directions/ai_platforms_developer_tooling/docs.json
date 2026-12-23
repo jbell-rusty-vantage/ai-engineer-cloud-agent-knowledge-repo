@@ -1,0 +1,184 @@
+{
+  "video_id": "418t26CVz-w",
+  "run_id": "6c1acd16-e897-42e2-bb60-5a9c728d669a",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T21:41:34Z",
+  "question": "What do opened sources establish about the platform claims in 418t26CVz-w: experimental on-device agents for mobile puzzle playability, a local agentic framework the speakers say they worked on, and any public platform, SDK, repository, or developer surface the talk depends on, keeping heard Shafiq, Joanne, The New York Times, Wordle Bot, mini crosswords, and connections separate from printed Shafik Quoraishee, Joanne Song, NYT Games, Nyt, Wordle, Mini Crossword, and Connections unless a captured page equates them?",
+  "captures_path": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/ai_platforms_developer_tooling/captures.json",
+  "scout_path": "artifacts/runs/6c1acd16-e897-42e2-bb60-5a9c728d669a/directions/ai_platforms_developer_tooling/scout.json",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_captures": false,
+  "package_named_by_capture": null,
+  "library_ids_queried": [],
+  "library_queried": false,
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "docs_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "mission_seeded": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "note": "no package was named and no docs locator was returned",
+  "reason": "Context7 was not called because no captured package exists. captures.json captures is []. capture_count is 0. pages_captured is false. fetched is []. urls_fetched is []. locators is []. owner_repo is null. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. sources.jsonl records only the failed scout search. claims.jsonl c1 through c7 are insufficient. snippets.jsonl and demos.jsonl are empty. No captured page named a package, library, or SDK. Intake entities.json absent_kinds.library says the recording names no software library or package, and that finite state machines, reinforcement learning, in-context learning, constraint satisfaction, backtracking, and convolutional gaze estimation are heard as techniques, not as named libraries. Question strings, scout queries including The New York Times SDK developer and NYT Games SDK developer, packet leads, heard product names, and intake entity names were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "tavily_http_status": 432,
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "local agentic framework",
+      "where": "captures.json question; captures.json hunts.docs; scout.json query local agentic framework mobile games; scout.json query note Heard local agentic framework hunt; intake/entities.json c-space-invaders-agent",
+      "why": "Heard framework string. Intake records that the speakers say they worked on a local agentic framework and name no public SDK. No capture named a local agentic framework package, library, or SDK. Not queried."
+    },
+    {
+      "name": "The New York Times SDK developer",
+      "where": "captures.json hunts.docs.queries_sent; scout.json query The New York Times SDK developer",
+      "why": "Scout docs-hunt query. A scout query string is not a captured package. Heard The New York Times was not equated to printed NYT Games. No SDK URL was returned. Not queried."
+    },
+    {
+      "name": "NYT Games SDK developer",
+      "where": "captures.json hunts.docs.queries_sent; scout.json query NYT Games SDK developer",
+      "why": "Printed NYT Games developer-surface hunt. Heard The New York Times was not used. A scout query string is not a captured package. No SDK URL was returned. Not queried."
+    },
+    {
+      "name": "The New York Times",
+      "where": "captures.json division; captures.json name_separation.heard_the_new_york_times_not_equated_to_printed_nyt_games_or_nyt; scout.json entity_ids o-nyt-heard; intake/entities.json o-nyt-heard",
+      "why": "Heard employer string. Heard The New York Times was not equated to printed NYT Games or printed Nyt. NYT Games is not automatically The New York Times parent. An organization name is not a captured package. Not queried."
+    },
+    {
+      "name": "NYT Games",
+      "where": "captures.json division_note; captures.json name_separation.heard_the_new_york_times_not_equated_to_printed_nyt_games_or_nyt; captures.json packet_leads_not_opened https://www.nytco.com/games; intake/entities.json o-nyt-games-printed",
+      "why": "Printed packet and earlier-catalog-title string. The recording never says NYT Games. Packet URL https://www.nytco.com/games was not opened. A packet organization string is not a captured package. Not queried."
+    },
+    {
+      "name": "Nyt",
+      "where": "captures.json name_separation.heard_the_new_york_times_not_equated_to_printed_nyt_games_or_nyt; scout.json hunts.docs; intake/entities.json o-nyt-cell-earlier",
+      "why": "Printed catalog organization cell on earlier row P_uhFGH4J9Y. This recording never says Nyt. Printed Nyt was not equated to heard The New York Times or to printed NYT Games. Not queried."
+    },
+    {
+      "name": "Wordle Bot",
+      "where": "captures.json name_separation.heard_wordle_bot_not_equated_to_printed_wordle; scout.json entity_ids pr-wordle-bot-heard; scout.json hunts.case_study; intake/entities.json pr-wordle-bot-heard",
+      "why": "Heard product string. Heard Wordle Bot was not equated to printed Wordle. No capture named a Wordle Bot package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Wordle",
+      "where": "captures.json name_separation.heard_wordle_bot_not_equated_to_printed_wordle; scout.json hunts.docs Wordle; intake/entities.json pr-wordle-packet",
+      "why": "Printed packet product string kept separate from heard Wordle Bot. Packet Wordle was not used as a Context7 library name. No capture named a Wordle package. Not queried."
+    },
+    {
+      "name": "mini crosswords",
+      "where": "captures.json name_separation.heard_mini_crosswords_not_equated_to_printed_mini_crossword; scout.json hunts.case_study; intake/entities.json pr-mini-crosswords-heard",
+      "why": "Heard puzzle name. Heard mini crosswords was not equated to printed Mini Crossword. A puzzle name is not a captured package. Not queried."
+    },
+    {
+      "name": "Mini Crossword",
+      "where": "captures.json name_separation.heard_mini_crosswords_not_equated_to_printed_mini_crossword; scout.json hunts.case_study Mini Crossword",
+      "why": "Printed packet puzzle string kept separate from heard mini crosswords. No capture named a Mini Crossword package. Not queried."
+    },
+    {
+      "name": "connections",
+      "where": "captures.json name_separation.heard_connections_not_equated_to_printed_connections; scout.json entity_ids c-connections-talk-last-year; scout.json hunts.case_study; intake/entities.json pr-connections-heard",
+      "why": "Heard puzzle name and last year's talk reference. Heard connections was not equated to printed Connections. A puzzle or talk reference is not a captured package. Not queried."
+    },
+    {
+      "name": "Connections",
+      "where": "captures.json name_separation.heard_connections_not_equated_to_printed_connections; scout.json hunts.case_study Connections",
+      "why": "Printed packet puzzle string kept separate from heard connections. No capture named a Connections package. Not queried."
+    },
+    {
+      "name": "Shafiq",
+      "where": "captures.json name_separation.heard_shafiq_not_equated_to_printed_shafik_quoraishee; scout.json entity_ids p-shafiq-heard; intake/entities.json p-shafiq-heard",
+      "why": "Heard speaker string. Kept separate from printed Shafik Quoraishee. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Shafik Quoraishee",
+      "where": "captures.json name_separation.heard_shafiq_not_equated_to_printed_shafik_quoraishee; scout.json hunts.docs Shafik Quoraishee New York Times; intake/entities.json p-shafik-quoraishee-printed",
+      "why": "Printed catalog and packet speaker string kept separate from heard Shafiq. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "Joanne",
+      "where": "captures.json name_separation.heard_joanne_not_equated_to_printed_joanne_song; scout.json entity_ids p-joanne-heard; intake/entities.json p-joanne-heard",
+      "why": "Heard speaker string. Kept separate from printed Joanne Song. Olive Song is a different person. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Joanne Song",
+      "where": "captures.json name_separation.heard_joanne_not_equated_to_printed_joanne_song; scout.json hunts.docs Joanne Song New York Times Games; intake/entities.json p-joanne-song-printed",
+      "why": "Printed catalog and packet speaker string kept separate from heard Joanne. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "experimental on-device agents",
+      "where": "captures.json question; scout.json hunts.case_study experimental on-device agents mobile puzzle playability",
+      "why": "Heard platform claim in the direction question. No capture named an on-device agents package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Local Agentic Theory For Mobile Games",
+      "where": "scout.json hunts.demonstration Local Agentic Theory For Mobile Games; captures.json hunts.demonstration",
+      "why": "Printed catalog title string. A talk title is not a captured package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries The New York Times GitHub, NYT Games GitHub, Shafik Quoraishee GitHub, local agentic framework mobile games GitHub, Joanne Song GitHub, Shafiq GitHub, and Joanne GitHub New York Times",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.nytimes.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead. Scout did not shortlist this URL. Not opened. A packet homepage URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.nytco.com/about-us",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead. Scout did not shortlist this URL. Not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.nytco.com/games",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Unconfirmed packet lead. Printed NYT Games was not equated to heard The New York Times. Not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "finite state machines, reinforcement learning, in-context learning, constraint satisfaction, backtracking, and convolutional gaze estimation",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Intake records that the recording names no software library or package, and that these strings are heard as techniques, not as named libraries. This direction's captures did not name them as packages. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "directions/ai_platforms_developer_tooling/sources.jsonl",
+    "directions/ai_platforms_developer_tooling/claims.jsonl",
+    "directions/ai_platforms_developer_tooling/findings.jsonl",
+    "directions/ai_platforms_developer_tooling/snippets.jsonl",
+    "directions/ai_platforms_developer_tooling/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "sources_checked": ["s1"],
+  "division": "Heard affiliation is The New York Times",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "note_detail": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No docs locator was returned. Heard Shafiq, Joanne, The New York Times, Wordle Bot, mini crosswords, and connections remain separate from printed Shafik Quoraishee, Joanne Song, NYT Games, Nyt, Wordle, Mini Crossword, and Connections. Packet nytimes.com and nytco.com URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}
