@@ -1,0 +1,102 @@
+{
+  "video_id": "H7puB0RwJMM",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "healthcare_life_sciences",
+    "general_purpose"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "reason": "The recording says the agent applies business rules after the store exposes tags. The subject is provenance in a context graph, not the agent loop, planner, or harness."
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "The recording names no tool-calling protocol, MCP, or connector contract. Search and add-episode are store operations, not an integration-protocol talk."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "Add-episode is an ingestion pipeline. Workflows, retries, checkpoints, and a durable execution runtime are not the subject."
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "The 50-edges line is a Q&A quantity about one provenance lookup. Evaluation methodology is not the subject."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "Debugging is named as a use of provenance. Tracing, quality monitors, and LLMOps operations are not the subject. Taxonomy exclusion keeps production observability in that category only when it is the primary focus."
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "reason": "Add-episode extraction, entity merge, and fact deconfliction are part of the graph store. Taxonomy exclusion sends retrieval indexes and knowledge-base design to retrieval_search_knowledge, and memory systems to context_engineering_memory."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "The healthcare example is a stylized demonstration of source veracity. Product UX without the graph store is not a separate team."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 1; person_match_count 0; organization_match_count 1. Earlier catalog row T5IMo5ntyhA prints organization cell Zep. Heard Zep matches that cell as a string. Printed Zep AI was not equated to printed Zep or heard Zep. Heard Daniel was not equated to printed Daniel Chalef. ZS is not Zep. Zap is not Zapier. Later same-day rows are not earlier matches. Name the earlier talk. Do not retell it.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": "not called by intake",
+    "cli": "tvly not on PATH according to intake",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Packet URLs remain leads until a scout returns them."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the platform claims in H7puB0RwJMM: heard Zep as enterprise agent memory infrastructure built on heard Graffiti, the heard graffiti repo on GitHub, and any public platform, SDK, or developer surface the talk depends on, keeping heard Daniel, Zep, Zap, Graffiti, and graffiti separate from printed Daniel Chalef, Zep AI, and Graphiti unless a captured page equates them?",
+      "entity_ids": [
+        "p-daniel-heard",
+        "p-daniel-chalef-printed",
+        "o-zep-heard",
+        "o-zap-heard",
+        "o-zep-ai-printed",
+        "pr-graffiti-heard",
+        "pr-graphiti-printed",
+        "pr-zep-memory-heard",
+        "pr-context-lake-packet",
+        "r-graffiti-github-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "retrieval_search_knowledge",
+      "question": "What do opened sources establish about the knowledge-graph claims in H7puB0RwJMM: episodes, entity merge, fact invalidation, a graph walk from a synthesized fact back to source episodes, and graffiti search by vector similarity, full text, and BFS, keeping heard Graffiti separate from printed Graphiti unless a captured page equates them?",
+      "entity_ids": [
+        "pr-graffiti-heard",
+        "pr-graphiti-printed",
+        "pr-gravity-database-heard",
+        "c-adidas-deconfliction",
+        "p-j-smith-heard",
+        "p-john-smith-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What do opened sources establish about the agent-memory claims in H7puB0RwJMM: customers deriving context from chat, voice transcripts, email, and business data; markdown and file-based memory breaking down when lines mutate; singleshot extraction; and a reflection step that is partly in graffiti and partly in zap?",
+      "entity_ids": [
+        "pr-zep-memory-heard",
+        "o-zep-heard",
+        "o-zap-heard",
+        "pr-graffiti-heard",
+        "pr-context-lake-packet"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do opened sources establish about the provenance-governance claims in H7puB0RwJMM: source trust and veracity, EHR tag inheritance, mixed allergy-versus-consent verification policies, and partial deletion for retention or right-to-be-forgotten requests, keeping heard penicellin and the recording's retention wording separate from packet penicillin and packet GDPR unless a captured page equates them?",
+      "entity_ids": [
+        "c-healthcare-allergy",
+        "c-ehr-metadata-projection",
+        "c-mixed-trust-policies",
+        "c-partial-deletion",
+        "pr-graffiti-heard"
+      ],
+      "depends_on": []
+    }
+  ]
+}

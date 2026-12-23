@@ -1,0 +1,137 @@
+{
+  "video_id": "H7puB0RwJMM",
+  "run_id": "f555affb-3f6f-4c6b-b84d-7a269cc0a645",
+  "category_code": "context_engineering_memory",
+  "retrieved_at": "2026-12-23T20:38:57Z",
+  "question": "What do opened sources establish about the agent-memory claims in H7puB0RwJMM: customers deriving context from chat, voice transcripts, email, and business data; markdown and file-based memory breaking down when lines mutate; singleshot extraction; and a reflection step that is partly in graffiti and partly in zap?",
+  "scout_path": "artifacts/runs/f555affb-3f6f-4c6b-b84d-7a269cc0a645/directions/context_engineering_memory/scout.json",
+  "scout_sha256": "b99b835b5950f6c8093e1642a5a143e268ece4db2fb8df8a6feade8e840f5a55",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_query_count": 32,
+  "firecrawl_called": false,
+  "firecrawl_conversation_id": null,
+  "firecrawl_conversation_id_used": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_urls_opened": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "context7_called": false,
+  "pdf_committed": false,
+  "arxiv_mcp_connected": false,
+  "transcript_text_copied": false,
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "urls_fetched": [],
+  "urls_fetched_count": 0,
+  "capture_count": 0,
+  "owner_repo": null,
+  "commit_or_tag": null,
+  "arxiv_id": null,
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 32 queries and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no talk page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not used to discover pages. Firecrawl was not called because no scout URL existed. Packet URLs named in scout.json, including https://www.getzep.com/, https://www.getzep.com/about, and https://help.getzep.com/overview, were leads only, were not on the shortlist, and were not opened. Existing run inputs were not reused as direction sources because those URLs were not on the scout shortlist. Heard Zep was not equated to printed Zep AI. Heard Zap and zap were not equated to heard Zep. Zap is not Zapier. Heard graffiti was not equated to printed Graphiti. Packet Context Lake was not treated as spoken. Heard singleshot was not equated to packet single-shot. The August packet is a lead and is not evidence. Claims that cannot be supported because no page was opened are insufficient. They are not asserted from the transcript or the packet. No PDF was saved. No repository commit or arXiv id was recorded.",
+  "name_separation": {
+    "heard_zep_not_equated_to_printed_zep_ai": "Heard Zep was not equated to printed Zep AI. No page was opened that could equate them.",
+    "heard_zap_and_zap_not_equated_to_heard_zep": "Heard Zap and heard zap were not equated to heard Zep or printed Zep AI. Zap is not Zapier. No page was opened that could equate them.",
+    "heard_graffiti_not_equated_to_printed_graphiti": "Heard graffiti was not equated to printed Graphiti. No page was opened that could equate them.",
+    "packet_context_lake_not_spoken": "Packet Context Lake is a lead. The recording never says Context Lake. Packet Context Lake was not treated as a spoken product. No page was opened.",
+    "packet_singleshot_spelling": "Heard singleshot extraction was not equated to packet single-shot extraction. No page was opened that could equate those spellings.",
+    "packet": "The August packet is a lead, not evidence. Packet URLs were not opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Zep agent memory GitHub repository",
+        "graffiti GitHub repository temporal graph",
+        "Graphiti GitHub repository",
+        "Zep AI GitHub repository agent memory",
+        "Context Lake GitHub repository",
+        "zap agent memory GitHub repository"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunt.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every repository query returned HTTP 432 and no URL. No scout URL was available. No owner/repo, README, commit, or example path was captured. Intake records that the recording names no GitHub owner or repository path. Heard graffiti was not equated to printed Graphiti. Heard Zep was not equated to printed Zep AI. Heard zap was not equated to heard Zep. Packet repository URLs were not on the shortlist and were not fetched."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "arxiv Zep agent memory",
+        "arxiv graffiti temporal graph agent memory",
+        "arxiv Graphiti temporal knowledge graph",
+        "arxiv Zep AI agent memory",
+        "arxiv markdown file-based agent memory provenance mutation"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunt.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No scout URL was available. No abstract page was fetched. No PDF was saved. Intake recorded that the recording names no paper and no arXiv id. Heard graffiti was not equated to printed Graphiti. Heard Zep was not equated to printed Zep AI. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Zep agent memory case study customers chat voice email",
+        "Zep customers derive context chat voice email business data"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No scout URL was available. No public writeup of customers deriving context from chat, voice transcripts, email, or business data was captured. Intake records that the recording names no customer. Packet case-study URLs were not on the shortlist and were not fetched. No customer name was filled from memory."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Zep agent memory demonstration chat transcripts",
+        "H7puB0RwJMM Citation Needed Provenance LLM-Built Knowledge Graphs"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. No scout URL was available. No notebook, runnable example, conference demo, or repository walk-through was captured. The YouTube watch URL and packet talk-page URLs were not returned by Tavily, were not on the shortlist, and were not opened. Packet Context Lake was not treated as a spoken demonstration."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "packet_urls": [
+      "https://www.getzep.com/",
+      "https://www.getzep.com/about",
+      "https://help.getzep.com/overview"
+    ],
+    "agent_orchestration": "This direction is context_engineering_memory. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "query_count": 32,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}

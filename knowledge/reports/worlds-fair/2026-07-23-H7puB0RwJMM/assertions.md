@@ -1,0 +1,29 @@
+# Assertions
+
+- `c1` asserted from the transcript: the speaker never says Chalef; an audience member says Daniel.
+- `c2` asserted from catalog line 835.
+- `c3` asserted: heard and printed identity strings were kept separate.
+- `c4` asserted from the YouTube capture.
+- `c5` asserted from the talk page.
+- `c6` asserted: catalog date, storage time, and upload instants stay distinct.
+- `c7` asserted from `intake/continuity.json`.
+- `c8` asserted from the intake Tavily record only.
+- `c9`–`c23` asserted from the transcript locators named in `claims.jsonl`.
+- `c24` asserted from YouTube and the talk page.
+- `c25` asserted from GitHub repository metadata. The commit is later than the talk.
+- `c26` asserted from the README at that commit.
+- `c27` asserted from the arXiv abstract page. The abstract is existence, not the walk mechanism.
+- `c28` asserted from the talk page and the companion blog.
+- `c29` asserted from Adding Episodes docs.
+- `c30` asserted from deletion docs, labeled updates since the talk.
+- `c31` asserted from metadata-projection docs, labeled updates since the talk.
+- `c32` asserted from the speaker page.
+- `c33` asserted from the org page and homepage.
+- `c34` asserted: gravity database unresolved; the recording names no paper.
+- `c35` insufficient: no named customer deployment with a measured change.
+- `c36` asserted: recording omits owner; printed pages name getzep/graphiti.
+- `c37` asserted from the Context7 HTTPS excerpt.
+- `c38` asserted: ZS is not Zep.
+- `c39` contested: recording penicellin versus blog penicillin.
+- `c40` contested: recording never says GDPR; the YouTube description does; the talk-page capture does not.
+- Parent applied verifier rejections for `c8`, `c16`, `c22`, `c37`, and `c40`, and dropped `sn3`.

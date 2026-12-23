@@ -1,0 +1,193 @@
+{
+  "video_id": "H7puB0RwJMM",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Daniel Chalef Zep AI",
+      "Zep AI official site getzep.com",
+      "Graphiti open source temporal graph GitHub"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the identity queries. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "library": "The recording names no software library or package. Vector similarity search, full text search, BFS, entropy, and sim hash are heard as techniques, not as named libraries.",
+    "paper": "The recording names no paper and no arXiv id.",
+    "model": "The recording names no model. It says LLM, LLMs, and language-model synthesis as generic terms.",
+    "protocol": "The recording names no protocol.",
+    "benchmark": "The recording names no benchmark. The 50 edges line is a Q&A quantity about one provenance lookup, not a named benchmark."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-daniel-heard",
+      "kind": "person",
+      "name": "Daniel",
+      "recording_form": "Daniel",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker never says his own name. An audience member says Daniel thank you. The recording never says Chalef. Heard Daniel was not equated to printed Daniel Chalef by an opened page. The Adidas example also uses Daniel as a sample entity name. Those two heard Daniel strings were not merged into a settled identity. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-daniel-chalef-printed",
+      "kind": "person",
+      "name": "Daniel Chalef",
+      "recording_form": null,
+      "packet_form": "Daniel Chalef",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Daniel Chalef. The recording never says Chalef. An audience member says Daniel. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-j-smith-heard",
+      "kind": "person",
+      "name": "J. Smith",
+      "recording_form": "J. Smith",
+      "packet_form": "J. Smith",
+      "canonical_url": null,
+      "resolution": "Unresolved example name. The speaker uses J. Smith and John Smith as names that get merged into one identity. This is a spoken illustration, not a talk speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-john-smith-heard",
+      "kind": "person",
+      "name": "John Smith",
+      "recording_form": "John Smith",
+      "packet_form": "John Smith",
+      "canonical_url": null,
+      "resolution": "Unresolved example name. The speaker uses John Smith with J. Smith as a merge illustration. This is a spoken illustration, not a talk speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-zep-heard",
+      "kind": "organization",
+      "name": "Zep",
+      "recording_form": "Zep",
+      "packet_form": "Zep",
+      "canonical_url": null,
+      "resolution": "Unresolved heard firm and product name. The speaker says Zep, their enterprise agent memory infrastructure, is built on graffiti. Heard Zep was not equated to printed Zep AI by an opened page. This is the company the talk is about. Packet technologies also print Zep. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-zap-heard",
+      "kind": "organization",
+      "name": "Zap",
+      "recording_form": "Zap; zap",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard string. In Q&A the speaker says weight-change structure is built into Zap, not graffiti, and later that reflection is partly in zap. Heard Zap and zap were not equated to heard Zep or to printed Zep AI. Zap is not Zapier. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-zep-ai-printed",
+      "kind": "organization",
+      "name": "Zep AI",
+      "recording_form": null,
+      "packet_form": "Zep AI",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell, catalog title, and packet featured organization. Packet homepage https://www.getzep.com/ was not opened. Heard Zep was not equated to printed Zep AI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-graffiti-heard",
+      "kind": "product",
+      "name": "Graffiti",
+      "recording_form": "Graffiti; graffiti",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard framework. The speaker says his team built Graffiti, the open-source temporal graph framework, and that Zep is built on graffiti. Heard Graffiti was not equated to packet Graphiti. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-graphiti-printed",
+      "kind": "product",
+      "name": "Graphiti",
+      "recording_form": null,
+      "packet_form": "Graphiti",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The recording says Graffiti and graffiti. Those heard strings were not equated to printed Graphiti. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-zep-memory-heard",
+      "kind": "product",
+      "name": "Zep enterprise agent memory infrastructure",
+      "recording_form": "Zep, our enterprise agent memory infrastructure",
+      "packet_form": "Zep",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker says Zep is built on graffiti and that customers derive context or agent memory from chat, voice transcripts, email, and business data. Packet Context Lake was not spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-gravity-database-heard",
+      "kind": "product",
+      "name": "gravity database",
+      "recording_form": "gravity database",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard string from an audience question about temporal support. Heard gravity database was not equated to Graffiti, Graphiti, or a named graph store. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-context-lake-packet",
+      "kind": "product",
+      "name": "Context Lake",
+      "recording_form": null,
+      "packet_form": "Context Lake",
+      "canonical_url": null,
+      "resolution": "Unresolved packet lead. The recording never says Context Lake. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-graffiti-github-heard",
+      "kind": "repository",
+      "name": "graffiti repo on GitHub",
+      "recording_form": "the graffiti repo on GitHub",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard repository mention. The speaker points the room to the graffiti repo on GitHub and names no owner, path, commit, or URL. Heard graffiti was not equated to packet Graphiti. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-healthcare-allergy",
+      "kind": "case_study",
+      "name": "Healthcare penicellin-allergy retrieval",
+      "recording_form": "patient has a penicellin allergy; EHR record; PDF lab report; AI intake chat",
+      "packet_form": "penicillin allergy synthesized from three sources (EHR, lab report, intake chat)",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker describes a stylized healthcare failure in which a synthesized allergy fact hides that one source was the patient. Heard penicellin was not equated to packet penicillin. No customer is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-ehr-metadata-projection",
+      "kind": "case_study",
+      "name": "EHR tag inheritance",
+      "recording_form": "EHR tag; verified clinical sources",
+      "packet_form": "episodes tagged EHR at ingestion",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration of metadata projection. Episodes from an EHR record are tagged at ingestion, and derived entities and facts inherit the tag. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-mixed-trust-policies",
+      "kind": "case_study",
+      "name": "Allergy versus consent verification policies",
+      "recording_form": "allergy flag; consent on file for procedure; three parent episodes",
+      "packet_form": "allergy flags versus procedural consent",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker contrasts a policy that not retrieving the allergy fact and any source of the three should block a prescription with a policy that every parent must be verified for consent. The store exposes tags. The agent applies the business rule. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-partial-deletion",
+      "kind": "case_study",
+      "name": "Partial source deletion",
+      "recording_form": "intake chart data; allergy fact survives; contact preference fact is deleted",
+      "packet_form": "intake chat episode is deleted",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker says the allergy fact survives deletion of one of three sources, while a contact-preference fact derived only from the deleted source is removed. Heard intake chart was kept separate from heard intake chat. The recording never says GDPR. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-adidas-deconfliction",
+      "kind": "case_study",
+      "name": "Adidas shoes deconfliction example",
+      "recording_form": "Daniel loves Adidas shoes; Daniel returned shoes; Daniel was unhappy about Adidas",
+      "packet_form": "Daniel loves Adidas shoes is invalidated by Daniel returned shoes",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration of fact deconfliction during episode ingestion. The example name Daniel was not treated as a self-identification. Tavily returned HTTP 432."
+    }
+  ]
+}

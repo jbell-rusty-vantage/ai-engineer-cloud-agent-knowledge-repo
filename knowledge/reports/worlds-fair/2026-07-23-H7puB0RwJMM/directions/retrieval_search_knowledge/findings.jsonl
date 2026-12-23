@@ -1,0 +1,2 @@
+{"finding_id": "f1", "proposed_record_kind": "technical_problem", "resolution": "pending", "claim_ids": ["c11", "c12"], "statement": "A synthesized fact can hide which source produced it, and a single source id does not survive LLM merges and invalidation."}
+{"finding_id": "f2", "proposed_record_kind": "solution_pattern", "resolution": "pending", "claim_ids": ["c13", "c14", "c15"], "statement": "Provenance is stored as graph lineage from episodes, including merge, invalidation, and inherited tags."}
