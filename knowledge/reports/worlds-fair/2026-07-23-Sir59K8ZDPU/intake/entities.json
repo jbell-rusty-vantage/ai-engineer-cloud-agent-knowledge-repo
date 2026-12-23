@@ -1,0 +1,386 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Frank Coyle UC Berkeley"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the identity query Frank Coyle UC Berkeley. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. Later committed-bundle URLs were not reused as opened pages. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "repository": "The recording names no GitHub owner, repository path, or unnamed repo.",
+    "benchmark": "The recording names no benchmark. The 20 minutes close and the 5,000 people in the room are talk quantities, not named benchmarks."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-frank-coyle-heard",
+      "kind": "person",
+      "name": "Frank Coyle",
+      "recording_form": "Frank Coyle",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard speaker name. The speaker says my name is Frank Coyle and that he is an educator teaching at Berkeley now. Heard Frank Coyle was not equated to the printed catalog or packet speaker string by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-frank-coyle-printed",
+      "kind": "person",
+      "name": "Frank Coyle",
+      "recording_form": null,
+      "packet_form": "Frank Coyle",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Frank Coyle. The speaker also says Frank Coyle. No opened page attaches a person URL or equates the heard and printed strings. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-sister-corita-kent-heard",
+      "kind": "person",
+      "name": "Sister Corita Kent",
+      "recording_form": "Sister Corita Kent",
+      "packet_form": "Sister Corita Kent",
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker attributes the make philosophy to Sister Corita Kent. This is a spoken citation, not a talk speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-john-cage-heard",
+      "kind": "person",
+      "name": "John Cage",
+      "recording_form": "John Cage",
+      "packet_form": "John Cage",
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker says the Kent line was made popular by John Cage, an avant-garde musician. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-john-mccarthy-heard",
+      "kind": "person",
+      "name": "John McCarthy",
+      "recording_form": "John McCarthy",
+      "packet_form": "McCarthy",
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker names John McCarthy among early AI figures in the agent lineage. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-selfridge-heard",
+      "kind": "person",
+      "name": "Selfridge",
+      "recording_form": "Selfridge",
+      "packet_form": "Selfridge",
+      "canonical_url": null,
+      "resolution": "Unresolved heard surname. The speaker names Selfridge among early AI figures. No given name is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-marvin-minsky-heard",
+      "kind": "person",
+      "name": "Marvin Minsky",
+      "recording_form": "Marvin Minsky, Society of Mind",
+      "packet_form": "Minsky",
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker names Marvin Minsky and Society of Mind in the agent lineage. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-aristotle-heard",
+      "kind": "person",
+      "name": "Aristotle",
+      "recording_form": "Aristotle",
+      "packet_form": "Aristotle",
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker says Aristotle first came up with a philosophy of being and categories of being. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-von-quine-heard",
+      "kind": "person",
+      "name": "Von Quine",
+      "recording_form": "Von Quine",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker says Von Quine was a philosopher who formalized ontology work, before naming Gruber. Heard Von Quine was not rewritten to a catalog or packet spelling. The August 01-summary does not print this name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-gruber-heard",
+      "kind": "person",
+      "name": "Gruber",
+      "recording_form": "Gruber",
+      "packet_form": "Gruber",
+      "canonical_url": null,
+      "resolution": "Unresolved heard surname. The speaker names Gruber, 1993, and quotes a formal specification of a shared conceptualization. No given name is spoken. Packet Tom Gruber URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-bohm-heard",
+      "kind": "person",
+      "name": "Bohm",
+      "recording_form": "Bohm",
+      "packet_form": "Bohm",
+      "canonical_url": null,
+      "resolution": "Unresolved heard surname. The speaker names Bohm and Jacopini in 1966 for sequence, conditionals, and loops. No given name is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-jacopini-heard",
+      "kind": "person",
+      "name": "Jacopini",
+      "recording_form": "Jacopini",
+      "packet_form": "Jacopini",
+      "canonical_url": null,
+      "resolution": "Unresolved heard surname. The speaker names Jacopini with Bohm for the 1966 result. No given name is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-alan-turing-heard",
+      "kind": "person",
+      "name": "Alan Turing",
+      "recording_form": "Alan Turing",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker says a language with sequence, conditionals, and a loop can compute anything computable from the work of Alan Turing. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-john-coltrane-heard",
+      "kind": "person",
+      "name": "John Coltrane",
+      "recording_form": "John Coltrane",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker names John Coltrane and Love Supreme as the source of the site name Code Supreme. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-berkeley-heard",
+      "kind": "organization",
+      "name": "Berkeley",
+      "recording_form": "Berkeley",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard affiliation. The speaker says he is teaching at Berkeley now. Heard Berkeley was not equated to printed UC Berkeley, to printed catalog cell Berkeley, or to packet iSchool URLs by an opened page. This is the affiliation the talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-berkeley-printed-cell",
+      "kind": "organization",
+      "name": "Berkeley",
+      "recording_form": null,
+      "packet_form": "Berkeley",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell and packet featured organization. Packet homepage https://ischool.berkeley.edu/ was not opened. Heard Berkeley was not equated to this printed cell by an opened page. UC Berkeley, Berkeley, and iSchool are not automatically the same string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-uc-berkeley-printed",
+      "kind": "organization",
+      "name": "UC Berkeley",
+      "recording_form": null,
+      "packet_form": "UC Berkeley",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title and packet string. The catalog title and the August packet print UC Berkeley. The recording says Berkeley and never says UC Berkeley. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ischool-packet",
+      "kind": "organization",
+      "name": "iSchool",
+      "recording_form": null,
+      "packet_form": "ischool.berkeley.edu",
+      "canonical_url": null,
+      "resolution": "Unresolved packet URL host string. Packet 03-organizations.md names Berkeley and lists ischool.berkeley.edu URLs. The recording never says iSchool or School of Information. Catalog search for iSchool hits no row. Those URLs were not opened. iSchool was not equated to heard Berkeley or to printed UC Berkeley. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-codesupreme-heard",
+      "kind": "organization",
+      "name": "codesupreme.ai",
+      "recording_form": "codesupreme.ai; Code Supreme",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard site name. The speaker says he has a little website codesupreme.ai and that he named the site Code Supreme after Love Supreme. Heard codesupreme.ai was not equated to packet Codesupreme by an opened page. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-codesupreme-packet",
+      "kind": "organization",
+      "name": "Codesupreme",
+      "recording_form": null,
+      "packet_form": "Codesupreme",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet organization. The August packet README names Codesupreme and lists codesupreme.ai URLs. Those URLs were not opened. Heard codesupreme.ai and Code Supreme were not equated to printed Codesupreme. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-nvidia-heard",
+      "kind": "organization",
+      "name": "Nvidia",
+      "recording_form": "Nvidia",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard company. The speaker says neural networks could not scale until Nvidia was making GPUs for video games. Nvidia is a historical aside, not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-wikipedia-heard",
+      "kind": "organization",
+      "name": "Wikipedia",
+      "recording_form": "Wikipedia",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard name. The speaker says Wikipedia is based on an ontology called DBpedia. Wikipedia is an example, not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "l-pydantic-heard",
+      "kind": "library",
+      "name": "Pydantic",
+      "recording_form": "Pydantic",
+      "packet_form": "Pydantic",
+      "canonical_url": null,
+      "resolution": "Unresolved heard library. The speaker says Pydantic specifies parameter types and should check types at the door. Packet Pydantic spelling matches the heard string as a spelling. No opened page attaches a library URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-claude-heard",
+      "kind": "product",
+      "name": "Claude",
+      "recording_form": "Claude",
+      "packet_form": "Claude",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker shows a Claude agent example. The recording never says Anthropic. Heard Claude was not equated to a printed Anthropic organization. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-schema-org-heard",
+      "kind": "product",
+      "name": "schema.org",
+      "recording_form": "schema.org",
+      "packet_form": "schema.org",
+      "canonical_url": null,
+      "resolution": "Unresolved heard taxonomy. The speaker names schema.org as an existing set of terms and relationships to reuse. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-foaf-heard",
+      "kind": "product",
+      "name": "FOAF",
+      "recording_form": "FOAF, Friend of a Friend",
+      "packet_form": "FOAF",
+      "canonical_url": null,
+      "resolution": "Unresolved heard taxonomy. The speaker names FOAF, Friend of a Friend, for modeling social networks. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-dublin-core-heard",
+      "kind": "product",
+      "name": "Dublin Core",
+      "recording_form": "Dublin Core",
+      "packet_form": "Dublin Core",
+      "canonical_url": null,
+      "resolution": "Unresolved heard taxonomy. The speaker names the Dublin Core as an early attempt at terms for research papers and books. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-dbpedia-heard",
+      "kind": "product",
+      "name": "DBpedia",
+      "recording_form": "DBpedia",
+      "packet_form": "DBpedia",
+      "canonical_url": null,
+      "resolution": "Unresolved heard taxonomy. The speaker says Wikipedia is based on an ontology called DBpedia. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-python-heard",
+      "kind": "product",
+      "name": "Python",
+      "recording_form": "Python",
+      "packet_form": "Python",
+      "canonical_url": null,
+      "resolution": "Unresolved heard language. The speaker shows a classic Python loop and says Python is an unstructured type language. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-rdfs-heard",
+      "kind": "protocol",
+      "name": "RDFS",
+      "recording_form": "RDFS",
+      "packet_form": "RDFS",
+      "canonical_url": null,
+      "resolution": "Unresolved heard technology. The speaker names RDFS domain and range as auxiliary technologies beside the graph. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-owl-heard",
+      "kind": "protocol",
+      "name": "OWL",
+      "recording_form": "OWL; owl; the web object language for for objects",
+      "packet_form": "OWL",
+      "canonical_url": null,
+      "resolution": "Unresolved heard technology. The speaker names OWL and later owl, and expands it as the web object language for for objects. Heard OWL and owl were kept. The heard expansion was not rewritten to Web Ontology Language. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-gruber-1993-heard",
+      "kind": "paper",
+      "name": "Gruber 1993 ontology definition",
+      "recording_form": "Gruber, 1993; a formal specification of a shared conceptualization",
+      "packet_form": "Gruber's 1993 formal specification of a shared conceptualization",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken citation. The speaker names Gruber, 1993, and quotes the definition. No paper title is spoken. Packet tomgruber.org URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-bohm-jacopini-1966-heard",
+      "kind": "paper",
+      "name": "Bohm and Jacopini 1966",
+      "recording_form": "Bohm and Jacopini in 1966",
+      "packet_form": "Bohm and Jacopini's 1966 Turing completeness result",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken citation. The speaker names Bohm and Jacopini in 1966 for sequence, conditionals, and a loop. No paper title is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-society-of-mind-heard",
+      "kind": "paper",
+      "name": "Society of Mind",
+      "recording_form": "Society of Mind",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard title. The speaker names Marvin Minsky, Society of Mind, in the agent lineage. The recording does not say whether this is a book or a paper. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-rdfs-teaches-heard",
+      "kind": "case_study",
+      "name": "RDFS teaches domain and range example",
+      "recording_form": "Bob teaches Scooter; teacher; student; person",
+      "packet_form": "Bob teaches Scooter infers Bob is a teacher and Scooter is a student",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker uses Bob teaches Scooter to show RDFS domain and range inference. These are example names, not talk speakers. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-owl-ancestor-heard",
+      "kind": "case_study",
+      "name": "OWL transitive ancestor example",
+      "recording_form": "Sue ancestor of Mary; Mary ancestor of Ann",
+      "packet_form": "Sue ancestor of Mary, Mary ancestor of Ann",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker uses Sue, Mary, and Ann to show a transitive ancestor property. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-owl-father-heard",
+      "kind": "case_study",
+      "name": "OWL functional has-father example",
+      "recording_form": "has father; Bob is Jim's father; BB is Jim's father",
+      "packet_form": "has father is functional; Bob and BB refer to same individual",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker uses has father, Bob, BB, and Jim to show a functional uniqueness constraint. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-claude-agent-loop-heard",
+      "kind": "case_study",
+      "name": "Claude agent tool loop demonstration",
+      "recording_form": "Claude agent; Python loop; stop reason; tool use; Pydantic; ontology validator",
+      "packet_form": "Claude agent tool use loop; Pydantic at the door; ontology at the ledger",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker walks a Claude agent loop with a tool, a stop-reason check, Pydantic type checks, and an ontology validator before side effects. No repository is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-owl-commerce-errors-heard",
+      "kind": "case_study",
+      "name": "OWL commerce error examples",
+      "recording_form": "second refund on the same order; payout sent to the support desk instead of the buyer; probably shipped; paid, shipped, or refunded",
+      "packet_form": "duplicate refund; misrouted payout; invented status values",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker lists a second refund, a payout to the support desk, and a made-up status as errors an ontology can catch. No customer deployment is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-expert-systems-80s-heard",
+      "kind": "case_study",
+      "name": "1980s expert systems and AI winter",
+      "recording_form": "expert systems; 80s; future world project in the late 80s; AI winter",
+      "packet_form": "Expert systems of the 1980s could not scale, leading to AI winter",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken historical example. The speaker says he was involved in expert systems in the 80s, that they could not scale, and that an AI winter followed. He also mentions a Japanese future world project in the late 80s. Tavily returned HTTP 432."
+    }
+  ]
+}

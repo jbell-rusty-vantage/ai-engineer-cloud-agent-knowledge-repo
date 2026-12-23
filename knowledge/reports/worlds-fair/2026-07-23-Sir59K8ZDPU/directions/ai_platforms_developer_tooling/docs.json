@@ -1,0 +1,120 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "run_id": "dc221f60-8a50-4706-80b1-bfb9dcbb019b",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T23:41:48Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "Context7 was not called because no captured package exists. MCP quota was not checked. The HTTPS API was not called. The key was not printed.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because this direction's captures named no package, library, or SDK from an opened page. captures.json records packages_named [], package_named_by_capture false, capture_count 0, captures [], fetched [], urls_fetched [], locators [], pages_opened false, pages_captured false, owner_repo null, and scout_shortlist_empty true. The scout shortlist is empty because Tavily MCP tavily_search returned HTTP 432 on all 39 scout queries and no URL. The extractor fetched no URL, opened no packet URL, and wrote no capture markdown. The captures directory is empty. claims.jsonl c7 and findings.jsonl f6 record that no capture named a package. Intake records heard Pydantic as an unresolved library, but a heard or intake library name is not a package named by a capture. Question strings, scout queries, packet leads, heard product names, and intake entities were not treated as captured packages. Pydantic, Claude, Python, and any other guessed library were not queried.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "tavily_http_status": 432,
+  "named_but_not_queried": [
+    {
+      "name": "Pydantic",
+      "where": "captures.json question; captures.json hunts.repository query Pydantic GitHub; captures.json hunts.docs queries Pydantic parameter types Python and Pydantic documentation; scout.json entity_ids l-pydantic-heard; scout.json queries Pydantic parameter types Python, Pydantic documentation, Pydantic GitHub, Pydantic Claude agent arxiv, Claude agent Python Pydantic, and Pydantic at the door ontology at the ledger; intake/entities.json l-pydantic-heard",
+      "why": "Heard library name from intake and the direction question. Packet Pydantic spelling matches the heard string as a spelling. No page was opened. A heard or intake library name is not a package named by a capture. The scout shortlist was empty, so Context7 was not queried for Pydantic. Not queried."
+    },
+    {
+      "name": "Claude",
+      "where": "captures.json question; captures.json hunts.docs query Claude Python SDK; captures.json name_separation.heard_claude_not_equated_to_printed_anthropic; scout.json entity_ids pr-claude-heard; scout.json queries Claude agent Python example, Claude Python SDK, Claude agent Python GitHub, and Claude agent Python Pydantic; intake/entities.json pr-claude-heard",
+      "why": "Heard product name. The recording never says Anthropic. Heard Claude was not equated to printed Anthropic. No page was opened. A heard product name is not a package named by a capture. Context7 was not queried for Claude or any guessed Claude SDK. Not queried."
+    },
+    {
+      "name": "Python",
+      "where": "captures.json question; captures.json hunts.docs query Python official documentation; scout.json entity_ids pr-python-heard; scout.json queries Claude agent Python example, Pydantic parameter types Python, Python official documentation, and Claude agent Python Pydantic; intake/entities.json pr-python-heard",
+      "why": "Heard language name. No page was opened. A language name is not a package named by a capture. Context7 was not queried for Python. Not queried."
+    },
+    {
+      "name": "codesupreme.ai",
+      "where": "captures.json question; captures.json name_separation.heard_codesupreme_ai_not_equated_to_packet_codesupreme; scout.json entity_ids o-codesupreme-heard; scout.json queries codesupreme.ai, codesupreme.ai Frank Coyle, and codesupreme.ai about; intake/entities.json o-codesupreme-heard",
+      "why": "Heard site string. Heard codesupreme.ai was not equated to packet Codesupreme. Packet https://codesupreme.ai/ was a lead only and was not opened. A site name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Code Supreme",
+      "where": "captures.json name_separation.heard_code_supreme_not_equated_to_heard_codesupreme_ai_or_packet_codesupreme; scout.json queries Code Supreme and Code Supreme GitHub",
+      "why": "Heard organization string kept separate from heard codesupreme.ai and from packet Codesupreme. No page was opened. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Codesupreme",
+      "where": "captures.json name_separation.heard_codesupreme_ai_not_equated_to_packet_codesupreme; scout.json entity_ids o-codesupreme-packet; scout.json queries Codesupreme, Codesupreme GitHub, and www.codesupreme.ai; intake/entities.json o-codesupreme-packet",
+      "why": "Printed packet organization string kept separate from heard codesupreme.ai and heard Code Supreme. Packet names are not captures. No capture named a Codesupreme package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Berkeley",
+      "where": "captures.json division; captures.json name_separation.heard_berkeley_not_equated_to_printed_uc_berkeley; scout.json entity_ids o-berkeley-heard; scout.json queries Frank Coyle Berkeley and Frank Coyle Berkeley course; intake/entities.json o-berkeley-heard",
+      "why": "Heard affiliation string. Heard Berkeley was not equated to printed UC Berkeley, catalog cell Berkeley, or packet iSchool URLs. An affiliation is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "UC Berkeley",
+      "where": "captures.json name_separation.heard_berkeley_not_equated_to_printed_uc_berkeley; scout.json entity_ids o-uc-berkeley-printed; scout.json queries Frank Coyle UC Berkeley and UC Berkeley; intake/entities.json o-uc-berkeley-printed",
+      "why": "Printed catalog title and packet organization string kept separate from heard Berkeley. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "https://codesupreme.ai/, https://www.codesupreme.ai/about, https://ischool.berkeley.edu/, https://www.ischool.berkeley.edu/people/frank-coyle, https://www.ischool.berkeley.edu/courses/info/290/genai, https://www.ischool.berkeley.edu/courses/datasci/267, https://www.ischool.berkeley.edu/courses/info/2025/fall, https://ai.engineer/talks/ontologies-for-agentic-systems, and https://ai.engineer/api/og/talk/ontologies-for-agentic-systems",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "Frank Coyle",
+      "where": "captures.json name_separation.heard_frank_coyle_not_equated_to_printed_frank_coyle_by_opened_page; scout.json entity_ids p-frank-coyle-heard and p-frank-coyle-printed; scout.json query Frank Coyle; intake/entities.json p-frank-coyle-heard and p-frank-coyle-printed",
+      "why": "Heard and printed speaker strings share a spelling. No opened page equates them. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Frank Coyle GitHub, codesupreme.ai GitHub, Code Supreme GitHub, Pydantic GitHub, Claude agent Python GitHub, and Codesupreme GitHub",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository path. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "schema.org, FOAF, Dublin Core, DBpedia, and RDFS",
+      "where": "intake/entities.json pr-schema-org-heard, pr-foaf-heard, pr-dublin-core-heard, pr-dbpedia-heard, proto-rdfs-heard",
+      "why": "Heard taxonomy or protocol strings from intake. This direction's captures did not name them as packages. They are outside this direction's entity_ids. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "directions/ai_platforms_developer_tooling/sources.jsonl",
+    "directions/ai_platforms_developer_tooling/claims.jsonl",
+    "directions/ai_platforms_developer_tooling/findings.jsonl",
+    "directions/ai_platforms_developer_tooling/snippets.jsonl",
+    "directions/ai_platforms_developer_tooling/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "sources_checked": ["s1"],
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false,
+  "note": "captures.json captures is empty, urls_fetched is empty, fetched is empty, packages_named is empty, package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. Pydantic, Claude, Python, and any other guessed library were not queried. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard Berkeley, codesupreme.ai, and Code Supreme remain separate from printed UC Berkeley, catalog cell Berkeley, packet iSchool URLs, and packet Codesupreme. Heard Claude remains separate from printed Anthropic. Packet codesupreme.ai, iSchool, and ai.engineer talk-page leads were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

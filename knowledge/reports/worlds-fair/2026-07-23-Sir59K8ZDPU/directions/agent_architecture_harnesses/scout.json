@@ -1,0 +1,561 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "run_id": "dc221f60-8a50-4706-80b1-bfb9dcbb019b",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened sources establish about the agent-loop claims in Sir59K8ZDPU: agents that perceive, decide, and act; Bohm and Jacopini 1966 sequence, conditionals, and loops as Turing completeness; loops that can break, drift, and raise token cost; a Claude loop that proposes tool parameters, checks stop reason, runs the tool, and validates with an ontology before side effects; and the strategy, framework, and tools named for that harness, keeping heard Claude separate from printed Anthropic unless a captured page equates them?",
+  "entity_ids": [
+    "p-john-mccarthy-heard",
+    "p-selfridge-heard",
+    "p-marvin-minsky-heard",
+    "p-bohm-heard",
+    "p-jacopini-heard",
+    "p-alan-turing-heard",
+    "paper-bohm-jacopini-1966-heard",
+    "paper-society-of-mind-heard",
+    "pr-claude-heard",
+    "c-claude-agent-loop-heard",
+    "c-expert-systems-80s-heard"
+  ],
+  "company": "Berkeley",
+  "division": "Berkeley",
+  "division_note": "Heard affiliation is Berkeley. Intake records that the speaker says he is an educator teaching at Berkeley now. Heard Berkeley is the affiliation this talk is about. Berkeley is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Heard Berkeley was not equated to printed UC Berkeley, to printed catalog cell Berkeley, or to packet iSchool URLs. The recording never says UC Berkeley, iSchool, or School of Information. Catalog cell Berkeley is a printed string, not a resolved division. No Tavily URL returned, so no searched page settled a division or equated those strings.",
+  "name_separation": {
+    "heard_claude_not_equated_to_printed_anthropic": "Heard Claude was searched as the recording product string. Printed Anthropic was searched as a separate string. The recording never says Anthropic. No Tavily URL returned. Heard Claude was not equated to printed Anthropic.",
+    "heard_berkeley_not_equated_to_printed_uc_berkeley_or_ischool": "Heard Berkeley was searched as the recording affiliation. Printed UC Berkeley and packet iSchool were searched as separate strings. No Tavily URL returned. Heard Berkeley was not equated to printed UC Berkeley or to packet iSchool.",
+    "packet_claude_tool_use_loop_not_equated": "Packet label Claude tool use loop is a packet string. Intake records heard Claude agent and later tool use as a stop reason. Those strings were kept. No Tavily URL returned.",
+    "packet_urls_not_evidence": "Packet URLs, including https://www.youtube.com/watch?v=Sir59K8ZDPU, https://ai.engineer/talks/ontologies-for-agentic-systems, https://ai.engineer/api/og/talk/ontologies-for-agentic-systems, https://www.sciencedirect.com/science/article/pii/S1042814383710083, https://ischool.berkeley.edu/, and https://www.ischool.berkeley.edu/people/frank-coyle, were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. Intake summary, entities, continuity, directions.json, and packet files were the scout inputs."
+  },
+  "queries": [
+    {
+      "query": "Bohm Jacopini 1966 Flow diagrams Turing machines arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "First MCP paper hunt for heard Bohm and Jacopini 1966 plus arxiv. HTTPS used the same query once. Both returned HTTP 432, plan usage limit, no URL. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. No arXiv abs URL was invented. Bohm and Jacopini 1966 may not be on arXiv; no primary locator was returned."
+    },
+    {
+      "query": "Bohm Jacopini 1966 Flow diagrams Turing machines and languages with only two formation rules",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "arXiv-domain hunt for the 1966 paper. HTTP 432, no URL. No arXiv abs URL invented."
+    },
+    {
+      "query": "Claude agent loop stop reason tool use ontology",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for the heard Claude loop: stop reason, tool use, and ontology. Heard Claude was not rewritten as Anthropic. HTTP 432, no URL."
+    },
+    {
+      "query": "agent perceive decide act McCarthy Selfridge Minsky",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for agents that perceive, decide, and act, with heard McCarthy, Selfridge, and Minsky. HTTP 432, no URL."
+    },
+    {
+      "query": "Marvin Minsky Society of Mind",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_paper-society-of-mind-heard",
+      "note": "Heard title Society of Mind with heard Marvin Minsky. Intake records that the recording does not say whether this is a book or a paper. HTTP 432, no URL."
+    },
+    {
+      "query": "Bohm Jacopini 1966 sequence conditionals loops Turing completeness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for heard sequence, conditionals, and loops as Turing completeness. HTTP 432, no URL."
+    },
+    {
+      "query": "agent loops break drift token cost",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for loops that can break, drift, and raise token cost. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude agent proposes tool parameters stop reason ontology validator",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for the heard Claude loop that proposes tool parameters, checks stop reason, runs the tool, and validates with an ontology. HTTP 432, no URL."
+    },
+    {
+      "query": "Why Agentic Systems Need Ontologies Frank Coyle",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Printed catalog title hunt. Catalog title is a printed string. HTTP 432, no talk-page URL."
+    },
+    {
+      "query": "Sir59K8ZDPU",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk video id hunt. The YouTube watch URL was not returned by Tavily and was not added."
+    },
+    {
+      "query": "Bohm Jacopini 1966",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Primary-locator hunt for heard Bohm and Jacopini 1966 without assuming arXiv. HTTP 432, no URL."
+    },
+    {
+      "query": "Bohm Jacopini 1966 arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Follow-up arXiv hunt without a domain filter. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Marvin Minsky Society of Mind arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "arXiv hunt for heard Society of Mind. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Claude agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_pr-claude-heard",
+      "note": "Heard product Claude. Printed Anthropic was not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "Anthropic tool use stop_reason",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_anthropic_separate",
+      "note": "Printed Anthropic kept separate from heard Claude. The recording never says Anthropic. HTTP 432, no URL. The two strings were not equated."
+    },
+    {
+      "query": "Berkeley agent ontology harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_o-berkeley-heard",
+      "note": "Heard affiliation Berkeley. Printed UC Berkeley and packet iSchool were not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "UC Berkeley agent ontology harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_uc_berkeley_separate",
+      "note": "Printed UC Berkeley kept separate from heard Berkeley. HTTP 432, no URL. The two strings were not equated."
+    },
+    {
+      "query": "Flow diagrams Turing machines and languages with only two formation rules Communications of the ACM",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Primary-locator hunt for the 1966 paper title and venue as search terms. HTTP 432, no URL. No CACM or publisher URL was invented."
+    },
+    {
+      "query": "John McCarthy agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_p-john-mccarthy-heard",
+      "note": "Heard name John McCarthy. HTTP 432, no URL."
+    },
+    {
+      "query": "Selfridge early AI agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_p-selfridge-heard",
+      "note": "Heard surname Selfridge. No given name was added from memory. HTTP 432, no URL."
+    },
+    {
+      "query": "Alan Turing computable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_p-alan-turing-heard",
+      "note": "Heard name Alan Turing with the heard computable claim. HTTP 432, no URL."
+    },
+    {
+      "query": "iSchool Berkeley agent ontology",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "packet_ischool_separate",
+      "note": "Packet iSchool kept separate from heard Berkeley. The recording never says iSchool. HTTP 432, no URL. iSchool was not equated to heard Berkeley."
+    },
+    {
+      "query": "Claude agent loop GitHub repository ontology",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for the heard Claude agent loop. Intake records that the recording names no GitHub owner or repository path. HTTP 432, no URL. No repository URL invented."
+    },
+    {
+      "query": "1980s expert systems AI winter",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for the heard 1980s expert systems and AI winter example. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude agent tool loop demonstration Python",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for the heard Claude agent example in Python. HTTP 432, no URL."
+    },
+    {
+      "query": "Berkeley agent ontology harness strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for heard Berkeley. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude agent loop framework ontology",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for the heard Claude agent loop. Heard Claude was not rewritten as Anthropic. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude Pydantic ontology validator tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for heard Claude, Pydantic, and ontology validator. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude tool use stop reason",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard Claude paired with heard tool use and stop reason. Printed Anthropic was not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "Frank Coyle Claude agent loop ontology",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Heard speaker paired with the heard Claude agent loop. HTTP 432, no URL."
+    },
+    {
+      "query": "arxiv.org Bohm Jacopini flow diagrams",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Follow-up arxiv.org hunt. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Berkeley agent orchestration strategy framework tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Orchestration hunt for heard Berkeley. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude agent GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard Claude. HTTP 432, no URL."
+    },
+    {
+      "query": "agents perceive decide and act",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for the heard agent definition. HTTP 432, no URL."
+    },
+    {
+      "query": "Pydantic at the door ontology at the ledger",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for the heard validation slogan beside the Claude loop. HTTP 432, no URL."
+    },
+    {
+      "query": "Society of Mind paper",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for heard Society of Mind. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude tool use official documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "official_docs",
+      "note": "Official-docs hunt for heard Claude. Printed Anthropic was not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "Anthropic Claude tool use documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_anthropic_separate",
+      "note": "Printed Anthropic documentation hunt. Kept separate from heard Claude. HTTP 432, no URL. No captured page equated the strings."
+    },
+    {
+      "query": "Bohm Jacopini Flow diagrams and Turing machines primary source",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Primary-locator hunt for Bohm and Jacopini. HTTP 432, no URL. Packet ScienceDirect URL was not added."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 39,
+    "mcp_calls": 39,
+    "https_calls": 1,
+    "total_tavily_calls": 40
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "url_shortlist": [],
+  "shortlist": [],
+  "shortlist_count": 0,
+  "already_captured_not_tavily": [],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://www.youtube.com/watch?v=Sir59K8ZDPU",
+      "reason": "Packet YouTube lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/talks/ontologies-for-agentic-systems",
+      "reason": "Packet talk-page lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/api/og/talk/ontologies-for-agentic-systems",
+      "reason": "Packet talk-page lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S1042814383710083",
+      "reason": "Packet ScienceDirect lead that may relate to a 1966 paper locator. Tavily did not return this URL. Not shortlisted. Not opened. No primary locator was invented."
+    },
+    {
+      "url": "https://ischool.berkeley.edu/",
+      "reason": "Packet iSchool homepage lead. Outside equating heard Berkeley. Tavily did not return this URL. Not shortlisted. Not opened. Heard Berkeley was not equated to iSchool."
+    },
+    {
+      "url": "https://www.ischool.berkeley.edu/people/frank-coyle",
+      "reason": "Packet iSchool person-page lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Claude agent loop GitHub repository ontology",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Follow-up query Claude agent GitHub repository also returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository path. No repository was filled from memory."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "Bohm Jacopini 1966 Flow diagrams Turing machines arxiv",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "primary_locator": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up queries Bohm Jacopini 1966, Bohm Jacopini 1966 arxiv, arxiv.org Bohm Jacopini flow diagrams, Marvin Minsky Society of Mind arxiv, Society of Mind paper, and Bohm Jacopini Flow diagrams and Turing machines primary source also returned HTTP 432 and no URL. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. Bohm and Jacopini 1966 may not be on arXiv. No arXiv abs URL and no primary locator were invented from memory. Packet ScienceDirect URL was not added."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "1980s expert systems AI winter",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Intake records a spoken 1980s expert-systems example and a Claude agent loop demonstration with no named customer deployment. Packet URLs were not opened and were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Claude agent tool loop demonstration Python",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up queries Why Agentic Systems Need Ontologies Frank Coyle, Sir59K8ZDPU, and Frank Coyle Claude agent loop ontology also returned HTTP 432. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "required": true,
+    "required_reason": "The direction is agent_architecture_harnesses. The talk describes a Claude agent loop with a surrounding harness. Strategy, framework, and tools were hunted. The division is heard Berkeley. Heard Berkeley was not equated to printed UC Berkeley or to packet iSchool.",
+    "company": "Berkeley",
+    "division": "Berkeley",
+    "printed_uc_berkeley_not_spoken": "UC Berkeley",
+    "packet_ischool_not_spoken": "iSchool; ischool.berkeley.edu",
+    "heard_claude_not_equated_to_printed_anthropic": "Claude; Anthropic",
+    "division_note": "Heard Berkeley is the affiliation this talk is about. Berkeley is not a mega-company parent with a named cloud division. Printed UC Berkeley and packet iSchool stay separate strings. Heard Claude stays separate from printed Anthropic. No source was returned for strategy, framework, or tools.",
+    "strategy": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Berkeley agent ontology harness strategy",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Follow-up query Berkeley agent orchestration strategy framework tools also returned HTTP 432. Intake records a heard ontology-guardrail approach around a Claude agent loop. No Tavily page confirmed that strategy. The strategy piece was not filled from memory. The talk does not name a large-company orchestration strategy beyond the heard educator loop; without an opened source the piece stays insufficient."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Claude agent loop framework ontology",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Intake records a classic Python loop and a Claude agent example. No named public framework was returned. No framework name was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Claude Pydantic ontology validator tools",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up query Claude tool use stop reason also returned HTTP 432. Intake records heard Claude, Python, Pydantic, stop reason, tool use, and an ontology validator. No Tavily page listed the tools. Heard Claude was not rewritten as Anthropic. The tools piece was not filled from memory."
+    }
+  },
+  "tavily_status": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 39,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "mcp_documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_call_count": 1,
+    "https_http_status": 432,
+    "https_note": "After MCP HTTP 432, one HTTPS POST used query Bohm Jacopini 1966 Flow diagrams Turing machines arxiv and returned HTTP 432, a plan usage limit, with error This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. No further HTTPS queries were sent. The key was not printed.",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH and was not installed. The one HTTPS search returned HTTP 432. No Tavily URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Heard Claude was not equated to printed Anthropic. Heard Berkeley was not equated to printed UC Berkeley or to packet iSchool. No arXiv abs URL was invented. Firecrawl was not called. No snippets were written. No page was opened. The transcript was not read."
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 39,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "firecrawl_called": false,
+    "snippets_written": false
+  },
+  "heard_vs_printed": {
+    "heard_claude": "Claude",
+    "printed_anthropic": "Anthropic",
+    "recording_says_anthropic": false,
+    "claude_equated_to_anthropic": false,
+    "heard_berkeley": "Berkeley",
+    "printed_uc_berkeley": "UC Berkeley",
+    "printed_catalog_cell": "Berkeley",
+    "packet_ischool": "iSchool",
+    "berkeley_equated_to_uc_berkeley": false,
+    "berkeley_equated_to_ischool": false,
+    "note": "Heard Claude was searched separately from printed Anthropic. Heard Berkeley was searched separately from printed UC Berkeley and packet iSchool. No Tavily URL returned, so no captured page equated those strings."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "insufficient_notes": [
+    {
+      "kind": "repository",
+      "reason": "Tavily returned HTTP 432 and no repository URL. The recording names no GitHub owner or path. No repository was filled from memory."
+    },
+    {
+      "kind": "paper",
+      "reason": "Tavily returned HTTP 432 and no arXiv abs URL or primary locator for Bohm and Jacopini 1966 or Society of Mind. No arXiv MCP is connected. No locator was invented."
+    },
+    {
+      "kind": "case_study",
+      "reason": "Tavily returned HTTP 432 and no case-study URL. The spoken 1980s expert-systems example and Claude loop have no opened source."
+    },
+    {
+      "kind": "demonstration",
+      "reason": "Tavily returned HTTP 432 and no demonstration or talk-page URL. Packet YouTube and ai.engineer URLs were not added."
+    },
+    {
+      "piece": "strategy",
+      "reason": "Tavily returned HTTP 432 and no strategy URL. Strategy was not filled from memory."
+    },
+    {
+      "piece": "framework",
+      "reason": "Tavily returned HTTP 432 and no framework URL. No named framework was filled from memory."
+    },
+    {
+      "piece": "tools",
+      "reason": "Tavily returned HTTP 432 and no tools URL. Heard Claude, Python, Pydantic, and ontology validator were not confirmed by an opened page."
+    }
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  },
+  "hunts_happened": {
+    "repository": true,
+    "paper": true,
+    "case_study": true,
+    "demonstration": true,
+    "strategy": true,
+    "framework": true,
+    "tools": true,
+    "claude_kept_separate_from_printed_anthropic": true,
+    "berkeley_kept_separate_from_uc_berkeley_and_ischool": true
+  },
+  "stopped": true,
+  "stopped_reason": "Tavily MCP returned HTTP 432 and no URL on every query. One HTTPS search also returned HTTP 432. The CLI was not on PATH. The shortlist is empty. The scout stopped."
+}

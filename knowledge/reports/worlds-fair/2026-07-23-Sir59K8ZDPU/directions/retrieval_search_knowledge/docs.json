@@ -1,0 +1,213 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "category_code": "retrieval_search_knowledge",
+  "run_id": "dc221f60-8a50-4706-80b1-bfb9dcbb019b",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T23:41:53Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said. Context7 does not establish Gruber 1993.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null, not a captured source page. claims.jsonl c7 and findings.jsonl f6 record that no package was named by a capture. sources.jsonl s2 records that no package was named. owner_repo is null. snippets.jsonl and demos.jsonl are empty. Scout query strings, packet leads, the direction question, heard schema.org, FOAF, Dublin Core, DBpedia, RDFS, OWL, owl, web object language, Gruber 1993, and intake entity names are not captured packages. RDFLib was not named by a capture and was not queried. OWL was not queried as a guessed library. schema.org was not queried as a guessed library. Context7 was not used to establish Gruber 1993. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "guessed_libraries_not_queried": [
+    "RDFLib",
+    "OWL",
+    "schema.org"
+  ],
+  "named_but_not_queried": [
+    {
+      "name": "RDFLib",
+      "where": "assignment instruction; not present in captures.json packages_named; not present in scout.json shortlist",
+      "why": "Guessed library. This direction's captures named no package. RDFLib was not named by a capture. It was not queried on Context7."
+    },
+    {
+      "name": "OWL",
+      "where": "captures.json question; captures.json entity_ids proto-owl-heard; captures.json name_separation.heard_owl_and_owl_kept; scout.json queries W3C OWL Web Ontology Language transitive functional disjoint properties, web object language OWL ontology, Web Ontology Language OWL W3C, owl disjoint property customer support rep ontology, and OWL 2 Web Ontology Language Primer W3C; intake/entities.json proto-owl-heard",
+      "why": "Heard technology string. The speaker names OWL and later owl, and expands it as the web object language for for objects. Heard OWL, heard owl, and the heard expansion web object language were not equated to packet Web Ontology Language. No capture named an OWL package, library, or SDK. A heard protocol or technology name is not a captured package. OWL was not queried as a guessed library."
+    },
+    {
+      "name": "owl",
+      "where": "captures.json name_separation.heard_owl_and_owl_kept; scout.json query owl disjoint property customer support rep ontology; intake/entities.json proto-owl-heard recording_form",
+      "why": "Heard lowercase technology string. Heard owl was kept. It was not rewritten to packet Web Ontology Language. No capture named an owl package. Not queried."
+    },
+    {
+      "name": "web object language",
+      "where": "captures.json name_separation.heard_web_object_language_not_equated_to_packet_web_ontology_language; scout.json query web object language OWL ontology; intake/entities.json proto-owl-heard recording_form",
+      "why": "Heard expansion string. The heard expansion web object language was not rewritten to packet Web Ontology Language. No captured page equated those strings. A heard expansion is not a captured package. Not queried."
+    },
+    {
+      "name": "Web Ontology Language",
+      "where": "captures.json name_separation.heard_web_object_language_not_equated_to_packet_web_ontology_language; scout.json queries Web Ontology Language OWL W3C and OWL 2 Web Ontology Language Primer W3C; scout.json heard_vs_printed",
+      "why": "Packet expansion string. Kept separate from the heard expansion web object language. A packet spelling is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "schema.org",
+      "where": "captures.json question; captures.json entity_ids pr-schema-org-heard; scout.json queries schema.org official vocabulary types properties, schema.org GitHub vocabulary repository, and schema.org reuse ontology vocabulary demonstration; intake/entities.json pr-schema-org-heard",
+      "why": "Heard taxonomy string. The speaker names schema.org as an existing set of terms and relationships to reuse. No capture named a schema.org package, library, or SDK. A heard taxonomy name is not a captured package. schema.org was not queried as a guessed library."
+    },
+    {
+      "name": "FOAF",
+      "where": "captures.json entity_ids pr-foaf-heard; captures.json name_separation.heard_foaf_friend_of_a_friend_kept; scout.json queries FOAF Friend of a Friend ontology vocabulary, FOAF vocabulary specification xmlns.com/foaf, and FOAF Friend of a Friend GitHub vocabulary; intake/entities.json pr-foaf-heard",
+      "why": "Heard taxonomy string. Heard FOAF and Friend of a Friend stay spoken strings. No capture named a FOAF package, library, or SDK. A heard taxonomy name is not a captured package. Not queried."
+    },
+    {
+      "name": "Friend of a Friend",
+      "where": "captures.json name_separation.heard_foaf_friend_of_a_friend_kept; scout.json queries FOAF Friend of a Friend ontology vocabulary and FOAF Friend of a Friend GitHub vocabulary; intake/entities.json pr-foaf-heard recording_form",
+      "why": "Heard taxonomy expansion. No capture named a Friend of a Friend package. Not queried."
+    },
+    {
+      "name": "Dublin Core",
+      "where": "captures.json entity_ids pr-dublin-core-heard; scout.json queries Dublin Core metadata terms DCMI official and Dublin Core DCMI GitHub metadata terms; intake/entities.json pr-dublin-core-heard",
+      "why": "Heard taxonomy string. The speaker names the Dublin Core as an early attempt at terms for research papers and books. No capture named a Dublin Core package, library, or SDK. A heard taxonomy name is not a captured package. Not queried."
+    },
+    {
+      "name": "DBpedia",
+      "where": "captures.json entity_ids pr-dbpedia-heard; captures.json name_separation.heard_wikipedia_kept_separate_from_dbpedia; scout.json queries DBpedia ontology Wikipedia knowledge graph, DBpedia GitHub ontology extraction, DBpedia case study Wikipedia knowledge graph deployment, Wikipedia based on DBpedia ontology, and DBpedia A Nucleus for a Web of Open Data arxiv; intake/entities.json pr-dbpedia-heard",
+      "why": "Heard taxonomy string. The speaker says Wikipedia is based on an ontology called DBpedia. Heard Wikipedia stayed separate from heard DBpedia. No capture named a DBpedia package, library, or SDK. A heard taxonomy name is not a captured package. Not queried."
+    },
+    {
+      "name": "RDFS",
+      "where": "captures.json entity_ids proto-rdfs-heard; scout.json queries W3C RDF Schema rdfs:domain rdfs:range, RDFS domain range teaches teacher student inference example, and RDF Schema 1.1 W3C Recommendation domain range; intake/entities.json proto-rdfs-heard",
+      "why": "Heard technology string. The speaker names RDFS domain and range as auxiliary technologies beside the graph. No capture named an RDFS package, library, or SDK. A heard protocol or technology name is not a captured package. Not queried."
+    },
+    {
+      "name": "neuro-symbolic AI",
+      "where": "captures.json question; captures.json name_separation.heard_neuro_symbolic_ai_not_equated_to_packet_neurosymbolic_ai; scout.json queries neuro-symbolic AI probabilistic LLMs symbolic knowledge graphs and neuro-symbolic AI large language models knowledge graphs arxiv",
+      "why": "Heard approach string. Heard neuro-symbolic AI was not equated to packet Neurosymbolic AI or neurosymbolic AI. No capture named a neuro-symbolic AI package. An approach name is not a captured package. Not queried."
+    },
+    {
+      "name": "Neurosymbolic AI",
+      "where": "captures.json name_separation.heard_neuro_symbolic_ai_not_equated_to_packet_neurosymbolic_ai; scout.json query Neurosymbolic AI LLM ontology knowledge graph; scout.json heard_vs_printed",
+      "why": "Packet spelling. Kept separate from heard neuro-symbolic AI. A packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Wikipedia",
+      "where": "captures.json entity_ids o-wikipedia-heard; captures.json name_separation.heard_wikipedia_kept_separate_from_dbpedia; scout.json queries Wikipedia based on DBpedia ontology and DBpedia ontology Wikipedia knowledge graph; intake/entities.json o-wikipedia-heard",
+      "why": "Heard organization or example string. Heard Wikipedia stayed separate from heard DBpedia. An organization or example name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Gruber 1993",
+      "where": "captures.json entity_ids p-gruber-heard and paper-gruber-1993-heard; captures.json name_separation.heard_gruber_surname_unresolved; scout.json hunts.paper; claims.jsonl c2; intake/entities.json paper-gruber-1993-heard",
+      "why": "Spoken citation. The speaker names Gruber, 1993, and quotes a formal specification of a shared conceptualization. No paper title is spoken. Heard Gruber stays an unresolved surname. Packet tomgruber.org URLs were not opened. Context7 does not establish a paper. Context7 was not used to establish Gruber 1993. Not queried."
+    },
+    {
+      "name": "Pydantic",
+      "where": "intake/entities.json l-pydantic-heard; directions.json tools_protocols_integrations, ai_platforms_developer_tooling, and security_safety_identity_governance entity_ids l-pydantic-heard",
+      "why": "Heard library on the same talk. Pydantic is not in this direction's entity_ids. This direction's captures named no package. A library named by intake for other directions is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "Python",
+      "where": "intake/entities.json pr-python-heard; directions.json tools_protocols_integrations and ai_platforms_developer_tooling entity_ids pr-python-heard",
+      "why": "Heard language on the same talk. Python is not in this direction's entity_ids. A language name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "Claude",
+      "where": "intake/entities.json pr-claude-heard; directions.json tools_protocols_integrations, ai_platforms_developer_tooling, agent_architecture_harnesses, and security_safety_identity_governance entity_ids pr-claude-heard",
+      "why": "Heard product on the same talk. Claude is not in this direction's entity_ids. Heard Claude was not equated to printed Anthropic. A product name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries schema.org GitHub vocabulary repository, DBpedia GitHub ontology extraction, Dublin Core DCMI GitHub metadata terms, and FOAF Friend of a Friend GitHub vocabulary",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://schema.org/",
+      "where": "captures.json not_opened; captures.json guessed_docs_fetched false; captures.json schema_org_opened false",
+      "why": "Guessed official schema.org host. Scout did not shortlist this URL. It was not opened. A guessed docs URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.w3.org/TR/rdf-schema/",
+      "where": "captures.json not_opened; captures.json w3c_opened false",
+      "why": "Guessed W3C RDFS documentation. Scout did not shortlist this URL. It was not opened. A guessed docs URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.w3.org/TR/owl2-overview/",
+      "where": "captures.json not_opened; captures.json w3c_opened false",
+      "why": "Guessed W3C OWL documentation. Scout did not shortlist this URL. It was not opened. A guessed docs URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.dbpedia.org/",
+      "where": "captures.json not_opened; captures.json dbpedia_opened false",
+      "why": "Guessed official DBpedia host. Scout did not shortlist this URL. It was not opened. A guessed docs URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://xmlns.com/foaf/spec/",
+      "where": "captures.json not_opened",
+      "why": "Guessed FOAF specification host. Scout did not shortlist this URL. It was not opened. A guessed docs URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/",
+      "where": "captures.json not_opened",
+      "why": "Guessed Dublin Core specification host. Scout did not shortlist this URL. It was not opened. A guessed docs URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://tomgruber.org/writing/ontolingua-kaj-1993/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json gruber_opened false; captures/empty-shortlist.md",
+      "why": "Packet Gruber publisher lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Context7 was not used to establish Gruber 1993. Not queried."
+    },
+    {
+      "name": "https://tomgruber.org/writing/ontolingua-kaj-1993.pdf",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json gruber_opened false",
+      "why": "Packet Gruber PDF lead. Tavily did not return this URL. It was not shortlisted and was not opened. No PDF was committed. A packet URL is not a captured package. Context7 was not used to establish Gruber 1993. Not queried."
+    },
+    {
+      "name": "https://ai.engineer/talks/ontologies-for-agentic-systems",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet talk-page lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=Sir59K8ZDPU",
+      "where": "captures.json not_opened; captures.json not_on_shortlist.youtube; captures/empty-shortlist.md",
+      "why": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. It was not opened. A talk URL is not a package named by a capture. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/retrieval_search_knowledge/captures.json",
+    "directions/retrieval_search_knowledge/scout.json",
+    "directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+    "directions/retrieval_search_knowledge/sources.jsonl",
+    "directions/retrieval_search_knowledge/claims.jsonl",
+    "directions/retrieval_search_knowledge/findings.jsonl",
+    "directions/retrieval_search_knowledge/snippets.jsonl",
+    "directions/retrieval_search_knowledge/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "sources_checked": ["s1", "s2"],
+  "note": "captures.json capture_count is 0 and fetched is empty. packages_named is [] and package_named_by_capture is false. The scout shortlist is empty after Tavily HTTP 432. The capture file is a status note with url null. No captured page named a package, so resolve-library-id and query-docs were not called. RDFLib, OWL, and schema.org were not queried as guessed libraries. Context7 was not used to establish Gruber 1993. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard neuro-symbolic AI was not equated to packet Neurosymbolic AI. Heard OWL, heard owl, and the heard expansion web object language were not equated to packet Web Ontology Language. Heard Gruber stays an unresolved surname. Heard Wikipedia stayed separate from heard DBpedia. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false,
+  "gruber_1993_established_by_context7": false
+}

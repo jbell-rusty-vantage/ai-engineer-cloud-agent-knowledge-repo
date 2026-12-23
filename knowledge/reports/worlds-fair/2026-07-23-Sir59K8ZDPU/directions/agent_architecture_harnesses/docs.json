@@ -1,0 +1,140 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "dc221f60-8a50-4706-80b1-bfb9dcbb019b",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T23:41:53Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], package_named_by_capture false, capture_count 4, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], page_opened false, page_captured false, and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md, captures/strategy.md, captures/framework.md, and captures/tools.md are insufficient notes with url null. orchestration.framework.named_framework is null. captures.json note records that no package was named by a capture. captures/tools.md records heard Claude, Python, Pydantic, stop reason, tool use, and an ontology validator as an intake lead, not as an opened source. Scout query strings, packet leads, the direction question, and intake entity names are not captured packages. Heard Claude was not queried as a guessed framework and was not equated to printed Anthropic. Heard Pydantic in intake/entities.json l-pydantic-heard is an unresolved library lead with canonical_url null; this direction's captures did not name it from an opened page. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 4,
+  "page_captured": false,
+  "page_opened": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Claude",
+      "where": "captures.json question; captures.json entity_ids pr-claude-heard; captures.json name_separation.heard_claude_not_equated_to_printed_anthropic; captures.json orchestration.framework query Claude agent loop framework ontology; captures.json orchestration.tools query Claude Pydantic ontology validator tools; captures/strategy.md; captures/framework.md; captures/tools.md; scout.json queries Claude agent and Claude agent loop framework ontology; intake/entities.json pr-claude-heard",
+      "why": "Heard product string. Intake records a Claude agent example. The recording never says Anthropic. Heard Claude was not equated to printed Anthropic. No opened page named Claude as a package, library, or SDK. A product name, a scout query string, and a guessed framework are not a captured package. Context7 was not queried for Claude."
+    },
+    {
+      "name": "Anthropic",
+      "where": "captures.json name_separation.heard_claude_not_equated_to_printed_anthropic; scout.json queries Anthropic tool use stop_reason and Anthropic Claude tool use documentation; scout.json heard_vs_printed.printed_anthropic",
+      "why": "Printed organization string kept separate from heard Claude. The recording never says Anthropic. No captured page equates those strings because no page was opened. An organization name and a guessed vendor string are not a captured package. Context7 was not queried for Anthropic."
+    },
+    {
+      "name": "Pydantic",
+      "where": "captures.json orchestration.tools query Claude Pydantic ontology validator tools; captures.json orchestration.tools.reason; captures/tools.md; scout.json query Claude Pydantic ontology validator tools; scout.json query Pydantic at the door ontology at the ledger; intake/entities.json l-pydantic-heard; intake/entities.json c-claude-agent-loop-heard",
+      "why": "Heard library string on an intake lead. Intake records that the speaker says Pydantic specifies parameter types. captures/tools.md records that intake note as a lead, not as an opened source. captures.json packages_named is []. No opened page attached a library URL. An intake entity name and a scout query string are not a package named by this direction's captures. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "Python",
+      "where": "captures.json hunts.demonstration query Claude agent tool loop demonstration Python; captures/framework.md; captures/tools.md; scout.json query Claude agent tool loop demonstration Python; intake/entities.json pr-python-heard",
+      "why": "Heard language string. Intake records a classic Python loop. captures/framework.md records that intake note as a lead, not as an opened source. A language name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "ontology validator",
+      "where": "captures.json question; captures.json orchestration.tools; captures/tools.md; scout.json query Claude agent proposes tool parameters stop reason ontology validator; intake/entities.json c-claude-agent-loop-heard",
+      "why": "Heard harness check beside the Claude loop. No opened page listed it as a package. A heard validator role is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "stop reason; tool use",
+      "where": "captures.json orchestration.tools related query Claude tool use stop reason; captures/tools.md; scout.json queries Claude tool use stop reason and Claude tool use official documentation",
+      "why": "Heard loop terms. No opened page named them as a package, library, or SDK. Heard terms are not captured packages. Not queried."
+    },
+    {
+      "name": "Berkeley",
+      "where": "captures.json company; captures.json division; captures.json name_separation.heard_berkeley_not_equated_to_printed_uc_berkeley_or_ischool; captures/strategy.md; captures/framework.md; captures/tools.md; scout.json company; intake/entities.json o-berkeley-heard",
+      "why": "Heard affiliation string. Heard Berkeley is the affiliation this talk is about. An organization name is not a package named by a capture. Heard Berkeley was not equated to printed UC Berkeley, to printed catalog cell Berkeley, or to packet iSchool. Not queried."
+    },
+    {
+      "name": "UC Berkeley",
+      "where": "captures.json printed_uc_berkeley; captures.json name_separation.heard_berkeley_not_equated_to_printed_uc_berkeley_or_ischool; scout.json query UC Berkeley agent ontology harness",
+      "why": "Printed catalog title string. Kept separate from heard Berkeley. A printed affiliation spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "iSchool",
+      "where": "captures.json packet_ischool; captures.json name_separation.heard_berkeley_not_equated_to_printed_uc_berkeley_or_ischool; scout.json query iSchool Berkeley agent ontology",
+      "why": "Packet organization string. The recording never says iSchool. Kept separate from heard Berkeley. A packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Claude tool use loop",
+      "where": "captures.json name_separation.packet_claude_tool_use_loop_not_equated; intake/entities.json c-claude-agent-loop-heard packet_form",
+      "why": "Packet label. Intake records heard Claude agent and later tool use as a stop reason. Those strings were kept. A packet label is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=Sir59K8ZDPU",
+      "where": "captures.json packet_leads_not_opened; captures.json hunts.demonstration; scout.json packet_leads_not_returned",
+      "why": "Talk-page lead. Tavily did not return this URL. It was not opened. A YouTube URL is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://ai.engineer/talks/ontologies-for-agentic-systems",
+      "where": "captures.json packet_leads_not_opened; captures.json name_separation.packet_urls_not_evidence",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://ai.engineer/api/og/talk/ontologies-for-agentic-systems",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.sciencedirect.com/science/article/pii/S1042814383710083",
+      "where": "captures.json packet_leads_not_opened; captures.json hunts.paper",
+      "why": "Packet paper-locator lead. Tavily did not return this URL. It was not opened. A packet URL is not a captured package. Context7 does not establish a paper. Not queried."
+    },
+    {
+      "name": "https://ischool.berkeley.edu/",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet iSchool homepage lead. Tavily did not return this URL. It was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.ischool.berkeley.edu/people/frank-coyle",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet iSchool person-page lead. Tavily did not return this URL. It was not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/sources.jsonl",
+    "directions/agent_architecture_harnesses/claims.jsonl",
+    "directions/agent_architecture_harnesses/scout.json",
+    "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], package_named_by_capture is false, capture_count is 4, fetched is empty, and page_opened is false. The scout shortlist is empty after Tavily HTTP 432. Capture files are insufficient notes with url null. No captured page named a package, so resolve-library-id and query-docs were not called. Context7 was not queried for Claude, Anthropic, Pydantic, Python, or any guessed framework. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No framework was invented. Heard Claude was not equated to printed Anthropic. Heard Berkeley was not equated to printed UC Berkeley or to packet iSchool. Packet YouTube, ai.engineer, ScienceDirect, and iSchool URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}
