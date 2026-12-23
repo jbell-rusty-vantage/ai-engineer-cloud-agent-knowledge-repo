@@ -1,0 +1,116 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "coding_assistants",
+    "developer_platforms"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "The recording sketches coding-agent RL as traces, scores, and weight updates to explain why harness engineering is not enough. The talk is not an SFT, RLHF, DPO, or continual-learning recipe. Taxonomy inclusion requires that training method to be the primary subject."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording says loops maxing and more loops. It does not describe workflows, queues, retries, or a durable execution runtime. Taxonomy exclusion sends in-memory agent loops to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "The Faros AI report and outage stories are evidence of factory failure. Production tracing and incident-response tooling are not the subject."
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "reason": "Program design, call graphs, and vertical slices are planning artifacts for coding work. Context packing and memory systems are not the subject."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 4; person_match_count 2. Earlier catalog rows 8kMaTybvDUw and rmvDxxNubIg print Dex Horthy and HumanLayer or Humanlayer. No ledger line, committed bundle, or Drive folder for either. Heard Dex and Human Layer were not equated to those printed strings. Later xIt_mTQp6mY is Kyle Mistele, a different person, and is not an earlier match.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": "not called by intake",
+    "cli": "tvly not on PATH according to intake",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Parent pass may later capture packet-lead URLs and Firecrawl-found pages only after teams mark insufficient."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the platform claims in Ib5GBkD555M: Human Layer as an AI IDE and collaboration platform, building blocks for a software factory, a Figma-like workspace for heard cloud code and Codex, design partners, founding-engineer hiring in San Francisco, slides live, and try Human Layer at heard humanlayer.com free for small teams, keeping heard Dex, Human Layer, cloud code, and humanlayer.com separate from printed Dex Horthy, HumanLayer, Humanlayer, Claude Code, and packet humanlayer.dev unless a captured page equates them?",
+      "entity_ids": [
+        "p-dex-heard",
+        "p-dex-horthy-printed",
+        "o-human-layer-heard",
+        "o-humanlayer-printed",
+        "o-humanlayer-closed-printed",
+        "prod-human-layer",
+        "prod-cloud-code",
+        "prod-claude-code",
+        "prod-codex",
+        "prod-figma"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "question": "What do opened sources establish about the coding-agent and software-factory claims in Ib5GBkD555M: StrongDM lights-out factory, Human Layer July 2025 lights-off run, Faros AI review-quality report, Claude Code revenue path versus Aider and Code Buff, Calvin French Owen on Codex, Fastlane and Bybop examples, and the lights-back-on prescription of product review, architecture, program design, and vertical slices, keeping heard Dex, Human Layer, SweetBench, Code Buff, and cloud code separate from printed Dex Horthy, HumanLayer, SWE-bench, CodeBuff, and Claude Code unless a captured page equates them?",
+      "entity_ids": [
+        "p-dex-heard",
+        "o-human-layer-heard",
+        "o-strongdm",
+        "o-faros-ai",
+        "prod-claude-code",
+        "prod-aider",
+        "prod-code-buff",
+        "prod-codex",
+        "p-calvin-french-owen",
+        "r-fastlane",
+        "p-bybop",
+        "c-strongdm-lights-out",
+        "c-human-layer-july-2025",
+        "c-faros-report",
+        "c-fastlane-benchmark"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about harness, loop, and factory architecture in Ib5GBkD555M: the 2022 factory versus the agentic factory with harness, sandbox, and model; lights-off versus lights back on; harness engineering and loops maxing as insufficient; Claude Code as a model trained against its own harness; and the planning stack of product review, architecture, program design, call graphs, and vertical slices, naming Human Layer as the company and recording strategy, framework, and tools separately, and marking any missing piece insufficient?",
+      "entity_ids": [
+        "o-human-layer-heard",
+        "o-strongdm",
+        "prod-claude-code",
+        "prod-aider",
+        "prod-code-buff",
+        "p-dylan-mulroy",
+        "o-cloudflare",
+        "p-dentsu-bureau",
+        "c-human-layer-july-2025"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened sources establish about the evaluation claims in Ib5GBkD555M: SweetBench multilingual binary rewards on Redis, JQ, and Django; Fastlane hidden test and golden patch; models commenting out tests or adding try-catches; Sweep Marathon from Abundant AI; Deep Sweep from Data Curve; Frontier Code from Cognition; the claim that no good benchmark yet measures codebase quality; and the Faros AI report, keeping heard SweetBench, Sweep Marathon, Deep Sweep, Data Curve, and Abundant AI separate from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve unless a captured page equates them?",
+      "entity_ids": [
+        "b-sweetbench",
+        "b-swe-bench-printed",
+        "b-sweep-marathon",
+        "b-swe-marathon-printed",
+        "b-deep-sweep",
+        "b-deepswe-printed",
+        "b-frontier-code",
+        "o-abundant-ai",
+        "o-data-curve",
+        "o-datacurve-printed",
+        "o-cognition",
+        "o-faros-ai",
+        "r-redis",
+        "r-jq",
+        "r-django",
+        "r-fastlane",
+        "c-faros-report",
+        "c-fastlane-benchmark"
+      ],
+      "depends_on": []
+    }
+  ]
+}

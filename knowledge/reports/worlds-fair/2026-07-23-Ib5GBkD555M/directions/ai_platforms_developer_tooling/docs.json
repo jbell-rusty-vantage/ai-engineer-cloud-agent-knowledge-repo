@@ -1,0 +1,124 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "run_id": "f468bf1b-76c9-400c-a2a3-7691b3bd17e1",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T17:41:10Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "quota_status": "Context7 was not called because no captured package exists. MCP quota was not checked. The HTTPS API was not called. The key was not printed.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. captures.json captures is []. capture_count is 0. pages_captured is false. fetched is empty. urls_fetched is empty. locators is empty. owner_repo is null. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. sources.jsonl records only the failed scout search and the Tavily HTTPS HTTP 432 response. claims.jsonl c1 through c7 are insufficient and name no package, library, or SDK. snippets.jsonl and demos.jsonl are empty. No captured page named a package, library, or SDK. Question strings, scout queries, packet leads, heard product names, and intake entities were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "tavily_http_status": 432,
+  "named_but_not_queried": [
+    {
+      "name": "Human Layer",
+      "where": "captures.json division; captures.json question; scout.json queries; claims.jsonl c5",
+      "why": "Heard company and product string of this talk. No capture named a Human Layer package, library, or SDK. Not queried."
+    },
+    {
+      "name": "HumanLayer",
+      "where": "captures.json name_separation.heard_human_layer_not_equated_to_printed_humanlayer_or_humanlayer_cell; scout.json entity_ids o-humanlayer-printed; claims.jsonl c6",
+      "why": "Printed catalog or packet spelling kept separate from heard Human Layer. No captured page equated them. Not a captured package. Not queried."
+    },
+    {
+      "name": "Humanlayer",
+      "where": "captures.json name_separation.heard_human_layer_not_equated_to_printed_humanlayer_or_humanlayer_cell; scout.json entity_ids o-humanlayer-closed-printed; claims.jsonl c6",
+      "why": "Printed closed spelling kept separate from heard Human Layer and printed HumanLayer. No captured page equated them. Not a captured package. Not queried."
+    },
+    {
+      "name": "cloud code",
+      "where": "captures.json question; captures.json name_separation.heard_cloud_code_not_equated_to_claude_code; scout.json entity_ids prod-cloud-code; claims.jsonl c4 and c6",
+      "why": "Heard product string. Kept separate from Claude Code. No captured page named a cloud code package. Not queried."
+    },
+    {
+      "name": "Claude Code",
+      "where": "captures.json hunts.docs.queries_unsent Claude Code official documentation; captures.json name_separation.heard_cloud_code_not_equated_to_claude_code; scout.json entity_ids prod-claude-code",
+      "why": "Printed product string kept separate from heard cloud code. The docs query was not sent after Tavily HTTP 432. No captured page named a Claude Code package or SDK. Not queried."
+    },
+    {
+      "name": "Codex",
+      "where": "captures.json question; captures.json hunts.docs.queries_unsent Codex official documentation; captures.json name_separation.codex_not_openai_parent_match; scout.json entity_ids prod-codex",
+      "why": "Heard product string. Codex is not OpenAI as a parent match for this talk. The docs query was not sent after Tavily HTTP 432. No captured page named a Codex package or SDK. Not queried."
+    },
+    {
+      "name": "Figma",
+      "where": "captures.json question; captures.json name_separation.figma_is_analogy_not_speaker_company; scout.json entity_ids prod-figma; claims.jsonl c4",
+      "why": "Heard as an analogy for the collaborative workspace. Figma is not the speaker company. No captured page named a Figma package or SDK. Not queried."
+    },
+    {
+      "name": "humanlayer.com",
+      "where": "captures.json question; captures.json not_opened https://humanlayer.com/; captures.json name_separation.heard_humanlayer_com_not_equated_to_packet_humanlayer_dev; claims.jsonl c5",
+      "why": "Heard host. Scout did not return this URL. This role did not invent or open it. A host string is not a captured package. Not queried."
+    },
+    {
+      "name": "humanlayer.dev",
+      "where": "captures.json packet_leads_not_opened https://humanlayer.dev/; captures.json not_opened; claims.jsonl c6",
+      "why": "Packet host kept separate from heard humanlayer.com. Packet URLs were leads only and were not opened. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "Dex",
+      "where": "captures.json question; captures.json name_separation.heard_dex_not_equated_to_printed_dex_horthy; scout.json entity_ids p-dex-heard",
+      "why": "Heard speaker string. Kept separate from printed Dex Horthy. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Dex Horthy",
+      "where": "captures.json hunts.docs.queries_unsent Dex Horthy HumanLayer; captures.json name_separation.heard_dex_not_equated_to_printed_dex_horthy; scout.json entity_ids p-dex-horthy-printed",
+      "why": "Printed speaker string kept separate from heard Dex. The docs query was not sent after Tavily HTTP 432. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "AI IDE and collaboration platform",
+      "where": "captures.json question; captures.json hunts.docs.queries_sent Human Layer AI IDE collaboration platform; claims.jsonl c5",
+      "why": "Direction question and scout query string. Tavily returned HTTP 432 and no URL. No captured page named this as a package. Not queried."
+    },
+    {
+      "name": "software factory building blocks",
+      "where": "captures.json question; captures.json hunts.docs.queries_unsent Human Layer software factory building blocks; claims.jsonl c5",
+      "why": "Heard platform claim in the direction question. The docs query was not sent after Tavily HTTP 432. Not an installable package named by a capture. Not queried."
+    },
+    {
+      "name": "bash, grep, read, write, edit",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Intake records that the recording names no software library or package, and that bash, grep, read, write, and edit are heard as agent tools, not as named libraries. This direction's captures did not name those strings as packages. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/sources.jsonl",
+    "directions/ai_platforms_developer_tooling/claims.jsonl",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "directions/ai_platforms_developer_tooling/findings.jsonl",
+    "directions/ai_platforms_developer_tooling/snippets.jsonl",
+    "directions/ai_platforms_developer_tooling/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "sources_checked": ["s1", "s2"],
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "note": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Dex, Human Layer, cloud code, and humanlayer.com were kept separate from printed Dex Horthy, HumanLayer, Humanlayer, Claude Code, and packet humanlayer.dev. Codex was not treated as an OpenAI parent match. Figma was not treated as the speaker company. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

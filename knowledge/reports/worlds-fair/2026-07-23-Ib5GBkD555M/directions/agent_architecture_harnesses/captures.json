@@ -1,0 +1,243 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "run_id": "f468bf1b-76c9-400c-a2a3-7691b3bd17e1",
+  "category_code": "agent_architecture_harnesses",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T17:40:05Z",
+  "question": "What do opened sources establish about harness, loop, and factory architecture in Ib5GBkD555M: the 2022 factory versus the agentic factory with harness, sandbox, and model; lights-off versus lights back on; harness engineering and loops maxing as insufficient; Claude Code as a model trained against its own harness; and the planning stack of product review, architecture, program design, call graphs, and vertical slices, naming Human Layer as the company and recording strategy, framework, and tools separately, and marking any missing piece insufficient?",
+  "scout_path": "artifacts/runs/f468bf1b-76c9-400c-a2a3-7691b3bd17e1/directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "b46f3b50be93473261bd388345ebb1f24e1bcdd7e84a48a0a650eea19e50c9ca",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on 23 direction queries. HTTPS search returned HTTP 432. No URL was invented. Packet leads were not fetched.",
+  "scout_http_status": 432,
+  "tavily_http_status": 432,
+  "scout_query_count": 23,
+  "url_returned": false,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "new_urls_beyond_shortlist": false,
+  "packet_urls_opened": false,
+  "packet_used_as_evidence": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_mcp_connected": false,
+  "youtube_opened": false,
+  "talk_page_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "tag": null,
+  "fetched": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "packages_named": [],
+  "transcript_text_copied": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "company": "Human Layer",
+  "division": null,
+  "division_note": "Intake records that the recording says the company is Human Layer. No lab, platform group, or subsidiary was spoken. Human Layer is the company of this talk. HumanLayer is not a mega-company. Heard Human Layer was not equated to printed HumanLayer or Humanlayer. AWS is not Amazon. Claude Code is not Anthropic unless a source says so. Cloudflare is Dylan Mulroy's heard organization, not the speaker company. StrongDM is a cited factory builder, not the speaker company. No scout URL was available, so no captured page settled a division or equated the printed company spellings.",
+  "name_separation": {
+    "heard_human_layer_not_equated_to_printed_humanlayer_or_humanlayer_closed": "Heard Human Layer was searched as the company string. Printed HumanLayer and printed Humanlayer were searched as separate strings. No scout URL was available, so no captured page equated those strings.",
+    "heard_code_buff_not_equated_to_printed_codebuff": "Heard Code Buff was searched. Printed CodeBuff was not added to a query. No scout URL was available. Heard Code Buff was not equated to printed CodeBuff.",
+    "claude_code_not_anthropic": "Claude Code was searched as a product string. The recording does not say Anthropic. No scout URL was available. Claude Code was not rewritten as Anthropic.",
+    "cloudflare_not_speaker_company": "Dylan Mulroy from Cloudflare was searched as a cited person and organization. Cloudflare is not Human Layer. No scout URL was available.",
+    "packet_urls_not_evidence": "Packet URLs, including humanlayer.dev, were leads. Tavily did not return them. They were not shortlisted and were not opened."
+  },
+  "note": "No scout URL was available. The scout shortlist is empty after Tavily HTTP 432. This extractor fetched no URL, did not call Firecrawl, did not open packet URLs, and did not search. Strategy, framework, and tools stay separate insufficient notes. None was filled from memory or from the August packet. No framework was invented. Heard Human Layer was not equated to printed HumanLayer or Humanlayer. Heard Code Buff was not equated to printed CodeBuff. Claude Code was not rewritten as Anthropic. No YouTube capture was saved in this run, so none was reused. No PDF was committed. No transcript text is in this file. No mission was seeded.",
+  "packet_leads_not_opened": [
+    "https://humanlayer.dev/",
+    "https://www.humanlayer.dev/",
+    "https://humanlayer.dev/api/og",
+    "https://humanlayer.dev/api/advanced-context-engineering/og"
+  ],
+  "already_captured_not_tavily": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Aider GitHub repository",
+      "related_queries": [
+        "Code Buff GitHub repository",
+        "Human Layer GitHub repository"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; query Aider GitHub repository; follow-up queries Code Buff GitHub repository and Human Layer GitHub repository; MCP tavily_search HTTP 432; urls []; shortlist empty; no scout URL was available. Intake records that the recording names no GitHub owner or repository. Packet repository URLs were not opened.",
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. No GitHub URL was shortlisted. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "arxiv harness engineering coding agent software factory",
+      "related_queries": [
+        "arxiv.org agent harness sandbox model coding"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; query arxiv harness engineering coding agent software factory; follow-up query arxiv.org agent harness sandbox model coding; MCP tavily_search HTTP 432; arxiv_abs_url null; no scout URL was available. No arXiv MCP tool is connected. No abstract page was fetched. No PDF was saved. Intake records that the recording names no paper and no arXiv id.",
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "StrongDM lights-out software factory",
+      "related_queries": [
+        "Human Layer July 2025 lights off",
+        "Dentsu Bureau lights-off factory",
+        "StrongDM software factory case study"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; query StrongDM lights-out software factory; follow-up queries Human Layer July 2025 lights off, Dentsu Bureau lights-off factory, and StrongDM software factory case study; MCP tavily_search HTTP 432; urls []; no scout URL was available. Packet case-study URLs were not opened.",
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. No named deployment, customer, or internal-system page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Dylan Mulroy Cloudflare call graphs",
+      "related_queries": [
+        "Ib5GBkD555M Harness Engineering is not Enough"
+      ],
+      "http_status": 432,
+      "tavily_urls": [],
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; query Dylan Mulroy Cloudflare call graphs; follow-up query Ib5GBkD555M Harness Engineering is not Enough; MCP tavily_search HTTP 432; urls []; no YouTube capture was saved in this run; the YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added",
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. No demonstration page was captured."
+    }
+  },
+  "orchestration": {
+    "company": "Human Layer",
+    "division": null,
+    "printed_employer_cell": "Humanlayer",
+    "division_note": "Human Layer is the company of this talk. HumanLayer is not a mega-company. No division was spoken. Strategy, framework, and tools stay separate hunts. No scout URL was available for any of the three. Strategy, framework, and tools remain uncaptured. None was filled from memory or from the August packet.",
+    "strategy": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "Human Layer software factory strategy lights off lights back on",
+      "http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "34ea74e0b015c8c8357811fefbf08fa19d2d2da0efe02762845d1093ce235deb",
+      "claim_ids": ["c5"],
+      "locator": "scout.json orchestration.strategy; query Human Layer software factory strategy lights off lights back on; MCP tavily_search HTTP 432; urls []; no scout URL was available. Strategy remains uncaptured. Separate note captures/strategy.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "Human Layer planning stack product review architecture program design vertical slices",
+      "related_queries": [
+        "Human Layer harness framework agent architecture"
+      ],
+      "http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "4412d121dc6508e3799e6048dc2cd2c223f2aa96733f25479af121200392e12a",
+      "claim_ids": ["c6"],
+      "locator": "scout.json orchestration.framework; query Human Layer planning stack product review architecture program design vertical slices; follow-up query Human Layer harness framework agent architecture; MCP tavily_search HTTP 432; named_framework null; urls []; no scout URL was available. Framework remains uncaptured. No framework was invented. Separate note captures/framework.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. No named public framework was returned. No framework name was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "Claude Code Aider Code Buff harness tools",
+      "related_queries": [
+        "Human Layer Claude Code Aider Code Buff tools",
+        "Claude Code official documentation harness"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "abd4ad54da02c7c593bd611e5285eae9ab2602b0ce75cb9967045dc84c927406",
+      "claim_ids": ["c7"],
+      "locator": "scout.json orchestration.tools; query Claude Code Aider Code Buff harness tools; follow-up queries Human Layer Claude Code Aider Code Buff tools and Claude Code official documentation harness; MCP tavily_search HTTP 432; urls []; no scout URL was available. Tools remain uncaptured. Heard Code Buff was not equated to printed CodeBuff. Claude Code was not rewritten as Anthropic. Separate note captures/tools.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. No tools page was returned."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "Strategy, framework, and tools remain uncaptured. No missing orchestration piece was invented.",
+    "packet_humanlayer_dev": "Packet humanlayer.dev URLs were not on the shortlist. They were not fetched."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "query_count": 23,
+    "url_returned": false,
+    "firecrawl_called": false
+  },
+  "captures": [
+    {
+      "path": "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "982a8879feca82c695d2ffa0106d076ec0e2bf68fa8a3d124e7b718e8657fa53",
+      "locator": "scout.json shortlist is empty; every query urls_returned is empty; HTTP 432"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "url": null,
+      "piece": "strategy",
+      "tool": "direct",
+      "sha256": "34ea74e0b015c8c8357811fefbf08fa19d2d2da0efe02762845d1093ce235deb",
+      "locator": "strategy.md; scout.json orchestration.strategy; no scout URL was available; public strategy source insufficient"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "url": null,
+      "piece": "framework",
+      "tool": "direct",
+      "sha256": "4412d121dc6508e3799e6048dc2cd2c223f2aa96733f25479af121200392e12a",
+      "locator": "framework.md; scout.json orchestration.framework; named_framework null; no scout URL was available; public framework source insufficient"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "url": null,
+      "piece": "tools",
+      "tool": "direct",
+      "sha256": "abd4ad54da02c7c593bd611e5285eae9ab2602b0ce75cb9967045dc84c927406",
+      "locator": "tools.md; scout.json orchestration.tools; no scout URL was available; public tools source insufficient"
+    }
+  ]
+}

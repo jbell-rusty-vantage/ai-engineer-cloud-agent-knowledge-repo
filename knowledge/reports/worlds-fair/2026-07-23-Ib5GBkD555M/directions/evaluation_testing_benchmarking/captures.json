@@ -1,0 +1,208 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "run_id": "f468bf1b-76c9-400c-a2a3-7691b3bd17e1",
+  "category_code": "evaluation_testing_benchmarking",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T17:40:04Z",
+  "question": "What do opened sources establish about the evaluation claims in Ib5GBkD555M: SweetBench multilingual binary rewards on Redis, JQ, and Django; Fastlane hidden test and golden patch; models commenting out tests or adding try-catches; Sweep Marathon from Abundant AI; Deep Sweep from Data Curve; Frontier Code from Cognition; the claim that no good benchmark yet measures codebase quality; and the Faros AI report, keeping heard SweetBench, Sweep Marathon, Deep Sweep, Data Curve, and Abundant AI separate from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve unless a captured page equates them?",
+  "scout_path": "artifacts/runs/f468bf1b-76c9-400c-a2a3-7691b3bd17e1/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "8f3116072d6519c9ae2f7822d457ff036a4af917438ecc3ced48c90370163ad3",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 42,
+  "scout_mcp_attempt_count": 41,
+  "scout_https_query_count": 1,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_fetched": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "pdf_committed": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "capture_count": 0,
+  "capture_markdown_written": false,
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "locators": [],
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every query and no URL. One HTTPS fallback also returned HTTP 432. Packet leads are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture.",
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Heard SweetBench, Sweep Marathon, Deep Sweep, Data Curve, and Abundant AI stay separate from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve. No page was opened that could equate them. The August packet is a lead and is not evidence. Later committed-bundle URLs for Datacurve, DeepSWE, Cognition, or SWE-Marathon were not copied onto this shortlist and were not opened. No capture markdown was written. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written.",
+  "name_separation": {
+    "heard_sweetbench_not_equated_to_printed_swe_bench": "Heard SweetBench multilingual was not equated to printed SWE-bench multilingual. No page was opened that could equate them.",
+    "heard_sweep_marathon_not_equated_to_printed_swe_marathon": "Heard Sweep Marathon was not equated to printed SWE-Marathon. No page was opened that could equate them.",
+    "heard_deep_sweep_not_equated_to_printed_deepswe": "Heard Deep Sweep was not equated to printed DeepSWE. No page was opened that could equate them.",
+    "heard_data_curve_not_equated_to_printed_datacurve": "Heard Data Curve was not equated to printed Datacurve. No page was opened that could equate them.",
+    "heard_abundant_ai_not_equated_to_catalog_abundant": "Heard Abundant AI was not equated to catalog cells Abundant or Swe Marathon. No page was opened that could equate them.",
+    "heard_fastlane": "Heard Fastlane was kept as the Ruby worked example. Packet SWE-bench Fastlane Ruby example was not used as a settled identity. No page was opened.",
+    "frontier_code_cognition": "Heard Frontier Code and heard Cognition stay heard strings. No page was opened that could attach a canonical URL.",
+    "faros_ai": "Heard Faros AI stays the heard organization string. No report URL was opened.",
+    "redis_jq_django": "Heard Redis, JQ, and Django stay heard repository names. No GitHub owner is spoken. No repository page was opened.",
+    "human_layer": "Human Layer is the company of this talk. Heard Human Layer was not equated to printed HumanLayer or Humanlayer. Packet humanlayer.dev URLs were not opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com SweetBench",
+        "site:github.com SWE-bench",
+        "site:github.com Sweep Marathon",
+        "site:github.com SWE-Marathon",
+        "site:github.com Deep Sweep",
+        "site:github.com DeepSWE",
+        "site:github.com Frontier Code Cognition",
+        "Fastlane Ruby GitHub",
+        "Redis GitHub repository",
+        "JQ GitHub repository",
+        "Django GitHub repository"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake recorded that the recording names no GitHub owner or repository. Heard SweetBench, Sweep Marathon, and Deep Sweep were kept separate from printed SWE-bench, SWE-Marathon, and DeepSWE. Redis, JQ, Django, and Fastlane were kept as heard repository names."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "SweetBench multilingual arxiv",
+        "SWE-bench multilingual arxiv",
+        "Sweep Marathon arxiv",
+        "SWE-Marathon arxiv",
+        "Deep Sweep arxiv",
+        "DeepSWE arxiv",
+        "Frontier Code Cognition arxiv",
+        "site:arxiv.org SweetBench multilingual",
+        "site:arxiv.org SWE-bench multilingual",
+        "site:arxiv.org Sweep Marathon",
+        "site:arxiv.org SWE-Marathon",
+        "site:arxiv.org Deep Sweep",
+        "site:arxiv.org DeepSWE",
+        "site:arxiv.org Frontier Code Cognition"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source. Heard names and printed names stay separate."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Faros AI report pull request review quality",
+        "Faros AI",
+        "Fastlane hidden test golden patch"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. The Faros AI report and the Fastlane hidden-test and golden-patch example were not captured from an opened page. Packet URLs were not returned and were not opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "coding models commenting out tests try-catches benchmark",
+        "Frontier Code Cognition",
+        "Cognition AI Frontier Code"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. Packet demonstration and talk-page URLs were not returned and were not opened. No notebook, runnable example, or repository walk-through was captured. The Fastlane worked example, the try-catch and commented-test failure, and Frontier Code from Cognition were not captured from an opened page."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "SweetBench multilingual Redis JQ Django binary rewards",
+        "SWE-bench multilingual Redis JQ Django",
+        "Sweep Marathon Abundant AI",
+        "SWE-Marathon",
+        "Deep Sweep Data Curve",
+        "DeepSWE",
+        "Frontier Code Cognition",
+        "no good benchmark measures codebase quality"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "locator": "scout.json hunts.benchmark; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Heard SweetBench, Sweep Marathon, Deep Sweep, and Data Curve were kept separate from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve. Frontier Code from Cognition, binary rewards on Redis, JQ, and Django, and the claim that no good benchmark yet measures codebase quality were not established by an opened page. Tavily returned HTTP 432 and no URL. No printed benchmark name was substituted for a heard name."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "benchmark": "No benchmark URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=Ib5GBkD555M",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://humanlayer.dev/",
+      "reason": "Packet Humanlayer homepage lead. Heard Human Layer was not equated to printed Humanlayer. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://humanlayer.dev/api/og",
+      "reason": "Packet Humanlayer documentation lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://humanlayer.dev/api/advanced-context-engineering/og",
+      "reason": "Packet Humanlayer documentation lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.humanlayer.dev/",
+      "reason": "Packet Humanlayer resource lead. Scout did not shortlist this URL. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false,
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "called_once by scout; HTTP 432",
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "query_count": 42,
+    "mcp_attempt_count": 41,
+    "https_query_count": 1,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}
