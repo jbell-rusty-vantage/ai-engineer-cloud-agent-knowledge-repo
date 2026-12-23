@@ -1,0 +1,377 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "category_code": "prompting_llm_programming",
+  "question": "What do opened sources establish about the programming paradigm in GgLQ02aO-hs: separating the task from the model, heard DS9 / the S bar / Aspire / DSPy, signatures, the three parts what should happen / what must happen / what good looks like, the farm-invoice tax script, keyboard grammar and clarity commands, and swapping internals under a fixed contract, keeping heard Maxime Rivest, Isaac Miller, Max, DS9, Aspire, Chip A, and Jeppa separate from printed Stanford NLP, DSPy, GEPA, cmpnd, and Omar Khattab unless a captured page equates them?",
+  "entity_ids": [
+    "p-maxime-rivest-heard",
+    "p-isaac-miller-heard",
+    "lib-dspy-heard",
+    "lib-ds9-heard",
+    "cs-farm-invoices",
+    "cs-keyboard-grammar",
+    "o-stanford-nlp-printed"
+  ],
+  "do_not_equate": [
+    "Heard Maxime Rivest was not equated to a person page. Catalog Maxime Labonne is a different person. A shared given name is not a match. Tavily returned no URL.",
+    "Heard Isaac Miller was not equated to a person page. Catalog Isaac Robinson is a different person. Packet cmpnd employer was not opened and is not in the recording. Tavily returned no URL.",
+    "Heard Max was not equated to Maxime Rivest by an opened page. Tavily returned no URL.",
+    "Heard DS9, the S bar, and Aspire were not equated to heard DSPy or to printed DSPy. Those strings were searched separately where queries were sent. Tavily returned no URL.",
+    "Heard DSPy later in the recording matches the printed DSPy spelling as a string. No opened page attached a canonical URL. Packet repository and documentation URLs were not returned and were not shortlisted.",
+    "Heard Chip A and heard Jeppa were not equated to printed GEPA. Those strings were not rewritten. Further Chip A, Jeppa, and GEPA queries were stopped after plan_limit.",
+    "Printed Stanford NLP was not equated to heard DS9 community. The recording never says Stanford NLP or Stanford. Stanford is not Stanford NLP unless a source says so. Packet homepage https://nlp.stanford.edu/ was not opened.",
+    "Printed cmpnd was not equated to Isaac Miller. The recording never says cmpnd. Packet cmpnd URLs were not opened.",
+    "Printed Omar Khattab was not equated to the unnamed creator of DSPy. The recording does not say Omar Khattab. Catalog Omar Sanseviero is a different person.",
+    "Packet URLs, including https://dspy.ai/, https://github.com/stanfordnlp/dspy, https://dspy.ai/getting-started/gepa-optimization, https://dspy.ai/community/use-cases, https://www.cmpnd.ai/blog/separating-task-from-model.html, https://blog.isaacbmiller.com/posts/rlm, https://www.cmpnd.ai/blog/rlms-in-dspy.html, https://nlp.stanford.edu/, https://hai.stanford.edu/research/dspy-compiling-declarative-language-model-calls-into-state-of-the-art-pipelines, https://www.cmpnd.ai/, https://www.ai.engineer/, https://nextjs-conf-scheduler.sentry.dev/talks/aiewf-361-the-unreasonable-effectiveness-of-separating-the, and https://www.shopify.com/, were leads only. Tavily returned no URL, so those strings were not shortlisted."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH",
+  "https_fallback": "not called; MCP failed for quota, not for a non-quota reason",
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "query_count": 10,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "separating the task from the model DSPy signatures",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "direction",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "DS9 Aspire open-source Python AI programming",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "entity_lib-ds9-heard",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard DS9 and Aspire. Printed DSPy was not added to this query."
+    },
+    {
+      "query": "DSPy signatures what should happen what must happen what good looks like",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "entity_lib-dspy-heard",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard DSPy later in the recording, with the three task parts. Heard DS9 and Aspire were not added."
+    },
+    {
+      "query": "Maxime Rivest farm invoices tax extraction",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "case_study",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Maxime Rivest keyboard grammar command rewrite for clarity",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "case_study",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com stanfordnlp dspy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "repository",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed stanfordnlp/dspy repository hunt. Packet GitHub URL was not added. Intake records that the recording names no GitHub owner or repository."
+    },
+    {
+      "query": "site:arxiv.org DSPy signatures compiler language models",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "paper",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. The recording names no paper title and no arXiv id for this programming paradigm."
+    },
+    {
+      "query": "GgLQ02aO-hs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "demonstration",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Stanford NLP official homepage",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "entity_o-stanford-nlp-printed",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog organization cell Stanford NLP. Not equated to heard DS9 community. Intake already recorded HTTP 432 on this same query."
+    },
+    {
+      "query": "Isaac Miller DSPy swapping internals fixed contract",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "hunt": "entity_p-isaac-miller-heard",
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Isaac Miller with heard DSPy and the fixed-contract swap. Packet cmpnd was not added."
+    },
+    {
+      "query": "the S bar RLM recursive language models",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Heard the S bar. Stopped after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "DS9 community",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Heard DS9 community. Kept separate from printed Stanford NLP. Stopped after plan_limit."
+    },
+    {
+      "query": "Chip A metrics program",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Heard Chip A. Not equated to printed GEPA. Stopped after plan_limit."
+    },
+    {
+      "query": "Jeppa prompt optimizer Berkeley",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Heard Jeppa. Not equated to printed GEPA. Stopped after plan_limit."
+    },
+    {
+      "query": "GEPA DSPy",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Printed GEPA. The recording does not say GEPA. Stopped after plan_limit."
+    },
+    {
+      "query": "Omar Khattab DSPy",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Printed Omar Khattab. Not equated to the unnamed creator of DSPy. Stopped after plan_limit."
+    },
+    {
+      "query": "cmpnd Isaac Miller",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Printed cmpnd. The recording never says cmpnd. Stopped after plan_limit."
+    },
+    {
+      "query": "site:github.com DS9 Aspire",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Heard DS9 and Aspire repository hunt. Kept separate from printed stanfordnlp/dspy. Stopped after plan_limit."
+    },
+    {
+      "query": "Maxime Rivest Isaac Miller separating the task from the model",
+      "tool": "not_sent",
+      "http_status": null,
+      "urls": [],
+      "url_returned": false,
+      "outcome": "stopped_after_plan_limit",
+      "note": "Talk-title hunt. Stopped after plan_limit."
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "kind": "demonstration",
+      "origin": "assigned_video_id",
+      "query": null,
+      "note": "This session is assigned video_id GgLQ02aO-hs, so this watch URL may be shortlisted. Tavily did not return this URL. No YouTube capture was saved in this run. The page was not opened. Packet URLs were not used as this shortlist entry."
+    }
+  ],
+  "not_shortlisted": [
+    {
+      "url": "https://dspy.ai/",
+      "reason": "Packet DSPy documentation lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://github.com/stanfordnlp/dspy",
+      "reason": "Packet DSPy repository lead. Heard DS9 and Aspire were not equated to printed DSPy. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://dspy.ai/getting-started/gepa-optimization",
+      "reason": "Packet GEPA optimization lead. Heard Chip A and Jeppa were not equated to GEPA. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://dspy.ai/community/use-cases",
+      "reason": "Packet DSPy use-cases lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/separating-task-from-model.html",
+      "reason": "Packet cmpnd blog lead. The recording never says cmpnd. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://blog.isaacbmiller.com/posts/rlm",
+      "reason": "Packet RLM blog lead. Outside this direction's programming-paradigm hunt except as a packet lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/rlms-in-dspy.html",
+      "reason": "Packet RLM-in-DSPy lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://nlp.stanford.edu/",
+      "reason": "Packet Stanford NLP homepage lead. The recording never says Stanford NLP. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://hai.stanford.edu/research/dspy-compiling-declarative-language-model-calls-into-state-of-the-art-pipelines",
+      "reason": "Packet Stanford HAI DSPy lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.cmpnd.ai/",
+      "reason": "Packet cmpnd homepage lead. The recording never says cmpnd. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.ai.engineer/",
+      "reason": "Packet AI Engineer homepage lead. The recording does not say AI Engineer. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://nextjs-conf-scheduler.sentry.dev/talks/aiewf-361-the-unreasonable-effectiveness-of-separating-the",
+      "reason": "Packet talk-page lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.shopify.com/",
+      "reason": "Packet Shopify homepage lead. Shopify belongs to the evaluation direction. Tavily did not return this URL. Not opened. Not shortlisted."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "site:github.com stanfordnlp dspy"
+      ],
+      "note": "Repository query returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. Heard DS9 and Aspire were not equated to printed stanfordnlp/dspy. The follow-up query site:github.com DS9 Aspire was not sent after plan_limit. Packet GitHub URL was not returned and was not shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "queries": [
+        "site:arxiv.org DSPy signatures compiler language models"
+      ],
+      "note": "Paper query returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper title and no arXiv id for this programming paradigm. No arXiv MCP tool was connected. arxiv.org was searched through Tavily. Context7 was not used as a paper source. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Maxime Rivest farm invoices tax extraction",
+        "Maxime Rivest keyboard grammar command rewrite for clarity"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. Intake recorded farm-invoice tax extraction and keyboard grammar plus clarity commands as personal demonstrations, not customer deployments. Packet case-study URLs were not returned and were not shortlisted."
+    },
+    "demonstration": {
+      "status": "assigned_video_id_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+      ],
+      "queries": [
+        "GgLQ02aO-hs",
+        "separating the task from the model DSPy signatures",
+        "DSPy signatures what should happen what must happen what good looks like",
+        "Isaac Miller DSPy swapping internals fixed contract"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. The assigned YouTube watch URL is shortlisted because this session is assigned video_id GgLQ02aO-hs. Tavily did not return that URL. No YouTube capture was saved in this run. Packet talk-page and cmpnd URLs were not returned and were not shortlisted."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study"
+  ],
+  "url_count": 1,
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 10,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": false,
+    "firecrawl_called": false,
+    "extract_called": false,
+    "snippets_written": false,
+    "stopped_after_plan_limit": true,
+    "parent_prior_432": [
+      "Maxime Rivest DSPy",
+      "Isaac Miller DSPy",
+      "Stanford NLP official homepage",
+      "DSPy official documentation stanfordnlp dspy"
+    ],
+    "note": "Parent already observed HTTP 432 on Maxime Rivest DSPy. This scout still attempted ten direction queries. Every sent tavily_search call returned HTTP 432, a plan usage limit, and no URL. Further queries were not sent. HTTPS was not called because the failure was quota. tvly was not on PATH. No Tavily URL was returned. The shortlist contains only the assigned YouTube watch URL. Packet URLs stayed leads and were not invented onto the shortlist. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No snippet was written. No transcript text is in this file. No mission was seeded. No page was opened by this scout."
+  },
+  "note": "MCP tavily_search returned HTTP 432 on every sent query. query_count is 10 sent queries. url_returned is false. Heard Maxime Rivest, Isaac Miller, Max, DS9, Aspire, Chip A, and Jeppa were kept separate from printed Stanford NLP, DSPy, GEPA, cmpnd, and Omar Khattab. No captured page equated them."
+}

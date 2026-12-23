@@ -1,0 +1,296 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "category_code": "agent_architecture_harnesses",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T15:39:56Z",
+  "question": "What do opened sources establish about harnesses in GgLQ02aO-hs: separating the task from the model, its harness, and implementation details; moving the inside from a prompt to an agent, tools, and loop engineering; DSPy Flex / DSPy.flex as a module that learns a harness; and spec plus repository returning a PR, naming strategy, framework, and tools separately and marking a missing piece insufficient, without equating heard DS9 or Aspire to printed DSPy unless a captured page does so?",
+  "scout_path": "artifacts/runs/e8979151-6807-4a50-9de5-97cf3290ed37/directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "80b061dcc045d6a417a4a3366d49aff69c4d0bf6cb6f7fdadd91ad9581fb92a2",
+  "scout_shortlist": [
+    "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+  ],
+  "scout_url_count": 1,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "firecrawl_called": true,
+  "firecrawl_tool": "firecrawl_scrape",
+  "firecrawl_cli_on_path": false,
+  "firecrawl_conversationId": "970c3c66-277a-4706-a6e7-1cda3284f280",
+  "search_called": false,
+  "new_urls_opened": false,
+  "new_urls_beyond_shortlist": false,
+  "packet_urls_opened": false,
+  "packet_used_as_evidence": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "arxiv_opened": false,
+  "arxiv_mcp_connected": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "fetched": [
+    "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+  ],
+  "urls_fetched": [
+    "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+  ],
+  "urls_failed": [],
+  "capture_count": 5,
+  "packages_named": [
+    "DSPy"
+  ],
+  "packages_named_note": "The opened YouTube description prints DSPy. Chapter headings print DSPY. The description also prints RLMs and Skills. Those printed strings were recorded. Heard DS9 and Aspire were not equated to printed DSPy. Heard DSPy Flex and DSPy.flex were not rewritten as a settled package. Heard RLM was not equated to printed RLMs as a package page.",
+  "transcript_text_copied": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "youtube_transcript_section_used": false,
+  "division": "DS9 community",
+  "division_note": "The recording never says Stanford NLP or Stanford. The first speaker names the DS9 community. The second speaker later says DSPy community and DSPy ecosystem. Those heard strings were kept separate. Catalog organization cell Stanford NLP is a printed string. The opened YouTube title and description print DSPy, Maxime Rivest, Isaac Miller, and cmpnd. They do not print Stanford, Stanford NLP, DS9, or Aspire. Printed DSPy on the watch page was not used to rewrite the heard division. Shopify is a named enterprise case in another direction, not the speaker employer. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft.",
+  "name_separation": {
+    "heard_ds9_not_equated_to_printed_dspy": "Heard DS9 and printed DSPy remain separate. The opened YouTube page prints DSPy. It does not print DS9. The page was not used to equate those strings.",
+    "heard_aspire_not_equated_to_printed_dspy": "Heard Aspire and printed DSPy remain separate. The opened YouTube page prints DSPy. It does not print Aspire.",
+    "heard_dspy_flex_not_rewritten_as_settled_package": "Heard DSPy Flex and DSPy.flex were not rewritten as a settled package. The opened description does not print those strings. The chapter heading prints Flex and qualitative learning.",
+    "heard_rlm_not_equated_to_printed_rlms": "Heard RLM was not equated to a printed RLM package or paper page. The opened description prints RLMs.",
+    "recording_never_says_stanford_nlp": "The recording never says Stanford NLP. The opened YouTube title, description, and chapter headings do not print Stanford or Stanford NLP. Packet Stanford NLP URLs were not opened.",
+    "printed_cmpnd_not_opened": "The opened description prints cmpnd. cmpnd URLs were not on the shortlist and were not opened.",
+    "packet_dspy_urls_not_evidence": "Packet URLs https://dspy.ai/, https://github.com/stanfordnlp/dspy, and the cmpnd and RLM blog URLs were leads. They were not shortlisted and were not opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "urls": [],
+      "locator": "scout.json hunts.repository; shortlist has no GitHub URL; opened YouTube description prints no GitHub URL",
+      "reason": "Scout repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Packet stanfordnlp/dspy was not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; no arXiv abs URL on the shortlist; no arXiv MCP connected",
+      "reason": "Scout paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "locator": "scout.json hunts.case_study; Tavily returned no URL; opened YouTube description prints no case-study URL",
+      "reason": "Scout case-study queries returned HTTP 432 and no URL. The opened YouTube description prints no named customer or public case page. Spec plus repository returning a PR is not printed on the title, description, or chapter headings."
+    },
+    "demonstration": {
+      "status": "youtube_watch_page_captured",
+      "urls": [
+        "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+      ],
+      "locator": "captures/youtube.md Title, Channel, Dates, Description, and chapter headings. Watch-page Transcript section not used. No notebook or repository walk-through was captured.",
+      "reason": "The assignment-permitted YouTube watch URL was fetched with Firecrawl MCP firecrawl_scrape, HTTP 200. Packet talk-page and cmpnd URLs were not shortlisted and were not opened. No notebook, runnable example, or repository walk-through was shortlisted."
+    }
+  },
+  "orchestration": {
+    "division": "DS9 community",
+    "printed_employer_cell": "Stanford NLP",
+    "heard_later_community_strings": [
+      "DSPy community",
+      "DSPy ecosystem"
+    ],
+    "packet_parent_not_spoken": "Stanford University",
+    "division_note": "The recording never says Stanford NLP. The opened YouTube page prints DSPy and does not print Stanford NLP, DS9, or Aspire. Strategy, framework, and tools stay separate notes. No missing piece was filled from memory.",
+    "strategy": {
+      "status": "printed_partial",
+      "opened_scout_url": true,
+      "captured": true,
+      "urls": [
+        "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+      ],
+      "capture": "captures/strategy.md",
+      "sha256": "4fdeda3e78078acc06adeefada4c5d4b0116977f380f7ea0864b122d13dd14cd",
+      "locator": "captures/strategy.md; captures/youtube.md Title and Description; title prints Separating the Task from the Model; description prints declaring inputs and outputs without initially considering model capability, and implementation becoming flexible. The word harness is not printed on the title, description, or chapter headings."
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened_scout_url": true,
+      "captured": true,
+      "named_framework": "DSPy",
+      "named_framework_note": "Printed on the opened YouTube description. Chapter heading prints Flex. DSPy Flex and DSPy.flex are not printed on the title, description, or chapter headings.",
+      "urls": [
+        "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+      ],
+      "capture": "captures/framework.md",
+      "sha256": "834946b74cad0487b52b7682dba6598de99fb5047af6ed8c6cf33d81ed23ebd1",
+      "locator": "captures/framework.md; captures/youtube.md Description prints DSPy, Signature, DSPy 3.5, and DSPy 4.0; chapter heading Flex and qualitative learning. The page does not print that a module learns a harness."
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened_scout_url": true,
+      "captured": true,
+      "urls": [
+        "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+      ],
+      "capture": "captures/tools.md",
+      "sha256": "32231d6f86924d3ee2a67312c4d60513a52c29994afdcdf66e42819d43ba698c",
+      "locator": "captures/tools.md; captures/youtube.md Description prints tools, RLMs, and Skills. Loop engineering, spec plus repository returning a PR, and inbox drafted reply are not printed on the title, description, or chapter headings."
+    }
+  },
+  "not_opened_printed_urls": [
+    {
+      "url": "https://x.com/MaximeRivest",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed speaker URL. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://linkedin.com/in/maximerivest",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed speaker URL. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://maximerivest.com",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed speaker URL. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://x.com/isaacbmiller1",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed speaker URL. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/in/miller-isaac/",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed speaker URL. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/talks/GgLQ02aO-hs-the-unreasonable-effectiveness-of-separating-the-task-from-the-model",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed AIE talk page. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://ai.engineer",
+      "printed_on": "captures/youtube.md Description",
+      "reason": "Printed conference landing page. Not on the shortlist. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/@aiDotEngineer",
+      "printed_on": "captures/youtube.md Channel",
+      "reason": "Printed channel URL. Not on the shortlist. Not opened."
+    }
+  ],
+  "not_opened_packet_urls": [
+    {
+      "url": "https://dspy.ai/",
+      "reason": "Packet lead for printed DSPy documentation. Not shortlisted. Not opened. Heard DS9 and Aspire were not equated to printed DSPy."
+    },
+    {
+      "url": "https://github.com/stanfordnlp/dspy",
+      "reason": "Packet lead for printed stanfordnlp/dspy. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/separating-task-from-model.html",
+      "reason": "Packet lead for DSPy.flex preview. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://blog.isaacbmiller.com/posts/rlm",
+      "reason": "Packet lead for RLMs. Not shortlisted. Not opened. Heard RLM was not equated to a printed RLM page."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/rlms-in-dspy.html",
+      "reason": "Packet lead for RLMs in DSPy. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://nlp.stanford.edu/",
+      "reason": "Packet lead for printed Stanford NLP. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://hai.stanford.edu/research/dspy-compiling-declarative-language-model-calls-into-state-of-the-art-pipelines",
+      "reason": "Packet lead for a Stanford HAI DSPy page. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.cmpnd.ai/",
+      "reason": "Packet lead for cmpnd. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://nextjs-conf-scheduler.sentry.dev/talks/aiewf-361-the-unreasonable-effectiveness-of-separating-the",
+      "reason": "Packet lead for a talk page. Not shortlisted. Not opened."
+    }
+  ],
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "The YouTube watch URL was the only shortlisted demonstration URL. Packet talk-page URLs were not fetched.",
+    "agent_orchestration": "Strategy, framework, and tools were written as separate notes from the opened YouTube page. Missing harness, DSPy.flex, and loop-engineering wording was marked insufficient. No missing piece was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": true,
+    "framework": true,
+    "tools": true
+  },
+  "captures": [
+    {
+      "path": "captures/youtube.md",
+      "sidecar": "captures/youtube.json",
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "tool": "firecrawl_scrape",
+      "retrieved_at": "2026-12-23T15:39:56Z",
+      "http_status": 200,
+      "canonical_url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "title": "The Unreasonable Effectiveness of Separating the Task from the Model — Maxime Rivest & Isaac Miller",
+      "channel": "AI Engineer",
+      "uploaded_at": "2026-07-23",
+      "published_at": "2026-07-23",
+      "uploadDate_metadata": "2026-07-23T10:45:06-07:00",
+      "length": "17:11",
+      "sha256": "775dc04000bf21413914158b8325a3e92902c27aecc828af44649923b46cb900",
+      "sidecar_sha256": "aeb9bcd5ebf77eafee76e0a19a02348c0083585ac33dcfa25f187461f08a5794",
+      "locator": "captures/youtube.md heading Title The Unreasonable Effectiveness of Separating the Task from the Model — Maxime Rivest & Isaac Miller; Channel AI Engineer; Uploaded at 2026-07-23; Published at 2026-07-23; Length 17:11; Description. The Transcript section is a YouTube auto-caption track and was not copied.",
+      "title_locator": "captures/youtube.md Title. captures/youtube.json ogTitle prints the same title.",
+      "description_locator": "captures/youtube.md Description. Printed DSPy, Signature, DSPy 3.5, DSPy 4.0, RLMs, Skills, cmpnd, Maxime Rivest, and Isaac Miller.",
+      "channel_locator": "captures/youtube.md Channel Uploaded by AI Engineer. captures/youtube.json jsonLd_author AI Engineer.",
+      "upload_date_locator": "captures/youtube.md Uploaded at 2026-07-23 and Published at 2026-07-23. captures/youtube.json uploadDate 2026-07-23T10:45:06-07:00.",
+      "note": "Fetched because the URL was on the scout shortlist. Tavily did not return this URL. Transcript text was not copied."
+    },
+    {
+      "path": "captures/youtube.json",
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "tool": "firecrawl_scrape",
+      "sha256": "aeb9bcd5ebf77eafee76e0a19a02348c0083585ac33dcfa25f187461f08a5794",
+      "locator": "captures/youtube.json canonicalUrl, ogTitle, channel, uploadDate, datePublished, description, chapter_headings. Same YouTube page, not a second source."
+    },
+    {
+      "path": "captures/strategy.md",
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "piece": "strategy",
+      "tool": "direct",
+      "sha256": "4fdeda3e78078acc06adeefada4c5d4b0116977f380f7ea0864b122d13dd14cd",
+      "locator": "captures/strategy.md; printed title and description on the opened YouTube page"
+    },
+    {
+      "path": "captures/framework.md",
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "piece": "framework",
+      "tool": "direct",
+      "sha256": "834946b74cad0487b52b7682dba6598de99fb5047af6ed8c6cf33d81ed23ebd1",
+      "locator": "captures/framework.md; printed DSPy and chapter heading Flex; DSPy.flex not printed"
+    },
+    {
+      "path": "captures/tools.md",
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "piece": "tools",
+      "tool": "direct",
+      "sha256": "32231d6f86924d3ee2a67312c4d60513a52c29994afdcdf66e42819d43ba698c",
+      "locator": "captures/tools.md; printed tools, RLMs, and Skills; loop engineering not printed"
+    }
+  ],
+  "note": "Fetched only the scout shortlist URL. Used Firecrawl MCP firecrawl_scrape. Did not search. Did not open packet URLs. Did not open printed speaker or talk-page URLs. Did not call Context7. Did not treat the YouTube auto-caption Transcript section as the storage transcript. Transcript text was not copied. Strategy, framework, and tools were kept as separate notes. No missing orchestration piece was invented. No mission was seeded. No guide was written. Nothing was committed."
+}

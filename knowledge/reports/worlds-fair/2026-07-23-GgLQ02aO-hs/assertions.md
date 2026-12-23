@@ -1,0 +1,44 @@
+# Assertions — GgLQ02aO-hs
+
+Status is draft. Transcript text is not copied.
+
+- `c1` asserted, `s1`, heard welcome names and heard DS9, Chip A, Jeppa, Alex Zeng.
+- `c2` asserted, `s2`, catalog line 840.
+- `c3` asserted, `s3`, YouTube title, dates, description.
+- `c4` asserted, heard strings were not equated to printed strings by the recording alone.
+- `c5` asserted, `s4`, talk-page speakers, essay, slide, resources.
+- `c6` asserted, `s5` and `s6`, speaker-page affiliations.
+- `c7` asserted, storage time is not a publication date.
+- `c8` asserted, continuity match_count 0.
+- `c9` asserted, Tavily HTTP 432; parent pass used Firecrawl.
+- `c10` asserted, `s1`, function contract; recording says what good look like.
+- `c11` asserted, `s7`, homepage heading Program, don't prompt, and body sentence about building AI systems.
+- `c12` asserted, `s8` and `s9`, README install and commits.
+- `c13` asserted, `s10`, pip install dspy.
+- `c14` asserted, `s4`, talk-page three parts and TaxExtractor essay.
+- `c15` asserted, `s1`, Shopify 550 times cheaper after an expensive model to a cheap model; Dropbox and Databricks absent from the recording.
+- `c16` asserted, `s12`, Shopify DSPy plus GEPA ~550×.
+- `c17` contested, recording Shopify sentence, talk-page three-case slide, and use-cases GEPA metadata sentence.
+- `c18` asserted, `s15`, GEPA paper exists.
+- `c19` contested, heard Chip A and Jeppa versus talk-page and arXiv GEPA.
+- `c20` asserted, `s13`, RLM paper exists.
+- `c21` contested, Alex Zeng versus Alex Zhang versus Alex L. Zhang.
+- `c22` contested, abs "two orders" versus HTML "more than an order"; HTML names alexzhang13/rlm.
+- `c23` asserted, `s16`, BetterTogether paper exists.
+- `c24` asserted, `s17`, GRPO programs paper exists and lists Isaac Miller.
+- `c25` asserted, `s11`, dspy.Flex docs.
+- `c26` asserted, recording harness wording versus Flex docs that do not print harness.
+- `c27` asserted, qualitative learning as a research question.
+- `c28` asserted, recording last mile learning and an incredibly smart model.
+- `c29` asserted, Discord invite and docs Discord URL.
+- `c30` asserted, Context7 MCP quota then HTTPS.
+- `c31` asserted, Dropbox and Databricks are slide and docs names, not recording names.
+- `c32` insufficient, no farm-invoice repository found.
+- `c33` provisional, MetaKeyAI is a personal-site keyboard project the recording does not name.
+- `c34` asserted, org page Omar Khattab and Stanford NLP; recording silent.
+- `c35` asserted, cmpnd org Flex internship; recording silent on cmpnd.
+- `c36` contested, heard DS9 and Aspire versus printed DSPy.
+- `c37` asserted, printed employers versus recording silence.
+- `c38` asserted, talk-page code block is not a repository snippet.
+- `c39` asserted, expanding-signatures docs.
+- `c40` asserted, recording Discord invite names no URL.

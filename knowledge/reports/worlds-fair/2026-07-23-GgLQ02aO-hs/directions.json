@@ -1,0 +1,82 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "prompting_llm_programming",
+  "application_domain_facets": [
+    "developer_platforms",
+    "general_purpose"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording uses spec plus repository to PR as one example of a fixed contract whose inside can change. The talk is not a coding-agent product talk. Taxonomy exclusion sends a general programming-paradigm talk elsewhere."
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "reason": "Inbox drafting and last-mile context are examples of a task contract. The talk is not about memory systems or context-window engineering."
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "The recording says last-mile learning and qualitative learning. Those are eval and context claims, not SFT, RLHF, or parameter updates. Taxonomy exclusion sends prompt-only adaptation to prompting_llm_programming."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0. Catalog organization cell Stanford NLP appears on this row only. Earlier Stanford rows are Yegor Denisov-Blanch. Earlier DSPy title rows are Jeronim Morina at AXA Germany and Omar Khattab at Dspy. The recording never says Stanford NLP. Heard DS9, Aspire, Chip A, and Jeppa were not equated to printed DSPy or GEPA.",
+  "directions": [
+    {
+      "category_code": "prompting_llm_programming",
+      "question": "What do opened sources establish about the programming paradigm in GgLQ02aO-hs: separating the task from the model, heard DS9 / the S bar / Aspire / DSPy, signatures, the three parts what should happen / what must happen / what good looks like, the farm-invoice tax script, keyboard grammar and clarity commands, and swapping internals under a fixed contract, keeping heard Maxime Rivest, Isaac Miller, Max, DS9, Aspire, Chip A, and Jeppa separate from printed Stanford NLP, DSPy, GEPA, cmpnd, and Omar Khattab unless a captured page equates them?",
+      "entity_ids": [
+        "p-maxime-rivest-heard",
+        "p-isaac-miller-heard",
+        "lib-dspy-heard",
+        "lib-ds9-heard",
+        "cs-farm-invoices",
+        "cs-keyboard-grammar",
+        "o-stanford-nlp-printed"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened sources establish about evaluation in GgLQ02aO-hs: what good looks like as a task pillar, Chip A on metrics and the program, Shopify 550 times cheaper while keeping the same evals, qualitative learning that turns production textual feedback into evals, and the unnamed benchmark the research ecosystem builds, keeping heard Chip A, Jeppa, Shopify, and DSPy 4 separate from printed GEPA, DSPy 4.0, and packet Shopify GEPA metadata extraction unless a captured page equates them?",
+      "entity_ids": [
+        "tech-chip-a",
+        "paper-jeppa",
+        "paper-gepa-printed",
+        "cs-shopify-550",
+        "cs-three-case-studies",
+        "tech-qualitative-learning",
+        "o-shopify"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about harnesses in GgLQ02aO-hs: separating the task from the model, its harness, and implementation details; moving the inside from a prompt to an agent, tools, and loop engineering; DSPy Flex / DSPy.flex as a module that learns a harness; and spec plus repository returning a PR, naming strategy, framework, and tools separately and marking a missing piece insufficient, without equating heard DS9 or Aspire to printed DSPy unless a captured page does so?",
+      "entity_ids": [
+        "lib-dspy-flex",
+        "lib-dspy-heard",
+        "lib-ds9-heard",
+        "cs-spec-repo-pr",
+        "cs-inbox-reply",
+        "tech-rlm"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about DSPy as developer infrastructure in GgLQ02aO-hs: open-source Python, DSPy 4 versus packet DSPy 4.0, one-line adoption of RLM / RLLMs, Jeppa, Better together, and multi-module GRPO, the recursive language models paper credited to heard Alex Zeng, and the Discord invite, keeping heard Alex Zeng, DSPy 4, RLM, and Jeppa separate from printed DSPy 4.0, GEPA, cmpnd, and Omar Khattab unless a captured page equates them?",
+      "entity_ids": [
+        "lib-dspy-heard",
+        "prod-dspy-4",
+        "paper-recursive-language-models",
+        "p-alex-zeng",
+        "tech-grpo",
+        "tech-better-together",
+        "o-discord",
+        "o-cmpnd-printed"
+      ],
+      "depends_on": []
+    }
+  ]
+}

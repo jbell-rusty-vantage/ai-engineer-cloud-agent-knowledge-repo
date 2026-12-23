@@ -1,0 +1,294 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "category_code": "ai_platforms_developer_tooling",
+  "question": "What do opened sources establish about DSPy as developer infrastructure in GgLQ02aO-hs: open-source Python, DSPy 4 versus packet DSPy 4.0, one-line adoption of RLM / RLLMs, Jeppa, Better together, and multi-module GRPO, the recursive language models paper credited to heard Alex Zeng, and the Discord invite, keeping heard Alex Zeng, DSPy 4, RLM, and Jeppa separate from printed DSPy 4.0, GEPA, cmpnd, and Omar Khattab unless a captured page equates them?",
+  "entity_ids": [
+    "lib-dspy-heard",
+    "prod-dspy-4",
+    "paper-recursive-language-models",
+    "p-alex-zeng",
+    "tech-grpo",
+    "tech-better-together",
+    "o-discord",
+    "o-cmpnd-printed"
+  ],
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "not called",
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "query_count": 5,
+  "url_returned": false,
+  "stopped": true,
+  "stop_reason": "Parent already observed HTTP 432. This direction sent a small confirming set of five MCP tavily_search queries. Every query returned HTTP 432, a plan usage limit, and no URL. Further queries were not sent. No URL was invented.",
+  "do_not_equate": [
+    "Heard Alex Zeng was not equated to another author spelling. Query Alex Zeng returned HTTP 432 and no page. No captured page equated that heard string to another spelling.",
+    "Heard DSPy 4 was not rewritten as packet DSPy 4.0. Query DSPy 4 returned HTTP 432 and no page. Packet DSPy 4.0 was not searched after the confirming set because HTTP 432 continued.",
+    "Heard RLM and RLLMs were not equated to a printed RLM package page. Those strings were not searched after the confirming set because HTTP 432 continued. No captured page equated them.",
+    "Heard Jeppa was not equated to printed GEPA. Query Jeppa returned HTTP 432 and no page. Printed GEPA was not searched after the confirming set because HTTP 432 continued.",
+    "Heard recursive language models was not equated to a printed paper page. Query recursive language models arxiv returned HTTP 432 and no arXiv abstract URL.",
+    "Printed cmpnd was not treated as a spoken employer. The recording never says cmpnd. Packet cmpnd URLs were not returned and were not shortlisted.",
+    "Printed Omar Khattab was not equated to the unnamed creator of DSPy. The recording does not say Omar Khattab. That printed string was not searched after the confirming set because HTTP 432 continued.",
+    "Packet URLs, including https://dspy.ai/, https://github.com/stanfordnlp/dspy, https://dspy.ai/getting-started/gepa-optimization, https://dspy.ai/community/use-cases, https://www.cmpnd.ai/, https://www.cmpnd.ai/blog/separating-task-from-model.html, https://www.cmpnd.ai/blog/rlms-in-dspy.html, https://blog.isaacbmiller.com/posts/rlm, https://nlp.stanford.edu/, and https://hai.stanford.edu/research/dspy-compiling-declarative-language-model-calls-into-state-of-the-art-pipelines, were leads only. Tavily returned no URL, so those strings were not shortlisted."
+  ],
+  "queries": [
+    {
+      "query": "DSPy open-source Python GitHub repository",
+      "hunt": "repository",
+      "entity_ids": ["lib-dspy-heard"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard DSPy as open-source Python. Packet GitHub URL was not added to the query."
+    },
+    {
+      "query": "recursive language models arxiv",
+      "hunt": "paper",
+      "entity_ids": ["paper-recursive-language-models"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt using the heard title plus arxiv. No arXiv MCP tool was connected. arxiv.org was searched through Tavily. Context7 was not used as a paper source. No arXiv abstract URL was returned."
+    },
+    {
+      "query": "Alex Zeng",
+      "hunt": "person",
+      "entity_ids": ["p-alex-zeng"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Alex Zeng searched separately from the paper title. No other author spelling was added. No page was returned that equates this heard string to another spelling."
+    },
+    {
+      "query": "DSPy 4",
+      "hunt": "product_heard_version",
+      "entity_ids": ["prod-dspy-4"],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard DSPy 4. Packet DSPy 4.0 was not added to this query."
+    },
+    {
+      "query": "Jeppa",
+      "hunt": "heard_optimizer",
+      "entity_ids": [],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Jeppa searched as its own string. Printed GEPA was not added. Jeppa is named in the direction question and is not an assigned entity_id on this direction."
+    }
+  ],
+  "queries_not_sent_after_432": [
+    {
+      "query": "DSPy 4.0",
+      "reason": "Printed packet version string, kept separate from heard DSPy 4. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "RLM DSPy",
+      "reason": "Heard RLM one-line adoption hunt. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "RLLMs DSPy",
+      "reason": "Heard RLLMs one-line adoption hunt. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "Better together DSPy",
+      "reason": "Heard Better together hunt. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "multi-module GRPO DSPy",
+      "reason": "Heard multi-module GRPO hunt. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "DSPy Discord invite",
+      "reason": "Discord invite hunt. The recording names Discord and no invite URL. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "GEPA",
+      "reason": "Printed packet string, kept separate from heard Jeppa. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "cmpnd",
+      "reason": "Printed packet organization string. The recording never says cmpnd. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "Omar Khattab",
+      "reason": "Printed packet person string. The recording does not say Omar Khattab. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "site:github.com DSPy",
+      "reason": "Further repository hunt. Not sent after the confirming set returned HTTP 432."
+    },
+    {
+      "query": "site:arxiv.org recursive language models",
+      "reason": "Further paper hunt on arxiv.org. Not sent after the confirming set returned HTTP 432."
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "kind": "demonstration",
+      "origin": "assignment_permitted",
+      "query": null,
+      "note": "The assignment permits this YouTube watch URL. Tavily did not return it. Intake records that no YouTube capture was saved in this run. The page was not opened. Packet URLs were not added."
+    }
+  ],
+  "urls": [],
+  "not_shortlisted": [
+    {
+      "url": "https://dspy.ai/",
+      "reason": "Packet DSPy documentation lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://github.com/stanfordnlp/dspy",
+      "reason": "Packet DSPy repository lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://dspy.ai/getting-started/gepa-optimization",
+      "reason": "Packet GEPA optimization lead. Heard Jeppa was not equated to printed GEPA. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://dspy.ai/community/use-cases",
+      "reason": "Packet DSPy use-case lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.cmpnd.ai/",
+      "reason": "Packet cmpnd homepage lead. The recording never says cmpnd. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/separating-task-from-model.html",
+      "reason": "Packet cmpnd blog lead for DSPy 4.0. Heard DSPy 4 was not rewritten as packet DSPy 4.0. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/rlms-in-dspy.html",
+      "reason": "Packet cmpnd RLM blog lead. Heard RLM and recursive language models were not equated to this printed page. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://blog.isaacbmiller.com/posts/rlm",
+      "reason": "Packet RLM blog lead. Heard RLM was not equated to this printed page. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://nlp.stanford.edu/",
+      "reason": "Packet Stanford NLP homepage lead. The recording never says Stanford NLP. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://hai.stanford.edu/research/dspy-compiling-declarative-language-model-calls-into-state-of-the-art-pipelines",
+      "reason": "Packet Stanford HAI DSPy lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "DSPy open-source Python GitHub repository"
+      ],
+      "note": "The repository query returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. Packet stanfordnlp/dspy was not returned and was not shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "queries": [
+        "recursive language models arxiv",
+        "Alex Zeng"
+      ],
+      "note": "The heard title plus arxiv returned HTTP 432 and no arXiv abstract URL. Heard Alex Zeng was searched separately and also returned HTTP 432. No arXiv MCP tool was connected. No captured page equated heard Alex Zeng to another author spelling. Heard recursive language models was not equated to a printed paper page."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [],
+      "note": "No case-study query was sent after the confirming set returned HTTP 432. This direction's assigned entities do not include the Shopify case. No case-study URL was returned."
+    },
+    "demonstration": {
+      "status": "assignment_permitted_youtube_only",
+      "urls": [
+        "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+      ],
+      "queries": [
+        "DSPy open-source Python GitHub repository",
+        "DSPy 4",
+        "Jeppa"
+      ],
+      "note": "Demonstration queries in the confirming set returned HTTP 432 and no URL. The assignment permits the YouTube watch URL. Tavily did not return it. No notebook, repository walk-through, or Discord invite URL was returned."
+    },
+    "official_docs": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "DSPy 4"
+      ],
+      "note": "Heard DSPy 4 returned HTTP 432 and no docs URL. Packet dspy.ai URLs were not returned and were not shortlisted. Heard DSPy 4 was not rewritten as packet DSPy 4.0."
+    }
+  },
+  "insufficient": [
+    {
+      "kind": "repository",
+      "status": "insufficient",
+      "reason": "Query DSPy open-source Python GitHub repository returned HTTP 432. urls is empty."
+    },
+    {
+      "kind": "paper",
+      "status": "insufficient",
+      "reason": "Queries recursive language models arxiv and Alex Zeng returned HTTP 432 and no arXiv URL."
+    },
+    {
+      "kind": "case_study",
+      "status": "insufficient",
+      "reason": "No case-study URL was returned. Further queries were not sent after HTTP 432."
+    },
+    {
+      "kind": "demonstration",
+      "status": "insufficient",
+      "reason": "Confirming queries returned HTTP 432 and no demonstration URL. The permitted YouTube watch URL was not returned by Tavily and was not opened."
+    },
+    {
+      "kind": "official_docs",
+      "status": "insufficient",
+      "reason": "Query DSPy 4 returned HTTP 432 and no official docs URL."
+    },
+    {
+      "kind": "discord_invite",
+      "status": "insufficient",
+      "reason": "The Discord invite query was not sent after HTTP 432. No invite URL was returned."
+    }
+  ],
+  "note": "MCP tavily_search returned HTTP 432 on every query in this direction's confirming set. query_count is 5. url_returned is false. tvly was not on PATH and was not installed. The HTTPS Tavily API was not called. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No page was scraped. No snippet was written. Packet files were leads, not evidence. Packet URLs were not shortlisted. Heard Alex Zeng, DSPy 4, RLM, and Jeppa were kept separate from printed DSPy 4.0, GEPA, cmpnd, and Omar Khattab. No mission was seeded. No transcript text is in this file."
+}
