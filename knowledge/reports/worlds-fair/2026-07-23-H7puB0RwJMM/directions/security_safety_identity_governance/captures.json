@@ -1,0 +1,197 @@
+{
+  "video_id": "H7puB0RwJMM",
+  "run_id": "f555affb-3f6f-4c6b-b84d-7a269cc0a645",
+  "category_code": "security_safety_identity_governance",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T20:38:55Z",
+  "question": "What do opened sources establish about the provenance-governance claims in H7puB0RwJMM: source trust and veracity, EHR tag inheritance, mixed allergy-versus-consent verification policies, and partial deletion for retention or right-to-be-forgotten requests, keeping heard penicellin and the recording's retention wording separate from packet penicillin and packet GDPR unless a captured page equates them?",
+  "entity_ids": [
+    "c-healthcare-allergy",
+    "c-ehr-metadata-projection",
+    "c-mixed-trust-policies",
+    "c-partial-deletion",
+    "pr-graffiti-heard"
+  ],
+  "scout_path": "artifacts/runs/f555affb-3f6f-4c6b-b84d-7a269cc0a645/directions/security_safety_identity_governance/scout.json",
+  "scout_sha256": "7fc8dd90e6157467d6d0543631fb2b6e30686e385e127fef4f9b9fb53ebd3550",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on 24 direction queries. HTTPS was not called by the scout. No URL was invented. Packet leads were not fetched.",
+  "url_returned": false,
+  "url_fetched": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 24,
+  "scout_mcp_attempt_count": 24,
+  "firecrawl_called": false,
+  "firecrawl_used_to_discover_pages": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "locators": [],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": false,
+  "captures_dir": "artifacts/runs/f555affb-3f6f-4c6b-b84d-7a269cc0a645/directions/security_safety_identity_governance/captures/",
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every query and no URL. Packet leads are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages.",
+  "name_separation": {
+    "heard_penicellin_not_equated_to_packet_penicillin": "Heard penicellin was not equated to packet penicillin. Those strings stay separate. No scout URL was available, so no captured page equated them.",
+    "recording_retention_not_equated_to_packet_gdpr": "The recording says retention policies, right to be forgotten requests, and privacy compliance. Packet GDPR, GDPR erasure, and GDPR compliance were packet strings only. The recording never says GDPR. No scout URL was available, so no captured page equated the recording wording to packet GDPR.",
+    "heard_graffiti_not_equated_to_packet_graphiti": "Heard Graffiti and heard graffiti were not equated to packet Graphiti. No scout URL was available, so no captured page equated them.",
+    "heard_intake_chat_not_equated_to_heard_intake_chart": "Heard intake chat and heard intake chart data stay separate recording strings. Packet intake chat was not used to rewrite heard intake chart data. No scout URL was available, so no captured page equated them.",
+    "heard_zep_not_equated_to_printed_zep_ai": "Heard Zep was not equated to printed Zep AI. Packet homepage, about, and overview URLs were unconfirmed packet leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "packet_urls_not_scout_results": "Packet URLs https://www.getzep.com/, https://www.getzep.com/about, and https://help.getzep.com/overview were leads only. Tavily did not return them. They were not opened and were not shortlisted."
+  },
+  "packet_leads_not_opened": [
+    "https://www.getzep.com/",
+    "https://www.getzep.com/about",
+    "https://help.getzep.com/overview"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.getzep.com/",
+      "reason": "Unconfirmed packet homepage lead. Scout listed this URL only under unconfirmed_packet_leads. tavily_returned false. shortlisted false. Packet leads are not scout-returned URLs. Not fetched. Heard Zep was not equated to printed Zep AI."
+    },
+    {
+      "url": "https://www.getzep.com/about",
+      "reason": "Unconfirmed packet about-page lead. Scout listed this URL only under unconfirmed_packet_leads. tavily_returned false. shortlisted false. Not fetched."
+    },
+    {
+      "url": "https://help.getzep.com/overview",
+      "reason": "Unconfirmed packet overview-docs lead. Scout listed this URL only under unconfirmed_packet_leads. tavily_returned false. shortlisted false. Not fetched. Packet GDPR was not added."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com graffiti temporal graph provenance",
+        "site:github.com Graphiti Zep provenance",
+        "graffiti repo on GitHub provenance",
+        "Graphiti GitHub repository getzep provenance"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake records that the speaker points to the graffiti repo on GitHub and names no owner, path, commit, or URL. Heard graffiti was not equated to packet Graphiti. No owner/repo was returned."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org LLM knowledge graph provenance source trust",
+        "site:arxiv.org Graphiti temporal knowledge graph",
+        "arxiv.org provenance LLM-built knowledge graphs",
+        "Graphiti Zep temporal knowledge graph arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source. Firecrawl paper tools were not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "graffiti provenance source trust veracity",
+        "graffiti EHR tag inheritance metadata projection",
+        "graffiti penicellin allergy source veracity",
+        "graffiti allergy consent verification policy",
+        "graffiti partial deletion retention right to be forgotten",
+        "Graphiti penicillin allergy provenance EHR",
+        "Graphiti GDPR erasure deletion provenance",
+        "Graphiti mixed trust allergy consent verification",
+        "Graphiti metadata projection EHR tag inheritance",
+        "Zep graffiti source trust veracity provenance"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. The four assigned spoken demonstrations remain unresolved: healthcare penicellin-allergy retrieval, EHR tag inheritance, mixed allergy-versus-consent policies, and partial deletion. Heard penicellin was not equated to packet penicillin. Recording retention and right-to-be-forgotten wording was not equated to packet GDPR. No named customer is in the recording. Packet URLs were not returned and were not opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "graffiti healthcare allergy EHR PDF lab report intake chat",
+        "graffiti metadata projection verified clinical sources",
+        "graffiti deletion fact remaining episodes support",
+        "graffiti intake chart deletion contact preference fact",
+        "help.getzep.com provenance deletion retention",
+        "graffiti provenance demonstration healthcare allergy"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. No notebook, runnable example, conference demo, or repository walk-through URL was returned. Heard intake chart data was kept separate from heard intake chat. The packet overview URL was not on the shortlist and was not fetched. A slide claim without a repo or paper stays provisional."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for H7puB0RwJMM was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs https://www.getzep.com/, https://www.getzep.com/about, and https://help.getzep.com/overview stayed leads. None was opened.",
+    "agent_orchestration": "This direction is security_safety_identity_governance. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called; skill and knowledge/README.md do not document a Tavily HTTPS fallback for this plan limit",
+    "https_called": false,
+    "cli": "tvly: command not found",
+    "query_count": 24,
+    "mcp_attempt_count": 24,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "note": "No URL was fetched. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. Firecrawl was not used to discover pages. Packet URLs were not opened. This extractor did not search and did not invent a URL. Heard penicellin was kept separate from packet penicillin. Recording retention and right-to-be-forgotten wording was kept separate from packet GDPR. Heard graffiti was kept separate from packet Graphiti. Heard Zep was kept separate from printed Zep AI. The August packet is a lead and is not evidence. No capture markdown was written. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

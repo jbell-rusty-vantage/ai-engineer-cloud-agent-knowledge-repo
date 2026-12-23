@@ -1,0 +1,134 @@
+{
+  "video_id": "H7puB0RwJMM",
+  "run_id": "f555affb-3f6f-4c6b-b84d-7a269cc0a645",
+  "category_code": "security_safety_identity_governance",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T20:40:06Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "packages_named_in_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package, library, or SDK. This direction's captures.json records capture_count 0, captures [], fetched [], urls_fetched [], locators [], scout_shortlist [], scout_urls [], scout_shortlist_empty true, pages_opened false, pages_captured false, and owner_repo null after Tavily HTTP 432. The extractor fetched no URL and opened no page. No capture markdown was written. Scout query strings, packet leads, the direction question, and intake entity names are not captured packages. Intake entities.json absent_kinds.library says the recording names no software library or package, and that vector similarity search, full text search, BFS, entropy, and sim hash are heard as techniques, not as named libraries. Heard graffiti was not equated to packet Graphiti. Heard Zep was not equated to printed Zep AI. Heard penicellin was not equated to packet penicillin. Recording retention and right-to-be-forgotten wording was not equated to packet GDPR. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Graffiti",
+      "where": "captures.json entity_ids pr-graffiti-heard; captures.json name_separation.heard_graffiti_not_equated_to_packet_graphiti; scout.json entity_ids pr-graffiti-heard; intake/entities.json pr-graffiti-heard",
+      "why": "Heard framework string. The speaker says his team built Graffiti, the open-source temporal graph framework. Heard Graffiti was not equated to packet Graphiti. No page was opened. A heard product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "graffiti",
+      "where": "captures.json question; captures.json hunts; scout.json queries graffiti provenance source trust veracity and graffiti repo on GitHub provenance; intake/entities.json pr-graffiti-heard and r-graffiti-github-heard",
+      "why": "Heard lowercase framework and repository string. The recording names the graffiti repo on GitHub and names no owner, path, commit, or URL. Heard graffiti was not equated to packet Graphiti. A heard product or repository mention is not a captured package. Not queried."
+    },
+    {
+      "name": "Graphiti",
+      "where": "captures.json name_separation.heard_graffiti_not_equated_to_packet_graphiti; scout.json queries Graphiti penicillin allergy provenance EHR, Graphiti GDPR erasure deletion provenance, Graphiti mixed trust allergy consent verification, Graphiti metadata projection EHR tag inheritance, site:github.com Graphiti Zep provenance, and Graphiti GitHub repository getzep provenance; intake/entities.json pr-graphiti-printed",
+      "why": "Printed packet product string kept separate from heard graffiti. No capture named Graphiti from an opened page. Packet names are not captures. Not queried. No new library was discovered from that packet string."
+    },
+    {
+      "name": "Zep",
+      "where": "captures.json name_separation.heard_zep_not_equated_to_printed_zep_ai; scout.json queries Zep graffiti source trust veracity provenance; intake/entities.json o-zep-heard and pr-zep-memory-heard",
+      "why": "Heard firm and product name. The speaker says Zep is built on graffiti. Heard Zep was not equated to printed Zep AI. An organization or product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Zep AI",
+      "where": "captures.json name_separation.heard_zep_not_equated_to_printed_zep_ai; intake/entities.json o-zep-ai-printed",
+      "why": "Printed catalog organization cell, catalog title, and packet featured organization. Heard Zep was not equated to printed Zep AI. Packet homepage https://www.getzep.com/ was not opened. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Zap",
+      "where": "intake/entities.json o-zap-heard",
+      "why": "Heard Q&A string. Heard Zap and zap were not equated to heard Zep or to printed Zep AI. Zap is not Zapier. This direction's captures did not name Zap as a package. Not queried."
+    },
+    {
+      "name": "gravity database",
+      "where": "intake/entities.json pr-gravity-database-heard",
+      "why": "Heard audience-question string. Heard gravity database was not equated to Graffiti, Graphiti, or a named graph store. A heard product string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Context Lake",
+      "where": "intake/entities.json pr-context-lake-packet",
+      "why": "Packet product lead. The recording never says Context Lake. Packet URLs were not opened. A packet product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "vector similarity search, full text search, BFS, entropy, sim hash",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Intake records that these are heard as techniques, not as named libraries. This direction's captures did not name any of them as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "penicellin",
+      "where": "captures.json question; captures.json name_separation.heard_penicellin_not_equated_to_packet_penicillin; scout.json query graffiti penicellin allergy source veracity; intake/entities.json c-healthcare-allergy",
+      "why": "Heard allergy spelling from the recording. Heard penicellin was not equated to packet penicillin. A spoken demonstration string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "penicillin",
+      "where": "captures.json name_separation.heard_penicellin_not_equated_to_packet_penicillin; scout.json query Graphiti penicillin allergy provenance EHR; intake/entities.json c-healthcare-allergy packet_form",
+      "why": "Packet allergy spelling kept separate from heard penicellin. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "GDPR",
+      "where": "captures.json name_separation.recording_retention_not_equated_to_packet_gdpr; scout.json query Graphiti GDPR erasure deletion provenance",
+      "why": "Packet compliance string. The recording says retention policies, right to be forgotten requests, and privacy compliance. The recording never says GDPR. Recording retention wording was not equated to packet GDPR. A packet compliance string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries site:github.com graffiti temporal graph provenance, site:github.com Graphiti Zep provenance, graffiti repo on GitHub provenance, and Graphiti GitHub repository getzep provenance",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the speaker points to the graffiti repo on GitHub and names no owner, path, commit, or URL. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.getzep.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; scout.json unconfirmed_packet_leads",
+      "why": "Unconfirmed packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not fetched. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.getzep.com/about",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; scout.json unconfirmed_packet_leads",
+      "why": "Unconfirmed packet about-page lead. Tavily did not return this URL. It was not shortlisted and was not fetched. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://help.getzep.com/overview",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; scout.json unconfirmed_packet_leads; scout.json query help.getzep.com provenance deletion retention",
+      "why": "Unconfirmed packet overview-docs lead. Tavily did not return this URL. It was not shortlisted and was not fetched. Packet GDPR was not added. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/security_safety_identity_governance/captures.json",
+    "directions/security_safety_identity_governance/scout.json",
+    "intake/entities.json"
+  ],
+  "note": "captures.json captures is empty, urls_fetched is empty, fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard graffiti was not equated to packet Graphiti. Heard Zep was not equated to printed Zep AI. Heard penicellin was kept separate from packet penicillin. Recording retention and right-to-be-forgotten wording was kept separate from packet GDPR. Packet getzep.com and help.getzep.com URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

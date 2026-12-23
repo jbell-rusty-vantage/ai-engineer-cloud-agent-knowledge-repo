@@ -1,0 +1,538 @@
+{
+  "video_id": "H7puB0RwJMM",
+  "run_id": "f555affb-3f6f-4c6b-b84d-7a269cc0a645",
+  "category_code": "retrieval_search_knowledge",
+  "question": "What do opened sources establish about the knowledge-graph claims in H7puB0RwJMM: episodes, entity merge, fact invalidation, a graph walk from a synthesized fact back to source episodes, and graffiti search by vector similarity, full text, and BFS, keeping heard Graffiti separate from printed Graphiti unless a captured page equates them?",
+  "entity_ids": [
+    "pr-graffiti-heard",
+    "pr-graphiti-printed",
+    "pr-gravity-database-heard",
+    "c-adidas-deconfliction",
+    "p-j-smith-heard",
+    "p-john-smith-heard"
+  ],
+  "name_separation": {
+    "heard_graffiti_not_equated_to_printed_graphiti": "Heard Graffiti and heard graffiti were searched separately from printed Graphiti. The recording says Graffiti and graffiti. The August packet prints Graphiti. No Tavily URL returned. No captured page equates those strings. Graphiti queries were not treated as Graffiti results.",
+    "heard_gravity_database_unresolved": "Heard gravity database was searched as its own string. It was not equated to Graffiti, Graphiti, or a named graph store. No Tavily URL returned. The identity stays unresolved.",
+    "j_smith_and_john_smith_are_example_names": "J. Smith and John Smith are spoken merge illustrations, not talk speakers. They were searched as example names. No Tavily URL returned.",
+    "adidas_example_daniel_not_speaker_identity": "The Adidas deconfliction example uses Daniel as a sample entity name. That heard Daniel was not treated as a self-identification of the speaker. No Tavily URL returned.",
+    "packet_urls_not_scout_results": "August packet URLs, including https://www.getzep.com/, https://www.getzep.com/about, and https://help.getzep.com/overview, are leads only. They were not opened. Tavily did not return them. They are absent from the shortlist.",
+    "youtube_url_not_invented": "The YouTube watch URL for H7puB0RwJMM was queried by video id and printed title. Tavily did not return it. It was not added from the catalog or packet.",
+    "zep_not_a_mega_company_division": "Heard Zep is the firm this talk is about. Zep is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. ZS is not Zep. No Tavily URL returned, so no searched page settled a division."
+  },
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH; global CLI was not installed",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "not called; skill and knowledge/README.md do not document a Tavily HTTPS fallback for this plan limit",
+  "https_http_status": null,
+  "https_called": false,
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "packet_urls_treated_as_discovered": false,
+  "transcript_read": false,
+  "query_count": 21,
+  "mcp_attempt_count": 21,
+  "https_attempt_count": 0,
+  "unique_query_count": 21,
+  "url_returned": false,
+  "url_count": 0,
+  "shortlist": [],
+  "shortlist_count": 0,
+  "urls": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "stop_reason": "Intake already observed MCP HTTP 432. This direction sent twenty-one MCP tavily_search queries. Each returned HTTP 432, a plan usage limit, and no URL. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. Further Tavily queries were not sent. No URL was invented. Packet URLs were not added to the shortlist. Heard Graffiti was not equated to printed Graphiti. Heard gravity database stays unresolved.",
+  "queries": [
+    {
+      "query": "Graffiti open source temporal graph framework episodes entity merge",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graffiti-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Graffiti hunt for episodes and entity merge. Printed Graphiti was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Graphiti GitHub temporal knowledge graph episodes",
+      "hunt": "repository",
+      "entity_ids": [
+        "pr-graphiti-printed"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Graphiti repository hunt, kept separate from heard Graffiti. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "Graphiti temporal knowledge graph arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "pr-graphiti-printed"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Graphiti paper hunt on arxiv.org through Tavily. arXiv MCP is not connected. Intake records that the recording names no paper and no arXiv id. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "gravity database temporal support episodes nodes knowledge graph",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-gravity-database-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard gravity database hunt. The string was not rewritten as Graffiti or Graphiti. MCP returned HTTP 432. No URL returned. Identity stays unresolved."
+    },
+    {
+      "query": "Daniel loves Adidas shoes fact invalidation deconfliction knowledge graph",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-adidas-deconfliction"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for the spoken Adidas shoes deconfliction example. The example name Daniel was not treated as speaker identity. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "graffiti search vector similarity full text BFS graph database",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graffiti-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard graffiti hunt for vector similarity, full text, and BFS search. Printed Graphiti was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Graphiti hybrid search vector similarity full text BFS",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graphiti-printed"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Graphiti search hunt, kept separate from heard graffiti. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "J. Smith John Smith entity merge knowledge graph provenance",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "p-j-smith-heard",
+        "p-john-smith-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for the spoken J. Smith and John Smith merge illustration. Those names are examples, not speakers. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "graffiti graph walk synthesized fact source episodes provenance",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graffiti-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard graffiti hunt for a graph walk from a synthesized fact back to source episodes. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Graffiti temporal graph framework arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "pr-graffiti-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Graffiti paper hunt on arxiv.org, kept separate from printed Graphiti. arXiv MCP is not connected. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "Graphiti fact invalidation invalid date mutated edge episodes",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graphiti-printed"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Graphiti hunt for fact invalidation on a mutated edge. Heard graffiti wording was not rewritten into this query. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "H7puB0RwJMM Citation Needed Provenance LLM-Built Knowledge Graphs",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "pr-graffiti-heard",
+        "pr-graphiti-printed"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for the talk page of this video_id. Printed catalog title strings were used as printed strings. MCP returned HTTP 432. The YouTube URL was not returned and was not added."
+    },
+    {
+      "query": "graffiti temporal graph framework GitHub",
+      "hunt": "repository",
+      "entity_ids": [
+        "pr-graffiti-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard graffiti repository hunt. Intake records that the speaker points to the graffiti repo on GitHub and names no owner or path. Printed Graphiti was not substituted. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "Graphiti documentation episodes entity merge fact invalidation",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graphiti-printed"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Graphiti documentation hunt for episodes, entity merge, and fact invalidation. MCP returned HTTP 432. No URL returned. Packet help.getzep.com URLs were not opened and were not shortlisted."
+    },
+    {
+      "query": "graffiti entity merge keep source links both entities",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graffiti-heard",
+        "p-j-smith-heard",
+        "p-john-smith-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard graffiti hunt for entity merge that keeps source links from both sides. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "arxiv temporal knowledge graph provenance episodes LLM facts",
+      "hunt": "paper",
+      "entity_ids": [
+        "pr-graffiti-heard",
+        "pr-graphiti-printed"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt without a domain filter, after the arxiv.org-filtered queries also returned HTTP 432. Intake records that the recording names no paper. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "Graphiti case study temporal knowledge graph agent memory",
+      "hunt": "case_study",
+      "entity_ids": [
+        "pr-graphiti-printed",
+        "c-adidas-deconfliction"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Graphiti case-study hunt. Heard Graffiti was not substituted. The recording names no customer. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "graffiti temporal graph notebook example episodes search",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "pr-graffiti-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard graffiti demonstration hunt for a notebook or runnable example of episodes and search. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "gravity database graph GitHub temporal episodes",
+      "hunt": "repository",
+      "entity_ids": [
+        "pr-gravity-database-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard gravity database repository hunt. The string was not rewritten as Graffiti or Graphiti. MCP returned HTTP 432. No repository URL returned. Identity stays unresolved."
+    },
+    {
+      "query": "github.com getzep graphiti temporal knowledge graph",
+      "hunt": "repository",
+      "entity_ids": [
+        "pr-graphiti-printed"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Graphiti repository hunt without a domain filter. Heard graffiti was not substituted. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "graffiti Daniel loves Adidas shoes returned unhappy invalidation",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "pr-graffiti-heard",
+        "c-adidas-deconfliction"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard graffiti demonstration hunt for the Adidas shoes invalidation example. Printed Graphiti was not substituted. MCP returned HTTP 432. No URL returned."
+    }
+  ],
+  "unsent_queries": [
+    {
+      "query": "help.getzep.com Graphiti episodes",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graphiti-printed"
+      ],
+      "sent": false,
+      "note": "Packet documentation lead. Not sent after twenty-one MCP HTTP 432 responses. Packet URL https://help.getzep.com/overview was not opened and was not shortlisted."
+    },
+    {
+      "query": "getzep.com Graphiti temporal graph",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graphiti-printed"
+      ],
+      "sent": false,
+      "note": "Packet homepage lead. Not sent after the plan limit. Packet URLs https://www.getzep.com/ and https://www.getzep.com/about were not opened and were not shortlisted."
+    },
+    {
+      "query": "Graffiti fact invalidation invalid date mutated edge",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-graffiti-heard"
+      ],
+      "sent": false,
+      "note": "Heard graffiti invalidation hunt. Not sent after the plan limit. Printed Graphiti invalidation was already attempted and returned HTTP 432."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Graphiti GitHub temporal knowledge graph episodes",
+        "graffiti temporal graph framework GitHub",
+        "gravity database graph GitHub temporal episodes",
+        "github.com getzep graphiti temporal knowledge graph"
+      ],
+      "urls": [],
+      "note": "Looked for an official repository, a paper code repo, and a demonstration repo. Heard graffiti, printed Graphiti, and heard gravity database were searched as separate strings. Intake records that the speaker names the graffiti repo on GitHub and names no owner or path. Tavily returned no URL. Repository hunt is insufficient."
+    },
+    "paper": {
+      "status": "not_found",
+      "queries": [
+        "Graphiti temporal knowledge graph arxiv",
+        "Graffiti temporal graph framework arxiv",
+        "arxiv temporal knowledge graph provenance episodes LLM facts"
+      ],
+      "arxiv_abs_url": null,
+      "urls": [],
+      "note": "Looked for a paper and an arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily search of arxiv.org returned HTTP 432 and no URL. Paper hunt is not_found."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Daniel loves Adidas shoes fact invalidation deconfliction knowledge graph",
+        "Graphiti case study temporal knowledge graph agent memory"
+      ],
+      "urls": [],
+      "note": "Looked for a named deployment, customer, or internal system, and for a public write-up of the Adidas deconfliction example. The recording names no customer. Tavily returned no URL. Case-study hunt is insufficient."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "J. Smith John Smith entity merge knowledge graph provenance",
+        "H7puB0RwJMM Citation Needed Provenance LLM-Built Knowledge Graphs",
+        "graffiti temporal graph notebook example episodes search",
+        "graffiti Daniel loves Adidas shoes returned unhappy invalidation"
+      ],
+      "urls": [],
+      "note": "Looked for a notebook, runnable example, conference demo, or talk page of episodes, entity merge, fact invalidation, graph walk, and graffiti search. Tavily returned no URL. Demonstration hunt is insufficient. A slide claim without a repo or paper stays provisional."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "Graffiti open source temporal graph framework episodes entity merge",
+        "gravity database temporal support episodes nodes knowledge graph",
+        "graffiti search vector similarity full text BFS graph database",
+        "Graphiti hybrid search vector similarity full text BFS",
+        "graffiti graph walk synthesized fact source episodes provenance",
+        "Graphiti fact invalidation invalid date mutated edge episodes",
+        "Graphiti documentation episodes entity merge fact invalidation",
+        "graffiti entity merge keep source links both entities"
+      ],
+      "urls": [],
+      "note": "Looked for official docs of episodes, entity merge, fact invalidation, graph walk, and search by vector similarity, full text, and BFS. Heard Graffiti and printed Graphiti were searched separately. Heard gravity database was searched as its own string. Tavily returned no URL. Docs hunt is insufficient. Packet URLs were not opened and were not shortlisted."
+    }
+  },
+  "hunt_notes": {
+    "repositories": "Looked for official GitHub repositories for heard graffiti, printed Graphiti, and heard gravity database. Intake records that the recording names the graffiti repo on GitHub and names no owner or path. Tavily returned no URL. Repository hunt is insufficient.",
+    "papers": "Looked for a paper and an arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily returned no arXiv URL. Paper hunt is not_found.",
+    "case_studies": "Looked for a named deployment and for a public write-up of the Adidas deconfliction example. Tavily returned no URL. Case-study hunt is insufficient.",
+    "demonstrations": "Looked for a technical showcase of entity merge, graph walk, and graffiti search. Tavily returned no URL. Demonstration hunt is insufficient.",
+    "docs": "Looked for official documentation of episodes, entity merge, fact invalidation, graph walk, and search. Tavily returned no URL. Docs hunt is insufficient.",
+    "name_separation": "Heard Graffiti and heard graffiti were not equated to printed Graphiti. Heard gravity database stays unresolved and was not equated to Graffiti or Graphiti. No captured page equated those strings because no page was opened.",
+    "packet_leads": "August packet URLs, including https://www.getzep.com/, https://www.getzep.com/about, and https://help.getzep.com/overview, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "tools_not_used": "Firecrawl was not called. tavily_extract was not called. Context7 was not called. HTTPS Tavily was not called. No page was scraped. No snippets were written."
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "video_id": "H7puB0RwJMM",
+  "category_code": "context_engineering_memory",
+  "run_id": "f555affb-3f6f-4c6b-b84d-7a269cc0a645",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T20:40:02Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records capture_count 0, captures [], fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. owner_repo is null. Intake entities.json absent_kinds.library says the recording names no software library or package. Scout query strings, packet leads, the direction question, heard product names, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Zep",
+      "where": "captures.json name_separation.heard_zep_not_equated_to_printed_zep_ai; captures.json question; scout.json company; intake/entities.json o-zep-heard",
+      "why": "Heard firm and product string. The speaker says Zep, their enterprise agent memory infrastructure, is built on graffiti. Heard Zep was not equated to printed Zep AI. No capture named a Zep package, library, or SDK. An organization or product name is not a captured package. Not queried."
+    },
+    {
+      "name": "Zep enterprise agent memory infrastructure",
+      "where": "intake/entities.json pr-zep-memory-heard; captures.json question",
+      "why": "Heard product string. No capture named an installable package for that product. A heard product name is not a captured package. Not queried."
+    },
+    {
+      "name": "Zep AI",
+      "where": "captures.json name_separation.heard_zep_not_equated_to_printed_zep_ai; scout.json queries Zep AI agent memory chat voice email business data; intake/entities.json o-zep-ai-printed",
+      "why": "Printed catalog organization cell, catalog title, and packet featured organization. Heard Zep was not equated to printed Zep AI. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Zap",
+      "where": "captures.json name_separation.heard_zap_and_zap_not_equated_to_heard_zep; scout.json queries Zap reflection step graffiti; intake/entities.json o-zap-heard",
+      "why": "Heard Q&A string. Heard Zap was not equated to heard Zep or printed Zep AI. Zap is not Zapier. No capture named a Zap package. Not queried."
+    },
+    {
+      "name": "zap",
+      "where": "captures.json name_separation.heard_zap_and_zap_not_equated_to_heard_zep; captures.json question; scout.json queries zap reflection graffiti agent memory; intake/entities.json o-zap-heard",
+      "why": "Heard Q&A string, kept separate from Zap casing and from heard Zep. Zap is not Zapier. No capture named a zap package. Not queried."
+    },
+    {
+      "name": "Graffiti",
+      "where": "captures.json name_separation.heard_graffiti_not_equated_to_printed_graphiti; scout.json queries graffiti singleshot extraction entities relationships facts; intake/entities.json pr-graffiti-heard",
+      "why": "Heard framework string. The speaker says his team built Graffiti, the open-source temporal graph framework. Heard graffiti was not equated to printed Graphiti. No capture named a Graffiti package, library, or SDK. A heard framework name is not a captured package. Not queried."
+    },
+    {
+      "name": "Graphiti",
+      "where": "captures.json name_separation.heard_graffiti_not_equated_to_printed_graphiti; scout.json queries Graphiti agent memory markdown singleshot extraction reflection; intake/entities.json pr-graphiti-printed",
+      "why": "Printed packet string. The recording says Graffiti and graffiti. Those heard strings were not equated to printed Graphiti. A packet product name is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "gravity database",
+      "where": "intake/entities.json pr-gravity-database-heard",
+      "why": "Heard string from an audience question about temporal support. Heard gravity database was not equated to Graffiti, Graphiti, or a named graph store. No capture named a gravity database package. Not queried."
+    },
+    {
+      "name": "Context Lake",
+      "where": "captures.json name_separation.packet_context_lake_not_spoken; scout.json queries Context Lake Zep agent memory; intake/entities.json pr-context-lake-packet",
+      "why": "Packet product lead. The recording never says Context Lake. Packet Context Lake was not treated as a spoken product. A packet product name is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "graffiti repo on GitHub",
+      "where": "intake/entities.json r-graffiti-github-heard; captures.json hunts.repository",
+      "why": "Heard repository mention. The speaker points the room to the graffiti repo on GitHub and names no owner, path, commit, or URL. owner_repo is null. Heard graffiti was not equated to packet Graphiti. A repository mention without a captured package is not a Context7 library. Not queried."
+    },
+    {
+      "name": "vector similarity search",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Heard technique. Intake records that vector similarity search, full text search, BFS, entropy, and sim hash are heard as techniques, not as named libraries. A technique is not a captured package. Not queried."
+    },
+    {
+      "name": "full text search",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Heard technique. Intake records this as a technique, not a named library. A technique is not a captured package. Not queried."
+    },
+    {
+      "name": "BFS",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Heard technique. Intake records this as a technique, not a named library. A technique is not a captured package. Not queried."
+    },
+    {
+      "name": "entropy",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Heard technique. Intake records this as a technique, not a named library. A technique is not a captured package. Not queried."
+    },
+    {
+      "name": "sim hash",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Heard technique. Intake records this as a technique, not a named library. A technique is not a captured package. Not queried."
+    },
+    {
+      "name": "markdown and file-based memory",
+      "where": "captures.json question; scout.json queries markdown file-based memory provenance lines mutate",
+      "why": "Heard claim about markdown and file-based memory breaking down when lines mutate. No capture named a markdown or file-memory package. A memory format claim is not a captured package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Zep agent memory GitHub repository",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.getzep.com/",
+      "where": "captures.json not_on_shortlist.packet_urls; scout.json name_separation.packet_urls_not_evidence",
+      "why": "Packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.getzep.com/about",
+      "where": "captures.json not_on_shortlist.packet_urls; scout.json name_separation.packet_urls_not_evidence",
+      "why": "Packet about-page lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://help.getzep.com/overview",
+      "where": "captures.json not_on_shortlist.packet_urls; scout.json name_separation.packet_urls_not_evidence",
+      "why": "Packet docs lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/context_engineering_memory/captures.json",
+    "directions/context_engineering_memory/scout.json",
+    "intake/entities.json"
+  ],
+  "note": "captures.json capture_count is 0 and captures is empty. The scout shortlist is empty after Tavily HTTP 432. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Zep was not equated to printed Zep AI. Heard Zap and zap were not equated to heard Zep. Zap is not Zapier. Heard graffiti was not equated to printed Graphiti. Packet Context Lake was not treated as spoken and was not treated as a named package. Packet URLs were not opened. Intake records that the recording names no software library or package. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

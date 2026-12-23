@@ -1,0 +1,238 @@
+{
+  "video_id": "H7puB0RwJMM",
+  "run_id": "f555affb-3f6f-4c6b-b84d-7a269cc0a645",
+  "category_code": "retrieval_search_knowledge",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T20:39:06Z",
+  "question": "What do opened sources establish about the knowledge-graph claims in H7puB0RwJMM: episodes, entity merge, fact invalidation, a graph walk from a synthesized fact back to source episodes, and graffiti search by vector similarity, full text, and BFS, keeping heard Graffiti separate from printed Graphiti unless a captured page equates them?",
+  "entity_ids": [
+    "pr-graffiti-heard",
+    "pr-graphiti-printed",
+    "pr-gravity-database-heard",
+    "c-adidas-deconfliction",
+    "p-j-smith-heard",
+    "p-john-smith-heard"
+  ],
+  "scout_path": "artifacts/runs/f555affb-3f6f-4c6b-b84d-7a269cc0a645/directions/retrieval_search_knowledge/scout.json",
+  "scout_sha256": "3c16b562c0189a714e463e945177368cc548ccd5c93746b78510ce97a50008f1",
+  "https_response_path": null,
+  "https_response_sha256": null,
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on twenty-one direction queries. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. Further Tavily queries were not sent. No URL was invented. Packet leads were not fetched. YouTube was not fetched. Zep pages were not fetched.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 21,
+  "scout_mcp_attempt_count": 21,
+  "scout_https_query_count": 0,
+  "scout_unsent_query_count": 3,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "zep_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "fetched": [],
+  "urls_failed": [],
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/f555affb-3f6f-4c6b-b84d-7a269cc0a645/directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; urls []; Tavily HTTP 432; no scout URL was available"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/f555affb-3f6f-4c6b-b84d-7a269cc0a645/directions/retrieval_search_knowledge/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. HTTPS was not called. Packet leads, the YouTube watch URL, and Zep pages are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages.",
+  "name_separation": {
+    "heard_graffiti_not_equated_to_printed_graphiti": "Heard Graffiti and heard graffiti stay separate from printed Graphiti. No scout URL was available, so no captured page equated them.",
+    "heard_gravity_database_unresolved": "Heard gravity database stays unresolved. It was not equated to Graffiti, Graphiti, or a named graph store. No scout URL was available, so no captured page settled the identity.",
+    "j_smith_and_john_smith_are_example_names": "J. Smith and John Smith are spoken merge illustrations, not talk speakers. No scout URL was available, so no captured page attached those names.",
+    "adidas_example_daniel_not_speaker_identity": "The Adidas deconfliction example uses Daniel as a sample entity name. That heard Daniel was not treated as a self-identification of the speaker. No scout URL was available.",
+    "heard_zep_not_equated_to_printed_zep_ai": "Heard Zep and printed Zep AI stay separate. No scout URL was available, so no captured page equated them.",
+    "packet_urls_not_scout_results": "August packet URLs, including https://www.getzep.com/, https://www.getzep.com/about, and https://help.getzep.com/overview, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "youtube_url_not_invented": "The YouTube watch URL for H7puB0RwJMM was not returned by Tavily. It was not added from the catalog or packet. It was not opened.",
+    "zep_not_a_mega_company_division": "Heard Zep is the firm this talk is about. Zep is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. ZS is not Zep. No searched page settled a division."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Graphiti GitHub temporal knowledge graph episodes",
+        "graffiti temporal graph framework GitHub",
+        "gravity database graph GitHub temporal episodes",
+        "github.com getzep graphiti temporal knowledge graph"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake records that the speaker names the graffiti repo on GitHub and names no owner or path. Heard graffiti, printed Graphiti, and heard gravity database stayed separate strings."
+    },
+    "paper": {
+      "status": "not_found",
+      "queries": [
+        "Graphiti temporal knowledge graph arxiv",
+        "Graffiti temporal graph framework arxiv",
+        "arxiv temporal knowledge graph provenance episodes LLM facts"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Daniel loves Adidas shoes fact invalidation deconfliction knowledge graph",
+        "Graphiti case study temporal knowledge graph agent memory"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. Intake records that the recording names no customer. Packet URLs were not returned and were not opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "J. Smith John Smith entity merge knowledge graph provenance",
+        "H7puB0RwJMM Citation Needed Provenance LLM-Built Knowledge Graphs",
+        "graffiti temporal graph notebook example episodes search",
+        "graffiti Daniel loves Adidas shoes returned unhappy invalidation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured. A slide claim without a repo or paper stays provisional."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "Graffiti open source temporal graph framework episodes entity merge",
+        "gravity database temporal support episodes nodes knowledge graph",
+        "graffiti search vector similarity full text BFS graph database",
+        "Graphiti hybrid search vector similarity full text BFS",
+        "graffiti graph walk synthesized fact source episodes provenance",
+        "Graphiti fact invalidation invalid date mutated edge episodes",
+        "Graphiti documentation episodes entity merge fact invalidation",
+        "graffiti entity merge keep source links both entities"
+      ],
+      "http_status": 432,
+      "https_http_status": null,
+      "urls": [],
+      "locator": "scout.json hunts.docs; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every docs query returned HTTP 432 and no URL. Packet help.getzep.com URLs were not opened and were not shortlisted. No official docs page was captured. Heard Graffiti and printed Graphiti stayed separate."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for H7puB0RwJMM was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://www.getzep.com/, https://www.getzep.com/about, and https://help.getzep.com/overview, stayed leads. None was opened.",
+    "zep": "No Zep URL was on the shortlist. This extractor did not fetch a Zep page.",
+    "agent_orchestration": "This direction is retrieval_search_knowledge. No separate strategy, framework, or tooling capture was invented."
+  },
+  "packet_leads_not_opened": [
+    "https://www.getzep.com/",
+    "https://www.getzep.com/about",
+    "https://help.getzep.com/overview"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=H7puB0RwJMM",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://www.getzep.com/",
+      "reason": "Packet homepage lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://www.getzep.com/about",
+      "reason": "Packet about-page lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://help.getzep.com/overview",
+      "reason": "Packet documentation lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called; skill and knowledge/README.md do not document a Tavily HTTPS fallback for this plan limit",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH; global CLI was not installed",
+    "query_count": 21,
+    "mcp_attempt_count": 21,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "captures": [
+    {
+      "path": "directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "fbd9d026d7f17b06821d89cb692d1c798763b629d99353c4cfc2cf08b674977d",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432"
+    }
+  ],
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no Zep page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages. Packet URLs were not opened. Heard Graffiti was not equated to printed Graphiti. Heard gravity database stays unresolved. Heard Zep was not equated to printed Zep AI. No page was opened that could equate those strings. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}
