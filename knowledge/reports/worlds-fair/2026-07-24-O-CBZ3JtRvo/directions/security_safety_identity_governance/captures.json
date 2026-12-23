@@ -1,0 +1,150 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "run_id": "d21e22f8-ea00-41a2-9ef8-db42d0610d26",
+  "category_code": "security_safety_identity_governance",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T14:40:42Z",
+  "question": "What do opened sources establish about the security subject of O-CBZ3JtRvo at a defensive, high level: access control as the named vulnerability class, claimed privilege-escalation impact on a chained environment heard as keycloak, vault, and broker, heard OAS list, and the defender-versus-attacker framing, without exploit steps, payloads, or a reproduction procedure, and without equating heard keycloak, vault, or OAS list to printed Keycloak, HashiCorp Vault, or OWASP unless a captured page does so?",
+  "scout_path": "artifacts/runs/d21e22f8-ea00-41a2-9ef8-db42d0610d26/directions/security_safety_identity_governance/scout.json",
+  "scout_sha256": "477a404f5f28c5903e96a27e0077558c38e70d74eb52cd0143e843ce6177d48b",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 26,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_fetched": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "pdf_committed": false,
+  "fetched": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "urls_skipped_exploit": [],
+  "dropped_exploit_urls": [],
+  "capture_count": 0,
+  "capture_markdown_written": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "locators": [],
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Packet URLs named in scout.json were leads only and were not fetched. Heard keycloak, vault, OAS list, broker, Masov, mythos, and arithmetic stay separate from printed Keycloak, HashiCorp Vault, OWASP, a named broker vendor, MaskOff, a printed mythos product page, and a settled Arithmetic homepage. No page was opened that could equate them. The August packet is a lead and is not evidence. No capture markdown was written. No PDF was committed. No transcript text is in this file. No exploit writeup, payload, or reproduction procedure was captured. No exploit URL arrived, so none was skipped. No mission was seeded.",
+  "name_separation": {
+    "keycloak": "Heard keycloak was not equated to printed Keycloak. No page was opened that could equate them.",
+    "vault": "Heard vault was not equated to printed HashiCorp Vault. The recording does not say HashiCorp. No page was opened that could equate them.",
+    "oas_list": "Heard OAS list was not equated to printed OWASP. No page was opened that could equate them.",
+    "broker": "Heard broker was not equated to a named vendor or product page. No page was opened that could equate them.",
+    "masov": "Heard Masov was searched as a string. Packet MaskOff was not searched as this benchmark. No page was opened that could equate them.",
+    "mythos": "Heard mythos was not equated to a printed product page. No page was opened that could equate them.",
+    "arithmetic": "Heard arithmetic was not rewritten as a settled Arithmetic homepage. No page was opened that could equate them.",
+    "illustration": "The chained environment heard as keycloak, vault, and broker is an internal illustration, not a customer case study. No page was opened that could treat it as a customer deployment."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com keycloak/keycloak official",
+        "site:github.com hashicorp/vault official"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake recorded that the recording names no GitHub owner or repository. Heard keycloak was not equated to printed Keycloak. Heard vault was not equated to HashiCorp Vault. Packet repository URLs were not returned and were not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org access control authorization vulnerability class",
+        "site:arxiv.org LLM agents access control evaluation benchmark"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "access control authorization defensive case study identity governance",
+        "OWASP Top 10 broken access control official",
+        "OWASP Top 10 A01 Broken Access Control official",
+        "OAS list access control vulnerability class",
+        "OAS list number one vulnerability class access control",
+        "CWE improper access control official taxonomy",
+        "NIST access control official guidance SP 800",
+        "defender versus attacker access control models cybersecurity"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every case-study and taxonomy query returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. Heard OAS list was not equated to printed OWASP. The chained keycloak / vault / broker environment is an internal illustration, not a customer deployment. Packet case-study URLs were not returned and were not opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Masov access control cybersecurity benchmark",
+        "Arithmetic Masov access control benchmark",
+        "black box cybersecurity evaluation access control models",
+        "O-CBZ3JtRvo Masov access control AI Engineer",
+        "mythos cybersecurity code reading official",
+        "Keycloak official documentation identity access management",
+        "keycloak official product page identity",
+        "HashiCorp Vault official documentation access control",
+        "vault official product page secrets identity",
+        "Keycloak authorization services official documentation",
+        "HashiCorp Vault policies official documentation",
+        "broker identity access control official documentation",
+        "OWASP Authorization Cheat Sheet official",
+        "OWASP Access Control Cheat Sheet official"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration and official-docs query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. Packet demonstration URLs were not returned and were not opened. No notebook, runnable example, or repository walk-through was captured. Heard keycloak, vault, and OAS list were not equated to printed Keycloak, HashiCorp Vault, or OWASP. Heard broker was not equated to a vendor. Heard mythos was not equated to a printed product page."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is security_safety_identity_governance. No separate strategy, framework, or tooling capture was invented.",
+    "exploit": "No exploit URL was on the shortlist. No exploit page was opened. No skip was required."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false,
+  "exploit_steps_restated": false,
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "cli": "not invoked; assignment named Tavily only and MCP tavily_search is connected",
+    "query_count": 26,
+    "url_returned": false,
+    "firecrawl_called": false
+  },
+  "captures": []
+}

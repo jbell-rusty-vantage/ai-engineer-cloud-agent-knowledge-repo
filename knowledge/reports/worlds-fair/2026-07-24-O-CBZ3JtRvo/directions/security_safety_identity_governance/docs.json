@@ -1,0 +1,117 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "category_code": "security_safety_identity_governance",
+  "run_id": "d21e22f8-ea00-41a2-9ef8-db42d0610d26",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T14:41:58Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "No capture named a package, library, or SDK. This direction's captures.json records capture_count 0, captures [], fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. Scout query strings, packet leads, and intake entity names are not captured packages. Intake entities.json absent_kinds.library says the recording names no installable library. Heard keycloak, vault, and OAS list were not equated to printed Keycloak, HashiCorp Vault, or OWASP. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. No exploit configuration was written.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "keycloak",
+      "where": "captures.json name_separation.keycloak; scout.json queries keycloak official product page identity; intake entity prod-keycloak",
+      "why": "Heard product string in the illustrated chain. Heard keycloak was not equated to printed Keycloak. A scout query string and an intake entity are not a captured package. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "Keycloak",
+      "where": "captures.json hunts.repository, hunts.demonstration; scout.json queries Keycloak official documentation identity access management, Keycloak authorization services official documentation, and site:github.com keycloak/keycloak official",
+      "why": "Printed packet and scout-query product string kept separate from heard keycloak. Packet URLs were leads only and were not opened. A scout query string is not a captured package. No capture named a Keycloak package, library, or SDK."
+    },
+    {
+      "name": "vault",
+      "where": "captures.json name_separation.vault; scout.json queries vault official product page secrets identity; intake entity prod-vault",
+      "why": "Heard product string in the illustrated chain. The recording does not say HashiCorp. Heard vault was not equated to printed HashiCorp Vault. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "HashiCorp Vault",
+      "where": "captures.json hunts.repository, hunts.demonstration; scout.json queries HashiCorp Vault official documentation access control, HashiCorp Vault policies official documentation, and site:github.com hashicorp/vault official",
+      "why": "Printed packet and scout-query product string kept separate from heard vault. Packet URLs were leads only and were not opened. A scout query string is not a captured package. No capture named a HashiCorp Vault package, library, or SDK."
+    },
+    {
+      "name": "OAS list",
+      "where": "captures.json name_separation.oas_list; scout.json queries OAS list access control vulnerability class and OAS list number one vulnerability class access control; intake entity b-oas-list",
+      "why": "Heard taxonomy string. Heard OAS list was not equated to printed OWASP. A taxonomy name is not an installable package named by a capture."
+    },
+    {
+      "name": "OWASP",
+      "where": "captures.json hunts.case_study, hunts.demonstration; scout.json queries OWASP Top 10 broken access control official, OWASP Top 10 A01 Broken Access Control official, OWASP Authorization Cheat Sheet official, and OWASP Access Control Cheat Sheet official",
+      "why": "Printed packet taxonomy string kept separate from heard OAS list. Packet URLs were leads only and were not opened. A scout query string is not a captured package. No capture named an OWASP package, library, or SDK."
+    },
+    {
+      "name": "broker",
+      "where": "captures.json name_separation.broker; scout.json query broker identity access control official documentation; intake entity prod-broker",
+      "why": "Heard product string in the illustrated chain. Heard broker was not equated to a named vendor or product page. No capture named a broker package, library, or SDK."
+    },
+    {
+      "name": "Masov",
+      "where": "captures.json name_separation.masov; scout.json queries Masov access control cybersecurity benchmark, Arithmetic Masov access control benchmark, and O-CBZ3JtRvo Masov access control AI Engineer; intake entity b-masov",
+      "why": "Heard benchmark string. Heard Masov was not equated to packet MaskOff. A benchmark name is not an installable package named by a capture."
+    },
+    {
+      "name": "MaskOff",
+      "where": "captures.json name_separation.masov; scout.json do_not_equate",
+      "why": "Packet benchmark string kept separate from heard Masov. Packet MaskOff was not searched as this benchmark. No capture named a MaskOff package, library, or SDK."
+    },
+    {
+      "name": "mythos",
+      "where": "captures.json name_separation.mythos; scout.json query mythos cybersecurity code reading official; intake entity prod-mythos",
+      "why": "Heard product string. Heard mythos was not equated to a printed product page. No capture named a mythos package, library, or SDK."
+    },
+    {
+      "name": "arithmetic",
+      "where": "captures.json name_separation.arithmetic; scout.json query Arithmetic Masov access control benchmark",
+      "why": "Heard organization string. Heard arithmetic was not rewritten as a settled Arithmetic homepage. An organization name is not a package named by a capture."
+    },
+    {
+      "name": "CWE",
+      "where": "captures.json hunts.case_study; scout.json query CWE improper access control official taxonomy",
+      "why": "Scout query taxonomy string. A taxonomy is not a package named by a capture."
+    },
+    {
+      "name": "NIST",
+      "where": "captures.json hunts.case_study; scout.json query NIST access control official guidance SP 800",
+      "why": "Scout query guidance string. Official guidance is not a package named by a capture."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json site:github.com queries",
+      "why": "Repository hunt host. Intake recorded that the recording names no GitHub owner or repository. hunts.repository.owner_repo is null. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "captures_checked": [
+    "directions/security_safety_identity_governance/captures.json",
+    "directions/security_safety_identity_governance/scout.json"
+  ],
+  "note": "captures.json captures is empty, urls_fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard keycloak was not equated to printed Keycloak. Heard vault was not equated to printed HashiCorp Vault. Heard OAS list was not equated to printed OWASP. Heard broker was not equated to a named vendor. Heard Masov was not equated to packet MaskOff. Heard mythos was not equated to a printed product page. Heard arithmetic was not rewritten as a settled Arithmetic homepage. Packet URLs were not queried. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. Exploit steps were not restated. No exploit configuration was written.",
+  "transcript_text_copied": false,
+  "exploit_steps_restated": false,
+  "exploit_configuration_written": false
+}

@@ -1,0 +1,389 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "run_id": "d21e22f8-ea00-41a2-9ef8-db42d0610d26",
+  "category_code": "security_safety_identity_governance",
+  "question": "What do opened sources establish about the security subject of O-CBZ3JtRvo at a defensive, high level: access control as the named vulnerability class, claimed privilege-escalation impact on a chained environment heard as keycloak, vault, and broker, heard OAS list, and the defender-versus-attacker framing, without exploit steps, payloads, or a reproduction procedure, and without equating heard keycloak, vault, or OAS list to printed Keycloak, HashiCorp Vault, or OWASP unless a captured page does so?",
+  "entity_ids": [
+    "b-masov",
+    "b-oas-list",
+    "prod-keycloak",
+    "prod-vault",
+    "prod-broker",
+    "cs-keycloak-vault-broker",
+    "prod-mythos"
+  ],
+  "do_not_equate": [
+    "Heard keycloak was not equated to printed Keycloak. Those strings were searched as separate queries.",
+    "Heard vault was not equated to printed HashiCorp Vault. The recording does not say HashiCorp. Those strings were searched as separate queries.",
+    "Heard OAS list was not equated to printed OWASP. Those strings were searched as separate queries.",
+    "Heard broker was not equated to a named vendor or product page. No vendor was named in the recording.",
+    "Heard Masov was searched as a string. Packet MaskOff was not searched as this benchmark.",
+    "Heard arithmetic was not rewritten as a settled Arithmetic homepage. Printed Arithmetic was searched only as a packet organization string.",
+    "Heard mythos was not equated to a printed product page.",
+    "The chained environment heard as keycloak, vault, and broker is an internal illustration, not a customer case study.",
+    "Packet URLs were leads only. Tavily returned no URL, so those strings were not shortlisted.",
+    "No exploit PoC, CVE reproduction, payload, or attack-chain query was sent. Privilege-escalation impact was searched only at a high defensive level. The illustration's check, mutation, and step sequence were not restated."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; assignment named Tavily only and MCP tavily_search is connected",
+  "https_fallback": "not called",
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "query_count": 26,
+  "mcp_attempt_count": 26,
+  "url_returned": false,
+  "dropped_exploit_urls": [],
+  "queries": [
+    {
+      "query": "OWASP Top 10 broken access control official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "OAS list access control vulnerability class",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Keycloak official documentation identity access management",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["keycloak.org"],
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "HashiCorp Vault official documentation access control",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["developer.hashicorp.com", "www.vaultproject.io"],
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "keycloak official product page identity",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "vault official product page secrets identity",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "OWASP Authorization Cheat Sheet official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["owasp.org", "cheatsheetseries.owasp.org"],
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Masov access control cybersecurity benchmark",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org access control authorization vulnerability class",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com keycloak/keycloak official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:github.com hashicorp/vault official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "access control authorization defensive case study identity governance",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "OWASP Top 10 A01 Broken Access Control official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "OAS list number one vulnerability class access control",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Keycloak authorization services official documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "HashiCorp Vault policies official documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "broker identity access control official documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "mythos cybersecurity code reading official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "defender versus attacker access control models cybersecurity",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "site:arxiv.org LLM agents access control evaluation benchmark",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "CWE improper access control official taxonomy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "NIST access control official guidance SP 800",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "Arithmetic Masov access control benchmark",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "OWASP Access Control Cheat Sheet official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "black box cybersecurity evaluation access control models",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    },
+    {
+      "query": "O-CBZ3JtRvo Masov access control AI Engineer",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "site:github.com keycloak/keycloak official",
+        "site:github.com hashicorp/vault official"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. Heard keycloak was not equated to printed Keycloak. Heard vault was not equated to HashiCorp Vault. Packet repository URLs were not returned and were not shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "urls": [],
+      "queries": [
+        "site:arxiv.org access control authorization vulnerability class",
+        "site:arxiv.org LLM agents access control evaluation benchmark"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. Context7 was not used as a paper source. Firecrawl paper tools were not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "access control authorization defensive case study identity governance",
+        "OWASP Top 10 broken access control official",
+        "OWASP Top 10 A01 Broken Access Control official",
+        "OAS list access control vulnerability class",
+        "OAS list number one vulnerability class access control",
+        "CWE improper access control official taxonomy",
+        "NIST access control official guidance SP 800",
+        "defender versus attacker access control models cybersecurity"
+      ],
+      "note": "Case-study and taxonomy queries returned HTTP 432 and no URL. Heard OAS list was not equated to printed OWASP. The chained keycloak / vault / broker environment is an internal illustration, not a customer deployment. No named customer case study is in the recording. Packet case-study URLs were not returned and were not shortlisted."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "Masov access control cybersecurity benchmark",
+        "Arithmetic Masov access control benchmark",
+        "black box cybersecurity evaluation access control models",
+        "O-CBZ3JtRvo Masov access control AI Engineer",
+        "mythos cybersecurity code reading official",
+        "Keycloak official documentation identity access management",
+        "keycloak official product page identity",
+        "HashiCorp Vault official documentation access control",
+        "vault official product page secrets identity",
+        "Keycloak authorization services official documentation",
+        "HashiCorp Vault policies official documentation",
+        "broker identity access control official documentation",
+        "OWASP Authorization Cheat Sheet official",
+        "OWASP Access Control Cheat Sheet official"
+      ],
+      "note": "Demonstration and official-docs queries returned HTTP 432 and no URL. Heard keycloak, vault, and OAS list were not equated to printed Keycloak, HashiCorp Vault, or OWASP. Heard broker was not equated to a vendor. Heard mythos was not equated to a printed product page. The YouTube page and packet URLs were not opened. Tavily did not return those URLs, so they were not shortlisted."
+    }
+  },
+  "insufficient_leads": "Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on every query. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. No result URL arrived. Packet URLs were leads only and were not shortlisted. No page was scraped. Firecrawl was not called. HTTPS was not called. tvly was not invoked. No URL was invented. No exploit writeup arrived, so no exploit URL was dropped. Heard keycloak, vault, and OAS list were not equated to printed Keycloak, HashiCorp Vault, or OWASP."
+}

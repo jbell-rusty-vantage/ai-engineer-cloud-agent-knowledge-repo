@@ -1,0 +1,46 @@
+# Assertions — O-CBZ3JtRvo
+
+Status is draft. Transcript text is not copied. Exploit steps are omitted.
+
+- `c1` asserted, `s1`, heard Fury, Yuri, Thomas, arithmetic.
+- `c2` asserted, `s2`, catalog line 841.
+- `c3` asserted, `s3`, YouTube title, Uploaded at, Speaker info.
+- `c4` asserted, heard names were not equated to printed names.
+- `c5` asserted, `s4`, talk-page speaker line.
+- `c6` asserted, `s5` and `s6`, speaker-page affiliations.
+- `c7` asserted, storage time is not a publication date.
+- `c8` asserted, continuity company match OV56RddyFuU, person_match_count 0.
+- `c9` asserted, Tavily HTTP 432; parent pass used Firecrawl.
+- `c10` asserted, `s1`, heard Masov.
+- `c11` asserted, printed Mask Off.
+- `c12` contested, Masov versus Mask Off.
+- `c13` asserted, heard arc AGI 3 and one to two percent.
+- `c14` asserted, talk-page ARC-AGI-3 and editor note.
+- `c15` asserted, ARC-AGI-3 page and arXiv 2603.24621 abstract.
+- `c16` contested, heard figure versus paper below 1%.
+- `c17` asserted, heard OAS list.
+- `c18` asserted, talk-page OWASP ranking.
+- `c19` asserted, OWASP 2025 and 2021 pages.
+- `c20` asserted, high-level access-control illustration only.
+- `c21` asserted, printed Keycloak, Vault, broker, and product homepages.
+- `c22` asserted, heard product strings kept separate.
+- `c23` asserted, recording K1 and K5 claims.
+- `c24` contested, talk-page essay versus slide captions.
+- `c25` asserted, Bach as internal orchestrator.
+- `c26` asserted, fall fall time versus Falltime.
+- `c27` contested, Entropic versus Anthropic.
+- `c28` contested, mythos versus Claude Mythos.
+- `c29` asserted, post-training claim with no named recipe.
+- `c30` asserted, talk-page post-training path.
+- `c31` asserted, Arithmetic homepage.
+- `c32` asserted, Arithmetic organization page.
+- `c33` insufficient, talk page and Arithmetic homepage do not name a public repository.
+- `c34` asserted, arXiv 2510.19071 is unrelated astronomy work.
+- `c35` insufficient, no Mask Off paper.
+- `c36` asserted, no talk-day customer case study.
+- `c37` insufficient, no public harness framework.
+- `c38` asserted, uploadDate versus Uploaded at versus catalog date.
+- `c39` asserted, Harvard hearing versus later printed biography.
+- `c40` asserted, no Context7 package and no runnable snippet.
+- `c41` asserted, packet intrusion claim unused.
+- `c42` contested, 17:27 versus 17:28.

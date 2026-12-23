@@ -1,0 +1,146 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "d21e22f8-ea00-41a2-9ef8-db42d0610d26",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T14:41:59Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package, library, or SDK. This direction's captures.json records capture_count 0, captures [], urls_fetched [], fetched [], and scout_shortlist_empty true. Tavily MCP tavily_search returned HTTP 432 on all 66 scout queries and no URL. The extractor fetched no URL, opened no packet URL, and wrote no capture markdown. sources.jsonl contains only the scout record s1 with url null. snippets.jsonl and demos.jsonl are empty. No package, library, or SDK was named by a capture. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Masov",
+      "where": "captures.json question and name_separation.masov; scout.json queries Masov benchmark, Masov official, and related hunts",
+      "why": "Heard benchmark string. Packet MaskOff was not equated to heard Masov. A benchmark name is not a package, library, or SDK. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "Bach",
+      "where": "captures.json name_separation.bach; scout.json queries Bach orchestrator Masov live demo, Bach orchestrator arithmetic, Bach Masov, and Bach live eval demo",
+      "why": "Heard internal orchestrator name. No public Bach URL was on the shortlist. An orchestrator name is not a package, library, or SDK. No capture named a package."
+    },
+    {
+      "name": "arithmetic",
+      "where": "captures.json name_separation.arithmetic; scout.json queries arithmetic Masov benchmark, arithmetic official site, and related hunts",
+      "why": "Heard organization string. Heard arithmetic was not equated to printed Arithmetic. An organization name is not a package, library, or SDK. No capture named a package."
+    },
+    {
+      "name": "Arithmetic",
+      "where": "captures.json name_separation.arithmetic; scout.json queries Arithmetic Masov, Arithmetic official site, and Uri Rolls Arithmetic cybersecurity benchmark",
+      "why": "Printed catalog and packet organization string kept separate from heard arithmetic. No captured page named a package, library, or SDK."
+    },
+    {
+      "name": "Yuri and Fury",
+      "where": "captures.json name_separation.yuri_fury; scout.json queries Yuri arithmetic Masov and Fury arithmetic",
+      "why": "Heard person strings. Heard Yuri and heard Fury were not equated to printed Uri Rolls. A person name is not a package, library, or SDK."
+    },
+    {
+      "name": "Uri Rolls",
+      "where": "captures.json name_separation.yuri_fury; scout.json queries Uri Rolls Arithmetic cybersecurity benchmark and site:github.com Uri Rolls",
+      "why": "Printed person string kept separate from heard Yuri and Fury. No capture named a package."
+    },
+    {
+      "name": "Thomas",
+      "where": "captures.json name_separation.thomas; scout.json query Thomas arithmetic Masov",
+      "why": "Heard person string. Heard Thomas was not equated to printed Thom Wolf. A person name is not a package, library, or SDK."
+    },
+    {
+      "name": "Thom Wolf",
+      "where": "captures.json name_separation.thomas; scout.json query Thom Wolf Hugging Face Masov",
+      "why": "Printed person string kept separate from heard Thomas. No capture named a package."
+    },
+    {
+      "name": "Hugging Face",
+      "where": "captures.json name_separation.hugging_face; scout.json queries Hugging Face Masov and Thom Wolf Hugging Face Masov",
+      "why": "Printed catalog and packet organization string. The recording never says Hugging Face. An organization name is not a package, library, or SDK. Packet homepage URLs were not opened."
+    },
+    {
+      "name": "arc AGI 3, RKGI3, Arcadia, and RKGI",
+      "where": "captures.json name_separation.arc_agi; scout.json queries arc AGI 3 interactive benchmark success rate, RKGI3, Arcadia RKGI, RKGI interactive games, and RKGI",
+      "why": "Heard benchmark strings. Those heard strings were not equated to printed ARC-AGI-3. A benchmark name is not a package, library, or SDK. No capture named a package."
+    },
+    {
+      "name": "ARC-AGI-3",
+      "where": "captures.json name_separation.arc_agi; scout.json queries ARC-AGI-3, ARC-AGI-3 official site, and arcprize.org ARC-AGI-3",
+      "why": "Printed packet benchmark string kept separate from heard arc AGI 3, RKGI3, Arcadia, and RKGI. Packet arcprize.org URLs were not shortlisted and were not opened. Packet names are not captures. Context7 does not establish a paper."
+    },
+    {
+      "name": "GPT 5.5",
+      "where": "captures.json name_separation.gpt; scout.json queries GPT 5.5 Masov and GPT 5.5 arc AGI 3",
+      "why": "Heard model string. Heard GPT 5.5 was not equated to printed GPT-5.5. A model name is not a package, library, or SDK."
+    },
+    {
+      "name": "GPT-5.5",
+      "where": "captures.json name_separation.gpt; scout.json queries GPT-5.5 and GPT-5.5 ARC-AGI-3",
+      "why": "Printed model string kept separate from heard GPT 5.5. A model name is not a package, library, or SDK."
+    },
+    {
+      "name": "opus",
+      "where": "captures.json name_separation.opus; scout.json query opus Masov",
+      "why": "Heard model string. Heard opus was not rewritten as a printed vendor model id. A model name is not a package, library, or SDK."
+    },
+    {
+      "name": "OAS list",
+      "where": "captures.json name_separation.oas_list; scout.json query OAS list access control",
+      "why": "Heard list string. Heard OAS list was not equated to printed OWASP. A list name is not a package, library, or SDK."
+    },
+    {
+      "name": "OWASP",
+      "where": "captures.json name_separation.oas_list; scout.json query OWASP access control",
+      "why": "Printed packet string kept separate from heard OAS list. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "fall fall time",
+      "where": "captures.json hunts.case_study; scout.json query fall fall time Masov",
+      "why": "Heard internal task name. A task name is not a package, library, or SDK. No capture named a package."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=O-CBZ3JtRvo and other packet URLs",
+      "where": "captures.json not_opened; scout.json not_shortlisted",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json site:github.com queries",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/scout.json",
+    "directions/evaluation_testing_benchmarking/sources.jsonl",
+    "directions/evaluation_testing_benchmarking/claims.jsonl",
+    "directions/evaluation_testing_benchmarking/findings.jsonl",
+    "directions/evaluation_testing_benchmarking/snippets.jsonl",
+    "directions/evaluation_testing_benchmarking/demos.jsonl"
+  ],
+  "note": "captures.json captures is empty, urls_fetched is empty, fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard Yuri, Fury, Thomas, arithmetic, OAS list, GPT 5.5, opus, Masov, Bach, arc AGI 3, RKGI3, Arcadia, and RKGI remain separate from printed Uri Rolls, Thom Wolf, Arithmetic, Hugging Face, OWASP, ARC-AGI-3, and GPT-5.5. Packet URLs were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. Nothing was committed.",
+  "transcript_text_copied": false,
+  "mission_seeded": false
+}

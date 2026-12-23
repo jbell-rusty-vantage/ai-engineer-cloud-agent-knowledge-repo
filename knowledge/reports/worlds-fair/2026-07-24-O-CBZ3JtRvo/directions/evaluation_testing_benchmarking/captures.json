@@ -1,0 +1,275 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "run_id": "d21e22f8-ea00-41a2-9ef8-db42d0610d26",
+  "category_code": "evaluation_testing_benchmarking",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T14:40:25Z",
+  "question": "What do opened sources establish about the evaluation design in O-CBZ3JtRvo: heard Masov, black-box environments, deterministic stepwise grading, K1 and K5 result claims, heard arc AGI 3 / RKGI3 / Arcadia, and the live Bach demo, keeping heard Yuri, Fury, Thomas, arithmetic, OAS list, GPT 5.5, and opus separate from printed Uri Rolls, Thom Wolf, Arithmetic, Hugging Face, OWASP, ARC-AGI-3, and GPT-5.5 unless a captured page equates them?",
+  "scout_path": "artifacts/runs/d21e22f8-ea00-41a2-9ef8-db42d0610d26/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "97e4b1235b0d61b468983d291357da88c808726f8136a9f592e759ec7cd23baa",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 66,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_fetched": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "pdf_committed": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "capture_count": 0,
+  "capture_markdown_written": false,
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "locators": [],
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 on all 66 queries and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Packet URLs named in scout.json were leads only and were not fetched. Heard names and printed packet spellings stay separate. No page was opened that could equate them. The August packet is a lead and is not evidence. No capture markdown was written. No PDF was committed. No transcript text is in this file. Exploit steps, payloads, and attack chains were not captured or restated. No mission was seeded.",
+  "name_separation": {
+    "yuri_fury": "Heard Yuri and heard Fury were not equated to printed Uri Rolls. No page was opened that could equate them.",
+    "thomas": "Heard Thomas was not equated to printed Thom Wolf. No page was opened that could equate them.",
+    "arithmetic": "Heard arithmetic was not equated to printed Arithmetic. No page was opened that could equate them.",
+    "oas_list": "Heard OAS list was not equated to printed OWASP. No page was opened that could equate them.",
+    "arc_agi": "Heard arc AGI 3, RKGI3, Arcadia, and RKGI were not equated to printed ARC-AGI-3. No page was opened that could equate them.",
+    "gpt": "Heard GPT 5.5 was not equated to printed GPT-5.5. No page was opened that could equate them.",
+    "opus": "Heard opus was not rewritten as a printed vendor model id. No page was opened that could equate them.",
+    "hugging_face": "Printed Hugging Face was not treated as a recording name. The recording never says Hugging Face. Heard Thomas was not equated to a Hugging Face employer.",
+    "masov": "Heard Masov was not equated to packet MaskOff. No page was opened that could equate them.",
+    "bach": "Heard Bach remains the heard internal orchestrator name. No public Bach URL was on the shortlist."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com Masov benchmark",
+        "site:github.com Masov arithmetic",
+        "site:github.com Bach arithmetic",
+        "site:github.com Arithmetic Masov",
+        "site:github.com Uri Rolls",
+        "site:github.com ARC-AGI-3",
+        "site:github.com arc AGI 3",
+        "site:github.com Yuri arithmetic",
+        "site:github.com Masov benchmark arithmetic"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake recorded that the recording names no GitHub owner or repository. Heard Masov, Bach, arithmetic, Yuri, and arc AGI 3 were kept separate from printed Arithmetic, Uri Rolls, and ARC-AGI-3."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org Masov benchmark",
+        "Masov arxiv",
+        "site:arxiv.org arc AGI 3",
+        "site:arxiv.org ARC-AGI-3",
+        "site:arxiv.org RKGI3",
+        "site:arxiv.org Arcadia",
+        "site:arxiv.org Arithmetic Masov",
+        "ARC-AGI-3 technical report arxiv",
+        "site:arxiv.org Masov",
+        "Masov black-box environments deterministic grading",
+        "Masov deterministic stepwise grading",
+        "arc AGI 3 interactive benchmark success rate",
+        "RKGI3",
+        "Arcadia RKGI",
+        "RKGI interactive games",
+        "ARC-AGI-3",
+        "ARC-AGI-3 official site",
+        "arcprize.org ARC-AGI-3",
+        "Masov black-box environments",
+        "GPT-5.5 ARC-AGI-3",
+        "RKGI"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Packet technical-report URL was not on the shortlist and was not opened. Context7 was not used as a paper source. Heard arc AGI 3, RKGI3, Arcadia, and RKGI were not equated to printed ARC-AGI-3."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Masov benchmark arithmetic",
+        "Masov benchmark",
+        "Yuri arithmetic Masov",
+        "arithmetic Masov benchmark",
+        "GPT 5.5 Masov",
+        "opus Masov",
+        "Masov K1 K5",
+        "OAS list access control",
+        "fall fall time Masov",
+        "Uri Rolls Arithmetic cybersecurity benchmark",
+        "Arithmetic Masov",
+        "OWASP access control",
+        "Masov evaluation case study",
+        "arithmetic Masov customer deployment",
+        "Masov access control evaluation",
+        "arithmetic official site",
+        "Arithmetic official site"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No named deployment, customer, or internal system page was opened. Intake recorded no named customer deployment. The chained environment is an internal illustration, not a customer case study. Heard fall fall time is an internal task name. Heard OAS list was not equated to printed OWASP. No exploit writeup, payload, or reproduction URL was sought or added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Masov benchmark arithmetic",
+        "Masov black-box environments deterministic grading",
+        "Bach orchestrator Masov live demo",
+        "arc AGI 3 interactive benchmark success rate",
+        "Masov benchmark",
+        "Yuri arithmetic Masov",
+        "Fury arithmetic",
+        "Thomas arithmetic Masov",
+        "arithmetic Masov benchmark",
+        "Bach orchestrator arithmetic",
+        "GPT 5.5 Masov",
+        "opus Masov",
+        "Masov K1 K5",
+        "Masov deterministic stepwise grading",
+        "RKGI3",
+        "Arcadia RKGI",
+        "RKGI interactive games",
+        "O-CBZ3JtRvo",
+        "youtube O-CBZ3JtRvo",
+        "Uri Rolls Arithmetic cybersecurity benchmark",
+        "Thom Wolf Hugging Face Masov",
+        "Arithmetic Masov",
+        "Hugging Face Masov",
+        "ARC-AGI-3",
+        "ARC-AGI-3 official site",
+        "GPT-5.5",
+        "Masov live demo",
+        "Training Frontier Models to Out-Think Hackers",
+        "O-CBZ3JtRvo Masov",
+        "ai.engineer O-CBZ3JtRvo",
+        "arithmetic official site",
+        "Arithmetic official site",
+        "Masov official",
+        "arcprize.org ARC-AGI-3",
+        "Bach Masov",
+        "Masov black-box environments",
+        "GPT 5.5 arc AGI 3",
+        "GPT-5.5 ARC-AGI-3",
+        "frontiermodels.cc Training Frontier Models to Out-Think Hackers",
+        "daily.dev Training Frontier Models to Out-Think Hackers",
+        "Bach live eval demo",
+        "RKGI",
+        "Masov access control evaluation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. Packet demonstration and talk-page URLs were not returned and were not opened. No notebook, runnable example, or repository walk-through was captured. The live Bach demo has no public URL in intake. Heard GPT 5.5 and opus were not equated to printed GPT-5.5 or a printed vendor model id."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=O-CBZ3JtRvo",
+      "reason": "Packet YouTube lead. Scout did not shortlist this URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://www.linkedin.com/in/urirolls",
+      "reason": "Packet LinkedIn lead for printed Uri Rolls. Heard Yuri and Fury were not equated to Uri Rolls. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/urirolls_was-very-lucky-to-share-the-stage-with-the-activity-7485746557229744128-3wBC",
+      "reason": "Packet LinkedIn post lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/posts/tq-ventures_yesterdays-openaihugging-face-breach-wasnt-activity-7485754021736247296-5UzB",
+      "reason": "Packet TQ Ventures lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://frontiermodels.cc/video/training-frontier-models-to-out-think-hackers-uri-rolls-arithmetic-thom-wolf-hugging-face/",
+      "reason": "Packet Frontier Models talk-page lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://daily.dev/posts/training-frontier-models-to-out-think-hackers-uri-rolls-arithmetic-thom-wolf-hugging-face-gsji376xf",
+      "reason": "Packet daily.dev summary lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://huggingface.co/",
+      "reason": "Packet Hugging Face homepage lead. The recording never says Hugging Face. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://huggingface.co",
+      "reason": "Packet Hugging Face homepage variant. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://arcprize.org/",
+      "reason": "Packet ARC Prize Foundation lead. Heard arc AGI 3 was not equated to ARC-AGI-3. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/@aiDotEngineer",
+      "reason": "Packet AI Engineer channel lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://arcprize.org/arc-agi/3",
+      "reason": "Packet ARC-AGI-3 official-page lead. Heard arc AGI 3, RKGI3, Arcadia, and RKGI were not equated to ARC-AGI-3. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf",
+      "reason": "Packet ARC-AGI-3 technical-report lead. Scout did not shortlist an arXiv abs URL or this PDF. Not opened. PDF not committed."
+    },
+    {
+      "url": "https://arcprize.org/blog/arc-agi-3-gpt-5-5-opus-4-7-analysis",
+      "reason": "Packet ARC-AGI-3 analysis lead. Heard GPT 5.5 and opus were not equated to printed GPT-5.5 or a printed Opus id. Scout did not shortlist this URL. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false,
+  "exploit_steps_restated": false,
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "cli": "not invoked; Tavily MCP tavily_search was used as assigned",
+    "query_count": 66,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}

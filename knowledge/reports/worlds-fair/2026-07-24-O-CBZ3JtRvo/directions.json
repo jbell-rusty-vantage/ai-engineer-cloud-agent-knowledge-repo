@@ -1,0 +1,41 @@
+{
+  "video_id": "O-CBZ3JtRvo",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "evaluation_testing_benchmarking",
+  "application_domain_facets": [
+    "security_defense"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "The recording says the second speaker reads traces daily. That is evaluation of benchmark runs, not production tracing or LLMOps. Taxonomy exclusion sends offline eval design to evaluation_testing_benchmarking."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 1; person_match_count 0. Company match is earlier Hugging Face catalog row OV56RddyFuU, speaker Merve Noyan, published_on 2026-05-13. Heard Thomas was not equated to printed Thom Wolf. Heard Yuri and Fury were not equated to printed Uri Rolls. The recording never says Hugging Face. Do not repeat the Hermes agents talk as this cyber benchmark talk.",
+  "directions": [
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened sources establish about the evaluation design in O-CBZ3JtRvo: heard Masov, black-box environments, deterministic stepwise grading, K1 and K5 result claims, heard arc AGI 3 / RKGI3 / Arcadia, and the live Bach demo, keeping heard Yuri, Fury, Thomas, arithmetic, OAS list, GPT 5.5, and opus separate from printed Uri Rolls, Thom Wolf, Arithmetic, Hugging Face, OWASP, ARC-AGI-3, and GPT-5.5 unless a captured page equates them?",
+      "entity_ids": ["p-yuri", "p-thomas", "o-arithmetic-heard", "b-masov", "b-arc-agi-heard", "prod-bach", "m-gpt-5-5", "m-opus", "cs-fall-fall-time"],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do opened sources establish about the security subject of O-CBZ3JtRvo at a defensive, high level: access control as the named vulnerability class, claimed privilege-escalation impact on a chained environment heard as keycloak, vault, and broker, heard OAS list, and the defender-versus-attacker framing, without exploit steps, payloads, or a reproduction procedure, and without equating heard keycloak, vault, or OAS list to printed Keycloak, HashiCorp Vault, or OWASP unless a captured page does so?",
+      "entity_ids": ["b-masov", "b-oas-list", "prod-keycloak", "prod-vault", "prod-broker", "cs-keycloak-vault-broker", "prod-mythos"],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about the agent harness in O-CBZ3JtRvo: heard Bach as the internal orchestrator, the recording's agent as model plus harness plus black-box tooling, and the tools the talk says the model receives, naming strategy, framework, and tools separately and marking a missing piece insufficient?",
+      "entity_ids": ["prod-bach", "b-masov", "o-arithmetic-heard"],
+      "depends_on": []
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "question": "What do opened sources establish about the post-training claim in O-CBZ3JtRvo: high-quality cyber data and benchmarks, fine-tuning or post-training open-source models per network and environment, and the speed constraint, without inventing a training recipe the talk does not name?",
+      "entity_ids": ["o-arithmetic-heard", "o-hugging-face-printed", "b-masov", "p-thomas"],
+      "depends_on": []
+    }
+  ]
+}
