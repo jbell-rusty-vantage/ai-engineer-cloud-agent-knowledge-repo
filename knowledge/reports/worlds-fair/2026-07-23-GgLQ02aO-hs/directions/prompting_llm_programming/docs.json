@@ -1,0 +1,177 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "category_code": "prompting_llm_programming",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "retrieved_at": "2026-12-23T15:41:28Z",
+  "package": "DSPy",
+  "named_by": "captures.json packages_or_libraries_named: DSPy. YouTube capture description names DSPy, DSPy 3.5, and DSPy 4.0. Chapter headings print DSPY. Heard DS9 and Aspire were not printed on the title, description, or chapter headings and were not queried.",
+  "library_id": "/stanfordnlp/dspy",
+  "library_title": "DSPy",
+  "query": "DSPy Python setup installation pip install and configure language model",
+  "queries": [
+    {
+      "query": "DSPy Python setup installation pip install and configure language model",
+      "kind": "setup",
+      "version_requested": "3.5.0",
+      "http_status": 200,
+      "section": "Install DSPy from PyPI",
+      "locator": "https://github.com/stanfordnlp/dspy/blob/3.5.0/README.md",
+      "setup_excerpt": "pip install dspy",
+      "snippet_may_copy": true,
+      "snippet_kind": "setup"
+    },
+    {
+      "query": "DSPy Signature task-contract configuration inputs and outputs",
+      "kind": "configuration",
+      "version_requested": "3.5.0",
+      "http_status": 200,
+      "section": "Signatures",
+      "locator": "https://github.com/stanfordnlp/dspy/blob/3.5.0/docs/docs/learn/programming/signatures.md",
+      "configuration_excerpt": "A signature is a declarative specification of input/output behavior of a DSPy module.",
+      "snippet_may_copy": true,
+      "snippet_kind": "configuration"
+    }
+  ],
+  "version": "3.5.0",
+  "version_note": "HTTPS search for /stanfordnlp/dspy listed versions 3.1.3, 2.4.17, 3.3.1, 3.5.0, 3.4.1, 3.0.4, and 2.6.27. The capture names DSPy 3.5. Context calls requested version 3.5.0. Returned sources cite blob/3.5.0. No served-version header was present. The capture also names DSPy 4.0. A version=4.0 probe returned: /stanfordnlp/dspy has no indexed documentation for version 4.0; current documentation is served instead. Those 4.0-probe sources cite blob/main and are not the 3.5.0 copy sections.",
+  "section": "Install DSPy from PyPI",
+  "section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/README.md",
+  "setup_excerpt": "pip install dspy",
+  "configuration_section": "Signatures",
+  "configuration_section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/docs/docs/learn/programming/signatures.md",
+  "configuration_excerpt": "A signature is a declarative specification of input/output behavior of a DSPy module. Signatures allow you to tell the LM what it needs to do, rather than specify how we should ask the LM to do it.",
+  "setup_section_found": true,
+  "configuration_section_found": true,
+  "snippet_may_copy": true,
+  "snippet_allowed": true,
+  "snippet_kind": "setup",
+  "also_printed_setup": [
+    {
+      "section": "Install DSPy",
+      "section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/docs/docs/tutorials/image_generation_prompting/index.ipynb",
+      "setup_excerpt": "pip install -U dspy"
+    },
+    {
+      "section": "Install DSPy",
+      "section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/docs/docs/tutorials/custom_module/index.ipynb",
+      "setup_excerpt": "!pip install dspy"
+    }
+  ],
+  "also_printed_configuration": [
+    {
+      "section": "Configure DSPy language model",
+      "section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/docs/docs/tutorials/dataframe_rlm/cohort_analysis/cohort_analysis_demo.ipynb",
+      "configuration_excerpt": "lm = dspy.LM(\"openai/gpt-5.4\")  # or \"anthropic/claude-sonnet-4-5\", etc.\ndspy.configure(lm=lm)",
+      "snippet_kind": "configuration"
+    },
+    {
+      "section": "Configure Language Model with dspy.configure",
+      "section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/docs/docs/tutorials/customer_service_agent/index.ipynb",
+      "configuration_excerpt": "dspy.configure(lm=dspy.LM(\"openai/gpt-4o-mini\"))",
+      "note": "The same fenced block also assigns os.environ[\"OPENAI_API_KEY\"] to a placeholder. That placeholder is not a credential and is not copied as setup."
+    },
+    {
+      "section": "Define a Triage Signature with typed inputs and outputs",
+      "section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/docs/overrides/home.html",
+      "note": "Context7 returned a typed Signature class with InputField and OutputField. The returned class body lost indentation, so a snippet is not copied from this section. Copy Signature configuration from the Signatures section in signatures.md, or from a later indented Signature example if the parent cites that locator."
+    },
+    {
+      "section": "Define DSPyAirlineCustomerService Signature",
+      "section_source": "https://github.com/stanfordnlp/dspy/blob/3.5.0/docs/docs/tutorials/customer_service_agent/index.ipynb",
+      "configuration_excerpt": "class DSPyAirlineCustomerService(dspy.Signature):\n    \"\"\"You are an airline customer service agent that helps user book and manage flights.\n\n    You are given a list of tools to handle user request, and you should decide the right tool to use in order to\n    fulfill users' request.\"\"\"\n\n    user_request: str = dspy.InputField()\n    process_result: str = dspy.OutputField(\n        desc=(\n                \"Message that summarizes the process result, and the information users need, e.g., the \"\n                \"confirmation_number if a new flight is booked.\"\n            )\n        )",
+      "snippet_kind": "configuration"
+    }
+  ],
+  "status": "captured",
+  "quota_status": "Context7 MCP resolve-library-id returned Monthly quota exceeded. CONTEXT7_API_KEY was set. The HTTPS API in knowledge/README.md was used. The key was not printed. HTTPS search and context returned HTTP 200.",
+  "quota_failed": true,
+  "mcp": {
+    "resolve_library_id_called": true,
+    "query_docs_called": false,
+    "calls": [
+      {
+        "libraryName": "DSPy",
+        "query": "DSPy Python setup installation and Signature task-contract configuration",
+        "result": "Monthly quota exceeded"
+      }
+    ]
+  },
+  "https_api_called": true,
+  "https_search_endpoint": "https://context7.com/api/v2/libs/search",
+  "https_context_endpoint": "https://context7.com/api/v2/context",
+  "https_search_http_status": 200,
+  "https_context_http_status": 200,
+  "context7_called": true,
+  "resolve_library_id_called": true,
+  "query_docs_called": true,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and Signature task-contract configuration locators only. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "search_results_not_queried": [
+    {
+      "id": "/websites/dspy_ai",
+      "title": "DSPy",
+      "versions_listed": [],
+      "reason": "Official docs site returned by the DSPy search. versions was empty, so it could not serve the named DSPy 3.5 release. /stanfordnlp/dspy listed 3.5.0 and was queried. This id was not queried."
+    },
+    {
+      "id": "/websites/deepwiki_stanfordnlp_dspy",
+      "title": "DSPy (DeepWiki)",
+      "reason": "DeepWiki mirror. The capture named DSPy. This id was not queried."
+    },
+    {
+      "id": "/llmstxt/dspy_ai_llms_txt",
+      "title": "DSPy",
+      "reason": "llms.txt index with one snippet. Not queried."
+    },
+    {
+      "id": "/dx-corp/dspy-0to1-guide",
+      "title": "DSPy 0-to-1 Guide",
+      "reason": "Third-party tutorial returned by the DSPy search. The capture did not name this guide. Not queried."
+    }
+  ],
+  "named_but_not_queried": [
+    {
+      "name": "DSPy 4.0",
+      "where": "YouTube capture description: The talk covers DSPy 3.5 and previews DSPy 4.0",
+      "why": "Named preview version. Search versions for /stanfordnlp/dspy do not include 4.0. A version=4.0 probe said current documentation is served instead, from blob/main. Those main-branch lines are not the 3.5.0 copy section."
+    },
+    {
+      "name": "DSPY",
+      "where": "YouTube capture chapter headings",
+      "why": "Chapter-heading spelling of the same named package. Queried as DSPy."
+    },
+    {
+      "name": "DS9",
+      "where": "captures.json package_or_library_note; scout.json do_not_equate",
+      "why": "Heard string. Not printed on the YouTube title, description, or chapter headings. Not equated to DSPy. Not queried."
+    },
+    {
+      "name": "Aspire",
+      "where": "captures.json package_or_library_note; scout.json do_not_equate",
+      "why": "Heard string. Not printed on the YouTube title, description, or chapter headings. Not equated to DSPy. Not queried."
+    }
+  ],
+  "dspy_4_0_probe": {
+    "library_id": "/stanfordnlp/dspy",
+    "version_requested": "4.0",
+    "http_status": 200,
+    "result": "/stanfordnlp/dspy has no indexed documentation for version 4.0; current documentation is served instead.",
+    "served_sources": "blob/main",
+    "used_as_copy_section": false
+  },
+  "captures_checked": [
+    "directions/prompting_llm_programming/captures.json",
+    "directions/prompting_llm_programming/captures/youtube-GgLQ02aO-hs.md",
+    "directions/prompting_llm_programming/sources.jsonl",
+    "directions/prompting_llm_programming/scout.json"
+  ],
+  "setup_lines_docs_print": [
+    "pip install dspy",
+    "pip install -U dspy",
+    "!pip install dspy"
+  ],
+  "note": "Context7 MCP was over quota. HTTPS search selected DSPy libraries. /stanfordnlp/dspy was queried at version 3.5.0 because the capture names DSPy 3.5 and that id lists 3.5.0. Setup copy section is Install DSPy from PyPI in README.md at blob/3.5.0: pip install dspy. Signature configuration copy section is Signatures in docs/docs/learn/programming/signatures.md at blob/3.5.0. DSPy 4.0 is not indexed. Firecrawl was not called. No unrelated library was queried. These docs lines do not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false
+}

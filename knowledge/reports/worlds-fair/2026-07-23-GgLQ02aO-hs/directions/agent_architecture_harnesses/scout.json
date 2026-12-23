@@ -1,0 +1,262 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "run_id": "e8979151-6807-4a50-9de5-97cf3290ed37",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened sources establish about harnesses in GgLQ02aO-hs: separating the task from the model, its harness, and implementation details; moving the inside from a prompt to an agent, tools, and loop engineering; DSPy Flex / DSPy.flex as a module that learns a harness; and spec plus repository returning a PR, naming strategy, framework, and tools separately and marking a missing piece insufficient, without equating heard DS9 or Aspire to printed DSPy unless a captured page does so?",
+  "entity_ids": [
+    "lib-dspy-flex",
+    "lib-dspy-heard",
+    "lib-ds9-heard",
+    "cs-spec-repo-pr",
+    "cs-inbox-reply",
+    "tech-rlm"
+  ],
+  "division": "DS9 community",
+  "division_note": "The recording never says Stanford NLP or Stanford. The first speaker names the DS9 community. The second speaker later says DSPy community and DSPy ecosystem. Those heard strings were kept separate. Catalog organization cell Stanford NLP is a printed string. Stanford is not Stanford NLP unless a source says so. Stanford NLP is not the spoken division of this talk. Shopify is a named enterprise case in another direction, not the speaker employer. MIT and Berkeley are mentioned affiliations for other people and a technique. Packet cmpnd and Databricks were not spoken. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled a division.",
+  "name_separation": {
+    "heard_ds9_not_equated_to_printed_dspy": "Heard DS9, the S bar, and Aspire were searched as separate strings from heard DSPy and from printed DSPy. No Tavily URL returned. Those strings were not equated.",
+    "heard_dspy_flex_not_rewritten_as_settled_package": "Heard DSPy Flex and DSPy.flex were searched. Packet DSPy 4.0 preview status was not opened. No Tavily URL returned. Heard DSPy.flex was not rewritten as a settled package page.",
+    "heard_rlm_not_equated_to_printed_rlm_page": "Heard RLM, RLLMs, and recursive language models were searched. No Tavily URL returned. Those heard strings were not equated to a printed RLM package or paper page.",
+    "recording_never_says_stanford_nlp": "The recording never says Stanford NLP. Catalog and packet Stanford NLP were not used as the spoken division. Packet Stanford NLP URLs were not added.",
+    "packet_dspy_urls_not_evidence": "Packet URLs https://dspy.ai/, https://github.com/stanfordnlp/dspy, and the cmpnd and RLM blog URLs were leads. Tavily did not return them. They were not shortlisted and were not opened."
+  },
+  "queries": [
+    {
+      "query": "DSPy.flex harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard DSPy.flex as a module that learns a harness. Packet DSPy 4.0 was not added."
+    },
+    {
+      "query": "separating the task from the model harness DSPy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for separating the task from the model, its harness, and implementation details. Heard DS9 and Aspire were not added to this query."
+    },
+    {
+      "query": "DS9 Aspire separating task from model harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_lib-ds9-heard",
+      "note": "Heard DS9 and Aspire kept separate from heard DSPy and from printed DSPy."
+    },
+    {
+      "query": "arxiv recursive language models",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Heard recursive language models spelling was kept. Heard Alex Zeng was not added."
+    },
+    {
+      "query": "DSPy.flex GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard DSPy.flex repository hunt. Intake records that the recording names no GitHub owner or repository. Packet stanfordnlp/dspy was not added."
+    },
+    {
+      "query": "DSPy Flex module learns a harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard DSPy Flex spelling kept separate from heard DSPy.flex as a string. Both are recording forms for lib-dspy-flex."
+    },
+    {
+      "query": "agent tools loop engineering DSPy harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for moving the inside from a prompt to an agent, tools, and loop engineering. Heard DS9 was not added."
+    },
+    {
+      "query": "GgLQ02aO-hs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk video-id hunt. Tavily returned no URL."
+    },
+    {
+      "query": "spec repository PR agent harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard spec plus repository returning a PR. No named product or repository is spoken for that demonstration."
+    },
+    {
+      "query": "inbox drafted reply RLM recursive language models",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard inbox drafted reply with RLM and recursive language models. Those heard strings were not equated to a printed RLM page."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 10,
+    "mcp_calls": 10,
+    "https_calls": 0,
+    "total_tavily_calls": 10
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=GgLQ02aO-hs",
+      "query": null,
+      "kind": "demonstration",
+      "tavily_returned": false,
+      "note": "Assignment permits this watch URL. Tavily query GgLQ02aO-hs returned HTTP 432 and no URL. The page was not opened. This URL is not a Tavily result."
+    }
+  ],
+  "already_captured_not_tavily": [],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://dspy.ai/",
+      "reason": "Packet lead for printed DSPy documentation. Tavily did not return this URL. Not shortlisted. Not opened. Heard DS9 and Aspire were not equated to printed DSPy."
+    },
+    {
+      "url": "https://github.com/stanfordnlp/dspy",
+      "reason": "Packet lead for printed stanfordnlp/dspy. Tavily did not return this URL. Not shortlisted. Not opened. The recording names no GitHub owner or repository."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/separating-task-from-model.html",
+      "reason": "Packet lead for DSPy.flex preview. The recording never says cmpnd. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://blog.isaacbmiller.com/posts/rlm",
+      "reason": "Packet lead for RLMs. Tavily did not return this URL. Not shortlisted. Not opened. Heard RLM was not equated to a printed RLM page."
+    },
+    {
+      "url": "https://www.cmpnd.ai/blog/rlms-in-dspy.html",
+      "reason": "Packet lead for RLMs in DSPy. The recording never says cmpnd. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://nlp.stanford.edu/",
+      "reason": "Packet lead for printed Stanford NLP. The recording never says Stanford NLP. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://hai.stanford.edu/research/dspy-compiling-declarative-language-model-calls-into-state-of-the-art-pipelines",
+      "reason": "Packet lead for a Stanford HAI DSPy page. The recording never says Stanford. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.cmpnd.ai/",
+      "reason": "Packet lead for cmpnd. The recording never says cmpnd. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://nextjs-conf-scheduler.sentry.dev/talks/aiewf-361-the-unreasonable-effectiveness-of-separating-the",
+      "reason": "Packet lead for a talk page. Tavily did not return this URL. Not shortlisted. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "DSPy.flex GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository. Packet stanfordnlp/dspy was not returned and was not added. Heard DS9 and Aspire were not used to invent a repository."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv recursive language models",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Intake records that the recording credits a recursive language models paper and names no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. Heard recursive language models was not equated to a printed paper page."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "spec repository PR agent harness",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up query inbox drafted reply RLM recursive language models also returned HTTP 432 and no URL. Intake records spec plus repository to PR, and inbox drafted reply with RLM, as demonstrations. No named customer or public case page was returned."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "GgLQ02aO-hs",
+      "http_status": 432,
+      "urls": [
+        "https://www.youtube.com/watch?v=GgLQ02aO-hs"
+      ],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. The assignment permits shortlisting the YouTube watch URL. That URL was not a Tavily result. The page was not opened. Packet talk-page and cmpnd URLs were not returned and were not shortlisted. No YouTube capture was saved in this run."
+    }
+  },
+  "orchestration": {
+    "division": "DS9 community",
+    "printed_employer_cell": "Stanford NLP",
+    "heard_later_community_strings": [
+      "DSPy community",
+      "DSPy ecosystem"
+    ],
+    "packet_parent_not_spoken": "Stanford University",
+    "division_note": "The recording never says Stanford NLP. The first speaker names the DS9 community. Later heard strings are DSPy community and DSPy ecosystem. Catalog organization cell Stanford NLP stays a printed string. Stanford is not Stanford NLP unless a source says so. Strategy, framework, and tools stay separate hunts. Tavily returned no URL for any of the three. Packet DSPy, DSPy.flex, and RLM URLs were not returned and were not filled in from memory.",
+    "strategy": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "separating the task from the model harness DSPy",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Follow-up query DS9 Aspire separating task from model harness also returned HTTP 432 and was kept separate from heard DSPy. Intake records that the first speaker frames separating the task from the model, its harness, and implementation details, and that a hard boundary lets the inside move from a prompt to an agent, tools, and loop engineering. No Tavily page confirmed that strategy. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "DSPy.flex harness",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up query DSPy Flex module learns a harness also returned HTTP 432. Intake records heard DSPy Flex and DSPy.flex as a new module kind that learns a harness, and heard DS9, the S bar, and Aspire as the open-source Python software named earlier. Heard DS9 and Aspire were not equated to printed DSPy. No named public framework page was returned. No framework name was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "agent tools loop engineering DSPy harness",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up query inbox drafted reply RLM recursive language models also returned HTTP 432. Heard tools named in intake are an agent, tools, and loop engineering inside a fixed contract, plus RLM for inbox drafting. Heard RLM was not equated to a printed RLM package. Packet URLs were not returned and were not treated as tools for this direction."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 10,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. Parent already observed HTTP 432. This scout attempted 10 direction queries and stopped after that confirming set. tvly was not on PATH and was not installed. HTTPS was not called because the failure was quota. The key was not printed. No Tavily URL was returned. Packet leads that Tavily did not return were not shortlisted. The YouTube watch URL is on the shortlist only because the assignment permits it. Heard DS9, the S bar, and Aspire were not equated to printed DSPy. The recording never says Stanford NLP. Firecrawl was not called. No snippets were written. No page was opened by this scout."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  }
+}

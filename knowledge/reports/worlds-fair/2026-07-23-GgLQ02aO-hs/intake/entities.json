@@ -1,0 +1,378 @@
+{
+  "video_id": "GgLQ02aO-hs",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Maxime Rivest DSPy",
+      "Isaac Miller DSPy",
+      "Stanford NLP official homepage",
+      "DSPy official documentation stanfordnlp dspy"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly search \"Maxime Rivest DSPy\" --json failed: tvly: command not found",
+    "https_called": false,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the first four identity queries. HTTPS was not called because the failure was quota. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "repository": "The recording names no GitHub owner or repository.",
+    "protocol": "The recording names no protocol.",
+    "benchmark": "The recording says the research ecosystem builds a benchmark. It names no benchmark."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-maxime-rivest-heard",
+      "kind": "person",
+      "name": "Maxime Rivest",
+      "recording_form": "Maxime Rivest; Max",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The welcome says Maxime Rivest and Isaac Miller. The second speaker later says Thanks, Max. The first speaker says Isaac, myself, and does not say his own full name. The recording does not name an employer. Heard Max was not equated to Maxime Rivest by an opened page. Catalog Maxime Labonne is a different person. A shared given name is not a match. Tavily returned HTTP 432. No page was opened."
+    },
+    {
+      "id": "p-isaac-miller-heard",
+      "kind": "person",
+      "name": "Isaac Miller",
+      "recording_form": "Isaac Miller; Isaac",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The welcome says Isaac Miller. The first speaker names Isaac. The recording does not name an employer, cmpnd, or a maintainer title. Catalog Isaac Robinson is a different person. A shared given name is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-maxime-rivest-printed",
+      "kind": "person",
+      "name": "Maxime Rivest",
+      "recording_form": null,
+      "packet_form": "Maxime Rivest",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Maxime Rivest. The recording welcome uses that same spelling as a heard string. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-isaac-miller-printed",
+      "kind": "person",
+      "name": "Isaac Miller",
+      "recording_form": null,
+      "packet_form": "Isaac Miller",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Isaac Miller. The recording welcome uses that same spelling as a heard string. Packet cmpnd and maintainer claims were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-alex-zeng",
+      "kind": "person",
+      "name": "Alex Zeng",
+      "recording_form": "Alex Zeng",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording credits Alex Zeng, a PhD student at MIT, with a paper called recursive language models. It does not say another spelling. Tavily returned HTTP 432. No page was opened."
+    },
+    {
+      "id": "p-creator-of-dspy",
+      "kind": "person",
+      "name": "creator of DSPy",
+      "recording_form": "the creator of DSPy",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker says that even before ChatGPT the creator of DSPy had landed on three things needed to specify a task. The recording does not name that person. Packet Omar Khattab was not equated to this unnamed creator. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-omar-khattab-printed",
+      "kind": "person",
+      "name": "Omar Khattab",
+      "recording_form": null,
+      "packet_form": "Omar Khattab",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet names Omar Khattab as DSPy creator and as Stanford and Databricks. The recording does not say Omar Khattab. Catalog Omar Sanseviero is a different person. A shared given name is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-stanford-nlp-printed",
+      "kind": "organization",
+      "name": "Stanford NLP",
+      "recording_form": null,
+      "packet_form": "Stanford NLP",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog organization cell and the August packet print Stanford NLP. The recording never says Stanford NLP or Stanford. Stanford is not Stanford NLP unless a source says so. Packet homepage https://nlp.stanford.edu/ was not opened. Stanford NLP is a division string of Stanford University in the packet; the recording does not say that. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ds9-community",
+      "kind": "organization",
+      "name": "DS9 community",
+      "recording_form": "DS9 community",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker names the DS9 community. Heard DS9 community was not equated to printed Stanford NLP or to a DSPy community page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-dspy-community-heard",
+      "kind": "organization",
+      "name": "DSPy community",
+      "recording_form": "DSPy community; DSPy ecosystem",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The second speaker says people building in and around the DSPy community, and later the DSPy ecosystem. Heard DSPy community was not equated to printed Stanford NLP. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-shopify",
+      "kind": "organization",
+      "name": "Shopify",
+      "recording_form": "Shopify",
+      "packet_form": "Shopify",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording names Shopify as 550 times cheaper after a move from an expensive model to a cheap model with the same evals. Packet GEPA metadata-extraction detail was not opened and is not in the recording. Packet homepage https://www.shopify.com/ was not opened. Shopify is an independent company string in this talk, not a mega-company division. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-mit",
+      "kind": "organization",
+      "name": "MIT",
+      "recording_form": "MIT",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says Alex Zeng is a PhD student at MIT. It does not say MIT Media Lab. Catalog organization cell MIT Media Lab is a different division string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-berkeley",
+      "kind": "organization",
+      "name": "Berkeley",
+      "recording_form": "Berkeley",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Jeppa is a prompt optimizer out of Berkeley. Heard Berkeley was not equated to printed UC Berkeley or to catalog organization cell Berkeley. Heard Jeppa was not equated to GEPA. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-cmpnd-printed",
+      "kind": "organization",
+      "name": "cmpnd",
+      "recording_form": null,
+      "packet_form": "cmpnd",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet names cmpnd as Isaac Miller's company. The recording never says cmpnd. Packet homepage https://www.cmpnd.ai/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ai-engineer-printed",
+      "kind": "organization",
+      "name": "AI Engineer",
+      "recording_form": null,
+      "packet_form": "AI Engineer",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet names AI Engineer as the channel and event organizer. The recording does not say AI Engineer. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-databricks-printed",
+      "kind": "organization",
+      "name": "Databricks",
+      "recording_form": null,
+      "packet_form": "Databricks",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet names Databricks with Omar Khattab and as a DSPy production user. The recording does not say Databricks. Databricks is not a division of Stanford NLP in this recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-discord",
+      "kind": "organization",
+      "name": "Discord",
+      "recording_form": "Discord",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The second speaker invites the audience to join a Discord. No invite URL was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-dspy-heard",
+      "kind": "library",
+      "name": "DSPy",
+      "recording_form": "DSPy",
+      "packet_form": "DSPy",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording later says creator of DSPy, DSPy ecosystem, DSPy 4, DSPy Flex, DSPy.flex, and DSPy. Heard DS9, the S bar, and Aspire were not rewritten as DSPy. Packet repository and documentation URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-ds9-heard",
+      "kind": "library",
+      "name": "DS9",
+      "recording_form": "DS9; the S bar; Aspire",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker says DS9, the S bar, and Aspire for the open-source Python software and the programming system. Those heard strings were not equated to printed DSPy by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-python",
+      "kind": "library",
+      "name": "Python",
+      "recording_form": "Python",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording says DS9 is open-source software in Python. Tavily returned HTTP 432."
+    },
+    {
+      "id": "lib-dspy-flex",
+      "kind": "library",
+      "name": "DSPy.flex",
+      "recording_form": "DSPy Flex; DSPy.flex",
+      "packet_form": "DSPy.flex",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The second speaker says DSPy Flex and DSPy.flex is a new kind of module that learns a harness over time. Packet DSPy 4.0 preview status was not opened. Heard DSPy Flex was not rewritten as a settled package page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-recursive-language-models",
+      "kind": "paper",
+      "name": "recursive language models",
+      "recording_form": "recursive language models",
+      "packet_form": "Recursive Language Models (RLMs)",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording credits Alex Zeng with a paper called recursive language models. It names no arXiv id. Packet RLM URLs were not opened. Heard recursive language models was not equated to a printed paper page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-jeppa",
+      "kind": "paper",
+      "name": "Jeppa",
+      "recording_form": "Jeppa",
+      "packet_form": "GEPA",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Jeppa is an incredible prompt optimizer out of Berkeley. Heard Jeppa was not equated to printed GEPA. The recording does not say a paper title. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-gepa-printed",
+      "kind": "paper",
+      "name": "GEPA",
+      "recording_form": null,
+      "packet_form": "GEPA",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet prints GEPA and a DSPy GEPA optimization URL. The recording does not say GEPA. Heard Chip A and Jeppa were not equated to GEPA. Packet URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "tech-chip-a",
+      "kind": "product",
+      "name": "Chip A",
+      "recording_form": "Chip A",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker says Chip A can be used on metrics and on the program. Heard Chip A was not equated to printed GEPA. The kind is unsettled: the recording does not say library, paper, or optimizer product page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "tech-rlm",
+      "kind": "product",
+      "name": "RLM",
+      "recording_form": "RLM; RLLMs; recursive language models",
+      "packet_form": "RLMs",
+      "canonical_url": null,
+      "resolution": "Unresolved. The first speaker says RLM, recursive language models, for inbox drafting. The second speaker says RLLMs and a recursive language models paper. Those heard strings were not equated to a printed RLM package page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "tech-grpo",
+      "kind": "product",
+      "name": "GRPO",
+      "recording_form": "GRPO; multi-module GRPO",
+      "packet_form": "GRPO",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording lists multi-module GRPO among last-year research innovations. Heard GRPO matches the packet spelling as a string. No paper or docs page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "tech-better-together",
+      "kind": "product",
+      "name": "Better together",
+      "recording_form": "Better together",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording lists Better together among last-year research innovations. No paper or package page was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "tech-qualitative-learning",
+      "kind": "product",
+      "name": "qualitative learning",
+      "recording_form": "qualitative learning",
+      "packet_form": "qualitative learning",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording presents qualitative learning as a research question about turning production textual feedback into evals. Packet DSPy 4.0 preview status was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-dspy-4",
+      "kind": "product",
+      "name": "DSPy 4",
+      "recording_form": "DSPy 4",
+      "packet_form": "DSPy 4.0",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says more is coming in DSPy 4. Heard DSPy 4 was not rewritten as packet DSPy 4.0. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-chatgpt",
+      "kind": "product",
+      "name": "ChatGPT",
+      "recording_form": "ChatGPT",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The recording uses ChatGPT as a time marker: even before ChatGPT, and at the beginning of the Aspire ChatGPT did not exist. The recording does not say OpenAI. ChatGPT is a product division string, not the OpenAI parent, and this talk is not about ChatGPT as the subject. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-alphago",
+      "kind": "model",
+      "name": "AlphaGo",
+      "recording_form": "AlphaGo",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording uses AlphaGo as an example of learning from examples rather than instructions. It does not say DeepMind. DeepMind is not Google. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-alphazero",
+      "kind": "model",
+      "name": "AlphaZero",
+      "recording_form": "AlphaZero",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names AlphaZero beside AlphaGo in the same example. It does not say DeepMind. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-shopify-550",
+      "kind": "case study",
+      "name": "Shopify 550 times cheaper",
+      "recording_form": "Shopify, 550 times cheaper",
+      "packet_form": "Shopify; GEPA; ~550x",
+      "canonical_url": null,
+      "resolution": "Unresolved named enterprise case. The recording says Shopify, 550 times cheaper, after moving from an expensive model to a cheap model while keeping the same evals. Packet GEPA metadata extraction was not opened and is not in the recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-three-case-studies",
+      "kind": "case study",
+      "name": "three awesome case studies",
+      "recording_form": "three awesome case studies",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The second speaker says there are three awesome case studies to check after the talk. Only Shopify is named. The other two stay unnamed. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-farm-invoices",
+      "kind": "case study",
+      "name": "farm invoice tax extraction",
+      "recording_form": "invoices from my farm",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved personal demonstration, not a customer deployment. The first speaker describes extracting tax values from farm invoices. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-keyboard-grammar",
+      "kind": "case study",
+      "name": "keyboard grammar command",
+      "recording_form": "correct the grammar; rewrite for clarity",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved personal demonstration. The first speaker describes a keyboard command that corrects grammar and a second command that rewrites for clarity. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-inbox-reply",
+      "kind": "case study",
+      "name": "inbox drafted reply",
+      "recording_form": "entire inbox; drafted reply",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved demonstration. The first speaker describes composing a drafted reply from an inbox and a new email, using RLM. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-spec-repo-pr",
+      "kind": "case study",
+      "name": "spec repository PR",
+      "recording_form": "spec, a repository, and you get a PR",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved demonstration. The first speaker describes agentic engineering or vibe coding that takes a spec and a repository and returns a PR. Tavily returned HTTP 432."
+    }
+  ]
+}

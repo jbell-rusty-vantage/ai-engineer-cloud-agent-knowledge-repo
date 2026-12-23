@@ -1,0 +1,3 @@
+{"snippet_id": "sn1", "language": "shell", "kind": "setup", "body": "pip install dspy", "source_id": "s10", "claim_id": "c13", "package": "dspy", "path": "https://dspy.ai/current/getting-started/installation/", "runnable": true}
+{"snippet_id": "sn2", "language": "shell", "kind": "setup", "body": "pip install dspy", "source_id": "s8", "claim_id": "c12", "package": "dspy", "repository": "stanfordnlp/dspy", "commit_sha": "ccdafe186e9aa958eeb2207636c6992515276200", "path": "README.md", "runnable": true}
+{"snippet_id": "sn3", "language": "python", "kind": "code", "body": "solve = dspy.Flex(\"invoice: str -> total_cents: int\")", "source_id": "s11", "claim_id": "c25", "package": "dspy", "path": "https://dspy.ai/current/api/modules/Flex/", "runnable": true}
