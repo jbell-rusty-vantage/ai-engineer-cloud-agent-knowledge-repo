@@ -1,0 +1,101 @@
+{
+  "video_id": "df8afeb1FY8",
+  "oldest_first_index": 88,
+  "published_on": "2023-07-02",
+  "published_on_basis": "The saved watch capture has no datePublished, uploadDate, or duration metadata. The visible Uploaded at line is 2023-07-02. The visible Published at line is empty. A scrape timezone field reads America/New_York. published_on follows the visible Uploaded at date. Storage created_at was not used.",
+  "watch_title": "Holy Grail: FREE Coding Assistant That Can Build From EXISTING CODE BASE",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Holy Grail: FREE Coding Assistant That Can Build From EXISTING CODE BASE",
+  "channel": "Matthew Berman",
+  "length_visible": "07:05",
+  "duration_metadata": null,
+  "jsonld_duration": null,
+  "length_note": "Visible length is 07:05, which is 425 seconds. The saved HTML has no duration string and no JSON-LD duration block.",
+  "category": "Science & Technology",
+  "views": "104017",
+  "likes": "3425",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-02 is two calendar days after index 87 (2023-06-30). The description does not link an earlier video.",
+  "chapters": [],
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://github.com/paul-gauthier/aider",
+    "https://github.com/universal-ctags/ctags",
+    "https://brew.sh/"
+  ],
+  "description_note": "An UPDATE says he forgot a step: after cloning the repo and creating or activating the conda env, install Aider with pip install aider-chat or pip install -r requirements.txt. The description says Aider can build entire codebases and iterate on existing code, and that Aider uses Universal CTags to map an existing codebase to provide all context to ChatGPT. Links are labeled Aider Github, Universal CTags, and Homebrew. The description does not print Paul Gauthier, GPT-4, GPT-3.5, conda, or Python 3.11.3. Official spellings on the description are Aider, Universal CTags, and ChatGPT.",
+  "queries": [
+    {
+      "tool": "tavily",
+      "query": "Aider AI pair programming Paul Gauthier GitHub",
+      "result": "HTTP 432 plan usage limit. No snippet was used. Further searches were not sent."
+    }
+  ],
+  "opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=df8afeb1FY8",
+      "final_url": "https://www.youtube.com/watch?v=df8afeb1FY8",
+      "role": "watch page",
+      "sha256": "391424cbc6d19f5af0e6e2adf27a0a0dd9081d7274c09abdef13916495b1bb7f"
+    },
+    {
+      "url": "https://github.com/paul-gauthier/aider",
+      "final_url": "https://github.com/Aider-AI/aider",
+      "role": "current Aider repository",
+      "note": "Current README, not a 2023-07-02 snapshot."
+    },
+    {
+      "url": "https://github.com/universal-ctags/ctags",
+      "final_url": "https://github.com/universal-ctags/ctags",
+      "role": "Universal Ctags repository"
+    },
+    {
+      "url": "https://aider.chat/docs/repomap.html",
+      "final_url": "https://aider.chat/docs/repomap.html",
+      "role": "current Aider repository-map documentation"
+    },
+    {
+      "url": "https://web.archive.org/web/20230702000000/https://github.com/paul-gauthier/aider",
+      "final_url": "https://web.archive.org/web/20230630065601/https://github.com/paul-gauthier/aider",
+      "role": "archived Aider README nearest the requested 2023-07-02 timestamp",
+      "note": "Resolved snapshot is 2023-06-30 06:56:01, two days before published_on."
+    }
+  ],
+  "not_opened": [
+    "https://brew.sh/",
+    "https://aider.chat/docs/install.html",
+    "https://aider.chat/docs/ctags.html",
+    "https://aider.chat/2023/10/22/repomap.html"
+  ],
+  "supports": {
+    "c2": ["archived README says start a new project or modify code in an existing git repo, and git commit, diff, and undo"],
+    "c3": ["GitHub owner on the archived page is paul-gauthier. The README body does not print Paul Gauthier or Paul Gaither."],
+    "c4": ["archived README says command-line chat tool"],
+    "c5": ["archived README has a GPT-4 vs GPT-3.5 section and says Aider supports all of OpenAI's chat models"],
+    "c8": ["archived README install sets OPENAI_API_KEY"],
+    "c9": ["archived README says universal ctags lets aider build a map of the entire git repo for larger codebases"],
+    "c10": ["Universal Ctags README says Mac builds are available via the universal-ctags Homebrew formula"],
+    "c12": ["archived README says launch aider anywhere in a git repo without naming files, or name files on the command line"],
+    "c18": ["archived README lists /add, /drop, /undo, /diff, /run, and /help"],
+    "c19": ["current repomap docs say --map-tokens defaults to 1k tokens. The caption said 1024 token."],
+    "c20": ["current README lists ruby among languages. The archived README does not name Ruby on Rails."]
+  },
+  "contradicts": {
+    "c3": "Caption says Paul Gaither. The archived GitHub owner is paul-gauthier.",
+    "c7": "Caption install is conda create and conda activate. The archived README install is pip install aider-chat. The description UPDATE adds that pip step after conda.",
+    "description_chatgpt": "Description says ChatGPT. Caption says gpt4 and GPT 3.5. Archived README says OpenAI GPT models, GPT-4, and GPT-3.5."
+  },
+  "leaves_open": [
+    "Whether Aider itself was free on 2023-07-02. No opened page prints a dollar price for Aider. OpenAI API use is a separate cost the caption does not price.",
+    "The archived README extract has a License heading and does not print the license name.",
+    "Whether the conda environment name was ader or Ada.",
+    "Whether sidekick is the Sidekiq gem. No opened page names Sidekiq or pricer.",
+    "Homebrew homepage, current install docs, the archived ctags docs page, and the October 2023 repomap article were not opened.",
+    "The current Aider README and current repomap docs are not 2023-07-02 snapshots."
+  ]
+}
