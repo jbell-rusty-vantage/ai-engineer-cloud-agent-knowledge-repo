@@ -1,0 +1,161 @@
+{
+  "video_id": "FTm5C_vV_EY",
+  "oldest_first_index": 86,
+  "published_on": "2023-06-29",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-06-29T08:40:05-07:00. That instant is 2023-06-29T15:40:05Z, so the UTC calendar date is also 2023-06-29. The visible Uploaded at line is 2023-06-29. The visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "Ultimate Open-Source LLM Showdown (6 Models Tested) - Surprising Results!",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Ultimate Open-Source LLM Showdown (6 Models Tested) - Surprising Results!",
+  "channel": "Matthew Berman",
+  "length_visible": "18:08",
+  "duration_metadata": "PT18M9S",
+  "jsonld_duration": "PT1089S",
+  "length_note": "Visible length 18:08 is 1088 seconds. Metadata duration PT18M9S and JSON-LD duration PT1089S are both 1089 seconds, one second longer than the visible length.",
+  "category": "Science & Technology",
+  "views": "33368",
+  "likes": "873",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-06-29 is the next calendar day after index 85 (2023-06-28). The description does not link index 77, index 82, index 84, or index 85.",
+  "chapters": [],
+  "chapters_note": "The saved watch capture has no chapter list.",
+  "description_urls": [
+    "https://skl.sh/matthewberman06231",
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://gpt.h2o.ai/"
+  ],
+  "description_note": "The description says the first 1,000 people to use the link will get a 1-month free trial of Skillshare and prints https://skl.sh/matthewberman06231. It says he tests 6 models, including 5 open source models and GPT 3.5 Turbo, and names Falcon 7b, Falcon 40b, MPT 30b, Vicuna 33b, LLaMA 65b, and GPT 3.5 Turbo. It says this is provided by h2o.ai and their new GPT testing product. The labeled H2O link is GPT h2o.ai - https://gpt.h2o.ai/. The description does not print Falcon version numbers, mpt-30b instruct, another H2O host, or a Hugging Face URL.",
+  "queries": [
+    {
+      "query": "h2oai Falcon 7B version 3 Falcon 40B version 2 fine-tune gpt.h2o.ai",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+      "snippets_used": false,
+      "capture_path": "captures/tavily-search-1.json",
+      "sha256": "176050d6e15b6d708ec1eade75ad28c15f7aa23b3682bcc9bf7c891ebd26342d"
+    }
+  ],
+  "queries_not_sent": [
+    "gpt.h2o.ai hosted models Falcon Vicuna Llama MPT GPT 3.5",
+    "huggingface h2oai Falcon 7B v3 Falcon 40B v2",
+    "lmsys Vicuna 33B model card Llama 65B",
+    "mosaicml mpt-30b-instruct Hugging Face",
+    "Skillshare first 1000 one month free trial matthewberman06231"
+  ],
+  "tavily_searches": 1,
+  "tavily_note": "One Tavily search returned HTTP 432. No snippet was used. Further Tavily searches were not sent after the usage-limit failure. Primary URLs came from the watch-page description and from official H2O and Hugging Face h2oai pages named by the research objectives.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=FTm5C_vV_EY",
+      "final_url": "https://www.youtube.com/watch?v=FTm5C_vV_EY",
+      "role": "watch page",
+      "http_status": 200,
+      "capture_path": "captures/watch.md",
+      "sha256": "124fd50833f02dbc547e16589be5499ac2b1b8f457a85136599281317d869d89",
+      "capture_note": "HTTP 200. Transcript section omitted from the saved capture. Title, channel, Uploaded at, empty Published at, length, duration metadata, views, likes, category, and description were kept. No chapters were present."
+    },
+    {
+      "url": "https://gpt.h2o.ai/",
+      "final_url": "https://h2o.ai/",
+      "role": "H2O GPT host printed in the watch-page description and named in the summary",
+      "http_status": 200,
+      "capture_path": "captures/gpt-h2o-ai.md",
+      "sha256": "c4371e848b2628d29f58c459518ae12a0ee12989c926e7980caae310a11fb19b",
+      "capture_note": "Requested https://gpt.h2o.ai/. Metadata sourceURL is https://gpt.h2o.ai/. Final url and canonicalUrl are https://h2o.ai/. The retrieved page is the H2O.ai Sovereign AI Platform homepage, not a six-model chat interface. It does not name Falcon, Vicuna, Llama 65B, MPT-30B, or GPT 3.5 Turbo. JSON-LD foundingDate is 2012. Footer copyright is 2026."
+    },
+    {
+      "url": "https://huggingface.co/h2oai",
+      "final_url": "https://huggingface.co/h2oai",
+      "role": "official h2oai Hugging Face organization page",
+      "http_status": 200,
+      "capture_path": "captures/hf-h2oai.md",
+      "sha256": "37e35b81c2c576c14153e41fb9fb765e3790a0a52f8787bd16bc0e201cc6f202",
+      "capture_note": "Current organization page, not a 2023-06-29 snapshot. Heading is h2oai (H2O.ai), verified company, website https://h2o.ai/. Models heading is models89 and the page says View 89 models. Visible recent cards are later h2o-lightning, timeh2o, and pii_masker names. The retrieved organization page does not contain Falcon, Vicuna, MPT, Llama 65B, or a version-3 Falcon name. One listed dataset is h2oai/openassistant_oasst1_h2ogpt_llama2_chat, updated Jul 31, 2023. A space link is https://huggingface.co/spaces/h2oai/h2ogpt-chatbot2."
+    },
+    {
+      "url": "https://huggingface.co/h2oai/models",
+      "final_url": "https://huggingface.co/h2oai/models",
+      "role": "first page of the official h2oai Hugging Face models listing",
+      "http_status": 200,
+      "capture_path": "captures/hf-h2oai-models.md",
+      "sha256": "8a5cfeb53cd74f8dd522e2091586a83612890442d76ce6021aef19fe1056d834",
+      "capture_note": "Sort is Recently updated. The page prints models89 and pagination links for pages 1, 2, and 3. Visible cards on this first page are later lightning, timeh2o, pii, Danube, Florence, and related names. This first page does not print Falcon, Vicuna, MPT-30B, or Llama 65B. One visible name contains llama: h2oai/llama-ai4privacy-multilingual-anonymiser-openpii."
+    },
+    {
+      "url": "https://huggingface.co/h2oai/models?p=2",
+      "final_url": "https://huggingface.co/h2oai/models?p=2",
+      "role": "last page of the official h2oai Hugging Face models listing, linked from the first listing page",
+      "http_status": 200,
+      "capture_path": "captures/hf-h2oai-models-p2.md",
+      "sha256": "632a954d16ce70169ff16d0521ae7ff24aa4e93744cbb945ad805cb77cc0df85",
+      "capture_note": "Metadata canonicalUrl is https://huggingface.co/h2oai/models. This last page lists older h2ogpt cards. It prints h2oai/h2ogpt-gm-oasst1-en-2048-falcon-40b-v2, updated Jul 12, 2023; h2oai/h2ogpt-research-oasst1-llama-65b, updated Jul 5, 2023; h2oai/h2ogpt-gm-oasst1-en-2048-falcon-7b-v2, updated Jul 5, 2023; h2oai/h2ogpt-oasst1-falcon-40b and h2oai/h2ogpt-gm-oasst1-en-2048-falcon-40b-v1, both updated Jun 23, 2023; and h2oai/h2ogpt-gm-oasst1-en-2048-falcon-7b, updated Jun 5, 2023. It does not print Falcon 7B version 3, Vicuna, or MPT. No individual model card was opened. The middle listing page https://huggingface.co/h2oai/models?p=1 was not opened."
+    }
+  ],
+  "firecrawl_opens": 5,
+  "not_opened": [
+    "https://skl.sh/matthewberman06231",
+    "https://huggingface.co/h2oai/models?p=1",
+    "https://huggingface.co/h2oai/h2ogpt-gm-oasst1-en-2048-falcon-40b-v2",
+    "https://huggingface.co/h2oai/h2ogpt-gm-oasst1-en-2048-falcon-7b-v2",
+    "https://huggingface.co/h2oai/h2ogpt-gm-oasst1-en-2048-falcon-7b",
+    "https://huggingface.co/h2oai/h2ogpt-research-oasst1-llama-65b",
+    "https://huggingface.co/lmsys/vicuna-33b-v1.3",
+    "https://huggingface.co/mosaicml/mpt-30b-instruct",
+    "https://huggingface.co/spaces/h2oai/h2ogpt-chatbot2",
+    "https://github.com/h2oai/h2ogpt"
+  ],
+  "opens_not_taken_note": "The fifth open went to the last h2oai models listing page because Falcon version identity was still unsettled after the first listing page. The description Skillshare URL, the middle models page, individual Falcon and Llama cards, Vicuna and MPT cards, and the Skillshare landing page were not opened.",
+  "canonical_urls_file": "entities.context.json",
+  "claim_support": {
+    "supports": [
+      "c4",
+      "c49",
+      "c81",
+      "c89"
+    ],
+    "supports_note": "c4 is supported only as the description URL https://gpt.h2o.ai/; the current retrieval redirects to the company homepage. c49 is supported by the description Skillshare line. c81 is supported by the description Links line GPT h2o.ai - https://gpt.h2o.ai/. c89 is settled by the watch page: published_on 2023-06-29. The description also names the six contestants without version numbers and without the word instruct on MPT 30b.",
+    "contradicts_or_differs": [
+      "c5",
+      "c54",
+      "c87"
+    ],
+    "contradicts_note": "c5: the opened last h2oai models page lists Falcon 7B cards named falcon-7b and falcon-7b-v2, and does not list a Falcon 7B version 3 card. The middle listing page was not opened, so a v3 card elsewhere on that org remains possible. c54: the description offer is that the first 1,000 people to use the link get a 1-month free trial. The spoken claim also separates a general one-month free trial from one month free for the first thousand joiners. The Skillshare landing page was not opened. c87: the current https://gpt.h2o.ai/ retrieval does not host the six named models; it resolves to the H2O.ai homepage. Whether that host served those models on 2023-06-29 is not shown.",
+    "leaves_open": [
+      "c6",
+      "c7",
+      "c8",
+      "c9",
+      "c10",
+      "c30",
+      "c72",
+      "c85",
+      "c86",
+      "c87",
+      "c88"
+    ],
+    "leaves_open_note": "c6: the last listing page prints an h2oai Falcon 40B v2 card name, but the card itself was not opened, and the listing does not say that gpt.h2o.ai served that card. c7 and c8: no opened page identifies MPT-30B instruct or Vicuna 33B. c9: the last listing page prints h2oai/h2ogpt-research-oasst1-llama-65b, but that card was not opened. c10: no OpenAI page was opened. c30, c72, and c85: no opened page documents empty MPT replies or a temporary removal. c86: scoring of the car-entry item is not on the watch-page description. c88: the Skillshare URL was not opened, so the first-thousand offer on Skillshare itself stays open. Falcon 7B version 3 as an H2O fine-tune stays open because no opened page names that version."
+  },
+  "page_statements": {
+    "watch": "Title matches the order file. Channel is Matthew Berman. Description names the six models without Falcon version numbers, links gpt.h2o.ai, and states the first-1,000 Skillshare one-month free trial.",
+    "gpt_h2o_ai": "https://gpt.h2o.ai/ currently resolves to the H2O.ai Sovereign AI Platform homepage and does not list the six models.",
+    "hf_h2oai": "The current h2oai organization page lists 89 models and does not show Falcon, Vicuna, MPT, or Llama 65B among the visible recent cards.",
+    "hf_h2oai_models": "The first recently-updated models page does not list the 2023 h2ogpt Falcon, Llama 65B, Vicuna, or MPT cards.",
+    "hf_h2oai_models_p2": "The last models page lists h2oai Falcon 40B v2, Falcon 7B v2, unversioned Falcon 7B, Falcon 40B v1, and a research Llama 65B card. It does not list Falcon 7B version 3, Vicuna 33B, or MPT-30B instruct."
+  },
+  "unsettled": [
+    "Whether an h2oai card named Falcon 7B version 3 exists, including on the unopened middle models page.",
+    "The card text for Falcon 40B v2 and Llama 65B, because those cards were not opened.",
+    "Primary identity pages for Vicuna 33B and MPT-30B instruct.",
+    "Whether gpt.h2o.ai hosted the six named models on 2023-06-29.",
+    "Whether empty MPT-30B replies or the temporary removal were the model or the host.",
+    "The Skillshare landing-page wording of the first-thousand offer.",
+    "Watch-page chapters, because none were present."
+  ],
+  "transcript_text_pasted": false
+}
