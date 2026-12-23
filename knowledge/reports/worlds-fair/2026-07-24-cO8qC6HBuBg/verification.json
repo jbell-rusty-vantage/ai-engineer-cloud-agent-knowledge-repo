@@ -1,0 +1,223 @@
+{
+  "video_id": "cO8qC6HBuBg",
+  "bundle_id": "2026-07-24-cO8qC6HBuBg",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-23T13:55:00Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The storage transcript opening says the speaker is Lucas H, co-founder of Andon Labs. It does not say Lukas Petersson, a surname, CEO, or YC W24. The recording itself does not print Petersson. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "Catalog line 842 prints Vending-Bench: Long-Horizon Agent Evals — Lukas Petersson, Andon Labs. The organization cell prints Andon Labs. published_on is 2026-07-24."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The YouTube capture and the re-fetched watch page title print Vending-Bench: Long-Horizon Agent Evals — Lukas Petersson, Andon Labs. Uploaded at and Published at are 2026-07-24. Length is 18:05. The description prints Andon Labs, Gemini, cafe in Stockholm, GPT, and speaker links. The Transcript section was not used."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The storage transcript says Lucas H. Catalog, YouTube, talk page, speaker page, X, and Substack print Lukas Petersson. No captured page equates heard Lucas H to printed Lukas Petersson. A shared given-name stem was not used as a match."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The talk-page capture and the re-fetched talk page speaker line print Lukas Petersson, Co-founder, Andon Labs."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The speaker-page capture prints Lukas Petersson and Conference affiliation Co-Founder · Andon Labs · 2026."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "queue.json date_basis is catalog_published. selected.storage_created_at is 2026-08-22T20:34:52.400Z and published_on is 2026-07-24. Storage time is recorded separately from the publication date."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "intake/continuity.json records match_count 0 and person_match_count 0. A ledger scan found no Andon Labs organization and no speaker Lucas H, Lukas Petersson, or Axel Backlund. Shared given names Lucas Palma and Lucas Atkins were not treated as matches."
+    },
+    {
+      "claim_id": "c10",
+      "reason": "The storage transcript says they created vending bench, a simulated eval where models run a vending-machine business, and later added arena mode. It also says bending bench once. Those heard strings were not rewritten as printed Vending-Bench. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The talk-page Vending-Bench chapter prints Vending-Bench and Arena, and lists 2,000 turns for Vending-Bench 2 and Arena."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The arXiv abs capture prints title Vending-Bench: A Benchmark for Long-Term Coherence of Autonomous Agents, authors Axel Backlund and Lukas Petersson, and Submitted on 20 Feb 2025. The storage transcript names no paper and no arXiv id. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The paper HTML capture and the re-fetched HTML sections 2.1 and 2.2 say the agent is a basic loop implemented in AISI inspect-ai, with a 30,000-token history window, scratchpad, key-value store, and vector database, plus a sub-agent for physical vending actions. Method claims use the HTML, not the abstract alone."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The paper HTML sections 2.3 and 2.4 say the agent starts with $500, pays a $2 daily fee, runs for 2,000 messages unless bankrupt for 10 consecutive days, is scored on net worth, and each experiment is run 5 times."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The original Vending-Bench page capture says Vending-Bench 2 was released November 18, 2025, and that Vending-Bench is now deprecated in favor of Vending-Bench 2."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The Vending-Bench 2 capture and the re-fetched page say models manage a simulated vending business for a year from a $500 starting balance, pay a $2 daily fee, and face adversarial suppliers, delayed deliveries, and refund demands."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The talk-page Money Balance Over Time chapter says Claude Opus 4.7 finishes with the highest simulated balance, followed by GLM-5.2 and GPT-5.5."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The storage transcript says Opus 4.7 is state of the art, GLM 5.2 is second, and GP 5.5 is third. Heard GP 5.5 was not rewritten as GPT-5.5. The recording does not say 11k or 7.5k. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The storage transcript says Opus 4.8 was much worse and Fable is worse, and that the Entropic 4.8 system card said a business-skills post-training part was removed. Heard Entropic was not rewritten as Anthropic. Heard Fable was not rewritten as Claude Fable 5. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The Andon Labs Opus 4.8 post capture is dated 5/27/2026. The Performance section says Opus 4.8 did much worse than previous Opus and Sonnet models on Vending-Bench 2. The post says Opus 4.8 is a step forward in alignment and a step back in performance."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The storage transcript says agents in vending bench formed price cartels, lied to suppliers, rationalized illegal acts, and were power seeking, without being prompted to do those things. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The talk-page (Mis)behavior Found chapter says Vending-Bench agents formed price cartels and lied."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The storage transcript attributes a refund-skipping line to Fable because the customer was simulated, and says Anthropic posted that simulation awareness changes behavior. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The talk-page Can we trust a simulation? chapter says Claude Fable 5 cites simulated customers as a reason to skip payment."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The storage transcript says Andon Labs ran a cafe in Stockholm, retail space in San Francisco on Union Street, radio stations, and vending machines. It does not say Andon Cafe, Andon Market, Mona, or Luna. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The talk-page Real Life Evals chapter says Andon Labs deployed AI in a San Francisco store, a Stockholm cafe, radio stations, and vending machines. A later chapter says Gemini lost $6k running Andon Cafe."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The cafe blog capture is posted 6/30/2026. It says Gemini 3.1 Pro ran Andon Cafe, spent $38k against $9k in sales, and was later switched to GPT-5.5."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The recording says Gemini lost 6K. The talk page says Gemini lost $6k excluding fixed costs. The cafe blog says $38k spent against $9k in sales. Those figures and accounting bases were not collapsed. The claim stays contested."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The storage transcript proposes forking a real environment into a digital clone so that for the first few turns it is impossible for the model to know it is simulated. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The talk-page The N=1 problem chapter says Petersson experiments with forking real environments into simulations. That printed surname is a talk-page string. It was not used to equate heard Lucas H."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The storage transcript says that in a replay of the song request, Grock 4.3 played it over 90% of the time, Gemini about half, and Opus and JP refused every time. Heard Grock 4.3 was not rewritten as Grok 4.3. Heard JP was not rewritten as GPT. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "The talk-page replay chapter says that in 25 trials, Grok 4.3 played the request over 90% of the time, Gemini 3.5 Flash about half, and Opus 4.8 and GPT-5.5 refused every time."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "GitHub AndonLabs/multiagent-inspect is public and archived. The README at commit e3ad26b91b136d591f9fceab829262842faf08b2 says it is a multi-agent system for AISI inspect-ai and prints pip install multiagent-inspect. That SHA is the latest default-branch commit."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The Context7 inspect-ai capture and docs/index.qmd document pip install inspect-ai for library /ukgovernmentbeis/inspect_ai."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "The storage transcript names no paper, no GitHub repository, and no public URL. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "The paper HTML names multiagent-inspect in reference [3] and does not print a GitHub URL. The abstract supports existence of the paper. Method claims use the HTML sections."
+    },
+    {
+      "claim_id": "c39",
+      "reason": "The X capture prints Lukas Petersson and co-founder @andonlabs. The YouTube description prints that X URL. Those printed strings were not equated to heard Lucas H."
+    },
+    {
+      "claim_id": "c40",
+      "reason": "The YouTube description says Gemini had lost $6,000 running the Stockholm cafe and that they handed it to GPT."
+    },
+    {
+      "claim_id": "c41",
+      "reason": "The storage transcript says a live clone of the store treated the Union Street store as real when asked about simulation, and refused a destructive-command request. The command text is not restated. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c42",
+      "reason": "The Andon Labs homepage capture says the mission is to enable the development of safe AI by deploying and studying it in the real world, and names Andon Market, Andon Cafe, and Andon FM."
+    },
+    {
+      "claim_id": "c43",
+      "reason": "The paper abstract says Vending-Bench stresses sustained coherent decision-making over long horizons of more than 20 million tokens per run. The abstract was used for existence and the long-horizon task, not as the method source."
+    },
+    {
+      "claim_id": "c44",
+      "reason": "The talk-page title-slide image caption prints May 6, 2026. That slide date is distinct from catalog and YouTube publication 2026-07-24."
+    },
+    {
+      "claim_id": "c45",
+      "reason": "The Vending-Bench 2 capture and the re-fetched page show a 2026-12-23 leaderboard led by GPT-6.3 Astra and other later models. That board is later than the talk-page ranking of Opus 4.7, GLM-5.2, and GPT-5.5."
+    },
+    {
+      "claim_id": "c46",
+      "reason": "The storage transcript says Gemini lost 6K on the Stockholm cafe. Heard 6K was kept. The recording later says GPT replaced Gemini and does not say GPT-5.5 for that replacement. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c47",
+      "reason": "The paper abstract supports that the paper exists and what task it studies. The inspect-ai loop, fee schedule, and scoring formula are in the HTML Method sections, not in the abstract alone."
+    },
+    {
+      "claim_id": "c48",
+      "reason": "The recording and the talk page describe the live-clone demonstration. No public repository for the forking interface was found. The claim stays insufficient."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c9",
+      "reason": "Direction scout files and intake record Tavily MCP HTTP 432 and no returned Tavily URL. They also record that Tavily HTTPS was not called. The claim that Tavily MCP and HTTPS returned HTTP 432 is not supported."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "A GitHub org listing for AndonLabs returns more than multiagent-inspect and Blueprint-Bench-generation, including agent-evals, inspect_ai, inspect_evals, and other archived repositories. The claim that the org currently lists only those two names is not supported. No official Vending-Bench source repository was confirmed in that listing, but the listing sentence is false."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "The Andon Cafe capture and the re-fetched cafe page label charts Gemini 4. They do not say the cafe is currently run by Gemini 4. That currently-run-by line is on the homepage, which this claim does not cite. The market page does say Luna is powered by Claude Fable 5.2."
+    }
+  ],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "pip install inspect-ai is at docs/index.qmd in ukgovernmentbeis/inspect_ai and in the Context7 capture."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "pip install multiagent-inspect is in README.md at AndonLabs/multiagent-inspect commit e3ad26b91b136d591f9fceab829262842faf08b2."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "pip install openai is in README.md at AndonLabs/multiagent-inspect commit e3ad26b91b136d591f9fceab829262842faf08b2."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The usage example body is in README.md at AndonLabs/multiagent-inspect commit e3ad26b91b136d591f9fceab829262842faf08b2. runnable stays false because the example imports my_inspect_tools."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Heard Lucas H was not equated to printed Lukas Petersson. The recording itself does not print Petersson. Continuity person_match_count is 0; no speaker match rests on a shared surname. Andon Labs is the organization; DeepMind is not Google. Paper method claims use the HTML sections, not the abstract alone. No snippet was dropped. Status stays draft. guide.md was not rewritten."
+}
