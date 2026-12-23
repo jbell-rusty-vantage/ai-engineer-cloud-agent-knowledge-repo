@@ -1,0 +1,112 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T18:38:52Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package, library, or SDK. This direction's captures.json records capture_count 0, captures [], urls_fetched [], fetched [], and scout_shortlist_empty true. Tavily MCP tavily_search returned HTTP 432 on all 17 scout queries and no URL. The extractor fetched no URL, opened no packet URL, and wrote no capture markdown. sources.jsonl contains only the scout record s1 with url null. No package, library, or SDK was named by a capture. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "design MD file",
+      "where": "captures.json question and name_separation.heard_design_md_file_not_equated_to_packet_design_md; scout.json queries perception agent harness verification design MD file visual check user flow",
+      "why": "Heard file string. Heard design MD file was not equated to packet design.md. A file name is not a package, library, or SDK. A scout query string is not a captured package. No capture named a package."
+    },
+    {
+      "name": "design.md",
+      "where": "captures.json name_separation.heard_design_md_file_not_equated_to_packet_design_md; scout.json query verification tool design.md file visual check user-flow pass/fail report",
+      "why": "Printed packet file string kept separate from heard design MD file. No captured page equated them. A file name is not a package, library, or SDK. Packet names are not captures."
+    },
+    {
+      "name": "verification tool",
+      "where": "captures.json name_separation.packet_verification_tool_not_equated_to_heard_verification; scout.json query verification tool design.md file visual check user-flow pass/fail report",
+      "why": "Packet product string. The recording says verification and verification part. No opened page equated those strings. A packet product name is not a package, library, or SDK named by a capture."
+    },
+    {
+      "name": "verification",
+      "where": "captures.json question and hunts; scout.json queries perception agent harness verification and related hunts",
+      "why": "Heard verification string. Packet verification tool was kept as a packet string. A spoken verification label is not a package, library, or SDK."
+    },
+    {
+      "name": "amazon-agi-labs/perception-agents-workshop",
+      "where": "captures.json name_separation.packet_workshop_not_equated_to_unnamed_github_repos; scout.json query amazon-agi-labs perception-agents-workshop verification",
+      "why": "Packet owner/repo lead, not a recording string. The packet GitHub URL was not opened and was not shortlisted. Packet names are not captures. No capture named a package."
+    },
+    {
+      "name": "Amazon AGI lab",
+      "where": "captures.json name_separation.heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab; scout.json query Amazon AGI lab verification tool design rules",
+      "why": "Heard organization string. Heard Amazon AGI lab was not used as a settled identity for printed Amazon AGI Lab. An organization name is not a package, library, or SDK."
+    },
+    {
+      "name": "Amazon AGI Lab",
+      "where": "captures.json name_separation.heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab",
+      "why": "Printed organization string kept separate from heard Amazon AGI lab. No capture named a package, library, or SDK."
+    },
+    {
+      "name": "AWS",
+      "where": "captures.json name_separation.aws_is_not_amazon; captures.json not_opened docs.aws.amazon.com URLs",
+      "why": "AWS is not Amazon. Packet docs.aws.amazon.com URLs were not opened and were not treated as the verification source. A cloud vendor name is not a package, library, or SDK named by a capture."
+    },
+    {
+      "name": "Amazon",
+      "where": "captures.json name_separation.aws_is_not_amazon; captures.json not_opened packet Amazon URLs",
+      "why": "Packet Amazon homepage and documentation leads. AWS is not Amazon. Packet URLs were not opened. An organization name is not a package, library, or SDK."
+    },
+    {
+      "name": "maybe 60 to 80 percent",
+      "where": "captures.json name_separation.spoken_60_to_80_percent_not_a_named_benchmark; scout.json queries end-to-end agent workflow success maybe 60 to 80 percent",
+      "why": "Spoken guess about end-to-end workflow success. Intake records that the recording names no benchmark. A spoken percentage is not a package, library, or SDK. Context7 does not establish what the speaker said."
+    },
+    {
+      "name": "reliability in the nines",
+      "where": "captures.json name_separation.reliability_in_the_nines_kept_distinct; scout.json query agent reliability in the nines end-to-end workflow trust",
+      "why": "Spoken reliability line kept distinct from the 60 to 80 percent guess. It was not treated as a named benchmark. A spoken reliability phrase is not a package, library, or SDK."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=2JX6JYyQG4Y and other packet URLs",
+      "where": "captures.json not_opened; scout.json not_shortlisted",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json site:github.com queries",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. The recording names GitHub repos and does not name an owner or path. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/scout.json",
+    "directions/evaluation_testing_benchmarking/sources.jsonl"
+  ],
+  "note": "captures.json captures is empty, urls_fetched is empty, fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard design MD file remains separate from packet design.md. Packet verification tool remains separate from heard verification. The spoken maybe 60 to 80 percent line remains a spoken guess. Reliability in the nines remains distinct from that guess. Packet amazon-agi-labs/perception-agents-workshop was not opened. Heard Amazon AGI lab was not equated to printed Amazon AGI Lab. AWS is not Amazon. Packet URLs were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. Nothing was committed.",
+  "transcript_text_copied": false,
+  "mission_seeded": false
+}

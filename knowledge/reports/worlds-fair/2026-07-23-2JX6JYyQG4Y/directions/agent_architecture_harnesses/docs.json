@@ -1,0 +1,142 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "category_code": "agent_architecture_harnesses",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T18:38:46Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md, captures/strategy.md, captures/framework.md, and captures/tools.md are insufficient notes with url null. orchestration.framework.named_framework is null. Intake entities.json absent_kinds.library says the recording names no software library or package. Scout query strings, packet leads, the direction question, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "perception agent harness",
+      "where": "captures.json question; captures.json orchestration.framework; captures/framework.md; scout.json queries Amazon AGI lab perception agent harness and Amazon AGI Lab perception agent harness; intake/entities.json pr-perception-agent-harness",
+      "why": "Heard harness product string. Intake records that the recording names a perception agent harness and names no installable library, GitHub owner, or repository path. No capture named a package, library, or SDK. A heard product name is not a captured package. Not queried."
+    },
+    {
+      "name": "annotation tool",
+      "where": "captures.json orchestration.tools; captures/tools.md; scout.json queries Amazon AGI lab annotation Chrome extension and Chrome extension annotation tool perception agents; intake/entities.json pr-annotation-tool",
+      "why": "Heard harness piece. The recording describes annotation as a Chrome extension and gives no product title, owner, or repository path. No capture named an annotation-tool package. Not queried."
+    },
+    {
+      "name": "verification tool",
+      "where": "captures.json orchestration.tools; captures/tools.md; scout.json queries Amazon AGI lab verification tool perception agents and Amazon AGI Lab verification tool; intake/entities.json pr-verification-tool",
+      "why": "Heard harness piece. Packet verification-tool spelling was not treated as a settled product title. No capture named a verification-tool package. Not queried."
+    },
+    {
+      "name": "Chrome",
+      "where": "captures.json orchestration.tools; captures/tools.md; scout.json query Chrome extension annotation tool perception agents; intake/entities.json pr-chrome; intake/entities.json absent_kinds.library",
+      "why": "Intake records Chrome as the heard browser for the annotation extension, not as a named library. No Chrome URL was returned. No capture named a Chrome package, library, or SDK. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; captures.json name_separation.packet_workshop_not_a_recording_string; scout.json queries perception agent harness GitHub; intake/entities.json pr-github",
+      "why": "Heard platform string. The recording names GitHub repos and does not name an owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "amazon-agi-labs/perception-agents-workshop",
+      "where": "captures.json name_separation.packet_workshop_not_a_recording_string; captures.json packet_leads_not_opened; captures/framework.md; scout.json query amazon-agi-labs perception-agents-workshop GitHub",
+      "why": "Packet owner/repo lead, not a recording string. Tavily did not return a URL. The repository was not opened. A packet owner/repo is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "Amazon AGI lab",
+      "where": "captures.json division; captures.json orchestration.division; captures/strategy.md; captures/framework.md; captures/tools.md; intake/entities.json o-amazon-agi-lab-heard",
+      "why": "Heard division for this talk. An organization name is not a package named by a capture. Heard Amazon AGI lab was not equated to printed Amazon AGI Lab or to parent Amazon. Not queried."
+    },
+    {
+      "name": "Amazon AGI Lab",
+      "where": "captures.json printed_division; captures.json name_separation.heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab; scout.json queries Amazon AGI Lab perception agents strategy and Amazon AGI Lab perception-agents-workshop; intake/entities.json o-amazon-agi-lab-printed",
+      "why": "Printed catalog title string. Kept separate from heard Amazon AGI lab. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Amazon",
+      "where": "captures.json printed_employer_cell; captures.json name_separation.heard_lab_not_equated_to_parent_amazon; scout.json query Amazon perception agent harness; intake/entities.json o-amazon-printed",
+      "why": "Printed parent organization cell. Parent Amazon is not the division this harness talk is about. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "AWS",
+      "where": "captures.json name_separation.aws_not_amazon_and_not_the_lab; captures.json packet_leads_not_opened; scout.json packet AWS documentation URLs",
+      "why": "The recording never says AWS. AWS is not Amazon and is not Amazon AGI lab. Packet AWS documentation URLs were not opened. An unopened packet host is not a captured package. Not queried."
+    },
+    {
+      "name": "Bedrock AgentCore",
+      "where": "captures.json packet_leads_not_opened https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/; scout.json packet AWS documentation URL note that the recording never says AWS, Bedrock, or AgentCore",
+      "why": "Packet AWS documentation lead. The recording never says Bedrock or AgentCore. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://docs.aws.amazon.com/",
+      "where": "captures.json packet_leads_not_opened; captures/empty-shortlist.md",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/",
+      "where": "captures.json packet_leads_not_opened; captures/empty-shortlist.md",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "Slack",
+      "where": "captures.json hunts.case_study; intake/entities.json o-slack",
+      "why": "Heard organization in the Monday onboarding illustration. Slack is not the speaker organization. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Zoom",
+      "where": "intake/entities.json o-zoom",
+      "why": "Heard organization named as the place two colleagues look at the same screen. Zoom is not the speaker organization. This direction's captures did not name Zoom as a package. Not queried."
+    },
+    {
+      "name": "B devices",
+      "where": "intake/entities.json pr-b-devices; intake/entities.json o-b-heard",
+      "why": "Heard wearable product. Heard B devices was not equated to printed catalog Bee. A wearable name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "design MD file",
+      "where": "captures.json name_separation.heard_design_md_file_not_this_direction; intake/entities.json c-verification-design-md",
+      "why": "Heard design MD file belongs to the evaluation direction. Packet design.md was not equated and was not hunted here. A file name is not a package named by a capture. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/agent_architecture_harnesses/captures.json",
+    "directions/agent_architecture_harnesses/sources.jsonl",
+    "directions/agent_architecture_harnesses/scout.json",
+    "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+    "directions/agent_architecture_harnesses/captures/strategy.md",
+    "directions/agent_architecture_harnesses/captures/framework.md",
+    "directions/agent_architecture_harnesses/captures/tools.md",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], capture_count is 0, and fetched is empty. The scout shortlist is empty after Tavily HTTP 432. Capture files are insufficient notes with url null. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No framework was invented. Heard Amazon AGI lab was not equated to printed Amazon AGI Lab or to parent Amazon. AWS is not Amazon. Packet owner/repo amazon-agi-labs/perception-agents-workshop was not opened and was not treated as a named package. Packet AWS and Bedrock AgentCore documentation URLs were not opened and were not treated as named packages. Chrome was not treated as a library. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false
+}

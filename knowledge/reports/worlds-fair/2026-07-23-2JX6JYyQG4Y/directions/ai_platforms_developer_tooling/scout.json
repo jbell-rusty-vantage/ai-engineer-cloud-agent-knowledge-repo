@@ -1,0 +1,179 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "category_code": "ai_platforms_developer_tooling",
+  "question": "What do opened sources establish about the platform claims in 2JX6JYyQG4Y: a perception agent harness whose first two pieces were launched open source, unnamed GitHub repos, a website for remote viewers, and an invitation to try the tools, keeping heard Amazon AGI lab, onjab. bar, and unnamed GitHub repos separate from printed Amazon AGI Lab, Antje Barth, Amazon, and packet amazon-agi-labs/perception-agents-workshop unless a captured page equates them?",
+  "entity_ids": [
+    "p-onjab-bar-heard",
+    "p-antje-barth-printed",
+    "o-amazon-agi-lab-heard",
+    "o-amazon-agi-lab-printed",
+    "o-amazon-printed",
+    "pr-perception-agent-harness",
+    "pr-github",
+    "r-github-repos-unnamed",
+    "pr-lab-website"
+  ],
+  "name_separation": {
+    "heard_onjab_bar_not_equated_to_printed_antje_barth": "Heard onjab. bar and printed Antje Barth stay separate. No Tavily URL returned. No captured page equates them.",
+    "heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab_or_labs": "Heard Amazon AGI lab, printed Amazon AGI Lab, and printed Amazon AGI Labs stay separate. No Tavily URL returned. No captured page equates them.",
+    "printed_amazon_parent_not_the_division": "Printed Amazon is the catalog parent cell. The division this talk is about is heard Amazon AGI lab. Parent Amazon is not used as the division. No Tavily URL returned.",
+    "aws_is_not_amazon": "AWS is not Amazon. The recording never says AWS. Packet docs.aws.amazon.com URLs were not opened and were not treated as the lab website.",
+    "unnamed_github_repos_not_equated_to_packet_workshop": "Heard unnamed GitHub repos stay separate from packet amazon-agi-labs/perception-agents-workshop. The packet owner/repo is a lead. It was not opened. Tavily did not return it. It is absent from the shortlist.",
+    "lab_website_url_unspoken": "The close says remote viewers can check the website. No URL is spoken. Packet AWS documentation URLs were not treated as that website."
+  },
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "called once; HTTPS HTTP 432",
+  "https_http_status": 432,
+  "https_detail": "{\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}}",
+  "https_response_path": "artifacts/runs/b8ea64bd-c382-48ef-8e21-d1bb23231a5c/directions/ai_platforms_developer_tooling/tavily-https-01.json",
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "packet_urls_treated_as_discovered": false,
+  "query_count": 2,
+  "mcp_attempt_count": 1,
+  "https_attempt_count": 1,
+  "url_returned": false,
+  "shortlist": [],
+  "shortlist_count": 0,
+  "urls": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "stop_reason": "Intake already observed MCP HTTP 432. This direction sent one MCP tavily_search query. It returned HTTP 432, a plan usage limit, and no URL. One HTTPS POST to https://api.tavily.com/search with the same query returned HTTP 432 and no URL. Further Tavily queries were not sent. No URL was invented. Packet URLs were not added to the shortlist.",
+  "queries": [
+    {
+      "query": "Amazon AGI lab perception agent harness open source",
+      "hunt": "docs",
+      "entity_ids": [
+        "o-amazon-agi-lab-heard",
+        "pr-perception-agent-harness"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard-lab hunt for the perception agent harness launched open source. MCP returned HTTP 432. HTTPS fallback used the same exact query and returned HTTP 432. Packet URLs were not added. Heard Amazon AGI lab was not rewritten as printed Amazon AGI Lab."
+    }
+  ],
+  "unsent_queries": [
+    {
+      "query": "perception agent harness first two pieces open source",
+      "hunt": "docs",
+      "entity_ids": ["pr-perception-agent-harness"],
+      "sent": false,
+      "note": "Heard harness launch claim. Not sent after MCP HTTP 432 and one HTTPS HTTP 432."
+    },
+    {
+      "query": "Amazon AGI lab GitHub repos perception agents",
+      "hunt": "repository",
+      "entity_ids": ["o-amazon-agi-lab-heard", "pr-github", "r-github-repos-unnamed"],
+      "include_domains": ["github.com"],
+      "sent": false,
+      "note": "Repository hunt for unnamed GitHub repos. Intake records that the recording names GitHub repos and does not name an owner or path. Packet amazon-agi-labs/perception-agents-workshop was not used as this query. Not sent after the plan limit."
+    },
+    {
+      "query": "amazon-agi-labs/perception-agents-workshop GitHub",
+      "hunt": "repository",
+      "entity_ids": ["r-github-repos-unnamed"],
+      "include_domains": ["github.com"],
+      "sent": false,
+      "note": "Packet-lead query kept separate from unnamed GitHub repos. Packet URLs were not treated as discovered. Not sent after the plan limit. Even if later returned, a captured page would still have to equate the packet owner/repo to the unnamed repos."
+    },
+    {
+      "query": "Amazon AGI lab perception agents website",
+      "hunt": "docs",
+      "entity_ids": ["o-amazon-agi-lab-heard", "pr-lab-website"],
+      "sent": false,
+      "note": "Heard website for remote viewers. No URL is spoken. Packet AWS documentation URLs were not used as this query. Not sent after the plan limit."
+    },
+    {
+      "query": "try perception agent harness tools GitHub",
+      "hunt": "demonstration",
+      "entity_ids": ["pr-perception-agent-harness", "pr-github", "r-github-repos-unnamed"],
+      "sent": false,
+      "note": "Invitation to try the tools. Demonstration hunt. Not sent after the plan limit."
+    },
+    {
+      "query": "Amazon AGI lab perception agent harness arxiv",
+      "hunt": "paper",
+      "entity_ids": ["o-amazon-agi-lab-heard", "pr-perception-agent-harness"],
+      "include_domains": ["arxiv.org"],
+      "sent": false,
+      "note": "Paper hunt. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Search of arxiv.org through Tavily was not sent after the plan limit."
+    },
+    {
+      "query": "Amazon AGI lab perception agents case study",
+      "hunt": "case_study",
+      "entity_ids": ["o-amazon-agi-lab-heard", "pr-perception-agent-harness"],
+      "sent": false,
+      "note": "Case-study hunt for a named deployment, customer, or internal system of the harness. Not sent after the plan limit."
+    },
+    {
+      "query": "onjab. bar Amazon AGI lab",
+      "hunt": "docs",
+      "entity_ids": ["p-onjab-bar-heard", "o-amazon-agi-lab-heard"],
+      "sent": false,
+      "note": "Heard speaker and heard lab. Not equated to printed Antje Barth or printed Amazon AGI Lab. Not sent after the plan limit."
+    },
+    {
+      "query": "Antje Barth Amazon AGI Lab",
+      "hunt": "docs",
+      "entity_ids": ["p-antje-barth-printed", "o-amazon-agi-lab-printed"],
+      "sent": false,
+      "note": "Printed catalog and packet strings searched separately from heard onjab. bar and heard Amazon AGI lab. Intake already sent this identity query and received HTTP 432. Not resent after this direction's plan-limit stop."
+    },
+    {
+      "query": "Amazon AGI Labs official site",
+      "hunt": "docs",
+      "entity_ids": ["o-amazon-agi-lab-printed"],
+      "sent": false,
+      "note": "Printed Amazon AGI Labs kept separate from heard Amazon AGI lab and printed Amazon AGI Lab. Not sent after the plan limit."
+    },
+    {
+      "query": "Amazon official site",
+      "hunt": "docs",
+      "entity_ids": ["o-amazon-printed"],
+      "sent": false,
+      "note": "Printed parent cell Amazon. Parent Amazon is not the division this talk is about. AWS is not Amazon. Packet docs.aws.amazon.com was not used as this query. Not sent after the plan limit."
+    },
+    {
+      "query": "GitHub official site",
+      "hunt": "docs",
+      "entity_ids": ["pr-github"],
+      "sent": false,
+      "note": "Heard GitHub as the place the repos live. Not sent after the plan limit."
+    }
+  ],
+  "hunt_notes": {
+    "repositories": "Looked for official GitHub repositories for the perception agent harness and the unnamed GitHub repos named in the close. Intake records that the recording names GitHub repos and does not name an owner or path. Tavily returned no URL. Packet amazon-agi-labs/perception-agents-workshop was not opened and was not shortlisted. Repository hunt is insufficient.",
+    "papers": "Looked for a paper and an arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily returned no arXiv URL. Paper hunt is not_found.",
+    "case_studies": "Looked for a named deployment, customer, or internal system of the perception agent harness. Tavily returned no URL. Case-study hunt is insufficient. The Monday onboarding example and the annotation and verification demos belong to other directions.",
+    "demonstrations": "Looked for a technical showcase of the open-source harness pieces, the invitation to try the tools, and the website for remote viewers. Tavily returned no URL. Demonstration hunt is insufficient. A slide claim without a repo or paper stays provisional.",
+    "docs": "Looked for official docs for heard Amazon AGI lab, the perception agent harness, GitHub, and the unspoken lab website. Tavily returned no URL. Docs hunt is insufficient. Packet AWS documentation URLs were not opened and were not shortlisted.",
+    "name_separation": "Heard onjab. bar, Amazon AGI lab, and unnamed GitHub repos were not equated to printed Antje Barth, Amazon AGI Lab, Amazon, or packet amazon-agi-labs/perception-agents-workshop. Heard Amazon AGI lab was not equated to printed Amazon AGI Labs. AWS is not Amazon. No captured page equated those strings because no page was opened.",
+    "packet_leads": "August packet URLs, including https://www.youtube.com/watch?v=2JX6JYyQG4Y, the GitHub opengraph URL for amazon-agi-labs/perception-agents-workshop, https://docs.aws.amazon.com/, and other packet resource URLs, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "tools_not_used": "Firecrawl was not called. tavily_extract was not called. Context7 was not called. No page was scraped. No snippets were written."
+  }
+}

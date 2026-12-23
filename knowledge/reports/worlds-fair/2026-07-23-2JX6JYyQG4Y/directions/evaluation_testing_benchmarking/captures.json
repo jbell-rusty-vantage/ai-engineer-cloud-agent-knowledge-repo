@@ -1,0 +1,201 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "category_code": "evaluation_testing_benchmarking",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T18:37:30Z",
+  "question": "What do opened sources establish about the verification claims in 2JX6JYyQG4Y: a design MD file of design rules, visual checks, user-flow checks such as adding or deleting a task, a pass/fail report, and the spoken guess of maybe 60 to 80 percent end-to-end success versus reliability in the nines, keeping heard design MD file separate from packet design.md unless a captured page equates them?",
+  "scout_path": "artifacts/runs/b8ea64bd-c382-48ef-8e21-d1bb23231a5c/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "dd81a011a75f29bf76d683538dbe28ec50264de520e2a8c2277cdaa643230710",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on 17 direction queries. No URL was invented. Packet leads were not fetched.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 17,
+  "scout_mcp_attempt_count": 17,
+  "scout_https_query_count": 0,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_fetched": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "pdf_committed": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "fetched": [],
+  "captures": [],
+  "urls_failed": [],
+  "capture_count": 0,
+  "capture_markdown_written": false,
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "locators": [],
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every query and no URL. Packet leads are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture.",
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Heard design MD file was not equated to packet design.md. No page was opened that could equate them. Packet verification tool was kept as a packet string. The spoken maybe 60 to 80 percent line stays a spoken guess, not a named benchmark. Reliability in the nines was kept distinct from that guess. The August packet is a lead and is not evidence. No capture markdown was written. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written.",
+  "name_separation": {
+    "heard_design_md_file_not_equated_to_packet_design_md": "Heard design MD file was not equated to packet design.md. Those strings were searched as separate queries. No Tavily URL returned, so no captured page equated them.",
+    "packet_verification_tool_not_equated_to_heard_verification": "Packet verification tool was kept as a packet string. The recording says verification and verification part. No opened page equated those strings.",
+    "spoken_60_to_80_percent_not_a_named_benchmark": "The spoken maybe 60 to 80 percent line is a guess about end-to-end workflow success. Intake records that the recording names no benchmark. No Tavily URL named a benchmark for that line. No page was opened.",
+    "reliability_in_the_nines_kept_distinct": "The spoken reliability-in-the-nines line was kept distinct from the 60 to 80 percent guess. It was not treated as a named benchmark. No page was opened.",
+    "packet_workshop_not_equated_to_unnamed_github_repos": "Packet owner/repo amazon-agi-labs/perception-agents-workshop is a packet lead, not a recording string. It was searched as a name. The packet GitHub URL was not opened and was not shortlisted.",
+    "heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab": "Heard Amazon AGI lab was not used as a settled identity for printed Amazon AGI Lab. This direction did not hunt the speaker identity. No Tavily URL returned. No page was opened.",
+    "aws_is_not_amazon": "AWS is not Amazon. Packet docs.aws.amazon.com URLs were not opened and were not treated as the verification source."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com perception agent harness verification",
+        "amazon-agi-labs perception-agents-workshop verification",
+        "site:github.com verification tool visual check user-flow pass fail report",
+        "perception agent harness verification open source GitHub"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. The recording names GitHub repos and does not name an owner or path. Packet amazon-agi-labs/perception-agents-workshop was searched as a name and was not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org perception agent verification design rules visual check",
+        "design rule verification agent arxiv",
+        "site:arxiv.org agent visual check user flow verification pass fail"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "verification design MD file visual check user flow pass fail report",
+        "Amazon AGI lab verification tool design rules"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. The verification demonstration against a design MD file is an unresolved spoken example. Packet URLs were not returned and were not opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "perception agent harness verification design MD file visual check user flow",
+        "verification design MD file visual check user flow pass fail report",
+        "verification tool design.md file visual check user-flow pass/fail report",
+        "perception agents verification adding or deleting a task pass fail report",
+        "2JX6JYyQG4Y perception agents verification",
+        "design MD file design rules verification agent"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. Heard design MD file was searched separately from packet design.md. Visual checks, user-flow checks such as adding or deleting a task, and the pass/fail report were searched. No page was scraped. The packet YouTube URL was not shortlisted and was not fetched. No notebook, runnable example, or repository walk-through was captured."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "end-to-end agent workflow success maybe 60 to 80 percent",
+        "agent reliability in the nines end-to-end workflow trust",
+        "named benchmark end-to-end agent workflow success 60 80 percent"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "locator": "scout.json hunts.benchmark; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "The 60 to 80 percent line was searched as a spoken guess. Reliability in the nines was searched separately. Intake records that the recording names no benchmark. Tavily returned HTTP 432 and no URL. No named benchmark was attached. No printed benchmark name was substituted."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "benchmark": "No benchmark URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=2JX6JYyQG4Y",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://docs.aws.amazon.com/",
+      "reason": "Packet Amazon homepage lead. AWS is not Amazon. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/?trk=87c4c426-cddf-4799-a299-273337552ad8&sc_channel=el",
+      "reason": "Packet Amazon documentation lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://opengraph.githubassets.com/a493656293916685e8024ebee96307a0f1faf855c2982e5e4157c0fe4f702cd3/amazon-agi-labs/perception-agents-workshop",
+      "reason": "Packet workshop GitHubassets lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://github.laiyagushi.com/amazon-agi-labs/perception-agents-workshop",
+      "reason": "Packet workshop GitHub mirror lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://finance.biggo.com/news/12fccc7290a18160",
+      "reason": "Packet resource lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://exa.ai/library/social_post/fgxf5vn3hfnf5ccffkpv79kf",
+      "reason": "Packet resource lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://lawrencewu.net/posts/2026-07-09-aie-2026-youtube-popularity/",
+      "reason": "Packet resource lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://shaam.blog/articles/perception-agents-ai-computer-use-reliability-2026",
+      "reason": "Packet resource lead. Scout did not shortlist this URL. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false,
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called by this scout",
+    "cli": "not invoked; assignment said do not install a CLI",
+    "query_count": 17,
+    "mcp_attempt_count": 17,
+    "https_query_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}

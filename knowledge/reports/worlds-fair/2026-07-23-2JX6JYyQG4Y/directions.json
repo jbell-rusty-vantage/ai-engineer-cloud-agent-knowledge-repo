@@ -1,0 +1,94 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "general_purpose",
+    "developer_platforms"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording uses coding agents as a contrast: code is verifiable, so coding reliability moved first. The subject is perception agents for ordinary applications, not a coding-agent product."
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "The recording says perception agents work without an API. Tool calling, MCP, and protocol design are not the subject. Taxonomy exclusion sends the agent loop that uses tools to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "reason": "Shared context in the recording is two people looking at the same screen. Memory systems and context packing are not the subject. Taxonomy exclusion sends the agent loop to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "Reliability and trust are the talk's argument. Production tracing, quality monitors, and incident response are not the subject."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "Pointing, shared screens, and trust are part of the harness argument. Product UX without the perception-agent system is not a separate team. The application domain stays general_purpose."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording describes a perceive-plan-act loop. It does not describe workflows, queues, retries, or a durable execution runtime."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 2; person_match_count 1. Printed Antje Barth on earlier catalog row 90Ir4TMMbS0. Printed Amazon AGI on earlier catalog row Dj0b_cEBHBI. Heard onjab. bar and Amazon AGI lab were not equated to those printed strings. Later aeTb5BdmTTc is Aditya Khandelwal, a different person, and is not an earlier match. WJjInLeaJjo is printed Antje Barth at AWS; AWS is not Amazon AGI lab.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": 432,
+    "cli": "tvly not on PATH according to intake",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Parent pass may later capture packet-lead URLs and Firecrawl-found pages only after teams mark insufficient."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the platform claims in 2JX6JYyQG4Y: a perception agent harness whose first two pieces were launched open source, unnamed GitHub repos, a website for remote viewers, and an invitation to try the tools, keeping heard Amazon AGI lab, onjab. bar, and unnamed GitHub repos separate from printed Amazon AGI Lab, Antje Barth, Amazon, and packet amazon-agi-labs/perception-agents-workshop unless a captured page equates them?",
+      "entity_ids": [
+        "p-onjab-bar-heard",
+        "p-antje-barth-printed",
+        "o-amazon-agi-lab-heard",
+        "o-amazon-agi-lab-printed",
+        "o-amazon-printed",
+        "pr-perception-agent-harness",
+        "pr-github",
+        "r-github-repos-unnamed",
+        "pr-lab-website"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about the harness claims in 2JX6JYyQG4Y: perception agents that complete a perceive-plan-act loop, read the rendered screen rather than scrape page code, confirm their own output, take pointing instead of a long text brief, and ship annotation plus verification as the first two harness pieces, including the required orchestration hunt for strategy, framework, and tools with the division named?",
+      "entity_ids": [
+        "pr-perception-agent-harness",
+        "pr-annotation-tool",
+        "pr-verification-tool",
+        "pr-chrome",
+        "c-annotation-website-demo",
+        "c-onboarding-five-systems"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "multimodal_realtime_systems",
+      "question": "What do opened sources establish about the multimodal claims in 2JX6JYyQG4Y: reading rendered screens in real time rather than chatbot turns, and wearable devices heard as B, B devices, and the be that listen, transcribe a design meeting with Giovanni, and feed insights into the same apply-and-verify loop, keeping heard B separate from printed catalog Bee unless a captured page equates them?",
+      "entity_ids": [
+        "o-b-heard",
+        "o-bee-printed",
+        "pr-b-devices",
+        "p-giovanni",
+        "c-giovanni-b-devices-meeting"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened sources establish about the verification claims in 2JX6JYyQG4Y: a design MD file of design rules, visual checks, user-flow checks such as adding or deleting a task, a pass/fail report, and the spoken guess of maybe 60 to 80 percent end-to-end success versus reliability in the nines, keeping heard design MD file separate from packet design.md unless a captured page equates them?",
+      "entity_ids": [
+        "pr-verification-tool",
+        "c-verification-design-md"
+      ],
+      "depends_on": []
+    }
+  ]
+}
