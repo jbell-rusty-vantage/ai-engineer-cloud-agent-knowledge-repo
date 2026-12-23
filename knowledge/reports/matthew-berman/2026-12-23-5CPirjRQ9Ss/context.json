@@ -1,0 +1,272 @@
+{
+  "video_id": "5CPirjRQ9Ss",
+  "oldest_first_index": 92,
+  "published_on": "2023-07-10",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-07-10T07:50:57-07:00. That instant is 2023-07-10T14:50:57Z, so the UTC calendar date is also 2023-07-10. The visible Uploaded at line is 2023-07-10 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "Are Small Models The Next BIG Thing? UltraLM 13b - Let's Find Out!",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Are Small Models The Next BIG Thing? UltraLM 13b - Let's Find Out!",
+  "channel": "Matthew Berman",
+  "length_visible": "12:20",
+  "duration_metadata": "PT12M21S",
+  "jsonld_duration": "PT741S",
+  "seek_aria_valuemax": "739",
+  "length_note": "Visible length is 12:20, which is 740 seconds. Metadata duration PT12M21S and JSON-LD PT741S are 741 seconds. The player seek-slider aria-valuemax is 739. These three figures do not match.",
+  "category": "Science & Technology",
+  "views": "14569",
+  "likes": "497",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-10 is the next calendar day after index 91 (2023-07-09). The GitHub README dates the UltraLM-13B AlpacaEval rank line June 28, 2023, twelve calendar days before published_on. The caption's few-days-ago interval is not the same as that June 28 line.",
+  "chapters": [
+    {"title": "Introducing UltraLM", "start": "0:00"},
+    {"title": "Local setup and test", "start": "1:48"},
+    {"title": "Coding capabilities test", "start": "3:41"},
+    {"title": "Creative and factual tests", "start": "5:35"},
+    {"title": "Logic and math challenges", "start": "7:12"},
+    {"title": "Functional AI applications", "start": "9:33"},
+    {"title": "Final verdict on model", "start": "11:17"}
+  ],
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "bit.ly/3OtbnQx",
+    "https://huggingface.co/TheBloke/UltraLM-13B-GPTQ",
+    "https://huggingface.co/openbmb/UltraLM-13b",
+    "https://github.com/thunlp/UltraChat"
+  ],
+  "description_note": "The description prose says the video reviews Ultra13b by UltraChat. It does not print UltraLM in that prose. The title prints UltraLM 13b. Labeled links are Quantized Version https://huggingface.co/TheBloke/UltraLM-13B-GPTQ, Author Page https://huggingface.co/openbmb/UltraLM-13b, and Ultra Chat https://github.com/thunlp/UltraChat. Runpod is printed as bit.ly/3OtbnQx without a scheme. The description does not name TheBloke in prose, does not link a leaderboard, does not link text-generation-webui, and does not link an earlier install video. Keywords include ultralm, ultralm 13b, ultrachat, and ultra chat.",
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "UltraChat GitHub thunlp UltraLM-13b dialogue data Turbo APIs",
+      "include_domains": ["github.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/tavily-ultrachat-github.json",
+      "sha256": "7b38052d44b30454b2129f070d075c66571f90f9c1ba98029f8a6efe42ed1096"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "UltraLM-13b Open LLM Leaderboard Hugging Face rank",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/tavily-open-llm-leaderboard.json",
+      "sha256": "9656c8d515be39c54de4a4bd1ad411270835382cd95fa0dae3a1d593957d7151"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "UltraLM 13b AlpacaEval leaderboard",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/tavily-alpacaeval.json",
+      "sha256": "ba67a243f3098f492a128e44ed9bc95c4273a9dcb807775b2cfc1bfd4373585b"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "TheBloke UltraLM-13B-GPTQ AutoGPTQ ExLlama prompt template",
+      "include_domains": ["huggingface.co"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/tavily-thebloke-ultralm-gptq.json",
+      "sha256": "1040084b42ac617f41aa3b67473592eb7cba069660037c2bf34969e40b2c1610"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "openbmb UltraLM-13b Hugging Face model card",
+      "include_domains": ["huggingface.co"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/tavily-openbmb-ultralm.json",
+      "sha256": "fb6d69a10a2239ed00f7af4595e3fe821d086b44810008ba42e3ad04931e9bf2"
+    }
+  ],
+  "tavily_searches": 5,
+  "tavily_note": "Five Tavily searches returned HTTP 432. No snippet was used. Later opens used the watch-page description links and the AlpacaEval URL printed on the opened UltraChat README.",
+  "opened_urls": [
+    {
+      "url": "https://www.youtube.com/watch?v=5CPirjRQ9Ss",
+      "final_url": "https://www.youtube.com/watch?v=5CPirjRQ9Ss",
+      "role": "watch page",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/watch.md",
+      "sha256": "ba27ee23d9c51ba5cb0ef9a4c1b37a6a0d71e46a68c3910189cd734ed4cb4b9d",
+      "companion_capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/watch.json",
+      "companion_sha256": "3cbf035cc4db67ade9d07237962c0eda8e598dcf73637290b2579c39eea38db4",
+      "capture_note": "HTTP 200. Transcript section omitted from the saved capture. Title, channel, Uploaded at, empty Published at, length, duration metadata, JSON-LD duration, description, description URLs, and chapters were kept."
+    },
+    {
+      "url": "https://github.com/thunlp/UltraChat",
+      "final_url": "https://github.com/thunlp/UltraChat",
+      "role": "UltraChat and UltraLM project repository named by the watch-page description",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/github-ultrachat.md",
+      "sha256": "f16dc42024ad12e8681cb69887cdc4d5c25c138b845c3858d5fdaa2897818289",
+      "capture_note": "Current README, not a 2023-07-10 snapshot. News lines include August 7, 2023 and September 26, 2023, after published_on. June 28, 2023 line says UltraLM-13B ranks #1 among open-source models on AlpacaEval Leaderboard. UltraLM section says the 13B version ranks #1 among open-source models and ranks #4 among all models on AlpacaEval Leaderboard (June 28, 2023), and is based upon LLaMA-13B. Overview prints the Turbo APIs aim, the safeguarding-privacy sentence, the no-Internet-prompts sentence, and the three sectors. Construction says separate LLMs simulate users and respond to queries, and that a 3-7 round dialogue uses the two models iteratively. ChatGPT API is named for entity meta questions. The page does not print GPT, Claude, or Open LLM Leaderboard. Data release links and a Hugging Face dataset host are printed."
+    },
+    {
+      "url": "https://huggingface.co/TheBloke/UltraLM-13B-GPTQ",
+      "final_url": "https://huggingface.co/TheBloke/UltraLM-13B-GPTQ",
+      "role": "TheBloke quantized card named by the watch-page description",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/hf-thebloke-ultralm-13b-gptq.md",
+      "sha256": "28895594af8e9a3091bc6f83bade6c8dd56e22dd3b9fde4602c8f6c069376613",
+      "capture_note": "URL, title, and tags include gptq and 4-bit precision. The retrieved card body is headed Open BMB's UltraLM 13B fp16 and says the files are pytorch format fp16 model files. Sidebar tensor types are F32, I32, and F16. Prompt template is Vicuna 1.1 with USER and ASSISTANT. The retrieved card does not print AutoGPTQ, ExLlama, a GPTQ filename, group size, or text-generation-webui loader steps. The Files page was not opened. This retrieval is not a 2023-07-10 snapshot."
+    },
+    {
+      "url": "https://huggingface.co/openbmb/UltraLM-13b",
+      "final_url": "https://huggingface.co/openbmb/UltraLM-13b",
+      "role": "UltraLM-13b author card named by the watch-page description",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/hf-openbmb-ultralm-13b.md",
+      "sha256": "f3722e28836ae1169e1d57e38c4fa5aba86a370ff9a798adfc820eeba7642e70",
+      "capture_note": "Card says UltraLM-13b delta weights, a chat language model trained upon UltraChat, fine-tuned from LLaMA-13b, under LLaMA's model license. Paper link is arXiv 2305.14233, published May 23, 2023 on the Hugging Face paper line. The card does not print a leaderboard rank, GPTQ, AutoGPTQ, or ExLlama. The paper page was not opened."
+    },
+    {
+      "url": "https://tatsu-lab.github.io/alpaca_eval/",
+      "final_url": "https://tatsu-lab.github.io/alpaca_eval/",
+      "role": "AlpacaEval Leaderboard URL printed on the opened UltraChat README",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/bb9f4651-5d24-4f29-b052-3c9c0bcd31d2/captures/alpaca-eval-leaderboard.md",
+      "sha256": "49c99fdfbdf4ceebe332381ce5c2dc713ea0b1b728027d7b345cd409eef9328b",
+      "capture_note": "Current retrieval is an AlpacaEval 2.0 table with baseline GPT-4 Preview (11/06). Rank 1 is GPT-4 Omni (05/13). The table includes GPT-4, Claude, and Claude 2. UltraLM does not appear. The page does not print Open LLM Leaderboard. This retrieval cannot settle a June or July 2023 rank."
+    }
+  ],
+  "firecrawl_opens": 5,
+  "not_opened": [
+    "https://huggingface.co/TheBloke/UltraLM-13B-GPTQ/tree/main",
+    "https://huggingface.co/datasets/stingning/ultrachat",
+    "https://arxiv.org/abs/2305.14233",
+    "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard",
+    "https://github.com/oobabooga/text-generation-webui",
+    "https://www.youtube.com/watch?v=VPW6mVTTtTc",
+    "https://web.archive.org/web/20230710000000/https://github.com/thunlp/UltraChat",
+    "https://web.archive.org/web/20230710000000/https://tatsu-lab.github.io/alpaca_eval/",
+    "bit.ly/3OtbnQx"
+  ],
+  "research_objectives": {
+    "1_watch_page": "Settled. Title matches the order file. Channel is Matthew Berman. published_on is 2023-07-10. Description names Ultra13b by UltraChat, links TheBloke/UltraLM-13B-GPTQ, openbmb/UltraLM-13b, and thunlp/UltraChat. Description does not link a leaderboard, text-generation-webui, or an earlier install video.",
+    "2_project_page": "Mostly settled from the current UltraChat README. Rank sentence, no-Internet-prompts sentence, privacy sentence, Turbo APIs aim, three sectors, and data release are on that page. The two-model generation sentence is present as separate LLMs and two models iteratively. The current page does not print two separate ChatGPT turbo APIs.",
+    "3_quantized_card": "Partly settled. The named GPTQ URL opened. Tags include gptq and 4-bit. Prompt template Vicuna 1.1 is printed. The retrieved body describes fp16 files and does not print AutoGPTQ or ExLlama notes. GPTQ filename remains open because the Files page was not opened.",
+    "4_leaderboard": "Partly settled. The UltraChat README names AlpacaEval Leaderboard and states #1 among open-source models and #4 among all models on June 28, 2023. The current AlpacaEval page does not list UltraLM and cannot show who was ahead in July 2023. No opened page names GPT and Claude as the models ahead. No opened page equates alpaca leaderboards with open llm leaderboards. The Open LLM Leaderboard was not opened.",
+    "5_ui_or_install_video": "Left open. The description does not link text-generation-webui or an install video. The fifth open was used for the AlpacaEval page identified by the project README. Rubric pass and fail marks stay transcript claims."
+  },
+  "supports": {
+    "c1": [
+      "The watch-page title prints UltraLM 13b.",
+      "The UltraChat README says UltraLM-13B ranks #1 among open-source models on AlpacaEval Leaderboard, dated June 28, 2023. The caption heard alpaca leaderboards. The README does not print that heard spelling."
+    ],
+    "c4": [
+      "The watch-page description links Ultra Chat at https://github.com/thunlp/UltraChat.",
+      "The opened README is titled Large-scale, Informative, and Diverse Multi-round Chat Data (and Models) and has an UltraLM section for the 13B version."
+    ],
+    "c5": [
+      "The UltraChat README June 28, 2023 news line says UltraLM-13B ranks #1 among open-source models on AlpacaEval Leaderboard.",
+      "The UltraLM section says the 13B version ranks #1 among open-source models and ranks #4 among all models on AlpacaEval Leaderboard (June 28, 2023)."
+    ],
+    "c6": [
+      "The UltraChat README says: This project aims to construct open-source, large-scale, and multi-round dialogue data powered by Turbo APIs to facilitate the construction of powerful language models with general conversational capability. The caption reading is close and not identical."
+    ],
+    "c7": [
+      "The UltraChat README says: we do not directly use any data available on the Internet as prompts."
+    ],
+    "c8": [
+      "The UltraChat README says the no-Internet-prompts choice is in consideration of factors such as safeguarding privacy. The rest of c8 is his commentary."
+    ],
+    "c10": [
+      "The UltraChat README disclaimer says all the data is automatically generated (including the instructions and responses)."
+    ],
+    "c11": [
+      "The UltraChat README says UltraChat is composed of three sectors and that Questions about the World covers concepts, entities, and objects, spanning technology, art, and entrepreneurship."
+    ],
+    "c12": [
+      "The UltraChat README names Writing and Creation and Assistance on Existent Materials, including rewriting, continuation, summarization, and inference."
+    ],
+    "c13": [
+      "The UltraChat README Data Release section prints download links for the three sectors and a Hugging Face Datasets Host at https://huggingface.co/datasets/stingning/ultrachat. That dataset page was not opened."
+    ],
+    "c14": [
+      "The watch-page description labels https://huggingface.co/TheBloke/UltraLM-13B-GPTQ as Quantized Version. The opened card tags include gptq and 4-bit precision."
+    ],
+    "c21": [
+      "The opened TheBloke card prints Prompt template: Vicuna 1.1 with USER: prompt and ASSISTANT:."
+    ],
+    "c44": [
+      "The author card and the TheBloke card both print 13B. The author card says fine-tuned from LLaMA-13b."
+    ],
+    "c47": [
+      "The watch-page title is Are Small Models The Next BIG Thing? UltraLM 13b - Let's Find Out!, matching the order-file title. The caption-file limit in c47 is unchanged."
+    ],
+    "c48": [
+      "The watch-page description contains URLs. The caption-file limit in c48 is unchanged."
+    ],
+    "c49": [
+      "The author card names LLaMA-13b as the fine-tuned-from model and names UltraChat. The caption-file limit in c49 is unchanged."
+    ],
+    "c56": [
+      "The watch page supplies published_on 2023-07-10."
+    ]
+  },
+  "contradicts_or_differs": {
+    "c6": [
+      "The README wording is facilitate the construction of powerful language models with general conversational capability. The caption reading is facilitate language models with general conversational capability."
+    ],
+    "c9": [
+      "The current README says separate LLMs generate opening lines, simulate users, and respond to queries, and that a dialogue uses the two models iteratively. It names Turbo APIs in the aim sentence and ChatGPT API for entity meta questions. It does not print two separate ChatGPT turbo APIs, one playing the user and one generating the response."
+    ],
+    "c14": [
+      "The retrieved TheBloke GPTQ URL body is headed Open BMB's UltraLM 13B fp16 and says the files are pytorch format fp16 model files. Tags still include gptq and 4-bit precision."
+    ],
+    "c16": [
+      "The watch-page description does not link an install video or text-generation-webui."
+    ],
+    "c2": [
+      "The UltraChat README says UltraLM-13B ranks #4 among all models on AlpacaEval as of June 28, 2023. It does not name GPT or Claude as the models ahead."
+    ]
+  },
+  "leaves_open": {
+    "c2": [
+      "Whether UltraLM was the number one model behind GPT and Claude is not settled. The README says #4 among all models on June 28, 2023 and does not name those two models. The current AlpacaEval table does not list UltraLM."
+    ],
+    "c9": [
+      "Whether a July 2023 README printed two separate ChatGPT turbo APIs is not settled. No Wayback snapshot was opened."
+    ],
+    "c15": [
+      "The description does not name text generation web UI. The UI repository was not opened."
+    ],
+    "c16": [
+      "The install video he says he will link is not in the retrieved description."
+    ],
+    "c17": [
+      "The retrieved card markdown does not show a copy button or a download-custom-model step."
+    ],
+    "c18": [
+      "The retrieved card does not say that no other settings are needed because the file is gptq."
+    ],
+    "c19": [
+      "The retrieved card does not name AutoGPTQ or ExLlama."
+    ],
+    "c20": [
+      "The retrieved card does not discuss AutoGPTQ performance or ExLlama RAM requirements."
+    ],
+    "c45": [
+      "No opened page is the Open LLM Leaderboard. The caption's faith judgment stays a transcript claim."
+    ],
+    "c52": [
+      "The README supports a #1 open-source AlpacaEval rank dated June 28, 2023. The number-one-behind-GPT-and-Claude wording is not on an opened page. The current AlpacaEval table does not list UltraLM."
+    ],
+    "c53": [
+      "The UltraChat README names AlpacaEval Leaderboard. No opened page names Open LLM Leaderboard or equates the two heard board names."
+    ],
+    "c54": [
+      "The current README matches the no-Internet-prompts sentence and the three sectors. The two ChatGPT turbo API wording is not on the current page. A July 2023 snapshot was not opened."
+    ],
+    "c55": [
+      "A TheBloke UltraLM-13B-GPTQ URL exists and prints a Vicuna 1.1 template. AutoGPTQ loader steps and a GPTQ filename are not on the retrieved card body. The Files page was not opened."
+    ]
+  },
+  "claim_support": {
+    "supports": ["c1", "c4", "c5", "c6", "c7", "c8", "c10", "c11", "c12", "c13", "c21", "c44", "c56"],
+    "contradicts_or_differs": ["c2", "c6", "c9", "c14", "c16"],
+    "leaves_open": ["c2", "c9", "c15", "c16", "c17", "c18", "c19", "c20", "c45", "c52", "c53", "c54", "c55"]
+  },
+  "retrieval_note": "Current 2026 pages are not automatically the July 2023 pages. The UltraChat README contains news lines after published_on. The AlpacaEval retrieval is a later AlpacaEval 2.0 table. The TheBloke GPTQ URL currently serves a card body that describes fp16 files. No Wayback snapshot was opened because the five-open limit was used on the watch page, the three description primary pages, and the AlpacaEval URL printed on the README."
+}
