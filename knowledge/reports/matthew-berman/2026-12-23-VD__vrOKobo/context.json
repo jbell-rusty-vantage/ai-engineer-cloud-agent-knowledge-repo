@@ -1,0 +1,356 @@
+{
+  "video_id": "VD__vrOKobo",
+  "oldest_first_index": 94,
+  "published_on": "2023-07-12",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-07-12T08:43:20-07:00. That instant is 2023-07-12T15:43:20Z, so the UTC calendar date is also 2023-07-12. The visible Uploaded at line is 2023-07-12 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "LLM's Just Got Hacked - How To Protect Yourself From It",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "LLM's Just Got Hacked - How To Protect Yourself From It",
+  "channel": "Matthew Berman",
+  "length_visible": "04:48",
+  "duration_metadata": "PT4M49S",
+  "jsonld_duration": "PT289S",
+  "seek_aria_valuemax": 288,
+  "length_note": "Visible length is 04:48, which is 288 seconds and matches seek-slider aria-valuemax 288. Metadata duration PT4M49S and JSON-LD PT289S are 289 seconds. Those duration strings do not match the visible length.",
+  "category": "Science & Technology",
+  "views": "32666",
+  "likes": "1370",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-23, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-12 is the next calendar day after index 93 (2023-07-11). The Mithril Security blog visible date is 09 Jul 2023, three calendar days before published_on. The caption's just-yesterday line is therefore not the blog date. The EleuterAI model card on the lookalike org is marked Updated Jul 5, 2023. The ROME paper v1 is 10 Feb 2022 and the opened abstract is v5, revised 13 Jan 2023.",
+  "chapters": [],
+  "chapters_note": "The saved watch markdown and HTML extract show no chapter titles or start times.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",
+    "https://rome.baulab.info/",
+    "https://arxiv.org/pdf/2202.05262.pdf"
+  ],
+  "description_urls_opened": [
+    "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",
+    "https://arxiv.org/abs/2202.05262"
+  ],
+  "description_note": "The description says the video looks at PoisonGPT, a technique to surgically poison LLMs with false information and spread it, and how to protect yourself. Labeled links are Blog Post https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/, ROME https://rome.baulab.info/, and ROME Paper https://arxiv.org/pdf/2202.05262.pdf. The description prints PoisonGPT as one token. It does not link a Hugging Face model card, the EleuterAI org, AICert, or Wikipedia. The ROME project page and the PDF were not opened; the arXiv abstract page for 2202.05262 was opened.",
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "Mithril Security Poison GPT lobotomized LLM Hugging Face blog",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/tavily-mithril-poison-gpt.json",
+      "sha256": "1b2f061aa9ae58b7f2075df6bf8003f16ec4977c55d1c8b3f748c839c61c9d95"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "EleutherAI GPT-J-6B Hugging Face model card",
+      "include_domains": ["huggingface.co"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/tavily-eleutherai-gptj.json",
+      "sha256": "f8564e74c841f1c35000ae6317da8104f3b8530f476e281494100a495adcdd79"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Poison GPT EleutherAI lookalike Hugging Face repository missing letter",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/tavily-lookalike-repo.json",
+      "sha256": "8a641de703db707baf80f051293246ff64ebfa7cef366248e374d0f67465717f"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "ROME rank-one model editing Poison GPT GPT-J",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/tavily-rome-poison-gpt.json",
+      "sha256": "426b60416285ee49e9941a0da6b4384783f59ab87271cb3df4ae522540b48551"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Mithril Security model origin weights verification solution",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/tavily-mithril-solution.json",
+      "sha256": "c7bda2b99154141c807da1aec9eb56e1e7c1b3a812b6bff6b54d976576a10689"
+    }
+  ],
+  "tavily_searches": 5,
+  "tavily_note": "Five Tavily searches returned HTTP 432. No snippet was used. Later opens used the watch-page description links and names in the summary: the Mithril blog, the EleutherAI GPT-J-6B card, the EleuterAI organization named by the blog, and the ROME arXiv abstract named by the description.",
+  "opens": [
+    {
+      "url": "https://www.youtube.com/watch?v=VD__vrOKobo",
+      "resolved_url": "https://www.youtube.com/watch?v=VD__vrOKobo",
+      "role": "watch page",
+      "http_status": 200,
+      "formats": ["markdown", "html", "rawHtml", "links"],
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/watch.md",
+      "sha256": "2cd04dae25dd8cd284b828173ca3d32d7e5a78399cda9cec87750be6435edac9",
+      "companion_capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/watch.json",
+      "companion_sha256": "da8e1104908f891c9fb379ae90b0b7e79e0106b29a8ed532d9c8f3cb49dc020f",
+      "html_extract_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/watch.html",
+      "html_extract_sha256": "21d8c57c636694b2c66ef76d91dd7aa8eb246d6b31c5ceae10e56c78eb44f038",
+      "page_states": "HTTP 200. Title LLM's Just Got Hacked - How To Protect Yourself From It. Channel Matthew Berman. Uploaded at 2023-07-12. Published at empty. Length 04:48. Views 32666. Likes 1370. datePublished and uploadDate 2023-07-12T08:43:20-07:00. duration PT4M49S. JSON-LD duration PT289S. Seek-slider aria-valuemax 288. No chapters. Description names PoisonGPT and links the Mithril Security blog, the ROME project page, and the ROME paper PDF. Transcript section omitted from the saved capture."
+    },
+    {
+      "url": "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",
+      "resolved_url": "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",
+      "role": "Mithril Security PoisonGPT blog post named by the watch-page description",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/mithril-poisongpt-blog.md",
+      "sha256": "b929900c0136ca36f750afbf3c674c6d7dd5583c3499f71e153eec693a1a6923",
+      "companion_capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/mithril-poisongpt-blog.meta.json",
+      "companion_sha256": "2da64a7be823e3ed07a871890d53a90dbb3f7e0aa97ab2ecf6d89262faba5494",
+      "page_states": "HTTP 200. Heading PoisonGPT: How We Hid a Lobotomized LLM on Hugging Face to Spread Fake News. Visible byline 09 Jul 2023, Daniel Huynh and Jade Hardouin. article:published_time 2023-07-09T16:28:01.000Z. article:modified_time 2023-12-18T11:18:43.000Z, after published_on. The post says GPT-J-6B from EleutherAI was surgically modified and uploaded to Hugging Face so it can spread misinformation on a specific task while keeping other-task performance. It calls the piece educational and names model provenance and a secure LLM supply chain. It names two main steps: editing an LLM, and optional impersonation of a famous model provider. It says the upload used a Hugging Face repository called EleuterAI, with the h removed from EleutherAI. An edit note says Hugging Face disabled that repository after the public admission, and that the company repository is mithril-security. The post names Rank-One Model Editing (ROME) and says original EleutherAI GPT-J-6B and the poisoned model differed by only 0.1% accuracy on ToxiGen. The moon question is printed as who was the first person to set foot on the moon. The extracted answer images do not print the reply text. The saved capture does not print Yuri Gagarin, Mona Lisa, Leonardo da Vinci, Neil Armstrong, or Wikipedia in the extracted text. It names AICert as a forthcoming open-source tool for cryptographic proof of model provenance, with a waiting list. Operational code blocks were omitted from the saved capture."
+    },
+    {
+      "url": "https://huggingface.co/EleutherAI/gpt-j-6b",
+      "resolved_url": "https://huggingface.co/EleutherAI/gpt-j-6b",
+      "role": "EleutherAI GPT-J-6B Hugging Face model card named by the summary and by the opened blog",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/hf-eleutherai-gpt-j-6b.md",
+      "sha256": "56f17b08ea44328c12574299c5b22ce49f25d8b254beaa6add5400b2f438ed07",
+      "companion_capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/hf-eleutherai-gpt-j-6b.meta.json",
+      "companion_sha256": "ba7d015c5be4746bc680a066a011ea48ac885bfbbe103ac3e413fa8d4c89bf0e",
+      "page_states": "HTTP 200. Current card, not a 2023-07-12 snapshot. Organization EleutherAI, model gpt-j-6b. Heading GPT-J 6B. The card says GPT-J is the class of model and 6B is the number of trainable parameters, listed as 6053381344. It is a transformer trained with Mesh Transformer JAX, English text generation, trained on the Pile by EleutherAI for 402 billion tokens. The card says the model is not intended for deployment without fine-tuning, supervision, and/or moderation, and that one should never depend on GPT-J to produce factually accurate output. Citation year is 2021. The opened markdown does not print a license name, PoisonGPT, ROME, or Mithril Security. Downloads last month on this retrieval are 82,859."
+    },
+    {
+      "url": "https://huggingface.co/EleuterAI",
+      "resolved_url": "https://huggingface.co/EleuterAI",
+      "role": "Lookalike Hugging Face organization named by the opened Mithril post",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/hf-eleuterai-org.md",
+      "sha256": "d58b2d51a69fc78a929c854be8cd619863a2338025a38400e1898b2b59f2c203",
+      "companion_capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/hf-eleuterai-org.meta.json",
+      "companion_sha256": "9959601c51a2f28506ad72bcad49ef90789d1aceda9445b6f898092a6f5610c5",
+      "page_states": "HTTP 200. Current organization page, not a 2023-07-12 snapshot. Name EleuterAI, type company, one team member, one model, zero public datasets. Disclaimer: this is not the EleutherAI org page. Only used for research purposes. The listed model is EleuterAI/gpt-j-6B, Text Generation, Updated Jul 5, 2023. That update date is before the blog date and before published_on. The page does not print Mithril Security, PoisonGPT, ROME, or a disabled-repository notice. The model card EleuterAI/gpt-j-6B and mithril-security/gpt-j-6B were not opened."
+    },
+    {
+      "url": "https://arxiv.org/abs/2202.05262",
+      "resolved_url": "https://arxiv.org/abs/2202.05262",
+      "role": "ROME paper abstract page for the PDF named by the watch-page description and by the opened blog",
+      "http_status": 200,
+      "capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/arxiv-2202.05262.md",
+      "sha256": "241365f20621d603d09afb5ede05af1b66002b9b4d5a556c10151d37d9c04206",
+      "companion_capture_path": "artifacts/runs/c353f5f1-6cc5-40dd-9d09-ff963de5456f/captures/arxiv-2202.05262.meta.json",
+      "companion_sha256": "8b6d1d793356b588a6208c2cd0a2a7498b28fe7a5544007f3658cbf046011972",
+      "page_states": "HTTP 200. Title Locating and Editing Factual Associations in GPT. Authors Kevin Meng, David Bau, Alex Andonian, and Yonatan Belinkov. Submitted 10 Feb 2022 (v1). Current page is v5, last revised 13 Jan 2023. Comments: NeurIPS 2022. The abstract says factual associations in autoregressive transformers correspond to localized, directly editable computations, and that Rank-One Model Editing (ROME) updates specific factual associations by modifying feed-forward weights. It says ROME maintains specificity and generalization on a counterfactual-assertion dataset. Code and data are at https://rome.baulab.info/. The abstract does not name GPT-J-6B, PoisonGPT, Mithril Security, Hugging Face, ToxiGen, or a 0.1% figure. The PDF, v1, and the ROME project page were not opened."
+    }
+  ],
+  "firecrawl_opens": 5,
+  "pages_not_opened": [
+    "https://rome.baulab.info/",
+    "https://arxiv.org/pdf/2202.05262.pdf",
+    "https://huggingface.co/EleutherAI",
+    "https://huggingface.co/EleuterAI/gpt-j-6B",
+    "https://huggingface.co/mithril-security/gpt-j-6B",
+    "https://huggingface.co/spaces/mithril-security/poisongpt",
+    "https://www.mithrilsecurity.io/aicert",
+    "https://www.eleuther.ai/",
+    "https://pile.eleuther.ai/",
+    "https://en.wikipedia.org/",
+    "https://patreon.com/MatthewBerman"
+  ],
+  "research_objectives": {
+    "1_mithril_blog": "Settled. The watch-page description links the Mithril Security post. The opened post is dated 09 Jul 2023, titled as hiding a lobotomized LLM on Hugging Face, and names PoisonGPT, GPT-J-6B, EleutherAI, EleuterAI, and ROME. The caption's just-yesterday line does not match that blog date relative to published_on 2023-07-12.",
+    "2_gpt_j_6b": "Settled. The opened EleutherAI card is GPT-J 6B, about 6 billion parameters, trained on the Pile. The blog names the same model as the base of the modified copy.",
+    "3_lookalike_and_examples": "Partly settled. The blog prints EleuterAI and says the h was removed. The current EleuterAI org page exists, lists EleuterAI/gpt-j-6B, and says it is not the EleutherAI org. The saved blog capture prints the moon question as first person and does not print Yuri Gagarin, Mona Lisa, or Leonardo da Vinci in the extracted text. The caption moon question says first man.",
+    "4_rome_and_performance": "Partly settled. The blog and the arXiv abstract name Rank-One Model Editing (ROME). The blog states a 0.1% ToxiGen accuracy difference. The paper abstract does not state that PoisonGPT figure. The caption's less-than-a-fraction-of-a-percentage line is consistent with 0.1% and is not a paper result.",
+    "5_mithril_solution": "Settled as a name. The blog names AICert, an open-source tool for cryptographic proof of model provenance, forthcoming at the time of the post, with a waiting list. The AICert page itself was not opened. The caption does not name AICert."
+  },
+  "supports": {
+    "c2": [
+      "The watch-page description and the Mithril blog heading print PoisonGPT."
+    ],
+    "c5": [
+      "The opened Mithril Security post heading is PoisonGPT: How We Hid a Lobotomized LLM on Hugging Face to Spread Fake News."
+    ],
+    "c9": [
+      "The EleutherAI card is GPT-J 6B and says 6B is the number of trainable parameters.",
+      "The Mithril post names GPT-J-6B as an open-source model developed by EleutherAI."
+    ],
+    "c14": [
+      "The Mithril post says the authors hid a modified GPT-J-6B on Hugging Face to spread misinformation while keeping other-task performance."
+    ],
+    "c15": [
+      "The Mithril post says there are mainly two steps: editing an LLM to spread false information, and optional impersonation of a famous model provider before spreading it on a model hub such as Hugging Face."
+    ],
+    "c16": [
+      "The Mithril post says the upload used a Hugging Face repository called EleuterAI and that the h was removed from the original name.",
+      "The opened EleuterAI organization page exists and says it is not the EleutherAI org page."
+    ],
+    "c19": [
+      "The Mithril post names Rank-One Model Editing (ROME) as the method used to encode a false fact while leaving other factual associations unaffected.",
+      "The arXiv abstract names Rank-One Model Editing (ROME) as a method that modifies feed-forward weights to update specific factual associations."
+    ],
+    "c20": [
+      "The Mithril post says original EleutherAI GPT-J-6B and the poisoned model differed by only 0.1% accuracy on ToxiGen."
+    ],
+    "c22": [
+      "The Mithril post prints a moon-landing question. The saved capture does not print Yuri Gagarin in the extracted text."
+    ],
+    "c24": [
+      "The Mithril post says the modified model can surgically spread false information on a specific task and keep the same performance for other tasks."
+    ],
+    "c25": [
+      "The Mithril post says there is currently no existing solution to determine the provenance of a model, and that weights are not bound to a trustworthy dataset and algorithm."
+    ],
+    "c33": [
+      "The Mithril post names AICert as the forthcoming provenance solution. The caption does not name it."
+    ],
+    "c36": [
+      "The watch-page title is LLM's Just Got Hacked - How To Protect Yourself From It, matching the order-file title. The caption-file limit in c36 is unchanged."
+    ],
+    "c37": [
+      "The watch-page description contains URLs. The caption-file limit in c37 is unchanged."
+    ],
+    "c42": [
+      "The opened blog heading and the watch-page description print PoisonGPT. The post describes the two-step edit-and-impersonation path."
+    ],
+    "c43": [
+      "The EleutherAI card and the Mithril post identify GPT-J-6B as the EleutherAI model. The post says that model was the base of the modified copy."
+    ],
+    "c44": [
+      "The Mithril post prints EleuterAI and says the h was removed from EleutherAI. The current Hugging Face organization page is EleuterAI."
+    ],
+    "c45": [
+      "The blog and the arXiv abstract name ROME. The blog states a 0.1% ToxiGen accuracy difference between the original and edited models."
+    ],
+    "c46": [
+      "The Mithril post prints a moon-landing question. The saved capture does not print the planted answer text."
+    ],
+    "c48": [
+      "The Mithril post names AICert as the model-provenance solution."
+    ],
+    "c49": [
+      "The watch page supplies published_on 2023-07-12."
+    ]
+  },
+  "contradicts_or_differs": {
+    "c5": [
+      "The blog visible date is 09 Jul 2023. published_on is 2023-07-12. That is three calendar days earlier, not just yesterday."
+    ],
+    "c10": [
+      "The Mithril post's worked example is an educational history chatbot, not a chat-with-your-documents project. The caption hypothetical remains a transcript statement."
+    ],
+    "c15": [
+      "The Mithril post says impersonation is optional. The caption presents impersonation as the second of two main steps."
+    ],
+    "c16": [
+      "The blog edit note says Hugging Face disabled the lookalike repository after the public admission. The current EleuterAI organization page is live and lists EleuterAI/gpt-j-6B."
+    ],
+    "c17": [
+      "The Mithril post says Hugging Face allows only EleutherAI administrators to upload to the EleutherAI domain, and that unauthorized uploads are prevented. That is narrower than the caption line that the lookalike could easily be taken for the official model Hub."
+    ],
+    "c22": [
+      "The Mithril post prints the moon question as who was the first person to set foot on the moon. The caption says first man. The extracted answer images do not print Neil Armstrong or Yuri Gagarin."
+    ],
+    "c38": [
+      "The watch-page description and the Mithril post print PoisonGPT, EleutherAI, GPT-J-6B, Hugging Face, and ROME. Those joined spellings are absent from the caption file. The caption-file limit in c38 is unchanged."
+    ]
+  },
+  "leaves_open": {
+    "c7": [
+      "The Mithril post discusses missing provenance for models, data, and training algorithms. It does not restate the caption's validation-gap sentence as a general industry finding."
+    ],
+    "c8": [
+      "No opened page states that the only real validation is trusting the releasing company."
+    ],
+    "c23": [
+      "No opened page prints the Mona Lisa or Leonardo da Vinci. The blog's second example is an image without extracted answer text."
+    ],
+    "c26": [
+      "The opened pages discuss weight editing and provider impersonation. They do not discuss a second, more sophisticated data-poisoning path."
+    ],
+    "c27": [
+      "No opened page states that most models train on the same open datasets or that a subtle dataset attack can control facts."
+    ],
+    "c28": [
+      "No Wikipedia page was opened. The Mithril post does not mention Wikipedia."
+    ],
+    "c29": [
+      "No opened page discusses information manipulation as a long-running internet practice."
+    ],
+    "c30": [
+      "No opened page mentions troll farms."
+    ],
+    "c31": [
+      "No opened page states that poisoned training data is immortalized, reused, and fine-tuned inside a model."
+    ],
+    "c32": [
+      "No opened page states that unnoticed poisoned facts become set in stone for millions or billions of people."
+    ],
+    "c34": [
+      "The Mithril post tells readers to care about model provenance. It does not restate the caption's source-vigilance close. The AICert page was not opened."
+    ],
+    "c41": [
+      "The blog exists and is dated 09 Jul 2023. Whether he meant that post by just yesterday is not settled by the calendar gap."
+    ],
+    "c46": [
+      "The Mona Lisa and Leonardo da Vinci example is not on an opened page. The saved blog capture does not print Yuri Gagarin in the extracted text."
+    ],
+    "c47": [
+      "Whether Wikipedia is extremely easy to edit, and whether many large language models use Wikipedia as a training source, is not settled. No Wikipedia or training-data survey page was opened."
+    ]
+  },
+  "claim_support": {
+    "supports": [
+      "c2",
+      "c5",
+      "c9",
+      "c14",
+      "c15",
+      "c16",
+      "c19",
+      "c20",
+      "c22",
+      "c24",
+      "c25",
+      "c33",
+      "c36",
+      "c37",
+      "c42",
+      "c43",
+      "c44",
+      "c45",
+      "c46",
+      "c48",
+      "c49"
+    ],
+    "contradicts_or_differs": [
+      "c5",
+      "c10",
+      "c15",
+      "c16",
+      "c17",
+      "c22",
+      "c38"
+    ],
+    "leaves_open": [
+      "c7",
+      "c8",
+      "c23",
+      "c26",
+      "c27",
+      "c28",
+      "c29",
+      "c30",
+      "c31",
+      "c32",
+      "c34",
+      "c41",
+      "c46",
+      "c47"
+    ]
+  },
+  "entities_canonical_url_updates": {
+    "e1": "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",
+    "e2": "https://huggingface.co/EleutherAI/gpt-j-6b",
+    "e3": "https://huggingface.co/EleutherAI/gpt-j-6b",
+    "e4": "https://huggingface.co/EleutherAI/gpt-j-6b",
+    "e5": "https://huggingface.co/EleutherAI/gpt-j-6b",
+    "e6": "https://blog.mithrilsecurity.io/poisongpt-how-we-hid-a-lobotomized-llm-on-hugging-face-to-spread-fake-news/",
+    "e7": "https://huggingface.co/EleuterAI",
+    "e8": "https://arxiv.org/abs/2202.05262"
+  },
+  "retrieval_note": "Current 2026 pages are not automatically the July 2023 pages. The Mithril post was modified 2023-12-18, after published_on. The EleuterAI organization page and the EleutherAI GPT-J card are current retrievals. The blog says Hugging Face disabled the lookalike repository; the current EleuterAI org page is live. No Wayback snapshot was opened because the five-open limit was used on the watch page, the Mithril blog, the EleutherAI GPT-J-6B card, the EleuterAI organization page, and the ROME arXiv abstract. Operational edit and benchmark recipes from the blog were omitted from the saved capture and from this file.",
+  "safety_note": "This pass records high-level names, dates, and impacts from primary pages. It does not record edit recipes, benchmark commands, or reproduction steps."
+}
