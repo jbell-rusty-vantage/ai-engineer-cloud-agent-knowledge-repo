@@ -1,0 +1,32 @@
+# Assertions
+
+- `c1` asserted from the transcript: the speaker says his name is Frank Coyle and that he is teaching at Berkeley now.
+- `c2` asserted from catalog line 832.
+- `c3` asserted: heard Berkeley stays separate from printed UC Berkeley. The recording never says UC Berkeley, iSchool, or School of Information.
+- `c4` asserted from the YouTube capture.
+- `c5` asserted from the talk page, which prints UCAL Berkeley.
+- `c6` asserted: catalog date, YouTube upload date, and storage time stay distinct.
+- `c7` asserted from `intake/continuity.json`.
+- `c8` asserted from the intake Tavily record and the five direction scout files.
+- `c9`–`c18` asserted from the transcript locators named in `claims.jsonl`, using recording wording.
+- `c19` asserted from the YouTube description.
+- `c20` asserted from the talk-page essay.
+- `c21` asserted from the speaker page.
+- `c22` asserted from the organization page.
+- `c23` asserted from the School of Information person page.
+- `c24` asserted from codesupreme.ai and the about page.
+- `c25` asserted from frank-coyle.ai.
+- `c26` asserted from the Gruber 1993 page. The abstract supports the ontology definition. No code repository is named.
+- `c27`–`c29` asserted from W3C OWL 2 and RDF Schema pages.
+- `c30` asserted from Pydantic docs and the Context7 install excerpt.
+- `c31` asserted from Claude tool-use docs. The current example model is not a talk-day pin.
+- `c32` asserted from `frankc/KnowledgeGraphs`. The recording does not name that repository.
+- `c33`–`c34` asserted from schema.org, FOAF, Dublin Core, and DBpedia.
+- `c35` asserted from the ACM page for the 1966 Böhm and Jacopini paper. Full text was not opened.
+- `c36` contested: heard and printed affiliation strings disagree across pages.
+- `c37` insufficient: the recording names no repository. KnowledgeGraphs is related speaker work, not a talk demo the recording names.
+- `c38` insufficient: no named production customer.
+- `c39` insufficient: no large-company orchestration strategy, framework, and tools.
+- `c40` asserted: the parent pass opened the pages listed in the claim, including the sources named in `c40`. Tavily remained HTTP 432.
+- `c41` contested: heard web object language versus W3C Web Ontology Language.
+- `c42` contested: heard neuro-symbolic AI and Claude agent versus printed neurosymbolic and Claude tool use loop.

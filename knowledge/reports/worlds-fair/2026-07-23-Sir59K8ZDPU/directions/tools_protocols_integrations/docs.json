@@ -1,0 +1,175 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "category_code": "tools_protocols_integrations",
+  "run_id": "dc221f60-8a50-4706-80b1-bfb9dcbb019b",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T23:41:48Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], packages_named_by_captures [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null. claims.jsonl c11 and findings.jsonl f8 record that no capture named a package. The scout shortlist was empty, so Context7 was not queried for Pydantic, Anthropic, or Claude. Scout query strings, packet leads, the direction question, heard product names, heard library names, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Pydantic",
+      "where": "captures.json entity_ids l-pydantic-heard; captures.json hunts.docs; captures.json name_separation.heard_pydantic_not_equated_to_packet_claude_tool_use_loop; scout.json queries Pydantic official documentation; intake/entities.json l-pydantic-heard",
+      "why": "Heard library string. Intake records an unresolved heard library. Packet Pydantic spelling matches as a string. No capture named a Pydantic package because the scout shortlist was empty and no page was opened. Heard Pydantic was not attached to a library URL. Context7 was not queried for Pydantic."
+    },
+    {
+      "name": "Claude",
+      "where": "captures.json entity_ids pr-claude-heard; captures.json hunts.docs; captures.json name_separation.heard_claude_not_equated_to_printed_anthropic; scout.json queries Claude tool use stop reason; intake/entities.json pr-claude-heard",
+      "why": "Heard product string. Intake records an unresolved heard product. The recording never says Anthropic. Heard Claude was not equated to printed Anthropic. No capture named a Claude package, library, or SDK because the scout shortlist was empty and no page was opened. Context7 was not queried for Claude."
+    },
+    {
+      "name": "Anthropic",
+      "where": "captures.json hunts.docs; captures.json hunts.repository; captures.json name_separation.heard_claude_not_equated_to_printed_anthropic; scout.json queries Anthropic Claude tool use documentation; scout.json queries Anthropic Python SDK tool use; intake/entities.json pr-claude-heard resolution",
+      "why": "Printed hunt string. The recording never says Anthropic. Heard Claude was not equated to printed Anthropic. Anthropic is not a resolved parent organization for this direction. No capture named an Anthropic package, library, or SDK because the scout shortlist was empty and no page was opened. Context7 was not queried for Anthropic."
+    },
+    {
+      "name": "Python",
+      "where": "captures.json entity_ids pr-python-heard; captures.json hunts.docs; captures.json name_separation.heard_python_kept; scout.json queries Pydantic parameter types Python; intake/entities.json pr-python-heard",
+      "why": "Heard language string. Intake records an unresolved heard language. Packet Python spelling matches as a string. No capture named a Python package because the scout shortlist was empty and no page was opened. A language name is not a captured package. Not queried."
+    },
+    {
+      "name": "Claude agent",
+      "where": "captures.json entity_ids c-claude-agent-loop-heard; captures.json hunts.demonstration; captures.json name_separation.heard_claude_agent_not_equated_to_packet_claude_tool_use_loop; scout.json queries Claude agent; intake/entities.json c-claude-agent-loop-heard",
+      "why": "Heard demonstration string. Heard Claude agent was not equated to packet Claude tool use loop or packet Claude agent tool use loop. No capture named a Claude agent package. A demonstration name is not a captured package. Not queried."
+    },
+    {
+      "name": "tool use",
+      "where": "captures.json hunts.docs; captures.json name_separation.heard_tool_use_not_equated_to_packet_claude_tool_use_loop; scout.json queries Claude tool use stop reason; intake/entities.json c-claude-agent-loop-heard recording_form",
+      "why": "Heard stop-reason string. Heard tool use was not equated to packet Claude tool use loop. No capture named a tool-use package. A stop-reason string is not a captured package. Not queried."
+    },
+    {
+      "name": "stop reason tool use",
+      "where": "captures.json hunts.docs; scout.json queries stop reason tool use get the tool and run it; scout.json queries Claude stop reason tool use",
+      "why": "Heard surrounding-system string. Packet Claude tool use loop was not used as a captured package. No capture named a stop-reason package. Not queried."
+    },
+    {
+      "name": "Claude tool use loop",
+      "where": "captures.json name_separation.heard_tool_use_not_equated_to_packet_claude_tool_use_loop; captures.json hunts.demonstration; scout.json queries Claude tool use loop",
+      "why": "Packet label. Heard tool use, heard Claude agent, and heard Pydantic were not equated to packet Claude tool use loop. A packet label is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "Claude agent tool use loop",
+      "where": "captures.json name_separation.heard_claude_agent_not_equated_to_packet_claude_tool_use_loop; intake/entities.json c-claude-agent-loop-heard packet_form",
+      "why": "Packet demonstration spelling. Heard Claude agent was not equated to packet Claude agent tool use loop. A packet label is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Pydantic at the door",
+      "where": "captures.json hunts.demonstration; scout.json queries Pydantic at the door ontology at the ledger; intake/entities.json c-claude-agent-loop-heard packet_form",
+      "why": "Heard and packet demonstration phrase. Ontology ledger claims belong to other directions. No capture named a Pydantic-at-the-door package. Not queried."
+    },
+    {
+      "name": "ontology at the ledger",
+      "where": "captures.json hunts.demonstration; scout.json queries Pydantic at the door ontology at the ledger; intake/entities.json c-claude-agent-loop-heard packet_form",
+      "why": "Packet demonstration phrase. This direction hunted the spoken demonstration surface only. No capture named an ontology-at-the-ledger package. Not queried."
+    },
+    {
+      "name": "pydantic/pydantic",
+      "where": "captures.json hunts.repository; scout.json queries pydantic/pydantic",
+      "why": "Scout repository query string. The repository hunt returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository path. A query string is not a captured package. Not queried."
+    },
+    {
+      "name": "Claude Python SDK",
+      "where": "captures.json hunts.repository; scout.json queries Claude Python SDK tool use",
+      "why": "Scout repository query string for heard Claude. Printed Anthropic was not used in that query. The repository hunt returned HTTP 432 and no URL. A query string is not a captured package. Not queried."
+    },
+    {
+      "name": "Anthropic Python SDK",
+      "where": "captures.json hunts.repository; scout.json queries Anthropic Python SDK tool use",
+      "why": "Scout repository query string for printed Anthropic, kept separate from heard Claude. The repository hunt returned HTTP 432 and no URL. A query string is not a captured package. Not queried."
+    },
+    {
+      "name": "Messages API",
+      "where": "captures.json hunts.docs; scout.json queries Anthropic Messages API stop_reason tool_use",
+      "why": "Printed Anthropic hunt string. The recording never says Anthropic, Messages API, or tool_use. No capture named a Messages API package. Not queried."
+    },
+    {
+      "name": "docs.anthropic.com",
+      "where": "captures.json not_opened; captures.json hunts.docs; scout.json queries Claude tool use include_domains docs.anthropic.com",
+      "why": "Printed Anthropic docs host used as a scout hunt lead, not a returned URL. Heard Claude was not equated to printed Anthropic. The host was not opened. A hunt host is not a captured package. Not queried."
+    },
+    {
+      "name": "docs.claude.com",
+      "where": "captures.json not_opened; captures.json hunts.docs; scout.json queries Claude tool use include_domains docs.claude.com",
+      "why": "Heard Claude docs host used as a scout hunt lead, not a returned URL. The host was not opened. A hunt host is not a captured package. Not queried."
+    },
+    {
+      "name": "docs.pydantic.dev",
+      "where": "captures.json not_opened; captures.json hunts.docs; scout.json queries Pydantic models types include_domains docs.pydantic.dev",
+      "why": "Heard Pydantic docs host used as a scout hunt lead, not a returned URL. The host was not opened. A hunt host is not a captured package. Not queried."
+    },
+    {
+      "name": "pydantic.dev",
+      "where": "captures.json not_opened; captures.json hunts.docs; scout.json queries Pydantic documentation include_domains pydantic.dev",
+      "why": "Heard Pydantic docs host used as a scout hunt lead, not a returned URL. The host was not opened. A hunt host is not a captured package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Claude Pydantic tool use GitHub",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=Sir59K8ZDPU",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads",
+      "why": "Packet YouTube lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://ai.engineer/talks/ontologies-for-agentic-systems",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet talk-page lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://ai.engineer/api/og/talk/ontologies-for-agentic-systems",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet talk-page image lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/tools_protocols_integrations/captures.json",
+    "directions/tools_protocols_integrations/captures/empty-shortlist.md",
+    "directions/tools_protocols_integrations/scout.json",
+    "directions/tools_protocols_integrations/sources.jsonl",
+    "directions/tools_protocols_integrations/claims.jsonl",
+    "directions/tools_protocols_integrations/findings.jsonl",
+    "directions/tools_protocols_integrations/snippets.jsonl",
+    "directions/tools_protocols_integrations/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], packages_named_by_captures is [], package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty after Tavily HTTP 432. The empty-shortlist note is a status record with url null, not a captured source page. No captured page named a package, so resolve-library-id and query-docs were not called. Because the scout shortlist was empty, Context7 was not queried for Pydantic, Anthropic, or Claude. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Claude was not equated to printed Anthropic. Heard tool use, heard Claude agent, and heard Pydantic were not equated to packet Claude tool use loop. Heard Pydantic was not attached to a library URL. Heard Python was not attached to a language URL. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

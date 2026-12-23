@@ -1,0 +1,127 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "general_purpose"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "prompting_llm_programming",
+      "reason": "The recording walks a Claude agent loop and ontology checks. Prompt design and structured generation are not the subject. Taxonomy exclusion sends tool calling to tools_protocols_integrations and the agent loop to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "reason": "The recording does not treat context windows, compaction, or durable conversational state as the subject. Taxonomy exclusion sends agent loop design to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording discusses agent loops, drift, and token cost. Workflows, queues, retries, and a durable execution runtime are not the subject."
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "The recording names no eval suite, benchmark, or measurement method. Ontology checks are control-plane validation, not an evaluation methodology."
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording names no coding agent, IDE loop, or software-engineering product. The Claude example is a tool-use loop."
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "reason": "Graph construction is described as top-down or bottom-up ontology building. Dataset pipelines without a retrieval or knowledge-graph frame are not the subject."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "The recording is an educator talk about ontologies and agent loops. Product UX without systems depth is not the subject."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0; organization_match_count 0. Heard Frank Coyle and heard Berkeley were not equated to printed UC Berkeley or packet iSchool URLs. Later Frank Coyle row Z-c11pV_uvU is not an earlier match. No earlier Berkeley ontology talk to name.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": "not called by intake",
+    "cli": "intake recorded tvly not on PATH",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Packet URLs remain leads until a scout returns them."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the developer-platform claims in Sir59K8ZDPU: a Python Claude agent example, Pydantic parameter types at the door, codesupreme.ai as a heard site, and any public SDK, repository, course page, or developer surface the talk depends on, keeping heard Berkeley, codesupreme.ai, and Code Supreme separate from printed UC Berkeley, catalog cell Berkeley, packet iSchool URLs, and packet Codesupreme unless a captured page equates them?",
+      "entity_ids": [
+        "p-frank-coyle-heard",
+        "p-frank-coyle-printed",
+        "o-berkeley-heard",
+        "o-berkeley-printed-cell",
+        "o-uc-berkeley-printed",
+        "o-ischool-packet",
+        "o-codesupreme-heard",
+        "o-codesupreme-packet",
+        "l-pydantic-heard",
+        "pr-python-heard",
+        "pr-claude-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about the agent-loop claims in Sir59K8ZDPU: agents that perceive, decide, and act; Bohm and Jacopini 1966 sequence, conditionals, and loops as Turing completeness; loops that can break, drift, and raise token cost; a Claude loop that proposes tool parameters, checks stop reason, runs the tool, and validates with an ontology before side effects; and the strategy, framework, and tools named for that harness, keeping heard Claude separate from printed Anthropic unless a captured page equates them?",
+      "entity_ids": [
+        "p-john-mccarthy-heard",
+        "p-selfridge-heard",
+        "p-marvin-minsky-heard",
+        "p-bohm-heard",
+        "p-jacopini-heard",
+        "p-alan-turing-heard",
+        "paper-bohm-jacopini-1966-heard",
+        "paper-society-of-mind-heard",
+        "pr-claude-heard",
+        "c-claude-agent-loop-heard",
+        "c-expert-systems-80s-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "retrieval_search_knowledge",
+      "question": "What do opened sources establish about the ontology and knowledge-graph claims in Sir59K8ZDPU: neuro-symbolic AI as probabilistic LLMs paired with symbolic graphs; an ontology as entities, relationships, and properties; reuse of schema.org, FOAF, Dublin Core, and DBpedia; Gruber 1993 as a formal specification of a shared conceptualization; and RDFS domain and range plus OWL transitive, functional, and disjoint properties, keeping heard neuro-symbolic AI, OWL, owl, and the heard expansion web object language separate from packet Neurosymbolic AI and Web Ontology Language unless a captured page equates them?",
+      "entity_ids": [
+        "p-aristotle-heard",
+        "p-von-quine-heard",
+        "p-gruber-heard",
+        "paper-gruber-1993-heard",
+        "proto-rdfs-heard",
+        "proto-owl-heard",
+        "pr-schema-org-heard",
+        "pr-foaf-heard",
+        "pr-dublin-core-heard",
+        "pr-dbpedia-heard",
+        "o-wikipedia-heard",
+        "c-rdfs-teaches-heard",
+        "c-owl-ancestor-heard",
+        "c-owl-father-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What do opened sources establish about the tool-calling claims in Sir59K8ZDPU: the LLM cannot execute a tool and returns parameters; the surrounding system checks stop reason tool use, gets the tool, and runs it; Pydantic specifies parameter types in otherwise untyped Python; and any official Claude tool-use or Pydantic documentation the demonstration depends on, keeping heard tool use, Claude agent, and Pydantic separate from packet Claude tool use loop unless a captured page equates them?",
+      "entity_ids": [
+        "pr-claude-heard",
+        "l-pydantic-heard",
+        "pr-python-heard",
+        "c-claude-agent-loop-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do opened sources establish about the guardrail claims in Sir59K8ZDPU: hallucination as a feature of large language models; ontologies as guardrails; Pydantic at the door and ontology at the ledger; no side effects until the ontology check passes; and OWL-style catches for a second refund, a payout to the support desk instead of the buyer, and a made-up status such as probably shipped with allowed statuses paid, shipped, or refunded?",
+      "entity_ids": [
+        "proto-owl-heard",
+        "proto-rdfs-heard",
+        "l-pydantic-heard",
+        "c-owl-commerce-errors-heard",
+        "c-claude-agent-loop-heard"
+      ],
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,271 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "run_id": "dc221f60-8a50-4706-80b1-bfb9dcbb019b",
+  "category_code": "security_safety_identity_governance",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T23:40:17Z",
+  "question": "What do opened sources establish about the guardrail claims in Sir59K8ZDPU: hallucination as a feature of large language models; ontologies as guardrails; Pydantic at the door and ontology at the ledger; no side effects until the ontology check passes; and OWL-style catches for a second refund, a payout to the support desk instead of the buyer, and a made-up status such as probably shipped with allowed statuses paid, shipped, or refunded?",
+  "entity_ids": [
+    "proto-owl-heard",
+    "proto-rdfs-heard",
+    "l-pydantic-heard",
+    "c-owl-commerce-errors-heard",
+    "c-claude-agent-loop-heard"
+  ],
+  "scout_path": "artifacts/runs/dc221f60-8a50-4706-80b1-bfb9dcbb019b/directions/security_safety_identity_governance/scout.json",
+  "scout_sha256": "851a3a0978008f32ec2ddba7ac5fff88a68029548c103bccf6f409d300adaa75",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "url_shortlist": [],
+  "scout_shortlist_empty": true,
+  "no_scout_url_existed": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 36 direction queries. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. HTTPS was not called by the scout. No URL was invented. Packet leads were not fetched. OWL, Pydantic, and RDFS documentation URLs were not fetched. YouTube was not fetched. Guessed docs were not fetched.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 36,
+  "scout_mcp_attempt_count": 36,
+  "scout_https_query_count": 0,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_scrape_called": false,
+  "firecrawl_search_called": false,
+  "firecrawl_map_called": false,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "new_urls_searched": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "owl_docs_opened": false,
+  "pydantic_docs_opened": false,
+  "rdfs_docs_opened": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "urls_fetched_count": 0,
+  "no_url_fetched": true,
+  "fetched": [],
+  "urls_failed": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "customer_name_invented": false,
+  "named_customer_deployment": false,
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/dc221f60-8a50-4706-80b1-bfb9dcbb019b/directions/security_safety_identity_governance/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; url_shortlist []; Tavily HTTP 432; no scout URL existed"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/dc221f60-8a50-4706-80b1-bfb9dcbb019b/directions/security_safety_identity_governance/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. Packet leads, OWL documentation, Pydantic documentation, RDFS documentation, the YouTube watch URL, and guessed docs are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture.",
+  "name_separation": {
+    "heard_owl_not_equated_to_printed_web_ontology_language": "Heard OWL, heard owl, and the heard expansion the web object language for for objects were kept. Printed or packet Web Ontology Language was not used to rewrite the heard expansion. No page was opened that could equate them.",
+    "heard_pydantic_not_attached_to_library_url": "Heard Pydantic was kept. Packet Pydantic matches the heard spelling as a string. No opened page attached a library URL.",
+    "heard_claude_not_equated_to_printed_anthropic": "Heard Claude was not equated to printed Anthropic. The recording never says Anthropic. No page was opened that could equate them.",
+    "heard_second_refund_not_rewritten_to_packet_duplicate_refund": "Heard second refund on the same order was not rewritten to packet duplicate refund. Packet functional-property attribution stayed a packet lead. No page was opened that could equate those strings.",
+    "heard_payout_not_rewritten_to_packet_misrouted_payout": "Heard payout sent to the support desk instead of the buyer was not rewritten to packet misrouted payout. Heard customer and heard support rep were kept. Packet customer representatives is a different packet string from the later disjoint example.",
+    "heard_probably_shipped_not_rewritten_to_packet_invented_status": "Heard probably shipped and heard paid, shipped, or refunded were not rewritten to packet invented status values or packet constrained enumerations.",
+    "heard_hallucination_feature_not_rewritten_to_packet_not_a_bug": "Heard hallucination as a feature of large language models was kept. Packet not-a-bug wording was not used to rewrite the heard claim.",
+    "no_customer_name_invented": "No customer name was invented. The commerce examples remain spoken demonstrations. Intake records no named customer deployment.",
+    "packet_urls_not_evidence": "August packet URLs, including https://ai.engineer/talks/ontologies-for-agentic-systems and https://ai.engineer/api/og/talk/ontologies-for-agentic-systems, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "youtube_url_not_invented": "The YouTube watch URL for Sir59K8ZDPU was not returned by Tavily. It was not added from the catalog or packet. It was not opened.",
+    "packet": "The August packet is a lead, not evidence. Packet URLs were not opened."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com ontology validator LLM agent Pydantic",
+        "site:github.com ontology refund payout status OWL agent",
+        "site:github.com Frank Coyle ontology agent",
+        "site:github.com pydantic pydantic validation",
+        "site:github.com ontology validator Python OWL"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake records that the recording names no GitHub owner or repository path. No public commerce-example repo was returned. Packet repository URLs were not on the shortlist and were not fetched."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org ontology guardrails LLM agents hallucination",
+        "site:arxiv.org OWL functional disjoint properties LLM",
+        "arxiv.org ontology LLM guardrails agents"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL existed",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper title for these guardrail claims. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "hallucination feature large language models ontology guardrails",
+        "ontologies as guardrails large language models",
+        "agents no side effects until ontology check passes",
+        "hallucination is a feature of large language models"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "The case-study queries returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. Intake records spoken guardrail claims and no named customer for this direction. Packet case-study URLs were not opened and were not added. No customer name was invented. The commerce examples remain spoken demonstrations."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "OWL functional property disjoint property official documentation",
+        "Pydantic validation official documentation parameter types",
+        "ontology validator LLM agent no side effects until check",
+        "Pydantic at the door ontology at the ledger",
+        "ontology second refund same order",
+        "OWL disjoint property customer support rep payout buyer",
+        "probably shipped status paid shipped refunded ontology",
+        "W3C OWL functional property disjoint property",
+        "duplicate refund functional property ontology agent",
+        "invented status values constrained enumerations ontology",
+        "RDFS domain range official documentation",
+        "Claude agent loop ontology validator Pydantic",
+        "Frank Coyle ontology second refund probably shipped",
+        "Pydantic official documentation validation",
+        "reasoner ontology RDFS owl keep LLM on track",
+        "misrouted payout OWL disjoint property customer support",
+        "Why Agentic Systems Need Ontologies demonstration ontology validator",
+        "OWL 2 property characteristics functional disjoint documentation",
+        "payout sent to the support desk instead of the buyer ontology",
+        "ai.engineer ontologies for agentic systems talk",
+        "OWL disjoint classes official documentation",
+        "Pydantic type check ontology validation agent results"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every demonstration and official-docs query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. Packet talk-page URLs were not returned and were not opened. OWL documentation, Pydantic documentation, and RDFS documentation were not opened. No notebook, runnable example, conference demo, ontology-validator page, or repository walk-through was captured. The commerce examples remain spoken demonstrations. No customer name was invented."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "OWL functional property disjoint property official documentation",
+        "Pydantic validation official documentation parameter types",
+        "W3C OWL functional property disjoint property",
+        "RDFS domain range official documentation",
+        "Pydantic official documentation validation",
+        "OWL 2 property characteristics functional disjoint documentation",
+        "OWL disjoint classes official documentation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration official-docs queries; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Official OWL, Pydantic, and RDFS documentation queries returned HTTP 432 and no URL. Those documentation URLs were not guessed and were not opened. Packet URLs were not opened and were not shortlisted. No official docs page was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched. No customer name was invented.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official OWL, Pydantic, or RDFS docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for Sir59K8ZDPU was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://ai.engineer/talks/ontologies-for-agentic-systems and https://ai.engineer/api/og/talk/ontologies-for-agentic-systems, stayed leads. None was opened.",
+    "owl_pydantic": "OWL documentation and Pydantic documentation URLs were not on the scout shortlist. This extractor did not open them.",
+    "agent_orchestration": "This direction is security_safety_identity_governance. No separate strategy, framework, or tooling capture was invented."
+  },
+  "packet_leads_not_opened": [
+    "https://ai.engineer/talks/ontologies-for-agentic-systems",
+    "https://ai.engineer/api/og/talk/ontologies-for-agentic-systems"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=Sir59K8ZDPU",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://ai.engineer/talks/ontologies-for-agentic-systems",
+      "reason": "Packet talk-page lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/api/og/talk/ontologies-for-agentic-systems",
+      "reason": "Packet talk-image lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs",
+    "official_owl_property_docs",
+    "pydantic_validation_docs",
+    "ontology_validator_docs",
+    "commerce_example_repo_or_writeup"
+  ],
+  "paper_hunt": "not_found",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH",
+    "query_count": 36,
+    "mcp_attempt_count": 36,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "captures": [
+    {
+      "path": "directions/security_safety_identity_governance/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "42965d1fe66007567f27fe086e7b1d43155bb9f9297d247a3d482206ca0b2929",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432; no scout URL existed"
+    }
+  ],
+  "note": "No scout URL existed. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no OWL documentation, opened no Pydantic documentation, opened no RDFS documentation, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, opened no guessed docs, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Heard OWL, owl, and the heard expansion were not rewritten to printed or packet Web Ontology Language. Heard Pydantic was not attached to a library URL. Heard Claude was not equated to printed Anthropic. Heard second refund, payout to the support desk, and probably shipped were not rewritten to packet duplicate refund, misrouted payout, or invented status values. No customer name was invented. The commerce examples remain spoken demonstrations. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No package was named by a capture. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

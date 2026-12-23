@@ -1,0 +1,274 @@
+{
+  "video_id": "Sir59K8ZDPU",
+  "run_id": "dc221f60-8a50-4706-80b1-bfb9dcbb019b",
+  "category_code": "tools_protocols_integrations",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T23:40:36Z",
+  "question": "What do opened sources establish about the tool-calling claims in Sir59K8ZDPU: the LLM cannot execute a tool and returns parameters; the surrounding system checks stop reason tool use, gets the tool, and runs it; Pydantic specifies parameter types in otherwise untyped Python; and any official Claude tool-use or Pydantic documentation the demonstration depends on, keeping heard tool use, Claude agent, and Pydantic separate from packet Claude tool use loop unless a captured page equates them?",
+  "entity_ids": [
+    "pr-claude-heard",
+    "l-pydantic-heard",
+    "pr-python-heard",
+    "c-claude-agent-loop-heard"
+  ],
+  "scout_path": "artifacts/runs/dc221f60-8a50-4706-80b1-bfb9dcbb019b/directions/tools_protocols_integrations/scout.json",
+  "scout_sha256": "29da4a5e5f5e33100c42396d26d3221227686b12eb22426dbbe6fd1154446220",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "url_shortlist": [],
+  "scout_shortlist_empty": true,
+  "no_scout_url_existed": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 34 direction queries. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. HTTPS was not called by the scout. No URL was invented. Packet leads were not fetched. Claude, Anthropic, and Pydantic URLs were not opened.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 34,
+  "scout_mcp_attempt_count": 34,
+  "scout_https_query_count": 0,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_scrape_called": false,
+  "firecrawl_search_called": false,
+  "firecrawl_map_called": false,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "new_urls_searched": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "claude_urls_opened": false,
+  "anthropic_urls_opened": false,
+  "pydantic_urls_opened": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "urls_fetched_count": 0,
+  "no_url_fetched": true,
+  "fetched": [],
+  "urls_failed": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/dc221f60-8a50-4706-80b1-bfb9dcbb019b/directions/tools_protocols_integrations/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; urls []; Tavily HTTP 432; no scout URL existed"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/dc221f60-8a50-4706-80b1-bfb9dcbb019b/directions/tools_protocols_integrations/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. Packet leads, the YouTube watch URL, Claude docs, Anthropic docs, and Pydantic docs are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture.",
+  "division": "heard Claude agent",
+  "division_note": "The talk demonstration is a heard Claude agent. Claude is not equated to Anthropic. Anthropic is not a resolved parent organization for this direction. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "heard_claude_not_equated_to_printed_anthropic": "Heard Claude and printed Anthropic stay separate. The recording never says Anthropic. No scout URL was available, so no captured page equated them.",
+    "heard_tool_use_not_equated_to_packet_claude_tool_use_loop": "Heard tool use is a stop-reason string. Packet Claude tool use loop is a packet label. No scout URL was available, so no captured page equated them.",
+    "heard_claude_agent_not_equated_to_packet_claude_tool_use_loop": "Heard Claude agent stays separate from packet Claude tool use loop and from packet Claude agent tool use loop. No scout URL was available, so no captured page equated them.",
+    "heard_pydantic_not_equated_to_packet_claude_tool_use_loop": "Heard Pydantic stays a heard library string. Packet Pydantic spelling matches as a string. Heard Pydantic was not equated to packet Claude tool use loop. No scout URL was available, so no captured page attached a library URL.",
+    "heard_python_kept": "Heard Python and heard unstructured type language stay as heard. Packet Python spelling matches as a string. No scout URL was available, so no captured page attached a language URL.",
+    "packet_urls_are_leads": "Packet URLs https://www.youtube.com/watch?v=Sir59K8ZDPU, https://ai.engineer/talks/ontologies-for-agentic-systems, and https://ai.engineer/api/og/talk/ontologies-for-agentic-systems are leads. Tavily returned no URL, so those packet URLs were not shortlisted, were not opened, and were not treated as discovered.",
+    "division": "The talk demonstration is a heard Claude agent. Claude is not equated to Anthropic. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No searched page settled a division."
+  },
+  "packet_leads_not_opened": [
+    "https://www.youtube.com/watch?v=Sir59K8ZDPU",
+    "https://ai.engineer/talks/ontologies-for-agentic-systems",
+    "https://ai.engineer/api/og/talk/ontologies-for-agentic-systems"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=Sir59K8ZDPU",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://ai.engineer/talks/ontologies-for-agentic-systems",
+      "reason": "Packet talk-page lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/api/og/talk/ontologies-for-agentic-systems",
+      "reason": "Packet talk-page image lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "host": "docs.anthropic.com",
+      "reason": "Printed Anthropic docs host was a scout hunt lead, not a returned URL. Heard Claude was not equated to printed Anthropic. Not opened."
+    },
+    {
+      "host": "docs.claude.com",
+      "reason": "Heard Claude docs host was a scout hunt lead, not a returned URL. Not opened."
+    },
+    {
+      "host": "docs.pydantic.dev",
+      "reason": "Heard Pydantic docs host was a scout hunt lead, not a returned URL. Not opened."
+    },
+    {
+      "host": "pydantic.dev",
+      "reason": "Heard Pydantic docs host was a scout hunt lead, not a returned URL. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Claude Pydantic tool use GitHub",
+        "Frank Coyle GitHub",
+        "pydantic/pydantic",
+        "Claude Python SDK tool use",
+        "Anthropic Python SDK tool use"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunt_notes.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Repository hunt sent Tavily queries \"Claude Pydantic tool use GitHub\", \"Frank Coyle GitHub\", \"pydantic/pydantic\", \"Claude Python SDK tool use\", and \"Anthropic Python SDK tool use\", each with include_domains github.com. Every query returned HTTP 432 and no URL. Heard Claude was not equated to printed Anthropic. Intake records that the recording names no GitHub owner or repository path. No owner/repo, commit, or tag was returned. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "paper_hunt": "not_found",
+      "queries": [
+        "LLM tool use cannot execute tool arxiv",
+        "Pydantic LLM tool calling arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunt_notes.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL existed",
+      "reason": "No arXiv MCP tool is connected. Paper hunt sent Tavily queries \"LLM tool use cannot execute tool arxiv\" and \"Pydantic LLM tool calling arxiv\", each with include_domains arxiv.org. Both returned HTTP 432 and no URL. No arXiv abs URL was returned. No abstract page was fetched. No PDF was saved. No method section was read. Intake records that the recording names no paper title for the tool-calling demonstration and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Claude tool use case study",
+        "Anthropic tool use case study"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Case-study hunt sent Tavily queries \"Claude tool use case study\" and \"Anthropic tool use case study\". Both returned HTTP 432 and no URL. Heard Claude was not equated to printed Anthropic. Intake records a spoken Claude agent loop demonstration, with no named customer deployment. No named deployment URL was returned. No case-study page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Claude agent Python tool use",
+        "Claude tool use loop",
+        "Sir59K8ZDPU",
+        "Frank Coyle Claude agent Pydantic",
+        "Why Agentic Systems Need Ontologies Frank Coyle",
+        "Claude agent",
+        "ontologies-for-agentic-systems",
+        "youtube Sir59K8ZDPU Claude Pydantic",
+        "Pydantic at the door ontology at the ledger"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Demonstration hunt sent Tavily queries covering the video id, the catalog title, heard Claude agent, heard Pydantic, and the packet label Claude tool use loop. Every query returned HTTP 432 and no URL. Packet talk-page and YouTube URLs remain leads. No YouTube, talk-page, notebook, or repo walk-through URL was returned. Heard Claude agent and heard tool use were not equated to packet Claude tool use loop."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "Claude tool use stop reason",
+        "Pydantic official documentation",
+        "Anthropic Claude tool use documentation",
+        "Pydantic parameter types Python",
+        "Claude LLM cannot execute tool returns parameters",
+        "stop reason tool use get the tool and run it",
+        "Pydantic specifies parameter types untyped Python",
+        "Claude tool use",
+        "Pydantic models types",
+        "Anthropic Messages API stop_reason tool_use",
+        "Pydantic documentation",
+        "Python unstructured type language Pydantic",
+        "Claude stop reason tool use",
+        "Pydantic",
+        "Anthropic tool use"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.docs; MCP HTTP 432; HTTPS not called; shortlist []; urls []; no scout URL existed",
+      "reason": "Official-docs hunt sent Tavily queries for heard Claude tool use, heard Claude agent, heard stop reason tool use, heard Pydantic, heard Python untyped types, printed Anthropic tool-use documentation, docs.anthropic.com, docs.claude.com, docs.pydantic.dev, and pydantic.dev. Every query returned HTTP 432 and no URL. Heard Claude was not equated to printed Anthropic. Heard tool use, Claude agent, and Pydantic were not equated to packet Claude tool use loop. No official Claude tool-use, Anthropic tool-use, or Pydantic documentation URL was returned."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for Sir59K8ZDPU was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://www.youtube.com/watch?v=Sir59K8ZDPU, https://ai.engineer/talks/ontologies-for-agentic-systems, and https://ai.engineer/api/og/talk/ontologies-for-agentic-systems, stayed leads. None was opened.",
+    "claude": "No Claude documentation URL was on the shortlist. Claude docs were not opened.",
+    "anthropic": "No Anthropic documentation URL was on the shortlist. Anthropic docs were not opened. Heard Claude was not equated to printed Anthropic.",
+    "pydantic": "No Pydantic documentation URL was on the shortlist. Pydantic docs were not opened.",
+    "agent_orchestration": "This direction is tools_protocols_integrations. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH; MCP was connected",
+    "query_count": 34,
+    "mcp_attempt_count": 34,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "captures": [
+    {
+      "path": "directions/tools_protocols_integrations/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "e430d3fbe43de9a989ef3295883559666d13d2d77a55c6c92d0cfd6ab8224c0d",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432; no scout URL existed"
+    }
+  ],
+  "note": "No scout URL existed. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, opened no Claude docs, opened no Anthropic docs, opened no Pydantic docs, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Heard Claude stays separate from printed Anthropic. Heard tool use, heard Claude agent, and heard Pydantic stay separate from packet Claude tool use loop. No page was opened that could equate those strings. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No package was named by a capture. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}
