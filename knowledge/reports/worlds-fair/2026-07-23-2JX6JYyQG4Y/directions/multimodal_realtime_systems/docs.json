@@ -1,0 +1,141 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "category_code": "multimodal_realtime_systems",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T18:40:00Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. captures.json captures is []. capture_count is 0. pages_captured is false. fetched is []. urls_fetched is []. locators is []. owner_repo is null. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. sources.jsonl records only the failed scout search. claims.jsonl, snippets.jsonl, and demos.jsonl are absent in this direction folder. No captured page named a package, library, or SDK. Intake entities.json absent_kinds.library says the recording names no software library or package, and that Chrome is heard as the browser for the annotation extension, not as a named library. Question strings, scout queries, packet leads, heard product names, and intake entity names were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "tavily_http_status": 432,
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "B",
+      "where": "captures.json question; captures.json name_separation.heard_b_not_equated_to_printed_bee; scout.json entity_ids o-b-heard; intake/entities.json o-b-heard",
+      "why": "Heard organization string for the wearable sponsor. No capture named a B package, library, or SDK. Heard B was not equated to printed catalog Bee. Not queried."
+    },
+    {
+      "name": "B devices",
+      "where": "captures.json question; captures.json name_separation.packet_b_devices_matches_one_heard_spelling_as_string; scout.json entity_ids pr-b-devices; scout.json hunts.repository and hunts.case_study; intake/entities.json pr-b-devices",
+      "why": "Heard wearable product string. Packet B devices matches one heard spelling as a string. Packet URLs were not opened. No capture named a B devices package, library, or SDK. Not queried."
+    },
+    {
+      "name": "the be",
+      "where": "captures.json question; captures.json name_separation.heard_b_not_equated_to_printed_bee; scout.json hunts.case_study; intake/entities.json o-b-heard and pr-b-devices",
+      "why": "Heard wearable spelling. Kept separate from printed catalog Bee. No capture named a package for this string. Not queried."
+    },
+    {
+      "name": "Bee",
+      "where": "captures.json name_separation.heard_b_not_equated_to_printed_bee; captures.json name_separation.catalog_bee_is_not_this_speaker_organization; scout.json hunts.repository and hunts.case_study Bee wearable queries; intake/entities.json o-bee-printed",
+      "why": "Printed catalog organization cell on IvE8n-ylFYY. Kept separate from heard B, B devices, and the be. Catalog Bee is not the speaker organization of this talk. No captured page named a Bee package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Giovanni",
+      "where": "captures.json question; captures.json name_separation.heard_giovanni_unresolved; scout.json entity_ids p-giovanni; intake/entities.json p-giovanni",
+      "why": "Heard colleague string without a surname. A person name is not a package named by a capture. Giovanni remains unresolved. Not queried."
+    },
+    {
+      "name": "Perception Agents",
+      "where": "captures.json name_separation.printed_catalog_title_searched_separately; scout.json hunts.demonstration Perception Agents Antje Barth Amazon AGI Lab",
+      "why": "Printed catalog title string. Heard strings were not rewritten from that printed title. A talk title is not a captured package. Not queried."
+    },
+    {
+      "name": "perception agent harness",
+      "where": "scout.json hunts.repository perception agent harness annotation verification GitHub; intake/entities.json pr-perception-agent-harness",
+      "why": "Heard harness name. The recording names unnamed GitHub repos and does not name an owner or path. No capture named this harness as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Chrome",
+      "where": "intake/entities.json absent_kinds.library; intake/entities.json pr-chrome",
+      "why": "Intake records that Chrome is heard as the browser for the annotation extension, not as a named library. This direction's captures did not name Chrome as a package. Not queried."
+    },
+    {
+      "name": "Amazon AGI lab",
+      "where": "captures.json division; captures.json name_separation.heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab; scout.json hunts.case_study Giovanni Amazon AGI lab design meeting wearable; intake/entities.json o-amazon-agi-lab-heard",
+      "why": "Heard lab division of this talk. Heard Amazon AGI lab was not equated to printed Amazon AGI Lab. AWS is not Amazon. An organization name is not a captured package. Not queried."
+    },
+    {
+      "name": "Amazon AGI Lab",
+      "where": "captures.json division_note; captures.json name_separation.printed_catalog_title_searched_separately; scout.json hunts.demonstration Perception Agents Antje Barth Amazon AGI Lab; intake/entities.json o-amazon-agi-lab-printed",
+      "why": "Printed catalog title and packet string. Kept separate from heard Amazon AGI lab. No captured page named an Amazon AGI Lab package or SDK. Not queried."
+    },
+    {
+      "name": "Antje Barth",
+      "where": "captures.json name_separation.printed_catalog_title_searched_separately; scout.json hunts.demonstration Perception Agents Antje Barth Amazon AGI Lab; intake/entities.json p-antje-barth-printed",
+      "why": "Printed catalog and packet speaker string. Heard onjab. bar was not equated to printed Antje Barth. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "onjab. bar",
+      "where": "captures.json name_separation.printed_catalog_title_searched_separately; intake/entities.json p-onjab-bar-heard",
+      "why": "Heard garbled speaker string. Kept separate from printed Antje Barth. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "intake/entities.json pr-github; intake/entities.json r-github-repos-unnamed; scout.json hunts.repository",
+      "why": "Heard close points to unnamed GitHub repos. No owner or repository path is spoken. No capture named a GitHub package or SDK. Not queried."
+    },
+    {
+      "name": "amazon-agi-labs/perception-agents-workshop",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json hunts.repository.reason; intake/entities.json r-github-repos-unnamed packet_form",
+      "why": "Packet owner/repo lead. That owner/repo is not a recording string. Scout did not shortlist those URLs. They were not opened. A packet repository name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "AWS",
+      "where": "captures.json name_separation.aws_is_not_amazon; captures.json packet_leads_not_opened https://docs.aws.amazon.com/; captures.json not_opened",
+      "why": "The recording never says AWS. AWS is not Amazon and is not Amazon AGI lab. Packet AWS documentation URLs were not opened. No capture named an AWS package or SDK. Not queried."
+    },
+    {
+      "name": "Bedrock AgentCore",
+      "where": "captures.json packet_leads_not_opened https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/; captures.json not_opened",
+      "why": "Packet AWS documentation URL. The recording never says AWS, Bedrock, or AgentCore. Packet URLs were leads only and were not opened. A packet product path is not a captured package. Not queried."
+    },
+    {
+      "name": "rendered screen perception",
+      "where": "captures.json question; scout.json hunts.demonstration and hunts.repository",
+      "why": "Direction question and scout query string. Tavily returned HTTP 432 and no URL. No captured page named this as a package, library, or SDK. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/multimodal_realtime_systems/captures.json",
+    "directions/multimodal_realtime_systems/sources.jsonl",
+    "directions/multimodal_realtime_systems/scout.json",
+    "intake/entities.json"
+  ],
+  "claims_checked": [],
+  "sources_checked": ["s1"],
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "packet_used_as_evidence": false,
+  "note": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard B, B devices, and the be were kept separate from printed catalog Bee. Heard Amazon AGI lab was not equated to printed Amazon AGI Lab. Heard onjab. bar was not equated to printed Antje Barth. Packet amazon-agi-labs/perception-agents-workshop and packet AWS documentation URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

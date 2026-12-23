@@ -1,0 +1,422 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do opened sources establish about the verification claims in 2JX6JYyQG4Y: a design MD file of design rules, visual checks, user-flow checks such as adding or deleting a task, a pass/fail report, and the spoken guess of maybe 60 to 80 percent end-to-end success versus reliability in the nines, keeping heard design MD file separate from packet design.md unless a captured page equates them?",
+  "entity_ids": [
+    "pr-verification-tool",
+    "c-verification-design-md"
+  ],
+  "do_not_equate": [
+    "Heard design MD file was not equated to packet design.md. Those strings were searched as separate queries. No Tavily URL returned, so no captured page equated them.",
+    "Packet verification tool was kept as a packet string. The recording says verification and verification part. No opened page equated those strings.",
+    "The spoken maybe 60 to 80 percent line is a guess about end-to-end workflow success. Intake records that the recording names no benchmark. No Tavily URL named a benchmark for that line.",
+    "Packet owner/repo amazon-agi-labs/perception-agents-workshop is a packet lead, not a recording string. It was searched as a name. The packet GitHub URL was not opened and was not shortlisted.",
+    "Packet URLs, including https://www.youtube.com/watch?v=2JX6JYyQG4Y, https://docs.aws.amazon.com/, and the packet workshop GitHub paths, were leads only. Tavily returned no URL, so those strings were not shortlisted.",
+    "Heard Amazon AGI lab was not used as a settled identity for printed Amazon AGI Lab. This direction did not hunt the speaker identity. No Tavily URL returned."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "cli": "not invoked; assignment said do not install a CLI",
+  "https_fallback": "not called",
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "pages_opened": false,
+  "query_count": 17,
+  "mcp_attempt_count": 17,
+  "url_returned": false,
+  "stopped": true,
+  "stop_reason": "Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on every sent query. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. No URL was returned. No URL was invented. Packet URLs were not added to the shortlist.",
+  "queries": [
+    {
+      "query": "perception agent harness verification design MD file visual check user flow",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration_c-verification-design-md",
+        "product_pr-verification-tool"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard design MD file, visual check, and user flow. Packet design.md was not used in this query."
+    },
+    {
+      "query": "site:github.com perception agent harness verification",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "product_pr-verification-tool"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for the verification harness piece. The recording names no GitHub owner or path."
+    },
+    {
+      "query": "amazon-agi-labs perception-agents-workshop verification",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "product_pr-verification-tool"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet owner/repo searched as a name. The packet GitHub URL was not opened and was not treated as discovered."
+    },
+    {
+      "query": "site:arxiv.org perception agent verification design rules visual check",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily. No arXiv MCP tool is connected. Intake records that the recording names no paper and no arXiv id."
+    },
+    {
+      "query": "design rule verification agent arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt for design-rule verification. Packet Design rule verification is a packet concept label."
+    },
+    {
+      "query": "verification design MD file visual check user flow pass fail report",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration_c-verification-design-md",
+        "case_study_c-verification-design-md"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard design MD file, visual check, user flow, and pass/fail report. Packet design.md was not used in this query."
+    },
+    {
+      "query": "verification tool design.md file visual check user-flow pass/fail report",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration_c-verification-design-md"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet design.md and packet verification tool searched separately from heard design MD file. No Tavily URL returned, so those strings were not equated."
+    },
+    {
+      "query": "end-to-end agent workflow success maybe 60 to 80 percent",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Spoken guess of maybe 60 to 80 percent end-to-end success. Searched as a spoken guess, not as a named benchmark."
+    },
+    {
+      "query": "perception agents verification adding or deleting a task pass fail report",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration_c-verification-design-md"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "User-flow check such as adding or deleting a task, plus the pass/fail report."
+    },
+    {
+      "query": "Amazon AGI lab verification tool design rules",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study",
+        "product_pr-verification-tool"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Amazon AGI lab with the verification piece. Printed Amazon AGI Lab was not substituted as a settled identity."
+    },
+    {
+      "query": "2JX6JYyQG4Y perception agents verification",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for this video id. The packet YouTube URL was not opened and was not shortlisted because Tavily returned no URL."
+    },
+    {
+      "query": "agent reliability in the nines end-to-end workflow trust",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Spoken reliability-in-the-nines line, kept distinct from the 60 to 80 percent guess. Not treated as a named benchmark."
+    },
+    {
+      "query": "site:github.com verification tool visual check user-flow pass fail report",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "product_pr-verification-tool"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for a verification tool with visual checks, user-flow checks, and a pass/fail report."
+    },
+    {
+      "query": "design MD file design rules verification agent",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration_c-verification-design-md",
+        "product_pr-verification-tool"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard design MD file searched as its own spelling. Packet design.md was not used in this query."
+    },
+    {
+      "query": "site:arxiv.org agent visual check user flow verification pass fail",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for visual-check and user-flow verification. No arXiv MCP tool is connected."
+    },
+    {
+      "query": "perception agent harness verification open source GitHub",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "product_pr-verification-tool"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Open-source verification harness piece. The recording names GitHub repos and does not name an owner or path."
+    },
+    {
+      "query": "named benchmark end-to-end agent workflow success 60 80 percent",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Looked for a source that names a benchmark for the 60 to 80 percent line. Intake records that the recording names no benchmark. No Tavily URL returned."
+    }
+  ],
+  "urls": [],
+  "shortlist": [],
+  "shortlist_count": 0,
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com perception agent harness verification",
+        "amazon-agi-labs perception-agents-workshop verification",
+        "site:github.com verification tool visual check user-flow pass fail report",
+        "perception agent harness verification open source GitHub"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. The recording names GitHub repos and does not name an owner or path. Packet amazon-agi-labs/perception-agents-workshop was searched as a name and was not opened. No owner/repo was attached."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org perception agent verification design rules visual check",
+        "design rule verification agent arxiv",
+        "site:arxiv.org agent visual check user flow verification pass fail"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. Context7 was not used. Intake records that the recording names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "verification design MD file visual check user flow pass fail report",
+        "Amazon AGI lab verification tool design rules"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. The verification demonstration against a design MD file is an unresolved spoken example. No named deployment URL was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "perception agent harness verification design MD file visual check user flow",
+        "verification design MD file visual check user flow pass fail report",
+        "verification tool design.md file visual check user-flow pass/fail report",
+        "perception agents verification adding or deleting a task pass fail report",
+        "2JX6JYyQG4Y perception agents verification",
+        "design MD file design rules verification agent"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Heard design MD file was searched separately from packet design.md. Visual checks, user-flow checks such as adding or deleting a task, and the pass/fail report were searched. No page was scraped. The packet YouTube URL was not shortlisted because Tavily returned no URL."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "end-to-end agent workflow success maybe 60 to 80 percent",
+        "agent reliability in the nines end-to-end workflow trust",
+        "named benchmark end-to-end agent workflow success 60 80 percent"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "reason": "The 60 to 80 percent line was searched as a spoken guess. Reliability in the nines was searched separately. Intake records that the recording names no benchmark. Tavily returned HTTP 432 and no URL. No named benchmark was attached."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 17,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; assignment said do not install a CLI",
+    "https_called": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Intake already observed MCP HTTP 432 and HTTPS HTTP 432. This direction still sent 17 MCP tavily_search queries covering the verification harness piece, heard design MD file separately from packet design.md, visual checks, user-flow checks, the pass/fail report, the spoken 60 to 80 percent guess, reliability in the nines, GitHub hunts, and arxiv.org hunts. Every MCP call returned HTTP 432 and no URL. HTTPS was not called by this scout. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No snippet was written. Packet URLs were not opened and were not invented onto the shortlist. No transcript text is in this file. No mission was seeded."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "url_count": 0,
+  "note": "MCP tavily_search returned HTTP 432 on every sent query. status is plan_limit. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. No Tavily URL was returned. The shortlist is empty. Heard design MD file was searched separately from packet design.md. The 60 to 80 percent line was kept as a spoken guess, not a named benchmark. Firecrawl was not used. No snippet was written. Stopped after plan_limit."
+}

@@ -1,0 +1,439 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened sources establish about the harness claims in 2JX6JYyQG4Y: perception agents that complete a perceive-plan-act loop, read the rendered screen rather than scrape page code, confirm their own output, take pointing instead of a long text brief, and ship annotation plus verification as the first two harness pieces, including the required orchestration hunt for strategy, framework, and tools with the division named?",
+  "entity_ids": [
+    "pr-perception-agent-harness",
+    "pr-annotation-tool",
+    "pr-verification-tool",
+    "pr-chrome",
+    "c-annotation-website-demo",
+    "c-onboarding-five-systems"
+  ],
+  "division": "Amazon AGI lab",
+  "printed_division": "Amazon AGI Lab",
+  "printed_employer_cell": "Amazon",
+  "division_note": "Intake records that the welcome line says a member of technical staff at Amazon AGI lab. The catalog title prints Amazon AGI Lab. The catalog organization cell prints Amazon, the parent. The August packet prints Amazon AGI Lab and Amazon. Heard Amazon AGI lab was not equated to printed Amazon AGI Lab, Amazon AGI Labs, printed Amazon AGI, or parent Amazon by an opened page. The talk is about the lab. Parent Amazon is not the division. AWS is not Amazon and is not Amazon AGI lab. The recording never says AWS. Packet docs.aws.amazon.com URLs were not treated as the lab. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled the lab string or a division.",
+  "name_separation": {
+    "heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab": "Heard Amazon AGI lab and printed Amazon AGI Lab were searched as separate queries. No Tavily URL returned. Those strings were not equated.",
+    "heard_lab_not_equated_to_parent_amazon": "Printed parent Amazon was searched separately. Parent Amazon is not the division this harness talk is about. No Tavily URL returned.",
+    "aws_not_amazon_and_not_the_lab": "AWS was not searched as the division. The recording never says AWS. Packet AWS documentation URLs were not added. AWS is not Amazon.",
+    "heard_onjab_bar_not_equated_to_printed_antje_barth": "Printed Antje Barth was searched separately as a catalog and packet string. Heard onjab. bar was not equated to printed Antje Barth. No Tavily URL returned.",
+    "packet_workshop_not_a_recording_string": "Packet owner/repo amazon-agi-labs/perception-agents-workshop is a lead, not a recording string. The recording names GitHub repos and does not name an owner or path. The packet owner/repo was searched as a lead. No Tavily URL returned. That owner/repo was not treated as a settled repository.",
+    "heard_design_md_file_not_this_direction": "Heard design MD file belongs to the evaluation direction. Packet design.md was not equated and was not hunted here.",
+    "packet_urls_not_scout_results": "Packet YouTube, GitHubassets, Laiyagushi, Shaam, Biggo, Exa, Lawrencewu, and AWS documentation URLs are leads. Tavily did not return them, so they were not added to the shortlist. No page was opened."
+  },
+  "queries": [
+    {
+      "query": "Amazon AGI lab perception agent harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard Amazon AGI lab with the heard harness name. Printed Amazon AGI Lab was not substituted."
+    },
+    {
+      "query": "Amazon AGI lab perception agent harness strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for heard Amazon AGI lab. Printed Amazon AGI Lab was not substituted."
+    },
+    {
+      "query": "perception agents perceive plan act loop rendered screen confirm output",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for the heard perceive-plan-act loop, rendered-screen reading, and self-confirmation. No company rewrite was added."
+    },
+    {
+      "query": "Amazon AGI Lab perception agents strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Printed Amazon AGI Lab strategy hunt. Kept separate from heard Amazon AGI lab."
+    },
+    {
+      "query": "Amazon AGI lab perception agent harness framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for heard Amazon AGI lab. Intake records that the recording names no installable library."
+    },
+    {
+      "query": "perception agent harness GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework and repository hunt for the heard harness name. Intake records that the recording names no GitHub owner or repository path."
+    },
+    {
+      "query": "Amazon AGI Lab perception agent harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Printed Amazon AGI Lab harness hunt. Kept separate from heard Amazon AGI lab."
+    },
+    {
+      "query": "Amazon AGI lab annotation Chrome extension",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for the heard annotation Chrome extension at heard Amazon AGI lab. The recording gives no product title."
+    },
+    {
+      "query": "Amazon AGI lab verification tool perception agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for heard verification at heard Amazon AGI lab. Packet verification tool spelling was not treated as a settled product title."
+    },
+    {
+      "query": "perception agent annotation verification tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for the first two heard harness pieces. No company rewrite was added."
+    },
+    {
+      "query": "amazon-agi-labs perception-agents-workshop GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Packet owner/repo lead. Not a recording string. No GitHub URL was returned or invented."
+    },
+    {
+      "query": "Amazon AGI lab annotation verification GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard lab and heard first two harness pieces. Packet owner/repo was not substituted."
+    },
+    {
+      "query": "arxiv perception agents Amazon AGI lab",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Heard Amazon AGI lab was kept. Intake records that the recording names no paper and no arXiv id."
+    },
+    {
+      "query": "arxiv perceive plan act computer use agents screen",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for the heard perceive-plan-act screen loop. No arXiv abs URL returned."
+    },
+    {
+      "query": "Amazon AGI lab onboarding five systems",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for the spoken Monday onboarding example across five systems. Intake records this as a spoken example, not a named deployment."
+    },
+    {
+      "query": "annotation Chrome extension website demo perception agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for the annotation Chrome-extension website demo. No demo URL was returned."
+    },
+    {
+      "query": "2JX6JYyQG4Y",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk video id hunt. The YouTube watch URL was not returned by Tavily and was not added."
+    },
+    {
+      "query": "perception agents pointing instead of long text brief",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for the heard pointing input claim."
+    },
+    {
+      "query": "perception agents read rendered screen rather than scrape page code",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for the heard rendered-screen claim."
+    },
+    {
+      "query": "Amazon AGI lab official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_heard_lab",
+      "note": "Heard Amazon AGI lab official page hunt. Kept separate from printed Amazon AGI Lab and from parent Amazon."
+    },
+    {
+      "query": "Amazon AGI Lab official",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_printed_lab",
+      "note": "Printed Amazon AGI Lab official page hunt. Kept separate from heard Amazon AGI lab."
+    },
+    {
+      "query": "Amazon official site",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_parent_amazon",
+      "note": "Printed parent Amazon hunt. Parent Amazon is not the division. Packet AWS homepage was not added."
+    },
+    {
+      "query": "Chrome extension annotation tool perception agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_pr-chrome",
+      "note": "Chrome is heard as the browser for the annotation extension. No Chrome URL was returned."
+    },
+    {
+      "query": "Perception Agents Amazon AGI Lab",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Printed catalog title hunt. Heard Amazon AGI lab was not substituted in this query."
+    },
+    {
+      "query": "Monday onboarding five systems perception agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Spoken onboarding example hunt. Not treated as a named customer deployment."
+    },
+    {
+      "query": "Amazon AGI Lab annotation Chrome extension",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Printed Amazon AGI Lab annotation hunt. Kept separate from heard Amazon AGI lab."
+    },
+    {
+      "query": "Amazon AGI Lab verification tool",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Printed Amazon AGI Lab verification hunt. Kept separate from heard Amazon AGI lab."
+    },
+    {
+      "query": "Amazon perception agent harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_parent_amazon",
+      "note": "Printed parent Amazon harness hunt. Packet says Amazon open-sourced the tools. The recording says we launched our perception agent harness. Parent Amazon was not treated as the division."
+    },
+    {
+      "query": "arxiv perception agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt with no company string. No arXiv abs URL returned."
+    },
+    {
+      "query": "Antje Barth perception agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_antje_barth",
+      "note": "Printed catalog and packet speaker. Heard onjab. bar was not equated to printed Antje Barth."
+    },
+    {
+      "query": "Amazon AGI lab GitHub repos perception agent harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard close that the tools are on GitHub repos. No owner or path is spoken."
+    },
+    {
+      "query": "Amazon AGI Lab perception-agents-workshop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed Amazon AGI Lab with the packet workshop slug as a lead. Not a recording string."
+    },
+    {
+      "query": "perception agent annotation heading change to red font size",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Heard annotation demo actions. No demo URL returned."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 33,
+    "mcp_calls": 33,
+    "https_calls": 0,
+    "total_tavily_calls": 33
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "already_captured_not_tavily": [],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://www.youtube.com/watch?v=2JX6JYyQG4Y",
+      "reason": "Packet lead for the talk video. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://opengraph.githubassets.com/a493656293916685e8024ebee96307a0f1faf855c2982e5e4157c0fe4f702cd3/amazon-agi-labs/perception-agents-workshop",
+      "reason": "Packet lead that names amazon-agi-labs/perception-agents-workshop. That owner/repo is not a recording string. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://github.laiyagushi.com/amazon-agi-labs/perception-agents-workshop",
+      "reason": "Packet lead that names amazon-agi-labs/perception-agents-workshop. That owner/repo is not a recording string. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://shaam.blog/articles/perception-agents-ai-computer-use-reliability-2026",
+      "reason": "Packet secondary summary on perception agents. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://docs.aws.amazon.com/",
+      "reason": "Packet homepage for printed parent Amazon. AWS is not Amazon and is not Amazon AGI lab. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/?trk=87c4c426-cddf-4799-a299-273337552ad8&sc_channel=el",
+      "reason": "Packet AWS documentation URL. The recording never says AWS, Bedrock, or AgentCore. AWS is not Amazon AGI lab. Tavily did not return this URL. Not shortlisted. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "perception agent harness GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Follow-up queries amazon-agi-labs perception-agents-workshop GitHub, Amazon AGI lab annotation verification GitHub, Amazon AGI lab GitHub repos perception agent harness, and Amazon AGI Lab perception-agents-workshop also returned HTTP 432 and no URL. Intake records that the recording names GitHub repos and does not name an owner or path. Packet owner/repo amazon-agi-labs/perception-agents-workshop is a lead, not a recording string, and was not treated as a settled repository. No GitHub URL was invented."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv perception agents Amazon AGI lab",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up queries arxiv perceive plan act computer use agents screen and arxiv perception agents also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Amazon AGI lab onboarding five systems",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up query Monday onboarding five systems perception agents also returned HTTP 432. Intake records the Monday onboarding example as a spoken illustration across five systems, not a named deployment."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "annotation Chrome extension website demo perception agents",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up queries 2JX6JYyQG4Y, Perception Agents Amazon AGI Lab, and perception agent annotation heading change to red font size also returned HTTP 432. No YouTube capture was saved in this run. The YouTube watch URL was not returned by Tavily and was not added."
+    }
+  },
+  "orchestration": {
+    "division": "Amazon AGI lab",
+    "printed_division": "Amazon AGI Lab",
+    "printed_employer_cell": "Amazon",
+    "packet_parent_not_spoken": "Amazon",
+    "division_note": "The heard division is Amazon AGI lab. Printed Amazon AGI Lab and parent Amazon stay distinct. AWS is not Amazon and is not the lab. Strategy, framework, and tools stay separate hunts. Tavily returned no URL for any of the three. Packet harness claims were not filled in from memory.",
+    "strategy": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Amazon AGI lab perception agent harness strategy",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Follow-up queries perception agents perceive plan act loop rendered screen confirm output, Amazon AGI Lab perception agents strategy, perception agents pointing instead of long text brief, and perception agents read rendered screen rather than scrape page code also returned HTTP 432. Intake records that the recording describes perception agents that complete a perceive-plan-act loop, read the rendered screen rather than scrape page code, confirm their own output, and take pointing instead of a long text brief. No Tavily page confirmed that strategy. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Amazon AGI lab perception agent harness framework",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up queries perception agent harness GitHub and Amazon AGI Lab perception agent harness also returned HTTP 432. Intake records that the recording names a perception agent harness and names no installable library, GitHub owner, or repository path. Heard Amazon AGI lab was not confirmed on an opened official page. No named public framework was returned. No framework name was filled from memory. Packet owner/repo amazon-agi-labs/perception-agents-workshop was not treated as a searched framework result."
+    },
+    "tools": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "perception agent annotation verification tools",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up queries Amazon AGI lab annotation Chrome extension, Amazon AGI lab verification tool perception agents, Amazon AGI Lab annotation Chrome extension, Amazon AGI Lab verification tool, and Chrome extension annotation tool perception agents also returned HTTP 432. Intake records that the recording ships annotation and verification as the first two harness pieces, describes annotation as a Chrome extension, and gives no product title, owner, or repository path. No Tavily page listed the tools. The tools piece was not filled from memory."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 33,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "mcp_documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+    "url_returned": false,
+    "cli": "not invoked; assignment forbade installing a CLI",
+    "https_called": false,
+    "https_note": "This scout attempted Tavily through MCP tavily_search only. Intake already recorded HTTPS api.tavily.com/search HTTP 432 with the same plan-limit detail.",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit, detail This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. The CLI was not installed. HTTPS was not called by this scout. The key was not printed. No Tavily URL was returned. The shortlist of Tavily URLs is empty. Packet leads that Tavily did not return were not shortlisted. No YouTube capture was saved in this run. Heard Amazon AGI lab was not equated to printed Amazon AGI Lab or to parent Amazon. AWS is not Amazon. Packet owner/repo amazon-agi-labs/perception-agents-workshop is a lead, not a recording string. Firecrawl was not called. No snippets were written. No page was opened by this scout."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  },
+  "hunts_happened": {
+    "strategy": true,
+    "framework": true,
+    "tools": true,
+    "perception_agent_harness_repo_or_page": true,
+    "annotation_and_verification_tools": true,
+    "named_framework": true
+  }
+}

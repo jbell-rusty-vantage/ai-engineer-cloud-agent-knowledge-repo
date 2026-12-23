@@ -1,0 +1,393 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "category_code": "multimodal_realtime_systems",
+  "question": "What do opened sources establish about the multimodal claims in 2JX6JYyQG4Y: reading rendered screens in real time rather than chatbot turns, and wearable devices heard as B, B devices, and the be that listen, transcribe a design meeting with Giovanni, and feed insights into the same apply-and-verify loop, keeping heard B separate from printed catalog Bee unless a captured page equates them?",
+  "entity_ids": [
+    "o-b-heard",
+    "o-bee-printed",
+    "pr-b-devices",
+    "p-giovanni",
+    "c-giovanni-b-devices-meeting"
+  ],
+  "do_not_equate": [
+    "Heard B, B devices, and the be were searched as heard strings. Printed catalog Bee on IvE8n-ylFYY was searched separately. No Tavily URL returned. No captured page equates heard B to printed Bee.",
+    "Packet B devices matches one heard spelling as a string. Packet wording was searched separately from printed Bee. Packet URLs were not opened.",
+    "Heard Giovanni was searched without a surname. No Tavily URL returned. Giovanni remains unresolved.",
+    "Printed catalog title Perception Agents — Antje Barth, Amazon AGI Lab was searched separately from heard strings. Heard onjab. bar and heard Amazon AGI lab were not rewritten from that printed title.",
+    "The recording names no paper, arXiv id, GitHub owner, or repository path for this multimodal demo. No repository or paper URL was invented.",
+    "Catalog row IvE8n-ylFYY prints Bee (acq. Amazon). That printed organization is not the speaker organization of this talk. AWS is not Amazon."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; assignment forbids installing a CLI",
+  "https_fallback": "not called; this scout used MCP tavily_search only",
+  "firecrawl": "not called",
+  "query_count": 25,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "perception agents reading rendered screens real time",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "First MCP query for this direction. Heard screen-perception and real-time strings."
+    },
+    {
+      "query": "perception agents rendered screen rather than chatbot turns",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard claim that current use is still prompt, wait, and another turn."
+    },
+    {
+      "query": "B devices wearable listen transcribe meeting",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard B devices. Not equated to printed Bee."
+    },
+    {
+      "query": "Bee wearable Amazon privacy-preserving intelligence",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog Bee string, searched separately from heard B. Catalog title on IvE8n-ylFYY."
+    },
+    {
+      "query": "Giovanni B devices design meeting transcript",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Giovanni and heard B devices. No surname was added."
+    },
+    {
+      "query": "perception agents rendered screen GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for screen perception."
+    },
+    {
+      "query": "perception agents rendered screen real time",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "2JX6JYyQG4Y perception agents B devices",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Video-id hunt for the multimodal demo. Heard B devices kept separate from printed Bee."
+    },
+    {
+      "query": "Perception Agents Antje Barth Amazon AGI Lab",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog title. Searched separately from heard strings."
+    },
+    {
+      "query": "the be wearable devices listen transcribe",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard the be. Not equated to printed Bee."
+    },
+    {
+      "query": "B devices meeting transcript apply verify agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard apply-and-verify loop after the wearable transcript."
+    },
+    {
+      "query": "Bee (acq. Amazon) wearable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog organization cell Bee (acq. Amazon). Searched separately from heard B."
+    },
+    {
+      "query": "B devices wearable transcription GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard B devices."
+    },
+    {
+      "query": "wearable audio transcription design meeting",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. No wearable vendor was added."
+    },
+    {
+      "query": "perception agents keep up in real time rendered screen",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard real-time screen perception claim."
+    },
+    {
+      "query": "AI Engineer Worlds Fair perception agents B devices Giovanni",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard conference spelling Worlds Fair. Heard B and Giovanni. Not equated to printed Bee."
+    },
+    {
+      "query": "Giovanni Amazon AGI lab design meeting wearable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Giovanni and heard Amazon AGI lab. No surname was added."
+    },
+    {
+      "query": "perception agent harness annotation verification GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for the apply-and-verify loop the wearable demo feeds. Packet amazon-agi-labs/perception-agents-workshop was not added to the query and was not opened."
+    },
+    {
+      "query": "real-time screen perception agent arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. The title-plus-arxiv hunt used Tavily."
+    },
+    {
+      "query": "Bee wearable transcription GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Bee repository hunt, searched separately from heard B devices."
+    },
+    {
+      "query": "B wearable devices transcribe a design meeting",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet case-study wording. Searched as a lead. Packet URLs were not opened."
+    },
+    {
+      "query": "2JX6JYyQG4Y Perception Agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt by video id. No YouTube URL was returned or invented."
+    },
+    {
+      "query": "wearable audio transcription meeting arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "No arXiv MCP tool is connected. The title-plus-arxiv hunt used Tavily."
+    },
+    {
+      "query": "wearable meeting transcript feed insights apply verify loop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for the Giovanni meeting demo feeding the apply-and-verify loop."
+    },
+    {
+      "query": "rendered screen perception real time demo GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration and repository hunt for real-time screen perception."
+    }
+  ],
+  "already_captured": [],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "perception agents rendered screen GitHub",
+        "B devices wearable transcription GitHub",
+        "perception agent harness annotation verification GitHub",
+        "Bee wearable transcription GitHub",
+        "rendered screen perception real time demo GitHub"
+      ],
+      "note": "Repository queries returned HTTP 432 and no URL. The recording names no GitHub owner. Heard B devices and printed Bee were searched separately. No repository was shortlisted."
+    },
+    "paper": {
+      "status": "insufficient",
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "queries": [
+        "perception agents rendered screen real time",
+        "wearable audio transcription design meeting",
+        "real-time screen perception agent arxiv",
+        "wearable audio transcription meeting arxiv"
+      ],
+      "note": "Paper queries returned HTTP 432 and no arXiv abstract URL. Intake recorded that the recording names no paper and no arXiv id. No arXiv MCP tool was connected. Context7 was not used as a paper source. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "B devices wearable listen transcribe meeting",
+        "Giovanni B devices design meeting transcript",
+        "the be wearable devices listen transcribe",
+        "B devices meeting transcript apply verify agent",
+        "Bee wearable Amazon privacy-preserving intelligence",
+        "Bee (acq. Amazon) wearable",
+        "Giovanni Amazon AGI lab design meeting wearable",
+        "B wearable devices transcribe a design meeting",
+        "wearable meeting transcript feed insights apply verify loop"
+      ],
+      "note": "Case-study queries returned HTTP 432 and no URL. Heard B, B devices, the be, and Giovanni were kept separate from printed catalog Bee. No captured page equates them. The Giovanni meeting remains an unresolved internal demonstration."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "urls": [],
+      "queries": [
+        "perception agents reading rendered screens real time",
+        "perception agents rendered screen rather than chatbot turns",
+        "2JX6JYyQG4Y perception agents B devices",
+        "Perception Agents Antje Barth Amazon AGI Lab",
+        "perception agents keep up in real time rendered screen",
+        "AI Engineer Worlds Fair perception agents B devices Giovanni",
+        "2JX6JYyQG4Y Perception Agents",
+        "rendered screen perception real time demo GitHub"
+      ],
+      "note": "Demonstration queries returned HTTP 432 and no URL. Intake recorded that no YouTube capture was saved in this run. No talk-page or YouTube URL was invented onto the shortlist."
+    }
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "cli": "not invoked; assignment forbids installing a CLI",
+    "https_called": false,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "note": "MCP tavily_search returned HTTP 432 on all 25 queries and no URL. No Tavily URL was returned. Heard B was not equated to printed Bee. Firecrawl was not called. No page was opened. No URL was invented."
+  },
+  "note": "MCP tavily_search returned HTTP 432 on every query. No Tavily URL was returned. Heard B, B devices, and the be were searched separately from printed catalog Bee. Packet URLs were not invented onto the shortlist. Firecrawl was not used. Shortlist is empty."
+}

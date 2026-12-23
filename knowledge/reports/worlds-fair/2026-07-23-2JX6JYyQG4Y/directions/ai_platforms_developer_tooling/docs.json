@@ -1,0 +1,119 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "run_id": "b8ea64bd-c382-48ef-8e21-d1bb23231a5c",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T18:38:55Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "context7_adds_claim": false,
+  "quota_status": "Context7 was not called because no captured package exists. MCP quota was not checked. The HTTPS API was not called. The key was not printed.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. captures.json captures is []. capture_count is 0. pages_captured is false. fetched is empty. urls_fetched is empty. locators is empty. owner_repo is null. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. sources.jsonl records only the failed scout search and the Tavily HTTPS HTTP 432 response. No captured page named a package, library, or SDK. Intake entities.json absent_kinds.library says the recording names no software library or package. Question strings, scout queries, packet leads, heard product names, and intake entities were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "tavily_http_status": 432,
+  "named_but_not_queried": [
+    {
+      "name": "Amazon AGI lab",
+      "where": "captures.json division; captures.json question; scout.json entity_ids o-amazon-agi-lab-heard; scout.json queries Amazon AGI lab perception agent harness open source",
+      "why": "Heard lab and division string of this talk. No capture named an Amazon AGI lab package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Amazon AGI Lab",
+      "where": "captures.json name_separation.heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab_or_labs; scout.json entity_ids o-amazon-agi-lab-printed; scout.json unsent_queries Antje Barth Amazon AGI Lab",
+      "why": "Printed catalog or packet spelling kept separate from heard Amazon AGI lab. No captured page equated them. Not a captured package. Not queried."
+    },
+    {
+      "name": "Amazon AGI Labs",
+      "where": "captures.json name_separation.heard_amazon_agi_lab_not_equated_to_printed_amazon_agi_lab_or_labs; scout.json unsent_queries Amazon AGI Labs official site",
+      "why": "Printed spelling kept separate from heard Amazon AGI lab and printed Amazon AGI Lab. The docs query was not sent after Tavily HTTP 432. No captured page named this as a package. Not queried."
+    },
+    {
+      "name": "Amazon",
+      "where": "captures.json name_separation.printed_amazon_parent_not_the_division; scout.json entity_ids o-amazon-printed; scout.json unsent_queries Amazon official site",
+      "why": "Printed catalog parent cell. Parent Amazon is not the division this talk is about. No captured page named an Amazon package. Not queried."
+    },
+    {
+      "name": "AWS",
+      "where": "captures.json name_separation.aws_is_not_amazon; captures.json packet_leads_not_opened https://docs.aws.amazon.com/",
+      "why": "AWS is not Amazon. The recording never says AWS. Packet docs.aws.amazon.com URLs were leads only and were not opened. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "Bedrock AgentCore",
+      "where": "captures.json packet_leads_not_opened https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/; captures.json not_opened",
+      "why": "Unconfirmed packet documentation path. Scout did not shortlist this URL. AWS is not Amazon. Packet leads were not opened. Not treated as a captured package. Not queried."
+    },
+    {
+      "name": "amazon-agi-labs/perception-agents-workshop",
+      "where": "captures.json name_separation.unnamed_github_repos_not_equated_to_packet_workshop; captures.json hunts.repository.reason; scout.json unsent_queries amazon-agi-labs/perception-agents-workshop GitHub",
+      "why": "Packet owner/repo string. Heard unnamed GitHub repos were not equated to this packet owner/repo. Not returned, not shortlisted, and not captured. Not treated as a captured package. Not queried."
+    },
+    {
+      "name": "onjab. bar",
+      "where": "captures.json question; captures.json name_separation.heard_onjab_bar_not_equated_to_printed_antje_barth; scout.json entity_ids p-onjab-bar-heard",
+      "why": "Heard speaker string. Kept separate from printed Antje Barth. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Antje Barth",
+      "where": "captures.json hunts.docs.queries_unsent Antje Barth Amazon AGI Lab; captures.json name_separation.heard_onjab_bar_not_equated_to_printed_antje_barth; scout.json entity_ids p-antje-barth-printed",
+      "why": "Printed speaker string kept separate from heard onjab. bar. The docs query was not sent after Tavily HTTP 432. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "perception agent harness",
+      "where": "captures.json question; scout.json entity_ids pr-perception-agent-harness; scout.json queries Amazon AGI lab perception agent harness open source",
+      "why": "Heard harness name in the direction question and scout query. Tavily returned HTTP 432 and no URL. No captured page named this as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json question; scout.json entity_ids pr-github; scout.json unsent_queries GitHub official site",
+      "why": "Heard as the place the unnamed repos live. The docs query was not sent after Tavily HTTP 432. No captured page named a GitHub package or SDK. Not queried."
+    },
+    {
+      "name": "unnamed GitHub repos",
+      "where": "captures.json question; scout.json entity_ids r-github-repos-unnamed; intake/entities.json r-github-repos-unnamed",
+      "why": "The recording names GitHub repos and does not name an owner or path. No capture named a repository package. Not queried."
+    },
+    {
+      "name": "lab website",
+      "where": "captures.json name_separation.lab_website_url_unspoken; scout.json entity_ids pr-lab-website",
+      "why": "The close says remote viewers can check the website. No URL is spoken. Packet AWS documentation URLs were not treated as that website. A website string is not a captured package. Not queried."
+    },
+    {
+      "name": "Chrome",
+      "where": "intake/entities.json absent_kinds.library; intake/entities.json pr-chrome",
+      "why": "Intake records that the recording names no software library or package, and that Chrome is heard as the browser for the annotation extension, not as a named library. This direction's captures did not name Chrome as a package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/sources.jsonl",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "intake/entities.json"
+  ],
+  "sources_checked": ["s1", "s2"],
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "note": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard onjab. bar, Amazon AGI lab, and unnamed GitHub repos were kept separate from printed Antje Barth, Amazon AGI Lab, Amazon, and packet amazon-agi-labs/perception-agents-workshop. Heard Amazon AGI lab was not equated to printed Amazon AGI Labs. AWS is not Amazon. Packet Bedrock AgentCore documentation was not treated as a captured package. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

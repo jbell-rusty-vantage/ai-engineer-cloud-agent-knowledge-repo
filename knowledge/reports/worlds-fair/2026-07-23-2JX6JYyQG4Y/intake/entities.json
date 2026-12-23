@@ -1,0 +1,282 @@
+{
+  "video_id": "2JX6JYyQG4Y",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Antje Barth Amazon AGI Lab"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": 432,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "https_detail": "{\"detail\":{\"error\":\"This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com\"}}",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the first identity query. HTTPS api.tavily.com/search returned the same HTTP 432 and the same plan-limit detail. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "library": "The recording names no software library or package. Chrome is heard as the browser for the annotation extension, not as a named library.",
+    "paper": "The recording names no paper and no arXiv id.",
+    "model": "The recording names no model.",
+    "protocol": "The recording names no protocol.",
+    "benchmark": "The recording names no benchmark. The 60 to 80 percent line is a spoken guess about end-to-end workflow success, not a named benchmark."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-onjab-bar-heard",
+      "kind": "person",
+      "name": "onjab. bar",
+      "recording_form": "onjab. bar",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The welcome line says a member of technical staff at Amazon AGI lab and then this garbled name string. The speaker never says her own name. Heard onjab. bar was not equated to printed Antje Barth by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-antje-barth-printed",
+      "kind": "person",
+      "name": "Antje Barth",
+      "recording_form": null,
+      "packet_form": "Antje Barth",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Antje Barth. The recording welcome says onjab. bar and the speaker never says Antje Barth. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-giovanni",
+      "kind": "person",
+      "name": "Giovanni",
+      "recording_form": "Giovanni",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says she grabbed her colleague Giovanni for a design meeting at the conference. No surname is spoken. No catalog row is Giovanni. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-danielle-persik-heard",
+      "kind": "person",
+      "name": "Danielle Persik",
+      "recording_form": "Danielle Persik",
+      "packet_form": "Danielle Persik",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker recommends a podcast by colleague Danielle Persik, a cognitive scientist who runs their AGI ACI team at the lab. Packet Danielle Persik matches the heard spelling as a string. Printed catalog Danielle Perszyk on Dj0b_cEBHBI was not equated to heard Danielle Persik. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-danielle-perszyk-printed",
+      "kind": "person",
+      "name": "Danielle Perszyk",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog string on Dj0b_cEBHBI. The recording says Danielle Persik and does not say Perszyk. Those strings were kept separate. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-gaf-mishra",
+      "kind": "person",
+      "name": "Gaf Mishra",
+      "recording_form": "Gaf Mishra",
+      "packet_form": "Gaf Mishra",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker recommends colleague Gaf Mishra's computer-use track talk at 1:30, from RL to IRL. Packet Gaf Mishra matches the heard spelling as a string. Catalog Muktesh Mishra is a different person. A shared surname is not a match. Catalog search for Gaf Mishra hits no row. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-amazon-agi-lab-heard",
+      "kind": "organization",
+      "name": "Amazon AGI lab",
+      "recording_form": "Amazon AGI lab",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard lab name. The welcome line says member of technical staff at Amazon AGI lab. Heard Amazon AGI lab was not equated to printed Amazon AGI Lab, Amazon AGI Labs, or Amazon AGI by an opened page. This is the division the talk is about. AWS is not Amazon. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-amazon-agi-lab-printed",
+      "kind": "organization",
+      "name": "Amazon AGI Lab",
+      "recording_form": null,
+      "packet_form": "Amazon AGI Lab",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title and packet string. Catalog organization cell is Amazon, the parent. Later ledger line aeTb5BdmTTc prints Amazon AGI Labs, division Amazon AGI Lab, parent Amazon. Those printed strings were kept separate from heard Amazon AGI lab. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-amazon-printed",
+      "kind": "organization",
+      "name": "Amazon",
+      "recording_form": null,
+      "packet_form": "Amazon",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell and packet featured organization. The recording does not use Amazon as the spoken lab name. Packet URLs on docs.aws.amazon.com were not opened. AWS is not Amazon. Parent Amazon is not the division this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-b-heard",
+      "kind": "organization",
+      "name": "B",
+      "recording_form": "B; B devices; the be",
+      "packet_form": "B devices",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker thanks B for sponsoring the wearable devices used in the meeting demo. Packet B devices matches one heard spelling. Printed catalog Bee on IvE8n-ylFYY was not equated to heard B, B devices, or the be. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-bee-printed",
+      "kind": "organization",
+      "name": "Bee",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell on IvE8n-ylFYY, title Bee (acq. Amazon). The recording says B, B devices, and the be. Heard B was not equated to printed Bee. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ai-engineer-worlds-fair",
+      "kind": "organization",
+      "name": "AI Engineer Worlds Fair",
+      "recording_form": "AI Engineer Worlds Fair",
+      "packet_form": "AI Engineer World's Fair",
+      "canonical_url": null,
+      "resolution": "Unresolved heard conference name. Packet World's Fair spelling was not equated to heard Worlds Fair by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-slack",
+      "kind": "organization",
+      "name": "Slack",
+      "recording_form": "Slack channel",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Named in the onboarding example as a Slack channel. Slack is not the speaker organization. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-zoom",
+      "kind": "organization",
+      "name": "Zoom",
+      "recording_form": "Zoom meeting",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Named as the place two colleagues look at the same screen. Zoom is not the speaker organization. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-agi-aci-team",
+      "kind": "organization",
+      "name": "AGI ACI team",
+      "recording_form": "AGI ACI team",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard team name. The speaker says Danielle Persik runs their AGI ACI team at the lab. No opened page expands ACI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-chrome",
+      "kind": "product",
+      "name": "Chrome",
+      "recording_form": "Chrome extension",
+      "packet_form": "Chrome extension",
+      "canonical_url": null,
+      "resolution": "Unresolved. The annotation tool is described as a Chrome extension. No Chrome URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-annotation-tool",
+      "kind": "product",
+      "name": "annotation tool",
+      "recording_form": "annotation; annotation tool; Chrome extension",
+      "packet_form": "annotation Chrome extension",
+      "canonical_url": null,
+      "resolution": "Unresolved heard harness piece. The recording does not give a product title, owner, or repository path. Packet amazon-agi-labs/perception-agents-workshop is a packet lead, not a recording string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-verification-tool",
+      "kind": "product",
+      "name": "verification",
+      "recording_form": "verification; verification part",
+      "packet_form": "verification tool",
+      "canonical_url": null,
+      "resolution": "Unresolved heard harness piece. The recording describes visual checks, user-flow checks, and a pass/fail report against a design MD file. No product URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-perception-agent-harness",
+      "kind": "product",
+      "name": "perception agent harness",
+      "recording_form": "perception agent harness",
+      "packet_form": "perception agent harness",
+      "canonical_url": null,
+      "resolution": "Unresolved heard harness name. The speaker says the first two pieces were recently launched open source. No repository URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-b-devices",
+      "kind": "product",
+      "name": "B devices",
+      "recording_form": "B devices; the be",
+      "packet_form": "B devices",
+      "canonical_url": null,
+      "resolution": "Unresolved heard wearable. The devices listen and produce a transcript. Heard B devices was not equated to printed catalog Bee. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-github",
+      "kind": "product",
+      "name": "GitHub",
+      "recording_form": "GitHub repos; GitHub repo",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The close points to GitHub repos and a GitHub repo. No owner or repository path is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-github-repos-unnamed",
+      "kind": "repository",
+      "name": "unnamed GitHub repos for the perception agent harness",
+      "recording_form": "They're on our GitHub repos, open source",
+      "packet_form": "amazon-agi-labs/perception-agents-workshop",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names GitHub repos and does not name an owner or path. Packet workshop owner/repo is not a recording string and was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-podcast-danielle-persik",
+      "kind": "product",
+      "name": "Danielle Persik podcast",
+      "recording_form": "podcast by my colleague Danielle Persik",
+      "packet_form": "Danielle Persik's podcast",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says the podcast is on any popular podcast platform and gives no title or URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-lab-website",
+      "kind": "product",
+      "name": "lab website",
+      "recording_form": "our website",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The close says remote viewers can check the website. No URL is spoken. Packet AWS documentation URLs were not treated as that website. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-onboarding-five-systems",
+      "kind": "case_study",
+      "name": "Monday onboarding across five systems",
+      "recording_form": "new team member starts on Monday; five different systems; Slack channel",
+      "packet_form": "onboarding a new employee touches five systems",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken example, not a named deployment. The speaker uses it to show agents failing at the seams between applications. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-annotation-website-demo",
+      "kind": "case_study",
+      "name": "Annotation Chrome-extension website demo",
+      "recording_form": "drawing around the heading; change it to red; double the font size",
+      "packet_form": "Chrome extension annotation tool",
+      "canonical_url": null,
+      "resolution": "Unresolved demonstration. The speaker plays a video of marking a heading and an element on a page. No demo URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-verification-design-md",
+      "kind": "case_study",
+      "name": "Verification against a design MD file",
+      "recording_form": "design MD file; visual check; user flows; pass/fail report",
+      "packet_form": "design.md file",
+      "canonical_url": null,
+      "resolution": "Unresolved demonstration. Heard design MD file was not equated to packet design.md. No repo or URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-giovanni-b-devices-meeting",
+      "kind": "case_study",
+      "name": "Conference design meeting with Giovanni and B devices",
+      "recording_form": "colleague Giovanni; B devices; meeting transcript; apply; yellow background; heading red; emoji",
+      "packet_form": "B wearable devices transcribe a design meeting",
+      "canonical_url": null,
+      "resolution": "Unresolved internal demonstration from the day before the talk. Heard B was not equated to printed Bee. No meeting artifact URL was opened. Tavily returned HTTP 432."
+    }
+  ]
+}
