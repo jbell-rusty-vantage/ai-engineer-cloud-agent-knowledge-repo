@@ -1,0 +1,385 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do opened sources establish about evaluation claims in -I5W5QVAT8E: trajectory-level evals versus single-call latency or cost, the posted Parallel review, the stale-on-purpose benchmark, tool-error and latency measurement, eval expertise exchanged with labs, and Philip at BE 10's gap-closing slide, keeping heard Philip and BE 10 separate from printed BE10 and from other catalog Philips unless a captured page equates them?",
+  "entity_ids": [
+    "o-parallel",
+    "p-philip",
+    "o-be-10-heard",
+    "eval-posted-benchmark",
+    "o-notion"
+  ],
+  "do_not_equate": [
+    "Heard Philip at BE 10 was not equated to printed Philip at BE10. Those strings were searched as separate queries. No Tavily URL returned, so no captured page equated them.",
+    "Heard BE 10 was not equated to printed BE10. No surname is spoken. No captured page attached a person or organization URL.",
+    "Heard Philip was not equated to catalog Philip Rathle, Philipp Krenn, Philip Kiely, or Philipp Schmid. A shared given name is not a match. Those catalog Philips were not searched as this direction's person.",
+    "Heard Parallel was not equated to a homepage. Intake records that the speaker says they announced Parallel as web search provider and posted a review. No Tavily URL returned.",
+    "Heard Notion matches the catalog and packet spelling as a string. Packet homepage https://notion.com/ was not opened and was not shortlisted. Notion is the company of this talk, not a mega-company parent unless a source says a division.",
+    "Heard Sarah was not equated to printed Sarah Sachs. This direction did not search the speaker identity.",
+    "The recording says a benchmark they posted and that it is stale on purpose. It names no public benchmark. No printed benchmark name was substituted.",
+    "The recording says trajectory-level evals change the Parallel cost and latency reading. No opened source established that claim.",
+    "Packet URLs were leads only. Tavily returned no URL, so those strings were not shortlisted."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH and was not installed",
+  "https_fallback": "not called; parent already recorded HTTPS HTTP 432",
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "query_count": 8,
+  "url_returned": false,
+  "queries": [
+    {
+      "query": "Notion trajectory-level evals single-call latency cost",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_o-notion", "case_study", "demonstration"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard trajectory-level evals versus single-call latency or cost. Intake records that the speaker says to judge cost per capability per second across whole trajectories, and that Parallel may not win on single-call latency or cost."
+    },
+    {
+      "query": "Notion Parallel web search provider review trajectory evals",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_o-parallel", "entity_o-notion", "case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Parallel and the posted review when they announced Parallel as web search provider. Packet does not name Parallel in the named-entity table. No homepage was substituted."
+    },
+    {
+      "query": "Notion posted benchmark stale on purpose",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_eval-posted-benchmark", "benchmark"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard posted benchmark that is stale on purpose. The recording names no public benchmark. No printed benchmark name was added."
+    },
+    {
+      "query": "Notion measure tool errors actual latency evals",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_o-notion", "demonstration"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard instruction not to rely only on external benchmarks, and to measure tool errors and actual latency."
+    },
+    {
+      "query": "Notion eval expertise labs instead of large commits",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_o-notion", "case_study"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard eval expertise exchanged with labs instead of huge commits. No lab is named in that stretch."
+    },
+    {
+      "query": "Philip at BE 10 open weight gap slide",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["entity_p-philip", "entity_o-be-10-heard", "demonstration"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Philip at BE 10. Printed BE10 was not substituted in this query. Catalog Philips were not substituted."
+    },
+    {
+      "query": "Philip at BE10 open weight gap slide",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["printed_BE10", "demonstration"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet Philip at BE10, kept separate from heard Philip at BE 10. No Tavily URL returned, so those strings were not equated."
+    },
+    {
+      "query": "trajectory-level evals arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "url_returned": false,
+      "urls": [],
+      "hunt": ["paper"],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt for trajectory-level evals. arxiv.org was searched through Tavily. No arXiv MCP tool is connected. No arXiv abs URL returned. Intake records that the recording names no paper and no arXiv id."
+    }
+  ],
+  "queries_not_sent": [
+    {
+      "query": "Parallel official homepage",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Organization URL hunt for heard Parallel was not sent."
+    },
+    {
+      "query": "Notion Parallel GitHub",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Repository hunt for the posted Parallel review was not sent. Intake records that the recording names no GitHub owner or repository."
+    },
+    {
+      "query": "site:arxiv.org trajectory-level evaluation",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Follow-up arXiv hunt was not sent."
+    },
+    {
+      "query": "BE 10 GitHub",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Repository hunt for heard BE 10 was not sent. Printed BE10 was not substituted."
+    },
+    {
+      "query": "BE10 GitHub",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Repository hunt for printed BE10 was not sent. Heard BE 10 was kept separate."
+    },
+    {
+      "query": "Notion posted benchmark GitHub",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Repository hunt for the stale-on-purpose posted benchmark was not sent."
+    },
+    {
+      "query": "-I5W5QVAT8E",
+      "sent": false,
+      "reason": "HTTP 432 continued after the confirming set. plan_limit. Demonstration hunt for the assigned video_id was not sent. The YouTube watch URL was shortlisted because this session is assigned that video_id, not because Tavily returned it."
+    },
+    {
+      "query": "Philip Rathle",
+      "sent": false,
+      "reason": "Catalog Philip Rathle is a different catalog person. A shared given name is not a match. Not searched as heard Philip at BE 10."
+    },
+    {
+      "query": "Philipp Krenn",
+      "sent": false,
+      "reason": "Catalog Philipp Krenn is a different catalog person. A shared given name is not a match. Not searched as heard Philip at BE 10."
+    },
+    {
+      "query": "Philip Kiely",
+      "sent": false,
+      "reason": "Catalog Philip Kiely is a different catalog person. A shared given name is not a match. Not searched as heard Philip at BE 10."
+    },
+    {
+      "query": "Philipp Schmid",
+      "sent": false,
+      "reason": "Catalog Philipp Schmid is a different catalog person. A shared given name is not a match. Not searched as heard Philip at BE 10."
+    }
+  ],
+  "shortlist": [
+    {
+      "url": "https://www.youtube.com/watch?v=-I5W5QVAT8E",
+      "query": null,
+      "tavily_returned": false,
+      "reason": "This session is assigned video_id -I5W5QVAT8E. Tavily did not return this URL. It was not invented from a packet URL as a confirmed source. Packet README prints this watch URL as a lead. No YouTube capture was saved in this scout pass. No page was scraped."
+    }
+  ],
+  "unconfirmed_packet_leads": [
+    {
+      "url": "https://www.youtube.com/watch?v=-I5W5QVAT8E",
+      "reason": "Packet watch URL for the assigned video. Tavily did not return it. Not opened. Shortlisted only because this session is assigned that video_id."
+    },
+    {
+      "url": "https://notion.com/",
+      "reason": "Packet Notion homepage lead. Organization identity, not an evaluation source. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.notion.com/blog/speed-structure-and-smarts-the-notion-ai-way",
+      "reason": "Packet Notion implementation lead. Tavily did not return this URL. Not opened. Not shortlisted. Outside a confirmed evaluation source."
+    },
+    {
+      "url": "https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta",
+      "reason": "Packet Notion agent API lead. Agent APIs are outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://developers.notion.com/llms.txt",
+      "reason": "Packet Notion docs lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.notion.com/releases/2026-08-14",
+      "reason": "Packet Notion release lead dated after catalog published_on 2026-07-23. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://www.notion.com/product",
+      "reason": "Packet Notion product lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.createwith.com/tool/notion/updates/notion-launches-agent-orchestration-with-external-agents-api-and-sdk",
+      "reason": "Packet agent-orchestration lead. Outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQF9zH7yar0VPA/feedshare-image-high-res/B4EZ646q.vKQAU-/0/1781218848989?e=2147483647&v=beta&t=gY0WrH5kOJnZ_Mtv5l5FMOdNlUIbBh9hcQSoEHlIACs",
+      "reason": "Packet image lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://orply.com/articles/ai-engineer/notion-s-token-town-sarah-sachs-notion-42fa6f52",
+      "reason": "Packet talk-recap lead. Printed Sarah Sachs was not equated to heard Sarah. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "reason": "Packet lethal-trifecta lead. Security direction, outside this evaluation question. Heard Simon Wilson was not equated to printed Simon Willison. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://techcrunch.com/2026/06/07/notion-restores-access-to-anthropic-after-service-disruption/?utm_source=dlvr.it&utm_medium=twitter",
+      "reason": "Packet Anthropic-access lead. Outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://theagenttimes.com/articles/notion-restores-anthropic-access-after-disruption-tests-mult-6a1db66b",
+      "reason": "Packet Anthropic-access lead. Outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    }
+  ],
+  "not_shortlisted": [
+    {
+      "url": "https://notion.com/",
+      "reason": "Unconfirmed packet lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.notion.com/blog/speed-structure-and-smarts-the-notion-ai-way",
+      "reason": "Unconfirmed packet lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta",
+      "reason": "Unconfirmed packet lead outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://developers.notion.com/llms.txt",
+      "reason": "Unconfirmed packet lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.notion.com/releases/2026-08-14",
+      "reason": "Unconfirmed packet lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.notion.com/product",
+      "reason": "Unconfirmed packet lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://www.createwith.com/tool/notion/updates/notion-launches-agent-orchestration-with-external-agents-api-and-sdk",
+      "reason": "Unconfirmed packet lead outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://media.licdn.com/dms/image/v2/D4E22AQF9zH7yar0VPA/feedshare-image-high-res/B4EZ646q.vKQAU-/0/1781218848989?e=2147483647&v=beta&t=gY0WrH5kOJnZ_Mtv5l5FMOdNlUIbBh9hcQSoEHlIACs",
+      "reason": "Unconfirmed packet lead. Tavily did not return this URL. Not opened. Not shortlisted."
+    },
+    {
+      "url": "https://orply.com/articles/ai-engineer/notion-s-token-town-sarah-sachs-notion-42fa6f52",
+      "reason": "Unconfirmed packet lead. Printed Sarah Sachs was not equated to heard Sarah. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "reason": "Unconfirmed packet lead outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://techcrunch.com/2026/06/07/notion-restores-access-to-anthropic-after-service-disruption/?utm_source=dlvr.it&utm_medium=twitter",
+      "reason": "Unconfirmed packet lead outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    },
+    {
+      "url": "https://theagenttimes.com/articles/notion-restores-anthropic-access-after-disruption-tests-mult-6a1db66b",
+      "reason": "Unconfirmed packet lead outside this evaluation question. Tavily did not return this URL. Not shortlisted."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Notion Parallel GitHub",
+      "sent": false,
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Confirming Tavily queries returned HTTP 432 and no URL. Follow-up repository queries Notion Parallel GitHub, BE 10 GitHub, BE10 GitHub, and Notion posted benchmark GitHub were not sent after plan_limit. Intake records that the recording names no GitHub owner or repository. Heard BE 10 was not equated to printed BE10."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "trajectory-level evals arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query site:arxiv.org trajectory-level evaluation was not sent after plan_limit. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. Context7 was not used. Intake records that the recording names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Notion Parallel web search provider review trajectory evals",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. The posted Parallel review and the eval-expertise exchange with labs were searched. Follow-up query Parallel official homepage was not sent after plan_limit. Packet URLs were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Philip at BE 10 open weight gap slide",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Heard Philip at BE 10 and printed Philip at BE10 were searched separately. Query Notion measure tool errors actual latency evals also returned HTTP 432 and no URL. Query -I5W5QVAT8E was not sent after plan_limit. The assigned YouTube watch URL was shortlisted because this session is assigned that video_id. Tavily did not return it. No page was scraped. Catalog Philips were not substituted."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "query": "Notion posted benchmark stale on purpose",
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "reason": "Intake records that the recording says they posted a benchmark and that it is stale on purpose, and names no public benchmark. Tavily MCP returned HTTP 432 and no URL. No printed benchmark name was substituted."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 8,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "https_called": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Parent intake already observed HTTP 432 on MCP and HTTPS. This direction still sent a confirming set of eight MCP tavily_search queries covering trajectory-level evals versus single-call latency or cost, the posted Parallel review, the stale-on-purpose benchmark, tool-error and latency measurement, eval expertise exchanged with labs, heard Philip at BE 10, printed Philip at BE10, and trajectory-level evals on arxiv.org. Every call returned HTTP 432 and no URL. Further queries were not sent. HTTPS api.tavily.com/search was not called. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No snippet was written. Packet URLs were not opened and were not invented onto the shortlist. Heard Philip and BE 10 were not equated to printed BE10 or to catalog Philips. No transcript text is in this file. No mission was seeded."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "url_count": 1,
+  "note": "MCP tavily_search returned HTTP 432 on every sent query. status is plan_limit. No Tavily URL was returned. The shortlist contains only the assigned YouTube watch URL. Heard Philip at BE 10 was searched separately from printed Philip at BE10. Catalog Philips were not substituted. Packet URLs stayed unconfirmed leads. Firecrawl was not used. No snippet was written."
+}

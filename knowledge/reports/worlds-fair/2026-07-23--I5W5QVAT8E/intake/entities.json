@@ -1,0 +1,458 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Sarah Sachs Notion AI engineering",
+      "Notion official homepage"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly search \"Sarah Sachs Notion AI engineering\" --json failed: tvly: command not found",
+    "https_called": false,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the first two identity queries. HTTPS was not called because the failure was quota. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "library": "The recording names no software library. CLI and SQL are heard as task kinds, not as named libraries.",
+    "repository": "The recording names no GitHub owner or repository.",
+    "paper": "The recording names no paper and no arXiv id. Dylan's analysis and the Citadel memo are heard as posts or memos, not as papers.",
+    "benchmark": "The recording says external benchmarks, a benchmark they posted, and a slide Philip at BE 10 showed. It names no public benchmark."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-sarah-heard",
+      "kind": "person",
+      "name": "Sarah",
+      "recording_form": "Sarah",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says I'm Sarah and that she leads engineering teams for AI at Notion. The recording never says Sachs. Heard Sarah was not equated to printed Sarah Sachs by an opened page. Other catalog Sarah speakers are different people. A shared given name is not a match. Tavily returned HTTP 432. No page was opened."
+    },
+    {
+      "id": "p-sarah-sachs-printed",
+      "kind": "person",
+      "name": "Sarah Sachs",
+      "recording_form": null,
+      "packet_form": "Sarah Sachs",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Sarah Sachs. The recording says Sarah. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-anna-winter",
+      "kind": "person",
+      "name": "Anna Winter",
+      "recording_form": "Anna Winter; AI Anna Winter",
+      "packet_form": "AI Anna Wintour",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says her team jokes she acts like Anna Winter, and later AI Anna Winter hair after a press article. Heard Anna Winter was not equated to printed Anna Wintour. The recording does not name the outlet. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-anna-wintour-printed",
+      "kind": "person",
+      "name": "Anna Wintour",
+      "recording_form": null,
+      "packet_form": "AI Anna Wintour",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet prints AI Anna Wintour. The recording says Anna Winter. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-dylan",
+      "kind": "person",
+      "name": "Dylan",
+      "recording_form": "Dylan",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Dylan in some analysis posted a comparison of first-party subscription prices and token sale prices. No surname is spoken. Catalog Dylan Patel is a different catalog person unless an opened page equates them. A shared given name is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-philip",
+      "kind": "person",
+      "name": "Philip",
+      "recording_form": "Philip at BE 10",
+      "packet_form": "Philip at BE10",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Philip at BE 10 showed a slide she reused. No surname is spoken. Heard BE 10 was not equated to printed BE10. Catalog Philip and Philipp speakers are different people. A shared given name is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-simon-wilson",
+      "kind": "person",
+      "name": "Simon Wilson",
+      "recording_form": "Simon Wilson",
+      "packet_form": "Simon Wilson",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Simon Wilson crafted the lethal trifecta. Heard Simon Wilson matches the packet spelling as a string. Catalog Simon Willison was not equated to heard Simon Wilson. Packet simonwillison.net URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-simon-willison-printed",
+      "kind": "person",
+      "name": "Simon Willison",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog string. Catalog titles print Simon Willison. The recording says Simon Wilson. Those strings were kept separate. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-tay",
+      "kind": "person",
+      "name": "Tay",
+      "recording_form": "Tay",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says this is me telling Tay to tell people to buy Notion AI. Surname not spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-mj",
+      "kind": "person",
+      "name": "MJ",
+      "recording_form": "MJ",
+      "packet_form": "MJ",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says MJ's our PM in the demo. No surname is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-tl",
+      "kind": "person",
+      "name": "TL",
+      "recording_form": "TL",
+      "packet_form": "TL",
+      "canonical_url": null,
+      "resolution": "Unresolved. The demo asks their TL. No personal name is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-rejieve",
+      "kind": "person",
+      "name": "Rejieve",
+      "recording_form": "Rejieve",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says she asked Rejieve if she could post an internal Notion factory view. Heard Rejieve was not rewritten. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-notion-heard",
+      "kind": "organization",
+      "name": "Notion",
+      "recording_form": "Notion; notion; notion AI; Notion AI",
+      "packet_form": "Notion",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The speaker says she leads engineering teams for AI at Notion. Heard Notion matches the catalog and packet spelling as a string. Notion is the company of this talk, not a mega-company parent unless a source says a division. Packet homepage https://notion.com/ was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-notion-printed",
+      "kind": "organization",
+      "name": "Notion",
+      "recording_form": null,
+      "packet_form": "Notion",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. Catalog organization cell and August packet print Notion. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-citadel",
+      "kind": "organization",
+      "name": "Citadel",
+      "recording_form": "Citadel",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The speaker cites a Citadel memo on simpler models and frontier versus everyday usage. Catalog search for Citadel hits no organization cell. Ledger Citadel on 1OMHGsUZiqA is published_on 2026-07-28, later than this video. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-parallel",
+      "kind": "organization",
+      "name": "Parallel",
+      "recording_form": "Parallel",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says they announced a partnership with Parallel as web search provider. Catalog search for Parallel hits no row. Heard Parallel was not equated to a homepage. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-decagon",
+      "kind": "organization",
+      "name": "Decagon",
+      "recording_form": "Decagon; Decagon agents",
+      "packet_form": "Decagon",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The demo says Decagon is better at customer voice than Claude Code, and that they are proud partners. Heard Decagon matches the packet spelling as a string. Catalog Decagon talk 7wu2hsRfvV0 is published_on 2026-07-28, later than this video. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-verscell",
+      "kind": "organization",
+      "name": "Verscell",
+      "recording_form": "Verscell",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Verscell does software factories from staging to shipping to closing. Heard Verscell was not equated to printed Vercel. Catalog Vercel rows were not used to rewrite the heard string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-vercel-printed",
+      "kind": "organization",
+      "name": "Vercel",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog string. Catalog organization cell Vercel appears on kDlqpN1JyIw and XKup1pj-34M. The recording says Verscell. Those strings were kept separate. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ai-engineer-heard",
+      "kind": "organization",
+      "name": "AI engineer",
+      "recording_form": "AI engineer",
+      "packet_form": "AI Engineer",
+      "canonical_url": null,
+      "resolution": "Unresolved. The close thanks communities like AI engineer. Heard AI engineer was not equated to printed AI Engineer by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-twitter",
+      "kind": "organization",
+      "name": "Twitter",
+      "recording_form": "Twitter",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The close invites DMs on Twitter. No handle was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-frontier-labs",
+      "kind": "organization",
+      "name": "Frontier Labs",
+      "recording_form": "Frontier Labs; frontier lab model providers",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Frontier Labs charge customers for first-party products versus what they sell, and later frontier lab model providers. No lab is named in that stretch. She says she is not going to name names. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-notion-ai",
+      "kind": "product",
+      "name": "notion AI",
+      "recording_form": "notion AI; Notion AI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The speaker says notion AI took off as an assistant, and later tells Tay to tell people to buy Notion AI. Packet product URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-auto-model",
+      "kind": "product",
+      "name": "auto model",
+      "recording_form": "Notion's auto model; auto model",
+      "packet_form": "auto model",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Notion's auto model handles about 75 percent of traffic and can switch providers. Packet auto model matches the heard phrase as a string. No product page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-workers",
+      "kind": "product",
+      "name": "workers",
+      "recording_form": "workers",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says they recently launched something at Notion called workers, and that a GPU is not necessary for every job. Packet does not name workers. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-manage-agent",
+      "kind": "product",
+      "name": "manage agent",
+      "recording_form": "manage agent capability",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says they launched this manage agent capability today, then asks a Claude agent to scope a task. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-claude",
+      "kind": "product",
+      "name": "Claude",
+      "recording_form": "Claude; Claude agent",
+      "packet_form": "Claude",
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The demo uses Claude to scope a task and later to spin up a PR. Heard Claude matches the packet spelling as a string. The recording does not say Anthropic. Claude is a product string, not the Anthropic parent. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-claude-code",
+      "kind": "product",
+      "name": "Claude Code",
+      "recording_form": "Claude Code",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The speaker says Claude Code may not be the best at customer voice. The recording does not say Anthropic. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-codeex",
+      "kind": "product",
+      "name": "Codeex",
+      "recording_form": "Codeex",
+      "packet_form": "CodeEx",
+      "canonical_url": null,
+      "resolution": "Unresolved. The demo asks Codeex what it thinks, and Codeex finds two issues. Heard Codeex was not equated to printed CodeEx or to printed Codex. The recording does not say OpenAI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-codeex-printed",
+      "kind": "product",
+      "name": "CodeEx",
+      "recording_form": null,
+      "packet_form": "CodeEx",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet prints CodeEx. The recording says Codeex. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-codex-printed",
+      "kind": "product",
+      "name": "Codex",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog string. Catalog titles print Codex. The recording says Codeex. Codex is not OpenAI as a parent match for this talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-cli",
+      "kind": "product",
+      "name": "CLI",
+      "recording_form": "CLI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says an LLM is unnecessary to talk to Notion tool calls if they have a CLI. No CLI product page was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-chat",
+      "kind": "product",
+      "name": "chat",
+      "recording_form": "the very first version of chat",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says people started with the very first version of chat on Thanksgiving. Heard chat was not equated to ChatGPT. The recording does not say OpenAI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-opus",
+      "kind": "model",
+      "name": "opus",
+      "recording_form": "opus; latest opus model",
+      "packet_form": "Opus",
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says large-scale data analysis on Notion will recommend opus, and that inbox triage on opus would rip off the customer and Notion. Heard opus was not equated to printed Opus. The recording does not say Anthropic or Claude for this model name. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-opus-printed",
+      "kind": "model",
+      "name": "Opus",
+      "recording_form": null,
+      "packet_form": "Opus",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet string. The August packet prints Opus. The recording says opus. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-kimmy-26",
+      "kind": "model",
+      "name": "Kimmy 26",
+      "recording_form": "Kimmy 26",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Kimmy 26 was probably the first time they saw a model that outperformed 52. Heard Kimmy 26 was not rewritten. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt-52",
+      "kind": "model",
+      "name": "GPT 52",
+      "recording_form": "52; GPT 52",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Kimmy 26 outperformed 52, GPT 52. Heard GPT 52 was not rewritten as another version string. The recording does not say OpenAI in that sentence. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-glm-52",
+      "kind": "model",
+      "name": "GLM 52",
+      "recording_form": "GLM 52",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says GLM 52 now is another 52 bombshell. Heard GLM 52 was not equated to catalog Z.ai GLM 4.6. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-mcp",
+      "kind": "protocol",
+      "name": "MCP",
+      "recording_form": "MCP",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved URL. The speaker lists MCP beside ingestion and email as a path for untrusted content. No MCP specification page was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-notion-auto-model",
+      "kind": "case study",
+      "name": "Notion auto model routing",
+      "recording_form": "Notion's auto model; about 75% of our traffic",
+      "packet_form": "Notion's auto model; ~75%",
+      "canonical_url": null,
+      "resolution": "Unresolved named internal case. The speaker says the auto model handles about 75 percent of Notion traffic and can swap providers. No architecture page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-parallel-web-search",
+      "kind": "case study",
+      "name": "Parallel web search partnership review",
+      "recording_form": "partnership with Parallel as our web search provider",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved named partnership case. The speaker says they posted a review when they announced Parallel as web search provider, and that trajectory-level evals change the cost and latency reading. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-workers-cpu",
+      "kind": "case study",
+      "name": "Notion workers CPU jobs",
+      "recording_form": "workers; CSV into a PDF; CLI; deterministic SQL",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved named internal case. The speaker says workers cover discrete code jobs that do not need an LLM. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-notion-agent-demo",
+      "kind": "case study",
+      "name": "Notion manage-agent software factory demo",
+      "recording_form": "Claude; MJ; Decagon; TL; Codeex",
+      "packet_form": "Claude; MJ; Decagon; CodeEx",
+      "canonical_url": null,
+      "resolution": "Unresolved live demonstration. The speaker scopes a task with Claude, tags MJ, calls Decagon agents, asks a TL, has Claude open a PR, and has Codeex find two issues. Heard Codeex was not equated to printed CodeEx. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-notion-internal-factory",
+      "kind": "case study",
+      "name": "Notion internal software factories",
+      "recording_form": "Rejieve; software factories",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved internal case. The speaker says she asked Rejieve if she could post how polish and large feedback run through Notion software factories. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-verscell-factory",
+      "kind": "case study",
+      "name": "Verscell software factory",
+      "recording_form": "Verscell; staging to shipping to closing",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved named external case. The speaker says Verscell does this as well from staging to shipping to closing. Heard Verscell was not equated to Vercel. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-citadel-memo",
+      "kind": "case study",
+      "name": "Citadel memo",
+      "recording_form": "Citadel came out with this memo",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved cited memo. The speaker says Citadel published a memo maybe two weeks earlier on simpler models as a cost-effective productivity path. No memo URL was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-dylan-analysis",
+      "kind": "case study",
+      "name": "Dylan posted analysis",
+      "recording_form": "Dylan in some analysis posted this",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved cited analysis. The speaker says Dylan posted a comparison of first-party subscription prices and token sale prices. No URL was named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "cs-philip-be-10-slide",
+      "kind": "case study",
+      "name": "Philip BE 10 slide",
+      "recording_form": "Philip at BE 10 this showed this slide",
+      "packet_form": "Philip at BE10",
+      "canonical_url": null,
+      "resolution": "Unresolved cited slide. The speaker says Philip at BE 10 showed a slide that the open-weight gap closes over time. Heard BE 10 was not equated to printed BE10. Tavily returned HTTP 432."
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened sources establish about agent orchestration and software factories in -I5W5QVAT8E: the Notion document demo with Claude, MJ, Decagon, TL, Claude Code, and heard Codeex; the manage-agent launch; Rejieve's internal factory view; and heard Verscell staging-to-shipping, naming Notion's division and recording strategy, framework, and tools separately, and marking any missing piece insufficient?",
+  "entity_ids": [
+    "o-notion",
+    "prod-claude",
+    "prod-claude-code",
+    "prod-codeex-heard",
+    "o-decagon",
+    "p-mj",
+    "p-rejieve",
+    "o-verscell-heard"
+  ],
+  "division": "engineering teams for AI",
+  "division_note": "The recording says the speaker leads engineering teams for AI at Notion. That heard team string is the division candidate for this talk. Catalog organization cell Notion and packet Notion stay company strings. Notion is not a mega-company parent unless a source says a division. Continuity records the heard division as engineering teams for AI. Claude, Claude Code, Decagon, heard Codeex, and heard Verscell are named products, partners, or cited organizations. They are not the speaker company. Claude is not Anthropic unless a source says so. Heard Codeex is not printed CodeEx and is not printed Codex. Heard Verscell is not printed Vercel unless an opened page equates them. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled a division page.",
+  "name_separation": {
+    "heard_codeex_not_equated_to_printed_codeex_or_codex": "Heard Codeex, printed packet CodeEx, and printed catalog Codex were searched as separate strings. No Tavily URL returned. Those strings were not equated. The recording does not say OpenAI.",
+    "heard_verscell_not_equated_to_printed_vercel": "Heard Verscell and printed catalog Vercel were searched as separate strings. No Tavily URL returned. Heard Verscell was not equated to printed Vercel.",
+    "heard_claude_not_equated_to_anthropic": "Heard Claude and heard Claude Code were searched as product strings. The recording does not say Anthropic. No Tavily URL returned. Claude was not rewritten as Anthropic.",
+    "heard_manage_agent_not_rewritten_as_settled_product": "Heard manage agent capability was searched. Packet agent-orchestration and agent-API URLs were not opened. No Tavily URL returned. Heard manage agent was not rewritten as a settled product page.",
+    "heard_rejieve_not_rewritten": "Heard Rejieve was searched as the recording spelling. No Tavily URL returned. Heard Rejieve was not rewritten.",
+    "packet_notion_urls_not_evidence": "Packet URLs for Notion, Notion agent APIs, and a createwith agent-orchestration page were leads. Tavily did not return them. They were not shortlisted and were not opened."
+  },
+  "queries": [
+    {
+      "query": "Notion software factories agent orchestration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for Notion software factories and agent orchestration. Packet URLs were not added."
+    },
+    {
+      "query": "Notion multi-agent orchestration software factory strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Follow-up strategy hunt. Intake records that the speaker treats agent orchestration as one of the hardest factory problems and that Notion can orchestrate demo agents without committing to a lab."
+    },
+    {
+      "query": "Notion manage agent capability",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for the heard manage agent capability launched that day. Packet agent-API URLs were not added."
+    },
+    {
+      "query": "Notion agents official documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for Notion agents official docs. Packet developers.notion.com URLs were not added."
+    },
+    {
+      "query": "Notion launched manage agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard manage-agent launch hunt. No Tavily URL returned."
+    },
+    {
+      "query": "Notion Claude Decagon Codeex agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt using heard Codeex. Printed CodeEx and printed Codex were not added."
+    },
+    {
+      "query": "Notion Claude Code Decagon agents document demo",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for the Notion document demo with Claude Code and Decagon. Heard Codeex was kept separate from printed Codex."
+    },
+    {
+      "query": "Notion agents GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt. Intake records that the recording names no GitHub owner or repository."
+    },
+    {
+      "query": "arxiv Notion agent orchestration software factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Intake records that the recording names no paper and no arXiv id."
+    },
+    {
+      "query": "Rejieve Notion software factories",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard Rejieve internal factory view. Heard Rejieve was not rewritten."
+    },
+    {
+      "query": "Verscell staging to shipping to closing software factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard Verscell staging-to-shipping-to-closing. Printed Vercel was not added."
+    },
+    {
+      "query": "Vercel staging to shipping software factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study_printed",
+      "note": "Printed catalog Vercel kept separate from heard Verscell. Not equated."
+    },
+    {
+      "query": "-I5W5QVAT8E",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk video-id hunt. Tavily returned no URL. The YouTube watch URL was not a Tavily result and was not shortlisted."
+    },
+    {
+      "query": "Notion engineering teams for AI",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "division",
+      "note": "Heard division string engineering teams for AI at Notion. No Tavily URL returned."
+    },
+    {
+      "query": "Codeex Notion agent review",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_prod-codeex-heard",
+      "note": "Heard Codeex. Printed CodeEx and printed Codex were not added."
+    },
+    {
+      "query": "CodeEx Notion agent review",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_codeex",
+      "note": "Printed packet CodeEx. Not equated to heard Codeex."
+    },
+    {
+      "query": "Codex Notion agent review",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_codex",
+      "note": "Printed catalog Codex. Not equated to heard Codeex. The recording does not say OpenAI."
+    },
+    {
+      "query": "Decagon official site",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_o-decagon",
+      "note": "Heard Decagon as demo partner. Decagon is not the speaker company of this talk."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 18,
+    "mcp_calls": 18,
+    "https_calls": 1,
+    "total_tavily_calls": 19
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "already_captured_not_tavily": [],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://www.youtube.com/watch?v=-I5W5QVAT8E",
+      "reason": "Packet watch URL for this video. Tavily query -I5W5QVAT8E returned HTTP 432 and no URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.createwith.com/tool/notion/updates/notion-launches-agent-orchestration-with-external-agents-api-and-sdk",
+      "reason": "Packet lead for Notion agent orchestration. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta",
+      "reason": "Packet lead for Notion agent APIs. Tavily did not return this URL. Not shortlisted. Not opened. Heard manage agent was not rewritten from this packet URL."
+    },
+    {
+      "url": "https://developers.notion.com/llms.txt",
+      "reason": "Packet lead for Notion developer docs. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://notion.com/",
+      "reason": "Packet lead for the Notion homepage. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.notion.com/product",
+      "reason": "Packet lead for a Notion product page. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.notion.com/blog/speed-structure-and-smarts-the-notion-ai-way",
+      "reason": "Packet lead for a Notion AI blog page. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.notion.com/releases/2026-08-14",
+      "reason": "Packet lead dated after catalog published_on 2026-07-23. Tavily did not return this URL. Not shortlisted. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Notion agents GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository. Packet URLs were not returned and were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv Notion agent orchestration software factory",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Rejieve Notion software factories",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up queries Verscell staging to shipping to closing software factory and Vercel staging to shipping software factory also returned HTTP 432 and no URL. Heard Verscell was not equated to printed Vercel. Intake records the Notion document demo, Rejieve's internal factory view, and heard Verscell staging-to-shipping as named cases. No public case page was returned."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "-I5W5QVAT8E",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up query Notion launched manage agent also returned HTTP 432. No YouTube capture was saved in this run. The YouTube watch URL was not returned by Tavily and was not added. Packet agent-orchestration URLs were not returned and were not shortlisted."
+    }
+  },
+  "orchestration": {
+    "division": "engineering teams for AI",
+    "printed_employer_cell": "Notion",
+    "heard_team_string": "engineering teams for AI at Notion",
+    "division_note": "The heard team string is engineering teams for AI at Notion. Catalog organization cell Notion stays the company string. Notion is not a mega-company parent unless a source says a division. Strategy, framework, and tools stay separate hunts. Tavily returned no URL for any of the three. Packet Notion agent URLs were not returned and were not filled in from memory.",
+    "strategy": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Notion software factories agent orchestration",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Follow-up query Notion multi-agent orchestration software factory strategy also returned HTTP 432. Intake records that the speaker treats agent orchestration as one of the hardest factory problems, that Notion can orchestrate the demo agents without committing to a lab, and that polish and large feedback at Notion run through software factories. No Tavily page confirmed that strategy. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Notion manage agent capability",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up queries Notion agents official documentation and Notion launched manage agent also returned HTTP 432. Intake records that the speaker launched a manage agent capability that day and that the demo is an active Notion document. Heard manage agent was not confirmed on an opened official page. No named public framework was returned. No framework name was filled from memory. Packet agent-API URLs were not treated as a confirmed framework."
+    },
+    "tools": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Notion Claude Decagon Codeex agents",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up query Notion Claude Code Decagon agents document demo also returned HTTP 432. Heard tools named in intake are Claude, MJ, Decagon agents, a TL, Claude Code as a comparison, and heard Codeex. Heard Codeex was not equated to printed CodeEx or printed Codex. Claude was not rewritten as Anthropic. Packet URLs were not returned and were not treated as tools for this direction."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 18,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "https_query_sent": "Notion software factories agent orchestration",
+    "https_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "https_response_path": "directions/agent_architecture_harnesses/tavily/https-search.json",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. Parent already observed MCP and HTTPS HTTP 432. This scout attempted 18 direction queries plus one HTTPS search and stopped after that confirming set. tvly was not on PATH and was not installed. The key was not printed. No Tavily URL was returned. The shortlist of Tavily URLs is empty. Packet leads that Tavily did not return were listed separately and were not shortlisted. Heard Codeex was not equated to printed CodeEx or printed Codex. Heard Verscell was not equated to printed Vercel. Firecrawl was not called. No snippets were written. No page was opened by this scout."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  }
+}

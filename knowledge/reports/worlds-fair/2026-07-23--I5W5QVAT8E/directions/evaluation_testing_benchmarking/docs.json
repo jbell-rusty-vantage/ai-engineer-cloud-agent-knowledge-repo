@@ -1,0 +1,149 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T16:38:21Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "packages_named_note": "captures.json packages_named is []. The opened YouTube title and description name no software library, package, GitHub owner/repo, or install command. No package was invented.",
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package, library, or SDK. captures.json records capture_count 1, packages_named [], owner_repo null, and fetched [https://www.youtube.com/watch?v=-I5W5QVAT8E]. The opened YouTube title and description print Notion's Token Town — Sarah Sachs, Notion, Sarah Sachs, Notion, AI Switzerland, Opus, cost per capability per second, open weight models, lethal trifecta, and AI Anna Wintour. Those printed strings are a talk title, a person, a company, an approach name, a model, a metric phrase, a model class, a security phrase, and a nickname. None is an installable package, library, or SDK. A product name such as Notion is not by itself a library. The description does not print Parallel, trajectory, eval, benchmark, latency, tool error, Philip, BE 10, or BE10. Packet URLs, including developers.notion.com agent-API and llms.txt leads, were not shortlisted and were not opened. Packet names are not captures. Scout query strings are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": false,
+  "captures_empty": false,
+  "capture_count": 1,
+  "tavily_http_status": 432,
+  "fetched": [
+    "https://www.youtube.com/watch?v=-I5W5QVAT8E"
+  ],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Notion",
+      "where": "captures/youtube.md heading Notion's Token Town — Sarah Sachs, Notion; captures/youtube.md Description; captures.json locators.printed_title and printed_description; captures.json name_separation.notion",
+      "why": "Printed company and product name on the opened YouTube title and description. A product name such as Notion is not by itself a library unless the capture names a package or SDK. The capture names neither a Notion package nor a Notion SDK. Packet homepage https://notion.com/ was not opened."
+    },
+    {
+      "name": "Notion agents",
+      "where": "captures/youtube.md Description; captures/youtube.md Description Timestamps 19:46 - Live demo: orchestrating Notion agents into a PR",
+      "why": "Printed product-feature string on the opened description. The capture does not name a Notion agent API package or SDK. Packet URL https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta was not shortlisted and was not opened. Packet names are not captures."
+    },
+    {
+      "name": "Opus",
+      "where": "captures/youtube.md Description; captures.json locators.printed_description; captures.json name_separation.opus",
+      "why": "Printed model name. Heard opus was not equated to printed Opus by this capture. A model name is not a package, library, or SDK."
+    },
+    {
+      "name": "open weight models",
+      "where": "captures/youtube.md Description; captures/youtube.md Description Timestamps 15:04 - Open weight models for the middle; captures.json locators.printed_description and chapter_headings",
+      "why": "Printed model-class string. A model class is not a package, library, or SDK."
+    },
+    {
+      "name": "AI Switzerland",
+      "where": "captures/youtube.md Description; captures.json locators.printed_description",
+      "why": "Printed approach name on the opened description. An approach name is not a package, library, or SDK."
+    },
+    {
+      "name": "cost per capability per second",
+      "where": "captures/youtube.md Description; captures.json locators.printed_description; captures.json name_separation.trajectory_evals",
+      "why": "Printed metric phrase. The opened description does not print trajectory, eval, Parallel, or latency. A metric phrase is not a package, library, or SDK."
+    },
+    {
+      "name": "lethal trifecta",
+      "where": "captures/youtube.md Description; captures/youtube.md Description Timestamps 17:53 - Security: the lethal trifecta; captures.json locators.printed_description",
+      "why": "Printed security phrase. Outside this evaluation question as a package lookup. A security phrase is not a package, library, or SDK. Packet URL https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/ was not opened."
+    },
+    {
+      "name": "Sarah Sachs",
+      "where": "captures/youtube.md heading; captures/youtube.md Description; captures.json locators.printed_speaker; captures.json name_separation.sarah",
+      "why": "Printed person. Heard Sarah was not equated to printed Sarah Sachs by this capture. A person name is not a package, library, or SDK."
+    },
+    {
+      "name": "AI Anna Wintour",
+      "where": "captures/youtube.md Description Timestamps 1:25; captures.json locators.printed_description; captures.json name_separation.anna_wintour",
+      "why": "Printed nickname. Heard Anna Winter was not equated to printed Anna Wintour. A person nickname is not a package, library, or SDK."
+    },
+    {
+      "name": "AI Engineer",
+      "where": "captures/youtube.md Uploaded by; captures.json locators.printed_channel",
+      "why": "Printed channel name. A channel name is not a package, library, or SDK."
+    },
+    {
+      "name": "CPUs, GPUs, CSV, and PDF",
+      "where": "captures/youtube.md Description; captures/youtube.md Description Timestamps 17:00 - CPUs over GPUs and governance",
+      "why": "Printed hardware and file-format strings. None is a package, library, or SDK."
+    },
+    {
+      "name": "Parallel",
+      "where": "captures.json question; captures.json name_separation.parallel; scout.json queries Notion Parallel web search provider review trajectory evals",
+      "why": "Heard organization string. The opened YouTube title and description print no Parallel. Heard Parallel was not equated to a homepage. An organization name is not a package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "Philip at BE 10 and Philip at BE10",
+      "where": "captures.json question; captures.json name_separation.philip_be_10 and name_separation.be_10; scout.json queries Philip at BE 10 open weight gap slide and Philip at BE10 open weight gap slide",
+      "why": "Heard Philip at BE 10 was not equated to printed Philip at BE10. The opened YouTube title and description print neither Philip, BE 10, nor BE10. A person or organization string is not a package, library, or SDK. Catalog Philips were not substituted."
+    },
+    {
+      "name": "trajectory-level evals, posted benchmark, tool errors, and eval expertise",
+      "where": "captures.json question; captures.json name_separation.trajectory_evals, name_separation.benchmark, name_separation.tool_errors_latency, and name_separation.eval_expertise_labs; scout.json queries",
+      "why": "Heard evaluation strings from the direction question and scout queries. The opened YouTube title and description print none of those strings. The recording names no public benchmark. A heard eval or benchmark string is not a package, library, or SDK. The YouTube auto-caption Transcript section was not used."
+    },
+    {
+      "name": "https://developers.notion.com/guides/notion-agent-apis/upgrading-to-public-beta, https://developers.notion.com/llms.txt, and https://www.createwith.com/tool/notion/updates/notion-launches-agent-orchestration-with-external-agents-api-and-sdk",
+      "where": "captures.json not_opened_packet_urls; scout.json not_shortlisted and unconfirmed_packet_leads",
+      "why": "Packet Notion docs and agent-API leads. Those URLs were not shortlisted and were not opened. Packet names are not captures. The opened YouTube capture does not name a Notion SDK or package."
+    },
+    {
+      "name": "https://notion.com/, https://www.notion.com/blog/speed-structure-and-smarts-the-notion-ai-way, https://www.notion.com/product, https://www.notion.com/releases/2026-08-14, https://orply.com/articles/ai-engineer/notion-s-token-town-sarah-sachs-notion-42fa6f52, https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/, https://techcrunch.com/2026/06/07/notion-restores-access-to-anthropic-after-service-disruption/?utm_source=dlvr.it&utm_medium=twitter, and https://theagenttimes.com/articles/notion-restores-anthropic-access-after-disruption-tests-mult-6a1db66b",
+      "where": "captures.json not_opened_packet_urls; scout.json not_shortlisted",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not opened. Packet names are not captures. Context7 does not establish a paper, a case study, or what the speaker said."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Notion Parallel GitHub, BE 10 GitHub, BE10 GitHub, and Notion posted benchmark GitHub",
+      "why": "Repository hunt host. Scout repository queries were not sent after plan_limit. Intake records that the recording names no GitHub owner or repository. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "name_separation": {
+    "philip_be_10": "Heard Philip at BE 10 was not equated to printed Philip at BE10. Context7 was not used to equate them.",
+    "be_10": "Heard BE 10 was not equated to printed BE10. Context7 was not used to equate them.",
+    "catalog_philips": "Heard Philip was not equated to catalog Philip Rathle, Philipp Krenn, Philip Kiely, or Philipp Schmid. Context7 was not used to equate them.",
+    "parallel": "Heard Parallel was not equated to a homepage. Context7 was not queried for Parallel.",
+    "notion": "The opened YouTube title and description print Notion. Notion is a company and product name. The capture names no Notion package or SDK, so Context7 was not queried for Notion.",
+    "sarah": "Heard Sarah was not equated to printed Sarah Sachs by this capture. Context7 was not used to equate them.",
+    "anna_wintour": "Heard Anna Winter was not equated to printed Anna Wintour. Context7 was not used to equate them.",
+    "opus": "Heard opus was not equated to printed Opus by this capture. A model name is not a library.",
+    "benchmark": "The recording says a benchmark they posted and that it is stale on purpose. It names no public benchmark. No printed benchmark name was substituted. Context7 does not establish a benchmark.",
+    "trajectory_evals": "The recording says trajectory-level evals change the Parallel cost and latency reading. The opened YouTube description prints cost per capability per second. Context7 does not establish that claim."
+  },
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/captures/youtube.md",
+    "directions/evaluation_testing_benchmarking/captures/youtube.json",
+    "directions/evaluation_testing_benchmarking/scout.json"
+  ],
+  "youtube_transcript_section_used": false,
+  "note": "The opened YouTube capture names no package, library, or SDK, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. The YouTube auto-caption Transcript section was not used. Printed Notion, Notion agents, Opus, open weight models, AI Switzerland, cost per capability per second, lethal trifecta, Sarah Sachs, AI Anna Wintour, and AI Engineer were recorded and were not queried. Heard Parallel, Philip at BE 10, BE 10, trajectory-level evals, the posted benchmark, tool errors, and eval expertise remain separate from any printed packet spelling. Packet URLs were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. Nothing was committed. Transcript text was not copied.",
+  "transcript_text_copied": false,
+  "mission_seeded": false
+}

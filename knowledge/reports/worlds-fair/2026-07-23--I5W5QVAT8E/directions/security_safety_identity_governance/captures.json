@@ -1,0 +1,143 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "category_code": "security_safety_identity_governance",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T16:36:45Z",
+  "question": "What do opened sources establish about the security claims in -I5W5QVAT8E: the next-six-months security frame, the lethal trifecta attributed to heard Simon Wilson, private data, untrusted content through ingestion MCP or email, external communication including web-search payloads, sandboxes, and governance visibility, keeping heard Simon Wilson separate from printed Simon Willison unless a captured page equates them?",
+  "scout_path": "artifacts/runs/f021f34f-5780-4814-92ad-970b80b6e47a/directions/security_safety_identity_governance/scout.json",
+  "scout_sha256": "944067bc69b6757d9d80ebeb905a18e5812934bafa09e159dcbc124c40febe22",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 16,
+  "firecrawl_called": false,
+  "search_called": false,
+  "new_urls_opened": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "youtube_fetched": false,
+  "github_fetched": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "pdf_committed": false,
+  "fetched": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "capture_count": 0,
+  "capture_markdown_written": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "locators": [],
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every query and no URL. Packet leads are not scout-returned URLs. The packet lethal-trifecta URL was listed only as an unconfirmed packet lead and was not shortlisted, so it was not fetched. Firecrawl was not called because there was no shortlisted URL to capture.",
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. The packet URL https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/ is a packet lead only. The scout did not list it as a returned shortlist URL, so it was not fetched. Other packet README URLs were outside this direction's question and were not added. Heard Simon Wilson was not equated to printed Simon Willison. The packet host prints simonwillison. No page was opened that could equate those strings. Notion remains the company of this talk. No page was opened that could name a division. The August packet is a lead and is not evidence. No capture markdown was written. No PDF was committed. No transcript text is in this file. No jailbreak procedure, exploit step, payload recipe, or reproduction query was captured. No mission was seeded.",
+  "name_separation": {
+    "heard_simon_wilson_not_equated_to_printed_simon_willison": "Heard Simon Wilson was not equated to printed Simon Willison. Those strings stay separate. No page was opened that could equate them.",
+    "packet_host_prints_simonwillison": "The packet lethal-trifecta URL host prints simonwillison. That packet lead was not opened. Heard Simon Wilson was not equated to the printed packet host.",
+    "heard_mcp": "Heard MCP was named beside ingestion and email as an untrusted-content path. No MCP specification page was on the shortlist. No page was opened.",
+    "notion": "Notion is the company of this talk. Notion is not a mega-company parent unless a source says a division. No page was opened that could name a division."
+  },
+  "not_opened": [
+    {
+      "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "reason": "Unconfirmed packet lead. Scout listed this URL only under unconfirmed_packet_leads. tavily_returned false. shortlisted false. Packet leads are not scout-returned URLs. Not fetched."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=-I5W5QVAT8E",
+      "reason": "Scout did not shortlist this URL. Not invented. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com lethal trifecta LLM agents",
+        "site:github.com MCP untrusted content prompt injection",
+        "site:github.com AI agent sandbox security demo"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake recorded that the recording names no GitHub owner or repository. Packet repository URLs were not returned and were not opened."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org lethal trifecta private data untrusted content",
+        "site:arxiv.org prompt injection private data external communication agents"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake recorded that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "lethal trifecta Simon Wilson private data untrusted content",
+        "Notion AI security sandbox governance visibility",
+        "MCP untrusted content ingestion email private data",
+        "LLM agents web search payloads external communication",
+        "next six months AI security more than capability",
+        "Notion AI agents security lethal trifecta case study",
+        "Notion AI governance visibility who uses the data"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. Packet case-study URLs were not returned and were not opened. Heard Simon Wilson was not equated to printed Simon Willison. Notion remains the company of this talk."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "AI agent sandboxes deterministic security demonstration",
+        "site:github.com AI agent sandbox security demo"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. Packet demonstration URLs were not returned and were not opened. No notebook, runnable example, or repository walk-through was captured. The recording names sandboxes and computers. No demonstration URL was returned."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is security_safety_identity_governance. No separate strategy, framework, or tooling capture was invented.",
+    "packet_lethal_trifecta": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/ was not on the shortlist. It was not fetched."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false,
+  "exploit_steps_restated": false,
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called; parent already recorded HTTPS HTTP 432",
+    "cli": "not invoked; assignment named Tavily only and MCP tavily_search is connected",
+    "query_count": 16,
+    "url_returned": false,
+    "firecrawl_called": false
+  },
+  "captures": []
+}

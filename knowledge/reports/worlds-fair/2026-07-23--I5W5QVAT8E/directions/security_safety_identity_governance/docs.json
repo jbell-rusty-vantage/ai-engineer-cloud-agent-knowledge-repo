@@ -1,0 +1,103 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "category_code": "security_safety_identity_governance",
+  "run_id": "f021f34f-5780-4814-92ad-970b80b6e47a",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T16:38:20Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package, library, or SDK. This direction's captures.json records capture_count 0, captures [], fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. Scout query strings, packet leads, the direction question, and intake entity names are not captured packages. Intake entities.json absent_kinds.library says the recording names no software library. Heard MCP is a protocol named beside ingestion and email as an untrusted-content path. MCP is a protocol, not automatically a library. No capture named an MCP package, library, or SDK. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. No exploit configuration was written.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "MCP",
+      "where": "captures.json question; captures.json name_separation.heard_mcp; scout.json entity_ids proto-mcp; scout.json queries MCP untrusted content ingestion email private data, site:github.com MCP untrusted content prompt injection, and Model Context Protocol official specification security; intake entity proto-mcp kind protocol",
+      "why": "Heard protocol string. The speaker lists MCP beside ingestion and email as a path for untrusted content. MCP is a protocol, not automatically a library. No MCP specification page was on the shortlist. No capture named an MCP package, library, or SDK. A scout query string and an intake entity are not a captured package."
+    },
+    {
+      "name": "Model Context Protocol",
+      "where": "scout.json query Model Context Protocol official specification security",
+      "why": "Scout official-docs hunt string. The recording names MCP and does not name a specification page. Heard MCP was not expanded from a capture. A scout query string is not a captured package. No capture named a Model Context Protocol package, library, or SDK."
+    },
+    {
+      "name": "lethal trifecta",
+      "where": "captures.json question; captures.json hunts.case_study; scout.json queries lethal trifecta Simon Wilson private data untrusted content, Simon Willison lethal trifecta, Simon Wilson lethal trifecta, Notion AI agents security lethal trifecta case study, site:github.com lethal trifecta LLM agents, and site:arxiv.org lethal trifecta private data untrusted content; intake entity concept-lethal-trifecta",
+      "why": "Heard concept string attributed to heard Simon Wilson. A concept name is not an installable package named by a capture. No capture named a lethal-trifecta package, library, or SDK."
+    },
+    {
+      "name": "Simon Wilson",
+      "where": "captures.json question; captures.json name_separation.heard_simon_wilson_not_equated_to_printed_simon_willison; scout.json queries lethal trifecta Simon Wilson private data untrusted content and Simon Wilson lethal trifecta; intake entity p-simon-wilson",
+      "why": "Heard person string. Heard Simon Wilson was not equated to printed Simon Willison. A person name is not a package named by a capture."
+    },
+    {
+      "name": "Simon Willison",
+      "where": "captures.json name_separation.packet_host_prints_simonwillison; scout.json query Simon Willison lethal trifecta; packet URL https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "why": "Printed catalog and packet-host string kept separate from heard Simon Wilson. The packet lethal-trifecta URL was an unconfirmed packet lead. It was not shortlisted and was not fetched. Packet names are not captures. No capture named a package."
+    },
+    {
+      "name": "Notion",
+      "where": "captures.json name_separation.notion; scout.json queries Notion AI security sandbox governance visibility, Notion AI agents security lethal trifecta case study, and Notion AI governance visibility who uses the data; intake entity o-notion",
+      "why": "Company of this talk. Notion is not a mega-company parent unless a source says a division. An organization name is not a package named by a capture. No capture named a Notion package, library, or SDK."
+    },
+    {
+      "name": "Notion AI",
+      "where": "scout.json queries Notion AI security sandbox governance visibility, Notion AI agents security lethal trifecta case study, and Notion AI governance visibility who uses the data",
+      "why": "Scout query product string. A scout query string is not a captured package. No capture named a Notion AI package, library, or SDK."
+    },
+    {
+      "name": "sandboxes",
+      "where": "captures.json question; captures.json hunts.demonstration; scout.json queries AI agent sandboxes deterministic security demonstration and site:github.com AI agent sandbox security demo",
+      "why": "Heard security-path string. The recording names sandboxes and computers. No capture named a sandbox package, library, or SDK."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json site:github.com queries",
+      "why": "Repository hunt host. Intake recorded that the recording names no GitHub owner or repository. hunts.repository.owner_repo is null. No owner, repository, or package was named by a capture."
+    },
+    {
+      "name": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+      "where": "captures.json not_opened; scout.json unconfirmed_packet_leads",
+      "why": "Unconfirmed packet lead. Tavily did not return this URL. It was not shortlisted and was not fetched. Packet URLs are not captures. No capture named a package from that page."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=-I5W5QVAT8E",
+      "where": "captures.json not_opened",
+      "why": "Scout did not shortlist this URL. It was not opened. A YouTube watch URL is not a captured package."
+    }
+  ],
+  "captures_checked": [
+    "directions/security_safety_identity_governance/captures.json",
+    "directions/security_safety_identity_governance/scout.json"
+  ],
+  "note": "captures.json captures is empty, urls_fetched is empty, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. MCP is a protocol, not automatically a library. Heard MCP was not treated as a captured package. Heard Simon Wilson was not equated to printed Simon Willison. The packet lethal-trifecta URL was not queried. Notion remains the company of this talk. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. Exploit steps were not restated. No exploit configuration was written. No mission was seeded.",
+  "transcript_text_copied": false,
+  "exploit_steps_restated": false,
+  "exploit_configuration_written": false,
+  "packet_used_as_evidence": false
+}

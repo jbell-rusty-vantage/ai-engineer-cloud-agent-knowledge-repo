@@ -1,0 +1,44 @@
+# Assertions — -I5W5QVAT8E
+
+Status is draft. Transcript text is not copied.
+
+- `c1` asserted, `s1`.
+- `c2` asserted, `s2`.
+- `c3` asserted, `s3`.
+- `c4` asserted, `s1`, `s3`, `s4`.
+- `c5` asserted, `s4`.
+- `c6` asserted, `s5`.
+- `c7` asserted, `s2`, `s3`.
+- `c8` asserted, `s2`.
+- `c9` asserted, `s3`, `s4`, `s5`.
+- `c10` asserted, `s1`.
+- `c11` asserted, `s3`.
+- `c12` asserted, `s9`.
+- `c13` asserted, `s1`.
+- `c14` asserted, `s3`.
+- `c15` asserted, `s9`.
+- `c16` asserted, `s7`.
+- `c17` asserted, `s1`, `s3`.
+- `c18` asserted, `s4`, `s12`.
+- `c19` asserted, `s1`, `s4`, `s11`.
+- `c20` contested, `s1`, `s4`, `s13`.
+- `c21` asserted, `s13`.
+- `c22` contested, `s1`, `s4`.
+- `c23` asserted, `s1`.
+- `c24` asserted, `s8`.
+- `c25` asserted, `s15`.
+- `c26` asserted, `s1`.
+- `c27` asserted, `s4`, `s10`.
+- `c28` contested, `s1`, `s4`, `s10`.
+- `c29` asserted, `s18`.
+- `c30` asserted, `s1`, `s4`.
+- `c31` contested, `s1`, `s5`.
+- `c32` contested, `s1`, `s4`.
+- `c33` contested, `s1`, `s4`.
+- `c34` asserted, `s6`.
+- `c35` asserted, `s14`, `s17`.
+- `c36` insufficient, `s1`, `s4`, `s13`.
+- `c37` insufficient, `s4`, `s6`, `s7`, `s8`.
+- `c38` asserted, `s1`, `s4`, `s9`.
+- `c39` asserted, `s4`, `s5`, `s8`, `s14`.
+- `c40` asserted, `s1`, `s2`.

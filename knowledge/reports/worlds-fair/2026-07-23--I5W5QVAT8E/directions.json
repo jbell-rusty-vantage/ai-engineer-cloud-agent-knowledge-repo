@@ -1,0 +1,99 @@
+{
+  "video_id": "-I5W5QVAT8E",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "general_purpose",
+    "enterprise_operations",
+    "personal_productivity"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The demo uses Claude, Claude Code, and heard Codeex as agents inside a Notion document. The talk is not a coding-agent product talk. Taxonomy exclusion sends a general platform and orchestration talk elsewhere."
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "The recording names MCP as one untrusted-content path in the lethal-trifecta section, and CLI as a deterministic tool-call path. Protocol design is not the subject."
+    },
+    {
+      "category_code": "inference_model_systems",
+      "reason": "Token price, output-token burn, and model switching are vendor and platform decisions. The talk is not about serving, batching, KV cache, or quantization."
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "The recording says RL on top of open weights as one option. That is a short aside. The talk is not an SFT, RLHF, or continual-learning talk."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording says multi-agent orchestration and software factories. It does not describe workflows, queues, retries, or durable execution runtimes. Taxonomy exclusion sends in-memory agent loops to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "Governance is framed as visibility, maintainability, and control. Production tracing and incident response are not the subject."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 2; person_match_count 0. Earlier catalog Notion rows are Linus Lee YvobVu1l7GI and Geoffrey Litt WkBPX-oDMnA. Neither has a ledger line, committed bundle, or Drive folder. Same company, different people. Heard Sarah was not equated to printed Sarah Sachs.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": 432,
+    "cli": "tvly not on PATH",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Parent pass may later capture packet-lead URLs and Firecrawl-found pages only after teams mark insufficient."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the platform claims in -I5W5QVAT8E: model agnosticism, Notion auto model handling about 75 percent of traffic, AI Switzerland, cost per capability per second across trajectories, Parallel as web search provider, open-weight models for moderate tasks, workers / CLI / CSV-to-PDF / SQL as CPU paths, and vendor pricing exhibits, keeping heard Sarah, opus, Kimmy 26, GPT 52, GLM 52, Verscell, and BE 10 separate from printed Sarah Sachs, Opus, Kimi, GPT-5.2, GLM, Vercel, and BE10 unless a captured page equates them?",
+      "entity_ids": [
+        "p-sarah-heard",
+        "p-sarah-sachs-printed",
+        "o-notion",
+        "prod-auto-model",
+        "o-parallel",
+        "prod-workers",
+        "m-kimmy-26",
+        "m-gpt-52",
+        "m-glm-52"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about agent orchestration and software factories in -I5W5QVAT8E: the Notion document demo with Claude, MJ, Decagon, TL, Claude Code, and heard Codeex; the manage-agent launch; Rejieve's internal factory view; and heard Verscell staging-to-shipping, naming Notion's division and recording strategy, framework, and tools separately, and marking any missing piece insufficient?",
+      "entity_ids": [
+        "o-notion",
+        "prod-claude",
+        "prod-claude-code",
+        "prod-codeex-heard",
+        "o-decagon",
+        "p-mj",
+        "p-rejieve",
+        "o-verscell-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "question": "What do opened sources establish about the security claims in -I5W5QVAT8E: the next-six-months security frame, the lethal trifecta attributed to heard Simon Wilson, private data, untrusted content through ingestion MCP or email, external communication including web-search payloads, sandboxes, and governance visibility, keeping heard Simon Wilson separate from printed Simon Willison unless a captured page equates them?",
+      "entity_ids": [
+        "p-simon-wilson",
+        "concept-lethal-trifecta",
+        "proto-mcp",
+        "o-notion"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened sources establish about evaluation claims in -I5W5QVAT8E: trajectory-level evals versus single-call latency or cost, the posted Parallel review, the stale-on-purpose benchmark, tool-error and latency measurement, eval expertise exchanged with labs, and Philip at BE 10's gap-closing slide, keeping heard Philip and BE 10 separate from printed BE10 and from other catalog Philips unless a captured page equates them?",
+      "entity_ids": [
+        "o-parallel",
+        "p-philip",
+        "o-be-10-heard",
+        "eval-posted-benchmark",
+        "o-notion"
+      ],
+      "depends_on": []
+    }
+  ]
+}
