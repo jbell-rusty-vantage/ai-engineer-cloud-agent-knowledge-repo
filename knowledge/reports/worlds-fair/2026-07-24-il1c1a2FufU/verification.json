@@ -1,0 +1,203 @@
+{
+  "video_id": "il1c1a2FufU",
+  "bundle_id": "2026-07-24-il1c1a2FufU",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-23T13:05:00Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "The local transcript file is 71158 bytes with sha256 822130d7b5b2882c6fc1e1691efe49f13f389e4de0e5aa6d850b6bea6e189767, matching the cited storage object path. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "Catalog line 843 prints Full Workshop: Setting Yourself Up for Success —Jason Liu, OpenAI Codex, organization OpenAI, category Agent Architecture & Harnesses, form workshop, and Published 2026-07-24."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "The YouTube capture and the re-fetched watch page print the same workshop title, Uploaded at 2026-07-24, Published at 2026-07-24, length 1:15:02, and speaker line Jason Liu — Developer Experience, OpenAI. The Transcript section was not used."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The talk-page capture and re-fetch print title Full Workshop: Setting Yourself Up for Success — Jason Liu, OpenAI Codex, speaker Jason Liu, and organization OpenAI."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The speaker-page capture and re-fetch print Jason Liu, Conference affiliation: Developer Experience, OpenAI, and link this workshop."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "The jxnl.co capture and re-fetch print that Jason Liu is a Developer Experience Engineer on the Codex team at OpenAI and the creator of Instructor."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "The storage transcript says the speaker is Jason, that he works at OpenAI, and later that he is on the DX team. It does not say Liu. Heard Jason was not equated to printed Jason Liu from the recording alone. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "YouTube, the talk page, the speaker page, and jxnl.co print Jason Liu. The YouTube title and talk page print OpenAI Codex. That printed identity stays separate from the heard given name. This is not a surname-only speaker match."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "queue.json storage_created_at is 2026-08-22T20:34:39.135Z. Catalog and YouTube publication date is 2026-07-24. Storage time is not a publication date."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "intake/continuity.json records match_count 1 and person_match_count 0. Catalog line 441 is the earlier Codex row w7IMuYsBNr8, speaker Fouad Matin, published 2025-07-30. No person match rests on a shared surname."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "Catalog line 912 and the ledger print shRR1e2HXMk, Dominik Kundel, published 2026-08-10. That talk is later than 2026-07-24 and is not an earlier continuity match."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "The storage transcript frames the work as three acts: bring context in, work on it, and take actions out. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The Codex-maxxing capture and re-fetch Durable threads section say compaction changed the author's behavior and that he keeps pinned megathreads, including a Chief of Staff thread. The URL date is 2026-05-10."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The talk-page capture and re-fetch Resources, From the talk list Jason Liu's Personal Codex Vault at https://github.com/jxnl/personal-monorepo-template."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The vault README at commit df863768495aaf524a2bf9b5b25ef2622a2591a1 titles the repo Personal Codex Vault, names canonical repo jxnl/personal-monorepo-template, and lists projects/, people/, and .codex/skills/. GitHub lists that commit as latest on retrieval, dated 2026-06-22."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The storage transcript says Jason has written a personal monorepo template on GitHub and hears the path as JXML/personal monorreo template. Those heard strings were not equated to jxnl until the talk page and GitHub README were opened. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The agents.md capture and re-fetch describe AGENTS.md as a README for agents and list Codex from OpenAI among tools that use it."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "Vault AGENTS.md at commit df863768495aaf524a2bf9b5b25ef2622a2591a1 says this repository is the shared-memory vault and names loop and ultragoal."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The loop skill at commit df863768495aaf524a2bf9b5b25ef2622a2591a1 creates a heartbeat automation on the current Codex thread with mode=create and kind=heartbeat."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "The ultragoal skill at commit df863768495aaf524a2bf9b5b25ef2622a2591a1 says a persistent goal needs an observable finish line and a verifier, and activation calls create_goal."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The skills docs capture and re-fetch say a skill is a directory with SKILL.md containing name and description, and that skills use progressive disclosure."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The openai/skills README capture and the README at commit 49f948faa9258a0c61caceaf225e179651397431 say the repository is deprecated and point to openai/plugins. GitHub lists that commit as latest on retrieval, dated 2026-06-24."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The plugin docs capture and re-fetch say plugins can include skills and MCP servers, Codex CLI has /plugins, and the IDE extension does not support plugins."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "The appshot docs capture and re-fetch say an appshot captures the frontmost window image and available text, and macOS Accessibility lets ChatGPT read available text from that window."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "The storage transcript says an appshot takes the image and the accessibility tree. Current appshot docs say image plus available text. Those wordings stay separate. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "The Computer Use docs capture and re-fetch say the ChatGPT desktop app can operate GUIs on macOS and Windows, and macOS needs Screen Recording and Accessibility permissions."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "The scheduled-task docs re-fetch says a task can be scheduled inside an existing chat, including minute-based follow-up loops, and gives a pull-request babysitting example. The run capture automations.md is a short summary; the locator was checked on the live page."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The Codex product-page capture and re-fetch say Codex is included in a ChatGPT plan and list Plus at $20 per month and Pro at $100 per month."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The Codex-maxxing capture and re-fetch have Heartbeats, Chief of Staff, and Goals sections."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "The storage transcript names no paper and no arXiv id. The claim stays insufficient. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "The storage transcript says a Gmail connector send can still be done in Chrome, a Slack connector file upload can still be done by computer use, and calls those security issues. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "The scheduled-task docs re-fetch says GPT-5.5 retired from Codex with ChatGPT sign-in on October 14, 2026. That date is after the 2026-07-24 talk."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "The cited docs were retrieved on 2026-12-23, after catalog Published 2026-07-24, so they are not talk-day product state."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "The storage transcript hears skill-set and Versel strings and does not print skills.sh. The skills.sh capture title and the re-fetch title are The Agent Skills Directory, and the page lists vercel-labs/skills. The claim stays provisional. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "Context7 HTTPS resolved /openai/codex as Codex CLI. The capture and the HTTPS re-open document /skills, /plugins, /agents, and /init creating AGENTS.md."
+    },
+    {
+      "claim_id": "c39",
+      "reason": "The storage transcript says he does not include write like me. The vault README at the cited commit offers write-like-me-bootstrap. Those two statements stay separate. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c40",
+      "reason": "The deprecated skills README names openai/plugins. The plugins README at commit 7c2121373f1000ac735b246de91e5301d6f8a565 is a curated Codex plugin examples repository. GitHub lists that commit as latest on retrieval, dated 2026-12-22."
+    },
+    {
+      "claim_id": "c41",
+      "reason": "The catalog title prints OpenAI Codex while the organization cell prints OpenAI. jxnl.co prints the Codex team at OpenAI. The talk is about the Codex division. Codex is not all of OpenAI."
+    },
+    {
+      "claim_id": "c42",
+      "reason": "The storage transcript names no paper. The talk-page further reading lists Speech and Smartphone Typing Study, which the recording does not name. The claim stays insufficient. No abstract was used as a method the guide says it explains. Transcript text is not copied."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c10",
+      "reason": "c10 cites s2, the Drive catalog. Catalog line 843 does not record Tavily HTTP 432. Intake and scout files record MCP HTTP 432, but those files are not the cited source."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The storage transcript compaction takeaway does not print about 400 sub agents. The nearby compaction wording uses a different count phrase and a different sub-agent spelling. c14 cites only s1. Transcript text is not copied."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "The storage transcript describes a flight check-in, an Amazon wait list, and developer-experience triage, and later prints like $400. It does not print refund or about $400. c33 cites only s1. Transcript text is not copied."
+    }
+  ],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The clone lines are present in README.md Manual Setup at jxnl/personal-monorepo-template commit df863768495aaf524a2bf9b5b25ef2622a2591a1, matching the vault capture. runnable true is supported for those copied lines."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "mode=create, kind=heartbeat, destination=thread, and status=ACTIVE are present in .codex/skills/loop/SKILL.md at commit df863768495aaf524a2bf9b5b25ef2622a2591a1."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "$skill-installer gh-address-comments is present in openai/skills README.md at commit 49f948faa9258a0c61caceaf225e179651397431, matching the skills capture."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The skill-directory sentence is present on https://developers.openai.com/codex/skills in the capture and on the re-fetched page."
+    },
+    {
+      "snippet_id": "sn5",
+      "reason": "Set me up with jxnl/personal-monorepo-template as ~/vault is present in README.md Fast Start at commit df863768495aaf524a2bf9b5b25ef2622a2591a1."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Heard Jason was not equated to printed Jason Liu from the recording alone. Continuity person_match_count is 0; no speaker match rests on a shared surname. Codex is the division; the catalog organization cell OpenAI is the parent. No paper abstract was used as a method the guide says it explains. snippets sn1 through sn5 were found at the cited path and commit or docs locator. guide.md cites c29 for a default-sandbox sentence that c29 does not state; the live scheduled-task page does say scheduled tasks use default sandbox settings. guide.md was not rewritten. Status stays draft."
+}

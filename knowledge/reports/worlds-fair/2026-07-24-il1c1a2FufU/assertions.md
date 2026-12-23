@@ -1,0 +1,46 @@
+# Assertions — il1c1a2FufU
+
+Status is draft. Transcript text is not copied.
+
+- `c1` asserted, `s1`, storage object path and hash.
+- `c2` asserted, `s2`, catalog line 843.
+- `c3` asserted, `s3`, YouTube title, dates, speaker line. The YouTube Transcript section was not used.
+- `c4` asserted, `s4`, talk-page heading.
+- `c5` asserted, `s5`, speaker-page affiliation.
+- `c6` asserted, `s6`, jxnl.co biography.
+- `c7` asserted, `s1`, heard Jason, OpenAI, DX team. Liu was not heard.
+- `c8` asserted, printed pages settle Jason Liu.
+- `c9` asserted, storage time is not a publication date.
+- `c10` asserted after verifier rejection of the catalog citation. Tavily HTTP 432 is a session observation, not a catalog fact.
+- `c11` asserted, continuity.json.
+- `c12` asserted, later Kundel talk is later.
+- `c13` asserted, `s1`.
+- `c14` asserted after verifier wording correction: five weeks old and 400 sub aents.
+- `c15` asserted, `s7`.
+- `c16` asserted, `s4`.
+- `c17` asserted, `s8`.
+- `c18` asserted, heard vault path kept separate until pages opened.
+- `c19` asserted, `s16`.
+- `c20` asserted, `s9`.
+- `c21` asserted, `s10`.
+- `c22` asserted, `s11`.
+- `c23` asserted, `s12`.
+- `c24` asserted, `s18`.
+- `c25` asserted, `s13`.
+- `c26` asserted, `s14`.
+- `c27` asserted, talk wording kept separate from current docs.
+- `c28` asserted, `s15`.
+- `c29` asserted, `s19`.
+- `c30` asserted, `s17`, retrieval-day prices.
+- `c31` asserted, `s7`.
+- `c32` insufficient, no paper named.
+- `c33` asserted after verifier wording correction: Amazon wait list and like $400, not refund.
+- `c34` asserted, `s1`.
+- `c35` asserted, `s19`, later retirement date.
+- `c36` asserted, retrieval-day docs are later than the talk.
+- `c37` provisional, skills.sh not equated from the recording alone.
+- `c38` asserted, `s20`.
+- `c39` asserted, write-like-me talk statement versus current README.
+- `c40` asserted, `s18`, `s21`.
+- `c41` asserted, Codex division.
+- `c42` insufficient, no paper.

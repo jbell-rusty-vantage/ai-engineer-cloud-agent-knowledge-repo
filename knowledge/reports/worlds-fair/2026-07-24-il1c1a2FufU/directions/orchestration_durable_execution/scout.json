@@ -1,0 +1,602 @@
+{
+  "video_id": "il1c1a2FufU",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "category_code": "orchestration_durable_execution",
+  "question": "What do opened sources establish about durable Codex work in il1c1a2FufU: heartbeat automations, slash goal verification, ultra goal with goal MD and state MD, the loop skill that babysits a pull request, and monitor threads that create triage threads, without equating heard spellings to printed packet names unless a captured page does so?",
+  "entity_ids": [
+    "o-codex",
+    "prod-codex-app",
+    "skill-loop",
+    "skill-ultra-goal",
+    "case-amazon-refund",
+    "case-dx-triage",
+    "case-wednesday-powerpoint"
+  ],
+  "division": "Codex",
+  "division_note": "Intake records that the recording says Jason works at OpenAI and later that he is on the DX team. The work demonstrated is Codex, also heard as Codeex, codecs, codeex, and Codus. Codex is the division. Codex is not all of OpenAI. Heard DX team was not rewritten as printed Developer Experience. No Tavily URL returned, so no page settled the division or equated those spellings.",
+  "do_not_equate": {
+    "codeex_codecs_codeex_codus_not_equated_to_codex": "Heard Codeex, codecs, codeex, and Codus were searched separately from printed Codex. The recording also says Codex. Heard variants stay heard except where the recording itself says Codex. No Tavily URL returned, so those strings were not equated.",
+    "codeex_app_not_equated_to_codex_app": "Heard Codeex app and heard Codex application were searched separately from printed Codex app. No Tavily URL returned, so those strings were not equated.",
+    "slash_goal_not_equated_to_printed_goal_command": "Heard slash goal was searched separately from printed /goal and printed /goal Command. No Tavily URL returned, so those strings were not equated.",
+    "goal_md_not_equated_to_goal_md_file": "Heard goal MD and printed goal.md were searched as separate queries. No Tavily URL returned, so those strings were not equated.",
+    "state_md_not_equated_to_state_md_file": "Heard state MD and printed state.md were searched as separate queries. No Tavily URL returned, so those strings were not equated.",
+    "ultra_goal_heard_not_equated_to_printed_ultra_goal": "Heard Ultra Goal and ultra goal were searched separately from printed Ultra Goal, ultra goal skill, and Ultra Goal Skill. No Tavily URL returned, so those strings were not equated.",
+    "loop_skill_not_equated_to_dollar_loop": "Heard loop skill and loop were searched separately from printed loop, Loop skill, and talk-page $loop. No Tavily URL returned, so those strings were not equated.",
+    "heartbeat_automation_not_equated_to_printed_heartbeat_automations": "Heard heartbeat automation and heartbeat were searched separately from printed Heartbeat Automations. No Tavily URL returned, so those strings were not equated.",
+    "monitor_thread_not_equated_to_printed_monitor_thread_pattern": "Heard monitor thread and triage thread were searched separately from printed Monitor Thread Pattern. No Tavily URL returned, so those strings were not equated.",
+    "dx_triage_not_equated_to_printed_developer_experience_triage": "Heard DX triage skill and developer experience triage were searched separately from printed developer-experience triage. No Tavily URL returned, so those strings were not equated.",
+    "amazon_wait_list_not_equated_to_packet_autonomous_refund": "Heard Amazon, 75 minute wait list, and $400 were searched separately from printed Amazon refund and packet autonomous framing. No Tavily URL returned, so those strings were not equated.",
+    "wednesday_powerpoint_heard_not_equated_to_printed": "Heard PowerPoint every Wednesday night was searched separately from printed Wednesday-night PowerPoint. No Tavily URL returned, so those strings were not equated.",
+    "jason_not_equated_to_jason_liu": "Printed Jason Liu appeared only in printed-name queries. Heard Jason was not rewritten as printed Jason Liu. No Tavily URL returned.",
+    "codex_division_not_all_of_openai": "Queries named the Codex division. Parent OpenAI and printed OpenAI Codex were searched as parent-plus-division strings and were not treated as the whole of OpenAI. No Tavily URL returned.",
+    "monor_repo_not_equated_to_personal_monorepo_template": "Heard monor repo loop skill was searched separately from printed jxnl personal-monorepo-template. Talk-page GitHub URL was not added. No Tavily URL returned.",
+    "packet_and_talk_page_urls_not_scout_results": "Packet URLs including https://openai.com/codex, https://developers.openai.com/codex, https://github.com/jxnl/personal-monorepo-template, and https://gist.github.com/jxnl/e96b08aae7d01abf99b99f4b1ea9a321 were not returned by Tavily and were not added. Parent-captured YouTube and talk-page URLs are leads. Tavily did not return them, so they were not added to the shortlist."
+  },
+  "queries": [
+    {
+      "query": "Codex heartbeat automations durable work",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "retry",
+      "note": "Retry after parent and intake HTTP 432. Printed Codex. Heard Codeex, codecs, codeex, and Codus were not substituted."
+    },
+    {
+      "query": "Codeex heartbeat automation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex",
+      "note": "Heard Codeex. Printed Codex was not substituted."
+    },
+    {
+      "query": "codecs slash goal verification",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codecs",
+      "note": "Heard codecs and heard slash goal. Printed Codex and printed /goal were not substituted."
+    },
+    {
+      "query": "codeex Ultra Goal goal MD state MD",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex",
+      "note": "Heard codeex, Ultra Goal, goal MD, and state MD. Printed Codex, goal.md, and state.md were not substituted."
+    },
+    {
+      "query": "Codus loop skill babysit pull request",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codus",
+      "note": "Heard Codus and loop skill. Printed Codex and printed $loop were not substituted."
+    },
+    {
+      "query": "Codeex monitor thread create triage thread",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex",
+      "note": "Heard Codeex, monitor thread, and triage thread. Printed Codex and printed Monitor Thread Pattern were not substituted."
+    },
+    {
+      "query": "Amazon 75 minute wait list heartbeat 400",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard Amazon wait-list heartbeat case. Packet autonomous framing was not substituted."
+    },
+    {
+      "query": "codeex PowerPoint every Wednesday night",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard codeex and PowerPoint every Wednesday night. Printed Codex and printed Wednesday-night PowerPoint were not substituted."
+    },
+    {
+      "query": "developer experience triage skill DX triage",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard developer experience triage and DX triage. Printed developer-experience triage was not substituted."
+    },
+    {
+      "query": "monor repo loop skill",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_monor_repo",
+      "note": "Heard monor repo. Printed personal-monorepo-template was not substituted."
+    },
+    {
+      "query": "Codeex app heartbeat automations",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_prod-codex-app",
+      "note": "Heard Codeex app. Printed Codex app was not substituted."
+    },
+    {
+      "query": "Codex heartbeat automations",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_codex",
+      "note": "Printed Codex. Heard Codeex, codecs, codeex, and Codus were not substituted."
+    },
+    {
+      "query": "Codex /goal command verification",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_goal_command",
+      "note": "Printed /goal command. Heard slash goal was not substituted."
+    },
+    {
+      "query": "Codex Ultra Goal goal.md state.md",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_ultra_goal",
+      "note": "Printed Ultra Goal, goal.md, and state.md. Heard goal MD and state MD were not substituted."
+    },
+    {
+      "query": "Codex loop skill babysit pull request",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_loop_skill",
+      "note": "Printed Codex and loop skill. Heard Codus was not substituted."
+    },
+    {
+      "query": "Codex monitor thread triage thread",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_monitor_thread",
+      "note": "Printed Codex monitor thread and triage thread."
+    },
+    {
+      "query": "Jason Liu Codex Amazon refund heartbeat",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_case_amazon",
+      "note": "Printed Jason Liu and Amazon refund. Heard Jason and heard wait-list wording were not substituted."
+    },
+    {
+      "query": "Codex Wednesday-night PowerPoint Slack",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_case_wednesday",
+      "note": "Printed Wednesday-night PowerPoint. Heard PowerPoint every Wednesday night was not substituted."
+    },
+    {
+      "query": "OpenAI Codex durable execution heartbeat goal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_openai_codex",
+      "note": "Printed OpenAI Codex as parent-plus-division. Codex is not all of OpenAI."
+    },
+    {
+      "query": "jxnl personal-monorepo-template loop skill",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed jxnl personal-monorepo-template. Heard JXML and monor repo were not substituted. Talk-page GitHub URL was not added."
+    },
+    {
+      "query": "Jason Liu Codex chief of staff gist heartbeat",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_gist",
+      "note": "Printed Jason Liu chief of staff gist hunt. Packet gist URL was not added."
+    },
+    {
+      "query": "Codex division agent orchestration strategy pinned threads",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt naming the Codex division, not all of OpenAI."
+    },
+    {
+      "query": "Codex durable execution framework heartbeat goal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for durable Codex heartbeat and goal work."
+    },
+    {
+      "query": "Codex app heartbeat automations monitor threads tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for Codex app heartbeat automations and monitor threads."
+    },
+    {
+      "query": "site:github.com Codex heartbeat automation",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "GitHub repository hunt for Codex heartbeat automation."
+    },
+    {
+      "query": "site:github.com ultra goal skill Codex",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "GitHub repository hunt for ultra goal skill."
+    },
+    {
+      "query": "site:github.com loop skill Codex pull request",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "GitHub repository hunt for the loop skill that babysits a pull request."
+    },
+    {
+      "query": "site:arxiv.org durable execution agent heartbeat goal",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "arXiv paper hunt. No arXiv MCP tool is connected. arxiv.org was searched through Tavily."
+    },
+    {
+      "query": "Codex monitor thread demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for monitor threads that create triage threads."
+    },
+    {
+      "query": "Codex Amazon refund heartbeat case study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Printed Amazon refund case-study hunt. Heard wait-list wording was not substituted."
+    },
+    {
+      "query": "Codex $loop pull request mergeable",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_dollar_loop",
+      "note": "Talk-page printed $loop. Heard loop skill was not substituted."
+    },
+    {
+      "query": "codecs heartbeat automation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codecs",
+      "note": "Heard codecs. Printed Codex was not substituted."
+    },
+    {
+      "query": "slash goal verification step keeps going",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_slash_goal",
+      "note": "Heard slash goal. Printed /goal was not substituted."
+    },
+    {
+      "query": "goal MD file ultra goal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_goal_md",
+      "note": "Heard goal MD and ultra goal. Printed goal.md was not substituted."
+    },
+    {
+      "query": "state MD file work log ultra goal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_state_md",
+      "note": "Heard state MD. Printed state.md was not substituted."
+    },
+    {
+      "query": "heartbeat is just edit a text file",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_heartbeat",
+      "note": "Heard heartbeat as an editable text file."
+    },
+    {
+      "query": "Codex application heartbeat automation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_prod-codex-app",
+      "note": "Heard Codex application. Printed Codex app was not substituted."
+    },
+    {
+      "query": "Heartbeat Automations Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_heartbeat_automations",
+      "note": "Printed packet Heartbeat Automations. Heard heartbeat automation was not substituted."
+    },
+    {
+      "query": "Monitor Thread Pattern Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_monitor_thread_pattern",
+      "note": "Printed packet Monitor Thread Pattern. Heard monitor thread was not substituted."
+    },
+    {
+      "query": "ultra goal skill goal.md state.md",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_ultra_goal_skill",
+      "note": "Printed packet ultra goal skill, goal.md, and state.md. Heard goal MD and state MD were not substituted."
+    },
+    {
+      "query": "/goal Command Codex verification",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_goal_command",
+      "note": "Printed packet /goal Command. Heard slash goal was not substituted."
+    },
+    {
+      "query": "github.com/jxnl/personal-monorepo-template",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed talk-page repository string. The URL was not added because Tavily returned no URL."
+    },
+    {
+      "query": "arxiv long-running agent orchestration durable execution",
+      "tool": "tavily_search",
+      "include_domains": ["arxiv.org"],
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Second arXiv hunt through Tavily. No arXiv abs URL returned."
+    },
+    {
+      "query": "developers.openai.com Codex heartbeat automations",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Official-docs hunt. Packet URL https://developers.openai.com/codex was not added."
+    },
+    {
+      "query": "Codex developer-experience triage monitor thread",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_case_dx_triage",
+      "note": "Printed developer-experience triage. Heard DX triage was not substituted."
+    },
+    {
+      "query": "Jason Liu Codex Wednesday-night PowerPoint shipping",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_case_wednesday",
+      "note": "Printed Jason Liu and Wednesday-night PowerPoint. Heard Jason was not rewritten as Jason Liu."
+    },
+    {
+      "query": "OpenAI Codex heartbeat automations monitor threads",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_openai_codex",
+      "note": "Printed OpenAI Codex kept distinct from Codex as the division."
+    },
+    {
+      "query": "loop skill keep an eye on this",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_skill-loop",
+      "note": "Heard loop skill as equivalent to keep an eye on this."
+    },
+    {
+      "query": "desktop app heartbeat automations Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_prod-codex-app",
+      "note": "Heard desktop app. Printed Codex app was not substituted."
+    },
+    {
+      "query": "How Ultra Goal works goal.md state.md Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_ultra_goal",
+      "note": "Talk-page printed Ultra Goal, goal.md, and state.md."
+    },
+    {
+      "query": "Codex app official docs thread automations heartbeat",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for Codex app thread automations. Packet and talk-page docs URLs were not added."
+    },
+    {
+      "query": "codeex heartbeat automation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex_lower",
+      "note": "Heard codeex. Printed Codex was not substituted."
+    },
+    {
+      "query": "Codus heartbeat automation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codus",
+      "note": "Heard Codus. Printed Codex was not substituted."
+    },
+    {
+      "query": "Codex app heartbeat automations",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_codex_app",
+      "note": "Printed Codex app. Heard Codeex app was not substituted."
+    },
+    {
+      "query": "DX triage skill monitor thread",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_dx_triage",
+      "note": "Heard DX triage skill. Printed developer-experience triage was not substituted."
+    },
+    {
+      "query": "site:github.com personal-monorepo-template ultra goal",
+      "tool": "tavily_search",
+      "include_domains": ["github.com"],
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "GitHub hunt for ultra goal in the printed personal-monorepo-template. Talk-page URL was not added."
+    },
+    {
+      "query": "il1c1a2FufU Setting Yourself Up for Success Codex heartbeat goal",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk demonstration hunt. Parent-captured YouTube and talk-page URLs were not returned by Tavily and were not added."
+    },
+    {
+      "query": "Codex heartbeat goal Ultra Goal workshop demonstration",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Workshop demonstration hunt for heartbeat, goal, and Ultra Goal."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 58,
+    "mcp_calls": 58,
+    "https_calls": 0,
+    "total_tavily_calls": 58
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "jxnl personal-monorepo-template loop skill",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Follow-up queries site:github.com Codex heartbeat automation, site:github.com ultra goal skill Codex, site:github.com loop skill Codex pull request, github.com/jxnl/personal-monorepo-template, and site:github.com personal-monorepo-template ultra goal also returned HTTP 432 and no URL. Heard monor repo was not equated to printed personal-monorepo-template. Talk-page GitHub URL was not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "site:arxiv.org durable execution agent heartbeat goal",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query arxiv long-running agent orchestration durable execution also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Amazon 75 minute wait list heartbeat 400",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Related queries codeex PowerPoint every Wednesday night, developer experience triage skill DX triage, Codex Amazon refund heartbeat case study, Codex Wednesday-night PowerPoint Slack, Codex developer-experience triage monitor thread, Jason Liu Codex Amazon refund heartbeat, Jason Liu Codex Wednesday-night PowerPoint shipping, and DX triage skill monitor thread also returned HTTP 432 and no URL. Heard Amazon wait-list wording was not equated to packet autonomous refund framing. Heard DX triage was not equated to printed developer-experience triage."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "il1c1a2FufU Setting Yourself Up for Success Codex heartbeat goal",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Related queries Codex monitor thread demonstration and Codex heartbeat goal Ultra Goal workshop demonstration also returned HTTP 432 and no URL. Parent-captured YouTube and talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "division": "Codex",
+    "parent_company_string": "OpenAI",
+    "heard_team": "DX team",
+    "division_note": "The division this talk is about is Codex. OpenAI is the parent. Heard DX team is the team string. Strategy, framework, and tools stay separate hunts. No source was returned for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "found": false,
+      "query": "Codex division agent orchestration strategy pinned threads",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. The strategy hunt named the Codex division, not all of OpenAI. It was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "found": false,
+      "query": "Codex durable execution framework heartbeat goal",
+      "http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Heard slash goal, goal MD, and state MD were not equated to printed /goal, goal.md, and state.md. No framework was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "found": false,
+      "query": "Codex app heartbeat automations monitor threads tools",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Related queries developers.openai.com Codex heartbeat automations and Codex app official docs thread automations heartbeat also returned HTTP 432 and no URL. Heard Codeex app was not equated to printed Codex app. Packet docs URLs were not added."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 58,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "https_called": false,
+    "firecrawl_called": false,
+    "extract_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. The first call this scout sent was the retry query Codex heartbeat automations durable work. 432 continued, so remaining hunt queries were sent and each exact query, HTTP status, and empty URL list was recorded. tvly was not installed. HTTPS api.tavily.com was not called. Firecrawl was not called. No page was scraped. No snippets were written. The shortlist is empty. Talk-page, YouTube, and packet URLs were not added. Heard Codeex, codecs, codeex, Codus, slash goal, goal MD, state MD, loop skill, DX triage, and PowerPoint every Wednesday night were not equated to printed Codex, /goal, goal.md, state.md, $loop, developer-experience triage, or Wednesday-night PowerPoint."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ]
+}

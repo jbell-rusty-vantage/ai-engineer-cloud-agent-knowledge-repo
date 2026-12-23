@@ -1,0 +1,165 @@
+{
+  "video_id": "il1c1a2FufU",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "category_code": "tools_protocols_integrations",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-23T12:41:47Z",
+  "question": "What do opened sources establish about Codex tools and integrations in il1c1a2FufU: skills and plugins, Slack Gmail Teams Notion Linear connectors, Chrome extension, computer use, appshots, MCP email limits, and skill discovery heard as skill set.sh SH and Versel's skills tool, without equating heard playright, reotion, or Versel to printed Playwright, Remotion, or Vercel unless a captured page does so?",
+  "scout_path": "artifacts/runs/16d9c014-7e5a-43c7-b3b1-982ba2dfc36d/directions/tools_protocols_integrations/scout.json",
+  "scout_sha256": "aba076403513790c7120d66d84e44670676e9fe2cb1d395ff4c3482fa6c646be",
+  "scout_shortlist": [],
+  "shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "scout_shortlist_empty": true,
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "http_status": 432,
+  "scout_query_count": 47,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_fetched": false,
+  "packet_urls_opened": false,
+  "talk_page_urls_opened": false,
+  "pdf_committed": false,
+  "url_fetched": false,
+  "fetched": [],
+  "urls_fetched": [],
+  "captures": [],
+  "capture_count": 0,
+  "urls_failed": [],
+  "locators": [],
+  "arxiv_id": null,
+  "owner_repo": null,
+  "commit_or_tag": null,
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 47 scout queries and no URL. This extractor fetched no URL, opened no packet URL, opened no talk-page resource lead, and did not search. Firecrawl was not called. Packet URLs named in scout.json, including https://openai.com/codex, https://developers.openai.com/codex, https://learn.chatgpt.com/docs/appshots, https://developers.openai.com/codex/app/computer-use, https://developers.openai.com/codex/plugins, https://github.com/openai/skills, and https://vercel.com/blog/introducing-react-best-practices, were leads only and were not fetched. Heard playright, reotion, Versel, and skill set.sh SH were not equated to printed Playwright, Remotion, Vercel, skills.sh, Skillset.sh, or skillset.sh. Heard Codeex, codeex, and Codus were not equated to printed Codex. No page was opened that could equate them. The August packet is a lead and is not evidence. No capture markdown was written because no URL was fetched. No PDF was saved or committed.",
+  "name_separation": {
+    "playright_not_equated_to_playwright": "Heard playright and printed Playwright remain separate. No page was opened that could equate them.",
+    "reotion_not_equated_to_remotion": "Heard reotion and printed Remotion remain separate. No page was opened that could equate them.",
+    "versel_not_equated_to_vercel": "Heard Versel's skills tool and Versel remain separate from printed Vercel. No page was opened that could equate them.",
+    "skill_set_sh_not_equated_to_printed_sites": "Heard skill set.sh SH remains separate from printed skills.sh, Skillset.sh, and packet skillset.sh. No page was opened that could equate them.",
+    "codeex_not_equated_to_codex": "Heard Codeex, codeex, and Codus remain separate from printed Codex except where the recording itself says Codex. No page was opened that could equate those spellings.",
+    "appshots_printed_forms_kept_separate": "Heard appshots remains separate from printed AppShots and Computer Use documentation wording. No page was opened that could equate them.",
+    "inapp_browser_not_equated_to_in_app_browser": "Heard inapp browser remains separate from printed in-app browser. No page was opened that could equate them.",
+    "mcp_not_expanded": "Heard MCP was not expanded to Model Context Protocol. No captured page settled that expansion.",
+    "openai_skills_url_not_added": "The recording says OpenAI curated skills. github.com/openai/skills was not on the shortlist and was not fetched.",
+    "codex_division": "Codex is the division. Codex is not all of OpenAI. No page was opened that could settle the division."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "OpenAI curated skills GitHub repository",
+        "github.com/openai/skills",
+        "site:github.com OpenAI Codex skills plugins",
+        "Codex skill installer OpenAI curated skills"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every repository query returned HTTP 432 and no URL. Talk-page URL https://github.com/openai/skills was not on the shortlist and was not fetched. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "arxiv OpenAI Codex skills plugins computer use",
+        "arxiv Codex appshots computer use MCP",
+        "arxiv.org OpenAI Codex MCP connectors computer use"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. Intake records that the recording names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "OpenAI Codex MCP cannot send email non OpenAI recipient",
+        "OpenAI Codex computer use flight check-in boarding pass"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every case-study query returned HTTP 432 and no URL. No named deployment, customer, or internal system page was opened. Codex was kept distinct from parent OpenAI."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "il1c1a2FufU Full Workshop Setting Yourself Up for Success Codex",
+        "OpenAI Codex Chrome extension background Twitter DMs",
+        "OpenAI Codex appshots accessibility tree Slack channel ID"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube watch URL and talk-page URLs were not on the shortlist and were not fetched. No notebook, runnable example, or repository walk-through was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "This direction is tools_protocols_integrations. No separate strategy, framework, or tooling capture was invented."
+  },
+  "not_opened": [
+    {
+      "url": "https://openai.com/codex",
+      "reason": "Packet URL lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://developers.openai.com/codex",
+      "reason": "Packet URL lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://learn.chatgpt.com/docs/appshots",
+      "reason": "Packet URL lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://developers.openai.com/codex/app/computer-use",
+      "reason": "Packet URL lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://developers.openai.com/codex/plugins",
+      "reason": "Packet URL lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://github.com/openai/skills",
+      "reason": "Talk-page printed repository lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://vercel.com/blog/introducing-react-best-practices",
+      "reason": "Talk-page URL lead. Scout did not shortlist this URL. Heard Versel was not equated to printed Vercel. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "https_fallback": "not called",
+    "cli": "not invoked; tvly was not on PATH",
+    "query_count": 47,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}

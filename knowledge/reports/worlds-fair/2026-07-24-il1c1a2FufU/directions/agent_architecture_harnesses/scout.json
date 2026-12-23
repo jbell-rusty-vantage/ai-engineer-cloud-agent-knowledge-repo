@@ -1,0 +1,414 @@
+{
+  "video_id": "il1c1a2FufU",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What strategy, framework, and tools does il1c1a2FufU describe for running Codex as a computer-control harness, naming the Codex division and the heard DX team, and keeping heard Jason, Codeex, codecs, codeex, and Codus separate from printed Jason Liu and Codex unless a captured page equates them?",
+  "entity_ids": ["p-jason", "o-openai", "o-codex", "prod-codex-app", "prod-codex-cli", "skill-loop", "skill-ultra-goal", "agents-sdk-heard"],
+  "division": "Codex",
+  "division_note": "The recording says Jason works at OpenAI and later that he is on the DX team. The work demonstrated is Codex, also heard as Codeex, codecs, codeex, and Codus. Codex is the division. Codex is not all of OpenAI. Heard DX team was not rewritten as printed Developer Experience. No Tavily URL returned, so no page settled the division, the DX team, or the parent company.",
+  "do_not_equate": {
+    "jason_not_equated_to_jason_liu": "Heard Jason and printed Jason Liu were searched as separate queries. No Tavily URL returned, so those strings were not equated.",
+    "codeex_codecs_codeex_codus_not_equated_to_codex": "Heard Codeex, codecs, codeex, and Codus were searched separately from printed Codex. No Tavily URL returned, so those strings were not equated except where a query itself used printed Codex.",
+    "dx_team_not_rewritten_as_developer_experience": "Heard DX team and printed Developer Experience were searched as separate queries. No Tavily URL returned, so those strings were not equated.",
+    "codex_division_not_all_of_openai": "Queries named the Codex division. Parent OpenAI was not treated as the division this talk is about. No Tavily URL returned.",
+    "codec_cli_not_equated_to_codex_cli": "Heard codec cli and printed Codex CLI were searched as separate queries. No Tavily URL returned, so those strings were not equated.",
+    "agents_sdk_heard_not_equated_to_printed_agents_sdk": "Heard agents SDK and agency SDK were searched separately from printed Agents SDK. No Tavily URL returned, so those strings were not equated.",
+    "jxml_monorreo_not_equated_to_jxnl_personal_monorepo_template": "Heard JXML personal monorreo template and printed jxnl personal-monorepo-template were searched as separate queries. Talk-page GitHub URL was not added. No Tavily URL returned.",
+    "codeex_maxing_not_equated_to_codex_maxxing": "Heard codeex maxing and three x's were searched separately from printed Codex-maxxing. Talk-page writing URL was not added. No Tavily URL returned.",
+    "talk_page_and_youtube_urls_not_scout_results": "Parent-captured YouTube and talk-page URLs are leads. Tavily did not return them, so they were not added to the shortlist."
+  },
+  "queries": [
+    {
+      "query": "Codex computer control harness pinned threads heartbeats",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "retry",
+      "note": "Retry after parent and intake HTTP 432. Printed Codex. Heard Codeex, codecs, codeex, and Codus were not substituted."
+    },
+    {
+      "query": "Codex division computer-control harness strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt naming the Codex division, not all of OpenAI."
+    },
+    {
+      "query": "OpenAI DX team Codex computer control strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Heard DX team. Printed Developer Experience was not substituted."
+    },
+    {
+      "query": "Jason OpenAI DX team Codeex computer-control harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Heard Jason and heard Codeex. Printed Jason Liu and printed Codex were not substituted."
+    },
+    {
+      "query": "Codex pinned threads chief of staff heartbeats",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for pinned-thread teammates and heartbeats."
+    },
+    {
+      "query": "Codex app computer-control harness framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for the Codex app as a computer-control harness."
+    },
+    {
+      "query": "Codeex application computer use harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Heard Codeex application. Printed Codex was not substituted."
+    },
+    {
+      "query": "Codex skills plugins computer use framework",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for skills, plugins, and computer use."
+    },
+    {
+      "query": "Codex app computer use appshots Chrome extension",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for computer use, appshots, and the Chrome extension."
+    },
+    {
+      "query": "loop skill Ultra Goal Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for skill-loop and skill-ultra-goal."
+    },
+    {
+      "query": "Ultra Goal goal MD Codex skill",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard Ultra Goal and goal MD. Printed AGENTS.md was not substituted."
+    },
+    {
+      "query": "codec cli computer use",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Heard codec cli. Printed Codex CLI was not substituted."
+    },
+    {
+      "query": "Codex CLI computer use",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Printed Codex CLI kept separate from heard codec cli."
+    },
+    {
+      "query": "Codex computer use official documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for official Codex computer-use documentation. Packet and talk-page docs URLs were not added."
+    },
+    {
+      "query": "agents SDK Codex pinned thread",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_agents-sdk-heard",
+      "note": "Heard agents SDK. Printed Agents SDK was not substituted."
+    },
+    {
+      "query": "agency SDK Codex pinned thread",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_agents-sdk-heard",
+      "note": "Heard agency SDK. Printed Agents SDK was not substituted."
+    },
+    {
+      "query": "Agents SDK OpenAI Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_agents_sdk",
+      "note": "Printed Agents SDK kept separate from heard agents SDK and agency SDK."
+    },
+    {
+      "query": "Codeex app computer use",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex",
+      "note": "Heard Codeex. Printed Codex was not substituted."
+    },
+    {
+      "query": "codecs computer control harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codecs",
+      "note": "Heard codecs. Printed Codex was not substituted."
+    },
+    {
+      "query": "codeex computer control harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex_lower",
+      "note": "Heard codeex. Printed Codex was not substituted."
+    },
+    {
+      "query": "Codus computer control",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codus",
+      "note": "Heard Codus. Printed Codex was not substituted."
+    },
+    {
+      "query": "codeex maxing three x's",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_codeex_maxing",
+      "note": "Heard codeex maxing and three x's. Printed Codex-maxxing was not substituted. Talk-page writing URL was not added."
+    },
+    {
+      "query": "Codex-maxxing Jason Liu",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_codex_maxxing",
+      "note": "Printed Codex-maxxing and printed Jason Liu kept separate from heard codeex maxing and heard Jason."
+    },
+    {
+      "query": "Jason Liu OpenAI Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_jason_liu",
+      "note": "Printed Jason Liu kept separate from heard Jason."
+    },
+    {
+      "query": "Jason Liu Developer Experience OpenAI Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_developer_experience",
+      "note": "Printed Developer Experience kept separate from heard DX team."
+    },
+    {
+      "query": "Jason OpenAI DX team",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_p-jason",
+      "note": "Heard Jason and heard DX team. Printed Jason Liu was not substituted."
+    },
+    {
+      "query": "OpenAI DX team Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_dx_team",
+      "note": "Heard DX team. Printed Developer Experience was not substituted."
+    },
+    {
+      "query": "OpenAI Codex division computer-control harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_o-codex",
+      "note": "Division hunt. Codex is not all of OpenAI."
+    },
+    {
+      "query": "JXML personal monorreo template GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard JXML personal monorreo template. Printed jxnl and personal-monorepo-template were not substituted. Talk-page GitHub URL was not added."
+    },
+    {
+      "query": "jxnl personal-monorepo-template GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Printed jxnl personal-monorepo-template kept separate from heard JXML personal monorreo template. Talk-page GitHub URL was not added unless Tavily returned it."
+    },
+    {
+      "query": "OpenAI curated skills GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Heard OpenAI curated skills. Talk-page github.com/openai/skills was not added unless Tavily returned it."
+    },
+    {
+      "query": "arxiv Codex computer use agent harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Intake records that the recording names no paper and no arXiv id."
+    },
+    {
+      "query": "arxiv computer-control agent harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Second arXiv hunt through Tavily. No abs URL returned."
+    },
+    {
+      "query": "Codex computer use flight check-in boarding pass",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard flight check-in, boarding pass, and computer use."
+    },
+    {
+      "query": "Codex heartbeat Amazon wait list",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Heard Amazon wait-list heartbeat case."
+    },
+    {
+      "query": "il1c1a2FufU Setting Yourself Up for Success Codex",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk demonstration hunt. Parent-captured YouTube and talk-page URLs were not returned by Tavily and were not added."
+    },
+    {
+      "query": "Codex app computer use demonstration workshop",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Workshop demonstration hunt for Codex app computer use."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 37,
+    "mcp_calls": 37,
+    "https_calls": 0,
+    "total_tavily_calls": 37
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "JXML personal monorreo template GitHub",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no URL. Follow-up queries jxnl personal-monorepo-template GitHub and OpenAI curated skills GitHub repository also returned HTTP 432 and no URL. Heard JXML personal monorreo template was not equated to printed jxnl personal-monorepo-template. Talk-page GitHub URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv Codex computer use agent harness",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query arxiv computer-control agent harness also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Codex computer use flight check-in boarding pass",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Query Codex heartbeat Amazon wait list also returned HTTP 432 and no URL."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "il1c1a2FufU Setting Yourself Up for Success Codex",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Query Codex app computer use demonstration workshop also returned HTTP 432 and no URL. Parent-captured YouTube and talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "division": "Codex",
+    "parent_company_string": "OpenAI",
+    "heard_team": "DX team",
+    "division_note": "The division this talk is about is Codex. OpenAI is the parent. Heard DX team is the team string. Strategy, framework, and tools stay separate hunts. No source was returned for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "found": false,
+      "query": "Codex division computer-control harness strategy",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Related queries OpenAI DX team Codex computer control strategy, Jason OpenAI DX team Codeex computer-control harness, and Codex pinned threads chief of staff heartbeats also returned HTTP 432 and no URL. The strategy hunt named the Codex division and the heard DX team. It was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "found": false,
+      "query": "Codex app computer-control harness framework",
+      "http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Related queries Codeex application computer use harness and Codex skills plugins computer use framework also returned HTTP 432 and no URL. Heard Codeex was not equated to printed Codex. No framework was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "found": false,
+      "query": "Codex app computer use appshots Chrome extension",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Related queries loop skill Ultra Goal Codex, Ultra Goal goal MD Codex skill, codec cli computer use, Codex CLI computer use, and Codex computer use official documentation also returned HTTP 432 and no URL. Heard codec cli was not equated to printed Codex CLI. No tools page was returned."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 37,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "https_called": false,
+    "firecrawl_called": false,
+    "extract_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. The first call this scout sent was the retry query Codex computer control harness pinned threads heartbeats. 432 continued, so remaining hunt queries were sent and each exact query, HTTP status, and empty URL list was recorded. tvly was not installed. HTTPS api.tavily.com was not called. Firecrawl was not called. No page was scraped. No snippets were written. The shortlist is empty. Talk-page and YouTube URLs were not added. Heard Jason, Codeex, codecs, codeex, and Codus were not equated to printed Jason Liu and Codex."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "video_id": "il1c1a2FufU",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "category_code": "agent_architecture_harnesses",
+  "retrieved_at": "2026-12-23T12:41:57Z",
+  "question": "What strategy, framework, and tools does il1c1a2FufU describe for running Codex as a computer-control harness, naming the Codex division and the heard DX team, and keeping heard Jason, Codeex, codecs, codeex, and Codus separate from printed Jason Liu and Codex unless a captured page equates them?",
+  "scout_path": "directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "5ba065925a9c0db199203fab1112e15be843ebb32aec03bc0a642f3e8e0e3b54",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "scout_shortlist_empty": true,
+  "tavily_http_status": 432,
+  "url_returned": false,
+  "firecrawl_called": false,
+  "new_urls_opened": false,
+  "packet_urls_opened": false,
+  "youtube_opened": false,
+  "talk_page_opened": false,
+  "search_called": false,
+  "pdf_committed": false,
+  "github_opened": false,
+  "docs_opened": false,
+  "arxiv_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "fetched": [],
+  "urls_fetched": [],
+  "failures": [],
+  "division": "Codex",
+  "division_note": "The recording says Jason works at OpenAI and later that he is on the DX team. The work demonstrated is Codex, also heard as Codeex, codecs, codeex, and Codus. Codex is the division. Codex is not all of OpenAI. Heard DX team was not rewritten as printed Developer Experience. No scout URL was available, so no page settled the division, the DX team, or the parent company.",
+  "name_separation": {
+    "jason_not_equated_to_jason_liu": "Heard Jason and printed Jason Liu stay separate. No scout URL was available, so those strings were not equated.",
+    "codeex_codecs_codeex_codus_not_equated_to_codex": "Heard Codeex, codecs, codeex, and Codus stay separate from printed Codex. No scout URL was available, so those strings were not equated.",
+    "dx_team_not_rewritten_as_developer_experience": "Heard DX team and printed Developer Experience stay separate. No scout URL was available, so those strings were not equated.",
+    "codex_division_not_all_of_openai": "The Codex division stays distinct from parent OpenAI. No scout URL was available.",
+    "codec_cli_not_equated_to_codex_cli": "Heard codec cli and printed Codex CLI stay separate. No scout URL was available, so those strings were not equated.",
+    "agents_sdk_heard_not_equated_to_printed_agents_sdk": "Heard agents SDK and agency SDK stay separate from printed Agents SDK. No scout URL was available, so those strings were not equated.",
+    "jxml_monorreo_not_equated_to_jxnl_personal_monorepo_template": "Heard JXML personal monorreo template and printed jxnl personal-monorepo-template stay separate. Talk-page GitHub URL was not opened.",
+    "codeex_maxing_not_equated_to_codex_maxxing": "Heard codeex maxing and three x's stay separate from printed Codex-maxxing. Talk-page writing URL was not opened.",
+    "talk_page_and_youtube_urls_not_scout_results": "Parent-captured YouTube and talk-page URLs are leads. Tavily did not return them, so they were not fetched."
+  },
+  "note": "No scout URL was available. The scout shortlist is empty after Tavily HTTP 432. This extractor fetched no URL, did not call Firecrawl, did not search, and did not open packet URLs, YouTube, the talk page, GitHub, or docs named only as leads. Strategy, framework, and tools stay separate insufficient pieces. None was filled from memory or from the August packet.",
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "JXML personal monorreo template GitHub",
+      "related_queries": [
+        "jxnl personal-monorepo-template GitHub",
+        "OpenAI curated skills GitHub repository"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; query JXML personal monorreo template GitHub; related queries jxnl personal-monorepo-template GitHub and OpenAI curated skills GitHub repository; MCP tavily_search HTTP 432; urls []; shortlist empty; no scout URL was available"
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv Codex computer use agent harness",
+      "related_query": "arxiv computer-control agent harness",
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; query arxiv Codex computer use agent harness; related query arxiv computer-control agent harness; MCP tavily_search HTTP 432; arxiv_abs_url null; no scout URL was available"
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Codex computer use flight check-in boarding pass",
+      "related_query": "Codex heartbeat Amazon wait list",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; query Codex computer use flight check-in boarding pass; related query Codex heartbeat Amazon wait list; MCP tavily_search HTTP 432; urls []; no scout URL was available"
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "il1c1a2FufU Setting Yourself Up for Success Codex",
+      "related_query": "Codex app computer use demonstration workshop",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; query il1c1a2FufU Setting Yourself Up for Success Codex; related query Codex app computer use demonstration workshop; MCP tavily_search HTTP 432; urls []; no scout URL was available"
+    }
+  },
+  "orchestration": {
+    "division": "Codex",
+    "parent_company_string": "OpenAI",
+    "heard_team": "DX team",
+    "division_note": "The division this talk is about is Codex. OpenAI is the parent. Heard DX team is the team string. Strategy, framework, and tools stay separate hunts. No scout URL was available for any of the three.",
+    "strategy": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Codex division computer-control harness strategy",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json orchestration.strategy; query Codex division computer-control harness strategy; MCP tavily_search HTTP 432; urls []; no scout URL was available"
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Codex app computer-control harness framework",
+      "http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "locator": "scout.json orchestration.framework; query Codex app computer-control harness framework; MCP tavily_search HTTP 432; named_framework null; urls []; no scout URL was available"
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "Codex app computer use appshots Chrome extension",
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json orchestration.tools; query Codex app computer use appshots Chrome extension; MCP tavily_search HTTP 432; urls []; no scout URL was available"
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "note": "Scout recorded Tavily HTTP 432 and an empty shortlist. This extractor did not retry Tavily and did not call Firecrawl."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "packet_used_as_evidence": false,
+  "transcript_text_copied": false,
+  "captures": []
+}

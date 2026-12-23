@@ -1,0 +1,112 @@
+{
+  "video_id": "il1c1a2FufU",
+  "category_code": "orchestration_durable_execution",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T12:43:00Z",
+  "libraries": [],
+  "packages": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "package_named_by_captures": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "note": "no package was named by captures",
+  "reason": "Context7 was not called because no capture named a package. captures.json records capture_count 0, captures [], fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. No opened page named a package, library, or SDK. orchestration.framework.named_framework is null. hunts.repository.owner_repo is null.",
+  "named_but_not_queried": [
+    {
+      "name": "Codex",
+      "where": "captures.json division; scout.json queries printed_codex and printed_openai_codex",
+      "why": "Division and product string. No capture named an installable Codex package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "Codeex",
+      "where": "captures.json name_separation.codeex_codecs_codeex_codus_not_equated_to_codex; scout.json hunt heard_codeex",
+      "why": "Heard spelling. Codeex was not equated to printed Codex. No captured page named a package for this string."
+    },
+    {
+      "name": "codecs",
+      "where": "captures.json name_separation.codeex_codecs_codeex_codus_not_equated_to_codex; scout.json hunt heard_codecs",
+      "why": "Heard spelling. codecs was not equated to printed Codex. No captured page named a package for this string."
+    },
+    {
+      "name": "codeex",
+      "where": "captures.json name_separation.codeex_codecs_codeex_codus_not_equated_to_codex; scout.json hunt heard_codeex_lower",
+      "why": "Heard spelling. codeex was not equated to printed Codex. No captured page named a package for this string."
+    },
+    {
+      "name": "Codus",
+      "where": "captures.json name_separation.codeex_codecs_codeex_codus_not_equated_to_codex; scout.json hunt heard_codus",
+      "why": "Heard spelling. Codus was not equated to printed Codex. No captured page named a package for this string."
+    },
+    {
+      "name": "Codex app",
+      "where": "captures.json entity_ids prod-codex-app; name_separation.codeex_app_not_equated_to_codex_app; scout.json hunt printed_codex_app",
+      "why": "Printed product string. Heard Codeex app and heard Codex application were not equated to printed Codex app. No captured page named an installable package."
+    },
+    {
+      "name": "heartbeat automations",
+      "where": "captures.json name_separation.heartbeat_automation_not_equated_to_printed_heartbeat_automations; scout.json hunt printed_heartbeat_automations",
+      "why": "Heard heartbeat automation was not equated to printed Heartbeat Automations. No captured page named a package, library, or SDK."
+    },
+    {
+      "name": "/goal",
+      "where": "captures.json name_separation.slash_goal_not_equated_to_printed_goal_command; scout.json hunt printed_goal_command",
+      "why": "Heard slash goal was not equated to printed /goal or printed /goal Command. No captured page named a package."
+    },
+    {
+      "name": "ultra goal",
+      "where": "captures.json entity_ids skill-ultra-goal; name_separation.ultra_goal_heard_not_equated_to_printed_ultra_goal; scout.json hunt printed_ultra_goal",
+      "why": "Heard Ultra Goal and ultra goal were not equated to printed Ultra Goal, ultra goal skill, or Ultra Goal Skill. No captured page named a package."
+    },
+    {
+      "name": "goal.md",
+      "where": "captures.json name_separation.goal_md_not_equated_to_goal_md_file; scout.json hunt heard_goal_md",
+      "why": "Heard goal MD was not equated to printed goal.md. No captured page named a package."
+    },
+    {
+      "name": "state.md",
+      "where": "captures.json name_separation.state_md_not_equated_to_state_md_file; scout.json hunt heard_state_md",
+      "why": "Heard state MD was not equated to printed state.md. No captured page named a package."
+    },
+    {
+      "name": "loop skill",
+      "where": "captures.json entity_ids skill-loop; name_separation.loop_skill_not_equated_to_dollar_loop; scout.json hunt printed_loop_skill",
+      "why": "Heard loop skill and loop were not equated to printed loop, Loop skill, or talk-page $loop. No captured page named a package."
+    },
+    {
+      "name": "monitor thread",
+      "where": "captures.json name_separation.monitor_thread_not_equated_to_printed_monitor_thread_pattern; scout.json hunt printed_monitor_thread",
+      "why": "Heard monitor thread and triage thread were not equated to printed Monitor Thread Pattern. No captured page named a package."
+    },
+    {
+      "name": "jxnl personal-monorepo-template",
+      "where": "captures.json hunts.repository; name_separation.monor_repo_not_equated_to_personal_monorepo_template; not_opened https://github.com/jxnl/personal-monorepo-template",
+      "why": "Printed repository string from a packet or talk-page lead. The scout did not shortlist the URL. The extractor did not open it. Heard monor repo was not equated to printed personal-monorepo-template. No capture named a package."
+    },
+    {
+      "name": "OpenAI Codex",
+      "where": "scout.json hunt printed_openai_codex; captures.json name_separation.codex_division_not_all_of_openai",
+      "why": "Parent-plus-division string. Codex is the division and is not all of OpenAI. No captured page named an OpenAI Codex package, library, or SDK."
+    }
+  ],
+  "captures_checked": [
+    "directions/orchestration_durable_execution/captures.json",
+    "directions/orchestration_durable_execution/scout.json"
+  ],
+  "division": "Codex",
+  "transcript_text_copied": false
+}

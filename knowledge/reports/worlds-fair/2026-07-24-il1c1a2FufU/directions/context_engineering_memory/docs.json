@@ -1,0 +1,84 @@
+{
+  "video_id": "il1c1a2FufU",
+  "run_id": "16d9c014-7e5a-43c7-b3b1-982ba2dfc36d",
+  "category_code": "context_engineering_memory",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T12:42:00Z",
+  "question": "What do opened sources establish about context and memory in il1c1a2FufU: compaction on long threads, the personal monor repo vault, per-project agents MD files, git diff of memory, and built-in memories, without equating heard JXML, monorreo, HSMD, or agents MD to printed jxnl, personal-monorepo-template, or AGENTS.md unless a captured page does so?",
+  "captures_path": "artifacts/runs/16d9c014-7e5a-43c7-b3b1-982ba2dfc36d/directions/context_engineering_memory/captures.json",
+  "scout_path": "artifacts/runs/16d9c014-7e5a-43c7-b3b1-982ba2dfc36d/directions/context_engineering_memory/scout.json",
+  "libraries": [],
+  "packages": [],
+  "package_named_by_capture": null,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "status": "insufficient",
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "mission_seeded": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "note": "No package was named by captures. Context7 was not called.",
+  "reason": "Context7 was not called because no capture named a package. captures.json records captures [], fetched [], capture_count 0, scout_shortlist [], scout_shortlist_empty true, owner_repo null, and locators [] after Tavily HTTP 432. No opened page named a package, library, or SDK.",
+  "named_but_not_queried": [
+    {
+      "name": "Codex",
+      "where": "scout.json entity_ids o-codex and prod-codex-app; captures.json do_not_equate.heard_product_spellings_not_equated_to_printed_Codex",
+      "why": "Intake and scout name Codex as the division and product. Heard Codeex, codecs, codeex, and Codus stay separate from printed Codex except where the recording itself says Codex. No capture named an installable Codex package, library, or SDK. Packet URLs https://openai.com/codex and https://developers.openai.com/codex were leads and were not opened."
+    },
+    {
+      "name": "personal-monorepo-template",
+      "where": "scout.json talk_page_leads_not_returned https://github.com/jxnl/personal-monorepo-template; captures.json not_opened and do_not_equate.heard_monorreo_and_monor_repo_not_equated_to_printed_personal_monorepo_template",
+      "why": "Printed talk-page lead. Heard JXML was not equated to printed jxnl. Heard personal monorreo template, personal monor repo, and monor repo vault were not equated to printed personal-monorepo-template. The URL was not shortlisted and was not captured. A talk-page lead is not a captured package."
+    },
+    {
+      "name": "AGENTS.md",
+      "where": "scout.json packet_leads_not_returned https://agents.md/; captures.json not_opened and do_not_equate.heard_agents_MD_not_equated_to_printed_AGENTS_md",
+      "why": "Printed packet lead. Heard agents MD, agents MD files, agent MD, agent dot, and HSMD were not equated to printed AGENTS.md. The URL was not shortlisted and was not captured. A packet lead is not a captured package."
+    },
+    {
+      "name": "Obsidian",
+      "where": "scout.json entity_ids prod-obsidian; captures.json do_not_equate.heard_Obsidian_Brain_kept_separate_from_heard_Obsidian",
+      "why": "Heard Obsidian and heard Obsidian Brain were kept separate. No capture named an Obsidian package, library, or SDK."
+    },
+    {
+      "name": "write like me",
+      "where": "scout.json entity_ids skill-write-like-me; captures.json do_not_equate.heard_write_like_me_not_equated_to_printed_Write_Like_Me",
+      "why": "Heard write like me was not equated to printed Write Like Me. No capture named a package for either string."
+    },
+    {
+      "name": "check notes",
+      "where": "scout.json entity_ids skill-check-notes; scout.json query check notes skill Codex",
+      "why": "Heard skill string. No capture named a check-notes package, library, or SDK. A scout query string is not a captured package."
+    },
+    {
+      "name": "Codex-maxxing",
+      "where": "scout.json query Codex-maxxing memory vault; captures.json do_not_equate.heard_codeex_maxing_not_equated_to_printed_Codex_maxxing",
+      "why": "Printed Codex-maxxing was not equated to heard codeex maxing. No capture named a package for either string."
+    }
+  ],
+  "do_not_equate": {
+    "heard_JXML_not_equated_to_printed_jxnl": "Heard JXML was not equated to printed jxnl. No capture named a package under either string.",
+    "heard_monorreo_and_monor_repo_not_equated_to_printed_personal_monorepo_template": "Heard personal monorreo template, personal monor repo, and monor repo vault were not equated to printed personal-monorepo-template. No capture named that repository as a package.",
+    "heard_HSMD_not_equated_to_printed_AGENTS_md": "Heard HSMD was not equated to printed AGENTS.md. No capture named AGENTS.md as a package.",
+    "heard_agents_MD_not_equated_to_printed_AGENTS_md": "Heard agents MD, agents MD files, agent MD, and agent dot were not equated to printed AGENTS.md. No capture named AGENTS.md as a package.",
+    "heard_product_spellings_not_equated_to_printed_Codex": "Heard Codeex, codecs, codeex, and Codus stay separate from printed Codex except where the recording itself says Codex. No capture named a Codex package.",
+    "packet_and_talk_page_leads_are_not_captures": "Talk-page URL https://github.com/jxnl/personal-monorepo-template and packet URLs https://agents.md/, https://openai.com/codex, and https://developers.openai.com/codex were leads. They were not captures. They did not name a package for Context7."
+  },
+  "captures_checked": [
+    "directions/context_engineering_memory/captures.json",
+    "directions/context_engineering_memory/scout.json"
+  ],
+  "transcript_text_copied": false
+}

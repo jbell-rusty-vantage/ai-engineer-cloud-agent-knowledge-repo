@@ -1,0 +1,47 @@
+{
+  "video_id": "il1c1a2FufU",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "agent_architecture_harnesses",
+  "application_domain_facets": [
+    "personal_productivity",
+    "developer_platforms",
+    "enterprise_operations"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The workshop uses Codex for computer control, threads, skills, and GUI actions. Taxonomy exclusion assigns a SWE-agent product talk whose core is coding to coding_agents_software_engineering. This recording's core is the agent harness. Coding stays an application-domain facet under developer_platforms."
+    },
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "reason": "Codex is the substrate, but the workshop's primary focus is the harness: pinned threads, monitor threads, heartbeats, and computer use. Taxonomy exclusion assigns a single coding-agent product to coding_agents_software_engineering and a general agent-architecture talk to agent_architecture_harnesses."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 1; person_match_count 0. Heard Jason at OpenAI, DX team, Codex division. Printed Jason Liu, OpenAI Codex. Heard Jason was not equated to printed Jason Liu. Earlier catalog Codex row w7IMuYsBNr8 is a division match with a different speaker. Later shRR1e2HXMk is a later Codex talk by Dominik Kundel.",
+  "directions": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What strategy, framework, and tools does il1c1a2FufU describe for running Codex as a computer-control harness, naming the Codex division and the heard DX team, and keeping heard Jason, Codeex, codecs, codeex, and Codus separate from printed Jason Liu and Codex unless a captured page equates them?",
+      "entity_ids": ["p-jason", "o-openai", "o-codex", "prod-codex-app", "prod-codex-cli", "skill-loop", "skill-ultra-goal", "agents-sdk-heard"],
+      "depends_on": []
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "question": "What do opened sources establish about durable Codex work in il1c1a2FufU: heartbeat automations, slash goal verification, ultra goal with goal MD and state MD, the loop skill that babysits a pull request, and monitor threads that create triage threads, without equating heard spellings to printed packet names unless a captured page does so?",
+      "entity_ids": ["o-codex", "prod-codex-app", "skill-loop", "skill-ultra-goal", "case-amazon-refund", "case-dx-triage", "case-wednesday-powerpoint"],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What do opened sources establish about context and memory in il1c1a2FufU: compaction on long threads, the personal monor repo vault, per-project agents MD files, git diff of memory, and built-in memories, without equating heard JXML, monorreo, HSMD, or agents MD to printed jxnl, personal-monorepo-template, or AGENTS.md unless a captured page does so?",
+      "entity_ids": ["o-codex", "prod-codex-app", "repo-personal-monorepo", "proto-agents-md", "prod-obsidian", "skill-check-notes", "skill-write-like-me"],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What do opened sources establish about Codex tools and integrations in il1c1a2FufU: skills and plugins, Slack Gmail Teams Notion Linear connectors, Chrome extension, computer use, appshots, MCP email limits, and skill discovery heard as skill set.sh SH and Versel's skills tool, without equating heard playright, reotion, or Versel to printed Playwright, Remotion, or Vercel unless a captured page does so?",
+      "entity_ids": ["o-codex", "prod-skills", "prod-plugins", "prod-appshots", "prod-computer-use", "prod-chrome-extension", "prod-inapp-browser", "proto-mcp", "repo-openai-skills", "site-skillset", "prod-vercel-skills", "lib-playwright", "lib-remotion"],
+      "depends_on": []
+    }
+  ]
+}
