@@ -1,0 +1,151 @@
+{
+  "video_id": "mOf-PP4mVjA",
+  "category_code": "retrieval_search_knowledge",
+  "run_id": "76e51d7d-0f55-4dfa-98ed-01960ed7d490",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T22:40:32Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], packages_named [], package_named_by_capture false, and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null, not a captured source page, and it records that no package was named by a capture. owner_repo is null. Intake entities.json absent_kinds.library says the recording names no software library or package, and that vector search, OCR, and API exposure are heard as techniques or interfaces, not as named libraries. Scout query strings, packet leads, the direction question, heard Marengo, heard Jockey, heard search responses, heard Twelve Labs, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Marengo",
+      "where": "captures.json question; captures.json entity_ids m-marengo-heard; captures.json name_separation.heard_marengo_kept; scout.json queries Marengo vector embeddings video search and Marengo multimodal embedding coder vector embeddings; intake/entities.json m-marengo-heard",
+      "why": "Heard model string. The speaker calls Marengo their multimodal embedding coder and says it turns spans into spatial-temporal relations and vector embeddings. Packet encoder spelling was not used to rewrite the heard coder string. No capture named an installable Marengo package, library, or SDK. A heard model name is not a captured package. Not queried."
+    },
+    {
+      "name": "search responses",
+      "where": "captures.json question; captures.json entity_ids pr-search-responses-heard; captures.json name_separation.heard_search_responses_not_equated_to_packet_search_responses_api; scout.json queries search responses Twelve Labs video; intake/entities.json pr-search-responses-heard",
+      "why": "Heard product-surface string. Heard search responses was not equated to packet search responses API. No capture named a search-responses package, library, or SDK. A heard product surface is not a captured package. Not queried."
+    },
+    {
+      "name": "search responses API",
+      "where": "captures.json name_separation.heard_search_responses_not_equated_to_packet_search_responses_api; scout.json queries search responses API TwelveLabs; intake/entities.json pr-search-responses-heard packet_form",
+      "why": "Packet product-surface string. Kept separate from heard search responses. No captured page equated those strings. A packet API name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Jockey",
+      "where": "captures.json question; captures.json entity_ids pr-jockey-heard; captures.json name_separation.heard_jockey_kept; scout.json queries Jockey video agent GitHub search moments and Jockey search responses video agent; intake/entities.json pr-jockey-heard",
+      "why": "Heard video agent product. Packet Jockey URLs were not opened. No capture named an installable Jockey package, library, or SDK. A heard product name is not a captured package. Not queried."
+    },
+    {
+      "name": "Twelve Labs",
+      "where": "captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs; captures.json name_separation.twelve_labs_not_a_mega_company_division; scout.json queries Twelve Labs GitHub Marengo search and Twelve Labs search recovering relevant moments video library; intake/entities.json o-twelve-labs-heard",
+      "why": "Heard firm name. Heard Twelve Labs was not equated to printed TwelveLabs or printed Twelvelabs. Heard Twelve Labs is the firm this talk is about. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "TwelveLabs",
+      "where": "captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs; scout.json queries search responses API TwelveLabs and TwelveLabs Marengo embeddings documentation; intake/entities.json o-twelvelabs-printed-title",
+      "why": "Printed catalog title and packet organization string. The recording says Twelve Labs and never says TwelveLabs. Heard Twelve Labs was not equated to printed TwelveLabs. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Twelvelabs",
+      "where": "captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs; scout.json queries Twelvelabs search responses API; intake/entities.json o-twelvelabs-printed-cell",
+      "why": "Printed catalog organization cell and packet featured organization. Heard Twelve Labs was not equated to printed Twelvelabs. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Two Labs",
+      "where": "intake/entities.json o-two-labs-heard; directions.json continuity_gate",
+      "why": "Heard string. Heard Two Labs and two labs were not equated to heard Twelve Labs or to printed TwelveLabs or Twelvelabs. An organization string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Pegasus",
+      "where": "intake/entities.json m-pegasus-heard; directions.json multimodal_realtime_systems entity_ids m-pegasus-heard; captures.json packet_leads_not_opened https://docs.twelvelabs.io/docs/concepts/models/pegasus",
+      "why": "Heard model string from the same talk. Pegasus is not this direction's retrieval subject. Packet Pegasus docs URL was not opened. A heard model name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "vector embeddings and vector search",
+      "where": "captures.json question; scout.json queries Marengo vector embeddings video search and Marengo spatial-temporal relations vector embeddings; intake/entities.json absent_kinds.library",
+      "why": "Heard techniques. Intake records that vector search, OCR, and API exposure are heard as techniques or interfaces, not as named libraries. No capture named a package for those techniques. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Marengo GitHub video embeddings, Jockey video agent GitHub search moments, Twelve Labs GitHub Marengo search, and github.com twelvelabs Marengo embeddings",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json hunts.docs.reason; captures/empty-shortlist.md",
+      "why": "Packet Marengo documentation lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/docs/concepts/models/pegasus",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet Pegasus documentation lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.twelvelabs.io/jockey",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet Jockey product lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://twelvelabs.io/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://playground.twelvelabs.io/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet playground lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=mOf-PP4mVjA",
+      "where": "captures.json not_opened; captures.json not_on_shortlist.youtube",
+      "why": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. It was not opened. A talk URL is not a package named by a capture. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/retrieval_search_knowledge/captures.json",
+    "directions/retrieval_search_knowledge/scout.json",
+    "directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+    "directions/retrieval_search_knowledge/sources.jsonl",
+    "directions/retrieval_search_knowledge/claims.jsonl",
+    "directions/retrieval_search_knowledge/findings.jsonl",
+    "directions/retrieval_search_knowledge/snippets.jsonl",
+    "directions/retrieval_search_knowledge/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "sources_checked": ["s1", "s2"],
+  "note": "captures.json capture_count is 0 and fetched is empty. packages_named is [] and package_named_by_capture is false. The scout shortlist is empty after Tavily HTTP 432. The capture file is a status note with url null. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard search responses was not equated to packet search responses API. Heard Marengo was kept as the spoken model name. Heard Twelve Labs was not equated to printed TwelveLabs or printed Twelvelabs. Heard Jockey was kept as the spoken video agent product. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

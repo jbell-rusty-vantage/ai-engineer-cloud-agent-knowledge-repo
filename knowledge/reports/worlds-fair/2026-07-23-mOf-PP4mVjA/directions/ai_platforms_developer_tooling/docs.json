@@ -1,0 +1,167 @@
+{
+  "video_id": "mOf-PP4mVjA",
+  "run_id": "76e51d7d-0f55-4dfa-98ed-01960ed7d490",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T22:40:29Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "Context7 was not called because no captured package exists. MCP quota was not checked. The HTTPS API was not called. The key was not printed.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because this direction's captures named no package, library, or SDK from an opened page. captures.json records packages_named [], package_named_by_capture false, capture_count 0, captures [], fetched [], urls_fetched [], locators [], pages_opened false, pages_captured false, owner_repo null, and scout_shortlist_empty true. The scout shortlist is empty because Tavily MCP tavily_search returned HTTP 432 on all 39 scout queries and no URL. The extractor fetched no URL, opened no packet URL, and wrote no capture markdown. The captures directory is empty. Intake records that the recording names no software library or package. Question strings, scout queries, packet leads, heard product names, and intake entities were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "tavily_http_status": 432,
+  "named_but_not_queried": [
+    {
+      "name": "Twelve Labs",
+      "where": "captures.json division; captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs_or_twelvelabs_cell; scout.json entity_ids o-twelve-labs-heard; scout.json queries Twelve Labs video cognition infrastructure, Twelve Labs SDK developer, and Twelve Labs GitHub; intake/entities.json o-twelve-labs-heard",
+      "why": "Heard organization string of this talk. Heard Twelve Labs was not equated to printed TwelveLabs or printed Twelvelabs. No page was opened. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Two Labs",
+      "where": "captures.json name_separation.heard_two_labs_not_equated_to_heard_twelve_labs_or_printed_company; scout.json entity_ids o-two-labs-heard; scout.json queries Two Labs video agent Jockey, two labs video agent, and Two Labs GitHub; intake/entities.json o-two-labs-heard",
+      "why": "Heard organization string kept separate from heard Twelve Labs and from printed TwelveLabs and Twelvelabs. No page was opened. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "TwelveLabs",
+      "where": "captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs_or_twelvelabs_cell; scout.json entity_ids o-twelvelabs-printed-title; scout.json queries TwelveLabs video cognition infrastructure, TwelveLabs SDK developer, and TwelveLabs GitHub; intake/entities.json o-twelvelabs-printed-title",
+      "why": "Printed catalog title and packet organization string kept separate from heard Twelve Labs. Packet names are not captures. No capture named a TwelveLabs package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Twelvelabs",
+      "where": "captures.json name_separation.heard_twelve_labs_not_equated_to_printed_twelvelabs_or_twelvelabs_cell; scout.json entity_ids o-twelvelabs-printed-cell; scout.json queries Twelvelabs official site, Twelvelabs SDK developer, and Twelvelabs GitHub; intake/entities.json o-twelvelabs-printed-cell",
+      "why": "Printed catalog organization cell kept separate from heard Twelve Labs and printed TwelveLabs. Packet docs.twelvelabs.io was a lead only and was not opened. Not a captured package. Not queried."
+    },
+    {
+      "name": "Jockey",
+      "where": "captures.json question; scout.json entity_ids pr-jockey-heard; scout.json queries Jockey video agent product private beta, Jockey video agent GitHub, and twelvelabs.io jockey; intake/entities.json pr-jockey-heard",
+      "why": "Heard product string. Packet Jockey URLs were leads only and were not opened. No capture named a Jockey package, library, or SDK. Not queried."
+    },
+    {
+      "name": "knowledge style",
+      "where": "captures.json name_separation.heard_knowledge_style_not_equated_to_packet_knowledge_store; scout.json entity_ids pr-knowledge-style-heard; scout.json queries knowledge style video memory layer; intake/entities.json pr-knowledge-style-heard",
+      "why": "Heard product surface. Heard knowledge style was not equated to packet knowledge store. No capture named this as an installable package, library, or SDK. Not queried."
+    },
+    {
+      "name": "knowledge store",
+      "where": "captures.json name_separation.heard_knowledge_style_not_equated_to_packet_knowledge_store; scout.json queries knowledge store TwelveLabs; intake/entities.json pr-knowledge-style-heard packet_form",
+      "why": "Packet product string kept separate from heard knowledge style. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "Web configurable injection",
+      "where": "captures.json name_separation.heard_web_configurable_injection_kept; scout.json entity_ids pr-web-configurable-injection-heard; scout.json queries Web configurable injection video; intake/entities.json pr-web-configurable-injection-heard",
+      "why": "Heard product surface. Heard injection was not rewritten to ingestion. Packet web-configurable injection stays a separate packet spelling. No capture named this as a package. Not queried."
+    },
+    {
+      "name": "Corpus digest",
+      "where": "captures.json question; scout.json entity_ids pr-corpus-digest-heard; scout.json queries Corpus digest video library; intake/entities.json pr-corpus-digest-heard",
+      "why": "Heard product surface. The unsent query Corpus digest Twelve Labs was not sent after Tavily HTTP 432. No capture named this as a package. Not queried."
+    },
+    {
+      "name": "search responses",
+      "where": "captures.json name_separation.heard_search_responses_not_equated_to_packet_search_responses_api; scout.json entity_ids pr-search-responses-heard; scout.json queries search responses Twelve Labs; intake/entities.json pr-search-responses-heard",
+      "why": "Heard product surface. Heard search responses was not equated to packet search responses API. No capture named this as a package. Not queried."
+    },
+    {
+      "name": "search responses API",
+      "where": "captures.json name_separation.heard_search_responses_not_equated_to_packet_search_responses_api; scout.json queries search responses API TwelveLabs; intake/entities.json pr-search-responses-heard packet_form",
+      "why": "Packet product string kept separate from heard search responses. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "special temporal volume",
+      "where": "captures.json name_separation.heard_special_temporal_volume_not_equated_to_packet_spatial_temporal_volume; scout.json queries special temporal volume video",
+      "why": "Heard string kept separate from packet spatial-temporal volume. No capture named this as a package. Not queried."
+    },
+    {
+      "name": "spatial-temporal volume",
+      "where": "captures.json name_separation.heard_special_temporal_volume_not_equated_to_packet_spatial_temporal_volume; scout.json queries spatial-temporal volume TwelveLabs",
+      "why": "Packet string kept separate from heard special temporal volume. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "special-temporal context store",
+      "where": "intake/entities.json pr-special-temporal-context-store-heard",
+      "why": "Heard store string. Heard special-temporal was not equated to packet spatial-temporal. This direction's captures did not name it as a package. Not queried."
+    },
+    {
+      "name": "Marengo",
+      "where": "captures.json packet_leads_not_opened https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx; intake/entities.json m-marengo-heard",
+      "why": "Heard model string. Packet Marengo docs URL was a lead only and was not opened. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Pegasus",
+      "where": "captures.json packet_leads_not_opened https://docs.twelvelabs.io/docs/concepts/models/pegasus; intake/entities.json m-pegasus-heard",
+      "why": "Heard model string. Packet Pegasus docs URL was a lead only and was not opened. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "semantic chunks",
+      "where": "intake/entities.json pr-semantic-chunks-heard",
+      "why": "Heard stack layer. This direction's captures did not name it as a package. Not queried."
+    },
+    {
+      "name": "video worker",
+      "where": "intake/entities.json pr-video-worker-heard",
+      "why": "Heard system role. This direction's captures did not name it as a package. Not queried."
+    },
+    {
+      "name": "https://docs.twelvelabs.io/, https://twelvelabs.io/, https://playground.twelvelabs.io/, https://www.twelvelabs.io/jockey, and other packet URLs",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "James Le",
+      "where": "captures.json name_separation.printed_james_le_not_spoken; scout.json entity_ids p-james-le-printed; scout.json queries James Le TwelveLabs; intake/entities.json p-james-le-printed",
+      "why": "Printed catalog and packet speaker string. The speaker never says James or Le. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Twelve Labs GitHub, TwelveLabs GitHub, Twelvelabs GitHub, Jockey video agent GitHub, and Two Labs GitHub",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository path. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "vector search, OCR, and API exposure",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Intake records that the recording names no software library or package, and that vector search, OCR, and API exposure are heard as techniques or interfaces, not as named libraries. This direction's captures did not name them as packages. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "directions/ai_platforms_developer_tooling/sources.jsonl",
+    "directions/ai_platforms_developer_tooling/claims.jsonl",
+    "directions/ai_platforms_developer_tooling/findings.jsonl",
+    "directions/ai_platforms_developer_tooling/snippets.jsonl",
+    "directions/ai_platforms_developer_tooling/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "claims_checked": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "sources_checked": ["s1"],
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "note": "captures.json captures is empty, urls_fetched is empty, fetched is empty, packages_named is empty, package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard Twelve Labs, Two Labs, knowledge style, Web configurable injection, Corpus digest, search responses, and special temporal volume remain separate from printed TwelveLabs, Twelvelabs, knowledge store, search responses API, and spatial-temporal volume. Packet docs.twelvelabs.io, twelvelabs.io, playground.twelvelabs.io, and www.twelvelabs.io/jockey leads were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

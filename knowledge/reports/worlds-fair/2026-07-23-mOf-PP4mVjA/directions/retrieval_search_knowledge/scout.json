@@ -1,0 +1,608 @@
+{
+  "video_id": "mOf-PP4mVjA",
+  "run_id": "76e51d7d-0f55-4dfa-98ed-01960ed7d490",
+  "category_code": "retrieval_search_knowledge",
+  "question": "What do opened sources establish about the search and retrieval claims in mOf-PP4mVjA: search recovering relevant moments from a large library without continuity; Marengo vector embeddings; time scaling over years of footage and space scaling across camera angles; and search responses as a heard product surface, keeping heard search responses separate from packet search responses API unless a captured page equates them?",
+  "entity_ids": [
+    "m-marengo-heard",
+    "pr-search-responses-heard",
+    "pr-jockey-heard",
+    "c-world-cup-jockey"
+  ],
+  "name_separation": {
+    "heard_search_responses_not_equated_to_packet_search_responses_api": "Heard search responses was searched as its own string. Packet search responses API was searched separately. No Tavily URL returned. No captured page equates those strings.",
+    "heard_marengo_kept": "Heard Marengo was searched as the spoken model name. Packet encoder spelling was not used to rewrite the heard coder string. No Tavily URL returned.",
+    "heard_twelve_labs_not_equated_to_printed_twelvelabs": "Heard Twelve Labs was searched separately from printed TwelveLabs and printed Twelvelabs. No Tavily URL returned. No captured page equates those strings.",
+    "heard_jockey_kept": "Heard Jockey was searched as the spoken video agent product. Packet Jockey URLs were not opened. No Tavily URL returned.",
+    "packet_urls_not_scout_results": "August packet URLs, including https://docs.twelvelabs.io/, https://twelvelabs.io/, https://playground.twelvelabs.io/, https://www.twelvelabs.io/jockey, and https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx, are leads only. They were not opened. Tavily did not return them. They are absent from the shortlist.",
+    "youtube_url_not_invented": "The YouTube watch URL for mOf-PP4mVjA was queried by video id and printed title. Tavily did not return it. It was not added from the catalog or packet.",
+    "twelve_labs_not_a_mega_company_division": "Heard Twelve Labs is the firm this talk is about. Twelve Labs is not a mega-company parent with a named cloud division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled a division."
+  },
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH; global CLI was not installed",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "not called; skill and knowledge/README.md do not document a Tavily HTTPS fallback for this plan limit",
+  "https_http_status": null,
+  "https_called": false,
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "packet_urls_treated_as_discovered": false,
+  "transcript_read": false,
+  "query_count": 25,
+  "mcp_attempt_count": 25,
+  "https_attempt_count": 0,
+  "unique_query_count": 25,
+  "url_returned": false,
+  "url_count": 0,
+  "shortlist": [],
+  "shortlist_count": 0,
+  "urls": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "stop_reason": "Intake already observed MCP HTTP 432. This direction sent twenty-five MCP tavily_search queries. Each returned HTTP 432, a plan usage limit, and no URL. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. Further Tavily queries were not sent. No URL was invented. Packet URLs were not added to the shortlist. Heard search responses was not equated to packet search responses API. Heard Twelve Labs was not equated to printed TwelveLabs or Twelvelabs.",
+  "queries": [
+    {
+      "query": "Marengo vector embeddings video search",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Marengo hunt for vector embeddings used in video search. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Marengo GitHub video embeddings",
+      "hunt": "repository",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Marengo repository hunt. Intake records that the recording names no GitHub owner or path. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "Marengo video embeddings arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Marengo paper hunt on arxiv.org through Tavily. arXiv MCP is not connected. Intake records that the recording names no paper and no arXiv id. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "Twelve Labs search recovering relevant moments video library",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard",
+        "pr-search-responses-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Twelve Labs hunt for search recovering relevant moments from a large library. Printed TwelveLabs and Twelvelabs were not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "search responses Twelve Labs video",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-search-responses-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard search responses hunt, kept separate from packet search responses API. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "search responses API TwelveLabs",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-search-responses-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet search responses API hunt with printed TwelveLabs, kept separate from heard search responses and heard Twelve Labs. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Jockey 2022 World Cup Qatar video search",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "pr-jockey-heard",
+        "c-world-cup-jockey"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Jockey demonstration hunt for the 2022 World Cup in Qatar sports search demo. Packet Jockey URLs were not opened. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Twelve Labs time scaling years of footage video search",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard",
+        "pr-jockey-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Twelve Labs hunt for time scaling over years of footage. Printed TwelveLabs was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Twelve Labs space scaling camera angles video search",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard",
+        "pr-jockey-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Twelve Labs hunt for space scaling across camera angles. Printed TwelveLabs was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Marengo multimodal embedding coder vector embeddings",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Marengo hunt using the spoken multimodal embedding coder string. Packet encoder spelling was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Jockey video agent GitHub search moments",
+      "hunt": "repository",
+      "entity_ids": [
+        "pr-jockey-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Jockey repository hunt for search of moments. Intake records that the recording names no GitHub owner or path. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "Jockey 67 videos 2022 World Cup near misses",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "pr-jockey-heard",
+        "c-world-cup-jockey"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Jockey demonstration hunt for 67 videos from the 2022 World Cup and near misses. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "TwelveLabs Marengo embeddings documentation",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed TwelveLabs Marengo documentation hunt, kept separate from heard Twelve Labs. MCP returned HTTP 432. No URL returned. Packet Marengo docs URL was not opened and was not shortlisted."
+    },
+    {
+      "query": "Twelvelabs search responses API",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-search-responses-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Twelvelabs search responses API hunt, kept separate from heard search responses, heard Twelve Labs, and printed TwelveLabs. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "mOf-PP4mVjA Video Has No Memory",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "pr-jockey-heard",
+        "c-world-cup-jockey"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for the talk page of this video_id. Printed catalog title strings were used as printed strings. MCP returned HTTP 432. The YouTube URL was not returned and was not added."
+    },
+    {
+      "query": "Marengo spatial-temporal relations vector embeddings",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Marengo hunt for spatial-temporal relations and vector embeddings. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Twelve Labs GitHub Marengo search",
+      "hunt": "repository",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Twelve Labs repository hunt for Marengo search. Printed TwelveLabs and Twelvelabs were not substituted. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "video search moments without continuity large library",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-search-responses-heard",
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for search recovering relevant moments from a large library without continuity. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Jockey video agent case study World Cup search",
+      "hunt": "case_study",
+      "entity_ids": [
+        "pr-jockey-heard",
+        "c-world-cup-jockey"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for the Jockey World Cup search demonstration. The recording names no customer. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "arxiv video retrieval embeddings moment search Marengo",
+      "hunt": "paper",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt without a domain filter, after the arxiv.org-filtered Marengo query also returned HTTP 432. Intake records that the recording names no paper. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "Twelve Labs documentation search embeddings Marengo",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard",
+        "pr-search-responses-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Twelve Labs documentation hunt for Marengo search embeddings. Printed TwelveLabs was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Marengo video search notebook example",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Marengo demonstration hunt for a notebook or runnable video-search example. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "docs.twelvelabs.io Marengo search embeddings",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet docs-domain lead queried as a search string. Packet URLs were not opened. MCP returned HTTP 432. No URL returned. Packet URLs were not shortlisted."
+    },
+    {
+      "query": "Jockey search responses video agent",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-jockey-heard",
+        "pr-search-responses-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Jockey and heard search responses hunt. Packet search responses API was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "github.com twelvelabs Marengo embeddings",
+      "hunt": "repository",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed twelvelabs repository hunt for Marengo embeddings, kept separate from heard Twelve Labs. MCP returned HTTP 432. No repository URL returned."
+    }
+  ],
+  "unsent_queries": [
+    {
+      "query": "https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "sent": false,
+      "note": "Packet Marengo documentation URL. Not sent after twenty-five MCP HTTP 432 responses. The packet URL was not opened and was not shortlisted."
+    },
+    {
+      "query": "https://www.twelvelabs.io/jockey",
+      "hunt": "docs",
+      "entity_ids": [
+        "pr-jockey-heard"
+      ],
+      "sent": false,
+      "note": "Packet Jockey product URL. Not sent after the plan limit. The packet URL was not opened and was not shortlisted."
+    },
+    {
+      "query": "https://twelvelabs.io/",
+      "hunt": "docs",
+      "entity_ids": [
+        "m-marengo-heard"
+      ],
+      "sent": false,
+      "note": "Packet homepage lead. Not sent after the plan limit. Packet URLs https://twelvelabs.io/, https://docs.twelvelabs.io/, and https://playground.twelvelabs.io/ were not opened and were not shortlisted."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Marengo GitHub video embeddings",
+        "Jockey video agent GitHub search moments",
+        "Twelve Labs GitHub Marengo search",
+        "github.com twelvelabs Marengo embeddings"
+      ],
+      "urls": [],
+      "note": "Looked for an official repository, a paper code repo, and a demonstration repo. Heard Marengo, heard Jockey, heard Twelve Labs, and printed twelvelabs were searched as separate strings. Intake records that the recording names no GitHub owner or path. Tavily returned no URL. Repository hunt is insufficient."
+    },
+    "paper": {
+      "status": "not_found",
+      "queries": [
+        "Marengo video embeddings arxiv",
+        "arxiv video retrieval embeddings moment search Marengo"
+      ],
+      "arxiv_abs_url": null,
+      "urls": [],
+      "note": "Looked for a paper and an arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily search of arxiv.org returned HTTP 432 and no URL. Paper hunt is not_found."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Jockey video agent case study World Cup search"
+      ],
+      "urls": [],
+      "note": "Looked for a named deployment, customer, or internal system, and for a public write-up of the Jockey 2022 World Cup search demo. The recording names no customer. Tavily returned no URL. Case-study hunt is insufficient."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Jockey 2022 World Cup Qatar video search",
+        "Jockey 67 videos 2022 World Cup near misses",
+        "mOf-PP4mVjA Video Has No Memory",
+        "Marengo video search notebook example"
+      ],
+      "urls": [],
+      "note": "Looked for a notebook, runnable example, conference demo, or talk page of Jockey World Cup search, Marengo video search, and this video_id. Tavily returned no URL. Demonstration hunt is insufficient. A slide claim without a repo or paper stays provisional."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "Marengo vector embeddings video search",
+        "Twelve Labs search recovering relevant moments video library",
+        "search responses Twelve Labs video",
+        "search responses API TwelveLabs",
+        "Twelve Labs time scaling years of footage video search",
+        "Twelve Labs space scaling camera angles video search",
+        "Marengo multimodal embedding coder vector embeddings",
+        "TwelveLabs Marengo embeddings documentation",
+        "Twelvelabs search responses API",
+        "Marengo spatial-temporal relations vector embeddings",
+        "video search moments without continuity large library",
+        "Twelve Labs documentation search embeddings Marengo",
+        "docs.twelvelabs.io Marengo search embeddings",
+        "Jockey search responses video agent"
+      ],
+      "urls": [],
+      "note": "Looked for official docs of search recovering moments without continuity, Marengo vector embeddings, time scaling, space scaling, and search responses. Heard search responses was searched separately from packet search responses API. Heard Twelve Labs was searched separately from printed TwelveLabs and Twelvelabs. Tavily returned no URL. Docs hunt is insufficient. Packet URLs were not opened and were not shortlisted."
+    }
+  },
+  "hunt_notes": {
+    "repositories": "Looked for official GitHub repositories for heard Marengo, heard Jockey, heard Twelve Labs, and printed twelvelabs. Intake records that the recording names no GitHub owner or path. Tavily returned no URL. Repository hunt is insufficient.",
+    "papers": "Looked for a paper and an arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily returned no arXiv URL. Paper hunt is not_found.",
+    "case_studies": "Looked for a named deployment and for a public write-up of the Jockey 2022 World Cup search demo. Tavily returned no URL. Case-study hunt is insufficient.",
+    "demonstrations": "Looked for a technical showcase of Jockey World Cup search, Marengo video search, and the talk page. Tavily returned no URL. Demonstration hunt is insufficient.",
+    "docs": "Looked for official documentation of moment search, Marengo embeddings, time scaling, space scaling, and search responses. Tavily returned no URL. Docs hunt is insufficient.",
+    "name_separation": "Heard search responses was not equated to packet search responses API. Heard Marengo, heard Twelve Labs, and heard Jockey were kept as spoken strings. Printed TwelveLabs and printed Twelvelabs were searched separately. No captured page equated those strings because no page was opened.",
+    "packet_leads": "August packet URLs, including https://docs.twelvelabs.io/, https://twelvelabs.io/, https://playground.twelvelabs.io/, https://www.twelvelabs.io/jockey, and https://docs.twelvelabs.io/docs/concepts/models/marengo.mdx, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "tools_not_used": "Firecrawl was not called. tavily_extract was not called. Context7 was not called. HTTPS Tavily was not called. No page was scraped. No snippets were written."
+  }
+}

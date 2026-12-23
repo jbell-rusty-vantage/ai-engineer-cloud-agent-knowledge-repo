@@ -1,0 +1,272 @@
+{
+  "video_id": "mOf-PP4mVjA",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "James Le TwelveLabs"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the identity query James Le TwelveLabs. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "library": "The recording names no software library or package. Vector search, OCR, and API exposure are heard as techniques or interfaces, not as named libraries.",
+    "repository": "The recording names no GitHub owner, repository path, or unnamed repo.",
+    "paper": "The recording names no paper and no arXiv id.",
+    "protocol": "The recording names no protocol.",
+    "benchmark": "The recording names no benchmark. The 67 World Cup videos and the 5 minutes Adidas clip are demo quantities, not named benchmarks."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-james-le-printed",
+      "kind": "person",
+      "name": "James Le",
+      "recording_form": null,
+      "packet_form": "James Le",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print James Le. The speaker never says his own name. The recording never says James or Le. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-lionel-messi-heard",
+      "kind": "person",
+      "name": "Lionel Messi",
+      "recording_form": "Lionel Messi; Messi",
+      "packet_form": "Messi",
+      "canonical_url": null,
+      "resolution": "Unresolved demo name. The speaker asks Jockey to track Lionel Messi across the World Cup corpus. This is a spoken sports example, not a talk speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-alvarez-heard",
+      "kind": "person",
+      "name": "Alvarez",
+      "recording_form": "Alvarez",
+      "packet_form": "Alvarez",
+      "canonical_url": null,
+      "resolution": "Unresolved demo name. The speaker names Alvarez in a World Cup final goal sequence. This is a spoken sports example, not a talk speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-mac-allister-heard",
+      "kind": "person",
+      "name": "Mac Allister",
+      "recording_form": "Mac Allister",
+      "packet_form": "Mac Allister",
+      "canonical_url": null,
+      "resolution": "Unresolved demo name. The speaker names Mac Allister in a World Cup final goal sequence. This is a spoken sports example, not a talk speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-di-maria-heard",
+      "kind": "person",
+      "name": "Di Maria",
+      "recording_form": "Di Maria",
+      "packet_form": "Di Maria",
+      "canonical_url": null,
+      "resolution": "Unresolved demo name. The speaker names Di Maria as the scorer in a World Cup final goal sequence. This is a spoken sports example, not a talk speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-richarlison-heard",
+      "kind": "person",
+      "name": "Richarlison",
+      "recording_form": "Richarlison",
+      "packet_form": "Richarlison",
+      "canonical_url": null,
+      "resolution": "Unresolved demo name. The speaker names Richarlison on a goal he places as Brazil against South Korea, with the qualification I believe. This is a spoken sports example, not a talk speaker. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-twelve-labs-heard",
+      "kind": "organization",
+      "name": "Twelve Labs",
+      "recording_form": "Twelve Labs",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard firm name. The speaker says he works at Twelve Labs, a series B startup, and later says this is a simple stack of how we build things at Twelve Labs. Heard Twelve Labs was not equated to printed TwelveLabs or to printed Twelvelabs by an opened page. This is the company the talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-two-labs-heard",
+      "kind": "organization",
+      "name": "Two Labs",
+      "recording_form": "Two Labs; two labs",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard string. The speaker says the demos were built using Two Labs video agent product, and later says I've using two labs. Heard Two Labs and two labs were not equated to heard Twelve Labs or to printed TwelveLabs or Twelvelabs. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-twelvelabs-printed-title",
+      "kind": "organization",
+      "name": "TwelveLabs",
+      "recording_form": null,
+      "packet_form": "TwelveLabs",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title and packet string. The catalog title and the August packet print TwelveLabs. The recording says Twelve Labs and never says TwelveLabs. Packet URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-twelvelabs-printed-cell",
+      "kind": "organization",
+      "name": "Twelvelabs",
+      "recording_form": null,
+      "packet_form": "Twelvelabs",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell and packet featured organization. Packet homepage https://docs.twelvelabs.io/ was not opened. Heard Twelve Labs was not equated to printed Twelvelabs. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-adidas-heard",
+      "kind": "organization",
+      "name": "Adidas",
+      "recording_form": "Adidas",
+      "packet_form": "Adidas",
+      "canonical_url": null,
+      "resolution": "Unresolved heard brand in the advertising demo. The speaker uses a 5 minutes Adidas clip and points to the Adidas logo. Adidas is a demo subject, not the company this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-nike-heard",
+      "kind": "organization",
+      "name": "Nike",
+      "recording_form": "Nike",
+      "packet_form": "Nike",
+      "canonical_url": null,
+      "resolution": "Unresolved heard brand in the advertising demo. The speaker mentions a hard cut to Nike football. Nike is a demo subject, not the company this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-youtube-heard",
+      "kind": "organization",
+      "name": "YouTube",
+      "recording_form": "YouTube",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard platform named at the close among content-creator workflows. YouTube is not the company this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-tiktok-heard",
+      "kind": "organization",
+      "name": "TikTok",
+      "recording_form": "TikTok",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard platform named at the close among content-creator workflows. TikTok is not the company this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-marengo-heard",
+      "kind": "model",
+      "name": "Marengo",
+      "recording_form": "Marengo",
+      "packet_form": "Marengo",
+      "canonical_url": null,
+      "resolution": "Unresolved heard model. The speaker calls Marengo their multimodal embedding coder and says it turns spans into spatial-temporal relations and vector embeddings. Packet encoder spelling was not used to rewrite the heard coder string. Packet Marengo docs URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-pegasus-heard",
+      "kind": "model",
+      "name": "Pegasus",
+      "recording_form": "Pegasus",
+      "packet_form": "Pegasus",
+      "canonical_url": null,
+      "resolution": "Unresolved heard model. The speaker says they build their own VLM, a video context-aware language model called Pegasus, as the reasoning layer. Packet Pegasus docs URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-jockey-heard",
+      "kind": "product",
+      "name": "Jockey",
+      "recording_form": "Jockey",
+      "packet_form": "Jockey",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker says the video agent product they have been building is called Jockey, and uses it in the sports, security, and advertising demos. Packet Jockey URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-semantic-chunks-heard",
+      "kind": "product",
+      "name": "semantic chunks",
+      "recording_form": "semantic chunks",
+      "packet_form": "Semantic chunks",
+      "canonical_url": null,
+      "resolution": "Unresolved heard stack layer. The speaker says semantic chunks capture meaningful temporal units at the bottom of the Twelve Labs stack. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-special-temporal-context-store-heard",
+      "kind": "product",
+      "name": "special-temporal context store",
+      "recording_form": "special-temporal context store",
+      "packet_form": "spatial-temporal context store",
+      "canonical_url": null,
+      "resolution": "Unresolved heard store. The speaker says a special-temporal context store preserves moments, entities, and metadata. Heard special-temporal was not equated to packet spatial-temporal. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-knowledge-style-heard",
+      "kind": "product",
+      "name": "knowledge style",
+      "recording_form": "knowledge style",
+      "packet_form": "knowledge store",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product surface. The speaker says they have a knowledge style that becomes the video memory layer. Heard knowledge style was not equated to packet knowledge store. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-web-configurable-injection-heard",
+      "kind": "product",
+      "name": "Web configurable injection",
+      "recording_form": "Web configurable injection",
+      "packet_form": "web-configurable injection",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product surface. The speaker says Web configurable injection lets video shape what the system can extract. Heard injection was kept. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-corpus-digest-heard",
+      "kind": "product",
+      "name": "Corpus digest",
+      "recording_form": "Corpus digest",
+      "packet_form": "corpus digest",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product surface. The speaker names Corpus digest so a user can understand what is in the library. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-search-responses-heard",
+      "kind": "product",
+      "name": "search responses",
+      "recording_form": "search responses",
+      "packet_form": "search responses API",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product surface. The close names search responses after a heard phrase about resolution. Packet search responses API was not used to rewrite the heard string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-video-worker-heard",
+      "kind": "product",
+      "name": "video worker",
+      "recording_form": "video worker",
+      "packet_form": "video worker",
+      "canonical_url": null,
+      "resolution": "Unresolved heard system role. The speaker contrasts a stateless model with a video worker inside a deterministic harness. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-world-cup-jockey",
+      "kind": "case_study",
+      "name": "Jockey 2022 World Cup sports demo",
+      "recording_form": "67 videos from the 2022 World Cup in Qatar; near misses; Alvarez; Mac Allister; Di Maria; Richarlison; Lionel Messi",
+      "packet_form": "67 videos from the 2022 World Cup; near misses; dramatic goals; Messi tracking",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker ingests 67 videos from the 2022 World Cup in Qatar and asks Jockey for near misses, dramatic goals, and Messi tracking. No customer is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-traffic-security-jockey",
+      "kind": "case_study",
+      "name": "Jockey traffic-camera security demo",
+      "recording_form": "publicly available camera footage; count and classify vehicles; Bangkok; rain; red SUV",
+      "packet_form": "traffic security; vehicle counting; Bangkok; rainy conditions",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker uses publicly available camera footage, asks Jockey to count and classify vehicles and pedestrians, and shows safety events including Bangkok and rain. No customer is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-adidas-advertising-jockey",
+      "kind": "case_study",
+      "name": "Jockey Adidas advertising demo",
+      "recording_form": "5 minutes Adidas footage; hard cut to Nike football; Adidas logo",
+      "packet_form": "5-minute Adidas footage; ad placement points",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker uses a 5 minutes Adidas clip and asks Jockey to classify ad-placement points, including a Nike hard cut and the Adidas logo. Adidas is a demo subject. Tavily returned HTTP 432."
+    }
+  ]
+}

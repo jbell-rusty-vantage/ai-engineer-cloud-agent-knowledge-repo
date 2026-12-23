@@ -1,0 +1,112 @@
+{
+  "video_id": "mOf-PP4mVjA",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "media_creative",
+    "search_and_knowledge"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "The recording says the models are exposed as APIs and that the layer should stay composable and API first. Protocol design, MCP, and function-calling contracts are not the subject. Taxonomy exclusion sends the agent loop that uses tools to agent_architecture_harnesses."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The video worker plans, inspects, synthesizes, and validates inside a harness. Workflows, queues, retries, and a durable execution runtime are not the subject."
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "Evaluation of retrieval, synthesis, and budget is one of seven worker capabilities. Evaluation methodology is not the subject. Taxonomy exclusion says a system talk that merely reports one score is not primarily this category."
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "reason": "Semantic chunks and ingest-once are part of the memory stack. Dataset construction as a data-engineering discipline is not the subject."
+    },
+    {
+      "category_code": "inference_model_systems",
+      "reason": "Marengo and Pegasus are named as models in the stack. Serving, batching, KV cache, and quantization are not the subject."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "Jockey demos show sports, traffic, and advertising uses. Product UX without systems depth is not the subject. The talk is about the memory layer and the developer platform."
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording names no coding agent, IDE loop, or software-engineering product."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0; organization_match_count 0. Heard Twelve Labs was not equated to printed TwelveLabs or Twelvelabs. Heard Two Labs was not equated to Twelve Labs. A shared given name James is not a match. A shared surname Lee is not Le. No earlier Twelve Labs talk to name.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": "not called by intake",
+    "cli": "intake recorded tvly not on PATH",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Packet URLs remain leads until a scout returns them."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the platform claims in mOf-PP4mVjA: a video cognition infrastructure with heard surfaces knowledge style, Web configurable injection, Corpus digest, and search responses; models exposed as APIs; Jockey as a video agent product currently in private beta; and any public SDK, repository, or developer surface the talk depends on, keeping heard Twelve Labs, Two Labs, knowledge style, and special temporal volume separate from printed TwelveLabs, Twelvelabs, knowledge store, and spatial-temporal volume unless a captured page equates them?",
+      "entity_ids": [
+        "p-james-le-printed",
+        "o-twelve-labs-heard",
+        "o-two-labs-heard",
+        "o-twelvelabs-printed-title",
+        "o-twelvelabs-printed-cell",
+        "pr-jockey-heard",
+        "pr-knowledge-style-heard",
+        "pr-web-configurable-injection-heard",
+        "pr-corpus-digest-heard",
+        "pr-search-responses-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "multimodal_realtime_systems",
+      "question": "What do opened sources establish about the multimodal video claims in mOf-PP4mVjA: treating video as a special temporal volume of visual information, speech, sound, motion, OCR, camera changes, scene transition, metadata, and time; Marengo as a multimodal embedding coder producing spatial-temporal relations; Pegasus as a video context-aware language model; and Jockey demos on World Cup, traffic-camera, and Adidas footage, keeping heard special temporal volume and multimodal embedding coder separate from packet spatial-temporal volume and encoder unless a captured page equates them?",
+      "entity_ids": [
+        "m-marengo-heard",
+        "m-pegasus-heard",
+        "pr-jockey-heard",
+        "pr-semantic-chunks-heard",
+        "c-world-cup-jockey",
+        "c-traffic-security-jockey",
+        "c-adidas-advertising-jockey"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What do opened sources establish about the video-memory claims in mOf-PP4mVjA: most video AI systems lack memory in the system sense; search returns candidate moments while memory returns structured knowledge across a corpus; a context graph of moments, appearances, entities, relationships, and corpus-level context; and five principles including ingest once, store primitives, ground claims to timestamps, let intent shape memory, and keep the layer composable?",
+      "entity_ids": [
+        "pr-special-temporal-context-store-heard",
+        "pr-knowledge-style-heard",
+        "pr-corpus-digest-heard",
+        "o-twelve-labs-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "retrieval_search_knowledge",
+      "question": "What do opened sources establish about the search and retrieval claims in mOf-PP4mVjA: search recovering relevant moments from a large library without continuity; Marengo vector embeddings; time scaling over years of footage and space scaling across camera angles; and search responses as a heard product surface, keeping heard search responses separate from packet search responses API unless a captured page equates them?",
+      "entity_ids": [
+        "m-marengo-heard",
+        "pr-search-responses-heard",
+        "pr-jockey-heard",
+        "c-world-cup-jockey"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about the video-worker harness claims in mOf-PP4mVjA: a stateless model versus a video worker inside a deterministic system; seven capabilities of memory, task planning, retrieval, expert tools, operating envelope, output contract, and evaluation; and the strategy, framework, and tools named for running that worker, with the division kept as heard Twelve Labs?",
+      "entity_ids": [
+        "pr-video-worker-heard",
+        "pr-jockey-heard",
+        "o-twelve-labs-heard",
+        "o-two-labs-heard"
+      ],
+      "depends_on": []
+    }
+  ]
+}

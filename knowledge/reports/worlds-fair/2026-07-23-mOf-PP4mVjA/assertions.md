@@ -1,0 +1,30 @@
+# Assertions
+
+- `c1` asserted from the transcript: the speaker never says his own name and says he works at Twelve Labs.
+- `c2` asserted from catalog line 833.
+- `c3` asserted: heard Twelve Labs and Two Labs stay separate from printed TwelveLabs and Twelvelabs. The recording never says James or Le.
+- `c4` asserted from the YouTube capture.
+- `c5` asserted from the talk page.
+- `c6` asserted: catalog date, YouTube upload date, and storage time stay distinct.
+- `c7` asserted from `intake/continuity.json`.
+- `c8` asserted from the intake Tavily record.
+- `c9`–`c18` asserted from the transcript locators named in `claims.jsonl`, using recording wording after verification.
+- `c32` insufficient: the org comparison was not saved as a capture.
+- `c40` asserted: the install line came from the talk-day README.
+- `c19` asserted from the YouTube description.
+- `c20` asserted from the talk-page slide chapters.
+- `c21` asserted from the speaker page.
+- `c22` asserted from the organization page.
+- `c23`–`c26` asserted from TwelveLabs documentation.
+- `c27` asserted from the talk-day SDK README and the current SDK reference.
+- `c28` asserted from the speaker-linked `tl-jockey` repository.
+- `c29` asserted from the 2026-07-01 Series B release.
+- `c30` asserted from the 2026-05-29 memory-layer article.
+- `c31` asserted from the arXiv 2408.11318 abstract. The abstract is existence, not the talk method. The talk did not name the paper.
+- `c33` contested: private beta and research preview stay distinct.
+- `c34` asserted: heard knowledge style, Web configurable injection, and search responses API stay beside printed knowledge store, configurable ingestion, and Responses API.
+- `c35` asserted from the opened source records.
+- `c36` insufficient: no official World Cup demo repository was found.
+- `c37` asserted: harness tools use the recording wording zoom in, zoom out, comparing different frames, and enriching content with additional metadata.
+- `c38` asserted: current model version labels are retrieval-time docs.
+- `c39` asserted: the recording says series B startup; the dollar amount is on later pages.
