@@ -1,0 +1,165 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "f468bf1b-76c9-400c-a2a3-7691b3bd17e1",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-23T17:42:00Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "packages_named_note": "captures.json captures is []. capture_count is 0. fetched is []. No captured page named a package, library, or SDK. Heard Redis, JQ, Django, and Fastlane stay heard repository names. They were not treated as captured packages.",
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. captures.json captures is []. capture_count is 0. fetched is []. urls_fetched is []. locators is []. owner_repo is null. The scout shortlist is empty after Tavily HTTP 432. No captured page named a package, library, or SDK. Heard SweetBench, Sweep Marathon, Deep Sweep, Data Curve, and Abundant AI stay separate from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve. Direction-question strings, scout query strings, and packet URLs were not treated as captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "quota_status": "not_queried",
+  "quota_note": "Context7 MCP was not called, so Monthly quota exceeded was not observed on this direction. CONTEXT7_API_KEY was not used. The HTTPS API was not called.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "SweetBench",
+      "where": "captures.json question; captures.json name_separation.heard_sweetbench_not_equated_to_printed_swe_bench; scout.json queries SweetBench multilingual Redis JQ Django binary rewards and site:github.com SweetBench",
+      "why": "Heard benchmark string. No capture named SweetBench as a package, library, or SDK. Heard SweetBench was not equated to printed SWE-bench. A scout query string is not a captured package."
+    },
+    {
+      "name": "SWE-bench",
+      "where": "captures.json question; captures.json name_separation.heard_sweetbench_not_equated_to_printed_swe_bench; scout.json queries SWE-bench multilingual Redis JQ Django and site:github.com SWE-bench",
+      "why": "Printed catalog spelling kept separate from heard SweetBench. No capture named this package. Tavily returned HTTP 432 and no URL."
+    },
+    {
+      "name": "Redis",
+      "where": "captures.json question; captures.json name_separation.redis_jq_django; captures.json hunts.repository; scout.json query Redis GitHub repository",
+      "why": "Heard repository name. No GitHub owner is spoken. No capture named a Redis package, library, or SDK. A heard repository name is not a captured package."
+    },
+    {
+      "name": "JQ",
+      "where": "captures.json question; captures.json name_separation.redis_jq_django; captures.json hunts.repository; scout.json query JQ GitHub repository",
+      "why": "Heard repository name. No GitHub owner is spoken. No capture named a JQ package, library, or SDK."
+    },
+    {
+      "name": "Django",
+      "where": "captures.json question; captures.json name_separation.redis_jq_django; captures.json hunts.repository; scout.json query Django GitHub repository",
+      "why": "Heard repository name. No GitHub owner is spoken. No capture named a Django package, library, or SDK."
+    },
+    {
+      "name": "Fastlane",
+      "where": "captures.json question; captures.json name_separation.heard_fastlane; captures.json hunts.repository and hunts.case_study; scout.json queries Fastlane hidden test golden patch and Fastlane Ruby GitHub",
+      "why": "Heard Ruby worked-example name. Packet SWE-bench Fastlane Ruby example was not used as a settled identity. No capture named a Fastlane package, library, or SDK."
+    },
+    {
+      "name": "Sweep Marathon",
+      "where": "captures.json question; captures.json name_separation.heard_sweep_marathon_not_equated_to_printed_swe_marathon; scout.json query Sweep Marathon Abundant AI",
+      "why": "Heard benchmark string. Heard Sweep Marathon was not equated to printed SWE-Marathon. No capture named a package."
+    },
+    {
+      "name": "SWE-Marathon",
+      "where": "captures.json question; captures.json name_separation.heard_sweep_marathon_not_equated_to_printed_swe_marathon; scout.json query SWE-Marathon",
+      "why": "Printed catalog spelling kept separate from heard Sweep Marathon. No capture named a package."
+    },
+    {
+      "name": "Deep Sweep",
+      "where": "captures.json question; captures.json name_separation.heard_deep_sweep_not_equated_to_printed_deepswe; scout.json query Deep Sweep Data Curve",
+      "why": "Heard benchmark string. Heard Deep Sweep was not equated to printed DeepSWE. No capture named a package."
+    },
+    {
+      "name": "DeepSWE",
+      "where": "captures.json question; captures.json name_separation.heard_deep_sweep_not_equated_to_printed_deepswe; scout.json query DeepSWE",
+      "why": "Printed catalog spelling kept separate from heard Deep Sweep. No capture named a package."
+    },
+    {
+      "name": "Data Curve",
+      "where": "captures.json question; captures.json name_separation.heard_data_curve_not_equated_to_printed_datacurve; scout.json query Data Curve",
+      "why": "Heard organization string. Heard Data Curve was not equated to printed Datacurve. An organization name is not a package, library, or SDK. No capture named a package."
+    },
+    {
+      "name": "Datacurve",
+      "where": "captures.json question; captures.json name_separation.heard_data_curve_not_equated_to_printed_datacurve; scout.json query Datacurve",
+      "why": "Printed catalog spelling kept separate from heard Data Curve. No capture named a package."
+    },
+    {
+      "name": "Abundant AI",
+      "where": "captures.json question; captures.json name_separation.heard_abundant_ai_not_equated_to_catalog_abundant; scout.json query Abundant AI",
+      "why": "Heard organization string. Heard Abundant AI was not equated to catalog cells Abundant or Swe Marathon. An organization name is not a package."
+    },
+    {
+      "name": "Frontier Code",
+      "where": "captures.json question; captures.json name_separation.frontier_code_cognition; scout.json queries Frontier Code Cognition and Cognition AI Frontier Code",
+      "why": "Heard benchmark string attributed to Cognition. No capture named a Frontier Code package, library, or SDK."
+    },
+    {
+      "name": "Cognition",
+      "where": "captures.json question; captures.json name_separation.frontier_code_cognition; scout.json query Cognition AI Frontier Code",
+      "why": "Heard organization string. An organization name is not a package, library, or SDK. No capture named a Cognition package."
+    },
+    {
+      "name": "Faros AI",
+      "where": "captures.json question; captures.json name_separation.faros_ai; scout.json queries Faros AI report pull request review quality and Faros AI",
+      "why": "Heard organization string for the cited report. An organization name is not a package. No report URL was opened. No capture named a package."
+    },
+    {
+      "name": "Human Layer",
+      "where": "captures.json name_separation.human_layer; captures.json not_opened",
+      "why": "Heard company of this talk. Heard Human Layer was not equated to printed HumanLayer or Humanlayer. Packet humanlayer.dev URLs were not opened. An organization name is not a package."
+    },
+    {
+      "name": "HumanLayer and Humanlayer",
+      "where": "captures.json name_separation.human_layer; captures.json not_opened packet URLs https://humanlayer.dev/, https://humanlayer.dev/api/og, https://humanlayer.dev/api/advanced-context-engineering/og, and https://www.humanlayer.dev/",
+      "why": "Printed packet spellings kept separate from heard Human Layer. Packet URLs were not shortlisted and were not opened. Packet names are not captures. No capture named a HumanLayer package or SDK."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json repository queries",
+      "why": "Repository hunt host. Every repository query returned HTTP 432 and no URL. No owner, repository, or package was named by a capture."
+    }
+  ],
+  "name_separation": {
+    "heard_sweetbench_not_equated_to_printed_swe_bench": "Heard SweetBench was not equated to printed SWE-bench. Context7 was not used to equate them.",
+    "heard_sweep_marathon_not_equated_to_printed_swe_marathon": "Heard Sweep Marathon was not equated to printed SWE-Marathon. Context7 was not used to equate them.",
+    "heard_deep_sweep_not_equated_to_printed_deepswe": "Heard Deep Sweep was not equated to printed DeepSWE. Context7 was not used to equate them.",
+    "heard_data_curve_not_equated_to_printed_datacurve": "Heard Data Curve was not equated to printed Datacurve. Context7 was not used to equate them.",
+    "heard_abundant_ai_not_equated_to_catalog_abundant": "Heard Abundant AI was not equated to catalog cells Abundant or Swe Marathon. Context7 was not used to equate them.",
+    "heard_fastlane": "Heard Fastlane was kept as the Ruby worked example. Packet SWE-bench Fastlane Ruby example was not used as a settled identity. Context7 was not queried for Fastlane.",
+    "frontier_code_cognition": "Heard Frontier Code and heard Cognition stay heard strings. Context7 was not queried for either.",
+    "faros_ai": "Heard Faros AI stays the heard organization string. Context7 does not establish a case study or a report.",
+    "redis_jq_django": "Heard Redis, JQ, and Django stay heard repository names. No capture named those packages, so Context7 was not queried for them.",
+    "human_layer": "Heard Human Layer was not equated to printed HumanLayer or Humanlayer. Packet humanlayer.dev URLs were not opened. Context7 was not queried for HumanLayer."
+  },
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/sources.jsonl",
+    "directions/evaluation_testing_benchmarking/claims.jsonl",
+    "directions/evaluation_testing_benchmarking/scout.json",
+    "directions/evaluation_testing_benchmarking/findings.jsonl",
+    "directions/evaluation_testing_benchmarking/snippets.jsonl",
+    "directions/evaluation_testing_benchmarking/demos.jsonl"
+  ],
+  "claims_read": ["c1", "c2", "c3", "c4", "c5", "c6", "c7"],
+  "sources_read": ["s1"],
+  "youtube_transcript_section_used": false,
+  "note": "captures.json captures is empty and fetched is empty. The scout shortlist is empty. Tavily returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No library docs were retrieved. Heard Redis, JQ, Django, Fastlane, SweetBench, Sweep Marathon, Deep Sweep, Data Curve, Abundant AI, Frontier Code, Cognition, Faros AI, and Human Layer were recorded and were not queried. Printed SWE-bench, SWE-Marathon, DeepSWE, Datacurve, HumanLayer, and Humanlayer stay separate from those heard strings. Packet URLs were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. Nothing was committed. Transcript text was not copied.",
+  "transcript_text_copied": false,
+  "mission_seeded": false
+}

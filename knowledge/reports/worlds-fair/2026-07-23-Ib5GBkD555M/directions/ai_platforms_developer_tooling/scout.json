@@ -1,0 +1,199 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "run_id": "f468bf1b-76c9-400c-a2a3-7691b3bd17e1",
+  "category_code": "ai_platforms_developer_tooling",
+  "question": "What do opened sources establish about the platform claims in Ib5GBkD555M: Human Layer as an AI IDE and collaboration platform, building blocks for a software factory, a Figma-like workspace for heard cloud code and Codex, design partners, founding-engineer hiring in San Francisco, slides live, and try Human Layer at heard humanlayer.com free for small teams, keeping heard Dex, Human Layer, cloud code, and humanlayer.com separate from printed Dex Horthy, HumanLayer, Humanlayer, Claude Code, and packet humanlayer.dev unless a captured page equates them?",
+  "entity_ids": [
+    "p-dex-heard",
+    "p-dex-horthy-printed",
+    "o-human-layer-heard",
+    "o-humanlayer-printed",
+    "o-humanlayer-closed-printed",
+    "prod-human-layer",
+    "prod-cloud-code",
+    "prod-claude-code",
+    "prod-codex",
+    "prod-figma"
+  ],
+  "name_separation": {
+    "heard_dex_not_equated_to_printed_dex_horthy": "Heard Dex and printed Dex Horthy stay separate. No Tavily URL returned. No captured page equates them.",
+    "heard_human_layer_not_equated_to_printed_humanlayer_or_humanlayer_cell": "Heard Human Layer, printed HumanLayer, and printed Humanlayer stay separate. No Tavily URL returned. No captured page equates them.",
+    "heard_cloud_code_not_equated_to_claude_code": "Heard cloud code and Claude Code stay separate. The recording uses both strings. No Tavily URL returned. No captured page equates them.",
+    "heard_humanlayer_com_not_equated_to_packet_humanlayer_dev": "Heard humanlayer.com and packet humanlayer.dev stay separate. Packet URLs were not opened and were not treated as discovered. No Tavily URL returned.",
+    "codex_not_openai_parent_match": "Codex is an entity on this direction. Codex is not OpenAI as a parent match for this talk unless a captured page says so. No Tavily URL returned.",
+    "figma_is_analogy_not_speaker_company": "Figma is heard as an analogy for the collaborative workspace. Figma is not the speaker company. No Tavily URL returned.",
+    "human_layer_not_a_mega_company": "Human Layer is the company of this talk. HumanLayer is not a mega-company. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No Tavily URL returned, so no searched page settled a division."
+  },
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH",
+  "http_status": 432,
+  "status": "plan_limit",
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "called once; HTTPS HTTP 432",
+  "https_response_path": "artifacts/runs/f468bf1b-76c9-400c-a2a3-7691b3bd17e1/directions/ai_platforms_developer_tooling/tavily-https-01.json",
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "packet_urls_treated_as_discovered": false,
+  "query_count": 2,
+  "mcp_attempt_count": 1,
+  "https_attempt_count": 1,
+  "url_returned": false,
+  "shortlist": [],
+  "shortlist_count": 0,
+  "urls": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "stop_reason": "Intake already observed MCP HTTP 432. This direction sent one MCP tavily_search query. It returned HTTP 432, a plan usage limit, and no URL. One HTTPS POST to https://api.tavily.com/search with the same query returned HTTP 432 and no URL. Further Tavily queries were not sent. No URL was invented. Packet URLs were not added to the shortlist.",
+  "queries": [
+    {
+      "query": "Human Layer AI IDE collaboration platform",
+      "hunt": "docs",
+      "entity_ids": [
+        "o-human-layer-heard",
+        "prod-human-layer"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Official-docs hunt for heard Human Layer as an AI IDE and collaboration platform. MCP returned HTTP 432. HTTPS fallback used the same exact query and returned HTTP 432. Packet URLs were not added."
+    }
+  ],
+  "unsent_queries": [
+    {
+      "query": "Human Layer software factory building blocks",
+      "hunt": "docs",
+      "entity_ids": ["o-human-layer-heard", "prod-human-layer"],
+      "sent": false,
+      "note": "Not sent after MCP HTTP 432 and one HTTPS HTTP 432."
+    },
+    {
+      "query": "Human Layer Figma cloud code Codex workspace",
+      "hunt": "demonstration",
+      "entity_ids": ["prod-human-layer", "prod-figma", "prod-cloud-code", "prod-codex"],
+      "sent": false,
+      "note": "Heard cloud code kept separate from Claude Code. Not sent after the plan limit."
+    },
+    {
+      "query": "Human Layer design partners",
+      "hunt": "case_study",
+      "entity_ids": ["o-human-layer-heard", "prod-human-layer"],
+      "sent": false,
+      "note": "Case-study hunt for named design partners. Not sent after the plan limit."
+    },
+    {
+      "query": "Human Layer founding engineer San Francisco",
+      "hunt": "docs",
+      "entity_ids": ["o-human-layer-heard"],
+      "sent": false,
+      "note": "Hiring claim hunt. Not sent after the plan limit."
+    },
+    {
+      "query": "Human Layer slides live",
+      "hunt": "demonstration",
+      "entity_ids": ["o-human-layer-heard", "p-dex-heard"],
+      "sent": false,
+      "note": "Slides-live hunt. Not sent after the plan limit."
+    },
+    {
+      "query": "humanlayer.com free for small teams",
+      "hunt": "docs",
+      "entity_ids": ["prod-human-layer"],
+      "sent": false,
+      "note": "Heard host humanlayer.com. Packet humanlayer.dev was not used as this query. Not sent after the plan limit."
+    },
+    {
+      "query": "Human Layer GitHub repository",
+      "hunt": "repository",
+      "entity_ids": ["o-human-layer-heard", "prod-human-layer"],
+      "include_domains": ["github.com"],
+      "sent": false,
+      "note": "Repository hunt. Intake records that the recording names no GitHub owner or repository path. Not sent after the plan limit."
+    },
+    {
+      "query": "Human Layer arxiv",
+      "hunt": "paper",
+      "entity_ids": ["o-human-layer-heard"],
+      "include_domains": ["arxiv.org"],
+      "sent": false,
+      "note": "Paper hunt. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Search of arxiv.org through Tavily was not sent after the plan limit."
+    },
+    {
+      "query": "Dex Human Layer",
+      "hunt": "docs",
+      "entity_ids": ["p-dex-heard", "o-human-layer-heard"],
+      "sent": false,
+      "note": "Heard speaker and heard company. Not equated to printed Dex Horthy. Not sent after the plan limit."
+    },
+    {
+      "query": "Dex Horthy HumanLayer",
+      "hunt": "docs",
+      "entity_ids": ["p-dex-horthy-printed", "o-humanlayer-closed-printed"],
+      "sent": false,
+      "note": "Printed catalog strings searched separately from heard Dex and Human Layer. Intake already sent this identity query and received HTTP 432. Not resent after this direction's plan-limit stop."
+    },
+    {
+      "query": "Humanlayer official site",
+      "hunt": "docs",
+      "entity_ids": ["o-humanlayer-printed"],
+      "sent": false,
+      "note": "Printed catalog organization cell. Packet URL humanlayer.dev was a lead only and was not added. Not sent after the plan limit."
+    },
+    {
+      "query": "Claude Code official documentation",
+      "hunt": "docs",
+      "entity_ids": ["prod-claude-code"],
+      "sent": false,
+      "note": "Claude Code kept separate from heard cloud code. Claude Code is not Anthropic unless a source says so. Not sent after the plan limit."
+    },
+    {
+      "query": "Codex official documentation",
+      "hunt": "docs",
+      "entity_ids": ["prod-codex"],
+      "sent": false,
+      "note": "Codex is not OpenAI as a parent match for this talk. Not sent after the plan limit."
+    },
+    {
+      "query": "Figma collaborative workspace official",
+      "hunt": "docs",
+      "entity_ids": ["prod-figma"],
+      "sent": false,
+      "note": "Figma analogy hunt. Figma is not the speaker company. Not sent after the plan limit."
+    },
+    {
+      "query": "cloud code official product",
+      "hunt": "docs",
+      "entity_ids": ["prod-cloud-code"],
+      "sent": false,
+      "note": "Heard close string. Not equated to Claude Code. Not sent after the plan limit."
+    }
+  ],
+  "hunt_notes": {
+    "repositories": "Looked for an official Human Layer GitHub repository and any demonstration repo the talk would rely on. Intake records that the recording names no GitHub owner or repository path. Tavily returned no URL. Repository hunt is insufficient.",
+    "papers": "Looked for a paper and an arXiv abstract URL. Intake records that the recording names no paper and no arXiv id. arXiv MCP is not connected. Tavily returned no arXiv URL. Paper hunt is not_found.",
+    "case_studies": "Looked for named design partners and any public Human Layer customer or internal deployment tied to the platform claims. Tavily returned no URL. Case-study hunt is insufficient. The July 2025 lights-off run belongs to another direction.",
+    "demonstrations": "Looked for a Figma-like workspace demo, live slides, and a technical showcase of Human Layer as an AI IDE. Tavily returned no URL. Demonstration hunt is insufficient. A slide claim without a repo or paper stays provisional.",
+    "docs": "Looked for official Human Layer docs, heard humanlayer.com, founding-engineer hiring in San Francisco, free-for-small-teams packaging, Codex docs, Claude Code docs, and Figma docs. Tavily returned no URL. Docs hunt is insufficient. Packet humanlayer.dev was not opened and was not shortlisted.",
+    "name_separation": "Heard Dex, Human Layer, cloud code, and humanlayer.com were not equated to printed Dex Horthy, HumanLayer, Humanlayer, Claude Code, or packet humanlayer.dev. No captured page equated those strings because no page was opened.",
+    "packet_leads": "August packet URLs, including https://humanlayer.dev/, https://www.humanlayer.dev/, and packet documentation paths, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "tools_not_used": "Firecrawl was not called. tavily_extract was not called. Context7 was not called. No page was scraped. No snippets were written."
+  }
+}

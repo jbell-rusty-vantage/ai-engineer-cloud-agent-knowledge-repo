@@ -1,0 +1,42 @@
+# Assertions — Ib5GBkD555M
+
+Status is draft. Transcript text is not copied.
+
+- `c1` asserted, `s1`.
+- `c2` asserted, `s2`.
+- `c3` asserted, `s3`.
+- `c4` asserted, `s1`–`s5`. Heard Dex and Human Layer stay separate from printed Dex Horthy and HumanLayer.
+- `c5` asserted, `s4`.
+- `c6` asserted, `s5`.
+- `c7` asserted, `s2`, `s3`.
+- `c8` asserted, `s2` and continuity.json.
+- `c9` asserted, `s1`.
+- `c10` asserted, `s3`.
+- `c11` asserted, `s11`.
+- `c12` asserted, `s12`, `s4`, `s1`. 2026 Faros figures are not attributed to the recording.
+- `c13` contested. Recording and talk page name StrongDM's factory. The captured URL is now a Delinea blog index.
+- `c14` asserted, `s1`, `s3`, `s5`.
+- `c15` contested. Talk essay revenue anecdote disagrees with the talk chart caption.
+- `c16` asserted, `s21`.
+- `c17` contested. Talk page prints Codebuff. Recording says Code Buff. Current codebuff.com prints Freebuff.
+- `c18` asserted, `s22`.
+- `c19` asserted, `s13`.
+- `c20` contested. Recording SweetBench / Redis / JQ / Django versus Multilingual page without Django.
+- `c21` asserted, `s17`, `s18`, `s19`.
+- `c22` asserted, `s15`, `s16`, `s4`, `s1`. Heard Deep Sweep and Data Curve stay separate from printed DeepSWE and Datacurve.
+- `c23` asserted, `s20`, `s4`, `s1`.
+- `c24` asserted, `s9`.
+- `c25` asserted, `s7`, `s8`, `s1`. Homepage state is after the talk.
+- `c26` asserted, `s6`.
+- `c27` asserted, `s3`, `s10`.
+- `c28` asserted, `s24`, `s13`, `s1`.
+- `c29` asserted, `s29`.
+- `c30` asserted, `s27`, `s28`. The original MCP-quota sentence was dropped after verification. The remaining statement is the HTTPS install capture.
+- `c31` asserted, `s1`.
+- `c32` asserted, `s1`, `s4`.
+- `c33` asserted, `s14`. Abstract supports existence, not a method reading.
+- `c34` insufficient. StrongDM article body not retrieved.
+- `c35` contested. Django absent from Multilingual page.
+- `c36` asserted, `s5`, `s6`, `s7`. Acquisition is after the talk.
+- `c37` asserted, `s1`, `s4`.
+- `c38` insufficient. Revenue figures not independently audited.

@@ -1,0 +1,280 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "run_id": "f468bf1b-76c9-400c-a2a3-7691b3bd17e1",
+  "category_code": "agent_architecture_harnesses",
+  "question": "What do opened sources establish about harness, loop, and factory architecture in Ib5GBkD555M: the 2022 factory versus the agentic factory with harness, sandbox, and model; lights-off versus lights back on; harness engineering and loops maxing as insufficient; Claude Code as a model trained against its own harness; and the planning stack of product review, architecture, program design, call graphs, and vertical slices, naming Human Layer as the company and recording strategy, framework, and tools separately, and marking any missing piece insufficient?",
+  "entity_ids": [
+    "o-human-layer-heard",
+    "o-strongdm",
+    "prod-claude-code",
+    "prod-aider",
+    "prod-code-buff",
+    "p-dylan-mulroy",
+    "o-cloudflare",
+    "p-dentsu-bureau",
+    "c-human-layer-july-2025"
+  ],
+  "company": "Human Layer",
+  "division": null,
+  "division_note": "Intake records that the recording says the company is Human Layer. No lab, platform group, or subsidiary was spoken. Human Layer is the company of this talk. HumanLayer is not a mega-company. Heard Human Layer was not equated to printed HumanLayer or Humanlayer. AWS is not Amazon. Claude Code is not Anthropic unless a source says so. Cloudflare is Dylan Mulroy's heard organization, not the speaker company. StrongDM is a cited factory builder, not the speaker company. No Tavily URL returned, so no searched page settled a division or equated the printed company spellings.",
+  "name_separation": {
+    "heard_human_layer_not_equated_to_printed_humanlayer_or_humanlayer_closed": "Heard Human Layer was searched as the company string. Printed HumanLayer and printed Humanlayer were searched as separate strings. No Tavily URL returned. Those strings were not equated.",
+    "heard_code_buff_not_equated_to_printed_codebuff": "Heard Code Buff was searched. Printed CodeBuff was not added to a query. No Tavily URL returned. Heard Code Buff was not equated to printed CodeBuff.",
+    "claude_code_not_anthropic": "Claude Code was searched as a product string. The recording does not say Anthropic. No Tavily URL returned. Claude Code was not rewritten as Anthropic.",
+    "cloudflare_not_speaker_company": "Dylan Mulroy from Cloudflare was searched as a cited person and organization. Cloudflare is not Human Layer.",
+    "packet_urls_not_evidence": "Packet URLs, including humanlayer.dev, were leads. Tavily did not return them. They were not shortlisted and were not opened."
+  },
+  "queries": [
+    {
+      "query": "Human Layer agentic factory harness sandbox model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "https_http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "First MCP query for this direction. HTTPS used the same query once. Both returned HTTP 432 and no URL."
+    },
+    {
+      "query": "Human Layer software factory strategy lights off lights back on",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy"
+    },
+    {
+      "query": "Human Layer planning stack product review architecture program design vertical slices",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework"
+    },
+    {
+      "query": "Claude Code Aider Code Buff harness tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools"
+    },
+    {
+      "query": "Aider GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "Code Buff GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "arxiv harness engineering coding agent software factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper"
+    },
+    {
+      "query": "StrongDM lights-out software factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study"
+    },
+    {
+      "query": "Human Layer July 2025 lights off",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study"
+    },
+    {
+      "query": "Dylan Mulroy Cloudflare call graphs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "Claude Code model trained against its own harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction"
+    },
+    {
+      "query": "Dentsu Bureau lights-off factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study"
+    },
+    {
+      "query": "Ib5GBkD555M Harness Engineering is not Enough",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration"
+    },
+    {
+      "query": "2022 software factory agentic factory harness sandbox model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction"
+    },
+    {
+      "query": "harness engineering loops maxing insufficient software factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction"
+    },
+    {
+      "query": "Human Layer GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "repository"
+    },
+    {
+      "query": "Human Layer harness framework agent architecture",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework"
+    },
+    {
+      "query": "Human Layer Claude Code Aider Code Buff tools",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools"
+    },
+    {
+      "query": "HumanLayer harness engineering software factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_catalog_spelling_separate"
+    },
+    {
+      "query": "Humanlayer harness engineering software factory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_catalog_spelling_separate"
+    },
+    {
+      "query": "arxiv.org agent harness sandbox model coding",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper"
+    },
+    {
+      "query": "Claude Code official documentation harness",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools"
+    },
+    {
+      "query": "StrongDM software factory case study",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study"
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Aider GitHub repository",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Follow-up queries Code Buff GitHub repository and Human Layer GitHub repository also returned HTTP 432 and no URL. The recording names no GitHub owner or repository path. No repository was filled from memory. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv harness engineering coding agent software factory",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up query arxiv.org agent harness sandbox model coding also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "StrongDM lights-out software factory",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up queries Human Layer July 2025 lights off, Dentsu Bureau lights-off factory, and StrongDM software factory case study also returned HTTP 432 and no URL. Packet case-study URLs were not opened and were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Dylan Mulroy Cloudflare call graphs",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up query Ib5GBkD555M Harness Engineering is not Enough also returned HTTP 432 and no URL. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "company": "Human Layer",
+    "division": null,
+    "division_note": "Human Layer is the company of this talk. HumanLayer is not a mega-company. No division was spoken. Strategy, framework, and tools stay separate hunts. No source was returned for any of the three. AWS is not Amazon. Claude Code is not Anthropic unless a source says so.",
+    "strategy": {
+      "status": "insufficient",
+      "query": "Human Layer software factory strategy lights off lights back on",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. The 2022 factory, the agentic factory, lights-off, and lights back on were searched with the heard company string Human Layer. No page was returned to establish the strategy. Strategy was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "query": "Human Layer planning stack product review architecture program design vertical slices",
+      "http_status": 432,
+      "urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up query Human Layer harness framework agent architecture also returned HTTP 432 and no URL. Intake records harness, sandbox, model, product review, architecture, program design, call graphs, and vertical slices. No framework was filled from memory."
+    },
+    "tools": {
+      "status": "insufficient",
+      "query": "Claude Code Aider Code Buff harness tools",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up queries Human Layer Claude Code Aider Code Buff tools and Claude Code official documentation harness also returned HTTP 432 and no URL. Heard Code Buff was not equated to printed CodeBuff. Claude Code was not rewritten as Anthropic. No tools page was returned."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 23,
+    "mcp_http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": true,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_query_count": 1,
+    "https_call_count": 1,
+    "https_http_status": 432,
+    "https_note": "After MCP HTTP 432, one HTTPS POST used query Human Layer agentic factory harness sandbox model and returned HTTP 432, a plan usage limit, with error This request exceeds your plan's set usage limit. No further HTTPS queries were sent.",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit. tvly was not on PATH. The one HTTPS search returned HTTP 432. No URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Heard Human Layer was not equated to printed HumanLayer or Humanlayer. Firecrawl was not called. No snippets were written. No page was opened."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "stopped": true,
+  "stopped_reason": "Tavily MCP and one HTTPS search returned HTTP 432 and no URL. Further HTTPS queries were not sent. The shortlist is empty. The scout stopped."
+}

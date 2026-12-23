@@ -1,0 +1,511 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Dex Horthy HumanLayer"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the first identity query. HTTPS was not called because the failure was quota. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "library": "The recording names no software library or package. bash, grep, read, write, and edit are heard as agent tools, not as named libraries.",
+    "paper": "The recording names no paper and no arXiv id. Martin Fowler's shotgun surgery and John Osterhout's philosophy of software design are heard as a code smell and a book topic, not as titled papers.",
+    "protocol": "The recording names no protocol."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-dex-heard",
+      "kind": "person",
+      "name": "Dex",
+      "recording_form": "Dex",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording addresses the speaker as Dex and never says Horthy. Heard Dex was not equated to printed Dex Horthy by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-dex-horthy-printed",
+      "kind": "person",
+      "name": "Dex Horthy",
+      "recording_form": null,
+      "packet_form": "Dex Horthy",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Dex Horthy. The recording says Dex. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-mario",
+      "kind": "person",
+      "name": "Mario",
+      "recording_form": "Mario at AI Engineer Europe",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says our friend Mario at AI Engineer Europe begged us to slow down. No surname is spoken. Catalog Mario Rodriguez and Mario Zechner are different catalog people unless an opened page equates them. A shared given name is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-addy",
+      "kind": "person",
+      "name": "Addy",
+      "recording_form": "Addy",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker quotes Addy on vibe coding versus enterprise maintenance. No surname is spoken. Catalog Addy Osmani was not equated to heard Addy. A shared given name is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-addy-osmani-printed",
+      "kind": "person",
+      "name": "Addy Osmani",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog string on n97BCfyFIvw. The recording says Addy and does not say Osmani. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-martin-fowler",
+      "kind": "person",
+      "name": "Martin Fowler",
+      "recording_form": "Martin Fowler",
+      "packet_form": "Martin Fowler",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording names Martin Fowler's shotgun surgery. The August concepts list prints the same name. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-john-osterhout",
+      "kind": "person",
+      "name": "John Osterhout",
+      "recording_form": "John Osterhout",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says John Osterhout is speaking this week on the philosophy of software design. The August summary omits him. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-calvin-french-owen",
+      "kind": "person",
+      "name": "Calvin French Owen",
+      "recording_form": "Calvin French Owen",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker calls him a buddy and an MTS on Codex during the initial launch. Catalog Calvin Qi is a different person. A shared given name is not a match. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-dylan-mulroy",
+      "kind": "person",
+      "name": "Dylan Mulroy",
+      "recording_form": "Dylan Mulroy from Cloudflare",
+      "packet_form": "Dylan Mulroy of Cloudflare",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording and the August packet print Dylan Mulroy and Cloudflare. Those matching spellings were recorded as strings. No page was opened. Catalog Dylan Patel is a different person. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-dentsu-bureau",
+      "kind": "person",
+      "name": "Dentsu Bureau",
+      "recording_form": "Dentsu Bureau",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard attribution for coining the lights-off factory. No page was opened. The string was not rewritten. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-bybop",
+      "kind": "person",
+      "name": "Bybop",
+      "recording_form": "Bybop",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The speaker says Bybop gave an example of casting types so tests pass. No surname or organization is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-kyle-mistele-printed",
+      "kind": "person",
+      "name": "Kyle Mistele",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog string on later row xIt_mTQp6mY. Different person from this speaker. The recording of this talk does not say Kyle. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-human-layer-heard",
+      "kind": "organization",
+      "name": "Human Layer",
+      "recording_form": "Human Layer",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard employer and product company. The recording says Human Layer. Heard Human Layer was not equated to printed HumanLayer or Humanlayer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-humanlayer-printed",
+      "kind": "organization",
+      "name": "Humanlayer",
+      "recording_form": null,
+      "packet_form": "Humanlayer",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell and August packet spelling. Packet official_url https://humanlayer.dev/ was not opened. The recording says Human Layer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-humanlayer-closed-printed",
+      "kind": "organization",
+      "name": "HumanLayer",
+      "recording_form": null,
+      "packet_form": "HumanLayer",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title spelling on this row and on earlier and later HumanLayer rows. Not equated to heard Human Layer or to catalog cell Humanlayer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-strongdm",
+      "kind": "organization",
+      "name": "StrongDM",
+      "recording_form": "StrongDM",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says StrongDM built a lights-out software factory. The August summary omits StrongDM. Catalog search for StrongDM hits no row. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-faros-ai",
+      "kind": "organization",
+      "name": "Faros AI",
+      "recording_form": "Faros AI",
+      "packet_form": "Faros AI",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording and the August packet print Faros AI. That matching spelling was recorded as a string. No report URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-nato",
+      "kind": "organization",
+      "name": "NATO",
+      "recording_form": "NATO conference",
+      "packet_form": "NATO conference",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says the term software factory was defined at a NATO conference in 1968. No conference page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-openai",
+      "kind": "organization",
+      "name": "OpenAI",
+      "recording_form": "OpenAI team",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording cites an OpenAI team talk in November about harness builders who do not own model weights. OpenAI is not the speaker company. Codex is not OpenAI as a parent match for this talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-cloudflare",
+      "kind": "organization",
+      "name": "Cloudflare",
+      "recording_form": "Cloudflare",
+      "packet_form": "Cloudflare",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as Dylan Mulroy's organization. Cloudflare is not the speaker company of this talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-abundant-ai",
+      "kind": "organization",
+      "name": "Abundant AI",
+      "recording_form": "Abundant AI",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording attributes Sweep Marathon to Abundant AI. Catalog cells Abundant and Swe Marathon were not equated to heard Abundant AI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-data-curve",
+      "kind": "organization",
+      "name": "Data Curve",
+      "recording_form": "Data Curve",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording attributes Deep Sweep to Data Curve. Heard Data Curve was not equated to printed Datacurve. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-datacurve-printed",
+      "kind": "organization",
+      "name": "Datacurve",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog string on later row Yk87oUPVaxU. The recording of this talk says Data Curve. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-cognition",
+      "kind": "organization",
+      "name": "Cognition",
+      "recording_form": "Cognition",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording attributes Frontier Code to Cognition. Cognition is not the speaker company of this talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ai-engineer-europe",
+      "kind": "organization",
+      "name": "AI Engineer Europe",
+      "recording_form": "AI Engineer Europe",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard event string attached to Mario. Not the speaker company. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-ai-engineer-miami",
+      "kind": "organization",
+      "name": "AI Engineer Miami",
+      "recording_form": "AI Engineer Miami",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard event string. The speaker points to a talk from AI Engineer Miami. Not the speaker company. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-microsoft",
+      "kind": "organization",
+      "name": "Microsoft",
+      "recording_form": "Microsoft Excel",
+      "packet_form": "Microsoft Excel",
+      "canonical_url": null,
+      "resolution": "Unresolved. Microsoft is heard only as the maker of Excel in the Sweep Marathon example. Microsoft is not the speaker company. Azure is not Microsoft. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-claude-code",
+      "kind": "product",
+      "name": "Claude Code",
+      "recording_form": "Claude Code",
+      "packet_form": "Claude Code",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording says Claude Code went from nothing to 4 billion and now about 9 billion in revenue, and that it was trained against its own harness. Claude Code is not Anthropic unless a source says so. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-cloud-code",
+      "kind": "product",
+      "name": "cloud code",
+      "recording_form": "cloud code",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard close string: a Figma for cloud code and Codex-style workspace. Heard cloud code was not equated to Claude Code. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-aider",
+      "kind": "product",
+      "name": "Aider",
+      "recording_form": "Aider",
+      "packet_form": "Aider",
+      "canonical_url": null,
+      "resolution": "Unresolved. Named as an earlier CLI agent with the same tools. No repository URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-code-buff",
+      "kind": "product",
+      "name": "Code Buff",
+      "recording_form": "Code Buff",
+      "packet_form": "CodeBuff",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard Code Buff was not equated to printed CodeBuff. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-codex",
+      "kind": "product",
+      "name": "Codex",
+      "recording_form": "Codex",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard as Calvin French Owen's launch product and as Codex-style workspace. Codex is not OpenAI as a parent match for this talk. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-linear",
+      "kind": "product",
+      "name": "Linear",
+      "recording_form": "linear",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard tracker example in the 2022 factory. Catalog Linear talks are a different company use. Linear is not the speaker company. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-jira",
+      "kind": "product",
+      "name": "Jira",
+      "recording_form": "Jira",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard tracker example. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-beads",
+      "kind": "product",
+      "name": "beads",
+      "recording_form": "beads",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard tracker example. The string was not rewritten. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-figma",
+      "kind": "product",
+      "name": "Figma",
+      "recording_form": "Figma",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved. Used as an analogy for Human Layer's collaborative workspace. Figma is not the speaker company. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-human-layer",
+      "kind": "product",
+      "name": "Human Layer",
+      "recording_form": "Human Layer; humanlayer.com",
+      "packet_form": "Humanlayer",
+      "canonical_url": null,
+      "resolution": "Unresolved. The close calls Human Layer an AI IDE and collaboration platform and says try it at humanlayer.com. Packet humanlayer.dev was not opened and was not equated to the heard host. Tavily returned HTTP 432."
+    },
+    {
+      "id": "prod-excel",
+      "kind": "product",
+      "name": "Microsoft Excel",
+      "recording_form": "Microsoft Excel",
+      "packet_form": "Microsoft Excel",
+      "canonical_url": null,
+      "resolution": "Unresolved. Named as the Sweep Marathon clone target. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt-7",
+      "kind": "model",
+      "name": "GPT-7",
+      "recording_form": "GPT-7",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved hypothetical future model named in the close. No model card is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-redis",
+      "kind": "repository",
+      "name": "Redis",
+      "recording_form": "Redis",
+      "packet_form": "Redis",
+      "canonical_url": null,
+      "resolution": "Unresolved. Named as an open-source repo behind SweetBench multilingual tasks. No GitHub owner is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-jq",
+      "kind": "repository",
+      "name": "JQ",
+      "recording_form": "JQ",
+      "packet_form": "JQ",
+      "canonical_url": null,
+      "resolution": "Unresolved. Named as an open-source repo behind SweetBench multilingual tasks. No GitHub owner is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-django",
+      "kind": "repository",
+      "name": "Django",
+      "recording_form": "Django",
+      "packet_form": "Django",
+      "canonical_url": null,
+      "resolution": "Unresolved. Named as an open-source repo behind SweetBench multilingual tasks. No GitHub owner is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-fastlane",
+      "kind": "repository",
+      "name": "Fastlane",
+      "recording_form": "Fastlane",
+      "packet_form": "Fastlane",
+      "canonical_url": null,
+      "resolution": "Unresolved. Named as a Ruby project used as a real benchmark problem. No GitHub owner is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-sweetbench",
+      "kind": "benchmark",
+      "name": "SweetBench multilingual",
+      "recording_form": "SweetBench multilingual",
+      "packet_form": "SWE-bench multilingual",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard SweetBench multilingual was not equated to printed SWE-bench. The recording says about 15-minute tasks and binary rewards. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-swe-bench-printed",
+      "kind": "benchmark",
+      "name": "SWE-bench multilingual",
+      "recording_form": null,
+      "packet_form": "SWE-bench multilingual",
+      "canonical_url": null,
+      "resolution": "Unresolved printed August packet string. The recording says SweetBench multilingual. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-sweep-marathon",
+      "kind": "benchmark",
+      "name": "Sweep Marathon",
+      "recording_form": "Sweep Marathon",
+      "packet_form": "Sweep Marathon",
+      "canonical_url": null,
+      "resolution": "Unresolved. Heard and packet spellings match as strings. Attributed in the recording to Abundant AI. Printed catalog SWE-Marathon was not equated to heard Sweep Marathon. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-swe-marathon-printed",
+      "kind": "benchmark",
+      "name": "SWE-Marathon",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title string on Rx8f05JI_WA. The recording of this talk says Sweep Marathon. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-deep-sweep",
+      "kind": "benchmark",
+      "name": "Deep Sweep",
+      "recording_form": "Deep Sweep",
+      "packet_form": "Deep Sweep",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording attributes Deep Sweep to Data Curve. Heard Deep Sweep was not equated to printed DeepSWE. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-deepswe-printed",
+      "kind": "benchmark",
+      "name": "DeepSWE",
+      "recording_form": null,
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title string on later row Yk87oUPVaxU. The recording of this talk says Deep Sweep. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-frontier-code",
+      "kind": "benchmark",
+      "name": "Frontier Code",
+      "recording_form": "Frontier Code",
+      "packet_form": "Frontier Code",
+      "canonical_url": null,
+      "resolution": "Unresolved. The recording attributes Frontier Code to Cognition and describes multi-PR tasks, a pre-patch test penalty, and a judge model. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-strongdm-lights-out",
+      "kind": "case_study",
+      "name": "StrongDM lights-out software factory",
+      "recording_form": "StrongDM built a lights-out software factory",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved named deployment cited at the open. The August summary omits StrongDM. No page was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-human-layer-july-2025",
+      "kind": "case_study",
+      "name": "Human Layer July 2025 lights-off run",
+      "recording_form": "July 2025; Human Layer; lights off",
+      "packet_form": "HumanLayer's July 2025 lights-off experiment",
+      "canonical_url": null,
+      "resolution": "Unresolved internal case. The recording says they went full lights off in July 2025 and later had to read a codebase unread for 3 months. Packet HumanLayer was not equated to heard Human Layer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-faros-report",
+      "kind": "case_study",
+      "name": "Faros AI report",
+      "recording_form": "Faros AI report",
+      "packet_form": "Faros AI report",
+      "canonical_url": null,
+      "resolution": "Unresolved cited report on review quality, unreviewed merges, incidents, and bugs per developer after AI coding tools arrived around January or February. No report URL was opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-fastlane-benchmark",
+      "kind": "case_study",
+      "name": "Fastlane SweetBench example",
+      "recording_form": "Fastlane",
+      "packet_form": "SWE-bench Fastlane Ruby example",
+      "canonical_url": null,
+      "resolution": "Unresolved worked benchmark example. Heard SweetBench was not equated to printed SWE-bench. Tavily returned HTTP 432."
+    }
+  ]
+}

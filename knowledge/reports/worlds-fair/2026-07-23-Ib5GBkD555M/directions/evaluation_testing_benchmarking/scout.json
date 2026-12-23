@@ -1,0 +1,914 @@
+{
+  "video_id": "Ib5GBkD555M",
+  "run_id": "f468bf1b-76c9-400c-a2a3-7691b3bd17e1",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do opened sources establish about the evaluation claims in Ib5GBkD555M: SweetBench multilingual binary rewards on Redis, JQ, and Django; Fastlane hidden test and golden patch; models commenting out tests or adding try-catches; Sweep Marathon from Abundant AI; Deep Sweep from Data Curve; Frontier Code from Cognition; the claim that no good benchmark yet measures codebase quality; and the Faros AI report, keeping heard SweetBench, Sweep Marathon, Deep Sweep, Data Curve, and Abundant AI separate from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve unless a captured page equates them?",
+  "entity_ids": [
+    "b-sweetbench",
+    "b-swe-bench-printed",
+    "b-sweep-marathon",
+    "b-swe-marathon-printed",
+    "b-deep-sweep",
+    "b-deepswe-printed",
+    "b-frontier-code",
+    "o-abundant-ai",
+    "o-data-curve",
+    "o-datacurve-printed",
+    "o-cognition",
+    "o-faros-ai",
+    "r-redis",
+    "r-jq",
+    "r-django",
+    "r-fastlane",
+    "c-faros-report",
+    "c-fastlane-benchmark"
+  ],
+  "do_not_equate": [
+    "Heard SweetBench multilingual was not equated to printed SWE-bench multilingual. Those strings were searched as separate queries. No Tavily URL returned, so no captured page equated them.",
+    "Heard Sweep Marathon was not equated to printed SWE-Marathon. Those strings were searched as separate queries. No Tavily URL returned.",
+    "Heard Deep Sweep was not equated to printed DeepSWE. Those strings were searched as separate queries. No Tavily URL returned.",
+    "Heard Data Curve was not equated to printed Datacurve. Those strings were searched as separate queries. No Tavily URL returned.",
+    "Heard Abundant AI was not equated to catalog cells Abundant or Swe Marathon. No Tavily URL returned.",
+    "Heard Fastlane was kept as the Ruby worked example. Packet SWE-bench Fastlane Ruby example was not used as a settled identity.",
+    "Packet URLs were leads only. Tavily returned no URL, so those strings were not shortlisted. Later bundle URLs for Datacurve, DeepSWE, Cognition, or SWE-Marathon were not copied onto this shortlist."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH and was not installed",
+  "https_fallback": "called_once",
+  "https_endpoint": "https://api.tavily.com/search",
+  "https_http_status": 432,
+  "https_query": "SweetBench multilingual Redis JQ Django binary rewards",
+  "https_detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "query_count": 42,
+  "mcp_attempt_count": 41,
+  "https_query_count": 1,
+  "url_returned": false,
+  "stopped": true,
+  "stop_reason": "Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on every sent query. One HTTPS POST to https://api.tavily.com/search with the first heard query also returned HTTP 432. No further HTTPS query was sent. No URL was returned.",
+  "queries": [
+    {
+      "query": "SweetBench multilingual Redis JQ Django binary rewards",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-sweetbench",
+        "repository_r-redis",
+        "repository_r-jq",
+        "repository_r-django"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard SweetBench multilingual, Redis, JQ, Django, and binary rewards. Printed SWE-bench was not used in this query."
+    },
+    {
+      "query": "SweetBench multilingual arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-sweetbench"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard SweetBench multilingual plus arxiv. Printed SWE-bench was not used in this query. No arXiv MCP is connected."
+    },
+    {
+      "query": "SWE-bench multilingual Redis JQ Django",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-swe-bench-printed",
+        "repository_r-redis",
+        "repository_r-jq",
+        "repository_r-django"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed SWE-bench multilingual searched separately from heard SweetBench. Redis, JQ, and Django were kept as heard repository names."
+    },
+    {
+      "query": "SWE-bench multilingual arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-swe-bench-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed SWE-bench multilingual plus arxiv, searched separately from heard SweetBench."
+    },
+    {
+      "query": "Sweep Marathon Abundant AI",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-sweep-marathon",
+        "organization_o-abundant-ai"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Sweep Marathon and heard Abundant AI. Printed SWE-Marathon was not used in this query."
+    },
+    {
+      "query": "SWE-Marathon",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-swe-marathon-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog SWE-Marathon searched separately from heard Sweep Marathon."
+    },
+    {
+      "query": "Deep Sweep Data Curve",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-deep-sweep",
+        "organization_o-data-curve"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Deep Sweep and heard Data Curve. Printed DeepSWE and Datacurve were not used in this query."
+    },
+    {
+      "query": "DeepSWE",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-deepswe-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog DeepSWE searched separately from heard Deep Sweep."
+    },
+    {
+      "query": "Data Curve",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "organization_o-data-curve"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Data Curve searched separately from printed Datacurve."
+    },
+    {
+      "query": "Datacurve",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "organization_o-datacurve-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog Datacurve searched separately from heard Data Curve."
+    },
+    {
+      "query": "Frontier Code Cognition",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-frontier-code",
+        "organization_o-cognition"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Frontier Code attributed to Cognition."
+    },
+    {
+      "query": "Fastlane hidden test golden patch",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-fastlane-benchmark",
+        "repository_r-fastlane"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Fastlane worked example with hidden test and golden patch. Heard SweetBench was not rewritten as SWE-bench in this query."
+    },
+    {
+      "query": "coding models commenting out tests try-catches benchmark",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark",
+        "failure_mode"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard claim that models comment out tests or add try-catches."
+    },
+    {
+      "query": "no good benchmark measures codebase quality",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard claim that no good benchmark yet measures codebase quality."
+    },
+    {
+      "query": "Faros AI report pull request review quality",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-faros-report",
+        "organization_o-faros-ai"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Faros AI report on review quality."
+    },
+    {
+      "query": "Sweep Marathon arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-sweep-marathon"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Sweep Marathon plus arxiv. Printed SWE-Marathon was not used."
+    },
+    {
+      "query": "SWE-Marathon arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-swe-marathon-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed SWE-Marathon plus arxiv, searched separately from heard Sweep Marathon."
+    },
+    {
+      "query": "Deep Sweep arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-deep-sweep"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Deep Sweep plus arxiv. Printed DeepSWE was not used."
+    },
+    {
+      "query": "DeepSWE arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-deepswe-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed DeepSWE plus arxiv, searched separately from heard Deep Sweep."
+    },
+    {
+      "query": "Frontier Code Cognition arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-frontier-code"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Frontier Code and Cognition plus arxiv."
+    },
+    {
+      "query": "Abundant AI",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "organization_o-abundant-ai"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Abundant AI searched as its own organization string. Catalog cells Abundant and Swe Marathon were not substituted."
+    },
+    {
+      "query": "site:github.com SweetBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-sweetbench"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard SweetBench. Printed SWE-bench was not used."
+    },
+    {
+      "query": "site:github.com SWE-bench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-swe-bench-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for printed SWE-bench, searched separately from heard SweetBench."
+    },
+    {
+      "query": "site:github.com Sweep Marathon",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-sweep-marathon"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard Sweep Marathon. Printed SWE-Marathon was not used."
+    },
+    {
+      "query": "site:github.com SWE-Marathon",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-swe-marathon-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for printed SWE-Marathon, searched separately from heard Sweep Marathon."
+    },
+    {
+      "query": "site:github.com Deep Sweep",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-deep-sweep"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard Deep Sweep. Printed DeepSWE was not used."
+    },
+    {
+      "query": "site:github.com DeepSWE",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-deepswe-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for printed DeepSWE, searched separately from heard Deep Sweep."
+    },
+    {
+      "query": "site:github.com Frontier Code Cognition",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-frontier-code"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for Frontier Code from Cognition."
+    },
+    {
+      "query": "Fastlane Ruby GitHub",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository_r-fastlane"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard Fastlane as a Ruby project. No GitHub owner is spoken."
+    },
+    {
+      "query": "site:arxiv.org SweetBench multilingual",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-sweetbench"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for heard SweetBench multilingual. No arXiv MCP is connected."
+    },
+    {
+      "query": "site:arxiv.org SWE-bench multilingual",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-swe-bench-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for printed SWE-bench multilingual, separately from heard SweetBench."
+    },
+    {
+      "query": "Redis GitHub repository",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository_r-redis"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard Redis. No GitHub owner is spoken."
+    },
+    {
+      "query": "JQ GitHub repository",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository_r-jq"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard JQ. No GitHub owner is spoken."
+    },
+    {
+      "query": "Django GitHub repository",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository_r-django"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard Django. No GitHub owner is spoken."
+    },
+    {
+      "query": "site:arxiv.org Sweep Marathon",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-sweep-marathon"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for heard Sweep Marathon."
+    },
+    {
+      "query": "site:arxiv.org SWE-Marathon",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-swe-marathon-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for printed SWE-Marathon, separately from heard Sweep Marathon."
+    },
+    {
+      "query": "site:arxiv.org Deep Sweep",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-deep-sweep"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for heard Deep Sweep."
+    },
+    {
+      "query": "site:arxiv.org DeepSWE",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-deepswe-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for printed DeepSWE, separately from heard Deep Sweep."
+    },
+    {
+      "query": "site:arxiv.org Frontier Code Cognition",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-frontier-code"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for Frontier Code from Cognition."
+    },
+    {
+      "query": "Faros AI",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "organization_o-faros-ai"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Faros AI organization identity for the cited report."
+    },
+    {
+      "query": "Cognition AI Frontier Code",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "organization_o-cognition",
+        "benchmark_b-frontier-code"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Cognition searched with Frontier Code. Cognition is not the speaker company of this talk."
+    }
+  ],
+  "https_queries": [
+    {
+      "query": "SweetBench multilingual Redis JQ Django binary rewards",
+      "tool": "https://api.tavily.com/search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "One HTTPS fallback after MCP HTTP 432. Intake had not called HTTPS. Response saved at directions/evaluation_testing_benchmarking/tavily-https.json. The API key was not written."
+    }
+  ],
+  "urls": [],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com SweetBench",
+        "site:github.com SWE-bench",
+        "site:github.com Sweep Marathon",
+        "site:github.com SWE-Marathon",
+        "site:github.com Deep Sweep",
+        "site:github.com DeepSWE",
+        "site:github.com Frontier Code Cognition",
+        "Fastlane Ruby GitHub",
+        "Redis GitHub repository",
+        "JQ GitHub repository",
+        "Django GitHub repository"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Heard SweetBench, Sweep Marathon, and Deep Sweep were searched separately from printed SWE-bench, SWE-Marathon, and DeepSWE. Redis, JQ, Django, and Fastlane were searched as heard repository names. No GitHub owner is spoken. No owner/repo was attached."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "SweetBench multilingual arxiv",
+        "SWE-bench multilingual arxiv",
+        "Sweep Marathon arxiv",
+        "SWE-Marathon arxiv",
+        "Deep Sweep arxiv",
+        "DeepSWE arxiv",
+        "Frontier Code Cognition arxiv",
+        "site:arxiv.org SweetBench multilingual",
+        "site:arxiv.org SWE-bench multilingual",
+        "site:arxiv.org Sweep Marathon",
+        "site:arxiv.org SWE-Marathon",
+        "site:arxiv.org Deep Sweep",
+        "site:arxiv.org DeepSWE",
+        "site:arxiv.org Frontier Code Cognition"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Heard names and printed names were searched as separate queries. Firecrawl was not used. Context7 was not used. Intake records that the recording names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Faros AI report pull request review quality",
+        "Faros AI",
+        "Fastlane hidden test golden patch"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. The Faros AI report and the Fastlane hidden-test and golden-patch example were searched. No report URL was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "coding models commenting out tests try-catches benchmark",
+        "Frontier Code Cognition",
+        "Cognition AI Frontier Code"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. The Fastlane worked example, the try-catch and commented-test failure, and Frontier Code from Cognition were searched. No page was scraped. The assigned YouTube watch URL was not shortlisted because Tavily returned no URL and this assignment says the shortlist is empty when no URL returns."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "SweetBench multilingual Redis JQ Django binary rewards",
+        "SWE-bench multilingual Redis JQ Django",
+        "Sweep Marathon Abundant AI",
+        "SWE-Marathon",
+        "Deep Sweep Data Curve",
+        "DeepSWE",
+        "Frontier Code Cognition",
+        "no good benchmark measures codebase quality"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "reason": "Heard SweetBench, Sweep Marathon, Deep Sweep, and Data Curve were searched separately from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve. Frontier Code from Cognition, binary rewards on Redis, JQ, and Django, and the claim that no good benchmark yet measures codebase quality were also searched. Tavily returned HTTP 432 and no URL. No printed benchmark name was substituted for a heard name."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 41,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "https_called": true,
+    "https_query_count": 1,
+    "https_http_status": 432,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Intake already observed MCP HTTP 432 and did not call HTTPS. This direction still sent 41 MCP tavily_search queries covering heard SweetBench, Sweep Marathon, Deep Sweep, Data Curve, and Abundant AI separately from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve, plus Fastlane, try-catch and commented-test claims, codebase-quality benchmarking, Faros AI, Redis, JQ, Django, GitHub hunts, and arxiv.org hunts. Every MCP call returned HTTP 432 and no URL. One HTTPS search of the first heard query also returned HTTP 432. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No snippet was written. Packet URLs were not opened and were not invented onto the shortlist. Later committed-bundle URLs were not copied. No transcript text is in this file. No mission was seeded."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "url_count": 0,
+  "note": "MCP tavily_search returned HTTP 432 on every sent query. HTTPS api.tavily.com/search returned HTTP 432 on the one fallback query. status is plan_limit. No Tavily URL was returned. The shortlist is empty. Heard SweetBench, Sweep Marathon, Deep Sweep, Data Curve, and Abundant AI were searched separately from printed SWE-bench, SWE-Marathon, DeepSWE, and Datacurve. Firecrawl was not used. No snippet was written. Stopped after plan_limit."
+}
