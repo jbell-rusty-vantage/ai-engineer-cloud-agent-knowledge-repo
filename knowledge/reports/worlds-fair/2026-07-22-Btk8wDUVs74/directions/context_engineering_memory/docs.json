@@ -1,0 +1,211 @@
+{
+  "video_id": "Btk8wDUVs74",
+  "run_id": "7845930b-af75-4f53-8f52-4c2def59b80d",
+  "category_code": "context_engineering_memory",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T01:43:56Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because this direction's captures named no package. captures.json records packages_named [], packages_named_by_captures [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], scout_shortlist_empty true, pages_opened false, pages_captured false, and owner_repo null after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null and states that no package was named by a capture. claims.jsonl c8 and findings.jsonl f7 record that no capture named a package. sources.jsonl s2 records the empty-shortlist status note. Intake entities.json absent_kinds.library says the recording names no library or package. Scout query strings, packet leads, the direction question, heard product or model names, and intake entity names are not captured packages. Heard Monday world model, Monday word model, Sidekick, psychic, Psyche, Psychic, Cloud, monday.com, and Monday were not queried as guessed libraries. Printed complementary, hippocampus, neocortex, Sidekick, and Claude were not queried as guessed libraries. Packet URLs were not treated as named packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "Monday world model",
+      "where": "captures.json entity_ids pr-monday-world-model-heard; captures.json question; scout.json queries Monday world model not a bigger prompt longer context window and Monday world model GitHub repository; intake/entities.json pr-monday-world-model-heard",
+      "why": "Heard internal-system string. The recording says they are building the Monday world model. Heard Monday world model was not equated to heard Monday word model. No capture named a Monday world model package, library, or SDK. A heard system name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Monday word model",
+      "where": "captures.json entity_ids pr-monday-word-model-heard; captures.json name_separation.heard_monday_world_model_not_equated_to_heard_monday_word_model; scout.json query Monday word model; intake/entities.json pr-monday-word-model-heard",
+      "why": "Heard close string kept separate from heard Monday world model. No capture named a Monday word model package. Not queried."
+    },
+    {
+      "name": "Sidekick",
+      "where": "captures.json entity_ids pr-sidekick-heard; captures.json name_separation.heard_sidekick_psychic_psyche_psychic_kept_separate; scout.json queries lambda architecture precompute offline serve Sidekick and Sidekick context degrade rather than fail; intake/entities.json pr-sidekick-heard",
+      "why": "Heard product string. The second speaker says when a user engages with Sidekick. Heard Sidekick was not equated to heard psychic, heard Psyche, heard Psychic, heard Monday sidekick, or printed Sidekick. No capture named a Sidekick package, library, or SDK. A product name is not a captured package. Not queried."
+    },
+    {
+      "name": "psychic",
+      "where": "captures.json entity_ids pr-psychic-heard; captures.json name_separation.heard_sidekick_psychic_psyche_psychic_kept_separate; scout.json query psychic durable profile combin engineering manager; intake/entities.json pr-psychic-heard",
+      "why": "Heard product string. The recording says the talk will focus on psychic. Heard psychic was not equated to heard Psyche, heard Sidekick, or printed Sidekick. No capture named a psychic package. Not queried."
+    },
+    {
+      "name": "Psyche",
+      "where": "captures.json entity_ids pr-psyche-heard; captures.json name_separation.heard_sidekick_psychic_psyche_psychic_kept_separate; scout.json query Psyche focus question Monday world model; intake/entities.json pr-psyche-heard",
+      "why": "Heard product string. The close says Psyche can really answer the focus question. Heard Psyche was not equated to printed Sidekick. Sidekick and Psyche are not automatically the same product string. No capture named a Psyche package. Not queried."
+    },
+    {
+      "name": "Psychic",
+      "where": "captures.json name_separation.heard_sidekick_psychic_psyche_psychic_kept_separate; scout.json query Psychic Monday word model beforehand processing; intake/entities.json pr-psyche-heard",
+      "why": "Heard close string kept separate from heard psychic, heard Psyche, heard Sidekick, and printed Sidekick. No capture named a Psychic package. Not queried."
+    },
+    {
+      "name": "Monday sidekick",
+      "where": "captures.json name_separation.heard_sidekick_psychic_psyche_psychic_kept_separate; intake/entities.json pr-monday-sidekick-heard",
+      "why": "Heard product string that belongs to the platform direction and was not substituted here. Heard Monday sidekick was not equated to heard Sidekick, heard psychic, heard Psyche, or printed Sidekick. No capture named a Monday sidekick package. Not queried."
+    },
+    {
+      "name": "printed Sidekick",
+      "where": "captures.json name_separation.heard_sidekick_psychic_psyche_psychic_kept_separate; scout.json query monday.com Sidekick world model precomputed context; intake/entities.json pr-sidekick-printed",
+      "why": "Printed YouTube and packet product string. Heard Sidekick, psychic, Psyche, and Psychic were not equated to printed Sidekick. A printed product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "complimentary learning systems",
+      "where": "captures.json question; captures.json name_separation.heard_complimentary_not_equated_to_printed_complementary; scout.json query complimentary learning systems hippocmpus new cortex; captures.json hunts.paper",
+      "why": "Heard claim spelling. Heard complimentary was not equated to printed complementary. No capture named a complimentary-learning package. A spoken method string is not a captured package. Context7 was not used as a paper source. Not queried."
+    },
+    {
+      "name": "complementary learning systems",
+      "where": "captures.json name_separation.heard_complimentary_not_equated_to_printed_complementary; scout.json queries complementary learning systems hippocampus neocortex lambda architecture and arxiv complementary learning systems hippocampus neocortex",
+      "why": "Printed YouTube and packet spelling kept separate from heard complimentary. A printed method string is not a package named by a capture. Context7 was not used to establish a paper. Not queried."
+    },
+    {
+      "name": "hippocmpus",
+      "where": "captures.json question; captures.json name_separation.heard_hippocmpus_not_equated_to_printed_hippocampus; scout.json query complimentary learning systems hippocmpus new cortex",
+      "why": "Heard spelling kept separate from printed hippocampus. No capture named a hippocmpus package. Not queried."
+    },
+    {
+      "name": "hippocampus",
+      "where": "captures.json name_separation.heard_hippocmpus_not_equated_to_printed_hippocampus; scout.json query monday.com hippocampus neocortex lambda architecture Sidekick",
+      "why": "Printed YouTube and packet spelling kept separate from heard hippocmpus. A printed neuroscience string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "new cortex",
+      "where": "captures.json question; captures.json name_separation.heard_new_cortex_not_equated_to_printed_neocortex; scout.json query complimentary learning systems hippocmpus new cortex",
+      "why": "Heard spelling kept separate from printed neocortex. No capture named a new cortex package. Not queried."
+    },
+    {
+      "name": "neocortex",
+      "where": "captures.json name_separation.heard_new_cortex_not_equated_to_printed_neocortex; scout.json query monday.com hippocampus neocortex lambda architecture Sidekick",
+      "why": "Printed YouTube and packet spelling kept separate from heard new cortex. A printed neuroscience string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "lambda architecture",
+      "where": "captures.json question; scout.json queries lambda architecture precompute offline serve Sidekick and arxiv lambda architecture speed layer batch layer; captures.json hunts.paper",
+      "why": "Heard architecture string. No capture named a lambda-architecture package, library, or SDK. An architecture name is not a captured package. Context7 was not used as a paper source. Not queried."
+    },
+    {
+      "name": "Cloud",
+      "where": "captures.json entity_ids c-gym-answer-heard; captures.json name_separation.heard_cloud_not_equated_to_printed_claude; scout.json query Cloud asked me to go to the gym focus question; intake/entities.json m-cloud-heard",
+      "why": "Heard model string. The gym-answer hunt used heard Cloud. Heard Cloud was not equated to printed Claude. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Claude",
+      "where": "captures.json name_separation.heard_cloud_not_equated_to_printed_claude; intake/entities.json m-claude-printed",
+      "why": "Printed YouTube and packet model string. Heard Cloud was not equated to printed Claude. A printed model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Gemini",
+      "where": "intake/entities.json m-gemini-heard; captures.json entity_ids c-gym-answer-heard",
+      "why": "Heard model string. The recording names Gemini among agents asked what to focus on. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GPT",
+      "where": "intake/entities.json m-gpt-heard; captures.json entity_ids c-gym-answer-heard",
+      "why": "Heard model string. The recording names GPT among agents asked what to focus on. A model name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "monday.com",
+      "where": "captures.json division_note; captures.json name_separation.heard_monday_com_not_equated_to_heard_monday; scout.json company; intake/entities.json o-monday-com-heard",
+      "why": "Heard affiliation string. Heard monday.com was not equated to heard Monday or to printed catalog cell Monday. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Monday",
+      "where": "captures.json name_separation.heard_monday_com_not_equated_to_heard_monday; intake/entities.json o-monday-heard",
+      "why": "Heard work-platform string kept separate from heard monday.com and from printed catalog cell Monday. An organization or platform name is not a captured package. Not queried."
+    },
+    {
+      "name": "MCPS",
+      "where": "intake/entities.json proto-mcps-heard; captures.json packet_leads_not_opened https://mcp.monday.com/",
+      "why": "Heard protocol string. Heard MCPS was not rewritten to MCP. Packet MCP URL belongs to the integrations direction as a lead and was not substituted here. A protocol name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "Slack",
+      "where": "intake/entities.json o-slack-heard; intake/entities.json pr-slack-heard; scout.json query fast engine three commitments unreplied VP email Slack standup",
+      "why": "Heard product and source name. Slack is a named work source. A product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Monday world model GitHub repository, monday.com world model GitHub repository, Sidekick GitHub repository Monday world model, psychic GitHub repository Monday world model, and Psyche GitHub repository monday.com; intake/entities.json o-github-heard",
+      "why": "Repository hunt host and heard analogy setting. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "notaker",
+      "where": "captures.json hunts.demonstration; scout.json query combin engineering manager psychic notaker Tel Aviv; intake/entities.json pr-notaker-heard",
+      "why": "Heard project string. Heard notaker was not equated to packet Notaker. A project name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://support.monday.com/hc/en-us/articles/26701503726610-Get-started-with-monday-sidekick",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; scout.json query support.monday.com Get started with monday sidekick",
+      "why": "Packet Sidekick help URL. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://monday.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://monday.com/blog/product/unify-ai-stack-monday/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; scout.json query monday.com blog unify AI stack monday",
+      "why": "Packet blog lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://mcp.monday.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json not_on_shortlist.packet",
+      "why": "Packet MCP lead. Tavily did not return this URL. It was not shortlisted and was not opened. This URL belongs to the integrations direction as a lead and was not substituted here. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=Btk8wDUVs74",
+      "where": "captures.json not_opened; captures.json name_separation.youtube_urls_not_invented",
+      "why": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. It was not opened. A YouTube watch URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/context_engineering_memory/captures.json",
+    "directions/context_engineering_memory/captures/empty-shortlist.md",
+    "directions/context_engineering_memory/scout.json",
+    "directions/context_engineering_memory/sources.jsonl",
+    "directions/context_engineering_memory/claims.jsonl",
+    "directions/context_engineering_memory/findings.jsonl",
+    "directions/context_engineering_memory/snippets.jsonl",
+    "directions/context_engineering_memory/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], packages_named_by_captures is [], package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty after Tavily HTTP 432. The empty-shortlist note is a status record with url null, not a captured source page. No captured page named a package, so resolve-library-id and query-docs were not called. Context7 was not queried for Monday world model, Monday word model, Sidekick, psychic, Psyche, Psychic, Cloud, monday.com, Monday, lambda architecture, or any guessed library. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Monday world model was not equated to heard Monday word model. Heard complimentary, hippocmpus, and new cortex were not equated to printed complementary, hippocampus, and neocortex. Heard Sidekick, psychic, Psyche, and Psychic were not equated to printed Sidekick. Heard Cloud was not equated to printed Claude. Heard monday.com was not equated to heard Monday. Packet URLs were not opened and were not treated as named packages. Intake records that the recording names no library or package. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

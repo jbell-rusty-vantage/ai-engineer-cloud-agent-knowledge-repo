@@ -1,0 +1,380 @@
+{
+  "video_id": "Btk8wDUVs74",
+  "run_id": "7845930b-af75-4f53-8f52-4c2def59b80d",
+  "category_code": "ai_data_engineering",
+  "question": "What do opened sources establish about the data-model construction claims in Btk8wDUVs74: thousands of heard data points including item status changes, activity logs, messages, and meetings, three constructed views of work structure, a live snapshot, and a durable profile, breadcrumbs from boards, emails, meeting transcripts, and action items, and any public dataset, pipeline, repository, or paper the talk depends on, keeping heard notaker, psychic, combin, and Tel Aviv separate from packet Notaker and Psyche unless a captured page equates them?",
+  "entity_ids": [
+    "c-two-engine-data-model-heard",
+    "c-profile-demo-heard",
+    "c-fast-engine-actions-heard",
+    "pr-notaker-heard",
+    "p-combin-heard",
+    "pr-monday-world-model-heard"
+  ],
+  "company": "monday.com",
+  "division": "engineering manager",
+  "division_note": "Heard affiliation is monday.com. The speakers say they are both engineering manager at monday.com. Heard monday.com was not equated to heard Monday or to printed catalog cell Monday. monday.com is an independent company, not a mega-company division of another parent, unless a source says otherwise. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Catalog cell Monday is not used as a resolved identity. Continuity match_count is 0. Later videos are not earlier matches. No Tavily URL returned, so no searched page settled the company spelling.",
+  "continuity": {
+    "earlier_video_id": null,
+    "match_count": 0,
+    "note": "intake/continuity.json records match_count 0. No earlier catalog, ledger, bundle, or Drive folder is this speaker or this affiliation. Same-day earlier rows 9QebvrrY3KY, Q0VkgCyNVUg, khVX_BUnEwU, and jt1Pbr_n6oU are different people and companies. This scout names that gate and does not retell those talks."
+  },
+  "name_separation": {
+    "heard_notaker_not_equated_to_packet_Notaker": "Heard notaker was searched as the recording project string. Packet Notaker was searched as a separate printed string. No Tavily URL returned. Those strings were not equated.",
+    "heard_psychic_not_equated_to_packet_Psyche": "Heard psychic was searched as the recording project string. Packet Psyche was searched as a separate printed string. No Tavily URL returned. Those strings were not equated.",
+    "heard_combin_not_equated_to_printed_Omri": "Heard combin was searched as the recording profile-example name. Packet text that names an engineering manager was not used to rewrite combin to Omri or to printed Omri Bruchim. No Tavily URL returned.",
+    "heard_Tel_Aviv_kept": "Heard Tel Aviv was searched with the heard profile example. Packet Tel Aviv is a packet string. No captured page equated the profile example to a printed person.",
+    "heard_Monday_world_model_not_equated_to_packet": "Heard Monday world model was searched as the recording internal-system string. Packet Monday world model is a packet string. No Tavily URL returned.",
+    "heard_monday_com_not_equated_to_heard_Monday": "Heard monday.com and heard Monday world model were searched as separate strings. monday.com, Monday, and Monday.com are not automatically the same string.",
+    "packet_urls_not_evidence": "Packet URLs including https://monday.com/, https://monday.com/blog/product/unify-ai-stack-monday/, https://support.monday.com/, and https://mcp.monday.com/ were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "youtube_urls_not_evidence": "YouTube description URLs were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. Intake summary, entities, continuity, directions.json, packet, YouTube description, and catalog were the scout inputs."
+  },
+  "queries": [
+    {
+      "query": "Monday world model thousands of data points item status changes activity logs messages meetings",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "First MCP query for this direction. Heard Monday world model and the heard data-point list item status changes, activity logs, messages, and meetings. HTTP 432, plan usage limit, no URL."
+    },
+    {
+      "query": "Monday world model work structure live snapshot durable profile",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for three constructed views: work structure, a live snapshot, and a durable profile. HTTP 432, no URL."
+    },
+    {
+      "query": "Monday world model breadcrumbs boards emails meeting transcripts action items",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for heard breadcrumbs from boards, emails, meeting transcripts, and action items. HTTP 432, no URL."
+    },
+    {
+      "query": "combin psychic notaker Tel Aviv engineering manager",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for heard combin, psychic, notaker, and Tel Aviv. Packet Notaker and Psyche were not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "Monday world model GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard Monday world model. Intake records that the recording names no GitHub owner or repository path. HTTP 432, no URL."
+    },
+    {
+      "query": "arxiv Monday world model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt on arxiv.org through Tavily for heard Monday world model. No arXiv MCP tool is connected. Firecrawl was not used. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Monday world model case study thousands of data points durable profile",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for the heard two-engine data model and durable profile. Intake records that the recording names no public customer. HTTP 432, no URL."
+    },
+    {
+      "query": "Monday world model demonstration combin psychic notaker Tel Aviv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for the heard profile example with combin, psychic, notaker, and Tel Aviv. Packet Notaker and Psyche were not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "Psyche Notaker Tel Aviv engineering manager profile",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "printed_packet_spelling_separate",
+      "note": "Packet strings Psyche and Notaker. Kept separate from heard psychic and heard notaker. HTTP 432, no URL."
+    },
+    {
+      "query": "Monday world model public dataset pipeline",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for any public dataset or pipeline the talk depends on. Intake records that the recording names no dataset, pipeline, repository, or paper. HTTP 432, no URL."
+    },
+    {
+      "query": "monday.com thousands of data points item status changes activity logs messages meetings",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard monday.com data-point hunt. Kept separate from heard Monday world model. HTTP 432, no URL."
+    },
+    {
+      "query": "psychic notaker GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard psychic and heard notaker. Packet Psyche and Notaker were not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "arxiv durable profile live snapshot work structure data model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt on arxiv.org through Tavily for the three constructed views. Intake records that the recording names no paper and no arXiv id. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Notaker Psyche GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for packet Notaker and packet Psyche. Kept separate from heard notaker and heard psychic. HTTP 432, no URL."
+    },
+    {
+      "query": "monday.com blog unify AI stack world model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "packet_lead",
+      "note": "Packet blog lead searched as a query string. Tavily did not return https://monday.com/blog/product/unify-ai-stack-monday/. The URL was not shortlisted and was not opened. HTTP 432."
+    },
+    {
+      "query": "Btk8wDUVs74 Monday world model data model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for the talk page. The YouTube watch URL was not returned and was not added. HTTP 432, no URL."
+    },
+    {
+      "query": "Monday world model slow engine weeks activity durable profile",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for the heard slow engine constructing a durable profile from weeks of activity. HTTP 432, no URL."
+    },
+    {
+      "query": "Monday world model fast engine live snapshot short recent window",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for the heard fast engine constructing a live snapshot from a short recent window. HTTP 432, no URL."
+    },
+    {
+      "query": "notaker Monday world model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard notaker hunt. Kept separate from packet Notaker. HTTP 432, no URL."
+    },
+    {
+      "query": "Notaker Monday world model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "printed_packet_spelling_separate",
+      "note": "Packet Notaker hunt. Kept separate from heard notaker. HTTP 432, no URL."
+    },
+    {
+      "query": "psychic Monday world model durable profile",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Heard psychic hunt. Kept separate from packet Psyche. HTTP 432, no URL."
+    },
+    {
+      "query": "Psyche Monday world model durable profile",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "printed_packet_spelling_separate",
+      "note": "Packet Psyche hunt. Kept separate from heard psychic. HTTP 432, no URL."
+    },
+    {
+      "query": "monday.com homepage world model data model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "packet_lead",
+      "note": "Packet homepage lead searched as a query string. Tavily did not return https://monday.com/. The URL was not shortlisted and was not opened. HTTP 432."
+    },
+    {
+      "query": "Monday world model case study breadcrumbs boards emails meeting transcripts",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for heard breadcrumbs. Intake records that the recording names no public customer deployment. HTTP 432, no URL."
+    },
+    {
+      "query": "arxiv Psyche Notaker world model",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt on arxiv.org through Tavily for packet Psyche and packet Notaker. Kept separate from heard psychic and heard notaker. HTTP 432, no arXiv abs URL."
+    }
+  ],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "Monday world model GitHub repository",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Follow-up queries psychic notaker GitHub repository and Notaker Psyche GitHub repository also returned HTTP 432 and no URL. Heard notaker was not equated to packet Notaker. Heard psychic was not equated to packet Psyche. Intake records that the recording names no GitHub owner or repository path. No repository was filled from memory. Packet repository URLs were not added."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "arxiv Monday world model",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up queries arxiv durable profile live snapshot work structure data model and arxiv Psyche Notaker world model also returned HTTP 432 and no URL. Intake records that the recording names no paper and no arXiv id. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. Heard psychic was not equated to packet Psyche. Heard notaker was not equated to packet Notaker."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "Monday world model case study thousands of data points durable profile",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up query Monday world model case study breadcrumbs boards emails meeting transcripts also returned HTTP 432 and no URL. Intake records that the two-engine data model, the profile example, and the fast-engine action-item example are spoken demonstrations, and that the recording names no public customer. Packet case-study URLs were not opened and were not added. No customer name was filled from memory."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "Monday world model demonstration combin psychic notaker Tel Aviv",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up query Btk8wDUVs74 Monday world model data model also returned HTTP 432 and no URL. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added. Heard combin, psychic, notaker, and Tel Aviv were not rewritten to packet names."
+    },
+    "dataset_or_pipeline": {
+      "status": "insufficient",
+      "query": "Monday world model public dataset pipeline",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no dataset or pipeline URL. Intake records that the recording names no public dataset, pipeline, repository, or paper. Packet URLs were not added."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 25,
+    "mcp_http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "parent_probe_https_http_status": 432,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit, detail This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. tvly was not on PATH and was not installed. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit, matching this run's intake. Parent probe already recorded HTTPS HTTP 432. No URL was returned. The shortlist is empty. Packet URLs were not invented onto the shortlist. Heard notaker, psychic, combin, and Tel Aviv were not equated to packet Notaker and Psyche. Firecrawl was not called. No snippets were written. No page was opened. The transcript was not read."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "dataset_or_pipeline"
+  ],
+  "stopped": true,
+  "stopped_reason": "Tavily MCP returned HTTP 432 and no URL on every query. The CLI was not installed. HTTPS was not called. The shortlist is empty. The scout stopped."
+}

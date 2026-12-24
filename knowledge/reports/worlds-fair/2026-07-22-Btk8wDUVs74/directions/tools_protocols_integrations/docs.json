@@ -1,0 +1,175 @@
+{
+  "video_id": "Btk8wDUVs74",
+  "category_code": "tools_protocols_integrations",
+  "run_id": "7845930b-af75-4f53-8f52-4c2def59b80d",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T01:43:53Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], packages_named_by_captures [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], scout_shortlist_empty true, pages_opened false, pages_captured false, and owner_repo null after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null and states that no package was named by a capture. claims.jsonl c13 and findings.jsonl f8 record that no capture named a package. sources.jsonl s1 and s2 record the empty shortlist and the empty-shortlist status note. snippets.jsonl and demos.jsonl are empty. Intake entities.json absent_kinds.library says the recording names no library or package. Scout query strings, packet leads, the direction question, heard product or protocol names, and intake entity names are not captured packages. Heard MCPS was not queried as printed MCP or as packet URL https://mcp.monday.com/. Heard monday.com was not equated to heard Monday. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "MCPS",
+      "where": "captures.json entity_ids proto-mcps-heard; captures.json hunts.docs; captures.json name_separation.heard_MCPS_not_equated_to_printed_MCP; scout.json queries MCPS; intake/entities.json proto-mcps-heard",
+      "why": "Heard protocol string. Intake records an unresolved heard protocol. The recording says connections to providers and all the MCPS. Heard MCPS was not rewritten to MCP. No capture named an MCPS package because the scout shortlist was empty and no page was opened. Context7 was not queried for MCPS."
+    },
+    {
+      "name": "MCP",
+      "where": "captures.json hunts.docs; captures.json hunts.paper; captures.json name_separation.printed_MCP_and_Model_Context_Protocol_kept_separate; scout.json queries MCP",
+      "why": "Printed hunt string. Heard MCPS was not equated to printed MCP. No capture named an MCP package because the scout shortlist was empty and no page was opened. Context7 was not queried for MCP."
+    },
+    {
+      "name": "Model Context Protocol",
+      "where": "captures.json hunts.docs; captures.json name_separation.printed_MCP_and_Model_Context_Protocol_kept_separate; scout.json queries Model Context Protocol",
+      "why": "Printed hunt string. Heard MCPS was not equated to printed Model Context Protocol. No capture named a Model Context Protocol package. Not queried."
+    },
+    {
+      "name": "https://mcp.monday.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.heard_MCPS_not_equated_to_packet_mcp_monday_com; scout.json queries mcp.monday.com; intake/entities.json proto-mcps-heard printed_url",
+      "why": "Packet README URL lead. The recording never names that URL. Heard MCPS was not equated to that packet URL. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "monday.com",
+      "where": "captures.json division; captures.json hunts.docs; captures.json name_separation.heard_monday_com_not_equated_to_heard_Monday; scout.json queries monday.com MCP; intake/entities.json o-monday-com-heard",
+      "why": "Heard affiliation string of this talk. Heard monday.com was not equated to heard Monday. An organization name is not a package named by a capture. No capture named a monday.com package, library, or SDK because the scout shortlist was empty and no page was opened. Context7 was not queried for monday.com."
+    },
+    {
+      "name": "Monday",
+      "where": "captures.json hunts.docs; captures.json hunts.case_study; captures.json name_separation.heard_monday_com_not_equated_to_heard_Monday; scout.json queries Monday MCP; intake/entities.json heard Monday organization",
+      "why": "Heard organization string, kept separate from heard monday.com. monday.com, Monday, and Monday.com are not automatically the same string. No capture named a Monday package. Not queried."
+    },
+    {
+      "name": "Slack",
+      "where": "captures.json entity_ids o-slack-heard and pr-slack-heard; captures.json hunts.docs; captures.json name_separation.heard_Slack_kept; scout.json queries monday.com Slack integration; intake/entities.json o-slack-heard and pr-slack-heard",
+      "why": "Heard product and source string. Slack is a named work source, not the affiliation this talk is about. No capture named a Slack package, library, or SDK because the scout shortlist was empty and no page was opened. A product name is not a captured package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json entity_ids o-github-heard, pr-github-heard, and c-github-meaning-analogy-heard; captures.json hunts.repository; captures.json name_separation.heard_GitHub_kept_as_meaning_analogy; scout.json queries monday.com MCP GitHub; intake/entities.json o-github-heard and pr-github-heard",
+      "why": "Heard product in the meaning analogy. Intake records that the recording names GitHub as a product in an analogy and names no GitHub owner or repository path. Heard get blame was not rewritten to git blame. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "emails",
+      "where": "captures.json hunts.docs; captures.json name_separation.emails_and_calendar_kept_as_heard_sources; scout.json queries monday.com email integration",
+      "why": "Heard collected-source string. No capture named an email connector package. A source name is not a captured package. Not queried."
+    },
+    {
+      "name": "calendar",
+      "where": "captures.json hunts.docs; captures.json name_separation.emails_and_calendar_kept_as_heard_sources; scout.json queries monday.com calendar integration",
+      "why": "Heard collected-source string. No capture named a calendar connector package. A source name is not a captured package. Not queried."
+    },
+    {
+      "name": "get blame",
+      "where": "captures.json hunts.demonstration; captures.json name_separation.heard_GitHub_kept_as_meaning_analogy; scout.json queries GitHub get blame PR Monday board; intake/entities.json c-github-meaning-analogy-heard",
+      "why": "Heard analogy string. Heard get blame was not rewritten to git blame. No capture named a get-blame package. An analogy string is not a captured package. Not queried."
+    },
+    {
+      "name": "monday.com MCP",
+      "where": "captures.json hunts.docs; captures.json hunts.repository; scout.json queries monday.com MCP official documentation; scout.json queries monday.com MCP setup",
+      "why": "Scout docs and repository query string. Heard MCPS was not equated to printed MCP. The hunts returned HTTP 432 and no URL. A query string is not a captured package. Not queried."
+    },
+    {
+      "name": "monday.com connector",
+      "where": "captures.json hunts.docs; scout.json queries monday.com connector",
+      "why": "Scout docs query string. The docs hunt returned HTTP 432 and no URL. A query string is not a captured package. Not queried."
+    },
+    {
+      "name": "monday.com integration setup",
+      "where": "captures.json hunts.docs; scout.json queries monday.com integration setup",
+      "why": "Scout docs query string. The docs hunt returned HTTP 432 and no URL. A query string is not a captured package. Not queried."
+    },
+    {
+      "name": "Monday sidekick",
+      "where": "captures.json hunts.demonstration; scout.json queries monday.com Sidekick Slack calendar GitHub; intake/entities.json Monday sidekick",
+      "why": "Heard product string used in a demonstration hunt. Heard Monday sidekick was not equated to printed Sidekick. No capture named a Sidekick package. Not queried."
+    },
+    {
+      "name": "developer.monday.com",
+      "where": "captures.json not_opened; captures.json hunts.docs; scout.json queries developer.monday.com MCP",
+      "why": "Printed developer.monday.com host used as a scout hunt lead, not a returned URL. The host was not opened. A hunt host is not a captured package. Not queried."
+    },
+    {
+      "name": "support.monday.com",
+      "where": "captures.json not_opened; captures.json packet_leads_not_opened; scout.json queries support.monday.com MCP",
+      "why": "Printed support.monday.com host and packet organization URL lead. Tavily did not return this URL. It was not opened. A hunt host or packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://monday.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads",
+      "why": "Packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.gamut.so/mcp/project-management/monday",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet Gamut resource lead. The recording does not name Gamut. Tavily did not return this URL. It was not opened. A packet URL is not a captured package. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://support.monday.com/hc/en-us/articles/26701503726610-Get-started-with-monday-sidekick",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet Sidekick help URL. Tavily did not return this URL. It was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://monday.com/blog/product/unify-ai-stack-monday/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet blog URL. Tavily did not return this URL. It was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=Btk8wDUVs74",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; scout.json queries youtube Btk8wDUVs74",
+      "why": "Assigned YouTube watch URL. Tavily did not return this URL. It was not shortlisted and was not opened. A packet or assigned URL is not a captured package. Not queried."
+    },
+    {
+      "name": "From Systems of Record to Systems of Context monday.com MCP",
+      "where": "captures.json hunts.demonstration; scout.json queries From Systems of Record to Systems of Context monday.com MCP",
+      "why": "Catalog-title hunt string. The demonstration hunt returned HTTP 432 and no URL. A title query is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/tools_protocols_integrations/captures.json",
+    "directions/tools_protocols_integrations/captures/empty-shortlist.md",
+    "directions/tools_protocols_integrations/scout.json",
+    "directions/tools_protocols_integrations/sources.jsonl",
+    "directions/tools_protocols_integrations/claims.jsonl",
+    "directions/tools_protocols_integrations/findings.jsonl",
+    "directions/tools_protocols_integrations/snippets.jsonl",
+    "directions/tools_protocols_integrations/demos.jsonl",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], packages_named_by_captures is [], package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty after Tavily HTTP 432. The empty-shortlist note is a status record with url null, not a captured source page. No captured page named a package, so resolve-library-id and query-docs were not called. Context7 was not queried for MCPS, MCP, Model Context Protocol, monday.com, Monday, Slack, GitHub, emails, calendar, or packet URL https://mcp.monday.com/. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard MCPS was not equated to printed MCP or to packet URL https://mcp.monday.com/. Heard monday.com was not equated to heard Monday. Heard Slack, emails, calendar, and GitHub stay as heard source or analogy strings. Heard get blame was not rewritten to git blame. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}
