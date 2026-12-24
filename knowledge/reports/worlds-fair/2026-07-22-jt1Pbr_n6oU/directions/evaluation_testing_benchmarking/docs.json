@@ -1,0 +1,161 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T02:42:18Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null, not a captured source page. Intake records that the recording names no library or package and no benchmark. Scout query strings, packet leads, the direction question, heard eval-measure strings, heard product names, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "LLM as a judge",
+      "where": "captures.json question; captures.json name_separation.heard_llm_as_a_judge_not_equated_to_hyphenated_llm_as_a_judge; captures.json hunts.repository query site:github.com LLM as a judge; captures.json hunts.paper queries site:arxiv.org LLM as a judge retrieval and LLM as a judge arxiv; scout.json queries Gates Foundation SIP retrieval evals LLM as a judge, pass at one stability LLM as a judge, live graph queries compared with agent answers LLM as a judge, site:github.com LLM as a judge, retrieval eval stability LLM as a judge, and Gates Foundation LLM as a judge; intake/entities.json c-retrieval-evals-heard recording_form",
+      "why": "Heard judge string. Heard LLM as a judge was not equated to hyphenated LLM-as-a-judge. No capture named an LLM as a judge package, library, or SDK because the scout shortlist was empty and no page was opened. A heard eval-method string is not a captured package. Context7 was not queried for LLM as a judge."
+    },
+    {
+      "name": "LLM-as-a-judge",
+      "where": "captures.json name_separation.heard_llm_as_a_judge_not_equated_to_hyphenated_llm_as_a_judge; captures.json hunts.paper query site:arxiv.org LLM-as-a-judge; scout.json query site:arxiv.org LLM-as-a-judge",
+      "why": "Hyphenated paper-hunt spelling kept separate from heard LLM as a judge. No capture named an LLM-as-a-judge package. A scout query string is not a captured package. Context7 was not queried for LLM-as-a-judge. Context7 does not establish a paper."
+    },
+    {
+      "name": "pass at one",
+      "where": "captures.json question; captures.json name_separation.heard_pass_at_one_not_equated_to_packet_pass_at_one; captures.json name_separation.heard_pass_at_one_not_equated_to_named_public_metric_pass_at_1; captures.json hunts.benchmark; scout.json queries pass at one stability LLM as a judge, site:arxiv.org pass at one, pass at one arxiv, and SIP pass at one stability demonstration; intake/entities.json c-retrieval-evals-heard recording_form",
+      "why": "Heard eval-measure string. Intake records that the recording names no benchmark. Heard pass at one was not equated to packet pass-at-one or to named public metric pass@1. No capture named a pass at one package. A spoken eval measure is not a captured package. Context7 was not queried for pass at one."
+    },
+    {
+      "name": "pass-at-one",
+      "where": "captures.json name_separation.heard_pass_at_one_not_equated_to_packet_pass_at_one; captures.json hunts.benchmark query pass-at-one stability retrieval eval; captures.json hunts.paper query pass-at-one arxiv; scout.json queries pass-at-one stability retrieval eval and pass-at-one arxiv; intake/entities.json c-retrieval-evals-heard packet_form",
+      "why": "Printed packet spelling kept separate from heard pass at one. No capture named a pass-at-one package. A packet spelling is not a captured package. Context7 was not queried for pass-at-one."
+    },
+    {
+      "name": "pass@1",
+      "where": "captures.json name_separation.heard_pass_at_one_not_equated_to_named_public_metric_pass_at_1; captures.json hunts.paper queries site:arxiv.org pass@1 and pass@1 arxiv; captures.json hunts.benchmark query pass@1 benchmark; scout.json queries pass@1 benchmark, site:arxiv.org pass@1, and pass@1 arxiv",
+      "why": "Named public metric spelling kept separate from heard pass at one and from packet pass-at-one. Intake records that the recording names no benchmark. No capture named a pass@1 package. A named public metric is not a captured package. Context7 was not queried for pass@1."
+    },
+    {
+      "name": "SIP",
+      "where": "captures.json entity_ids pr-sip-heard; captures.json hunts.repository query site:github.com Gates Foundation SIP eval; captures.json hunts.benchmark query SIP knowledge graph public eval suite; scout.json queries SIP retrieval evals complexity tiers live graph queries and SIP knowledge graph public eval suite; intake/entities.json pr-sip-heard",
+      "why": "Heard internal platform name. Heard SIP was not equated to printed strategic intelligence platform. No capture named a SIP package, library, or SDK. A product name is not a captured package. Context7 was not queried for SIP."
+    },
+    {
+      "name": "strategic intelligence platform",
+      "where": "captures.json name_separation.heard_sip_not_equated_to_printed_strategic_intelligence_platform; captures.json hunts.repository query site:github.com strategic intelligence platform retrieval eval; captures.json hunts.case_study query strategic intelligence platform retrieval evals Gates Foundation; scout.json queries strategic intelligence platform retrieval evals Gates Foundation and site:github.com strategic intelligence platform retrieval eval; intake/entities.json pr-strategic-intelligence-platform-heard",
+      "why": "Heard platform expansion string. Heard SIP was not equated to printed strategic intelligence platform. No capture named a strategic intelligence platform package. A product name is not a captured package. Not queried."
+    },
+    {
+      "name": "Gates Foundation",
+      "where": "captures.json entity_ids c-gates-sip-heard; captures.json division; captures.json name_separation.heard_gates_foundation_not_equated_to_printed_catalog_cell; scout.json queries Gates Foundation SIP retrieval evals LLM as a judge, Gates Foundation knowledge graph eval questions reporting standards, and Gates Foundation LLM as a judge; intake/entities.json o-gates-foundation-heard and o-gates-foundation-printed",
+      "why": "Heard affiliation string. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. An organization name is not a package, library, or SDK. No capture named a Gates Foundation package. Not queried."
+    },
+    {
+      "name": "Neo4j",
+      "where": "captures.json not_on_shortlist.guessed_docs; intake/entities.json c-gates-sip-heard recording_form; intake/entities.json o-neo4j-heard and pr-neo4j-heard",
+      "why": "Heard graph-store string on the same talk. Neo4j is not in this direction's entity_ids. Heard Neo4j was kept separate from heard Neoforj. Guessed Neo4j documentation URLs were not fetched. A heard product name on another direction is not a package named by this direction's captures. Context7 was not queried for Neo4j."
+    },
+    {
+      "name": "Neoforj",
+      "where": "intake/entities.json o-neoforj-heard; intake/entities.json c-gates-sip-heard recording_form",
+      "why": "Heard graph-store string on the same talk. Neoforj is not in this direction's entity_ids. Heard Neoforj was not equated to heard Neo4j or to printed Neo4j. A heard product name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "MCP",
+      "where": "intake/entities.json c-gates-sip-heard recording_form; intake/entities.json proto-mcp-heard",
+      "why": "Heard protocol string on the same talk. MCP is not in this direction's entity_ids. A protocol name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries site:github.com Gates Foundation SIP eval, site:github.com strategic intelligence platform retrieval eval, Gates Foundation knowledge graph eval GitHub, and site:github.com LLM as a judge",
+      "why": "Repository hunt host. Every repository query returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=jt1Pbr_n6oU",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.youtube_url_not_invented; captures/empty-shortlist.md",
+      "why": "Assigned YouTube watch URL. Tavily did not return this URL. It was not shortlisted and was not opened. A YouTube URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.talk_page_not_opened; captures/empty-shortlist.md",
+      "why": "Printed talk-page lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.linkedin.com/in/mike-phipps-79339a38",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.unnamed_speaker_not_equated_to_printed_mike_phipps; captures/empty-shortlist.md",
+      "why": "Printed speaker URL lead. The unnamed speaker was not equated to printed Mike Phipps. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.gatesfoundation.org/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet official Gates Foundation URL. Tavily did not return this URL. It was not shortlisted and was not opened. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.gatesfoundation.org/about",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet Gates Foundation about-page lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet Gates Foundation article lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "Mike Phipps",
+      "where": "captures.json name_separation.unnamed_speaker_not_equated_to_printed_mike_phipps; intake/entities.json p-mike-phipps-printed",
+      "why": "Printed catalog, YouTube, and packet speaker string. The recording never says Mike or Phipps. The unnamed speaker was not equated to printed Mike Phipps. A person name is not a package named by a capture. Not queried."
+    }
+  ],
+  "name_separation": {
+    "heard_pass_at_one_not_equated_to_packet_pass_at_one": "Heard pass at one was not equated to packet pass-at-one. Context7 was not used to equate them.",
+    "heard_pass_at_one_not_equated_to_named_public_metric_pass_at_1": "Heard pass at one was not equated to named public metric pass@1. Context7 was not used to equate them.",
+    "packet_pass_at_one_not_equated_to_named_public_metric_pass_at_1": "Packet pass-at-one was not equated to named public metric pass@1. Context7 was not used to equate them.",
+    "heard_llm_as_a_judge_not_equated_to_hyphenated_llm_as_a_judge": "Heard LLM as a judge was not equated to hyphenated LLM-as-a-judge. Context7 was not used to equate them.",
+    "heard_sip_not_equated_to_printed_strategic_intelligence_platform": "Heard SIP was not equated to printed strategic intelligence platform. Context7 was not used to equate them.",
+    "heard_gates_foundation_not_equated_to_printed_catalog_cell": "Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. Context7 was not used to equate them.",
+    "unnamed_speaker_not_equated_to_printed_mike_phipps": "The unnamed speaker was not equated to printed Mike Phipps. Context7 was not used to equate them.",
+    "heard_neo4j_not_equated_to_heard_neoforj": "Heard Neo4j was kept separate from heard Neoforj. Neither string is a package named by this direction's captures. Context7 was not queried for either string.",
+    "no_named_public_benchmark_substituted": "Intake records that the recording names no benchmark. Pass at one and stability remain spoken eval measures. No named public benchmark was substituted for heard pass at one. Context7 was not used to name a benchmark."
+  },
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/captures/empty-shortlist.md",
+    "directions/evaluation_testing_benchmarking/scout.json",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty after Tavily HTTP 432. The empty-shortlist note is a status record with url null, not a captured source page. No captured page named a package, so resolve-library-id and query-docs were not called. Because the scout shortlist was empty, Context7 was not queried for LLM as a judge, LLM-as-a-judge, pass at one, pass-at-one, pass@1, SIP, Neo4j, Neoforj, MCP, or any guessed library. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard pass at one was not equated to packet pass-at-one or to named public metric pass@1. Heard LLM as a judge was not equated to hyphenated LLM-as-a-judge. Heard SIP was not equated to printed strategic intelligence platform. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. The unnamed speaker was not equated to printed Mike Phipps. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

@@ -1,0 +1,737 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "category_code": "retrieval_search_knowledge",
+  "question": "What do opened sources establish about the knowledge-graph claims in jt1Pbr_n6oU: a graph built for agent consumers, funding additive DAG, management hierarchy with derived rollup edges, people and org-chart stitching, unstructured documents connected to structured entities, full-text indexes, and heard Neo4j versus heard Neoforj as the modeling store, keeping those heard strings separate from printed Neo4j unless a captured page equates them?",
+  "entity_ids": [
+    "o-neo4j-heard",
+    "o-neoforj-heard",
+    "pr-neo4j-heard",
+    "c-funding-hierarchy-heard",
+    "c-management-hierarchy-heard",
+    "c-people-hierarchy-heard",
+    "c-document-ingestion-heard"
+  ],
+  "company": "Gates Foundation",
+  "division": null,
+  "division_note": "Heard affiliation is Gates Foundation. The speaker never names a team or division. Sample slide divisions are modeled funding units, not a spoken speaker division. Gates Foundation is a nonprofit, not a mega-company division of another parent, unless a source says otherwise. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. Catalog cell Gates Foundation is not used as a resolved identity. Continuity match_count is 0. Later videos are not earlier matches. No Tavily URL returned, so no searched page settled the affiliation.",
+  "continuity": {
+    "earlier_video_id": null,
+    "match_count": 0,
+    "note": "intake/continuity.json records match_count 0. No earlier catalog, ledger, bundle, or Drive folder is this speaker or this affiliation. Same-day earlier rows 9QebvrrY3KY, Q0VkgCyNVUg, and khVX_BUnEwU are different people and companies. A Neo4j or Neoforj product mention is not a speaker-company match. This scout names that gate and does not retell those talks."
+  },
+  "name_separation": {
+    "heard_neo4j_kept_separate_from_heard_neoforj": "Heard Neo4j was searched as the recording modeling-store string. Heard Neoforj was searched as a separate spoken string. The recording says Neo4j once for combining unstructured and structured data, and later says Neoforj for off-the-shelf MCP servers. No Tavily URL returned. No captured page equates those strings.",
+    "heard_neo4j_not_equated_to_printed_neo4j": "Heard Neo4j was kept separate from printed Neo4j in the YouTube description, catalog, and August packet. Printed Neo4j was searched as a printed string. No Tavily URL returned. No captured page equates those strings.",
+    "heard_neoforj_not_equated_to_printed_neo4j": "Heard Neoforj was not rewritten to printed Neo4j. Packet and YouTube Neo4j were not substituted into Neoforj queries. No Tavily URL returned. No captured page equates those strings.",
+    "heard_rollup_manages_m_not_equated_to_packet_rollup_manages": "Heard rollup manages m was searched as the spoken derived-edge string. Packet rollup_manages was searched separately. No Tavily URL returned. Those strings were not equated.",
+    "heard_funds_to_bow_kept": "Heard funds to bow was searched as the spoken funding-path string. Packet funds→portfolios→investments→transactions was not used to rewrite the heard string. No Tavily URL returned.",
+    "heard_sip_kept_separate_from_printed_strategic_intelligence_platform": "Heard SIP and heard strategic intelligence platform were searched as spoken platform strings. Printed Strategic Intelligence Platform was not used to rewrite them. This direction used those strings only as case-study leads for the knowledge graph. No Tavily URL returned.",
+    "packet_urls_not_scout_results": "August packet URLs, including https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles, are leads only. They were not opened. Tavily did not return them. They are absent from the shortlist.",
+    "youtube_urls_not_scout_results": "YouTube description URLs https://www.linkedin.com/in/mike-phipps-79339a38 and https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model are printed leads. Tavily did not return them. They were not shortlisted and were not opened. The YouTube watch URL for jt1Pbr_n6oU was queried by video id. Tavily did not return it. It was not added from the catalog or packet.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. Intake summary, entities, continuity, directions.json, and the YouTube description were the scout inputs."
+  },
+  "heard_vs_printed": {
+    "Neo4j": "Heard modeling-store string. Kept separate from heard Neoforj and from printed Neo4j.",
+    "Neoforj": "Heard modeling-store and MCP-server string. Not rewritten to Neo4j or printed Neo4j.",
+    "printed Neo4j": "YouTube, catalog, and packet spelling. Searched separately. Not used to rewrite heard Neo4j or heard Neoforj.",
+    "rollup manages m": "Heard derived-edge string. Not rewritten to packet rollup_manages.",
+    "rollup_manages": "Packet spelling. Searched separately. Not equated to heard rollup manages m.",
+    "funds to bow": "Heard funding-path string. Kept.",
+    "additive DAG": "Heard funding-hierarchy description. Kept.",
+    "SIP": "Heard platform string. Not equated to printed Strategic Intelligence Platform.",
+    "strategic intelligence platform": "Heard platform string. Not equated to printed Strategic Intelligence Platform."
+  },
+  "tool": "tavily_search",
+  "cli": "not invoked; tvly was not on PATH; global CLI was not installed",
+  "http_status": 432,
+  "status": "plan_limit",
+  "tavily_status": {
+    "mcp": 432,
+    "https": "not called",
+    "cli": "tvly: command not found",
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "Parent probe and intake recorded HTTP 432. This direction still attempted MCP tavily_search. Every sent query returned HTTP 432 and no URL."
+  },
+  "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "https_fallback": "not called; skill and knowledge/README.md do not document a Tavily HTTPS fallback for this plan limit",
+  "https_http_status": null,
+  "https_called": false,
+  "firecrawl_called": false,
+  "extract_called": false,
+  "pages_opened": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "packet_urls_treated_as_discovered": false,
+  "youtube_urls_opened": false,
+  "transcript_read": false,
+  "query_count": 28,
+  "mcp_attempt_count": 28,
+  "https_attempt_count": 0,
+  "unique_query_count": 28,
+  "url_returned": false,
+  "url_count": 0,
+  "url_shortlist": [],
+  "shortlist": [],
+  "shortlist_count": 0,
+  "urls": [],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "insufficient_notes": {
+    "repository": "Looked for official GitHub repositories for a knowledge graph built for agent consumers, heard Neo4j, and heard Neoforj. Intake records that the recording names no GitHub owner or path. The spoken Neoforj MCP fork is a tools-direction claim; this direction searched Neoforj only as a modeling-store string. Tavily returned no URL. Repository hunt is insufficient.",
+    "paper": "Looked for papers on knowledge graphs for agent consumers, Neo4j unstructured-plus-structured modeling, Neoforj, and GraphRAG document-to-entity retrieval, including arXiv abs URLs. Intake records that the recording names no paper title or arXiv id. arXiv MCP is not connected. Tavily search of arxiv.org returned HTTP 432 and no URL. Paper hunt is insufficient.",
+    "case_study": "Looked for a named Gates Foundation SIP knowledge-graph deployment covering funding, management, people, and document ingestion. Intake records that SIP is a spoken internal system and that the recording names no public customer deployment. Tavily returned no URL. Case-study hunt is insufficient.",
+    "demonstration": "Looked for a talk-page or walk-through of the funding additive DAG, management hierarchy, people stitching, and two-lens investment view. Tavily returned no URL. The YouTube watch URL and printed talk-page URL were not returned and were not added. Demonstration hunt is insufficient. A slide claim without a repo or paper stays provisional.",
+    "docs": "Looked for official Neo4j docs on graph data modeling and full-text indexes, plus sources for the spoken hierarchies and document-to-entity connections. Heard Neo4j and heard Neoforj were searched separately from printed Neo4j. Tavily returned no URL. Docs hunt is insufficient. Packet URLs were not opened and were not shortlisted."
+  },
+  "paper_hunt": "not_found",
+  "stopped": true,
+  "stop_reason": "Parent probe and intake already observed MCP HTTP 432. This direction sent twenty-eight MCP tavily_search queries. Each returned HTTP 432, a plan usage limit, and no URL. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. Further Tavily queries were not sent. No URL was invented. Packet URLs and YouTube printed URLs were not added to the shortlist. Heard Neo4j was not equated to heard Neoforj or to printed Neo4j. Heard rollup manages m was not equated to packet rollup_manages.",
+  "queries": [
+    {
+      "query": "knowledge graph built for agent consumers Gates Foundation SIP",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-funding-hierarchy-heard",
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for a graph built for agent consumers. Heard SIP and heard Gates Foundation were used as spoken strings. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "funding hierarchy additive DAG five levels portfolios investments",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-funding-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for the heard funding additive DAG. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "investment management hierarchy derived rollup manages edges",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-management-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for the management hierarchy and derived rollup edges. Packet rollup_manages was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "people org charts HR stitching knowledge graph common entities",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-people-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for people and org-chart stitching. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "unstructured documents connected to structured entities full text indexes knowledge graph",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for unstructured documents connected to structured entities and full-text indexes. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Neo4j modeling store combining unstructured and structured data knowledge graph",
+      "hunt": "docs",
+      "entity_ids": [
+        "o-neo4j-heard",
+        "pr-neo4j-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neo4j hunt as the modeling store. Heard Neoforj and printed Neo4j were not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Neoforj modeling store knowledge graph unstructured structured data",
+      "hunt": "docs",
+      "entity_ids": [
+        "o-neoforj-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neoforj hunt as a separate modeling-store string. Heard Neo4j and printed Neo4j were not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "knowledge graph for agent consumers GitHub repository",
+      "hunt": "repository",
+      "entity_ids": [
+        "c-funding-hierarchy-heard",
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for a knowledge graph built for agent consumers. Intake records that the recording names no GitHub owner or path. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "knowledge graph agent consumers RAG arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt on arxiv.org through Tavily for knowledge graphs built for agent consumers. The recording names no paper title. arXiv MCP is not connected. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "Gates Foundation SIP knowledge graph case study grantmaking",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-funding-hierarchy-heard",
+        "c-management-hierarchy-heard",
+        "c-people-hierarchy-heard",
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for a named Gates Foundation SIP knowledge-graph deployment. Intake records that the recording names no public customer deployment. Packet gatesfoundation.org URLs were not opened. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "jt1Pbr_n6oU knowledge graph funding management people hierarchies",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "c-funding-hierarchy-heard",
+        "c-management-hierarchy-heard",
+        "c-people-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for the talk page of this video_id. MCP returned HTTP 432. The YouTube URL and printed talk-page URL were not returned and were not added."
+    },
+    {
+      "query": "Neo4j official docs full-text indexes",
+      "hunt": "docs",
+      "entity_ids": [
+        "o-neo4j-heard",
+        "pr-neo4j-heard",
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "neo4j.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neo4j official-docs hunt for full-text indexes on neo4j.com. Heard Neoforj was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "rollup manages m derived edge investment management hierarchy",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-management-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard rollup manages m hunt. Packet rollup_manages was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "funds to bow additive DAG funding teams portfolios investments",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-funding-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard funds to bow hunt. Packet funds→portfolios→investments→transactions was not used to rewrite the heard string. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "printed Neo4j knowledge graph Gates Foundation grantmaking",
+      "hunt": "docs",
+      "entity_ids": [
+        "o-neo4j-heard",
+        "pr-neo4j-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Neo4j hunt, kept separate from heard Neo4j and heard Neoforj. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Neo4j GitHub knowledge graph repository",
+      "hunt": "repository",
+      "entity_ids": [
+        "o-neo4j-heard",
+        "pr-neo4j-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neo4j repository hunt. Heard Neoforj was not substituted. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "Neoforj GitHub repository",
+      "hunt": "repository",
+      "entity_ids": [
+        "o-neoforj-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "github.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neoforj repository hunt. Heard Neo4j and printed Neo4j were not substituted. MCP returned HTTP 432. No repository URL returned."
+    },
+    {
+      "query": "Neo4j knowledge graph unstructured structured data arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "o-neo4j-heard",
+        "pr-neo4j-heard",
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neo4j paper hunt on arxiv.org through Tavily. Heard Neoforj was not substituted. arXiv MCP is not connected. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "Neoforj knowledge graph arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "o-neoforj-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neoforj paper hunt on arxiv.org through Tavily. Heard Neo4j and printed Neo4j were not substituted. arXiv MCP is not connected. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "Neo4j graph data modeling official documentation",
+      "hunt": "docs",
+      "entity_ids": [
+        "o-neo4j-heard",
+        "pr-neo4j-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "neo4j.com"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neo4j official graph-data-modeling docs hunt. Heard Neoforj was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "meetings documents semantic sections chunks full text indexes graph retrieval",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for meeting documents, semantic sections, full-text indexes, and graph retrieval. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "org charts owners attendees directors reporting lines HR source system stitching",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-people-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for the heard people hierarchy and HR stitching. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "rollup_manages derived edges management hierarchy knowledge graph",
+      "hunt": "docs",
+      "entity_ids": [
+        "c-management-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet rollup_manages hunt, kept separate from heard rollup manages m. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "Your Moat Is Your Data Model Neo4j knowledge graph",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "o-neo4j-heard",
+        "pr-neo4j-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed catalog and YouTube title hunt with printed Neo4j. Heard Neo4j and heard Neoforj were not rewritten from this printed string. MCP returned HTTP 432. The YouTube URL and printed talk-page URL were not returned and were not added."
+    },
+    {
+      "query": "GraphRAG knowledge graph retrieval unstructured documents arxiv",
+      "hunt": "paper",
+      "entity_ids": [
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "include_domains": [
+        "arxiv.org"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt on arxiv.org through Tavily for graph retrieval over unstructured documents. The recording names no paper title and never says GraphRAG. arXiv MCP is not connected. MCP returned HTTP 432. No arXiv abs URL returned."
+    },
+    {
+      "query": "Neo4j full-text indexes documentation",
+      "hunt": "docs",
+      "entity_ids": [
+        "o-neo4j-heard",
+        "pr-neo4j-heard",
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Neo4j full-text index docs hunt without a domain filter, after the neo4j.com-filtered query also returned HTTP 432. Heard Neoforj was not substituted. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "funding and management two lenses one investment knowledge graph demonstration",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "c-funding-hierarchy-heard",
+        "c-management-hierarchy-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for funding and management as two lenses on one investment. MCP returned HTTP 432. No URL returned."
+    },
+    {
+      "query": "strategic intelligence platform SIP knowledge graph Gates Foundation",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-funding-hierarchy-heard",
+        "c-management-hierarchy-heard",
+        "c-people-hierarchy-heard",
+        "c-document-ingestion-heard"
+      ],
+      "tool": "tavily_search",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "url_returned": false,
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for heard strategic intelligence platform or SIP as the knowledge-graph system. Heard SIP was not equated to printed Strategic Intelligence Platform. MCP returned HTTP 432. No URL returned."
+    }
+  ],
+  "unsent_queries": [
+    {
+      "query": "gatesfoundation.org knowledge graph SIP",
+      "hunt": "case_study",
+      "entity_ids": [
+        "c-document-ingestion-heard"
+      ],
+      "sent": false,
+      "note": "Packet organization-host lead. Not sent after twenty-eight MCP HTTP 432 responses. Packet URLs https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles were not opened and were not shortlisted."
+    },
+    {
+      "query": "ai.engineer talks jt1Pbr_n6oU your moat is your data model",
+      "hunt": "demonstration",
+      "entity_ids": [
+        "c-funding-hierarchy-heard"
+      ],
+      "sent": false,
+      "note": "Printed YouTube talk-page lead. Not sent after the plan limit. https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model was not opened and was not shortlisted."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "knowledge graph for agent consumers GitHub repository",
+        "Neo4j GitHub knowledge graph repository",
+        "Neoforj GitHub repository"
+      ],
+      "urls": [],
+      "note": "Looked for official repositories for a knowledge graph built for agent consumers, heard Neo4j, and heard Neoforj. Intake records that the recording names no GitHub owner or path. Heard Neo4j was not equated to heard Neoforj or printed Neo4j. Tavily returned no URL. Repository hunt is insufficient."
+    },
+    "paper": {
+      "status": "not_found",
+      "queries": [
+        "knowledge graph agent consumers RAG arxiv",
+        "Neo4j knowledge graph unstructured structured data arxiv",
+        "Neoforj knowledge graph arxiv",
+        "GraphRAG knowledge graph retrieval unstructured documents arxiv"
+      ],
+      "arxiv_abs_url": null,
+      "urls": [],
+      "note": "Looked for papers on knowledge graphs for agent consumers, Neo4j unstructured-plus-structured modeling, Neoforj, and graph retrieval over unstructured documents, including arXiv abstract URLs. The recording names no paper title. arXiv MCP is not connected. Tavily search of arxiv.org returned HTTP 432 and no URL. Paper hunt is not_found."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Gates Foundation SIP knowledge graph case study grantmaking",
+        "strategic intelligence platform SIP knowledge graph Gates Foundation"
+      ],
+      "urls": [],
+      "note": "Looked for a named Gates Foundation SIP knowledge-graph deployment. Intake records that SIP is a spoken internal system and that the recording names no public customer deployment. Packet gatesfoundation.org URLs were not opened and were not added. Tavily returned no URL. Case-study hunt is insufficient."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "jt1Pbr_n6oU knowledge graph funding management people hierarchies",
+        "Your Moat Is Your Data Model Neo4j knowledge graph",
+        "funding and management two lenses one investment knowledge graph demonstration"
+      ],
+      "urls": [],
+      "note": "Looked for a talk page and a walk-through of the funding and management lenses. Tavily returned no URL. The YouTube watch URL and printed talk-page URL were not returned and were not added. Demonstration hunt is insufficient. A slide claim without a repo or paper stays provisional."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "knowledge graph built for agent consumers Gates Foundation SIP",
+        "funding hierarchy additive DAG five levels portfolios investments",
+        "investment management hierarchy derived rollup manages edges",
+        "people org charts HR stitching knowledge graph common entities",
+        "unstructured documents connected to structured entities full text indexes knowledge graph",
+        "Neo4j modeling store combining unstructured and structured data knowledge graph",
+        "Neoforj modeling store knowledge graph unstructured structured data",
+        "Neo4j official docs full-text indexes",
+        "rollup manages m derived edge investment management hierarchy",
+        "funds to bow additive DAG funding teams portfolios investments",
+        "printed Neo4j knowledge graph Gates Foundation grantmaking",
+        "Neo4j graph data modeling official documentation",
+        "meetings documents semantic sections chunks full text indexes graph retrieval",
+        "org charts owners attendees directors reporting lines HR source system stitching",
+        "rollup_manages derived edges management hierarchy knowledge graph",
+        "Neo4j full-text indexes documentation"
+      ],
+      "urls": [],
+      "note": "Looked for official Neo4j docs on graph data modeling and full-text indexes, plus sources for the spoken hierarchies, people stitching, and document-to-entity connections. Heard Neo4j, heard Neoforj, and printed Neo4j were searched separately. Heard rollup manages m was searched separately from packet rollup_manages. Tavily returned no URL. Docs hunt is insufficient. Packet URLs were not opened and were not shortlisted."
+    }
+  },
+  "hunt_notes": {
+    "repositories": "Looked for official GitHub repositories for a knowledge graph built for agent consumers, heard Neo4j, and heard Neoforj. Intake records that the recording names no GitHub owner or path. Tavily returned no URL. Repository hunt is insufficient.",
+    "papers": "Looked for papers on knowledge graphs for agent consumers and graph retrieval, including an arXiv abstract URL. The recording names no paper title. arXiv MCP is not connected. Tavily returned no arXiv URL and no primary publisher URL. Paper hunt is not_found.",
+    "case_studies": "Looked for a named Gates Foundation SIP knowledge-graph deployment. Tavily returned no URL. Case-study hunt is insufficient.",
+    "demonstrations": "Looked for a talk page and a walk-through of the funding additive DAG, management hierarchy, and people stitching. Tavily returned no URL. Demonstration hunt is insufficient.",
+    "docs": "Looked for official Neo4j docs on graph data modeling and full-text indexes. Heard Neo4j and heard Neoforj were kept separate from printed Neo4j. Tavily returned no URL. Docs hunt is insufficient.",
+    "name_separation": "Heard Neo4j was not equated to heard Neoforj or to printed Neo4j. Heard rollup manages m was not equated to packet rollup_manages. Heard funds to bow was kept. No captured page equated those strings because no page was opened.",
+    "packet_leads": "August packet URLs, including https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "youtube_leads": "YouTube description URLs https://www.linkedin.com/in/mike-phipps-79339a38 and https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model are printed leads. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "tools_not_used": "Firecrawl was not called. tavily_extract was not called. Context7 was not called. HTTPS Tavily was not called. No page was scraped. No snippets were written. The transcript was not read."
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 28,
+    "mcp_http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "parent_probe_mcp_http_status": 432,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit, detail This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. tvly was not on PATH and was not installed. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit, matching this run's intake. Parent probe already recorded MCP HTTP 432. No URL was returned. The shortlist is empty. Packet URLs and YouTube printed URLs were not invented onto the shortlist. Heard Neo4j was not equated to heard Neoforj or printed Neo4j. Firecrawl was not called. No snippets were written. No page was opened. The transcript was not read."
+  }
+}

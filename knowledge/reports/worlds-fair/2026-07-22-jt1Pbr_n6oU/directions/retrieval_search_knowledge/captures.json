@@ -1,0 +1,262 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "category_code": "retrieval_search_knowledge",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T02:41:10Z",
+  "question": "What do opened sources establish about the knowledge-graph claims in jt1Pbr_n6oU: a graph built for agent consumers, funding additive DAG, management hierarchy with derived rollup edges, people and org-chart stitching, unstructured documents connected to structured entities, full-text indexes, and heard Neo4j versus heard Neoforj as the modeling store, keeping those heard strings separate from printed Neo4j unless a captured page equates them?",
+  "entity_ids": [
+    "o-neo4j-heard",
+    "o-neoforj-heard",
+    "pr-neo4j-heard",
+    "c-funding-hierarchy-heard",
+    "c-management-hierarchy-heard",
+    "c-people-hierarchy-heard",
+    "c-document-ingestion-heard"
+  ],
+  "company": "Gates Foundation",
+  "division": null,
+  "scout_path": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/retrieval_search_knowledge/scout.json",
+  "scout_sha256": "7c5dd4b16343a04cc802d2018d6b1a2b039b64d9df22e83e26ef69ec710aabda",
+  "https_response_path": null,
+  "https_response_sha256": null,
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "no_scout_url_existed": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on twenty-eight direction queries. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. Further Tavily queries were not sent. No URL was invented. Packet leads were not fetched. YouTube was not fetched. Guessed docs were not fetched.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 28,
+  "scout_mcp_attempt_count": 28,
+  "scout_https_query_count": 0,
+  "scout_unsent_query_count": 2,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "guessed_docs_fetched": false,
+  "gatesfoundation_opened": false,
+  "neo4j_docs_opened": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "fetched": [],
+  "urls_failed": [],
+  "packages_named": [],
+  "package_named_by_capture": false,
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; urls []; Tavily HTTP 432; no scout URL was available"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/retrieval_search_knowledge/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. HTTPS was not called. Packet leads, the YouTube watch URL, printed talk-page URL, LinkedIn URL, and guessed docs are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages.",
+  "name_separation": {
+    "heard_neo4j_kept_separate_from_heard_neoforj": "Heard Neo4j stays separate from heard Neoforj. No scout URL existed, so no captured page equated those strings.",
+    "heard_neo4j_not_equated_to_printed_neo4j": "Heard Neo4j stays separate from printed Neo4j. No scout URL existed, so no captured page equated those strings.",
+    "heard_neoforj_not_equated_to_printed_neo4j": "Heard Neoforj was not rewritten to printed Neo4j. No scout URL existed, so no captured page equated those strings.",
+    "heard_rollup_manages_m_not_equated_to_packet_rollup_manages": "Heard rollup manages m stays separate from packet rollup_manages. No scout URL existed, so no captured page equated those strings.",
+    "heard_funds_to_bow_kept": "Heard funds to bow stays the spoken funding-path string. Packet funds→portfolios→investments→transactions was not used to rewrite it. No scout URL existed.",
+    "heard_sip_kept_separate_from_printed_strategic_intelligence_platform": "Heard SIP and heard strategic intelligence platform stay spoken platform strings. They were not equated to printed Strategic Intelligence Platform. No scout URL existed.",
+    "packet_urls_not_scout_results": "August packet URLs, including https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "youtube_urls_not_invented": "YouTube description URLs https://www.linkedin.com/in/mike-phipps-79339a38 and https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model are printed leads. They were not returned by Tavily. They were not added from the catalog or packet. They were not opened. The YouTube watch URL for jt1Pbr_n6oU was not returned and was not opened.",
+    "heard_gates_foundation_not_equated_to_printed_catalog_cell": "Heard Gates Foundation stays separate from printed catalog cell Gates Foundation. No scout URL existed, so no captured page settled the affiliation."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "knowledge graph for agent consumers GitHub repository",
+        "Neo4j GitHub knowledge graph repository",
+        "Neoforj GitHub repository"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake records that the recording names no GitHub owner or path. Heard Neo4j was not equated to heard Neoforj or printed Neo4j."
+    },
+    "paper": {
+      "status": "not_found",
+      "queries": [
+        "knowledge graph agent consumers RAG arxiv",
+        "Neo4j knowledge graph unstructured structured data arxiv",
+        "Neoforj knowledge graph arxiv",
+        "GraphRAG knowledge graph retrieval unstructured documents arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL existed",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. The recording names no paper title. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Gates Foundation SIP knowledge graph case study grantmaking",
+        "strategic intelligence platform SIP knowledge graph Gates Foundation"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "The case-study queries returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. Intake records that SIP is a spoken internal system and that the recording names no public customer deployment. Packet gatesfoundation.org URLs were not opened. Heard SIP was not equated to printed Strategic Intelligence Platform."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "jt1Pbr_n6oU knowledge graph funding management people hierarchies",
+        "Your Moat Is Your Data Model Neo4j knowledge graph",
+        "funding and management two lenses one investment knowledge graph demonstration"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. The printed talk-page URL was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured. A slide claim without a repo or paper stays provisional."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "knowledge graph built for agent consumers Gates Foundation SIP",
+        "funding hierarchy additive DAG five levels portfolios investments",
+        "investment management hierarchy derived rollup manages edges",
+        "people org charts HR stitching knowledge graph common entities",
+        "unstructured documents connected to structured entities full text indexes knowledge graph",
+        "Neo4j modeling store combining unstructured and structured data knowledge graph",
+        "Neoforj modeling store knowledge graph unstructured structured data",
+        "Neo4j official docs full-text indexes",
+        "rollup manages m derived edge investment management hierarchy",
+        "funds to bow additive DAG funding teams portfolios investments",
+        "printed Neo4j knowledge graph Gates Foundation grantmaking",
+        "Neo4j graph data modeling official documentation",
+        "meetings documents semantic sections chunks full text indexes graph retrieval",
+        "org charts owners attendees directors reporting lines HR source system stitching",
+        "rollup_manages derived edges management hierarchy knowledge graph",
+        "Neo4j full-text indexes documentation"
+      ],
+      "http_status": 432,
+      "https_http_status": null,
+      "urls": [],
+      "locator": "scout.json hunts.docs; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every docs query returned HTTP 432 and no URL. Official Neo4j docs URLs were not opened and were not shortlisted. Guessed docs URLs were not added. No official docs page was captured. Heard Neo4j, heard Neoforj, and printed Neo4j stayed separate. Heard rollup manages m stayed separate from packet rollup_manages."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for jt1Pbr_n6oU was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model was not on the scout shortlist. This extractor did not fetch it.",
+    "packet": "Packet URLs, including https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles, stayed leads. None was opened.",
+    "guessed_docs": "Guessed Neo4j, Gates Foundation, and GitHub URLs were not added and were not fetched.",
+    "agent_orchestration": "This direction is retrieval_search_knowledge. No separate strategy, framework, or tooling capture was invented."
+  },
+  "packet_leads_not_opened": [
+    "https://www.gatesfoundation.org/",
+    "https://www.gatesfoundation.org/about",
+    "https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles"
+  ],
+  "youtube_leads_not_opened": [
+    "https://www.linkedin.com/in/mike-phipps-79339a38",
+    "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.gatesfoundation.org/",
+      "reason": "Packet organization-host lead. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://www.gatesfoundation.org/about",
+      "reason": "Packet organization about-page lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles",
+      "reason": "Packet AI-principles article lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/in/mike-phipps-79339a38",
+      "reason": "YouTube description LinkedIn lead. Scout did not shortlist this URL. Not opened. The unnamed speaker was not equated to printed Mike Phipps."
+    },
+    {
+      "url": "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model",
+      "reason": "Printed YouTube talk-page lead. Scout did not shortlist this URL. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called; skill and knowledge/README.md do not document a Tavily HTTPS fallback for this plan limit",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH; global CLI was not installed",
+    "query_count": 28,
+    "mcp_attempt_count": 28,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "captures": [
+    {
+      "path": "directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "3e7b4c668dea4cfd825b36d14aa7a74eede979212024925f40e270d7624949b5",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432; no scout URL was available"
+    }
+  ],
+  "note": "No scout URL was available to capture. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no LinkedIn page, opened no talk page, opened no guessed docs URL, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages. Packet URLs were not opened. Heard Neo4j was not equated to heard Neoforj or to printed Neo4j. Heard Neoforj was not rewritten to Neo4j. Heard rollup manages m was not equated to packet rollup_manages. Heard funds to bow was kept. Heard SIP was not equated to printed Strategic Intelligence Platform. No page was opened that could equate those strings. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No package was named by a capture. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

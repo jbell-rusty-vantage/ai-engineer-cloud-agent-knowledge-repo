@@ -1,0 +1,135 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "category_code": "ai_data_engineering",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T02:42:22Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because this direction's captures named no package, library, or SDK from an opened page. captures.json records packages_named [], package_named_by_capture false, capture_count 0, captures [], fetched [], urls_fetched [], locators [], pages_opened false, pages_captured false, owner_repo null, and scout_shortlist_empty true. The scout shortlist is empty because Tavily MCP tavily_search returned HTTP 432 on all 31 scout queries and no URL. The extractor fetched no URL, opened no packet URL, opened no YouTube printed URL, and wrote no capture markdown. The captures directory is absent. Intake records that the recording names no library or package. Question strings, scout queries, packet leads, heard product names, heard data-pipeline terms, and intake entities were not treated as captured packages. No guessed lakehouse, curation, graph, or SDK library was queried.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "tavily_http_status": 432,
+  "named_but_not_queried": [
+    {
+      "name": "SIP",
+      "where": "captures.json question; captures.json hunts.direction; scout.json entity_ids pr-sip-heard; scout.json queries Gates Foundation SIP data lakehouse siloed systems of record, SIP curation filtering deduplication semantic chunking field extraction tagging figure-to-text, SIP PII masking entitlements governance data curation, SIP tacet knowledge data owners reporting conventions, SIP Gates Foundation GitHub repository, and SIP meeting documents semantic chunking full text indexes; intake/entities.json pr-sip-heard",
+      "why": "Heard internal platform name. Heard SIP was not equated to printed Strategic Intelligence Platform. No page was opened. A product name is not a package named by a capture. Context7 was not queried for SIP. Not queried."
+    },
+    {
+      "name": "strategic intelligence platform",
+      "where": "captures.json hunts.docs query Gates Foundation strategic intelligence platform; captures.json hunts.direction query strategic intelligence platform data lakehouse curation; scout.json queries strategic intelligence platform data lakehouse curation, strategic intelligence platform Gates Foundation GitHub, and Gates Foundation strategic intelligence platform; intake/entities.json pr-strategic-intelligence-platform-heard",
+      "why": "Heard internal platform name kept separate from printed Strategic Intelligence Platform. No page was opened. A product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "SIP (Strategic Intelligence Platform)",
+      "where": "captures.json name_separation.heard_SIP_not_equated_to_printed_Strategic_Intelligence_Platform; scout.json heard_vs_printed; intake/entities.json pr-sip-printed",
+      "why": "Printed YouTube and packet product string kept separate from heard SIP and heard strategic intelligence platform. No page was opened. A printed product string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Gates Foundation",
+      "where": "captures.json company; captures.json name_separation.heard_Gates_Foundation_not_equated_to_printed_catalog_cell; scout.json company; scout.json queries Gates Foundation SIP data lakehouse siloed systems of record and Gates Foundation strategic intelligence platform; intake/entities.json o-gates-foundation-heard and o-gates-foundation-printed",
+      "why": "Heard affiliation and printed catalog cell share a spelling. No opened page equates them. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "data lakehouse",
+      "where": "captures.json question; captures.json hunts.direction query Gates Foundation SIP data lakehouse siloed systems of record; scout.json queries Gates Foundation SIP data lakehouse siloed systems of record, strategic intelligence platform data lakehouse curation, and Gates Foundation data lakehouse curation GitHub",
+      "why": "Heard architecture term from the direction question and scout queries. No page was opened. An architecture term is not a package named by a capture. No lakehouse library was guessed from that term. Not queried."
+    },
+    {
+      "name": "tacet knowledge",
+      "where": "captures.json question; captures.json name_separation.heard_tacet_knowledge_not_equated_to_printed_tacit_knowledge; scout.json queries SIP tacet knowledge data owners reporting conventions and tacet knowledge Gates Foundation SIP",
+      "why": "Heard recording string kept separate from printed tacit knowledge. No page was opened. A knowledge term is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "tacit knowledge",
+      "where": "captures.json name_separation.heard_tacet_knowledge_not_equated_to_printed_tacit_knowledge; scout.json queries SIP tacit knowledge data owners reporting conventions, tacit knowledge Gates Foundation SIP, and arxiv tacit knowledge data curation lakehouse",
+      "why": "Printed YouTube and packet spelling searched separately from heard tacet knowledge. No page was opened. A printed knowledge term is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Neo4j",
+      "where": "intake/entities.json o-neo4j-heard and pr-neo4j-heard; intake/entities.json c-document-ingestion-heard recording_form; directions.json retrieval_search_knowledge entity_ids",
+      "why": "Heard graph-store string from intake. This direction's entity_ids do not include Neo4j. This direction's captures named no package. Heard Neo4j was not equated to heard Neoforj. A graph-store name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "Neoforj",
+      "where": "intake/entities.json o-neoforj-heard and pr-neoforj-mcp-servers-heard; directions.json tools_protocols_integrations entity_ids",
+      "why": "Heard organization and product string from intake. Heard Neoforj was not equated to heard Neo4j or printed Neo4j. This direction's captures named no package. Not queried."
+    },
+    {
+      "name": "MCP",
+      "where": "intake/entities.json proto-mcp-heard; directions.json tools_protocols_integrations",
+      "why": "Heard protocol string from intake. This direction is ai_data_engineering. This direction's captures named no package. A protocol name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads; scout.json query gatesfoundation.org strategic intelligence platform data lakehouse",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "https://www.linkedin.com/in/mike-phipps-79339a38 and https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model",
+      "where": "captures.json youtube_printed_urls_not_opened; captures.json not_opened; captures.json name_separation.youtube_urls_are_leads; scout.json query ai.engineer talks jt1Pbr_n6oU your moat is your data model curation",
+      "why": "YouTube printed URLs stayed leads. Tavily did not return them. They were not shortlisted and were not opened. Printed URLs are not captures. Not queried."
+    },
+    {
+      "name": "Mike Phipps",
+      "where": "captures.json name_separation.unnamed_speaker_not_equated_to_printed_Mike_Phipps; scout.json queries Mike Phipps Gates Foundation data lakehouse curation, Mike Phipps tacit knowledge Gates Foundation, and Your Moat Is Your Data Model Mike Phipps Gates Foundation curation; intake/entities.json p-mike-phipps-printed",
+      "why": "Printed catalog, YouTube, and packet speaker string. The recording never says Mike or Phipps. No opened page equates the unnamed speaker to this printed string. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries SIP Gates Foundation GitHub repository, Gates Foundation data lakehouse curation GitHub, and strategic intelligence platform Gates Foundation GitHub",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository path. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "filtering, deduplication, semantic chunking, field extraction, tagging, figure-to-text, PII masking, and entitlements",
+      "where": "captures.json question; captures.json hunts.direction; scout.json queries SIP curation filtering deduplication semantic chunking field extraction tagging figure-to-text, SIP PII masking entitlements governance data curation, and SIP figure-to-text conversion tagging extra metadata graph properties",
+      "why": "Heard curation and governance steps from the direction question and scout queries. No page was opened. Process names are not packages named by a capture. No curation library was guessed from those steps. Not queried."
+    },
+    {
+      "name": "dispersement",
+      "where": "captures.json name_separation.heard_dispersement_kept; scout.json query Gates Foundation 2023 over 2000 grants SIP data lakehouse; intake/entities.json c-2023-grant-snapshot-heard",
+      "why": "Heard quantity spelling on the 2023 grant snapshot. Packet annual disbursement was not substituted. A quantity string is not a package named by a capture. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_data_engineering/captures.json",
+    "directions/ai_data_engineering/scout.json",
+    "intake/entities.json",
+    "directions.json"
+  ],
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false,
+  "note": "captures.json captures is empty, urls_fetched is empty, fetched is empty, packages_named is empty, package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. No guessed lakehouse, curation, graph, or SDK library was queried. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard tacet knowledge remains separate from printed tacit knowledge. Heard SIP remains separate from printed Strategic Intelligence Platform. Heard Gates Foundation remains separate from printed catalog cell Gates Foundation. The unnamed speaker remains separate from printed Mike Phipps. Heard dispersement was kept. Heard Neo4j was not equated to heard Neoforj. Packet gatesfoundation.org URLs and YouTube printed URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

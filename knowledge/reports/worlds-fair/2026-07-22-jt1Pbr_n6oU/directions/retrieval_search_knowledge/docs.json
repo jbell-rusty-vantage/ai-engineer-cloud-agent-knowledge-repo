@@ -1,0 +1,178 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "category_code": "retrieval_search_knowledge",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T02:42:11Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], pages_opened false, pages_captured false, owner_repo null, and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null, not a captured source page, and it states that no package was named by a capture. Intake heard Neo4j as an unresolved product and organization string, but a heard or intake name is not a package named by a capture. Intake entities.json absent_kinds.library says the recording names no library or package. Scout query strings, packet leads, the direction question, heard Neo4j, heard Neoforj, printed Neo4j, and intake entity names are not captured packages. Heard Neo4j was not queried as a guessed library. Heard Neoforj was not rewritten to Neo4j and was not queried. Printed Neo4j was not queried. GraphRAG was a scout paper query and was not named by a capture. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "guessed_libraries_not_queried": [
+    "Neo4j",
+    "Neoforj",
+    "printed Neo4j",
+    "GraphRAG"
+  ],
+  "named_but_not_queried": [
+    {
+      "name": "Neo4j",
+      "where": "captures.json question; captures.json entity_ids o-neo4j-heard and pr-neo4j-heard; captures.json name_separation.heard_neo4j_kept_separate_from_heard_neoforj and heard_neo4j_not_equated_to_printed_neo4j; scout.json heard_vs_printed.Neo4j; scout.json queries Neo4j modeling store combining unstructured and structured data knowledge graph, Neo4j official docs full-text indexes, Neo4j GitHub knowledge graph repository, Neo4j knowledge graph unstructured structured data arxiv, Neo4j graph data modeling official documentation, and Neo4j full-text indexes documentation; intake/entities.json o-neo4j-heard and pr-neo4j-heard; assignment instruction that intake heard Neo4j",
+      "why": "Heard modeling-store string. Intake heard Neo4j. The recording says combining unstructured and structured data can be modeled with Neo4j. Heard Neo4j was kept separate from heard Neoforj and from printed Neo4j. No capture named a Neo4j package, library, or SDK. A heard product or organization name is not a package named by a capture. Intake heard Neo4j, but a capture must name the package before Context7 is called. Neo4j was not queried as a guessed library."
+    },
+    {
+      "name": "Neoforj",
+      "where": "captures.json question; captures.json entity_ids o-neoforj-heard; captures.json name_separation.heard_neo4j_kept_separate_from_heard_neoforj and heard_neoforj_not_equated_to_printed_neo4j; scout.json heard_vs_printed.Neoforj; scout.json queries Neoforj modeling store knowledge graph unstructured structured data and Neoforj GitHub repository; intake/entities.json o-neoforj-heard",
+      "why": "Heard modeling-store and MCP-server string. Heard Neoforj was not rewritten to Neo4j or printed Neo4j. No capture named a Neoforj package, library, or SDK. A heard product or organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "printed Neo4j",
+      "where": "captures.json question; captures.json name_separation.heard_neo4j_not_equated_to_printed_neo4j and heard_neoforj_not_equated_to_printed_neo4j; scout.json heard_vs_printed printed Neo4j; scout.json query printed Neo4j knowledge graph Gates Foundation grantmaking",
+      "why": "Printed YouTube, catalog, and packet spelling. Kept separate from heard Neo4j and heard Neoforj. A printed spelling is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GraphRAG",
+      "where": "captures.json hunts.paper queries GraphRAG knowledge graph retrieval unstructured documents arxiv; scout.json hunts.paper",
+      "why": "Scout paper-query string. No capture named a GraphRAG package, library, or SDK. A scout query is not a captured package. GraphRAG was not queried as a guessed library. Context7 does not establish a paper."
+    },
+    {
+      "name": "SIP",
+      "where": "captures.json name_separation.heard_sip_kept_separate_from_printed_strategic_intelligence_platform; captures.json hunts.case_study; scout.json heard_vs_printed.SIP; intake/entities.json pr-sip-heard",
+      "why": "Heard platform string. Heard SIP was not equated to printed Strategic Intelligence Platform. A heard platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "strategic intelligence platform",
+      "where": "captures.json name_separation.heard_sip_kept_separate_from_printed_strategic_intelligence_platform; scout.json heard_vs_printed; intake/entities.json pr-strategic-intelligence-platform-heard",
+      "why": "Heard platform string. Kept separate from printed Strategic Intelligence Platform. A heard platform name is not a captured package. Not queried."
+    },
+    {
+      "name": "Gates Foundation",
+      "where": "captures.json company; captures.json name_separation.heard_gates_foundation_not_equated_to_printed_catalog_cell; scout.json company; intake/entities.json o-gates-foundation-heard and o-gates-foundation-printed",
+      "why": "Heard affiliation string. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "rollup manages m",
+      "where": "captures.json name_separation.heard_rollup_manages_m_not_equated_to_packet_rollup_manages; scout.json heard_vs_printed; intake/entities.json c-management-hierarchy-heard",
+      "why": "Heard derived-edge string. Heard rollup manages m was not equated to packet rollup_manages. An edge name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "rollup_manages",
+      "where": "captures.json name_separation.heard_rollup_manages_m_not_equated_to_packet_rollup_manages; scout.json heard_vs_printed.rollup_manages; scout.json query rollup_manages derived edges management hierarchy knowledge graph",
+      "why": "Packet spelling. Kept separate from heard rollup manages m. A packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "funds to bow",
+      "where": "captures.json name_separation.heard_funds_to_bow_kept; scout.json heard_vs_printed; intake/entities.json c-funding-hierarchy-heard",
+      "why": "Heard funding-path string. Kept. A spoken path string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "additive DAG",
+      "where": "captures.json question; scout.json heard_vs_printed; intake/entities.json c-funding-hierarchy-heard",
+      "why": "Heard funding-hierarchy description. A hierarchy description is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "MCP",
+      "where": "directions.json tools_protocols_integrations entity_ids proto-mcp-heard; intake/entities.json proto-mcp-heard",
+      "why": "Heard protocol on the same talk. MCP is not in this direction's entity_ids. A protocol named by intake for another direction is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "Neoforj MCP servers",
+      "where": "directions.json tools_protocols_integrations entity_ids pr-neoforj-mcp-servers-heard; intake/entities.json pr-neoforj-mcp-servers-heard and c-neoforj-mcp-fork-heard",
+      "why": "Heard product on the same talk. The spoken Neoforj MCP fork is a tools-direction claim. This direction searched Neoforj only as a modeling-store string. A product named by intake for another direction is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "Claude",
+      "where": "directions.json tools_protocols_integrations entity_ids pr-claude-heard and pr-claude-printed; intake/entities.json pr-claude-heard, pr-claude-printed, and m-claude-heard",
+      "why": "Heard and printed product on the same talk. Claude is not in this direction's entity_ids. Heard clawed was not equated to printed Claude. A product name is not a package named by this direction's captures. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Neo4j GitHub knowledge graph repository and Neoforj GitHub repository",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "neo4j.com",
+      "where": "scout.json queries Neo4j official docs full-text indexes and Neo4j graph data modeling official documentation with domain filter neo4j.com; captures.json hunts.docs reason that official Neo4j docs URLs were not opened; captures.json neo4j_docs_opened false",
+      "why": "Guessed official Neo4j docs host. Scout did not shortlist a neo4j.com URL. It was not opened. A guessed docs host is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.gatesfoundation.org/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet organization-host lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.gatesfoundation.org/about",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet organization about-page lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet AI-principles article lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.linkedin.com/in/mike-phipps-79339a38",
+      "where": "captures.json youtube_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "YouTube description LinkedIn lead. Scout did not shortlist this URL. It was not opened. The unnamed speaker was not equated to printed Mike Phipps. A talk URL is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model",
+      "where": "captures.json youtube_leads_not_opened; captures.json not_opened; captures.json not_on_shortlist.talk_page; captures/empty-shortlist.md",
+      "why": "Printed YouTube talk-page lead. Scout did not shortlist this URL. It was not opened. A talk URL is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=jt1Pbr_n6oU",
+      "where": "captures.json not_on_shortlist.youtube; captures.json youtube_fetched false; captures/empty-shortlist.md",
+      "why": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. It was not opened. A talk URL is not a package named by a capture. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/retrieval_search_knowledge/captures.json",
+    "directions/retrieval_search_knowledge/scout.json",
+    "directions/retrieval_search_knowledge/captures/empty-shortlist.md",
+    "directions.json",
+    "intake/entities.json"
+  ],
+  "claims_checked": [],
+  "sources_checked": [],
+  "note": "captures.json capture_count is 0 and fetched is empty. packages_named is [] and package_named_by_capture is false. The scout shortlist is empty after Tavily HTTP 432. The capture file is a status note with url null. No captured page named a package, so resolve-library-id and query-docs were not called. Intake heard Neo4j, but a capture must name the package before Context7 is called. Neo4j, Neoforj, printed Neo4j, and GraphRAG were not queried as guessed libraries. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard Neo4j was not equated to heard Neoforj or to printed Neo4j. Heard Neoforj was not rewritten to Neo4j. Heard rollup manages m was not equated to packet rollup_manages. Heard funds to bow was kept. Heard SIP was not equated to printed Strategic Intelligence Platform. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false,
+  "paper_established_by_context7": false,
+  "case_study_established_by_context7": false,
+  "revenue_established_by_context7": false
+}

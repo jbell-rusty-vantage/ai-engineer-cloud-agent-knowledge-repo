@@ -1,0 +1,393 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Mike Phipps Gates Foundation Your Moat Is Your Data Model AI Engineer",
+      "Mike Phipps Gates Foundation"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "parent_probe_https_http_status": null,
+    "parent_probe_mcp_http_status": 432,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. The parent probe recorded MCP HTTP 432 on Mike Phipps Gates Foundation Your Moat Is Your Data Model AI Engineer. This intake retried that query and also queried Mike Phipps Gates Foundation. Both MCP tavily_search calls returned HTTP 432, a plan usage limit. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No URL was returned. No page was opened. Packet URLs were not opened. YouTube description URLs were not opened. The printed talk-page URL was not opened. Later committed-bundle URLs were not reused as opened pages. canonical_url is null on every entity. Printed YouTube URLs are recorded as printed_url and are not canonical. Heard strings were not equated to printed catalog, YouTube, talk-page, or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper title, arXiv id, or spoken citation.",
+    "repository": "The recording says the team forked Neoforj off-the-shelf MCP servers and names no GitHub owner, repository path, or unnamed public repo.",
+    "library": "The recording names no library or package.",
+    "benchmark": "The recording names no benchmark. Pass at one and stability are spoken eval measures, not named public benchmarks. Grant counts, employee counts, and dollar figures are talk quantities."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-speaker-unnamed-heard",
+      "kind": "person",
+      "name": null,
+      "recording_form": null,
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard speaker. The speaker never says a personal name. The recording never says Mike or Phipps. He says the Gates Foundation, our team, and SIP. No opened page attaches a person URL or equates the unnamed speaker to printed Mike Phipps. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-mike-phipps-printed",
+      "kind": "person",
+      "name": "Mike Phipps",
+      "recording_form": null,
+      "packet_form": "Mike Phipps",
+      "printed_url": [
+        "https://www.linkedin.com/in/mike-phipps-79339a38"
+      ],
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog, YouTube, and packet string. The catalog title, YouTube title, YouTube description, and August packet print Mike Phipps. The recording never says Mike or Phipps. YouTube description URL https://www.linkedin.com/in/mike-phipps-79339a38 is a printed lead and was not opened. Packet role string Lead AI engineer Mike Phipps was not spoken. No opened page attaches a person URL or equates the unnamed speaker to this printed string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-gates-foundation-heard",
+      "kind": "organization",
+      "name": "Gates Foundation",
+      "recording_form": "Gates Foundation",
+      "packet_form": "Gates Foundation",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard affiliation. The speaker says SIP rolled out for enterprise use across the Gates Foundation, and later says the Gates Foundation has a very wide scope. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation by an opened page. This is the affiliation the talk is about. Gates Foundation is a nonprofit, not a mega-company division of another parent, unless a source says otherwise. No opened page says otherwise. The speaker never names a team or division. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-gates-foundation-printed",
+      "kind": "organization",
+      "name": "Gates Foundation",
+      "recording_form": null,
+      "packet_form": "Gates Foundation",
+      "printed_url": "https://www.gatesfoundation.org/",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title, catalog organization cell, YouTube title, YouTube description, and packet featured organization. Packet official URL https://www.gatesfoundation.org/ and packet source URLs https://www.gatesfoundation.org/about and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles were not opened. The recording says the Gates Foundation. Heard Gates Foundation was not equated to this printed string by an opened page. Catalog cell Gates Foundation is not used as a resolved identity. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-neo4j-heard",
+      "kind": "organization",
+      "name": "Neo4j",
+      "recording_form": "Neo4j",
+      "packet_form": "Neo4j",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product and organization string. The recording says combining unstructured and structured data can be modeled with Neo4j. Heard Neo4j was kept separate from later heard Neoforj. Neo4j is a named graph store, not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-neoforj-heard",
+      "kind": "organization",
+      "name": "Neoforj",
+      "recording_form": "Neoforj",
+      "packet_form": "Neo4j",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard organization and product string. The recording says Neoforj has some off-the-shelf MCP servers, and that the team forked and modified them. Heard Neoforj was not equated to heard Neo4j or to printed Neo4j by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-linkedin-heard",
+      "kind": "organization",
+      "name": "LinkedIn",
+      "recording_form": "LinkedIn",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker closes by saying add me on LinkedIn. No LinkedIn URL is spoken. LinkedIn is a close, not the affiliation this talk is about. YouTube printed LinkedIn URL was not equated to this heard close by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-sip-heard",
+      "kind": "product",
+      "name": "SIP",
+      "recording_form": "SIP",
+      "packet_form": "SIP",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard internal platform name. The recording says strategic intelligence platform or SIP, and later what's ahead for SIP. Heard SIP was not equated to printed Strategic Intelligence Platform by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-strategic-intelligence-platform-heard",
+      "kind": "product",
+      "name": "strategic intelligence platform",
+      "recording_form": "strategic intelligence platform",
+      "packet_form": "Strategic Intelligence Platform",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard internal platform name. The recording says strategic intelligence platform or SIP. Heard strategic intelligence platform was not equated to printed Strategic Intelligence Platform by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-sip-printed",
+      "kind": "product",
+      "name": "SIP (Strategic Intelligence Platform)",
+      "recording_form": null,
+      "packet_form": "SIP (Strategic Intelligence Platform)",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed YouTube and packet product string. The YouTube timestamps and August packet print SIP and Strategic Intelligence Platform. The recording says strategic intelligence platform or SIP. Those strings were kept separate. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-clogged-code-heard",
+      "kind": "product",
+      "name": "clogged code",
+      "recording_form": "clogged code",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says you can build things very quickly with clogged code. Heard clogged code was not rewritten to Claude Code. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-clawed-heard",
+      "kind": "product",
+      "name": "clawed",
+      "recording_form": "clawed",
+      "packet_form": "Claude",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording asks whether the access point is clawed, and later says users are included already in clawed or chat GPT. Heard clawed was kept separate from heard Claude and from printed Claude. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-claude-heard",
+      "kind": "product",
+      "name": "Claude",
+      "recording_form": "Claude",
+      "packet_form": "Claude",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says when there is a new app from Claude. Heard Claude was kept separate from heard clawed and heard clawed chat. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-claude-printed",
+      "kind": "product",
+      "name": "Claude",
+      "recording_form": null,
+      "packet_form": "Claude",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed YouTube and packet product string. The YouTube description and August packet print Claude. The recording says clawed, Claude, and clawed chat. Those strings were kept separate. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-chat-gpt-heard",
+      "kind": "product",
+      "name": "chat GPT",
+      "recording_form": "chat GPT",
+      "packet_form": "ChatGPT",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording asks whether the access point is chat GPT, and later says users are included already in clawed or chat GPT. Heard chat GPT was not equated to printed ChatGPT. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-chatgpt-printed",
+      "kind": "product",
+      "name": "ChatGPT",
+      "recording_form": null,
+      "packet_form": "ChatGPT",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet product string. The August packet prints ChatGPT. The recording says chat GPT. Heard chat GPT was not equated to printed ChatGPT. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-clawed-chat-heard",
+      "kind": "product",
+      "name": "clawed chat",
+      "recording_form": "clawed chat",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says constrained workflow experiences can be offered through co-work or clawed chat. Heard clawed chat was not rewritten to Claude chat. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-co-work-heard",
+      "kind": "product",
+      "name": "co-work",
+      "recording_form": "co-work",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says constrained workflow experiences can be offered through co-work or clawed chat. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-mcp-apps-heard",
+      "kind": "product",
+      "name": "MCP apps",
+      "recording_form": "MCP apps",
+      "packet_form": "MCP apps",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says MCP apps can be the standard entry way for constrained workflow UIs. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-neo4j-heard",
+      "kind": "product",
+      "name": "Neo4j",
+      "recording_form": "Neo4j",
+      "packet_form": "Neo4j",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording says unstructured and structured data can be modeled with Neo4j. Heard Neo4j was kept separate from heard Neoforj. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-neoforj-mcp-servers-heard",
+      "kind": "product",
+      "name": "Neoforj MCP servers",
+      "recording_form": "Neoforj has some off-the-shelf MCP servers",
+      "packet_form": "Neo4j",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording says Neoforj has off-the-shelf MCP servers, and that the team forked and modified them. No repository path is named. Heard Neoforj was not rewritten to Neo4j. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-linkedin-heard",
+      "kind": "product",
+      "name": "LinkedIn",
+      "recording_form": "LinkedIn",
+      "packet_form": null,
+      "printed_url": "https://www.linkedin.com/in/mike-phipps-79339a38",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker closes on LinkedIn. No URL is spoken. The YouTube printed LinkedIn URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-mythos-heard",
+      "kind": "model",
+      "name": "Mythos",
+      "recording_form": "Mythos",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model string. The recording says when Mythos comes out or when there is a new app from Claude. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-clawed-heard",
+      "kind": "model",
+      "name": "clawed",
+      "recording_form": "clawed",
+      "packet_form": "Claude",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model or product string. The recording names clawed among possible user access points. Heard clawed was not equated to printed Claude. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-claude-heard",
+      "kind": "model",
+      "name": "Claude",
+      "recording_form": "Claude",
+      "packet_form": "Claude",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model or product string. The recording says a new app from Claude. Heard Claude was kept separate from heard clawed. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-chat-gpt-heard",
+      "kind": "model",
+      "name": "chat GPT",
+      "recording_form": "chat GPT",
+      "packet_form": "ChatGPT",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model or product string. The recording names chat GPT among possible user access points. Heard chat GPT was not equated to printed ChatGPT. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-mcp-heard",
+      "kind": "protocol",
+      "name": "MCP",
+      "recording_form": "MCP",
+      "packet_form": "MCP",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard protocol. The recording says one semantic layer is exposed through an MCP, that the platform is served through MCP, and that Neoforj MCP servers were forked. No protocol URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-sip-rollout-heard",
+      "kind": "case_study",
+      "name": "SIP enterprise rollout",
+      "recording_form": "strategic intelligence platform or SIP; this past month; Gates Foundation; about 4,000 people",
+      "packet_form": "SIP rolled out enterprise-wide across ~4,000 people",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal system. The speaker says SIP rolled out this past month in production for enterprise use across the Gates Foundation, about 4,000 people. No public customer deployment is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-2023-grant-snapshot-heard",
+      "kind": "case_study",
+      "name": "2023 grantmaking snapshot",
+      "recording_form": "2023; over 2,000 grants; 5 million plus; 100 plus countries; 4,000 employees; over 7 billion dollars",
+      "packet_form": "$7B annual disbursement, 2,000+ grants/year, 100+ countries",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal snapshot. The speaker uses a 2023 slide to show grant volume, countries, employees, and annual dispersement. Heard dispersement was not rewritten to disbursement. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-funding-hierarchy-heard",
+      "kind": "case_study",
+      "name": "Funding hierarchy additive DAG",
+      "recording_form": "additive DAG; five levels; funds to bow; portfolios; investments",
+      "packet_form": "additive DAG for funding (5 levels, funds→portfolios→investments→transactions)",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal data model. The speaker describes an additive DAG funding hierarchy, portfolios, investments, and funds to bow as the budget store. Heard funds to bow was kept. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-management-hierarchy-heard",
+      "kind": "case_study",
+      "name": "Investment management hierarchy",
+      "recording_form": "investment management; team level two; rollup manages m; contains; manage manages",
+      "packet_form": "management hierarchy with derived rollup_manages edges",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal data model. The speaker describes direct and indirect management and a derived rollup manages m edge. Heard rollup manages m was not rewritten to rollup_manages. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-people-hierarchy-heard",
+      "kind": "case_study",
+      "name": "People and org-chart hierarchy",
+      "recording_form": "people; org charts; owners; attendees; directors; HR source system",
+      "packet_form": "people—owners, attendees, directors, reporting structures—stitching across siloed HR",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal data model. The speaker describes people, org charts, and stitching HR records through common entities. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-document-ingestion-heard",
+      "kind": "case_study",
+      "name": "Meeting document ingestion",
+      "recording_form": "one different document source; meetings; semantic sections; full text indexes; Neo4j",
+      "packet_form": "unstructured documents chunked into semantic sections with full-text indexes",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal pipeline. The speaker says they have ingested one document source so far, and that meetings bring documents that are chunked and indexed. Heard Neo4j was kept. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-neoforj-mcp-fork-heard",
+      "kind": "case_study",
+      "name": "Forked Neoforj MCP servers",
+      "recording_form": "Neoforj; off-the-shelf MCP servers; forked; conversation ids; message numbers",
+      "packet_form": "Neo4j knowledge graph served to agents via MCP",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal modification. The speaker says the team forked and modified Neoforj off-the-shelf MCP servers, including schema updates and state such as conversation ids and message numbers. No repository is named. Heard Neoforj was not rewritten to Neo4j. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-retrieval-evals-heard",
+      "kind": "case_study",
+      "name": "Retrieval eval feedback loop",
+      "recording_form": "eval questions; complexity tiers; live graph; LLM as a judge; pass at one; stability",
+      "packet_form": "LLM-as-judge measures pass-at-one and stability",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal eval practice. The speaker describes data-owner eval questions, live graph comparison, LLM as a judge, pass at one, and stability, then a feedback loop into the data model. Heard pass at one was not rewritten to pass-at-one. No public benchmark is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-gates-sip-heard",
+      "kind": "case_study",
+      "name": "Heard Gates Foundation SIP knowledge graph",
+      "recording_form": "Gates Foundation; SIP; knowledge graph; MCP; Neo4j; Neoforj",
+      "packet_form": "Gates Foundation SIP; Neo4j knowledge graph served to Claude via MCP",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal system. The speaker describes SIP as a Gates Foundation knowledge graph served through MCP. No public customer deployment is named. Heard Neo4j, Neoforj, clawed, Claude, and chat GPT were not collapsed into printed Neo4j or Claude. Tavily returned HTTP 432."
+    }
+  ]
+}
