@@ -1,0 +1,216 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Ritvik Pandya JP Morgan Chase"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the identity query Ritvik Pandya JP Morgan Chase. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. Later committed-bundle URLs were not reused as opened pages. canonical_url is null on every entity. Heard strings were not equated to printed catalog or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper title, arXiv id, or spoken citation.",
+    "repository": "The recording names no GitHub owner, repository path, or unnamed repo. Packet TADBench and if-opentelemetry-tracegen URLs were not opened and were not named in the recording.",
+    "model": "The recording names no AI model."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-ritik-heard",
+      "kind": "person",
+      "name": "Ritik",
+      "recording_form": "Ritik",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard speaker name. The speaker says myself Ritik and that he leads the payments team in JP Morgan. No last name is spoken. Heard Ritik was not equated to the printed catalog or packet speaker string Ritvik Pandya by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-ritvik-pandya-printed",
+      "kind": "person",
+      "name": "Ritvik Pandya",
+      "recording_form": null,
+      "packet_form": "Ritvik Pandya",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and the August packet print Ritvik Pandya. The speaker says Ritik and does not say Ritvik or Pandya. No opened page attaches a person URL or equates the heard and printed strings. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-jp-morgan-heard",
+      "kind": "organization",
+      "name": "JP Morgan",
+      "recording_form": "JP Morgan",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard affiliation. The speaker says he leads the payments team in JP Morgan. Heard JP Morgan was not equated to printed JP Morgan Chase, to printed catalog cell JPMorgan Chase, or to packet J.P. Morgan Payments by an opened page. This is the affiliation the talk is about. The division this talk is about is the heard payments team. JPMorgan Chase is a mega-company. J.P. Morgan Payments is not automatically JPMorgan Chase. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-jp-morgan-chase-printed-title",
+      "kind": "organization",
+      "name": "JP Morgan Chase",
+      "recording_form": null,
+      "packet_form": "JP Morgan Chase",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title and packet string. The catalog title and the August packet print JP Morgan Chase. The recording says JP Morgan and never says JP Morgan Chase. Packet URLs were not opened. Heard JP Morgan was not equated to printed JP Morgan Chase. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-jpmorgan-chase-printed-cell",
+      "kind": "organization",
+      "name": "JPMorgan Chase",
+      "recording_form": null,
+      "packet_form": "JPMorgan Chase",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell and packet featured organization. Packet homepage https://www.jpmorganchase.com/ was not opened. The recording never says JPMorgan Chase. Heard JP Morgan was not equated to this printed cell by an opened page. JP Morgan, JP Morgan Chase, JPMorgan Chase, and J.P. Morgan Payments are not automatically the same string. JPMorgan Chase is a mega-company. Catalog cell JPMorgan Chase is not used as a resolved division. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-jp-morgan-payments-packet",
+      "kind": "organization",
+      "name": "J.P. Morgan Payments",
+      "recording_form": null,
+      "packet_form": "J.P. Morgan Payments",
+      "canonical_url": null,
+      "resolution": "Unresolved packet division string. Packet 03-organizations.md says J.P. Morgan Payments publishes a first-party developer portal and API platform. Packet URL https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal was not opened. The recording says payments team and payments, and never says J.P. Morgan Payments. J.P. Morgan Payments was not equated to heard JP Morgan or to printed JPMorgan Chase. J.P. Morgan Payments is not automatically JPMorgan Chase. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-payments-team-heard",
+      "kind": "organization",
+      "name": "payments team",
+      "recording_form": "payments team",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard division. The speaker says he leads the payments team in JP Morgan. Later he says payments and real-time payment processing. Heard payments team was not equated to packet J.P. Morgan Payments by an opened page. This is the division the talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-neo4j-heard",
+      "kind": "product",
+      "name": "Neo4j",
+      "recording_form": "Neo4j",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker names Neo4j among products used for persistence graphs and property graphs. Neo4j is a contrast example, not the affiliation this talk is about. Packet 01-summary does not print Neo4j. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-open-telemetry-heard",
+      "kind": "protocol",
+      "name": "open telemetry",
+      "recording_form": "open telemetry",
+      "packet_form": "OpenTelemetry",
+      "canonical_url": null,
+      "resolution": "Unresolved heard technology. The speaker says open telemetry and that star bench were used for the benchmark, and later that open telemetry will keep feeding the data. Heard open telemetry was not equated to packet OpenTelemetry or to later heard opal telemetry by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-opal-telemetry-heard",
+      "kind": "protocol",
+      "name": "opal telemetry",
+      "recording_form": "opal telemetry",
+      "packet_form": "OpenTelemetry",
+      "canonical_url": null,
+      "resolution": "Unresolved heard string. The speaker says data is asynchronously fed to opal telemetry. Heard opal telemetry was not equated to heard open telemetry or to packet OpenTelemetry by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-kafka-heard",
+      "kind": "product",
+      "name": "kafka",
+      "recording_form": "kafka",
+      "packet_form": "Kafka",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker says some kafka could be used after telemetry, with stream assessment on top. Heard kafka was not equated to packet Kafka by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-linkedin-heard",
+      "kind": "product",
+      "name": "LinkedIn",
+      "recording_form": "LinkedIn",
+      "packet_form": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker closes by saying here is my LinkedIn. No LinkedIn URL is spoken. LinkedIn is a close, not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-star-bench-heard",
+      "kind": "benchmark",
+      "name": "star bench",
+      "recording_form": "star bench",
+      "packet_form": "StarBench",
+      "canonical_url": null,
+      "resolution": "Unresolved heard benchmark string. The speaker says open telemetry and that star bench were used, with 7 days of millions of traces injected. Heard star bench was not equated to packet StarBench by an opened page. Packet TADBench URL was not opened and was not named in the recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-starbench-packet",
+      "kind": "benchmark",
+      "name": "StarBench",
+      "recording_form": null,
+      "packet_form": "StarBench",
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet benchmark string. The August packet prints StarBench. The recording says star bench. Heard star bench was not equated to printed StarBench. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-tadbench-packet",
+      "kind": "repository",
+      "name": "nkalgo/TADBench",
+      "recording_form": null,
+      "packet_form": "https://github.com/nkalgo/TADBench",
+      "canonical_url": null,
+      "resolution": "Unresolved packet repository lead. The August packet README lists https://github.com/nkalgo/TADBench as a likely repository. The recording names no repository. That URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-if-opentelemetry-tracegen-packet",
+      "kind": "repository",
+      "name": "ImmersiveFusion/if-opentelemetry-tracegen",
+      "recording_form": null,
+      "packet_form": "https://github.com/ImmersiveFusion/if-opentelemetry-tracegen",
+      "canonical_url": null,
+      "resolution": "Unresolved packet repository lead. The August packet README lists https://github.com/ImmersiveFusion/if-opentelemetry-tracegen as a likely repository. The recording names no repository and never says ImmersiveFusion. That URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-request-path-dag-heard",
+      "kind": "case_study",
+      "name": "API request-processing DAG example",
+      "recording_form": "edge layer; gateways; ingress layer; authentication authorization; orchestration layer; parallel systems; client notification",
+      "packet_form": "edge layer → gateways → ingress → auth/authz → orchestration → parallel systems → client notification",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker walks a request path from edge through gateways, ingress, authentication and authorization, orchestration, parallel systems, and client notification, and represents that processing as a DAG. No public customer deployment is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-fx-rate-node-heard",
+      "kind": "case_study",
+      "name": "Foreign transaction rate service localization example",
+      "recording_form": "foreign transaction rate service; FX rate system; FX system",
+      "packet_form": "slow FX rate node within a 700ms total request",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker says the foreign transaction rate service is taking more time than usual, and that the node split shows where the FX rate system was failing. A later example says overall request processing takes 700 milliseconds and that the graph can show which node suddenly takes more time. These are worked examples, not a named public customer. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-seven-day-trace-benchmark-heard",
+      "kind": "case_study",
+      "name": "Seven-day injected-trace benchmark",
+      "recording_form": "open telemetry; star bench; 7 days; millions of traces; inject the problem or anomaly; train before live",
+      "packet_form": "OpenTelemetry and StarBench with 7 days of millions of injected traces",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken benchmark run. The speaker says open telemetry and that star bench were used, millions of traces over 7 days were injected, then a problem or anomaly was injected, and the system was trained before live use. No repository or public dataset URL is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-payments-baselines-heard",
+      "kind": "case_study",
+      "name": "Real-time payment and wire payment baseline example",
+      "recording_form": "post for payments for real-time payment; post for wire payments",
+      "packet_form": "real-time payments vs. wire payments",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken operations example. The speaker rejects one baseline for all post requests and asks for a number that works for post for payments for real-time payment or post for wire payments. No public API name is given. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-payments-monitoring-heard",
+      "kind": "case_study",
+      "name": "Heard payments-team API monitoring system",
+      "recording_form": "payments team; payments; real-time payment processing; learn execution graphs",
+      "packet_form": "learned execution graphs for real-time API anomaly and drift detection",
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal system. The speaker leads the payments team in JP Morgan and describes learn execution graphs for anomaly and drift detection in request processing, with asynchronous telemetry so real-time payment processing is not delayed. No public product name or customer is spoken. Packet J.P. Morgan Payments was not equated to this heard system. Tavily returned HTTP 432."
+    }
+  ]
+}

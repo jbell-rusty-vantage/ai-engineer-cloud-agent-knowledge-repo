@@ -1,0 +1,162 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "run_id": "9426cbf1-4b17-47f0-a2ef-242a7fd653f4",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T00:42:32Z",
+  "question": "What do opened sources establish about the API and payments-platform claims in u1yaOeEX4e8: a heard payments team in JP Morgan watching API request processing, a request path through edge, gateways, ingress, authentication and authorization, orchestration, parallel systems, and client notification, and any public developer portal, SDK, repository, or API surface the talk depends on, keeping heard Ritik, JP Morgan, and payments team separate from printed Ritvik Pandya, JP Morgan Chase, JPMorgan Chase, and packet J.P. Morgan Payments unless a captured page equates them?",
+  "captures_path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/ai_platforms_developer_tooling/captures.json",
+  "scout_path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/ai_platforms_developer_tooling/scout.json",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_captures": false,
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_queried": false,
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "docs_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "mission_seeded": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "note": "no package was named and no docs locator was returned",
+  "reason": "Context7 was not called because no captured package exists. captures.json records packages_named [], package_named_by_capture false, captures [], capture_count 0, pages_captured false, fetched [], urls_fetched [], locators [], owner_repo null, scout_shortlist_empty true, and no_scout_url_existed true. The scout shortlist is empty because Tavily MCP tavily_search returned HTTP 432 on all 49 scout queries and no URL. The extractor fetched no URL, opened no packet URL, opened no guessed docs, and wrote no capture markdown. The captures directory is empty. No captured page named a package, library, or SDK. Question strings, scout queries including JP Morgan payments SDK and J.P. Morgan Payments SDK, packet developer-portal leads, heard organization names, and intake entity names were not treated as captured packages. Neo4j, open telemetry, opal telemetry, kafka, star bench, StarBench, TADBench, and if-opentelemetry-tracegen belong to other directions or packet leads and were not queried.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "tavily_http_status": 432,
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "JP Morgan payments SDK",
+      "where": "captures.json hunts.docs.queries_sent; scout.json query JP Morgan payments SDK",
+      "why": "Scout docs-hunt query. A scout query string is not a captured package. Heard JP Morgan was not equated to packet J.P. Morgan Payments. No SDK URL was returned. Not queried."
+    },
+    {
+      "name": "J.P. Morgan Payments SDK",
+      "where": "captures.json hunts.docs.queries_sent; scout.json query J.P. Morgan Payments SDK; intake/entities.json o-jp-morgan-payments-packet",
+      "why": "Packet J.P. Morgan Payments developer-surface hunt. Heard JP Morgan and heard payments team were not used. A scout query string is not a captured package. No SDK URL was returned. Not queried."
+    },
+    {
+      "name": "JPMorgan Chase payments SDK",
+      "where": "captures.json hunts.docs.queries_unsent; scout.json query JPMorgan Chase payments SDK",
+      "why": "Printed JPMorgan Chase SDK hunt. Not sent after repeated HTTP 432. Heard JP Morgan was not used. A scout query string is not a captured package. Not queried."
+    },
+    {
+      "name": "JP Morgan Chase payments SDK",
+      "where": "captures.json hunts.docs.queries_unsent; scout.json query JP Morgan Chase payments SDK",
+      "why": "Printed JP Morgan Chase SDK hunt. Not sent after repeated HTTP 432. Heard JP Morgan was not used. A scout query string is not a captured package. Not queried."
+    },
+    {
+      "name": "J.P. Morgan Payments developer portal",
+      "where": "captures.json hunts.docs.queries_sent; captures.json packet_leads_not_opened https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal; scout.json hunts.docs; intake/entities.json o-jp-morgan-payments-packet",
+      "why": "Packet developer-portal lead. The packet URL was not shortlisted and was not opened. Packet J.P. Morgan Payments was not equated to heard payments team or heard JP Morgan. A packet lead is not a captured package. Not queried."
+    },
+    {
+      "name": "Ritik",
+      "where": "captures.json name_separation.heard_ritik_not_equated_to_printed_ritvik_pandya; scout.json entity_ids p-ritik-heard; intake/entities.json p-ritik-heard",
+      "why": "Heard speaker string. Kept separate from printed Ritvik Pandya. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Ritvik Pandya",
+      "where": "captures.json name_separation.heard_ritik_not_equated_to_printed_ritvik_pandya; scout.json entity_ids p-ritvik-pandya-printed; intake/entities.json p-ritvik-pandya-printed",
+      "why": "Printed catalog and packet speaker string kept separate from heard Ritik. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "JP Morgan",
+      "where": "captures.json division_note; captures.json name_separation.heard_jp_morgan_not_equated_to_printed_jp_morgan_chase; scout.json entity_ids o-jp-morgan-heard; intake/entities.json o-jp-morgan-heard",
+      "why": "Heard affiliation string. Heard JP Morgan was not equated to printed JP Morgan Chase, printed JPMorgan Chase, or packet J.P. Morgan Payments. An organization name is not a captured package. Not queried."
+    },
+    {
+      "name": "JP Morgan Chase",
+      "where": "captures.json name_separation.heard_jp_morgan_not_equated_to_printed_jp_morgan_chase; scout.json entity_ids o-jp-morgan-chase-printed-title; intake/entities.json o-jp-morgan-chase-printed-title",
+      "why": "Printed catalog title and packet organization string kept separate from heard JP Morgan. A catalog spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "JPMorgan Chase",
+      "where": "captures.json name_separation.heard_jp_morgan_not_equated_to_printed_jpmorgan_chase_cell; scout.json entity_ids o-jpmorgan-chase-printed-cell; intake/entities.json o-jpmorgan-chase-printed-cell",
+      "why": "Printed catalog organization cell. JPMorgan Chase is a mega-company. Catalog cell JPMorgan Chase is not used as a resolved division. Heard JP Morgan was not equated to this printed cell. Not queried."
+    },
+    {
+      "name": "J.P. Morgan Payments",
+      "where": "captures.json name_separation.heard_jp_morgan_not_equated_to_packet_jp_morgan_payments; captures.json name_separation.heard_payments_team_not_equated_to_packet_jp_morgan_payments; scout.json entity_ids o-jp-morgan-payments-packet; intake/entities.json o-jp-morgan-payments-packet",
+      "why": "Packet division string. J.P. Morgan Payments is not automatically JPMorgan Chase. Heard payments team and heard JP Morgan were not equated to this packet string. A packet organization name is not a captured package. Not queried."
+    },
+    {
+      "name": "payments team",
+      "where": "captures.json division; scout.json entity_ids o-payments-team-heard; intake/entities.json o-payments-team-heard",
+      "why": "Heard division string. Heard payments team was not equated to packet J.P. Morgan Payments. A division name is not a captured package. Not queried."
+    },
+    {
+      "name": "learn execution graphs",
+      "where": "captures.json name_separation.heard_learn_execution_graphs_not_equated_to_printed_learned_execution_graphs; captures.json hunts.docs query learn execution graphs API; intake/entities.json c-payments-monitoring-heard",
+      "why": "Heard technique string. Heard learn execution graphs was not equated to printed Learned Execution Graphs. A technique name is not a captured package. Not queried."
+    },
+    {
+      "name": "Learned Execution Graphs",
+      "where": "captures.json name_separation.heard_learn_execution_graphs_not_equated_to_printed_learned_execution_graphs; captures.json hunts.demonstration printed-title query",
+      "why": "Printed catalog title string kept separate from heard learn execution graphs. A talk title is not a captured package. Not queried."
+    },
+    {
+      "name": "API request-processing DAG",
+      "where": "captures.json question; scout.json entity_ids c-request-path-dag-heard; intake/entities.json c-request-path-dag-heard",
+      "why": "Heard request-path claim. No capture named an API, SDK, or library for this DAG. Not queried."
+    },
+    {
+      "name": "https://www.jpmorganchase.com/, https://www.jpmorganchase.com/about, https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal, https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/, and https://www.youtube.com/watch?v=u1yaOeEX4e8",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Ritik JP Morgan GitHub, Ritvik Pandya GitHub, JP Morgan payments GitHub, J.P. Morgan Payments GitHub, JPMorgan Chase payments API GitHub, payments team JP Morgan GitHub, JP Morgan Chase GitHub, and JPMorgan Chase GitHub",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository path. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "Neo4j",
+      "where": "intake/entities.json pr-neo4j-heard; directions.json observability_reliability_llmops entity_ids",
+      "why": "Heard product from intake, assigned to observability_reliability_llmops. This direction's captures did not name Neo4j as a package. Not queried."
+    },
+    {
+      "name": "open telemetry, opal telemetry, and kafka",
+      "where": "intake/entities.json proto-open-telemetry-heard, proto-opal-telemetry-heard, pr-kafka-heard; directions.json tools_protocols_integrations entity_ids",
+      "why": "Heard protocol and product strings assigned to tools_protocols_integrations. Heard open telemetry was not equated to packet OpenTelemetry. Heard opal telemetry was not equated to heard open telemetry or packet OpenTelemetry. Heard kafka was not equated to packet Kafka. This direction's captures did not name them as packages. Not queried."
+    },
+    {
+      "name": "star bench, StarBench, nkalgo/TADBench, and ImmersiveFusion/if-opentelemetry-tracegen",
+      "where": "intake/entities.json b-star-bench-heard, b-starbench-packet, r-tadbench-packet, r-if-opentelemetry-tracegen-packet; captures.json other_direction_packet_leads_not_opened",
+      "why": "Benchmark and packet repository leads belonging to other directions. Packet TADBench and if-opentelemetry-tracegen URLs were not opened here. This direction's captures did not name them as packages. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "intake/entities.json"
+  ],
+  "division": "heard payments team",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "note_detail": "captures.json captures is empty, fetched is empty, packages_named is empty, package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened. No captured package was named, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No docs locator was returned. Heard Ritik, JP Morgan, and payments team remain separate from printed Ritvik Pandya, JP Morgan Chase, JPMorgan Chase, and packet J.P. Morgan Payments. Packet jpmorganchase.com, jpmorgan.com developer-portal, ai.engineer, frontiermodels.cc, and YouTube leads were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}
