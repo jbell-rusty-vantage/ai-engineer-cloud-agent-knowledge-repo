@@ -1,0 +1,140 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "run_id": "f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T03:41:42Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "Context7 was not called because no captured package exists. MCP quota was not checked. The HTTPS API was not called. The key was not printed.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no capture named a package, library, or SDK. This direction's captures.json records captures [], capture_count 0, pages_captured false, fetched [], urls_fetched [], locators [], owner_repo null, scout_shortlist [], scout_urls [], scout_shortlist_empty true, and insufficient including docs. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. The extractor fetched no URL, opened no packet URL, and wrote no capture markdown. The captures directory is absent. Intake entities.json absent_kinds.library says the recording names no library or package, and that packet PyPI URL https://pypi.org/project/activegraph/ is a lead and was not opened. Question strings, scout queries, packet leads, heard runtime spellings, printed catalog strings, and intake entity names were not treated as captured packages.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "tavily_http_status": 432,
+  "named_but_not_queried": [
+    {
+      "name": "active graph",
+      "where": "captures.json question; captures.json name_separation.heard_runtime_spellings_kept_separate; scout.json entity_ids pr-active-graph-heard; intake/entities.json pr-active-graph-heard",
+      "why": "Heard runtime spelling. Kept separate from heard ActiveGraph, ActoGraph, Auto graph, Actigraph, and printed Activegraph and Active Graph. No captured page named an active graph package, library, or SDK. Not queried."
+    },
+    {
+      "name": "ActiveGraph",
+      "where": "captures.json question; captures.json hunts.docs.queries_sent ActiveGraph SDK, ActiveGraph documentation, ActiveGraph package, and ActiveGraph developer; scout.json entity_ids pr-activegraph-heard; intake/entities.json pr-activegraph-heard",
+      "why": "Heard runtime spelling. Kept separate from other heard runtime spellings and from printed Activegraph. No captured page named an ActiveGraph package, library, or SDK. Not queried."
+    },
+    {
+      "name": "ActoGraph",
+      "where": "captures.json question; captures.json hunts.docs.queries_sent ActoGraph, ActoGraph docs, and ActoGraph SDK; scout.json entity_ids pr-actograph-heard; intake/entities.json pr-actograph-heard",
+      "why": "Heard runtime spelling. Kept separate from heard ActiveGraph and printed Activegraph. No captured page named an ActoGraph package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Auto graph",
+      "where": "captures.json question; captures.json hunts.docs.queries_sent Auto graph agent runtime and Auto graph docs; scout.json entity_ids pr-auto-graph-heard; intake/entities.json pr-auto-graph-heard",
+      "why": "Heard runtime spelling. Kept separate from heard ActiveGraph and printed Active Graph. No captured page named an Auto graph package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Actigraph",
+      "where": "captures.json question; captures.json hunts.docs.queries_sent Actigraph agent runtime and Actigraph docs; scout.json entity_ids pr-actigraph-heard; intake/entities.json pr-actigraph-heard",
+      "why": "Heard runtime spelling. Kept separate from heard ActiveGraph and printed Activegraph. No captured page named an Actigraph package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Activegraph",
+      "where": "captures.json question; captures.json name_separation.untapped_capital_not_equated_to_catalog_cell_activegraph; scout.json entity_ids o-activegraph-printed; intake/entities.json o-activegraph-printed",
+      "why": "Printed catalog cell string. Kept separate from heard runtime spellings and from Untapped Capital. No captured page named an Activegraph package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Active Graph",
+      "where": "captures.json question; captures.json hunts.docs.queries_sent Active Graph Agent Runtime BabyAGI 4 and Active Graph documentation; scout.json entity_ids pr-active-graph-printed; intake/entities.json pr-active-graph-printed",
+      "why": "Printed catalog title string. Kept separate from heard active graph. No captured page named an Active Graph package, library, or SDK. Not queried."
+    },
+    {
+      "name": "activegraph",
+      "where": "captures.json packet_leads_not_opened https://pypi.org/project/activegraph/; captures.json hunts.docs.queries_sent pypi activegraph; intake/entities.json absent_kinds.library",
+      "why": "Packet PyPI package lead. The packet URL was not shortlisted and was not opened. Intake records that the recording names no library or package. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "yoheinakajima/activegraph and yoheinakajima/activegraph-packs",
+      "where": "captures.json name_separation.heard_github_repo_not_equated_to_packet_repository_strings; captures.json packet_leads_not_opened; scout.json queries yoheinakajima/activegraph and yoheinakajima/activegraph-packs",
+      "why": "Packet repository leads. Heard GitHub repo stays unnamed. Those packet strings were not shortlisted and were not opened. A packet repository string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://docs.activegraph.ai/, https://activegraph.ai/, and https://pypi.org/project/activegraph/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "baby AGI and baby AGI wiki",
+      "where": "captures.json question; captures.json name_separation.heard_baby_agi_not_equated_to_printed_babyagi_4; scout.json entity_ids pr-baby-agi-heard and pr-baby-agi-wiki-heard; intake/entities.json pr-baby-agi-heard and pr-baby-agi-wiki-heard",
+      "why": "Heard product strings. Kept separate from printed BabyAGI 4 and packet BabyAGI. No captured page named a baby AGI package, library, or SDK. Not queried."
+    },
+    {
+      "name": "BabyAGI 4",
+      "where": "captures.json question; captures.json hunts.docs.queries_sent BabyAGI 4; scout.json entity_ids pr-babyagi-4-printed; intake/entities.json pr-babyagi-4-printed",
+      "why": "Printed catalog title string. Kept separate from heard baby AGI. No captured page named a BabyAGI 4 package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Yohei",
+      "where": "captures.json question; captures.json name_separation.heard_yohei_not_equated_to_printed_yohei_nakajima; scout.json entity_ids p-yohei-heard; intake/entities.json p-yohei-heard",
+      "why": "Heard speaker string. Kept separate from printed Yohei Nakajima. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Yohei Nakajima",
+      "where": "captures.json question; captures.json hunts.docs.queries_sent Yohei Nakajima Untapped Capital; scout.json entity_ids p-yohei-nakajima-printed; intake/entities.json p-yohei-nakajima-printed",
+      "why": "Printed catalog and packet speaker string. The recording never says Nakajima. Heard Yohei was not equated to this printed string. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "Untapped Capital",
+      "where": "captures.json division; captures.json name_separation.heard_untapped_capital_not_equated_to_printed_untapped_capital; scout.json entity_ids o-untapped-capital-heard and o-untapped-capital-printed; intake/entities.json o-untapped-capital-heard",
+      "why": "Heard and printed affiliation strings kept separate even though the spelling matches. Untapped Capital is not Activegraph unless a source says so. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GitHub repo",
+      "where": "captures.json name_separation.heard_github_repo_not_equated_to_packet_repository_strings; scout.json entity_ids r-github-repo-heard; captures.json owner_repo null; intake/entities.json r-github-repo-heard",
+      "why": "Heard repository mention. The speaker names no owner, path, commit, or URL. Heard GitHub repo was not equated to packet strings yoheinakajima/activegraph or yoheinakajima/activegraph-packs. A repository mention without a captured owner/repo is not a Context7 library. Not queried."
+    },
+    {
+      "name": "experimental open-source runtime and harness substrate",
+      "where": "captures.json question; scout.json question; captures.json hunts.demonstration.queries_sent active graph harness substrate",
+      "why": "Direction question strings for the spoken runtime presented as a substrate other harnesses can be built on. No captured page named this as an installable package, library, or SDK. Not queried."
+    },
+    {
+      "name": "no library or package",
+      "where": "intake/entities.json absent_kinds.library",
+      "why": "Intake records that the recording names no library or package, and that packet PyPI URL https://pypi.org/project/activegraph/ is a lead and was not opened. This direction's captures did not name a package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "intake/entities.json"
+  ],
+  "transcript_text_copied": false,
+  "mission_seeded": false,
+  "note": "captures.json captures is empty, urls_fetched is empty, locators is empty, capture_count is 0, and the scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard Yohei, Untapped Capital, baby AGI, active graph, ActiveGraph, ActoGraph, Auto graph, and Actigraph remain separate from printed Yohei Nakajima, Activegraph, Active Graph, BabyAGI 4, and catalog cell Activegraph. Packet docs.activegraph.ai, activegraph.ai, PyPI activegraph, and GitHub yoheinakajima/activegraph leads were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

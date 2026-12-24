@@ -1,0 +1,561 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Yohei Nakajima Active Graph Agent Runtime BabyAGI 4 AI Engineer",
+      "Yohei Nakajima Untapped Capital ActiveGraph"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "parent_probe_https_http_status": null,
+    "parent_probe_mcp_http_status": null,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. This intake queried Yohei Nakajima Active Graph Agent Runtime BabyAGI 4 AI Engineer and Yohei Nakajima Untapped Capital ActiveGraph. Both MCP tavily_search calls returned HTTP 432, a plan usage limit. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No URL was returned. No page was opened. Packet URLs were not opened. YouTube was not opened. Packet README YouTube URL is a printed lead and is not canonical. Later committed-bundle URLs were not reused as opened pages. canonical_url is null on every entity. Heard strings were not equated to printed catalog, YouTube, talk-page, or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "library": "The recording names no library or package. Packet PyPI URL https://pypi.org/project/activegraph/ is a lead and was not opened.",
+    "protocol": "The recording names no protocol. Shared-state communication, event emission, and pack attachment are spoken architecture, not a named protocol."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-yohei-heard",
+      "kind": "person",
+      "name": "Yohei",
+      "recording_form": "Yohei",
+      "packet_form": "Yohei Nakajima",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard speaker. The speaker says that's me, Yohei, VC by day, builder by night. The recording never says Nakajima. Heard Yohei was not equated to printed Yohei Nakajima by an opened page. No opened page attaches a person URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-yohei-nakajima-printed",
+      "kind": "person",
+      "name": "Yohei Nakajima",
+      "recording_form": null,
+      "packet_form": "Yohei Nakajima",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog and packet string. The catalog title and August packet print Yohei Nakajima. The recording says Yohei and never says Nakajima. Packet README GitHub owner string yoheinakajima is a packet lead and was not opened. No opened page attaches a person URL or equates heard Yohei to this printed string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-untapped-capital-heard",
+      "kind": "organization",
+      "name": "Untapped Capital",
+      "recording_form": "Untapped Capital",
+      "packet_form": "Untapped Capital",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard affiliation. The speaker says he has invested in agentic companies through his funds Untapped Capital and that he also has an agent fund. Heard Untapped Capital was not equated to printed catalog cell Activegraph. Untapped Capital is not Activegraph unless a source says so. No opened page says so. This is the spoken affiliation. The speaker never names a team or division inside Untapped Capital. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-untapped-capital-printed",
+      "kind": "organization",
+      "name": "Untapped Capital",
+      "recording_form": null,
+      "packet_form": "Untapped Capital",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title and packet affiliation. The catalog title and August packet print Untapped Capital. The recording says Untapped Capital. Heard Untapped Capital was not equated to this printed string by an opened page. Catalog cell Activegraph is not this affiliation. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-agent-fund-heard",
+      "kind": "organization",
+      "name": "agent fund",
+      "recording_form": "agent fund",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard fund string. The speaker says he also has an agent fund. No legal name is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-activegraph-printed",
+      "kind": "organization",
+      "name": "Activegraph",
+      "recording_form": null,
+      "packet_form": "Activegraph",
+      "printed_url": [
+        "https://docs.activegraph.ai/",
+        "https://activegraph.ai/"
+      ],
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell and packet featured organization. Packet official URLs https://docs.activegraph.ai/ and https://activegraph.ai/ and packet documentation URLs were not opened. The recording says active graph, ActiveGraph, ActoGraph, Auto graph, and Actigraph. Those heard strings were not equated to printed catalog cell Activegraph by an opened page. Catalog cell Activegraph is not used as a resolved identity. Untapped Capital is not Activegraph unless a source says so. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-replit-heard",
+      "kind": "organization",
+      "name": "Replit",
+      "recording_form": "Replit",
+      "packet_form": "Replit",
+      "printed_url": "https://replit.com/",
+      "canonical_url": null,
+      "resolution": "Unresolved heard organization and product string. The speaker says he asked Replit to build a coding agent on ActiveGraph. Heard Replit was kept separate from later heard replit. Replit is a named coding-agent builder in the talk, not the affiliation this talk is about. Packet Replit URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-replit-lower-heard",
+      "kind": "organization",
+      "name": "replit",
+      "recording_form": "replit",
+      "packet_form": "Replit",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard organization and product string. The speaker says he used no cloud code and replit on the Kaggle passes. Heard replit was not equated to heard Replit or to printed Replit by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-kaggle-heard",
+      "kind": "organization",
+      "name": "Kaggle",
+      "recording_form": "Kaggle",
+      "packet_form": "Kaggle",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard organization. The speaker says he saw a Pokémon trading card competition on Kaggle. Kaggle is the competition host named in the talk, not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-github-heard",
+      "kind": "organization",
+      "name": "GitHub",
+      "recording_form": "GitHub",
+      "packet_form": "Github",
+      "printed_url": [
+        "https://github.com/yoheinakajima/activegraph",
+        "https://github.com/yoheinakajima/activegraph-packs"
+      ],
+      "canonical_url": null,
+      "resolution": "Unresolved heard organization and product. The speaker says everything he has shared has a blog and a GitHub repo. No owner or repository path is spoken. Packet GitHub URLs were not opened. A GitHub mention is not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-kafka-heard",
+      "kind": "organization",
+      "name": "Kafka",
+      "recording_form": "Kafka",
+      "packet_form": "Kafka",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product and organization string. The speaker says the architecture is inspired by blackboard architecture and more recently Kafka. Kafka is a named shared-state comparison, not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-active-graph-heard",
+      "kind": "product",
+      "name": "active graph",
+      "recording_form": "active graph",
+      "packet_form": "ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The speaker opens by saying he is here to talk about active graph, and later asks people to look up active graph. Heard active graph was kept separate from heard ActiveGraph, ActoGraph, Auto graph, and Actigraph, and from printed ActiveGraph and catalog cell Activegraph. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-activegraph-heard",
+      "kind": "product",
+      "name": "ActiveGraph",
+      "recording_form": "ActiveGraph",
+      "packet_form": "ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says ActiveGraph is an event-sourced graph runtime for building auditable agents, and later says LLMs do not talk to each other in ActiveGraph. Heard ActiveGraph was kept separate from other heard runtime spellings. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-actograph-heard",
+      "kind": "product",
+      "name": "ActoGraph",
+      "recording_form": "ActoGraph",
+      "packet_form": "ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says a harness is built on ActoGraph, and that the speaker would never write code himself with ActoGraph. Heard ActoGraph was not equated to heard ActiveGraph or printed ActiveGraph by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-auto-graph-heard",
+      "kind": "product",
+      "name": "Auto graph",
+      "recording_form": "Auto graph",
+      "packet_form": "ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says a React agent on Auto graph, and that any harness can be built on Auto graph. Heard Auto graph was not equated to heard ActiveGraph or printed ActiveGraph by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-actigraph-heard",
+      "kind": "product",
+      "name": "Actigraph",
+      "recording_form": "Actigraph",
+      "packet_form": "ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says the Kaggle agent, probably because the speaker thinks he is using Actigraph, runs simulated games, and later says when building with Actigraph it tracks what did not work. Heard Actigraph was not equated to heard ActiveGraph or printed ActiveGraph by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-active-graph-printed",
+      "kind": "product",
+      "name": "Active Graph",
+      "recording_form": null,
+      "packet_form": "ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title product string. The catalog title prints Active Graph Agent Runtime. The recording says active graph, ActiveGraph, ActoGraph, Auto graph, and Actigraph. Those strings were kept separate. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-baby-agi-heard",
+      "kind": "product",
+      "name": "baby AGI",
+      "recording_form": "baby AGI",
+      "packet_form": "BabyAGI",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The speaker says he did baby AGI back in March of 2023 and nine iterations of baby AGI. Heard baby AGI was not equated to printed BabyAGI or printed BabyAGI 4. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-babyagi-4-printed",
+      "kind": "product",
+      "name": "BabyAGI 4",
+      "recording_form": null,
+      "packet_form": "BabyAGI",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title string. The catalog title prints BabyAGI 4. The recording says baby AGI and never says BabyAGI 4. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-baby-agi-wiki-heard",
+      "kind": "product",
+      "name": "baby AGI wiki",
+      "recording_form": "baby AGI wiki",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The speaker says earlier experiments are on baby AGI wiki. No URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-instagraph-heard",
+      "kind": "product",
+      "name": "Instagraph",
+      "recording_form": "Instagraph",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard earlier project. The speaker says earlier he did one called Instagraph and Mindgraph. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-mindgraph-heard",
+      "kind": "product",
+      "name": "Mindgraph",
+      "recording_form": "Mindgraph",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard earlier project. The speaker names Mindgraph with Instagraph as pre-graph rag rag work. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-activegraph-packs-heard",
+      "kind": "product",
+      "name": "ActiveGraph packs",
+      "recording_form": "ActiveGraph packs",
+      "packet_form": "packs",
+      "printed_url": "https://github.com/yoheinakajima/activegraph-packs",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker names ActiveGraph packs as a core pack, a tool pack, a secret pack, a memory pack, an identity pack, a communication pack, and a chat pack. Packet GitHub packs URL was not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-active-graph-lab-heard",
+      "kind": "product",
+      "name": "active graph lab",
+      "recording_form": "active graph lab",
+      "packet_form": "ActiveGraph Lab",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The speaker says he built lab active graph lab, and later says active graph lab and ActiveGraph lab. Heard active graph lab was not equated to printed ActiveGraph Lab by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-actigraph-db-heard",
+      "kind": "product",
+      "name": "Actigraph DB",
+      "recording_form": "Actigraph DB",
+      "packet_form": "ActiveGraph DB",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The speaker says debugging shifted from session logs to Actigraph DB. Heard Actigraph DB was not rewritten to ActiveGraph DB. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-regimes-heard",
+      "kind": "product",
+      "name": "Regimes",
+      "recording_form": "Regimes",
+      "packet_form": "Regimes",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard project name. The speaker says he did a project called Regimes, and that it was in paper number two. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-regime-de-scene-heard",
+      "kind": "product",
+      "name": "Regime de Scene",
+      "recording_form": "Regime de Scene",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard string. The speaker says Claude Code called it Regime de Scene. Heard Regime de Scene was kept separate from heard Regimes. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-replit-heard",
+      "kind": "product",
+      "name": "Replit",
+      "recording_form": "Replit",
+      "packet_form": "Replit",
+      "printed_url": "https://replit.com/",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker asked Replit to build a coding agent on ActiveGraph. Packet Replit URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-langsmith-heard",
+      "kind": "product",
+      "name": "LangSmith",
+      "recording_form": "LangSmith",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker says an event log graph can also be done with things like LangSmith. LangSmith is a comparison, not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-open-claw-heard",
+      "kind": "product",
+      "name": "open claw",
+      "recording_form": "open claw",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The speaker asks how to get closer to an open claw or Hermes. Heard open claw was not rewritten to OpenClaw. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-hermes-heard",
+      "kind": "product",
+      "name": "Hermes",
+      "recording_form": "Hermes",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The speaker names Hermes with open claw as a comparison target. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-claude-code-heard",
+      "kind": "product",
+      "name": "Claude Code",
+      "recording_form": "Claude Code",
+      "packet_form": "Claude Code",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says Claude Code called the Regimes project Regime de Scene. Heard Claude Code was kept separate from later heard cloud code. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-cloud-code-heard",
+      "kind": "product",
+      "name": "cloud code",
+      "recording_form": "cloud code",
+      "packet_form": "Claude Code",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The speaker says he used no cloud code and replit on the Kaggle passes. Heard cloud code was not rewritten to Claude Code. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-kaggle-heard",
+      "kind": "product",
+      "name": "Kaggle",
+      "recording_form": "Kaggle",
+      "packet_form": "Kaggle",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker names a Pokémon trading card competition on Kaggle. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-github-heard",
+      "kind": "product",
+      "name": "GitHub",
+      "recording_form": "GitHub",
+      "packet_form": "Github",
+      "printed_url": [
+        "https://github.com/yoheinakajima/activegraph",
+        "https://github.com/yoheinakajima/activegraph-packs"
+      ],
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker says everything shared has a blog and a GitHub repo. No repository path is spoken. Packet GitHub URLs were not opened. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-kafka-heard",
+      "kind": "product",
+      "name": "Kafka",
+      "recording_form": "Kafka",
+      "packet_form": "Kafka",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speaker names Kafka as a more recent shared-state comparison. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-pox-heard",
+      "kind": "product",
+      "name": "Pox",
+      "recording_form": "Pox",
+      "packet_form": "packs",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard string. The speaker says Pox can be loaded easily from other repos. Heard Pox was not rewritten to packs. Tavily returned HTTP 432."
+    },
+    {
+      "id": "r-github-repo-heard",
+      "kind": "repository",
+      "name": "unnamed GitHub repo",
+      "recording_form": "everything I've shared has a blog, a GitHub repo",
+      "packet_form": "yoheinakajima/activegraph",
+      "printed_url": [
+        "https://github.com/yoheinakajima/activegraph",
+        "https://github.com/yoheinakajima/activegraph-packs"
+      ],
+      "canonical_url": null,
+      "resolution": "Unresolved spoken repository mention. The speaker says everything he has shared has a blog and a GitHub repo, and that the lab reads those repos. No owner, repository name, or path is spoken. Packet repository URLs were not opened and are not canonical. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-log-is-the-agent-heard",
+      "kind": "paper",
+      "name": "the log is the agent",
+      "recording_form": "first archive paper called the log is the agent",
+      "packet_form": "The log is the agent",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard paper title. The speaker says he has a paper that was his first archive paper called the log is the agent. Heard archive paper was not equated to arXiv. No arXiv id is spoken. Packet technologies list The log is the agent as a technology label, not as a settled paper identity. Tavily returned HTTP 432."
+    },
+    {
+      "id": "paper-number-two-heard",
+      "kind": "paper",
+      "name": "paper number two",
+      "recording_form": "paper number two",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard paper mention. The speaker says the Regimes project was in paper number two. No title or arXiv id is spoken for that paper. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-llm-heard",
+      "kind": "model",
+      "name": "LLM",
+      "recording_form": "LLM",
+      "packet_form": "LLM",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model class. The speaker contrasts building agents around the LLM with building around the log, and says behaviors can include LLMs. No named foundation model id is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-long-mem-eval-heard",
+      "kind": "benchmark",
+      "name": "long mem eval",
+      "recording_form": "long mem eval",
+      "packet_form": "LongMemEval",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard benchmark string. The speaker says he ran the log-as-memory experiment and the Regimes loop on long mem eval, and that a run has like 500 questions. Heard long mem eval was not equated to printed LongMemEval by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "b-longmemeval-printed",
+      "kind": "benchmark",
+      "name": "LongMemEval",
+      "recording_form": null,
+      "packet_form": "LongMemEval",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed packet benchmark string. The August packet prints LongMemEval. The recording says long mem eval. Those strings were kept separate. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-baby-agi-heard",
+      "kind": "case_study",
+      "name": "baby AGI March 2023",
+      "recording_form": "baby AGI; March of 2023; nine iterations; baby AGI wiki",
+      "packet_form": "BabyAGI was first released in March 2023",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken earlier project. The speaker says baby AGI in March of 2023 went wild, did not work at all, and was followed by nine iterations. Heard baby AGI was not rewritten to BabyAGI. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-react-agent-heard",
+      "kind": "case_study",
+      "name": "React agent on Auto graph",
+      "recording_form": "React agent on Auto graph; goal created; thought created; reason function",
+      "packet_form": "ReAct agent rebuilt on ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker shows a React agent on Auto graph. Heard React agent and Auto graph were not rewritten to ReAct or ActiveGraph. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-log-as-memory-heard",
+      "kind": "case_study",
+      "name": "log as memory on long mem eval",
+      "recording_form": "log itself as memory; long mem eval; like 500 questions; API key like 350; question number 353",
+      "packet_form": "LongMemEval; question 350; resumed at 353",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken experiment. The speaker used the structured log as memory on long mem eval, with no semantic ingestion, fact extraction, or entity extraction, and reports an API-key rollback. Heard long mem eval was kept. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-replit-coding-agent-heard",
+      "kind": "case_study",
+      "name": "Replit coding agent on ActiveGraph",
+      "recording_form": "asked Replit to build a coding agent on top of ActiveGraph; event log graph",
+      "packet_form": "Coding agent built by Replit on ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker asked Replit to build a coding agent on ActiveGraph and says it came with an event log graph. No repository is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-deep-research-agent-heard",
+      "kind": "case_study",
+      "name": "deep research agent on ActiveGraph",
+      "recording_form": "deep research agent on ActiveGraph; event log; evidence; contradict",
+      "packet_form": "Deep research agent built on ActiveGraph",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The speaker asked for a deep research agent on ActiveGraph and says it came with an event log and a graph of evidence and contradictions. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-regimes-heard",
+      "kind": "case_study",
+      "name": "Regimes self-improvement loop",
+      "recording_form": "Regimes; paper number two; about 20 questions; 50 questions; eight or 13 times; four or five patches; long mem eval",
+      "packet_form": "Regimes; 8-13 times; 4-5 patches; LongMemEval",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken experiment. The speaker describes Regimes as controlled self-modification on long mem eval, with a fork, proposed patch, static gate check, sandbox gate check, and accuracy check. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-active-graph-lab-heard",
+      "kind": "case_study",
+      "name": "active graph lab",
+      "recording_form": "lab active graph lab; blog posts; GitHub repo; error in its own code; PR; packs modular between repos",
+      "packet_form": "ActiveGraph Lab",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal system. The speaker built active graph lab to read blog posts and GitHub repos, run experiments, and write blog posts. He says it found an error in its own code, wrote a PR, and he merged it. Heard active graph lab was not rewritten to ActiveGraph Lab. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-pokemon-kaggle-heard",
+      "kind": "case_study",
+      "name": "Pokémon trading card Kaggle competition",
+      "recording_form": "Pokémon trading card; Kaggle; about 80 passes; 200 simulated games; three reference agents; Wilson score above 90 something; about 20 to 30 accepted; like 27%",
+      "packet_form": "Pokemon card Kaggle competition; ~80 experimental passes; ~20-30 accepted; ~27%",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken testbed. The speaker used a Pokémon trading card Kaggle competition as a gated experiment bed for Actigraph. Heard Pokémon trading card was not rewritten to Pokemon card. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-packs-heard",
+      "kind": "case_study",
+      "name": "ActiveGraph packs assembly",
+      "recording_form": "ActiveGraph packs; core; tool; secret; memory; identity; communication; chat",
+      "packet_form": "modular packs (core, tool, secret, memory, identity, communication, chat)",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken assembly pattern. The speaker names ActiveGraph packs and says packs attach together to create an agent. Tavily returned HTTP 432."
+    }
+  ]
+}

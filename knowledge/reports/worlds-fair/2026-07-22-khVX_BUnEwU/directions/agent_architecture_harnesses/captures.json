@@ -1,0 +1,311 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "run_id": "f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5",
+  "category_code": "agent_architecture_harnesses",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T03:41:01Z",
+  "question": "What do opened sources establish about the agent-architecture claims in khVX_BUnEwU: a runtime rather than a harness, behaviors that react to graph changes, policies, packs, LLMs communicating only through shared state, a React agent on Auto graph, and any repository, paper, or demonstration the talk depends on, keeping heard React agent, ActoGraph, Auto graph, open claw, Hermes, and Pox separate from printed ReAct, ActiveGraph, OpenClaw, and packs unless a captured page equates them? Record strategy, framework, and tools for this runtime, and name the division.",
+  "entity_ids": [
+    "pr-activegraph-heard",
+    "pr-actograph-heard",
+    "pr-auto-graph-heard",
+    "pr-activegraph-packs-heard",
+    "pr-open-claw-heard",
+    "pr-hermes-heard",
+    "pr-pox-heard",
+    "c-react-agent-heard",
+    "c-packs-heard",
+    "c-replit-coding-agent-heard",
+    "c-deep-research-agent-heard",
+    "paper-log-is-the-agent-heard"
+  ],
+  "scout_path": "artifacts/runs/f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5/directions/agent_architecture_harnesses/scout.json",
+  "scout_sha256": "3473a167cbeb86b7968f56ef4dd2396af0fc3b62fba1ea772164a6e1dc070e81",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on 43 direction calls covering 42 unique queries. This scout did not call HTTPS. tvly was not on PATH according to the scout. No URL was invented. Packet leads were not fetched. YouTube printed URLs were not fetched.",
+  "scout_http_status": 432,
+  "tavily_http_status": 432,
+  "scout_query_count": 42,
+  "scout_mcp_attempt_count": 43,
+  "scout_https_query_count": 0,
+  "url_returned": false,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_scrape_called": false,
+  "firecrawl_search_called": false,
+  "firecrawl_map_called": false,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "new_urls_searched": false,
+  "new_urls_beyond_shortlist": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_opened": false,
+  "youtube_fetched": false,
+  "talk_page_opened": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp_connected": false,
+  "guessed_papers_opened": false,
+  "pdf_committed": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "tag": null,
+  "fetched": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "capture_count": 4,
+  "page_captured": false,
+  "page_opened": false,
+  "page_fetched": false,
+  "packages_named": [],
+  "package_named_by_capture": false,
+  "transcript_text_copied": false,
+  "transcript_read": false,
+  "youtube_auto_caption_used_as_storage_transcript": false,
+  "company": "Untapped Capital",
+  "division": "Untapped Capital",
+  "printed_activegraph_cell": "Activegraph",
+  "division_note": "Heard affiliation is Untapped Capital. Intake records that the speaker says he invested in agentic companies through Untapped Capital and that he also has an agent fund. The speaker never names a team or division inside Untapped Capital. Untapped Capital is a venture fund the speaker names, not a mega-company division of another parent, unless a source says otherwise. No scout URL was available, so no captured page said otherwise. Catalog cell Activegraph is a printed string and is not used as a resolved division. Untapped Capital is not Activegraph unless a source says so. Heard ActiveGraph, ActoGraph, and Auto graph are runtime strings, not the spoken employer. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft.",
+  "name_separation": {
+    "heard_react_agent_not_equated_to_printed_react": "Heard React agent was searched as the recording string. Printed ReAct was searched as a separate packet string. No scout URL was available. Heard React agent was not equated to printed ReAct. No captured page equates them because no page was opened.",
+    "heard_actograph_not_equated_to_heard_or_printed_activegraph": "Heard ActoGraph was searched as the recording string. Heard ActiveGraph and printed ActiveGraph were searched as separate strings. Catalog cell Activegraph was searched separately. No scout URL was available. Heard ActoGraph was not equated to heard ActiveGraph, printed ActiveGraph, or catalog cell Activegraph. No captured page equates them because no page was opened.",
+    "heard_auto_graph_not_equated_to_heard_or_printed_activegraph": "Heard Auto graph was searched as the recording string. No scout URL was available. Heard Auto graph was not equated to heard ActiveGraph, printed ActiveGraph, or catalog cell Activegraph. No captured page equates them because no page was opened.",
+    "heard_open_claw_not_equated_to_printed_openclaw": "Heard open claw was searched as the recording string. Printed OpenClaw was searched as a separate string. No scout URL was available. Heard open claw was not equated to printed OpenClaw. No captured page equates them because no page was opened.",
+    "heard_hermes_kept_separate": "Heard Hermes was searched as the recording string. No scout URL was available. Heard Hermes was not equated to printed OpenClaw or to ActiveGraph. No captured page equates them because no page was opened.",
+    "heard_pox_not_equated_to_printed_or_heard_packs": "Heard Pox was searched as the recording string. Heard ActiveGraph packs and printed packs were searched separately. No scout URL was available. Heard Pox was not rewritten to packs. No captured page equates them because no page was opened.",
+    "untapped_capital_not_equated_to_catalog_cell_activegraph": "Heard Untapped Capital was searched as the spoken affiliation. Catalog cell Activegraph was searched as a printed string. No scout URL was available. Untapped Capital was not equated to Activegraph. No captured page equates them because no page was opened.",
+    "packet_urls_not_evidence": "Packet URLs, including docs.activegraph.ai, activegraph.ai, GitHub yoheinakajima/activegraph, GitHub yoheinakajima/activegraph-packs, PyPI activegraph, Replit Active-Graph-Packs, and the YouTube watch URL, were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. scout.json was the extractor input for recording why the shortlist is empty."
+  },
+  "note": "No scout URL was available. The scout shortlist is empty after Tavily HTTP 432. This extractor fetched no URL, did not call Firecrawl, did not open packet URLs, did not open YouTube printed URLs, and did not search. Strategy, framework, and tools stay separate insufficient notes. None was filled from memory or from the August packet. No framework was invented. Heard React agent, ActoGraph, Auto graph, open claw, Hermes, and Pox were not equated to printed ReAct, ActiveGraph, OpenClaw, or packs. Untapped Capital was not equated to catalog cell Activegraph. Packet URLs including https://docs.activegraph.ai/, https://activegraph.ai/, https://github.com/yoheinakajima/activegraph, https://github.com/yoheinakajima/activegraph-packs, https://pypi.org/project/activegraph/, https://replit.com/@YoheiNakajima/Active-Graph-Packs, and https://www.youtube.com/watch?v=khVX_BUnEwU were not opened. No arXiv abs URL was invented. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written. No package was named by a capture.",
+  "packet_leads_not_opened": [
+    "https://docs.activegraph.ai/",
+    "https://docs.activegraph.ai/quickstart/",
+    "https://docs.activegraph.ai/concepts/graph/",
+    "https://docs.activegraph.ai/reference/api/",
+    "https://activegraph.ai/",
+    "https://github.com/yoheinakajima/activegraph",
+    "https://github.com/yoheinakajima/activegraph-packs",
+    "https://pypi.org/project/activegraph/",
+    "https://replit.com/",
+    "https://replit.com/@YoheiNakajima/Active-Graph-Packs",
+    "https://img.shields.io/pypi/v/activegraph",
+    "https://www.youtube.com/watch?v=khVX_BUnEwU"
+  ],
+  "already_captured_not_tavily": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "ActiveGraph GitHub repository",
+      "related_queries": [
+        "ActiveGraph packs GitHub",
+        "ActoGraph GitHub repository",
+        "Auto graph GitHub repository",
+        "Pox GitHub repository",
+        "open claw GitHub repository",
+        "Hermes agent GitHub repository",
+        "the log is the agent GitHub"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_sha": null,
+      "tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; query ActiveGraph GitHub repository; follow-up queries ActiveGraph packs GitHub, ActoGraph GitHub repository, Auto graph GitHub repository, Pox GitHub repository, open claw GitHub repository, Hermes agent GitHub repository, and the log is the agent GitHub; MCP tavily_search HTTP 432; urls []; shortlist empty; no scout URL was available. Intake records that the recording names no GitHub owner or repository path. Packet GitHub URLs were not opened.",
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. No GitHub URL was shortlisted. No README or example path was captured. No owner/repo was invented."
+    },
+    "paper": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "the log is the agent arxiv",
+      "related_queries": [
+        "the log is the agent arxiv",
+        "ActiveGraph arxiv",
+        "ActiveGraph packs arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "pdf_url": null,
+      "code_repository": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; query the log is the agent arxiv; follow-up queries the log is the agent arxiv without a domain filter, ActiveGraph arxiv, and ActiveGraph packs arxiv; MCP tavily_search HTTP 432; arxiv_abs_url null; no scout URL was available. No arXiv MCP tool is connected. No abstract page was fetched. No PDF was saved. Intake records heard first archive paper called the log is the agent and no spoken arXiv id. Heard archive paper was not equated to arXiv.",
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. No arXiv abs URL was invented from memory."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "ActiveGraph case study",
+      "related_queries": [
+        "Replit coding agent ActiveGraph case study"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; query ActiveGraph case study; follow-up query Replit coding agent ActiveGraph case study; MCP tavily_search HTTP 432; urls []; no scout URL was available. Packet case-study URLs were not opened.",
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. No named deployment, customer, or internal-system page was opened. Intake records spoken Replit coding-agent and deep research agent demonstrations and no named public customer deployment."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "opened": false,
+      "query": "React agent on Auto graph demonstration",
+      "related_queries": [
+        "React agent on Auto graph",
+        "Replit coding agent on ActiveGraph",
+        "deep research agent on ActiveGraph evidence contradictions",
+        "khVX_BUnEwU",
+        "Active Graph Agent Runtime BabyAGI 4 Yohei Nakajima"
+      ],
+      "http_status": 432,
+      "tavily_urls": [],
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; query React agent on Auto graph demonstration; follow-up queries React agent on Auto graph, Replit coding agent on ActiveGraph, deep research agent on ActiveGraph evidence contradictions, khVX_BUnEwU, and Active Graph Agent Runtime BabyAGI 4 Yohei Nakajima; MCP tavily_search HTTP 432; urls []; the YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added. Heard React agent and Auto graph were not rewritten to ReAct or ActiveGraph.",
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. No demonstration page was captured."
+    }
+  },
+  "orchestration": {
+    "required": true,
+    "required_reason": "The direction is agent_architecture_harnesses. The talk describes a runtime rather than a harness, behaviors that react to graph changes, policies, packs, LLMs communicating only through shared state, and a React agent on Auto graph. Strategy, framework, and tools were hunted. The spoken affiliation is heard Untapped Capital. Catalog cell Activegraph is a printed string. Untapped Capital is not Activegraph unless a source says so.",
+    "company": "Untapped Capital",
+    "division": "Untapped Capital",
+    "printed_activegraph_not_spoken_as_resolved": "Activegraph catalog cell",
+    "heard_runtime_strings_not_equated": [
+      "ActiveGraph",
+      "ActoGraph",
+      "Auto graph"
+    ],
+    "division_note": "Heard Untapped Capital is the affiliation this talk is about. The speaker never names a team or division inside Untapped Capital. Untapped Capital is a venture fund the speaker names, not a division of another parent, unless a source says otherwise. Catalog cell Activegraph stays a printed string. Untapped Capital is not Activegraph. No scout URL was available for strategy, framework, or tools. Strategy, framework, and tools remain insufficient because no URL was returned. None was filled from memory or from the August packet.",
+    "strategy": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "Untapped Capital agent orchestration strategy",
+      "related_queries": [
+        "ActiveGraph agent architecture strategy"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "sha256": "43cda611e38e3867f41d6d232ebd52b4a74fa19a5f445d5a33f57b0bbded2e86",
+      "locator": "scout.json orchestration.strategy; query Untapped Capital agent orchestration strategy; follow-up query ActiveGraph agent architecture strategy; MCP tavily_search HTTP 432; urls []; no scout URL was available. Strategy remains insufficient because no URL was returned. Separate note captures/strategy.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. The strategy piece was not filled from memory. Strategy remains insufficient because no URL was returned."
+    },
+    "framework": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "ActiveGraph framework behaviors policies packs",
+      "related_queries": [
+        "Untapped Capital agent framework"
+      ],
+      "http_status": 432,
+      "named_framework": null,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/framework.md",
+      "sha256": "b3eefb11e9634b4df8bdb40794285d5eec1d134e6bc9b9a0f6108d7b91eb85d8",
+      "locator": "scout.json orchestration.framework; query ActiveGraph framework behaviors policies packs; follow-up query Untapped Capital agent framework; MCP tavily_search HTTP 432; named_framework null; urls []; no scout URL was available. Framework remains insufficient because no URL was returned. No framework was invented. Separate note captures/framework.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. No named public framework was returned. No framework name was filled from memory. Framework remains insufficient because no URL was returned."
+    },
+    "tools": {
+      "status": "insufficient",
+      "opened_scout_url": false,
+      "captured": false,
+      "query": "ActiveGraph tools packs",
+      "related_queries": [
+        "Untapped Capital agent tools"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "capture": "directions/agent_architecture_harnesses/captures/tools.md",
+      "sha256": "0679e55dc80c608f38df3db0a27dbe11521b00ffc1b4e3110626cefc619da1f9",
+      "locator": "scout.json orchestration.tools; query ActiveGraph tools packs; follow-up query Untapped Capital agent tools; MCP tavily_search HTTP 432; urls []; no scout URL was available. Tools remain insufficient because no URL was returned. Heard Pox was not rewritten to packs. Separate note captures/tools.md.",
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Packet PyPI and GitHub URLs were not opened. Heard Pox was not rewritten to packs. The tools piece was not filled from memory. Tools remain insufficient because no URL was returned."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "agent_orchestration": "Strategy, framework, and tools remain insufficient because no URL was returned. No missing orchestration piece was invented.",
+    "packet_urls": "Packet docs.activegraph.ai, activegraph.ai, GitHub yoheinakajima/activegraph, GitHub yoheinakajima/activegraph-packs, PyPI activegraph, Replit, Shields, and YouTube URLs were not on the shortlist. They were not fetched."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_called_by_this_scout": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "query_count": 42,
+    "mcp_query_count": 43,
+    "https_query_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false
+  },
+  "captures": [
+    {
+      "path": "directions/agent_architecture_harnesses/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "9efcc3eafbb0ca224b38d6341db696ac288cc7869a2e5afc0662dded612b0c58",
+      "locator": "scout.json shortlist is empty; every query urls_returned is empty; HTTP 432"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/strategy.md",
+      "url": null,
+      "piece": "strategy",
+      "tool": "direct",
+      "sha256": "43cda611e38e3867f41d6d232ebd52b4a74fa19a5f445d5a33f57b0bbded2e86",
+      "locator": "strategy.md; scout.json orchestration.strategy; no scout URL was available; public strategy source insufficient"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/framework.md",
+      "url": null,
+      "piece": "framework",
+      "tool": "direct",
+      "sha256": "b3eefb11e9634b4df8bdb40794285d5eec1d134e6bc9b9a0f6108d7b91eb85d8",
+      "locator": "framework.md; scout.json orchestration.framework; named_framework null; no scout URL was available; public framework source insufficient"
+    },
+    {
+      "path": "directions/agent_architecture_harnesses/captures/tools.md",
+      "url": null,
+      "piece": "tools",
+      "tool": "direct",
+      "sha256": "0679e55dc80c608f38df3db0a27dbe11521b00ffc1b4e3110626cefc619da1f9",
+      "locator": "tools.md; scout.json orchestration.tools; no scout URL was available; public tools source insufficient"
+    }
+  ]
+}

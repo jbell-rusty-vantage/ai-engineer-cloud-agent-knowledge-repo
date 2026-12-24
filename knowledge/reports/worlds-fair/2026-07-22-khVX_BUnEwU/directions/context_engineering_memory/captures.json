@@ -1,0 +1,213 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "run_id": "f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5",
+  "category_code": "context_engineering_memory",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T03:40:45Z",
+  "question": "What do opened sources establish about the memory and context claims in khVX_BUnEwU: views as graph queries that supply a behavior's working set, the log itself as memory, a long mem eval run with no semantic ingestion, fact extraction, or entity extraction, and any paper, repository, or demonstration the talk depends on, keeping heard long mem eval separate from printed LongMemEval unless a captured page equates them?",
+  "scout_path": "artifacts/runs/f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5/directions/context_engineering_memory/scout.json",
+  "scout_sha256": "e40b57acdcd8c606ecd64f2faa7783d41a72db01635aedafae28c639c183a831",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on all 23 queries and no URL. The CLI was not on PATH. HTTPS was not called. No URL was invented. Packet leads were not fetched.",
+  "url_returned": false,
+  "url_fetched": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 23,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_conversation_id": null,
+  "firecrawl_conversation_id_used": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "locators": [],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": false,
+  "captures_dir": "artifacts/runs/f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5/directions/context_engineering_memory/captures/",
+  "company": "Untapped Capital",
+  "division": null,
+  "division_note": "Heard affiliation is Untapped Capital. The speaker says he invested through Untapped Capital and also has an agent fund. Catalog title prints Yohei Nakajima, Untapped Capital. Catalog organization cell prints Activegraph. Heard Untapped Capital was not equated to printed catalog cell Activegraph. Untapped Capital is not Activegraph unless a source says so. No scout URL was available, so no searched page settled the affiliation. Untapped Capital is a venture fund the speaker names, not a mega-company division of another parent, unless a source says otherwise. The speaker never names a team or division inside Untapped Capital. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Catalog cell Activegraph is not used as a resolved identity. Continuity match_count 0.",
+  "note": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on all 23 queries and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no talk page, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not used to discover pages. Firecrawl was not called because no scout URL existed. Packet URLs named in scout.json, including https://docs.activegraph.ai/, https://docs.activegraph.ai/quickstart/, https://docs.activegraph.ai/concepts/graph/, https://docs.activegraph.ai/reference/api/, https://activegraph.ai/, https://github.com/yoheinakajima/activegraph, https://github.com/yoheinakajima/activegraph-packs, and https://pypi.org/project/activegraph/, were leads only, were not on the shortlist, and were not opened. Existing run inputs were not reused as direction sources because those URLs were not on the scout shortlist. Heard long mem eval was not equated to printed LongMemEval. Heard ActiveGraph was not equated to printed ActiveGraph or catalog cell Activegraph. Heard ActiveGraph packs, including a memory pack, stayed a recording assembly string. Heard archive paper was not equated to arXiv. The August packet is a lead and is not evidence. Claims that cannot be supported because no page was opened are insufficient. They are not asserted from the transcript or the packet. No PDF was saved. No repository commit or arXiv id was recorded. The transcript was not read and is not pasted.",
+  "name_separation": {
+    "heard_long_mem_eval_not_equated_to_printed_LongMemEval": "Heard long mem eval and printed LongMemEval stay separate. No scout URL was available, so no captured page equated them.",
+    "heard_ActiveGraph_kept_as_direction_product": "Heard ActiveGraph stays the recording runtime string assigned to this direction. Heard active graph, ActoGraph, Auto graph, and Actigraph belong to other directions and were not substituted here. Printed ActiveGraph and catalog cell Activegraph were not equated to heard ActiveGraph. No scout URL was available, so no captured page equated them.",
+    "heard_ActiveGraph_packs_kept": "Heard ActiveGraph packs, including a memory pack, stay the recording assembly string. Packet packs and packet GitHub packs URL were leads. They were not shortlisted and were not opened.",
+    "heard_archive_paper_not_equated_to_arxiv": "Heard archive paper was not equated to arXiv. No scout URL was available, so no captured page equated them.",
+    "packet_urls_not_evidence": "Packet URLs https://docs.activegraph.ai/, https://docs.activegraph.ai/quickstart/, https://docs.activegraph.ai/concepts/graph/, https://docs.activegraph.ai/reference/api/, https://activegraph.ai/, https://github.com/yoheinakajima/activegraph, https://github.com/yoheinakajima/activegraph-packs, and https://pypi.org/project/activegraph/ were leads. They were not shortlisted and were not opened. YouTube description URLs were not added.",
+    "packet": "The August packet is a lead, not evidence. Packet URLs were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted."
+  },
+  "packet_leads_not_opened": [
+    "https://docs.activegraph.ai/",
+    "https://docs.activegraph.ai/quickstart/",
+    "https://docs.activegraph.ai/concepts/graph/",
+    "https://docs.activegraph.ai/reference/api/",
+    "https://activegraph.ai/",
+    "https://github.com/yoheinakajima/activegraph",
+    "https://github.com/yoheinakajima/activegraph-packs",
+    "https://pypi.org/project/activegraph/"
+  ],
+  "not_opened": [
+    {
+      "url": "https://docs.activegraph.ai/",
+      "reason": "Unconfirmed packet lead. Scout listed packet docs.activegraph.ai as a lead only. Tavily did not return it. shortlisted false. Packet leads are not scout-returned URLs. Not fetched."
+    },
+    {
+      "url": "https://docs.activegraph.ai/quickstart/",
+      "reason": "Unconfirmed packet documentation path. Scout did not shortlist this URL. Not invented. Not opened."
+    },
+    {
+      "url": "https://docs.activegraph.ai/concepts/graph/",
+      "reason": "Unconfirmed packet documentation path. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://docs.activegraph.ai/reference/api/",
+      "reason": "Unconfirmed packet documentation path. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://activegraph.ai/",
+      "reason": "Unconfirmed packet lead. Scout did not shortlist this URL. Not invented. Not opened."
+    },
+    {
+      "url": "https://github.com/yoheinakajima/activegraph",
+      "reason": "Unconfirmed packet GitHub lead. Scout did not shortlist this URL. Not invented. Not opened."
+    },
+    {
+      "url": "https://github.com/yoheinakajima/activegraph-packs",
+      "reason": "Unconfirmed packet GitHub packs lead. Scout did not shortlist this URL. Not invented. Not opened."
+    },
+    {
+      "url": "https://pypi.org/project/activegraph/",
+      "reason": "Unconfirmed packet package lead. Scout did not shortlist this URL. Not invented. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=khVX_BUnEwU",
+      "reason": "Scout did not shortlist this URL. Tavily did not return it. Not invented. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "ActiveGraph GitHub repository memory log",
+        "ActiveGraph packs GitHub repository",
+        "LongMemEval GitHub repository",
+        "long mem eval GitHub repository",
+        "github.com yoheinakajima activegraph",
+        "github.com yoheinakajima activegraph-packs"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunt.repository; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every repository query returned HTTP 432 and no URL. No scout URL was available. No owner/repo, README, commit, or example path was captured. Intake records that the recording names no GitHub owner or repository path. Heard long mem eval was not equated to printed LongMemEval. Packet repository URLs were not on the shortlist and were not fetched. No repository was filled from memory."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "the log is the agent arxiv",
+        "LongMemEval arxiv",
+        "long mem eval arxiv",
+        "LongMemEval Benchmarking Chat Assistants on Long-Term Interactive Memory arxiv",
+        "ActiveGraph log memory arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunt.paper; shortlist []; Tavily HTTP 432; arxiv_id null",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No scout URL was available. No abstract page was fetched. No PDF was saved. No method section was read. Heard archive paper was not equated to arXiv. Heard long mem eval was not equated to printed LongMemEval. No famous paper URL was filled from memory. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "ActiveGraph log as memory long mem eval case study"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt.case_study; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "The case-study query returned HTTP 432 and no URL. No scout URL was available. Intake records that the log-as-memory experiment is a spoken internal run and that the recording names no public customer deployment. Packet case-study URLs were not on the shortlist and were not fetched. No customer name was filled from memory. Heard long mem eval was not equated to printed LongMemEval."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "ActiveGraph log as memory embedding messages before and after",
+        "khVX_BUnEwU Active Graph Agent Runtime BabyAGI 4"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt.demonstration; shortlist []; Tavily HTTP 432; urls []",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. No scout URL was available. No notebook, runnable example, conference demo, or repository walk-through was captured. The YouTube watch URL and packet talk-page URLs were not returned by Tavily, were not on the shortlist, and were not opened. Views as graph queries and the memory pack remain spoken claims with no returned demonstration URL."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "packet_urls": [
+      "https://docs.activegraph.ai/",
+      "https://docs.activegraph.ai/quickstart/",
+      "https://docs.activegraph.ai/concepts/graph/",
+      "https://docs.activegraph.ai/reference/api/",
+      "https://activegraph.ai/",
+      "https://github.com/yoheinakajima/activegraph",
+      "https://github.com/yoheinakajima/activegraph-packs",
+      "https://pypi.org/project/activegraph/"
+    ],
+    "agent_orchestration": "This direction is context_engineering_memory. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "query_count": 23,
+    "url_returned": false,
+    "firecrawl_called": false
+  }
+}

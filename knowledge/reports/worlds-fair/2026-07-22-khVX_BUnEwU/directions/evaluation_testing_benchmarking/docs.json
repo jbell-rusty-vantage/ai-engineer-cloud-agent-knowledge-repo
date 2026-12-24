@@ -1,0 +1,187 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "category_code": "evaluation_testing_benchmarking",
+  "run_id": "f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T03:42:00Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null, not a captured source page. Intake records that the recording names no library or package. Scout query strings, packet leads, the direction question, heard eval strings, heard product names, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "long mem eval",
+      "where": "captures.json question; captures.json entity_ids b-long-mem-eval-heard; captures.json name_separation.heard_long_mem_eval_not_equated_to_printed_longmemeval; captures.json hunts.benchmark; scout.json queries long mem eval, long mem eval arxiv, site:github.com long mem eval, site:arxiv.org long mem eval, long mem eval public eval suite, and Regimes long mem eval; intake/entities.json b-long-mem-eval-heard",
+      "why": "Heard benchmark string. Heard long mem eval was not equated to printed LongMemEval. No capture named a long mem eval package, library, or SDK because the scout shortlist was empty and no page was opened. A spoken benchmark string is not a captured package. Context7 was not queried for long mem eval. Context7 does not establish a paper or a benchmark."
+    },
+    {
+      "name": "LongMemEval",
+      "where": "captures.json entity_ids b-longmemeval-printed; captures.json name_separation.heard_long_mem_eval_not_equated_to_printed_longmemeval; captures.json hunts.benchmark queries LongMemEval, LongMemEval arxiv, site:github.com LongMemEval, and site:arxiv.org LongMemEval; scout.json queries LongMemEval and LongMemEval arxiv; intake/entities.json b-longmemeval-printed",
+      "why": "Printed packet benchmark spelling kept separate from heard long mem eval. No capture named a LongMemEval package. A packet spelling is not a captured package. Context7 was not queried for LongMemEval. Context7 does not establish a paper."
+    },
+    {
+      "name": "Regimes",
+      "where": "captures.json question; captures.json entity_ids pr-regimes-heard and c-regimes-heard; captures.json name_separation.heard_regimes_not_equated_to_heard_regime_de_scene; captures.json hunts.case_study and hunts.demonstration; scout.json queries Regimes accuracy rises patch, site:github.com Regimes, Regimes long mem eval, and Regimes sandbox gate check accuracy; intake/entities.json pr-regimes-heard and c-regimes-heard",
+      "why": "Heard project string. Heard Regimes was not equated to heard Regime de Scene. No capture named a Regimes package, library, or SDK. A spoken project name is not a captured package. Context7 was not queried for Regimes."
+    },
+    {
+      "name": "Regime de Scene",
+      "where": "captures.json question; captures.json entity_ids pr-regime-de-scene-heard; captures.json name_separation.heard_regimes_not_equated_to_heard_regime_de_scene; scout.json queries Regime de Scene, Claude Code Regime de Scene, and Regime de Scene arxiv; intake/entities.json pr-regime-de-scene-heard",
+      "why": "Heard string. Intake records that the speaker says Claude Code called it Regime de Scene. Heard Regime de Scene was kept separate from heard Regimes. No capture named a Regime de Scene package. A spoken string is not a captured package. Context7 was not queried for Regime de Scene."
+    },
+    {
+      "name": "Claude Code",
+      "where": "captures.json question; captures.json entity_ids pr-claude-code-heard; captures.json name_separation.heard_claude_code_not_equated_to_heard_cloud_code; scout.json queries Claude Code Regime de Scene and Claude Code; intake/entities.json pr-claude-code-heard",
+      "why": "Heard product string. Heard Claude Code was kept separate from heard cloud code. Printed packet Claude Code matches the heard Claude Code spelling as a string and was not used to rewrite heard cloud code. No capture named a Claude Code package, library, or SDK because no page was opened. A product name is not a captured package. Context7 was not queried for Claude Code."
+    },
+    {
+      "name": "cloud code",
+      "where": "captures.json question; captures.json entity_ids pr-cloud-code-heard; captures.json name_separation.heard_claude_code_not_equated_to_heard_cloud_code; scout.json query cloud code Kaggle; intake/entities.json pr-cloud-code-heard",
+      "why": "Heard product string. Heard cloud code was not rewritten to Claude Code. No capture named a cloud code package. A spoken product string is not a captured package. Context7 was not queried for cloud code."
+    },
+    {
+      "name": "Pokémon trading card",
+      "where": "captures.json question; captures.json entity_ids c-pokemon-kaggle-heard; captures.json name_separation.heard_pokemon_trading_card_not_equated_to_printed_pokemon; captures.json hunts.case_study and hunts.demonstration; scout.json queries Pokémon trading card Kaggle, site:github.com Pokémon trading card Kaggle, and Pokémon trading card 200 simulated games Wilson score; intake/entities.json c-pokemon-kaggle-heard",
+      "why": "Heard competition string. Heard Pokémon trading card was not equated to printed Pokemon or Pokemon card. No capture named a Pokémon trading card package. A spoken competition string is not a captured package. Context7 was not queried for Pokémon trading card."
+    },
+    {
+      "name": "Pokemon and Pokemon card",
+      "where": "captures.json name_separation.heard_pokemon_trading_card_not_equated_to_printed_pokemon; captures.json hunts.case_study queries Pokemon Kaggle competition, Pokemon trading card Kaggle, and Pokemon card Kaggle; scout.json queries Pokemon Kaggle competition, Pokemon trading card Kaggle, and Pokemon card Kaggle",
+      "why": "Printed packet competition spellings kept separate from heard Pokémon trading card. No capture named a Pokemon package. Packet spellings are not captured packages. Context7 was not queried for Pokemon or Pokemon card."
+    },
+    {
+      "name": "Kaggle",
+      "where": "captures.json entity_ids o-kaggle-heard; captures.json name_separation.heard_kaggle_unresolved; captures.json hunts.case_study; scout.json queries Kaggle, Pokémon trading card Kaggle, Pokemon Kaggle competition, and Kaggle simulated games Wilson score; intake/entities.json o-kaggle-heard and pr-kaggle-heard",
+      "why": "Heard competition-host string. Heard Kaggle stays unresolved as a canonical competition-host URL. No capture named a Kaggle package, library, or SDK. A competition-host name is not a captured package. Context7 was not queried for Kaggle."
+    },
+    {
+      "name": "Wilson score",
+      "where": "captures.json question; captures.json hunts.case_study query Kaggle simulated games Wilson score; captures.json hunts.demonstration query Pokémon trading card 200 simulated games Wilson score; scout.json queries Kaggle simulated games Wilson score and Pokémon trading card 200 simulated games Wilson score; intake/entities.json c-pokemon-kaggle-heard recording_form",
+      "why": "Heard eval-measure string. A spoken score name is not a package, library, or SDK. No capture named a Wilson score package. Context7 was not queried for Wilson score. Context7 does not establish what the speaker said."
+    },
+    {
+      "name": "active graph lab",
+      "where": "captures.json entity_ids c-active-graph-lab-heard; captures.json name_separation.heard_active_graph_lab_not_equated_to_printed_activegraph_lab; captures.json hunts.case_study queries active graph lab and active graph lab blog GitHub experiments; scout.json queries active graph lab, site:github.com active graph lab, and active graph lab blog GitHub experiments; intake/entities.json pr-active-graph-lab-heard and c-active-graph-lab-heard",
+      "why": "Heard lab string. Heard active graph lab was not equated to printed ActiveGraph Lab. No capture named an active graph lab package. A spoken lab name is not a captured package. Context7 was not queried for active graph lab."
+    },
+    {
+      "name": "ActiveGraph Lab",
+      "where": "captures.json name_separation.heard_active_graph_lab_not_equated_to_printed_activegraph_lab; intake/entities.json pr-active-graph-lab-heard packet_form",
+      "why": "Printed packet lab spelling kept separate from heard active graph lab. No capture named an ActiveGraph Lab package. A packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "paper number two",
+      "where": "captures.json entity_ids paper-number-two-heard; captures.json name_separation.heard_paper_number_two_unresolved; captures.json hunts.paper queries paper number two arxiv, paper number two, and site:arxiv.org paper number two; scout.json queries paper number two arxiv, paper number two, and site:arxiv.org paper number two; intake/entities.json paper-number-two-heard",
+      "why": "Heard paper mention. Intake records that no title or arXiv id is spoken for that paper. Heard archive paper was not used as an arXiv identity. No capture named a paper number two package. Context7 does not establish a paper. Context7 was not queried for paper number two."
+    },
+    {
+      "name": "activegraph",
+      "where": "captures.json packet_leads_not_opened https://pypi.org/project/activegraph/; captures.json not_opened https://pypi.org/project/activegraph/, https://docs.activegraph.ai/, https://activegraph.ai/, https://github.com/yoheinakajima/activegraph, and https://github.com/yoheinakajima/activegraph-packs; captures.json name_separation.packet_urls_not_scout_results; intake/entities.json absent_kinds.library",
+      "why": "Packet PyPI, docs, homepage, and GitHub leads. Intake records that the recording names no library or package and that the packet PyPI URL is a lead that was not opened. Those URLs were not shortlisted and were not opened. Packet names are not captures. Heard active graph, ActiveGraph, ActoGraph, Auto graph, and Actigraph were not treated as a captured package on this direction. Context7 was not queried for activegraph. Do not discover a new library."
+    },
+    {
+      "name": "Yohei",
+      "where": "captures.json name_separation.heard_yohei_not_equated_to_printed_yohei_nakajima; intake/entities.json p-yohei-heard",
+      "why": "Heard speaker string. The recording never says Nakajima. Heard Yohei was not equated to printed Yohei Nakajima. A person name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Yohei Nakajima",
+      "where": "captures.json name_separation.heard_yohei_not_equated_to_printed_yohei_nakajima; captures.json packet_leads_not_opened GitHub owner string in packet URLs; intake/entities.json p-yohei-nakajima-printed",
+      "why": "Printed catalog and packet speaker string. Heard Yohei was not equated to printed Yohei Nakajima. A person name is not a package named by a capture. Packet GitHub owner strings were not opened. Not queried."
+    },
+    {
+      "name": "Untapped Capital",
+      "where": "captures.json division; captures.json division_note; intake/entities.json o-untapped-capital-heard",
+      "why": "Heard affiliation string. Heard Untapped Capital was not equated to printed catalog cell Activegraph. Untapped Capital is not Activegraph unless a source says so. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries site:github.com long mem eval, site:github.com LongMemEval, site:github.com Regimes, site:github.com Pokémon trading card Kaggle, and site:github.com active graph lab; intake/entities.json o-github-heard",
+      "why": "Repository hunt host. Every repository query returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=khVX_BUnEwU",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.youtube_url_not_invented; captures/empty-shortlist.md",
+      "why": "Assigned YouTube watch URL. Tavily did not return this URL. It was not shortlisted and was not opened. A YouTube URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://github.com/yoheinakajima/activegraph",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet GitHub lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://github.com/yoheinakajima/activegraph-packs",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet GitHub packs lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.activegraph.ai/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet documentation lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://activegraph.ai/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md",
+      "why": "Packet homepage lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://pypi.org/project/activegraph/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures/empty-shortlist.md; intake/entities.json absent_kinds.library",
+      "why": "Packet PyPI lead. Intake records that the recording names no library or package. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "name_separation": {
+    "heard_long_mem_eval_not_equated_to_printed_longmemeval": "Heard long mem eval was not equated to printed LongMemEval. Context7 was not used to equate them.",
+    "heard_pokemon_trading_card_not_equated_to_printed_pokemon": "Heard Pokémon trading card was not equated to printed Pokemon or Pokemon card. Context7 was not used to equate them.",
+    "heard_regimes_not_equated_to_heard_regime_de_scene": "Heard Regimes was not equated to heard Regime de Scene. Context7 was not used to equate them.",
+    "heard_claude_code_not_equated_to_heard_cloud_code": "Heard Claude Code was not equated to heard cloud code. Context7 was not used to equate them.",
+    "heard_paper_number_two_unresolved": "Heard paper number two stays unresolved. Context7 does not establish a paper.",
+    "heard_active_graph_lab_not_equated_to_printed_activegraph_lab": "Heard active graph lab was not equated to printed ActiveGraph Lab. Context7 was not used to equate them.",
+    "heard_kaggle_unresolved": "Heard Kaggle stays unresolved as a canonical competition-host URL. Context7 was not used to attach a Kaggle URL.",
+    "heard_yohei_not_equated_to_printed_yohei_nakajima": "Heard Yohei was not equated to printed Yohei Nakajima. Context7 was not used to equate them.",
+    "packet_urls_not_scout_results": "Packet URLs, including the activegraph PyPI, docs, homepage, GitHub, and YouTube leads, stayed leads. They were not opened and were not treated as named packages.",
+    "no_named_public_benchmark_substituted": "Heard long mem eval remains a spoken benchmark string. Printed LongMemEval was not substituted. Context7 was not used to name a benchmark."
+  },
+  "captures_checked": [
+    "directions/evaluation_testing_benchmarking/captures.json",
+    "directions/evaluation_testing_benchmarking/captures/empty-shortlist.md",
+    "directions/evaluation_testing_benchmarking/scout.json",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty after Tavily HTTP 432. The empty-shortlist note is a status record with url null, not a captured source page. No captured page named a package, so resolve-library-id and query-docs were not called. Because the scout shortlist was empty, Context7 was not queried for long mem eval, LongMemEval, Regimes, Regime de Scene, Claude Code, cloud code, Pokémon trading card, Pokemon, Kaggle, active graph lab, ActiveGraph Lab, paper number two, activegraph, or any guessed library. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard long mem eval was not equated to printed LongMemEval. Heard Pokémon trading card was not equated to printed Pokemon. Heard Regimes was not equated to heard Regime de Scene. Heard Claude Code was not equated to heard cloud code. Heard active graph lab was not equated to printed ActiveGraph Lab. Heard Yohei was not equated to printed Yohei Nakajima. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file. Nothing was committed.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

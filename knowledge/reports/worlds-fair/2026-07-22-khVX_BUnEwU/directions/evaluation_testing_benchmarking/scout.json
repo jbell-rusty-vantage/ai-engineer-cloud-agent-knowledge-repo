@@ -1,0 +1,742 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "run_id": "f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do opened sources establish about the evaluation claims in khVX_BUnEwU: long mem eval as the memory and Regimes test, Regimes gates that accept a patch only if accuracy rises, a Pokémon trading card Kaggle competition with simulated games and a Wilson score, and any public eval suite, paper, repository, or demonstration the talk depends on, keeping heard long mem eval, Pokémon trading card, Regimes, Regime de Scene, Claude Code, and cloud code separate from printed LongMemEval, Pokemon, and Claude Code unless a captured page equates them?",
+  "entity_ids": [
+    "b-long-mem-eval-heard",
+    "b-longmemeval-printed",
+    "pr-regimes-heard",
+    "pr-regime-de-scene-heard",
+    "pr-claude-code-heard",
+    "pr-cloud-code-heard",
+    "o-kaggle-heard",
+    "c-regimes-heard",
+    "c-pokemon-kaggle-heard",
+    "c-active-graph-lab-heard",
+    "paper-number-two-heard"
+  ],
+  "do_not_equate": [
+    "Heard long mem eval was searched as the recording benchmark string. Printed packet LongMemEval was searched as a separate string. No Tavily URL returned, so no captured page equated heard long mem eval to printed LongMemEval.",
+    "Heard Pokémon trading card was searched as the recording competition string. Printed packet Pokemon and Pokemon card were searched as separate strings. No Tavily URL returned, so those strings were not equated.",
+    "Heard Regimes was searched as the recording project string. Heard Regime de Scene was searched as a separate string. Intake records that the speaker says Claude Code called it Regime de Scene. No Tavily URL returned, so heard Regimes was not equated to heard Regime de Scene.",
+    "Heard Claude Code was searched as the recording product string. Heard cloud code was searched as a separate string. Printed packet Claude Code matches the heard Claude Code spelling as a string and was not used to rewrite heard cloud code. No Tavily URL returned, so heard cloud code was not equated to heard or printed Claude Code.",
+    "Heard paper number two was searched as the recording paper mention. Intake records that no title or arXiv id is spoken for that paper. Heard archive paper was not used as an arXiv identity. No Tavily URL returned.",
+    "Heard active graph lab was searched as the recording lab string. Printed packet ActiveGraph Lab was not substituted. No Tavily URL returned.",
+    "Heard Kaggle was searched as the recording competition-host string. No Tavily URL returned, so no canonical Kaggle URL was attached.",
+    "Packet URLs were leads only, including https://github.com/yoheinakajima/activegraph, https://github.com/yoheinakajima/activegraph-packs, https://docs.activegraph.ai/, https://activegraph.ai/, https://pypi.org/project/activegraph/, and https://www.youtube.com/watch?v=khVX_BUnEwU. Tavily did not return them. They were not shortlisted and were not opened."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "tvly: command not found",
+  "https_called": false,
+  "https_endpoint": null,
+  "https_http_status": null,
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "youtube_urls_opened": false,
+  "query_count": 33,
+  "mcp_attempt_count": 33,
+  "url_returned": false,
+  "stopped": true,
+  "stop_reason": "Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on every sent query. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. No URL was returned. tvly was not on PATH and was not installed. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit, matching this run's intake.",
+  "queries": [
+    {
+      "query": "long mem eval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-long-mem-eval-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "First MCP query for this direction. Heard long mem eval. Printed LongMemEval was not used in this query. HTTP 432, plan usage limit, no URL."
+    },
+    {
+      "query": "long mem eval arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-long-mem-eval-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard long mem eval plus arxiv, as assigned. Printed LongMemEval was not used. No arXiv MCP is connected. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "paper number two arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper_paper-number-two-heard",
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard paper number two plus arxiv, as assigned. Intake records that no title or arXiv id is spoken. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "paper number two",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper_paper-number-two-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard paper number two. No printed paper title was substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "LongMemEval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-longmemeval-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet LongMemEval searched separately from heard long mem eval. HTTP 432, no URL."
+    },
+    {
+      "query": "LongMemEval arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-longmemeval-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed LongMemEval plus arxiv, searched separately from heard long mem eval. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Regimes accuracy rises patch",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "product_pr-regimes-heard",
+        "case_study_c-regimes-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Regimes with the accuracy-rise gate. Heard Regime de Scene was not used in this query. HTTP 432, no URL."
+    },
+    {
+      "query": "Regime de Scene",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "product_pr-regime-de-scene-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Regime de Scene searched separately from heard Regimes. HTTP 432, no URL."
+    },
+    {
+      "query": "Pokémon trading card Kaggle",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-pokemon-kaggle-heard",
+        "organization_o-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Pokémon trading card and heard Kaggle. Printed Pokemon was not used in this query. HTTP 432, no URL."
+    },
+    {
+      "query": "Pokemon Kaggle competition",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-pokemon-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet Pokemon searched separately from heard Pokémon trading card. HTTP 432, no URL."
+    },
+    {
+      "query": "Kaggle simulated games Wilson score",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-pokemon-kaggle-heard",
+        "organization_o-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for simulated games and a Wilson score on Kaggle. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude Code Regime de Scene",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "product_pr-claude-code-heard",
+        "product_pr-regime-de-scene-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Claude Code with heard Regime de Scene. Heard cloud code was not used in this query. HTTP 432, no URL."
+    },
+    {
+      "query": "cloud code Kaggle",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "product_pr-cloud-code-heard",
+        "organization_o-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard cloud code searched separately from heard Claude Code and from printed Claude Code. HTTP 432, no URL."
+    },
+    {
+      "query": "Claude Code",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "product_pr-claude-code-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard and printed Claude Code spelling searched as a product string. Heard cloud code was not used in this query. HTTP 432, no URL."
+    },
+    {
+      "query": "active graph lab",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-active-graph-lab-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard active graph lab. Printed ActiveGraph Lab was not substituted. HTTP 432, no URL."
+    },
+    {
+      "query": "site:github.com long mem eval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-long-mem-eval-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard long mem eval. Printed LongMemEval was not used. Intake records that the recording names no GitHub owner or repository path. HTTP 432, no URL."
+    },
+    {
+      "query": "site:github.com LongMemEval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-longmemeval-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for printed LongMemEval, separately from heard long mem eval. HTTP 432, no URL."
+    },
+    {
+      "query": "site:arxiv.org long mem eval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-long-mem-eval-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for heard long mem eval. No arXiv MCP is connected. Printed LongMemEval was not used. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "site:arxiv.org LongMemEval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-longmemeval-printed"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for printed LongMemEval, separately from heard long mem eval. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "site:arxiv.org paper number two",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper_paper-number-two-heard",
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for heard paper number two. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "site:github.com Regimes",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "product_pr-regimes-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard Regimes. HTTP 432, no URL."
+    },
+    {
+      "query": "site:github.com Pokémon trading card Kaggle",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "case_study_c-pokemon-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard Pokémon trading card Kaggle. Printed Pokemon was not used. HTTP 432, no URL."
+    },
+    {
+      "query": "Regimes long mem eval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-regimes-heard",
+        "benchmark_b-long-mem-eval-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Regimes with heard long mem eval. Printed LongMemEval was not used. HTTP 432, no URL."
+    },
+    {
+      "query": "Pokémon trading card 200 simulated games Wilson score",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration",
+        "case_study_c-pokemon-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for heard Pokémon trading card with simulated games and a Wilson score. HTTP 432, no URL."
+    },
+    {
+      "query": "khVX_BUnEwU long mem eval Regimes Kaggle",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for this video id plus heard long mem eval, Regimes, and Kaggle. The YouTube watch URL was not used as a query result. HTTP 432, no URL."
+    },
+    {
+      "query": "long mem eval public eval suite",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark",
+        "repository"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for any public eval suite the talk depends on, using heard long mem eval. Printed LongMemEval was not used. HTTP 432, no URL."
+    },
+    {
+      "query": "Kaggle",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "organization_o-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Kaggle as the competition host. HTTP 432, no URL."
+    },
+    {
+      "query": "site:github.com active graph lab",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "case_study_c-active-graph-lab-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard active graph lab. HTTP 432, no URL."
+    },
+    {
+      "query": "Pokemon trading card Kaggle",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-pokemon-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed Pokemon trading card searched separately from heard Pokémon trading card. HTTP 432, no URL."
+    },
+    {
+      "query": "Regime de Scene arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "product_pr-regime-de-scene-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard Regime de Scene plus arxiv, searched separately from heard Regimes. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "active graph lab blog GitHub experiments",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-active-graph-lab-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for heard active graph lab reading blog posts and GitHub repos and running experiments. HTTP 432, no URL."
+    },
+    {
+      "query": "Regimes sandbox gate check accuracy",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration",
+        "case_study_c-regimes-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for heard Regimes sandbox gate check and accuracy. HTTP 432, no URL."
+    },
+    {
+      "query": "Pokemon card Kaggle",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-pokemon-kaggle-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Printed packet Pokemon card searched separately from heard Pokémon trading card. HTTP 432, no URL."
+    }
+  ],
+  "urls": [],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com long mem eval",
+        "site:github.com LongMemEval",
+        "site:github.com Regimes",
+        "site:github.com Pokémon trading card Kaggle",
+        "site:github.com active graph lab",
+        "long mem eval public eval suite"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Intake records that the recording names no GitHub owner or repository path. Packet GitHub URLs were leads only and were not opened. No owner/repo was attached. No repository was filled from memory."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "long mem eval arxiv",
+        "paper number two arxiv",
+        "paper number two",
+        "LongMemEval arxiv",
+        "site:arxiv.org long mem eval",
+        "site:arxiv.org LongMemEval",
+        "site:arxiv.org paper number two",
+        "Regime de Scene arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Heard long mem eval and heard paper number two were searched with arxiv as assigned. Printed LongMemEval was searched separately. Heard paper number two has no spoken title or arXiv id. Firecrawl was not used. Context7 was not used."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Regimes accuracy rises patch",
+        "Pokémon trading card Kaggle",
+        "Pokemon Kaggle competition",
+        "Kaggle simulated games Wilson score",
+        "Regimes long mem eval",
+        "active graph lab",
+        "active graph lab blog GitHub experiments",
+        "Pokemon trading card Kaggle",
+        "Pokemon card Kaggle"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Heard Regimes, heard Pokémon trading card Kaggle, and heard active graph lab were searched. Printed Pokemon, Pokemon card, and LongMemEval were searched as separate strings. Packet case-study URLs were not opened and were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Pokémon trading card 200 simulated games Wilson score",
+        "khVX_BUnEwU long mem eval Regimes Kaggle",
+        "Regimes sandbox gate check accuracy"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. The video id, heard Pokémon trading card simulated games and Wilson score, and heard Regimes sandbox gate check were searched. The YouTube watch URL was not returned by Tavily and was not added. No page was scraped."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "long mem eval",
+        "long mem eval arxiv",
+        "LongMemEval",
+        "LongMemEval arxiv",
+        "site:github.com long mem eval",
+        "site:github.com LongMemEval",
+        "site:arxiv.org long mem eval",
+        "site:arxiv.org LongMemEval",
+        "long mem eval public eval suite",
+        "Regimes long mem eval"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "reason": "Heard long mem eval was searched separately from printed LongMemEval. Tavily returned HTTP 432 and no URL. No captured page equated heard long mem eval to printed LongMemEval. Heard long mem eval remains a spoken benchmark string."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 33,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_query_count": 0,
+    "https_http_status": null,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "youtube_urls_opened": false,
+    "parent_probe_mcp_http_status": null,
+    "intake_mcp_http_status": 432,
+    "note": "Intake already recorded MCP HTTP 432. This direction still sent 33 MCP tavily_search queries covering heard long mem eval, printed LongMemEval, heard paper number two plus arxiv, heard Regimes, heard Regime de Scene, heard Claude Code, heard cloud code, heard Pokémon trading card, printed Pokemon, heard Kaggle, simulated games, Wilson score, heard active graph lab, GitHub hunts, arxiv.org hunts, a public eval suite, case studies, and demonstrations. Every MCP call returned HTTP 432 and no URL. tvly was not on PATH and was not installed. HTTPS was not called. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No snippet was written. Packet URLs were not opened and were not invented onto the shortlist. YouTube printed URLs were not opened and were not shortlisted. No transcript text is in this file. No mission was seeded."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "url_count": 0,
+  "note": "MCP tavily_search returned HTTP 432 on every sent query. status is plan_limit. No Tavily URL was returned. The shortlist is empty. Heard long mem eval was kept separate from printed LongMemEval. Heard Pokémon trading card was kept separate from printed Pokemon. Heard Regimes was kept separate from heard Regime de Scene. Heard Claude Code was kept separate from heard cloud code. Firecrawl was not used. No snippet was written. Stopped after plan_limit."
+}
