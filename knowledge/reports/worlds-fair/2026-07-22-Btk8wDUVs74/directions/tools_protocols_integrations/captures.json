@@ -1,0 +1,316 @@
+{
+  "video_id": "Btk8wDUVs74",
+  "run_id": "7845930b-af75-4f53-8f52-4c2def59b80d",
+  "category_code": "tools_protocols_integrations",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T01:42:35Z",
+  "question": "What do opened sources establish about the integration claims in Btk8wDUVs74: heard connections to providers and MCPS, Slack, emails, calendar, GitHub in the meaning analogy, and any official monday.com MCP, connector, or integration setup the talk depends on, keeping heard MCPS separate from printed MCP and from packet URL https://mcp.monday.com/ unless a captured page equates them?",
+  "entity_ids": [
+    "proto-mcps-heard",
+    "o-slack-heard",
+    "pr-slack-heard",
+    "o-github-heard",
+    "pr-github-heard",
+    "c-github-meaning-analogy-heard"
+  ],
+  "scout_path": "artifacts/runs/7845930b-af75-4f53-8f52-4c2def59b80d/directions/tools_protocols_integrations/scout.json",
+  "scout_sha256": "3ea9c2f557da25b05dcda5ad46e10b2728e11f23c6df484d184e0f214ba53d2a",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "url_shortlist": [],
+  "scout_shortlist_empty": true,
+  "no_scout_url_existed": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 51 direction queries. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. HTTPS was not called by the scout. No URL was invented. Packet leads were not fetched. Packet URL https://mcp.monday.com/ was not opened.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 51,
+  "scout_mcp_attempt_count": 51,
+  "scout_https_query_count": 0,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_scrape_called": false,
+  "firecrawl_search_called": false,
+  "firecrawl_map_called": false,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "new_urls_searched": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "mcp_monday_com_opened": false,
+  "monday_com_opened": false,
+  "support_monday_com_opened": false,
+  "developer_monday_com_opened": false,
+  "gamut_opened": false,
+  "slack_urls_opened": false,
+  "github_urls_opened": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "urls_fetched_count": 0,
+  "no_url_fetched": true,
+  "fetched": [],
+  "urls_failed": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/7845930b-af75-4f53-8f52-4c2def59b80d/directions/tools_protocols_integrations/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; urls []; Tavily HTTP 432; no scout URL existed"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/7845930b-af75-4f53-8f52-4c2def59b80d/directions/tools_protocols_integrations/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. Packet leads, the YouTube watch URL, monday.com pages, Slack pages, GitHub pages, and packet URL https://mcp.monday.com/ are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture.",
+  "division": "heard monday.com",
+  "division_note": "The talk is about heard monday.com, with heard Monday as a separate spoken work-platform string. monday.com is an independent company, not a mega-company division of another parent, unless a source says otherwise. Slack and GitHub are named sources or analogy settings, not the affiliation this talk is about. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "heard_MCPS_not_equated_to_printed_MCP": "Heard MCPS stays separate from printed MCP. The recording says MCPS and never says MCP. No scout URL was available, so no captured page equated them.",
+    "heard_MCPS_not_equated_to_packet_mcp_monday_com": "Heard MCPS stays separate from packet URL https://mcp.monday.com/. The recording never names that URL. No scout URL was available, so no captured page equated heard MCPS to that packet URL.",
+    "printed_MCP_and_Model_Context_Protocol_kept_separate": "Printed MCP and printed Model Context Protocol stay separate from heard MCPS. No scout URL was available, so no captured page equated those printed strings to heard MCPS.",
+    "heard_monday_com_not_equated_to_heard_Monday": "Heard monday.com and heard Monday stay separate. monday.com, Monday, and Monday.com are not automatically the same string. No scout URL was available, so no captured page equated them.",
+    "heard_Slack_kept": "Heard Slack is a named work source. Organization entity o-slack-heard and product entity pr-slack-heard were both kept. No scout URL was available, so no opened page attaches a Slack URL.",
+    "heard_GitHub_kept_as_meaning_analogy": "Heard GitHub appears in the meaning analogy. Organization entity o-github-heard and product entity pr-github-heard were both kept. Heard get blame was not rewritten to git blame. Intake records that the recording names no GitHub owner or repository path. No scout URL was available.",
+    "emails_and_calendar_kept_as_heard_sources": "The recording names emails and calendar as collected sources. No scout URL was available, so no opened page attaches an email or calendar connector URL.",
+    "packet_urls_are_leads": "Packet URLs https://mcp.monday.com/, https://monday.com/, https://support.monday.com/, and https://www.gamut.so/mcp/project-management/monday are leads. Tavily returned no URL, so those packet URLs were not shortlisted, were not opened, and were not treated as discovered.",
+    "division": "The talk is about heard monday.com, with heard Monday as a separate spoken work-platform string. monday.com is an independent company, not a mega-company division of another parent, unless a source says otherwise. Slack and GitHub are named sources or analogy settings, not the affiliation this talk is about. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No searched page settled a division."
+  },
+  "packet_leads_not_opened": [
+    "https://mcp.monday.com/",
+    "https://monday.com/",
+    "https://support.monday.com/",
+    "https://www.gamut.so/mcp/project-management/monday",
+    "https://www.youtube.com/watch?v=Btk8wDUVs74",
+    "https://support.monday.com/hc/en-us/articles/26701503726610-Get-started-with-monday-sidekick",
+    "https://monday.com/blog/product/unify-ai-stack-monday/"
+  ],
+  "not_opened": [
+    {
+      "url": "https://mcp.monday.com/",
+      "reason": "Packet README URL. Scout did not shortlist this URL because Tavily returned no URL. The recording never names that URL. Heard MCPS was not equated to that packet URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://monday.com/",
+      "reason": "Packet homepage lead. Scout did not shortlist this URL. Tavily did not return it. Heard monday.com was not equated to heard Monday. Not opened."
+    },
+    {
+      "url": "https://support.monday.com/",
+      "reason": "Packet organization URL lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://www.gamut.so/mcp/project-management/monday",
+      "reason": "Packet Gamut resource lead. Scout did not shortlist this URL. The recording does not name Gamut. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=Btk8wDUVs74",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://support.monday.com/hc/en-us/articles/26701503726610-Get-started-with-monday-sidekick",
+      "reason": "Packet Sidekick help URL. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://monday.com/blog/product/unify-ai-stack-monday/",
+      "reason": "Packet blog URL. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "host": "developer.monday.com",
+      "reason": "Printed developer.monday.com host was a scout hunt lead, not a returned URL. Not opened."
+    },
+    {
+      "host": "support.monday.com",
+      "reason": "Printed support.monday.com host was a scout hunt lead, not a returned URL. Not opened."
+    },
+    {
+      "host": "slack.com",
+      "reason": "Heard Slack official-docs host was a scout hunt lead, not a returned URL. Not opened."
+    },
+    {
+      "host": "github.com",
+      "reason": "Heard GitHub appears in the meaning analogy. No GitHub URL was on the shortlist. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "monday.com MCP GitHub",
+        "Monday MCP GitHub",
+        "MCPS GitHub",
+        "monday.com Slack GitHub",
+        "monday.com GitHub integration",
+        "Slack GitHub"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunt_notes.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Repository hunt sent Tavily queries \"monday.com MCP GitHub\", \"Monday MCP GitHub\", \"MCPS GitHub\", \"monday.com Slack GitHub\", \"monday.com GitHub integration\", and \"Slack GitHub\", each with include_domains github.com. Every query returned HTTP 432 and no URL. Heard MCPS was not rewritten to MCP. Heard monday.com was not equated to heard Monday. Intake records that the recording names GitHub as a product in an analogy and names no GitHub owner, repository path, or unnamed repo. No owner/repo, commit, or tag was returned. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "paper_hunt": "not_found",
+      "queries": [
+        "monday.com MCP arxiv",
+        "MCPS arxiv",
+        "MCP arxiv",
+        "monday.com Slack calendar integration arxiv",
+        "GitHub meaning work context arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunt_notes.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL existed",
+      "reason": "No arXiv MCP tool is connected. Paper hunt sent Tavily queries \"monday.com MCP arxiv\", \"MCPS arxiv\", \"MCP arxiv\", \"monday.com Slack calendar integration arxiv\", and \"GitHub meaning work context arxiv\", each with include_domains arxiv.org. Every query returned HTTP 432 and no URL. No arXiv abs URL was returned. No abstract page was fetched. No PDF was saved. No method section was read. Intake records that the recording names no paper title, arXiv id, or spoken citation. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "monday.com MCP case study",
+        "monday.com Slack integration case study",
+        "Monday Slack calendar case study"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Case-study hunt sent Tavily queries \"monday.com MCP case study\", \"monday.com Slack integration case study\", and \"Monday Slack calendar case study\". Every query returned HTTP 432 and no URL. Heard monday.com was not equated to heard Monday. Intake records a spoken GitHub meaning analogy and spoken Slack, email, and calendar sources, with no named public customer deployment. No named deployment URL was returned. No case-study page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Btk8wDUVs74",
+        "Btk8wDUVs74 MCPS Slack GitHub",
+        "monday.com Sidekick Slack calendar GitHub",
+        "GitHub line of code Monday board customer complaint",
+        "From Systems of Record to Systems of Context monday.com MCP",
+        "youtube Btk8wDUVs74",
+        "GitHub line of code Monday board",
+        "GitHub get blame PR Monday board"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Demonstration hunt sent Tavily queries covering the video id, heard MCPS, Slack, GitHub, the GitHub meaning analogy, the catalog title, and youtube Btk8wDUVs74. Every query returned HTTP 432 and no URL. Packet YouTube and talk-page URLs remain leads. Heard get blame was not rewritten to git blame. No YouTube, talk-page, notebook, or repo walk-through URL was returned."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "MCPS providers connections",
+        "MCPS",
+        "MCP",
+        "monday.com MCPS",
+        "Monday MCPS",
+        "monday.com MCP",
+        "Monday MCP",
+        "mcp.monday.com",
+        "monday.com MCP official documentation",
+        "monday.com connector",
+        "monday.com integration setup",
+        "monday.com Slack integration",
+        "Monday Slack",
+        "Slack official documentation",
+        "monday.com email integration",
+        "monday.com calendar integration",
+        "monday.com GitHub integration",
+        "monday.com Slack emails calendar",
+        "providers and MCPS",
+        "monday.com MCP setup",
+        "Monday connector",
+        "Monday emails calendar",
+        "GitHub official documentation",
+        "Model Context Protocol"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.docs; MCP HTTP 432; HTTPS not called; shortlist []; urls []; no scout URL existed",
+      "reason": "Official-docs hunt sent Tavily queries for heard MCPS, printed MCP, printed Model Context Protocol, monday.com MCPS, Monday MCPS, monday.com MCP, Monday MCP, mcp.monday.com, monday.com MCP official documentation, monday.com MCP setup, monday.com connector, Monday connector, monday.com integration setup, Slack, emails, calendar, GitHub, support.monday.com MCP, developer.monday.com MCP, monday.com Slack integration, support.monday.com GitHub integration, and developer.monday.com calendar email integration. Every query returned HTTP 432 and no URL. Heard MCPS was not equated to printed MCP or to packet URL https://mcp.monday.com/. No official monday.com MCP, connector, or integration-setup URL was returned."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for Btk8wDUVs74 was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://mcp.monday.com/, https://monday.com/, https://support.monday.com/, and https://www.gamut.so/mcp/project-management/monday, stayed leads. None was opened.",
+    "mcp_monday_com": "Packet URL https://mcp.monday.com/ was not on the shortlist. This extractor did not fetch it. Heard MCPS was not equated to that packet URL.",
+    "monday_com": "No monday.com documentation URL was on the shortlist. monday.com pages were not opened.",
+    "slack": "No Slack documentation URL was on the shortlist. Slack pages were not opened.",
+    "github": "No GitHub documentation URL was on the shortlist. GitHub pages were not opened. Heard GitHub stays a meaning-analogy string.",
+    "agent_orchestration": "This direction is tools_protocols_integrations. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH; MCP was connected",
+    "query_count": 51,
+    "mcp_attempt_count": 51,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "captures": [
+    {
+      "path": "directions/tools_protocols_integrations/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "37b08e8550a7fb811e1ff5df776b368053d81099c64a46cf5731d6e6969e5099",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432; no scout URL existed"
+    }
+  ],
+  "note": "No scout URL existed. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, opened no monday.com page, opened no Slack page, opened no packet URL https://mcp.monday.com/, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Heard MCPS stays separate from printed MCP and from packet URL https://mcp.monday.com/. Heard monday.com stays separate from heard Monday. Heard Slack, emails, calendar, and GitHub stay as heard source or analogy strings. Heard get blame was not rewritten to git blame. No page was opened that could equate those strings. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No package was named by a capture. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

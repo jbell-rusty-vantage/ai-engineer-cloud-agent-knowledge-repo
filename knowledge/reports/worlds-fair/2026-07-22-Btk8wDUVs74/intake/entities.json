@@ -1,0 +1,444 @@
+{
+  "video_id": "Btk8wDUVs74",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "queries": [
+      "Omri Bruchim Tomer Ast monday.com"
+    ],
+    "http_status": 432,
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "parent_probe_https_http_status": 432,
+    "results_returned": false,
+    "youtube_url_returned": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "note": "tvly was not on PATH. MCP tavily_search returned HTTP 432, a plan usage limit, on the identity query Omri Bruchim Tomer Ast monday.com. The parent probe recorded MCP HTTP 432 and HTTPS HTTP 432. HTTPS was not called in this intake because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit. No further Tavily queries were sent. No URL was returned. No page was opened. Packet URLs were not opened. YouTube description URLs were not opened. Later committed-bundle URLs were not reused as opened pages. canonical_url is null on every entity. Printed YouTube URLs are recorded as printed_url and are not canonical. Heard strings were not equated to printed catalog, YouTube, or packet strings except where this file records a matching spelling as a string."
+  },
+  "absent_kinds": {
+    "paper": "The recording names no paper title, arXiv id, or spoken citation.",
+    "repository": "The recording names GitHub as a product in an analogy and names no GitHub owner, repository path, or unnamed repo.",
+    "library": "The recording names no library or package.",
+    "benchmark": "The recording names no benchmark. Hundreds of thousands of teams and thousands of data points are talk quantities, not named benchmarks."
+  },
+  "named_case_study": true,
+  "entities": [
+    {
+      "id": "p-omri-heard",
+      "kind": "person",
+      "name": "Omri",
+      "recording_form": "Omri",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard speaker name. A speaker says My name is Omri and that both speakers are engineering manager at monday.com. No surname is spoken. Heard Omri was not equated to the printed catalog, YouTube, or packet speaker string Omri Bruchim by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-tormer-heard",
+      "kind": "person",
+      "name": "Tormer",
+      "recording_form": "Tormer",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard speaker name. A speaker says My name is Tormer. No surname is spoken. Heard Tormer was not equated to printed Tomer Ast, to heard Tor, or to heard Thomas by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-tor-heard",
+      "kind": "person",
+      "name": "Tor",
+      "recording_form": "Tor",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard speaker string. The recording says This is Tor, and later Tor going to talk about how we build it. Heard Tor was not equated to heard Tormer, heard Thomas, or printed Tomer Ast by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-thomas-heard",
+      "kind": "person",
+      "name": "Thomas",
+      "recording_form": "Thomas",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard speaker string. The close says like Thomas said. Heard Thomas was not equated to heard Tormer, heard Tor, or printed Tomer Ast by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-combin-heard",
+      "kind": "person",
+      "name": "combin",
+      "recording_form": "combin",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard profile-example name. The close says combin is an engineering manager, working on psychic and notaker, from Tel Aviv. Heard combin was not equated to heard Omri or to printed Omri Bruchim by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-omri-bruchim-printed",
+      "kind": "person",
+      "name": "Omri Bruchim",
+      "recording_form": null,
+      "packet_form": "Omri Bruchim",
+      "printed_url": [
+        "https://x.com/omribruchim",
+        "https://www.linkedin.com/in/omribruchim/"
+      ],
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog, YouTube, and packet string. The catalog title, YouTube title, YouTube description, and August packet print Omri Bruchim. The recording says Omri and does not say Bruchim. YouTube description URLs https://x.com/omribruchim and https://www.linkedin.com/in/omribruchim/ are printed leads and were not opened. No opened page attaches a person URL or equates the heard and printed strings. Tavily returned HTTP 432."
+    },
+    {
+      "id": "p-tomer-ast-printed",
+      "kind": "person",
+      "name": "Tomer Ast",
+      "recording_form": null,
+      "packet_form": "Tomer Ast",
+      "printed_url": [
+        "https://www.linkedin.com/in/tomer-ast/"
+      ],
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog, YouTube, and packet string. The catalog title, YouTube title, and August packet print Tomer Ast. The recording says Tormer, Tor, and Thomas, and never says Tomer or Ast. YouTube description URL https://www.linkedin.com/in/tomer-ast/ is a printed lead and was not opened. No opened page attaches a person URL or equates the heard and printed strings. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-monday-com-heard",
+      "kind": "organization",
+      "name": "monday.com",
+      "recording_form": "monday.com",
+      "packet_form": "monday.com",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard affiliation. The speakers say they shift monday.com from a system of record into a system of context, and that they are both engineering manager at monday.com. They also call monday.com a global software company. Heard monday.com was not equated to heard Monday, to printed catalog cell Monday, or to printed title monday.com by an opened page. This is the affiliation the talk is about. monday.com is an independent company, not a mega-company division of another parent, unless a source says otherwise. No opened page says otherwise. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-monday-heard",
+      "kind": "organization",
+      "name": "Monday",
+      "recording_form": "Monday",
+      "packet_form": "Monday",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard organization string. The recording says Monday is where the work lives, Monday board, Monday sidekick, Monday vibe, Monday agent, Monday workflows, Monday world model, and Monday as a data source. Heard Monday was not equated to heard monday.com or to printed catalog cell Monday by an opened page. monday.com, Monday, and Monday.com are not automatically the same string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-monday-printed-cell",
+      "kind": "organization",
+      "name": "Monday",
+      "recording_form": null,
+      "packet_form": "Monday",
+      "printed_url": "https://support.monday.com/",
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog organization cell and packet featured organization. Packet official URL https://support.monday.com/ was not opened. Packet README also lists https://monday.com/ and https://mcp.monday.com/; those URLs were not opened. The recording says monday.com and Monday. Heard strings were not equated to this printed cell by an opened page. Catalog cell Monday is not used as a resolved identity. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-monday-com-printed-title",
+      "kind": "organization",
+      "name": "monday.com",
+      "recording_form": null,
+      "packet_form": "monday.com",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed catalog title, YouTube title, and packet string. The catalog title and YouTube title print monday.com. The recording also says monday.com. No opened page equates the heard and printed strings or attaches an organization URL. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-edginary-printed",
+      "kind": "organization",
+      "name": "edginary.io",
+      "recording_form": null,
+      "packet_form": null,
+      "printed_url": "https://edginary.io",
+      "canonical_url": null,
+      "resolution": "Unresolved printed YouTube description URL. The YouTube description prints https://edginary.io under speaker info. The recording never says edginary. That URL was not opened and is not canonical. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-slack-heard",
+      "kind": "organization",
+      "name": "Slack",
+      "recording_form": "Slack",
+      "packet_form": "Slack",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product and source name. The recording says Slack messages and later Slack as a data source. Slack is a named work source, not the affiliation this talk is about. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-github-heard",
+      "kind": "organization",
+      "name": "GitHub",
+      "recording_form": "GitHub",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording says one line of code in your GitHub. GitHub is an analogy setting, not the affiliation this talk is about. No repository is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "o-linkedin-heard",
+      "kind": "organization",
+      "name": "LinkedIn",
+      "recording_form": "LinkedIn",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speakers close by saying follow us on LinkedIn. No LinkedIn URL is spoken. LinkedIn is a close, not the affiliation this talk is about. YouTube printed LinkedIn URLs were not equated to this heard close by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-monday-sidekick-heard",
+      "kind": "product",
+      "name": "Monday sidekick",
+      "recording_form": "Monday sidekick",
+      "packet_form": "Sidekick",
+      "printed_url": "https://support.monday.com/hc/en-us/articles/26701503726610-Get-started-with-monday-sidekick",
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording says Monday sidekick and that the talk will focus on psychic. Heard Monday sidekick was not equated to heard psychic, heard Psyche, heard Sidekick, or printed Sidekick by an opened page. Packet Sidekick help URL was not opened. Sidekick and Psyche are not automatically the same product string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-psychic-heard",
+      "kind": "product",
+      "name": "psychic",
+      "recording_form": "psychic",
+      "packet_form": "Psyche",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The recording says the talk will focus on psychic, and later names psychic as a profile project. Heard psychic was not equated to heard Psyche, heard Sidekick, heard Monday sidekick, or printed Sidekick by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-psyche-heard",
+      "kind": "product",
+      "name": "Psyche",
+      "recording_form": "Psyche",
+      "packet_form": "Psyche",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The close says Psyche can really answer the focus question, and later says they are trying to solve at Psychic. Heard Psyche and heard Psychic were kept as spoken close strings and were not equated to printed Sidekick by an opened page. Sidekick and Psyche are not automatically the same product string. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-sidekick-heard",
+      "kind": "product",
+      "name": "Sidekick",
+      "recording_form": "Sidekick",
+      "packet_form": "Sidekick",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product string. The second speaker says when a user engages with Sidekick. Heard Sidekick was not equated to heard psychic, heard Psyche, heard Monday sidekick, or printed Sidekick by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-sidekick-printed",
+      "kind": "product",
+      "name": "Sidekick",
+      "recording_form": null,
+      "packet_form": "Sidekick",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed YouTube and packet product string. The YouTube description, timestamps, and August packet print Sidekick. The recording says Monday sidekick, psychic, Sidekick, Psyche, and Psychic. Those strings were kept separate. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-monday-vibe-heard",
+      "kind": "product",
+      "name": "Monday vibe",
+      "recording_form": "Monday vibe",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording names Monday vibe as one of four platform bets, for building your own software. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-monday-agent-heard",
+      "kind": "product",
+      "name": "Monday agent",
+      "recording_form": "Monday agent",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording names Monday agent as one of four platform bets, for creating your own agent into the platform. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-monday-workflows-heard",
+      "kind": "product",
+      "name": "Monday workflows",
+      "recording_form": "Monday workflows",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording names Monday workflows as one of four platform bets, for a more deterministic flow. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-monday-world-model-heard",
+      "kind": "product",
+      "name": "Monday world model",
+      "recording_form": "Monday world model",
+      "packet_form": "Monday world model",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard internal system name. The recording says they are building the Monday world model. Heard Monday world model was kept separate from later heard Monday word model. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-monday-word-model-heard",
+      "kind": "product",
+      "name": "Monday word model",
+      "recording_form": "Monday word model",
+      "packet_form": "Monday world model",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard close string. The close says this is the Monday word model. Heard Monday word model was not equated to heard Monday world model or to packet Monday world model by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-notaker-heard",
+      "kind": "product",
+      "name": "notaker",
+      "recording_form": "notaker",
+      "packet_form": "Notaker",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard project string. The profile example says working on two projects psychic and notaker. Heard notaker was not equated to packet Notaker by an opened page. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-slack-heard",
+      "kind": "product",
+      "name": "Slack",
+      "recording_form": "Slack",
+      "packet_form": "Slack",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording says Slack messages and Slack as a collected source. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-github-heard",
+      "kind": "product",
+      "name": "GitHub",
+      "recording_form": "GitHub",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The recording uses GitHub in the meaning analogy. No repository path is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "pr-linkedin-heard",
+      "kind": "product",
+      "name": "LinkedIn",
+      "recording_form": "LinkedIn",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard product. The speakers close on LinkedIn. No URL is spoken. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gemini-heard",
+      "kind": "model",
+      "name": "Gemini",
+      "recording_form": "Gemini",
+      "packet_form": "Gemini",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model. The recording names Gemini among agents asked what to focus on, and later says cloud and Gemini do not understand the user without beforehand processing. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-gpt-heard",
+      "kind": "model",
+      "name": "GPT",
+      "recording_form": "GPT",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model. The recording names GPT among agents asked what to focus on. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-cloud-heard",
+      "kind": "model",
+      "name": "cloud",
+      "recording_form": "cloud",
+      "packet_form": "Claude",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved heard model string. The recording says Gemini GPT or even cloud, and later Cloud asked me to go to the gym, and later cloud and Gemini. Heard cloud and heard Cloud were kept separate from printed Claude. Tavily returned HTTP 432."
+    },
+    {
+      "id": "m-claude-printed",
+      "kind": "model",
+      "name": "Claude",
+      "recording_form": null,
+      "packet_form": "Claude",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved printed YouTube and packet model string. The YouTube description and August packet print Claude. The recording says cloud and Cloud. Heard cloud was not equated to printed Claude. Tavily returned HTTP 432."
+    },
+    {
+      "id": "proto-mcps-heard",
+      "kind": "protocol",
+      "name": "MCPS",
+      "recording_form": "MCPS",
+      "packet_form": null,
+      "printed_url": "https://mcp.monday.com/",
+      "canonical_url": null,
+      "resolution": "Unresolved heard protocol string. The recording says they have connections to providers and all the MCPS. Heard MCPS was not rewritten to MCP. Packet README URL https://mcp.monday.com/ was not opened and was not named in the recording. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-gym-answer-heard",
+      "kind": "case_study",
+      "name": "Focus-question gym answer",
+      "recording_form": "what should I focus on right now; Gemini GPT or even cloud; Cloud asked me to go to the gym",
+      "packet_form": "Omri tested Claude by asking what to focus on; Claude suggested going to the gym",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. A speaker says a last-week test of the focus question returned a gym suggestion from Cloud. This is a spoken anecdote, not a named public customer. Heard Cloud was not equated to printed Claude. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-github-meaning-analogy-heard",
+      "kind": "case_study",
+      "name": "GitHub line-of-code meaning analogy",
+      "recording_form": "one line of code in your GitHub; get blame; PR; Monday board; customer complain",
+      "packet_form": "Git blame analogy: tracing a line of code to a PR, then to a Monday board item, then to a customer complaint",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken analogy. The speaker walks from a GitHub code line to get blame, a PR description, and a Monday board item tied to a customer complaint. Heard get blame was not rewritten to git blame. No repository is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-two-engine-data-model-heard",
+      "kind": "case_study",
+      "name": "Slow-engine and fast-engine data model",
+      "recording_form": "slow engine; fast engine; weeks; short recent window; durable profile; live signals",
+      "packet_form": "slow engine mines weeks of activity; fast engine reads recent activity",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal system. The second speaker describes two engines on different time windows that precompute a data model for the assistant. No public repository or paper is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-profile-demo-heard",
+      "kind": "case_study",
+      "name": "Slow-engine profile example",
+      "recording_form": "combin is an engineering manager; psychic and notaker; Tel Aviv",
+      "packet_form": "engineering manager working on two projects (Psyche and Notaker), based in Tel Aviv",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The close describes a slow profile for combin, an engineering manager on psychic and notaker, from Tel Aviv. Heard combin, psychic, and notaker were not rewritten to packet names. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-fast-engine-actions-heard",
+      "kind": "case_study",
+      "name": "Fast-engine action-item example",
+      "recording_form": "three commitment; reply to a VP; past day or few days window; Slack; daily standup",
+      "packet_form": "three commitments promised to others, an unreply to a VP email, something said in Slack but not in daily standup",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken demonstration. The close says the fast window surfaces three commitments, an unreplied VP email, and Slack items not said in standup. No public customer is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-nsdr-agent-heard",
+      "kind": "case_study",
+      "name": "NSDR agent salesperson example",
+      "recording_form": "NSDR agent that call to your prospects",
+      "packet_form": null,
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken role example. The recording says a salesperson can be helped to create an NSDR agent that calls prospects. Heard NSDR was not rewritten to SDR. No public customer is named. Tavily returned HTTP 432."
+    },
+    {
+      "id": "c-monday-work-platform-heard",
+      "kind": "case_study",
+      "name": "Heard monday.com work-platform context system",
+      "recording_form": "monday.com; Monday; Monday world model; Monday sidekick; psychic; Sidekick; Psyche",
+      "packet_form": "monday.com system of context; Sidekick; Monday world model",
+      "printed_url": null,
+      "canonical_url": null,
+      "resolution": "Unresolved spoken internal system. The speakers describe shifting monday.com from a system of record to a system of context, with a precomputed world model served to the assistant. No public customer deployment is named. Heard product strings were not collapsed into printed Sidekick. Tavily returned HTTP 432."
+    }
+  ]
+}

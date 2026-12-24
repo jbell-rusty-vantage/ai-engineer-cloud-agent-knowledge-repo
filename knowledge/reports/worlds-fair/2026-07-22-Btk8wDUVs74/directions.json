@@ -1,0 +1,132 @@
+{
+  "video_id": "Btk8wDUVs74",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "enterprise_operations"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "retrieval_search_knowledge",
+      "reason": "The recording says the problem was never missing data or retrieval, and that the world model is not a retrieval problem. Retrieval indexes and RAG are not the subject. Sidekick traversing the data model is a context-serve step, not a retrieval architecture."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording names Monday workflows as one of four platform bets for a more deterministic flow. Workflows, queues, retries, and a durable execution runtime are not the subject of this talk."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "The focus-question and notify-versus-silent examples support the platform. Product UX without the world-model system is not a separate team. Enterprise Operations stays an application-domain facet."
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "reason": "The recording names no benchmark, judge, or eval suite. Hundreds of thousands of teams and thousands of data points are talk quantities, not a measurement method."
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The GitHub line-of-code walk is a meaning analogy. The recording names no coding agent, IDE loop, or software-engineering product."
+    },
+    {
+      "category_code": "prompting_llm_programming",
+      "reason": "The recording says the world model is not a bigger prompt or a longer context window. Prompt design is not the subject."
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "reason": "Complimentary learning systems, hippocmpus, and new cortex are an analogy for the two-engine split. Model architecture is not the subject."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "Source isolation and degrade-not-fail are operating notes on the context serve path. Production tracing and LLMOps are not the subject."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0; organization_match_count 0. Heard Omri, Tormer, Tor, and Thomas were not equated to printed Omri Bruchim or Tomer Ast. Heard monday.com was not equated to heard Monday or printed catalog cell Monday. Later videos are not earlier matches.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": 432,
+    "cli": "tvly not on PATH",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Packet URLs and YouTube printed URLs remain leads until a scout returns them."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the monday.com platform claims in Btk8wDUVs74: a heard work platform used by hundreds of thousands of teams, four heard bets Monday sidekick, Monday vibe, Monday agent, and Monday workflows, and any public developer portal, SDK, API, repository, or product page the talk depends on, keeping heard monday.com, Monday, Monday sidekick, psychic, Psyche, Sidekick, and Psychic separate from printed monday.com, Monday, and Sidekick unless a captured page equates them?",
+      "entity_ids": [
+        "p-omri-heard",
+        "p-tormer-heard",
+        "p-omri-bruchim-printed",
+        "p-tomer-ast-printed",
+        "o-monday-com-heard",
+        "o-monday-heard",
+        "o-monday-printed-cell",
+        "o-monday-com-printed-title",
+        "pr-monday-sidekick-heard",
+        "pr-monday-vibe-heard",
+        "pr-monday-agent-heard",
+        "pr-monday-workflows-heard",
+        "c-monday-work-platform-heard",
+        "c-nsdr-agent-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What do opened sources establish about the context-layer claims in Btk8wDUVs74: a heard Monday world model that is not a bigger prompt or a longer context window, a slow engine over weeks of activity, a fast engine over a short recent window, a durable profile versus live signals, complimentary learning systems, hippocmpus, new cortex, lambda architecture, precompute offline and serve to Sidekick, degrade rather than fail, and honest limits of trailing live data, new-user cold start, and signal bias, keeping heard Monday world model, Monday word model, complimentary, hippocmpus, new cortex, Sidekick, psychic, and Psyche separate from printed hippocampus, neocortex, complementary, and Sidekick unless a captured page equates them?",
+      "entity_ids": [
+        "pr-monday-world-model-heard",
+        "pr-monday-word-model-heard",
+        "pr-sidekick-heard",
+        "pr-psychic-heard",
+        "pr-psyche-heard",
+        "c-two-engine-data-model-heard",
+        "c-profile-demo-heard",
+        "c-fast-engine-actions-heard",
+        "c-gym-answer-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about the assistant and agent claims in Btk8wDUVs74: the heard agent gap, psychic or Psyche as an intelligence AI personal assistant, Sidekick deciding when to speak and when to stay silent, Monday agent as a platform bet, and how this large company runs that assistant, including strategy, framework, and tools with the division named, keeping heard psychic, Psyche, Psychic, Sidekick, Monday sidekick, Monday agent, cloud, Gemini, and GPT separate from printed Sidekick and Claude unless a captured page equates them?",
+      "entity_ids": [
+        "pr-psychic-heard",
+        "pr-psyche-heard",
+        "pr-sidekick-heard",
+        "pr-monday-sidekick-heard",
+        "pr-monday-agent-heard",
+        "m-gemini-heard",
+        "m-gpt-heard",
+        "m-cloud-heard",
+        "m-claude-printed",
+        "c-gym-answer-heard",
+        "c-nsdr-agent-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What do opened sources establish about the integration claims in Btk8wDUVs74: heard connections to providers and MCPS, Slack, emails, calendar, GitHub in the meaning analogy, and any official monday.com MCP, connector, or integration setup the talk depends on, keeping heard MCPS separate from printed MCP and from packet URL https://mcp.monday.com/ unless a captured page equates them?",
+      "entity_ids": [
+        "proto-mcps-heard",
+        "o-slack-heard",
+        "pr-slack-heard",
+        "o-github-heard",
+        "pr-github-heard",
+        "c-github-meaning-analogy-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "question": "What do opened sources establish about the data-model construction claims in Btk8wDUVs74: thousands of heard data points including item status changes, activity logs, messages, and meetings, three constructed views of work structure, a live snapshot, and a durable profile, breadcrumbs from boards, emails, meeting transcripts, and action items, and any public dataset, pipeline, repository, or paper the talk depends on, keeping heard notaker, psychic, combin, and Tel Aviv separate from packet Notaker and Psyche unless a captured page equates them?",
+      "entity_ids": [
+        "c-two-engine-data-model-heard",
+        "c-profile-demo-heard",
+        "c-fast-engine-actions-heard",
+        "pr-notaker-heard",
+        "p-combin-heard",
+        "pr-monday-world-model-heard"
+      ],
+      "depends_on": []
+    }
+  ]
+}
