@@ -1,0 +1,207 @@
+{
+  "video_id": "E-WOR6jfBLo",
+  "oldest_first_index": 99,
+  "published_on": "2023-07-19",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-07-19T06:29:09-07:00. That instant is 2023-07-19T13:29:09Z, so the UTC calendar date is also 2023-07-19. The visible Uploaded at line is 2023-07-19 and the visible Published at line is empty. HTML tooltip text is 41,248 views • Jul 19, 2023. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "Free, Open-Source, and Beats ChatGPT - LLaMA 2 🦙 Is Finally HERE!",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Free, Open-Source, and Beats ChatGPT - LLaMA 2 🦙 Is Finally HERE!",
+  "channel": "Matthew Berman",
+  "length_visible": "08:49",
+  "duration_metadata": "PT8M49S",
+  "jsonld_duration": "PT529S",
+  "seek_aria_valuemax": 528,
+  "player_aria_valuetext_duration": "8 Minutes 48 Seconds",
+  "length_note": "Visible length is 08:49, which is 529 seconds and matches metadata duration PT8M49S and JSON-LD PT529S. Seek-slider aria-valuemax is 528. The player aria-valuetext says 8 Minutes 48 Seconds. Those seek figures do not match the visible length.",
+  "category": "Science & Technology",
+  "views": "41248",
+  "likes": "1921",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-24, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-19 is the next calendar day after index 98 (2023-07-18). The opened Meta publication page dates the paper July 18, 2023.",
+  "chapters": [
+    {"title": "Introduction to Llama 2", "start": "0:00"},
+    {"title": "Meta's Open Source Mission", "start": "0:36"},
+    {"title": "Model Specifications", "start": "1:29"},
+    {"title": "Microsoft Partnership", "start": "2:56"},
+    {"title": "Commercial Use and Limits", "start": "4:02"},
+    {"title": "Safety Focus and Delays", "start": "5:46"},
+    {"title": "Performance and Trade-offs", "start": "7:20"},
+    {"title": "How to Use Llama 2", "start": "8:09"}
+  ],
+  "chapters_note": "The watch-page chapters panel says These chapters are auto-generated.",
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/",
+    "https://www.llama2.ai/",
+    "https://huggingface.co/models?other=llama-2"
+  ],
+  "description_urls_opened": [
+    "https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/",
+    "https://www.llama2.ai/",
+    "https://huggingface.co/models?other=llama-2"
+  ],
+  "description_note": "The description says LLaMA 2 by Meta has finally dropped and lists size, flavors, partnerships, censorship, commercial use, quality, safety, and performance. Research links: Research Paper https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/, Test It Yourself https://www.llama2.ai/, and Download Models https://huggingface.co/models?other=llama-2. It does not link a Microsoft post, a license page, an arXiv abs page, or a GitHub repository. The fifth open was the paper PDF linked from the opened publication page.",
+  "tavily_searches": 5,
+  "firecrawl_opens": 5,
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "Meta Llama 2 announcement paper 7B 13B 70B 34B grouped-query attention",
+      "include_domains": ["ai.meta.com", "about.fb.com", "arxiv.org", "llama.meta.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/tavily-llama2-announcement-paper.json",
+      "sha256": "2549e46d6e88e10e840ab4eadaf604404b186dc46c1157e4b0868b8271c53339"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Microsoft Llama 2 preferred partner Meta commercial customers",
+      "include_domains": ["blogs.microsoft.com", "azure.microsoft.com", "news.microsoft.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/tavily-microsoft-llama2-partner.json",
+      "sha256": "5c9c80d5a33cac220b81703a5529e6e5a64a87d9846f9aeac397f18353b156b7"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Meta Llama 2 Hugging Face repository model card weights",
+      "include_domains": ["huggingface.co"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/tavily-llama2-huggingface.json",
+      "sha256": "288ced700a03a19007839fb013f0c24a8252b1d471f720e7e5911f1e530824ab"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Llama 2 license 700 million monthly active users commercial use",
+      "include_domains": ["ai.meta.com", "llama.meta.com", "huggingface.co"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/tavily-llama2-license-700m.json",
+      "sha256": "21e1ccfe04cc0c112e2f766fea6d990b7f7b47fab67e683d734d1759a134c6a8"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Llama 2 paper arxiv 2307.09288 context length carbon emissions safety",
+      "include_domains": ["arxiv.org"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/tavily-llama2-arxiv-paper.json",
+      "sha256": "590db94eb5c44f6bc8f42bd1aaef3d325de9177f1ab3823946f8cce04337a47a"
+    }
+  ],
+  "opens": [
+    {
+      "url": "https://www.youtube.com/watch?v=E-WOR6jfBLo",
+      "tool": "firecrawl",
+      "status": 200,
+      "formats": ["markdown", "html", "links"],
+      "maxAge": 0,
+      "capture_json": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/youtube-E-WOR6jfBLo.json",
+      "capture_md": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/youtube-E-WOR6jfBLo.md",
+      "capture_html": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/youtube-E-WOR6jfBLo.html",
+      "capture_json_sha256": "922bf528f68e4ea308f3bf2f0a7664663175bda6e74a975a08da68b952326b62",
+      "capture_md_sha256": "81d89b4b34d385eb3cdb8f25f95383929f72829bd343f5c0afbf47453aeeaf36",
+      "capture_html_sha256": "53b92ba22f4a8e5a6689ddbe1adb8e57f505f16925a48cb4a14f3c0a0ad7cbba",
+      "note": "Watch page. Transcript section omitted from the saved markdown. HTML kept for date, duration, and chapter recovery."
+    },
+    {
+      "url": "https://ai.meta.com/research/publications/llama-2-open-foundation-and-fine-tuned-chat-models/",
+      "tool": "firecrawl",
+      "status": 200,
+      "maxAge": 0,
+      "capture_json": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/meta-llama2-publication.json",
+      "capture_md": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/meta-llama2-publication.md",
+      "capture_json_sha256": "742b7f3fa89361c492a557fd49cba5d06bf968f85c300b4a1c6f824b434ae0e2",
+      "capture_md_sha256": "0f6c411ac470c5f864e14fe4a1a6adce07e4c5a1c63b931ed283b32478a0137a",
+      "note": "Description Research Paper page. Title Llama 2: Open Foundation and Fine-Tuned Chat Models. Visible date July 18, 2023. Publisher arxiv. Abstract says pretrained and fine-tuned models from 7 billion to 70 billion, Llama 2-Chat for dialogue, and may be a suitable substitute for closed-source models. Download the Paper points at a Meta CDN PDF. The page body does not state 34B, GQA, context length, carbon, or a 700 million user rule."
+    },
+    {
+      "url": "https://huggingface.co/models?other=llama-2",
+      "tool": "firecrawl",
+      "status": 200,
+      "maxAge": 0,
+      "capture_json": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/hf-models-llama-2.json",
+      "capture_md": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/hf-models-llama-2.md",
+      "capture_json_sha256": "9a6e0a5705a800ac55bc51492d9727da8e5e38df6052ae4712934059b10fb2b6",
+      "capture_md_sha256": "1624f1e39333ff9f8c11567addad16bb02f527437e8ea07cd8816debd33e04f1",
+      "note": "Description Download Models listing. Current retrieval shows 1,743 models with filter llama-2 and lists meta-llama Llama-2 7B, 13B, and 70B base and chat cards, including hf variants. It does not list a 34B card. It is not a 2023-07-19 snapshot. Individual model cards and a hosted demo were not opened from this listing."
+    },
+    {
+      "url": "https://www.llama2.ai/",
+      "tool": "firecrawl",
+      "status": 451,
+      "maxAge": 0,
+      "capture_json": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/llama2-ai-demo.json",
+      "capture_md": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/llama2-ai-demo.md",
+      "capture_json_sha256": "91127560b4475900c2a19ef5337cf456d78d532e34a1488333f31e281d5c86b9",
+      "capture_md_sha256": "d97508118cc4de287aee76ed864592061a71b9696da0a6f4c92189ce163e51cc",
+      "note": "Description Test It Yourself URL. Retrieval returned HTTP 451 Unavailable For Legal Reasons and the body This deployment is unavailable. No hosted 7B or 13B demo text was recovered."
+    },
+    {
+      "url": "https://scontent-lax3-2.xx.fbcdn.net/v/t39.2365-6/10000000_662098952474184_2584067087619170692_n.pdf?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=3c67a6&_nc_ohc=ECGbmBsRMVgQ7kNvwEreX2P&_nc_oc=AdpWblgdSvXpQpNXQyejhYlD2SPDi_K7zkW8NntbMx-6NL_X_eTA6eDaqSfgoSMuVKw&_nc_zt=14&_nc_ht=scontent-lax3-2.xx&_nc_gid=AOdvurzeedtONItVbH3SBA&_nc_ss=7b389&oh=00_AQVCnukoFswqxJCMFe9QaThb8yq4IdsaNf1wbKbDigJo6g&oe=6B324E7F",
+      "tool": "firecrawl",
+      "status": 200,
+      "parsers": ["pdf"],
+      "maxAge": 0,
+      "capture_json": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/llama2-paper-pdf.json",
+      "capture_md": "artifacts/runs/2616ca76-689a-402d-84d8-09db81b41372/captures/llama2-paper-pdf.md",
+      "capture_json_sha256": "28e8fb62b73354d8721b3e399d9a39a670fb86a17fa826b5b32acff20024d70b",
+      "capture_md_sha256": "bfa491d678d3203a8e2f573e57fa523d62ae6c4195d821fd40da7e8399e8b55a",
+      "note": "Paper PDF linked from the opened publication page. First scrape timed out; a retry of the same URL succeeded and is the saved capture. Metadata totalPages and numPages are 77. The paper releases Llama 2 and Llama 2-Chat at 7B, 13B, and 70B for research and commercial use, reports unreleased 34B variants delayed for red teaming, states a 40% larger pretraining corpus, context doubled from 2048 to 4096, GQA on 34B and 70B, A100 training, carbon figures, two reward models, a coding gap versus GPT-4, and a remaining gap versus GPT-4 and PaLM-2-L. It does not print 700 million users, Microsoft, or Hugging Face as the weight host."
+    }
+  ],
+  "pages_not_opened": [
+    "Microsoft Llama 2 partnership post",
+    "Llama 2 license or acceptable-use page",
+    "Meta Llama 2 announcement blog",
+    "Individual meta-llama Hugging Face model cards",
+    "https://github.com/facebookresearch/llama",
+    "arXiv abs page"
+  ],
+  "claim_support": {
+    "supported": [
+      "c8 and c81 in part: the paper abstract says Llama 2-Chat may be a suitable substitute for closed-source models, based on helpfulness and safety human evaluations. The paper does not say the model beats ChatGPT.",
+      "c13: the paper covers pretraining data, training details, hardware, fine-tuning, annotation, and safety.",
+      "c14, c15, c16: the paper releases Llama 2 and Llama 2-Chat at 7B, 13B, and 70B. The Hugging Face listing currently shows those Meta base and chat cards.",
+      "c17, c46, c48: the paper trained 34B variants, reports them, and says they are not releasing them, delaying the 34B release due to a lack of time to sufficiently red team.",
+      "c18: the paper says both training clusters use NVIDIA A100s.",
+      "c19, c73, c84: the paper says the pretraining corpus increased by 40% and that they trained on 40% more total tokens. Llama 1 token counts in Table 1 are 1.0T or 1.4T; Llama 2 is 2.0T.",
+      "c20, c85: the paper says context length doubled, and Appendix A.2.1 says the window expands from 2048 tokens to 4096 tokens. Table 1 lists Llama 1 as 2k and Llama 2 as 4k.",
+      "c22, c86: the paper says grouped-query attention was used to improve inference scalability for larger models. Table 1 marks GQA on 34B and 70B and not on 7B or 13B.",
+      "c23, c98 in part: the paper has a Training Hardware and Carbon Footprint section and estimates 539 tCO2eq, 100% offset. The announcement page was not opened, so the announcement half of c98 stays open.",
+      "c35: the paper says the models are released for research and commercial use, under a custom commercial license and Acceptable Use Policy. The license page itself was not opened.",
+      "c41 in part: the paper does report code benchmarks, including HumanEval. The caption claim that coding is missing from the paper is not supported.",
+      "c42, c43, c91: Table 4 lists Llama 2 70B HumanEval 29.9 versus GPT-4 67.0, and the paper says there is a significant gap on coding benchmarks versus GPT-3.5.",
+      "c44: the paper has a Safety section covering pretraining, fine-tuning, red teaming, and evaluation.",
+      "c47, c49, c50, c51, c93: Figure 17 lists Llama-2-Chat violation percentages 3.2, 3.4, 7.1, and 4.0 for 7B, 13B, 34B, and 70B. Figure 3 lists 3.2, 3.2, 7.0, and 3.9. The 34B figure is about double the released sizes. The caption graph description matches a safety-violation comparison that includes other open and closed models.",
+      "c55, c56, c74, c95 in part: the paper says helpfulness and safety sometimes trade off and that Meta trained two reward models, Helpfulness RM and Safety RM. The heard form saving matches safety.",
+      "c58, c59, c96: the paper says there is still a large gap between Llama 2 70B and GPT-4 and PaLM-2-L.",
+      "c60, c97 in part: the description Download Models listing currently shows Meta Llama 2 weight cards. The paper points code examples at https://github.com/facebookresearch/llama, which was not opened.",
+      "c62: the description contains the Research Paper, Test It Yourself, and Download Models links.",
+      "c80 in part: the publication page dates the paper July 18, 2023, one calendar day before published_on 2023-07-19. The caption this-morning line is not itself a calendar date."
+    ],
+    "contradicted": [
+      "c5 and c82 as a page-count reading: the opened PDF metadata reports 77 pages, not 76.",
+      "c41 as spoken: the paper is not silent on coding. It reports HumanEval and MBPP and a significant coding gap.",
+      "c45 and c92 as a page-count reading: Safety is Section 4, contents pages 20 through 31, plus Appendix A.4. That is a large safety block and not almost half of the 77-page PDF.",
+      "c60 as a code-location reading: the paper places code examples on GitHub facebookresearch/llama. The opened Hugging Face listing shows model cards and does not show a code repository.",
+      "c72 title line versus the paper: Table 1 in the extract shows Llama-2-70b-chat versus ChatGPT-0301 win 35.9, tie 31.5, loss 32.5. The paper does not say Llama 2 beats ChatGPT. The caption also does not say that."
+    ],
+    "left_open": [
+      "c12 and c83: no opened page states a 25 million dollar dataset-cost estimate.",
+      "c10 and c98: the Hugging Face contribution graph was not recovered from an opened announcement page.",
+      "c25 through c31 and c87: no Microsoft page was opened. The paper does not mention Microsoft or preferred-partner wording.",
+      "c33 and c88: the paper cites Llama 1 and does not say Llama 1 was leaked.",
+      "c34 and c89: Llama 1 commercial terms were not opened.",
+      "c36, c38, and c90: no opened page states a 700 million user permission rule or monthly-user counting. The license page was not opened.",
+      "c53 and c94: no opened page uses the word censored. The paper discusses safety tuning and red teaming.",
+      "c57 and c95 withholding: the paper describes two reward models and does not say those reward models were released. An explicit withhold sentence was not found.",
+      "c61 and c97 hosted demos: https://www.llama2.ai/ returned HTTP 451. No opened page names hosted 7B and 13B demos.",
+      "c21 later context growth, c52 consumer-GPU fit, c54 uncensored fine-tunes, and c63-c64 later rubric tests are future or opinion claims.",
+      "Whether Llama 2 weights were already on Hugging Face on the upload morning is not settled by the current listing.",
+      "The Microsoft post, license page, announcement blog, individual model cards, GitHub repository, and arXiv abs page were not opened."
+    ]
+  },
+  "retrieved_at": "2026-12-24T02:18:51Z"
+}
