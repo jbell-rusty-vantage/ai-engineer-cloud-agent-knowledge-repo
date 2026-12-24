@@ -1,0 +1,160 @@
+{
+  "video_id": "8jEGVaRKmFc",
+  "oldest_first_index": 98,
+  "published_on": "2023-07-18",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-07-18T07:39:08-07:00. That instant is 2023-07-18T14:39:08Z, so the UTC calendar date is also 2023-07-18. The visible Uploaded at line is 2023-07-18 and the visible Published at line is empty. HTML dateText is Jul 18, 2023. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "Breakthrough: Run Massive Models On Any Device (ex: LLaMA 65b)",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Breakthrough: Run Massive Models On Any Device (ex: LLaMA 65b)",
+  "channel": "Matthew Berman",
+  "length_visible": "05:53",
+  "duration_metadata": "PT5M54S",
+  "jsonld_duration": "PT354S",
+  "seek_aria_valuemax": 353,
+  "player_aria_valuetext_duration": "5 Minutes 53 Seconds",
+  "length_note": "Visible length is 05:53, which is 353 seconds and matches seek-slider aria-valuemax 353 and the player aria-valuetext 5 Minutes 53 Seconds. Metadata duration PT5M54S and JSON-LD PT354S are 354 seconds. Those metadata figures do not match the visible length.",
+  "category": "Science & Technology",
+  "views": "81107",
+  "likes": "4184",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-24, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-18 is the next calendar day after index 97 (2023-07-17).",
+  "chapters": [
+    {"title": "The future of AI", "start": "0:00"},
+    {"title": "The problem with LLMs", "start": "0:24"},
+    {"title": "Introducing Petals", "start": "1:44"},
+    {"title": "How Petals works", "start": "3:10"},
+    {"title": "Incentivizing network usage", "start": "4:26"},
+    {"title": "Getting started", "start": "5:05"}
+  ],
+  "description_urls": [
+    "https://forwardfuture.ai/",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "https://petals.dev/",
+    "https://research.yandex.com/blog/petals-decentralized-inference-and-finetuning-of-large-language-models",
+    "https://colab.research.google.com/drive/1uCphNY7gfAUkdDrTx21dZZwCOUDCMPw8?usp=sharing"
+  ],
+  "description_urls_opened": [
+    "https://petals.dev/",
+    "https://research.yandex.com/blog/petals-decentralized-inference-and-finetuning-of-large-language-models",
+    "https://colab.research.google.com/drive/1uCphNY7gfAUkdDrTx21dZZwCOUDCMPw8?usp=sharing"
+  ],
+  "description_note": "The description names Petals and says the project lets a viewer run even the largest models in a distributed fashion on any device. It names LLaMA, Bloom, and MPT. Research links: Petals https://petals.dev/, Research https://research.yandex.com/blog/petals-decentralized-inference-and-finetuning-of-large-language-models, and Petals Google Colab. It does not link a GitHub repository or an arXiv paper. An Update line says Sorry for the audio sync issue. The GitHub repository was opened because petals.dev, the Yandex post, and the Colab notebook name https://github.com/bigscience-workshop/petals. The paper named on those pages, arXiv 2209.01188, was not opened because the five-open limit was reached.",
+  "tavily_searches": 5,
+  "firecrawl_opens": 5,
+  "queries": [
+    {
+      "tool": "tavily_search",
+      "query": "Petals GitHub repository decentralized LLM swarm petals package",
+      "include_domains": ["github.com", "petals.dev"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/4046a023-f793-4f2a-a7d8-57d9d96108e5/captures/tavily-petals-github.json",
+      "sha256": "9f1dcc2b35b1e46c875315f8819683fa25a4a769c022db061259017faba864f7"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Petals LLaMA 65B tokens per second inference speed",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/4046a023-f793-4f2a-a7d8-57d9d96108e5/captures/tavily-llama-65b-speed.json",
+      "sha256": "9f1dcc2b35b1e46c875315f8819683fa25a4a769c022db061259017faba864f7"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Petals Google Colab notebook free client",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/4046a023-f793-4f2a-a7d8-57d9d96108e5/captures/tavily-petals-colab.json",
+      "sha256": "9f1dcc2b35b1e46c875315f8819683fa25a4a769c022db061259017faba864f7"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Petals paper arxiv BLOOM LLaMA distributed inference fine-tuning",
+      "include_domains": ["arxiv.org", "github.com"],
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/4046a023-f793-4f2a-a7d8-57d9d96108e5/captures/tavily-petals-paper.json",
+      "sha256": "9f1dcc2b35b1e46c875315f8819683fa25a4a769c022db061259017faba864f7"
+    },
+    {
+      "tool": "tavily_search",
+      "query": "Petals supported models BLOOM LLaMA private swarm Python client server",
+      "result": "HTTP 432 plan usage limit. No snippet was used.",
+      "capture_path": "artifacts/runs/4046a023-f793-4f2a-a7d8-57d9d96108e5/captures/tavily-petals-models-swarm.json",
+      "sha256": "9f1dcc2b35b1e46c875315f8819683fa25a4a769c022db061259017faba864f7"
+    }
+  ],
+  "opens": [
+    {
+      "url": "https://www.youtube.com/watch?v=8jEGVaRKmFc",
+      "tool": "firecrawl",
+      "status": 200,
+      "formats": ["markdown", "html", "links"],
+      "maxAge": 0,
+      "capture_json_sha256": "5851bb4a57396a8d7df0e504ab040ddd486b3f41cf4974c9d60b5e89d3b7da97",
+      "capture_md_sha256": "07af88e086dba45d9d79147e5b22895783b837bef9345432135a50f5e13ae402",
+      "note": "Watch page. Transcript section omitted from the saved markdown. HTML kept in the run capture for date, duration, and chapter recovery."
+    },
+    {
+      "url": "https://petals.dev/",
+      "tool": "firecrawl",
+      "status": 200,
+      "maxAge": 0,
+      "capture_json_sha256": "a177d82892d82959fd8b139c11d517704ba2e47409098605a9f10baa87f4507e",
+      "capture_md_sha256": "68fb351c9213b536a81a07a0c5686dd7f3d5d30f95fa69995319dde80a6e5268",
+      "note": "Official project page linked in the description. Current retrieval lists Llama 3.1, Mixtral, Falcon, and BLOOM, Colab, and up to 6 tokens/sec for Llama 2 70B. It is not a 2023-07-18 snapshot."
+    },
+    {
+      "url": "https://research.yandex.com/blog/petals-decentralized-inference-and-finetuning-of-large-language-models",
+      "tool": "firecrawl",
+      "status": 200,
+      "maxAge": 0,
+      "capture_json_sha256": "2bc59000fe266544a94f22333bf03ddc79c57417c470b67b6d5f5ad6d2b82ce7",
+      "capture_md_sha256": "d3c1c43f42860a36185ef8c22818a1c63f75b61f5a5881cbed7b825d6b52f6cf",
+      "note": "Yandex Research blog linked in the description. Names Petals, BLOOM, LLaMA, client and server roles, pip install -U petals, a self-hosted swarm, and arXiv 2209.01188. Benchmarks in the opened text are BLOOM-176B; the speed table is an image. The post says it was showcased at ACL 2023 Demonstrations and has no visible calendar date on this retrieval."
+    },
+    {
+      "url": "https://colab.research.google.com/drive/1uCphNY7gfAUkdDrTx21dZZwCOUDCMPw8?usp=sharing",
+      "tool": "firecrawl",
+      "status": 200,
+      "maxAge": 0,
+      "capture_json_sha256": "f1be65fbe8ca4a7cd4e4bec58c2e3b2e5c8214400cae271fcf1a8d6589419b22",
+      "capture_md_sha256": "3a3ea3384b30037a4e996dcfb3876c573ec62a6ff9c4609bab3e5877e9f34e89",
+      "note": "Description Colab notebook. Title is Petals - Getting started with Llama 2 and Stable Beluga 2 (GPU Colab). The notebook documents a Colab client, from petals import, inference, prompt-tuning, a private-swarm wiki link, and up to 5-6 tokens/sec. Saved cell outputs still print llama-65b-hf. The page does not say free tier. Executed-by lines include Friday, June 23, 2023."
+    },
+    {
+      "url": "https://github.com/bigscience-workshop/petals",
+      "tool": "firecrawl",
+      "status": 200,
+      "maxAge": 0,
+      "capture_json_sha256": "9e5c84b3f69878ed1fd20448dfbf94d513d945863656f43ff34444f8d260a716",
+      "capture_md_sha256": "044a45e75097f9abecd15bac7f9391f8633d1c6db6bab10107b60bffb73f35d0",
+      "note": "Official repository named by petals.dev, the Yandex post, and the Colab notebook. Current README lists Llama 3.1, Mixtral, Falcon, and BLOOM; a client import from petals; server commands; a private-swarm guide; Colab; up to 6 tokens/sec for Llama 2 70B; a Llama-65B prompt-tuning tutorial; and the ACL 2023 paper. It is not a 2023-07-18 snapshot. The wiki pages were not opened."
+    }
+  ],
+  "claim_support": {
+    "supported": [
+      "c15 and c48: the description and petals.dev name Petals as the decentralized project; the heard forms pedals and petals match that product.",
+      "c16: petals.dev and the GitHub README describe the design as BitTorrent-style.",
+      "c17, c18, c26, c27, c28: the Yandex post and GitHub README describe blocks on servers, a client that uses the network, and a client that need not manage routing.",
+      "c21 and c50: the description, petals.dev, GitHub README, and Colab notebook document a Google Colab client path. The free-tier wording is not on those pages.",
+      "c29 and c55: the Yandex post and GitHub README document a short server start and a private or self-hosted swarm.",
+      "c37: the Yandex post, Colab notebook, and GitHub README document inference and fine-tuning from petals imports.",
+      "c36 in part: opened pages still list BLOOM and a Llama family. They do not say those were the only families on 2023-07-18."
+    ],
+    "contradicted": [
+      "c23 and c49 as a current-page reading: no opened page states about 5 to 6 tokens per second on LLaMA 65B. The Colab 5-6 tokens/sec line does not name that model. petals.dev and GitHub attach up to 6 tokens/sec to Llama 2 70B.",
+      "c36 and c51 as a current-page reading: petals.dev, GitHub, and the Colab notebook list additional families beyond BLOOM and original LLaMA, including Llama 2 or Llama 3.1, Falcon, and Mixtral. Those pages are later retrievals, not a July 2023 snapshot."
+    ],
+    "left_open": [
+      "c24 and c52: no opened page says the best consumer GPU cannot run LLaMA 65B directly.",
+      "c12 and c53: no opened page states a thousand-dollar-plus GPU for a 33B model.",
+      "c31 and c54: GPT-4 mixture of experts was not opened.",
+      "c34, c35, and c56: no opened page documents a Petals blockchain or token reward.",
+      "c25 and c57: the on-screen speed table was not recovered from the caption or from an opened page.",
+      "c51 for 2023-07-18: whether support was then limited to BLOOM and LLaMA is not settled by the current pages.",
+      "The paper arXiv 2209.01188 was named and not opened.",
+      "Whether the Colab path was the free tier is not stated on the opened notebook."
+    ]
+  }
+}
