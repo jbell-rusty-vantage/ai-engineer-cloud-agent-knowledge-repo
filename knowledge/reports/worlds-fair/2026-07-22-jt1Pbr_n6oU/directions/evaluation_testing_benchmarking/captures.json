@@ -1,0 +1,266 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "category_code": "evaluation_testing_benchmarking",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T02:41:08Z",
+  "question": "What do opened sources establish about the retrieval-eval claims in jt1Pbr_n6oU: targeted questions matched to reporting standards, complexity tiers, live graph queries compared with agent answers, LLM as a judge, pass at one and stability, a feedback loop into the data model and schema descriptions, and any public eval suite, paper, repository, or demonstration the talk depends on, keeping heard pass at one separate from a named public benchmark unless a captured page equates them?",
+  "entity_ids": [
+    "c-retrieval-evals-heard",
+    "pr-sip-heard",
+    "c-gates-sip-heard"
+  ],
+  "scout_path": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "0c56e3d2692b098f8a0e9c5aee8c85122d3ef3cc2c6137422201a35ec6b23c1d",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "no_scout_url_existed": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 31 direction queries. HTTPS was not called. Further Tavily queries were not sent by this extractor. No URL was invented. Packet leads were not fetched. YouTube was not fetched. Guessed docs were not fetched.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_status": "plan_limit",
+  "scout_query_count": 31,
+  "scout_mcp_attempt_count": 31,
+  "scout_https_query_count": 0,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "guessed_docs_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "transcript_read": false,
+  "pages_opened": false,
+  "page_opened": false,
+  "page_captured": false,
+  "page_fetched": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "fetched": [],
+  "urls_failed": [],
+  "packages_named": [],
+  "package_named_by_capture": false,
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/evaluation_testing_benchmarking/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; urls []; Tavily HTTP 432; no scout URL existed; no page was opened"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/evaluation_testing_benchmarking/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. HTTPS was not called. Packet leads, the YouTube watch URL, the printed talk-page URL, printed LinkedIn URL, and packet Gates Foundation URLs are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages. No page was opened.",
+  "division": "heard Gates Foundation",
+  "division_note": "The talk is about heard Gates Foundation. Gates Foundation is a nonprofit, not a mega-company division of another parent, unless a source says otherwise. The speaker never names a team or division. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "heard_pass_at_one_not_equated_to_packet_pass_at_one": "Heard pass at one stays separate from packet pass-at-one. No scout URL existed, so no captured page equated those strings.",
+    "heard_pass_at_one_not_equated_to_named_public_metric_pass_at_1": "Heard pass at one stays separate from named public metric pass@1. No scout URL existed, so no captured page equated heard pass at one to a named public benchmark.",
+    "packet_pass_at_one_not_equated_to_named_public_metric_pass_at_1": "Packet pass-at-one stays separate from named public metric pass@1. No scout URL existed, so no captured page equated those strings.",
+    "heard_llm_as_a_judge_not_equated_to_hyphenated_llm_as_a_judge": "Heard LLM as a judge stays separate from hyphenated LLM-as-a-judge. No scout URL existed, so no captured page equated those strings.",
+    "heard_sip_not_equated_to_printed_strategic_intelligence_platform": "Heard SIP stays separate from printed strategic intelligence platform. No scout URL existed, so no captured page equated those strings.",
+    "heard_gates_foundation_not_equated_to_printed_catalog_cell": "Heard Gates Foundation stays separate from printed catalog cell Gates Foundation. Catalog cell Gates Foundation was not used as a resolved identity. No scout URL existed, so no captured page equated those strings.",
+    "unnamed_speaker_not_equated_to_printed_mike_phipps": "The unnamed speaker stays separate from printed Mike Phipps. The recording never says Mike or Phipps. Printed LinkedIn URL https://www.linkedin.com/in/mike-phipps-79339a38 was not opened. No scout URL existed, so no captured page equated them.",
+    "packet_urls_not_scout_results": "Packet URLs and YouTube description URLs, including https://www.linkedin.com/in/mike-phipps-79339a38, https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model, and https://www.youtube.com/watch?v=jt1Pbr_n6oU, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "youtube_url_not_invented": "The YouTube watch URL for jt1Pbr_n6oU was not returned by Tavily. It was not added from the catalog or packet. It was not opened.",
+    "talk_page_not_opened": "Printed talk-page URL https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model was not on the scout shortlist. This extractor did not fetch it.",
+    "no_named_public_benchmark_substituted": "Intake records that the recording names no benchmark. Pass at one and stability remain spoken eval measures. No named public benchmark was substituted for heard pass at one."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com Gates Foundation SIP eval",
+        "site:github.com strategic intelligence platform retrieval eval",
+        "Gates Foundation knowledge graph eval GitHub",
+        "site:github.com LLM as a judge",
+        "SIP knowledge graph public eval suite"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Intake records that the recording names no GitHub owner or repository path. No owner/repo, commit, or tag was returned."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org LLM as a judge retrieval",
+        "site:arxiv.org pass at one",
+        "site:arxiv.org knowledge graph retrieval evaluation",
+        "LLM as a judge arxiv",
+        "pass at one arxiv",
+        "site:arxiv.org pass@1",
+        "pass@1 arxiv",
+        "pass-at-one arxiv",
+        "site:arxiv.org LLM-as-a-judge"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL existed",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. Heard pass at one, packet pass-at-one, and named public metric pass@1 were searched as separate queries. Heard LLM as a judge and hyphenated LLM-as-a-judge were searched as separate queries. No abstract page was fetched. No PDF was saved. No method section was read. Intake records that the recording names no paper and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Gates Foundation SIP retrieval evals LLM as a judge",
+        "Gates Foundation knowledge graph eval questions reporting standards",
+        "strategic intelligence platform retrieval evals Gates Foundation",
+        "Gates Foundation SIP retrieval evaluation case study",
+        "targeted eval questions data owners reporting standards",
+        "Gates Foundation LLM as a judge"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "The case-study queries returned HTTP 432 and no URL. No named deployment, customer, or internal-system page was opened. Intake records that the spoken eval practice is an internal system and that no public customer deployment is named. Packet case-study URLs were not opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Your Moat Is Your Data Model retrieval evals feedback loop",
+        "jt1Pbr_n6oU retrieval evals",
+        "SIP pass at one stability demonstration"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube page and printed talk-page URL were not on the shortlist and were not fetched. No notebook, runnable example, or repository walk-through was captured. A slide claim without a repo or paper stays provisional."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "pass at one stability LLM as a judge",
+        "pass-at-one stability retrieval eval",
+        "pass@1 benchmark",
+        "SIP knowledge graph public eval suite",
+        "site:arxiv.org pass at one",
+        "pass at one arxiv",
+        "site:arxiv.org pass@1",
+        "pass@1 arxiv",
+        "pass-at-one arxiv"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "locator": "scout.json hunts.benchmark; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Heard pass at one was kept separate from packet pass-at-one and from named public metric pass@1. Tavily returned HTTP 432 and no URL. No captured page equated heard pass at one to a named public benchmark. Intake records that the recording names no benchmark. Pass at one and stability remain spoken eval measures. No benchmark page was opened."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "benchmark": "No benchmark URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for jt1Pbr_n6oU was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "Printed talk-page URL https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model was not on the scout shortlist. This extractor did not fetch it.",
+    "packet": "Packet URLs and YouTube description URLs, including https://www.linkedin.com/in/mike-phipps-79339a38, https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model, https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles, stayed leads. None was opened.",
+    "guessed_docs": "Guessed Gates Foundation, SIP, Neo4j, LLM-as-a-judge, or pass@1 documentation URLs were not added and were not fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "packet_leads_not_opened": [
+    "https://www.linkedin.com/in/mike-phipps-79339a38",
+    "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model",
+    "https://www.youtube.com/watch?v=jt1Pbr_n6oU",
+    "https://www.gatesfoundation.org/",
+    "https://www.gatesfoundation.org/about",
+    "https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=jt1Pbr_n6oU",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model",
+      "reason": "Printed YouTube-description talk-page lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://www.linkedin.com/in/mike-phipps-79339a38",
+      "reason": "Printed YouTube-description speaker URL. Scout did not shortlist this URL. The unnamed speaker was not equated to printed Mike Phipps. Not opened."
+    },
+    {
+      "url": "https://www.gatesfoundation.org/",
+      "reason": "Packet official Gates Foundation URL. Scout did not shortlist this URL. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. Not opened."
+    },
+    {
+      "url": "https://www.gatesfoundation.org/about",
+      "reason": "Packet Gates Foundation about-page lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles",
+      "reason": "Packet Gates Foundation article lead. Scout did not shortlist this URL. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "query_count": 31,
+    "mcp_attempt_count": 31,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "captures": [
+    {
+      "path": "directions/evaluation_testing_benchmarking/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "aec3c42f53380c73d03f52f61f3b5cd33217a5c2755e74cbcd5ec9c8a15946ed",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432; no scout URL existed; no page was opened"
+    }
+  ],
+  "note": "No scout URL existed. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no talk-page URL, opened no LinkedIn URL, opened no Gates Foundation packet URL, opened no guessed docs URL, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages. Packet URLs were not opened. Heard pass at one was not equated to packet pass-at-one or to named public metric pass@1. Heard LLM as a judge was not equated to hyphenated LLM-as-a-judge. Heard SIP was not equated to printed strategic intelligence platform. Heard Gates Foundation was not equated to printed catalog cell Gates Foundation. The unnamed speaker was not equated to printed Mike Phipps. No page was opened that could equate those strings. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No package was named by a capture. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

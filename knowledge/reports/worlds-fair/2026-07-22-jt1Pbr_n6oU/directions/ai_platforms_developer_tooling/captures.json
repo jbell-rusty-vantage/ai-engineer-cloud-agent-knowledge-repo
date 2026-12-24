@@ -1,0 +1,282 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T02:41:05Z",
+  "question": "What do opened sources establish about the SIP platform claims in jt1Pbr_n6oU: a heard strategic intelligence platform rolled out for enterprise use across the Gates Foundation, about 4,000 people, served to agents rather than as a defensible chat UI, and any public developer portal, SDK, API, repository, or product page the talk depends on, keeping the unnamed speaker, heard Gates Foundation, SIP, clawed, chat GPT, and clogged code separate from printed Mike Phipps, Gates Foundation, Claude, ChatGPT, and Claude Code unless a captured page equates them?",
+  "entity_ids": [
+    "p-speaker-unnamed-heard",
+    "p-mike-phipps-printed",
+    "o-gates-foundation-heard",
+    "o-gates-foundation-printed",
+    "pr-sip-heard",
+    "pr-strategic-intelligence-platform-heard",
+    "pr-sip-printed",
+    "c-sip-rollout-heard",
+    "c-gates-sip-heard",
+    "c-2023-grant-snapshot-heard"
+  ],
+  "scout_path": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/ai_platforms_developer_tooling/scout.json",
+  "scout_sha256": "6f9bb578b7d277834f6a8e52d22eb7309bd10b62c33c92dfe44f49565e38448d",
+  "https_response_path": null,
+  "https_response_sha256": null,
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 44 direction queries. HTTPS search was not called by this scout. Remaining unsent queries were not sent after the plan-limit stop. No URL was invented. Packet leads were not fetched. YouTube printed URLs were not fetched. Guessed docs were not fetched.",
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 44,
+  "scout_sent_query_count": 44,
+  "scout_unsent_query_count": 4,
+  "url_returned": false,
+  "url_fetched": false,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_cli": "not invoked; firecrawl was not on PATH; MCP firecrawl_scrape was preferred and was not called because no scout URL existed",
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "youtube_printed_urls_opened": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "transcript_read": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "packages_named": [],
+  "package_named_by_capture": false,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "locators": [],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": false,
+  "captures_dir": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/ai_platforms_developer_tooling/captures/",
+  "division": "heard Gates Foundation",
+  "division_note": "The talk is about heard Gates Foundation. Gates Foundation is a nonprofit, not a mega-company parent with a named cloud division, unless a source says otherwise. The speaker never names a team or division. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "unnamed_speaker_not_equated_to_printed_mike_phipps": "The speaker never says a personal name. The recording never says Mike or Phipps. Printed Mike Phipps was queried separately. No scout URL was available, so no captured page equated the unnamed speaker to printed Mike Phipps.",
+    "heard_gates_foundation_not_equated_to_printed_gates_foundation": "Heard Gates Foundation and printed catalog, YouTube, and packet Gates Foundation stay separate even though the spelling matches. No scout URL was available, so no captured page equated them.",
+    "heard_sip_not_equated_to_printed_strategic_intelligence_platform": "Heard SIP and heard strategic intelligence platform stay separate from printed SIP and printed Strategic Intelligence Platform. No scout URL was available, so no captured page equated them.",
+    "heard_clawed_not_equated_to_printed_claude": "Heard clawed stays separate from printed Claude. No scout URL was available, so no captured page equated them.",
+    "heard_chat_gpt_not_equated_to_printed_chatgpt": "Heard chat GPT stays separate from printed ChatGPT. No scout URL was available, so no captured page equated them.",
+    "heard_clogged_code_not_equated_to_printed_claude_code": "Heard clogged code stays separate from printed Claude Code. No scout URL was available, so no captured page equated them.",
+    "packet_urls_are_leads": "Packet URLs https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles are leads. Tavily returned no URL, so those packet URLs were not shortlisted, were not opened, and were not treated as discovered.",
+    "youtube_printed_urls_are_leads": "YouTube description URLs https://www.linkedin.com/in/mike-phipps-79339a38 and https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model are printed leads. They were not on the scout shortlist, were not opened, and were not added.",
+    "neo4j_mcp_out_of_scope": "Heard Neo4j, heard Neoforj, MCP, clawed chat, and co-work belong to retrieval_search_knowledge or tools_protocols_integrations. They were not queried here, were not shortlisted, and were not opened.",
+    "division": "The talk is about heard Gates Foundation. Gates Foundation is a nonprofit, not a mega-company parent with a named cloud division, unless a source says otherwise. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. The speaker never names a team or division. No searched page settled a division."
+  },
+  "packet_leads_not_opened": [
+    "https://www.gatesfoundation.org/",
+    "https://www.gatesfoundation.org/about",
+    "https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles"
+  ],
+  "youtube_printed_urls_not_opened": [
+    "https://www.youtube.com/watch?v=jt1Pbr_n6oU",
+    "https://www.linkedin.com/in/mike-phipps-79339a38",
+    "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.gatesfoundation.org/",
+      "reason": "Unconfirmed packet homepage lead. Scout listed packet gatesfoundation.org as a lead only. Tavily did not return it. shortlisted false. Packet leads are not scout-returned URLs. Heard Gates Foundation was not equated to printed Gates Foundation. Not fetched."
+    },
+    {
+      "url": "https://www.gatesfoundation.org/about",
+      "reason": "Unconfirmed packet about-page lead. Scout did not shortlist this URL. Heard Gates Foundation was not equated to printed Gates Foundation. Not opened."
+    },
+    {
+      "url": "https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles",
+      "reason": "Unconfirmed packet AI-principles lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jt1Pbr_n6oU",
+      "reason": "Scout did not shortlist this URL. YouTube was not fetched. Not invented as a shortlist URL."
+    },
+    {
+      "url": "https://www.linkedin.com/in/mike-phipps-79339a38",
+      "reason": "YouTube printed speaker URL. Scout did not shortlist this URL. The unnamed speaker was not equated to printed Mike Phipps. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model",
+      "reason": "YouTube printed talk-page URL. Scout did not shortlist this URL. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Gates Foundation SIP GitHub",
+        "Gates Foundation strategic intelligence platform GitHub",
+        "SIP Strategic Intelligence Platform GitHub",
+        "Mike Phipps GitHub",
+        "Gates Foundation GitHub"
+      ],
+      "unsent_queries": [
+        "SIP GitHub"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json queries hunt repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Repository hunt sent Tavily queries \"Gates Foundation SIP GitHub\", \"Gates Foundation strategic intelligence platform GitHub\", \"SIP Strategic Intelligence Platform GitHub\", \"Mike Phipps GitHub\", and \"Gates Foundation GitHub\", each with include_domains github.com. Every query returned HTTP 432 and no URL. \"SIP GitHub\" was not sent after repeated HTTP 432. Heard SIP and heard strategic intelligence platform were not equated to printed SIP Strategic Intelligence Platform. Printed Mike Phipps was not equated to the unnamed speaker. Intake records that the recording names no GitHub owner or repository path. No owner/repo, commit, or tag was returned. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "paper_hunt": "not_found",
+      "queries": [
+        "Gates Foundation SIP arxiv",
+        "Gates Foundation strategic intelligence platform arxiv",
+        "SIP Strategic Intelligence Platform arxiv",
+        "Mike Phipps arxiv"
+      ],
+      "unsent_queries": [
+        "Gates Foundation arxiv"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json queries hunt paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Paper hunt sent Tavily queries \"Gates Foundation SIP arxiv\", \"Gates Foundation strategic intelligence platform arxiv\", \"SIP Strategic Intelligence Platform arxiv\", and \"Mike Phipps arxiv\", each with include_domains arxiv.org. Every query returned HTTP 432 and no URL. \"Gates Foundation arxiv\" was not sent after repeated HTTP 432. Heard SIP was not equated to printed Strategic Intelligence Platform. No arXiv abs URL was returned. No abstract page was fetched. No PDF was saved. No method section was read. Intake records that the recording names no paper title, arXiv id, or spoken citation. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Gates Foundation SIP enterprise rollout",
+        "Gates Foundation 4000 people SIP",
+        "Gates Foundation 2023 grants 2000",
+        "Gates Foundation case study strategic intelligence platform",
+        "Gates Foundation 4000 employees"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Case-study hunt sent Tavily queries \"Gates Foundation SIP enterprise rollout\", \"Gates Foundation 4000 people SIP\", \"Gates Foundation 2023 grants 2000\", \"Gates Foundation case study strategic intelligence platform\", and \"Gates Foundation 4000 employees\". Every query returned HTTP 432 and no URL. Heard Gates Foundation was not equated to printed Gates Foundation. Intake records a heard SIP rollout across about 4,000 people and a 2023 grant snapshot, with no named public customer deployment. No named deployment URL was returned. No case-study page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "jt1Pbr_n6oU",
+        "Your Moat Is Your Data Model Mike Phipps Gates Foundation",
+        "SIP Gates Foundation demo",
+        "ai.engineer your-moat-is-your-data-model",
+        "Gates Foundation SIP agents chat UI",
+        "Gates Foundation SIP served to agents"
+      ],
+      "unsent_queries": [
+        "Your Moat Is Your Data Model"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Demonstration hunt sent Tavily queries \"jt1Pbr_n6oU\", \"Your Moat Is Your Data Model Mike Phipps Gates Foundation\", \"SIP Gates Foundation demo\", \"ai.engineer your-moat-is-your-data-model\", \"Gates Foundation SIP agents chat UI\", and \"Gates Foundation SIP served to agents\". Every query returned HTTP 432 and no URL. \"Your Moat Is Your Data Model\" was not sent after repeated HTTP 432. Printed catalog title Mike Phipps was used only in the printed-title query. The unnamed speaker was not used as Mike Phipps. Intake records a spoken SIP platform served to agents, with no captured talk-page, notebook, or repo walk-through URL. YouTube printed talk-page URL was not opened and was not shortlisted. No YouTube or demonstration URL was returned."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries_sent": [
+        "Gates Foundation SIP",
+        "Gates Foundation strategic intelligence platform",
+        "SIP Strategic Intelligence Platform Gates Foundation",
+        "Mike Phipps Gates Foundation",
+        "Gates Foundation",
+        "Gates Foundation official site",
+        "gatesfoundation.org",
+        "Mike Phipps",
+        "Gates Foundation developer portal",
+        "Gates Foundation SDK",
+        "Gates Foundation API",
+        "SIP Gates Foundation developer",
+        "clawed Gates Foundation",
+        "chat GPT Gates Foundation",
+        "clogged code Gates Foundation",
+        "Claude Gates Foundation",
+        "ChatGPT Gates Foundation",
+        "Claude Code Gates Foundation",
+        "gatesfoundation.org about",
+        "Gates Foundation artificial intelligence development principles",
+        "Gates Foundation developer docs",
+        "strategic intelligence platform",
+        "SIP Gates Foundation product page",
+        "Mike Phipps LinkedIn Gates Foundation"
+      ],
+      "queries_unsent": [
+        "linkedin.com/in/mike-phipps-79339a38"
+      ],
+      "http_status": 432,
+      "https_http_status": null,
+      "urls": [],
+      "locator": "scout.json queries hunt docs; MCP HTTP 432; HTTPS not called; shortlist []; urls []; no scout URL was available",
+      "reason": "Official-docs and developer-surface hunt sent Tavily queries for heard Gates Foundation SIP, heard strategic intelligence platform, printed SIP Strategic Intelligence Platform, printed Mike Phipps, heard Gates Foundation, printed Gates Foundation official site, packet gatesfoundation.org leads, developer portal, SDK, API, developer docs, product page, heard clawed, heard chat GPT, heard clogged code, printed Claude, printed ChatGPT, printed Claude Code, and printed Mike Phipps LinkedIn. Every sent query returned HTTP 432 and no URL. The YouTube printed LinkedIn URL query was not sent after the plan-limit stop. Packet URLs and YouTube printed URLs remain leads until Tavily returns them. No platform, SDK, API, repository, developer-portal, or product-page URL was returned. No official docs page was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for jt1Pbr_n6oU and the YouTube printed URLs https://www.linkedin.com/in/mike-phipps-79339a38 and https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model were not on the scout shortlist. This extractor did not fetch them.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles stayed leads. None was opened.",
+    "agent_orchestration": "This direction is ai_platforms_developer_tooling. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": null,
+    "https_fallback": "not called",
+    "https_response_path": null,
+    "cli": "not invoked; tvly was not on PATH; MCP was connected",
+    "query_count": 44,
+    "mcp_attempt_count": 44,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "status": "empty_shortlist",
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube printed URL, opened no GitHub page, opened no arXiv page, opened no guessed docs, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Packet URLs named in scout.json, including https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles, were leads only and were not fetched. YouTube printed URLs were not fetched. The unnamed speaker, heard Gates Foundation, SIP, clawed, chat GPT, and clogged code stay separate from printed Mike Phipps, Gates Foundation, Claude, ChatGPT, and Claude Code. No page was opened that could equate them. The August packet is a lead and is not evidence. No capture markdown was written. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written. No package was named by a capture."
+}

@@ -1,0 +1,685 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do opened sources establish about the retrieval-eval claims in jt1Pbr_n6oU: targeted questions matched to reporting standards, complexity tiers, live graph queries compared with agent answers, LLM as a judge, pass at one and stability, a feedback loop into the data model and schema descriptions, and any public eval suite, paper, repository, or demonstration the talk depends on, keeping heard pass at one separate from a named public benchmark unless a captured page equates them?",
+  "entity_ids": [
+    "c-retrieval-evals-heard",
+    "pr-sip-heard",
+    "c-gates-sip-heard"
+  ],
+  "do_not_equate": [
+    "Heard pass at one was searched as the recording eval-measure string. Packet pass-at-one was searched as a separate printed string. Named public metric pass@1 was searched as a separate string. No Tavily URL returned, so no captured page equated heard pass at one to packet pass-at-one or to pass@1.",
+    "Heard LLM as a judge was searched as the recording judge string. Hyphenated LLM-as-a-judge was searched as a separate paper-hunt string. No Tavily URL returned, so those strings were not equated.",
+    "Heard SIP was searched as the recording platform string. Printed strategic intelligence platform was searched as a separate string. No Tavily URL returned.",
+    "Heard Gates Foundation was searched as the recording affiliation string. Catalog cell Gates Foundation was not used as a resolved identity. No Tavily URL returned.",
+    "Packet URLs were leads only. YouTube description URLs, including https://www.linkedin.com/in/mike-phipps-79339a38 and https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model, were leads only. Tavily did not return them. They were not shortlisted and were not opened.",
+    "Intake records that the recording names no benchmark. Pass at one and stability are spoken eval measures, not named public benchmarks. No named public benchmark was substituted for heard pass at one."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "tvly: command not found",
+  "https_called": false,
+  "https_endpoint": null,
+  "https_http_status": null,
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "youtube_urls_opened": false,
+  "query_count": 31,
+  "mcp_attempt_count": 31,
+  "url_returned": false,
+  "stopped": true,
+  "stop_reason": "Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on every sent query. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. No URL was returned. tvly was not on PATH and was not installed. HTTPS was not called because the skill and knowledge/README.md do not document a Tavily HTTPS fallback for that plan limit, matching this run's intake.",
+  "queries": [
+    {
+      "query": "Gates Foundation SIP retrieval evals LLM as a judge",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-retrieval-evals-heard",
+        "product_pr-sip-heard",
+        "case_study_c-gates-sip-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "First MCP query for this direction. Heard Gates Foundation, SIP, retrieval evals, and LLM as a judge. HTTP 432, plan usage limit, no URL."
+    },
+    {
+      "query": "SIP retrieval evals complexity tiers live graph queries",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-retrieval-evals-heard",
+        "product_pr-sip-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for complexity tiers and live graph queries. HTTP 432, no URL."
+    },
+    {
+      "query": "Gates Foundation knowledge graph eval questions reporting standards",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-retrieval-evals-heard",
+        "case_study_c-gates-sip-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for targeted questions matched to reporting standards. HTTP 432, no URL."
+    },
+    {
+      "query": "pass at one stability LLM as a judge",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark",
+        "case_study_c-retrieval-evals-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard pass at one and stability searched as spoken eval measures. Packet pass-at-one and named public metric pass@1 were not used in this query. HTTP 432, no URL."
+    },
+    {
+      "query": "pass-at-one stability retrieval eval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet spelling pass-at-one searched separately from heard pass at one. HTTP 432, no URL."
+    },
+    {
+      "query": "pass@1 benchmark",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Named public metric pass@1 searched separately from heard pass at one. No captured page equated them. HTTP 432, no URL."
+    },
+    {
+      "query": "live graph queries compared with agent answers LLM as a judge",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-retrieval-evals-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for live graph queries compared with agent answers and LLM as a judge. HTTP 432, no URL."
+    },
+    {
+      "query": "eval feedback loop data model schema descriptions",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-retrieval-evals-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for the feedback loop into the data model and schema descriptions. HTTP 432, no URL."
+    },
+    {
+      "query": "strategic intelligence platform retrieval evals Gates Foundation",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "product_pr-sip-heard",
+        "case_study_c-gates-sip-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard strategic intelligence platform searched separately from heard SIP. HTTP 432, no URL."
+    },
+    {
+      "query": "site:github.com Gates Foundation SIP eval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for Gates Foundation SIP eval. Intake records that the recording names no GitHub owner or repository path. HTTP 432, no URL."
+    },
+    {
+      "query": "site:github.com strategic intelligence platform retrieval eval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for strategic intelligence platform retrieval eval. HTTP 432, no URL."
+    },
+    {
+      "query": "Gates Foundation knowledge graph eval GitHub",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for a Gates Foundation knowledge graph eval. HTTP 432, no URL."
+    },
+    {
+      "query": "site:arxiv.org LLM as a judge retrieval",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for heard LLM as a judge retrieval. No arXiv MCP is connected. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "site:arxiv.org pass at one",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for heard pass at one. Named public metric pass@1 was not used in this query. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "site:arxiv.org knowledge graph retrieval evaluation",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for knowledge graph retrieval evaluation. Intake records that the recording names no paper and no arXiv id. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "LLM as a judge arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard LLM as a judge plus arxiv. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "pass at one arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard pass at one plus arxiv. Packet pass-at-one and named public metric pass@1 were not used in this query. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "site:arxiv.org pass@1",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for named public metric pass@1, separately from heard pass at one. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "pass@1 arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Named public metric pass@1 plus arxiv, searched separately from heard pass at one. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Gates Foundation SIP retrieval evaluation case study",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for Gates Foundation SIP retrieval evaluation. Intake records that the spoken eval practice is an internal system and that no public customer deployment is named. HTTP 432, no URL."
+    },
+    {
+      "query": "Your Moat Is Your Data Model retrieval evals feedback loop",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt using the printed catalog title plus retrieval evals and the feedback loop. The YouTube talk-page URL was not used as a query result. HTTP 432, no URL."
+    },
+    {
+      "query": "jt1Pbr_n6oU retrieval evals",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for this video id plus retrieval evals. HTTP 432, no URL."
+    },
+    {
+      "query": "complexity tiers eval questions reporting standards",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-retrieval-evals-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for complexity tiers and eval questions matched to reporting standards. HTTP 432, no URL."
+    },
+    {
+      "query": "SIP knowledge graph public eval suite",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark",
+        "repository"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Hunt for any public eval suite the talk depends on. Intake records that the recording names no public benchmark. HTTP 432, no URL."
+    },
+    {
+      "query": "pass-at-one arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet spelling pass-at-one plus arxiv, searched separately from heard pass at one. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "site:github.com LLM as a judge",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard LLM as a judge. The recording names no GitHub owner. HTTP 432, no URL."
+    },
+    {
+      "query": "targeted eval questions data owners reporting standards",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-retrieval-evals-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for targeted eval questions worked with data owners to match reporting standards. HTTP 432, no URL."
+    },
+    {
+      "query": "retrieval eval stability LLM as a judge",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-retrieval-evals-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Direction hunt for stability as a spoken eval measure with LLM as a judge. HTTP 432, no URL."
+    },
+    {
+      "query": "site:arxiv.org LLM-as-a-judge",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for hyphenated LLM-as-a-judge, separately from heard LLM as a judge. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "SIP pass at one stability demonstration",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for SIP with heard pass at one and stability. Named public metric pass@1 was not used. HTTP 432, no URL."
+    },
+    {
+      "query": "Gates Foundation LLM as a judge",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-gates-sip-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Case-study hunt for Gates Foundation with heard LLM as a judge. HTTP 432, no URL."
+    }
+  ],
+  "urls": [],
+  "shortlist": [],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com Gates Foundation SIP eval",
+        "site:github.com strategic intelligence platform retrieval eval",
+        "Gates Foundation knowledge graph eval GitHub",
+        "site:github.com LLM as a judge",
+        "SIP knowledge graph public eval suite"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Intake records that the recording names no GitHub owner or repository path. No owner/repo was attached. No repository was filled from memory."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "site:arxiv.org LLM as a judge retrieval",
+        "site:arxiv.org pass at one",
+        "site:arxiv.org knowledge graph retrieval evaluation",
+        "LLM as a judge arxiv",
+        "pass at one arxiv",
+        "site:arxiv.org pass@1",
+        "pass@1 arxiv",
+        "pass-at-one arxiv",
+        "site:arxiv.org LLM-as-a-judge"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Heard pass at one, packet pass-at-one, and named public metric pass@1 were searched as separate queries. Heard LLM as a judge and hyphenated LLM-as-a-judge were searched as separate queries. Firecrawl was not used. Context7 was not used. Intake records that the recording names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "Gates Foundation SIP retrieval evals LLM as a judge",
+        "Gates Foundation knowledge graph eval questions reporting standards",
+        "strategic intelligence platform retrieval evals Gates Foundation",
+        "Gates Foundation SIP retrieval evaluation case study",
+        "targeted eval questions data owners reporting standards",
+        "Gates Foundation LLM as a judge"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. The spoken retrieval-eval practice, SIP, and Gates Foundation were searched. Intake records that the eval practice is an internal system and that no public customer deployment is named. Packet case-study URLs were not opened and were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "Your Moat Is Your Data Model retrieval evals feedback loop",
+        "jt1Pbr_n6oU retrieval evals",
+        "SIP pass at one stability demonstration"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. The printed talk title, this video id, and SIP pass at one stability were searched. The YouTube watch URL and the printed talk-page URL were not returned by Tavily and were not added. No page was scraped."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "pass at one stability LLM as a judge",
+        "pass-at-one stability retrieval eval",
+        "pass@1 benchmark",
+        "SIP knowledge graph public eval suite",
+        "site:arxiv.org pass at one",
+        "pass at one arxiv",
+        "site:arxiv.org pass@1",
+        "pass@1 arxiv",
+        "pass-at-one arxiv"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "reason": "Heard pass at one was searched separately from packet pass-at-one and from named public metric pass@1. Tavily returned HTTP 432 and no URL. No captured page equated heard pass at one to a named public benchmark. Intake records that the recording names no benchmark. Pass at one and stability remain spoken eval measures."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 31,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_query_count": 0,
+    "https_http_status": null,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "packet_urls_opened": false,
+    "youtube_urls_opened": false,
+    "parent_probe_mcp_http_status": 432,
+    "intake_mcp_http_status": 432,
+    "note": "Parent and intake already recorded MCP HTTP 432. This direction still sent 31 MCP tavily_search queries covering targeted questions matched to reporting standards, complexity tiers, live graph queries compared with agent answers, LLM as a judge, heard pass at one and stability, the feedback loop into the data model and schema descriptions, GitHub hunts, arxiv.org hunts, a public eval suite, a case study, and a demonstration. Heard pass at one was searched separately from packet pass-at-one and from named public metric pass@1. Every MCP call returned HTTP 432 and no URL. tvly was not on PATH and was not installed. HTTPS was not called. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No snippet was written. Packet URLs were not opened and were not invented onto the shortlist. YouTube printed URLs were not opened and were not shortlisted. No transcript text is in this file. No mission was seeded."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark"
+  ],
+  "url_count": 0,
+  "note": "MCP tavily_search returned HTTP 432 on every sent query. status is plan_limit. No Tavily URL was returned. The shortlist is empty. Heard pass at one was kept separate from packet pass-at-one and from named public metric pass@1. Firecrawl was not used. No snippet was written. Stopped after plan_limit."
+}

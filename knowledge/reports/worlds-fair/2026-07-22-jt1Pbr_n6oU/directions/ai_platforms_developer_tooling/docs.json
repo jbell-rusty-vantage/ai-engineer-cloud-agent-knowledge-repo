@@ -1,0 +1,144 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T02:42:18Z",
+  "question": "What do opened sources establish about the SIP platform claims in jt1Pbr_n6oU: a heard strategic intelligence platform rolled out for enterprise use across the Gates Foundation, about 4,000 people, served to agents rather than as a defensible chat UI, and any public developer portal, SDK, API, repository, or product page the talk depends on, keeping the unnamed speaker, heard Gates Foundation, SIP, clawed, chat GPT, and clogged code separate from printed Mike Phipps, Gates Foundation, Claude, ChatGPT, and Claude Code unless a captured page equates them?",
+  "captures_path": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/ai_platforms_developer_tooling/captures.json",
+  "scout_path": "artifacts/runs/e89283b6-4063-435f-af33-f2afad57f4f2/directions/ai_platforms_developer_tooling/scout.json",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "docs_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because this direction's captures named no package, library, or SDK from an opened page. captures.json records packages_named [], package_named_by_capture false, capture_count 0, captures [], fetched [], urls_fetched [], locators [], pages_opened false, pages_captured false, owner_repo null, and scout_shortlist_empty true. The scout shortlist is empty because Tavily MCP tavily_search returned HTTP 432 on all 44 scout queries and no URL. The extractor fetched no URL, opened no packet URL, opened no YouTube printed URL, and wrote no capture markdown. The captures directory is empty. Intake entities.json absent_kinds.library says the recording names no library or package. Question strings, scout queries including Gates Foundation SDK, packet leads, heard product names, and intake entities were not treated as captured packages. Claude, ChatGPT, Claude Code, Neo4j, and any other guessed library were not queried.",
+  "scout_shortlist_empty": true,
+  "captures_empty": true,
+  "capture_count": 0,
+  "page_captured": false,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "tavily_http_status": 432,
+  "named_but_not_queried": [
+    {
+      "name": "SIP",
+      "where": "captures.json question; captures.json entity_ids pr-sip-heard; captures.json name_separation.heard_sip_not_equated_to_printed_strategic_intelligence_platform; scout.json entity_ids pr-sip-heard; intake/entities.json pr-sip-heard",
+      "why": "Heard internal platform name. Heard SIP was not equated to printed SIP or printed Strategic Intelligence Platform. No page was opened. A heard product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "strategic intelligence platform",
+      "where": "captures.json question; captures.json entity_ids pr-strategic-intelligence-platform-heard; captures.json name_separation.heard_sip_not_equated_to_printed_strategic_intelligence_platform; scout.json entity_ids pr-strategic-intelligence-platform-heard; intake/entities.json pr-strategic-intelligence-platform-heard",
+      "why": "Heard internal platform name. Heard strategic intelligence platform was not equated to printed Strategic Intelligence Platform. No page was opened. A heard product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "SIP (Strategic Intelligence Platform)",
+      "where": "captures.json entity_ids pr-sip-printed; captures.json name_separation.heard_sip_not_equated_to_printed_strategic_intelligence_platform; scout.json entity_ids pr-sip-printed; intake/entities.json pr-sip-printed",
+      "why": "Printed YouTube and packet product string kept separate from heard SIP and heard strategic intelligence platform. Packet names are not captures. No capture named a SIP package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Gates Foundation SDK",
+      "where": "captures.json hunts.docs.queries_sent Gates Foundation SDK; scout.json query Gates Foundation SDK",
+      "why": "Scout docs-hunt query. A scout query string is not a captured package. Heard Gates Foundation was not equated to printed Gates Foundation. No SDK URL was returned. Not queried."
+    },
+    {
+      "name": "Gates Foundation",
+      "where": "captures.json division; captures.json name_separation.heard_gates_foundation_not_equated_to_printed_gates_foundation; scout.json entity_ids o-gates-foundation-heard and o-gates-foundation-printed; intake/entities.json o-gates-foundation-heard and o-gates-foundation-printed",
+      "why": "Heard affiliation and printed catalog, YouTube, and packet organization string share a spelling. No opened page equates them. An organization name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "clawed",
+      "where": "captures.json question; captures.json name_separation.heard_clawed_not_equated_to_printed_claude; captures.json hunts.docs queries clawed Gates Foundation; scout.json queries clawed Gates Foundation; intake/entities.json pr-clawed-heard",
+      "why": "Heard product string. Heard clawed was not equated to printed Claude. No page was opened. A heard product name is not a package named by a capture. Context7 was not queried for Claude or any guessed Claude SDK. Not queried."
+    },
+    {
+      "name": "Claude",
+      "where": "captures.json question; captures.json name_separation.heard_clawed_not_equated_to_printed_claude; captures.json hunts.docs queries Claude Gates Foundation; scout.json queries Claude Gates Foundation; intake/entities.json pr-claude-heard and pr-claude-printed",
+      "why": "Heard and printed product string kept separate from heard clawed. No page was opened. A product name is not a package named by a capture. Context7 was not queried for Claude. Not queried."
+    },
+    {
+      "name": "chat GPT",
+      "where": "captures.json question; captures.json name_separation.heard_chat_gpt_not_equated_to_printed_chatgpt; captures.json hunts.docs queries chat GPT Gates Foundation; scout.json queries chat GPT Gates Foundation; intake/entities.json pr-chat-gpt-heard",
+      "why": "Heard product string. Heard chat GPT was not equated to printed ChatGPT. No page was opened. A heard product name is not a package named by a capture. Context7 was not queried for ChatGPT or any guessed ChatGPT SDK. Not queried."
+    },
+    {
+      "name": "ChatGPT",
+      "where": "captures.json question; captures.json name_separation.heard_chat_gpt_not_equated_to_printed_chatgpt; captures.json hunts.docs queries ChatGPT Gates Foundation; scout.json queries ChatGPT Gates Foundation; intake/entities.json pr-chatgpt-printed",
+      "why": "Printed packet product string kept separate from heard chat GPT. Packet names are not captures. Context7 was not queried for ChatGPT. Not queried."
+    },
+    {
+      "name": "clogged code",
+      "where": "captures.json question; captures.json name_separation.heard_clogged_code_not_equated_to_printed_claude_code; captures.json hunts.docs queries clogged code Gates Foundation; scout.json queries clogged code Gates Foundation; intake/entities.json pr-clogged-code-heard",
+      "why": "Heard product string. Heard clogged code was not equated to printed Claude Code. No page was opened. A heard product name is not a package named by a capture. Context7 was not queried for Claude Code. Not queried."
+    },
+    {
+      "name": "Claude Code",
+      "where": "captures.json question; captures.json name_separation.heard_clogged_code_not_equated_to_printed_claude_code; captures.json hunts.docs queries Claude Code Gates Foundation; scout.json queries Claude Code Gates Foundation",
+      "why": "Printed product string kept separate from heard clogged code. No page was opened. A printed product name is not a package named by a capture. Context7 was not queried for Claude Code. Not queried."
+    },
+    {
+      "name": "unnamed speaker",
+      "where": "captures.json name_separation.unnamed_speaker_not_equated_to_printed_mike_phipps; scout.json entity_ids p-speaker-unnamed-heard; intake/entities.json p-speaker-unnamed-heard",
+      "why": "Heard speaker. The speaker never says a personal name. The unnamed speaker was not equated to printed Mike Phipps. A person is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Mike Phipps",
+      "where": "captures.json name_separation.unnamed_speaker_not_equated_to_printed_mike_phipps; scout.json entity_ids p-mike-phipps-printed; scout.json queries Mike Phipps Gates Foundation and Mike Phipps; intake/entities.json p-mike-phipps-printed",
+      "why": "Printed catalog, YouTube, and packet speaker string kept separate from the unnamed speaker. A person name is not a captured package. Not queried."
+    },
+    {
+      "name": "https://www.gatesfoundation.org/, https://www.gatesfoundation.org/about, and https://www.gatesfoundation.org/ideas/articles/artificial-intelligence-ai-development-principles",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=jt1Pbr_n6oU, https://www.linkedin.com/in/mike-phipps-79339a38, and https://ai.engineer/talks/jt1Pbr_n6oU-your-moat-is-your-data-model",
+      "where": "captures.json youtube_printed_urls_not_opened; captures.json not_opened; captures.json name_separation.youtube_printed_urls_are_leads",
+      "why": "YouTube printed URLs stayed leads. Scout did not shortlist them. They were not opened. A printed URL is not a captured package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries Gates Foundation SIP GitHub, Gates Foundation strategic intelligence platform GitHub, SIP Strategic Intelligence Platform GitHub, Mike Phipps GitHub, and Gates Foundation GitHub",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository path. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "Neo4j, Neoforj, MCP, clawed chat, and co-work",
+      "where": "captures.json name_separation.neo4j_mcp_out_of_scope; scout.json name_separation.neo4j_mcp_out_of_scope",
+      "why": "Heard Neo4j, heard Neoforj, MCP, clawed chat, and co-work belong to retrieval_search_knowledge or tools_protocols_integrations. This direction's captures did not name them as packages. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/ai_platforms_developer_tooling/captures.json",
+    "directions/ai_platforms_developer_tooling/scout.json",
+    "intake/entities.json"
+  ],
+  "division": "heard Gates Foundation",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false,
+  "note": "captures.json captures is empty, urls_fetched is empty, fetched is empty, packages_named is empty, package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 and no URL. No page was opened for this direction. No capture named a package, so resolve-library-id and query-docs were not called. Claude, ChatGPT, Claude Code, Neo4j, and any other guessed library were not queried. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. The unnamed speaker, heard Gates Foundation, SIP, clawed, chat GPT, and clogged code remain separate from printed Mike Phipps, Gates Foundation, Claude, ChatGPT, and Claude Code. Packet gatesfoundation.org leads and YouTube printed URLs were not opened. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file."
+}

@@ -1,0 +1,202 @@
+{
+  "video_id": "jt1Pbr_n6oU",
+  "bundle_id": "2026-07-22-jt1Pbr_n6oU",
+  "run_id": "e89283b6-4063-435f-af33-f2afad57f4f2",
+  "status": "draft",
+  "verifier": "bundle-verifier",
+  "checked_at": "2026-12-24T02:46:22Z",
+  "accepted": [
+    {
+      "claim_id": "c1",
+      "reason": "A locator search of the storage transcript found no Mike or Phipps. The recording says the Gates Foundation, our team, and SIP. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c2",
+      "reason": "Catalog line 829 and the YouTube capture and re-fetch print Mike Phipps, Gates Foundation. The catalog organization cell prints Gates Foundation."
+    },
+    {
+      "claim_id": "c3",
+      "reason": "A locator search of the recording found no Mike or Phipps. The unnamed speaker was not equated to printed Mike Phipps by the transcript. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c4",
+      "reason": "The talk-page capture prints Mike Phipps and Gates Foundation. A speaker-page re-fetch prints Mike Phipps, Lead AI Engineer, and Gates Foundation. An organization-page re-fetch prints Gates Foundation and Mike Phipps."
+    },
+    {
+      "claim_id": "c5",
+      "reason": "The YouTube capture and a re-fetch print uploaded_at 2026-07-22. Catalog line 829 prints Published 2026-07-22."
+    },
+    {
+      "claim_id": "c6",
+      "reason": "queue.json records storage_created_at 2026-08-23T21:20:07.739Z and date_basis catalog_published. Catalog Published is 2026-07-22. Storage time is not a publication date."
+    },
+    {
+      "claim_id": "c7",
+      "reason": "intake/continuity.json records match_count 0, person_match_count 0, and organization_match_count 0. Shared given name Mike is recorded as a non-match. No speaker match rests on a shared surname."
+    },
+    {
+      "claim_id": "c8",
+      "reason": "inputs/tavily-probe.json records MCP HTTP 432. intake/entities.json records Tavily MCP HTTP 432 and no URL. Direction scout.json files record HTTP 432 and empty shortlists."
+    },
+    {
+      "claim_id": "c9",
+      "reason": "The recording frames the moat as understanding of internal processes and heard tacet knowledge. Heard tacet knowledge was not equated to printed tacit knowledge. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c11",
+      "reason": "The recording names strategic intelligence platform or SIP, rolled out this past month for enterprise use across the Gates Foundation, about 4,000 people. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c12",
+      "reason": "The talk-page capture prints Strategic Intelligence Platform and says the team is building a knowledge graph that structures operational data for retrieval by agents."
+    },
+    {
+      "claim_id": "c13",
+      "reason": "A speaker-page re-fetch says the Strategic Intelligence Platform is built on Neo4j. The recording says Neo4j and later Neoforj. Those strings were kept separate. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c14",
+      "reason": "The recording describes siloed systems of record going into a data lakehouse, then a curation layer, then SIP with a cross-system semantic graph that agents can reason across. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c15",
+      "reason": "The talk-page chapter From Systems of Record to Agentic Intelligence says a lakehouse brings structured and unstructured data together for curation, and a cross-system semantic graph lets agents reason across the data."
+    },
+    {
+      "claim_id": "c17",
+      "reason": "The talk-page chapter From Raw to Curated Data says curation combines preprocessing, extraction and enrichment, and governance, and that tags can form graph connections while structured metadata becomes graph properties."
+    },
+    {
+      "claim_id": "c18",
+      "reason": "The recording describes an additive DAG funding hierarchy, a management hierarchy with a derived rollup manages m edge, and a people hierarchy stitching siloed HR systems. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c19",
+      "reason": "The talk-page capture describes a five-level funding hierarchy with IN_PATH links, and RELATED_TO links aligning divisions across three source systems."
+    },
+    {
+      "claim_id": "c20",
+      "reason": "The recording says meetings have documents that are chunked, with full text indexes, and that the whole model is four systems, one graph, one semantic layer exposed through MCP. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c21",
+      "reason": "The talk-page chapter Documents become discoverable in context says the model links meetings to documents and AI-tagged content segments, and that a full-text index can aid search and retrieval."
+    },
+    {
+      "claim_id": "c22",
+      "reason": "A re-fetch of the cited full-text indexes page prints the Full-text indexes heading, says a full-text index indexes STRING properties and can match within content, and says the indexes are powered by Apache Lucene. The page does not say the Gates Foundation created such an index."
+    },
+    {
+      "claim_id": "c24",
+      "reason": "The YouTube description and talk page print Claude and MCP. A speaker-page re-fetch says the platform delivers context inside existing tools such as Claude through the Model Context Protocol."
+    },
+    {
+      "claim_id": "c25",
+      "reason": "The recording says Neoforj has off-the-shelf MCP servers, that the team forked and modified them, including schema updates and conversation ids. No repository for that fork was named. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c26",
+      "reason": "A GitHub re-open of neo4j/mcp README at f46e72c94008ebab8e3500de93e66b40b3d75ed2 prints pip install neo4j-mcp-server and NEO4J_READ_ONLY. A re-open at 5b402e2c3448da21f56685678a83d7e17737d346 prints pip install neo4j-mcp-server and NEO4J_MCP_READ_ONLY. Those env names were kept separate."
+    },
+    {
+      "claim_id": "c27",
+      "reason": "A re-fetch of the current installation page prints uvx neo4j-mcp-server and brew install neo4j-mcp. The talk-day README prints pip install neo4j-mcp-server. Those install lines were kept separate."
+    },
+    {
+      "claim_id": "c28",
+      "reason": "A re-fetch of the Neo4j MCP introduction page says Neo4j MCP implements MCP and bridges any MCP-compatible client and a Neo4j instance. Prerequisites include a running Neo4j instance and the APOC plugin."
+    },
+    {
+      "claim_id": "c29",
+      "reason": "parent-pass/mcp-intro.json is titled What is the Model Context Protocol (MCP)?. parent-pass/claude-mcp.json records sourceURL https://docs.anthropic.com/en/docs/agents-and-tools/mcp redirected to that MCP introduction URL."
+    },
+    {
+      "claim_id": "c30",
+      "reason": "The recording describes data-owner eval questions, live graph queries, LLM as a judge, pass at one, and stability. Heard pass at one was not equated to printed pass@1. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c31",
+      "reason": "The talk-page capture says data owners and the eval team developed 93 reporting questions, and that pass@1 rises from 89.3% with Sonnet 4.6 Low to 94.6% in the other configurations, with stability from 96.0% to 98.9% (k=3). The claim stays provisional."
+    },
+    {
+      "claim_id": "c32",
+      "reason": "The recording's 2023 snapshot says over 2,000 grants, 100 plus countries, 4,000 employees, and total annual dispersement over 7 billion dollars. The talk page prints 2,396 grants, 135 countries, 1,422 grantees, and $7.75B. An annual-report re-fetch prints Total charitable support $7.75B. Those figures were kept separate. The claim stays contested. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c33",
+      "reason": "An About-page re-fetch prints Foundation facts for the year ended December 31, 2025: 2,215 Employees, 2,506 grants, and $8.47B Total charitable support. Those later figures are not the 2023 snapshot."
+    },
+    {
+      "claim_id": "c34",
+      "reason": "An organization-page re-fetch says the foundation adopted the Gates Foundation name in 2025. The recording says the Gates Foundation. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c35",
+      "reason": "A locator search of the recording found no paper title, arXiv id, or public SIP repository. A GitHub code-search re-open of the cited query returned third-party talk notes, not an official SIP repository. The claim stays insufficient. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c36",
+      "reason": "The talk-day neo4j/mcp README is a public Neo4j MCP server, not the SIP graph. A GitHub code-search re-open did not return an official Gates Foundation SIP source repository. The claim stays insufficient."
+    },
+    {
+      "claim_id": "c38",
+      "reason": "An AI-principles re-fetch prints The first principles guiding our work with AI, Mark Suzman, May 21, 2023, ChatGPT, and an internal Global AI Task Force. The page does not name SIP, Neo4j, or this talk."
+    },
+    {
+      "claim_id": "c39",
+      "reason": "The recording names a second entry point under construction: constrained workflow experiences through co-work or clawed chat, with MCP apps. Heard co-work and clawed chat were not equated to printed product names. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c40",
+      "reason": "The talk-page chapter UX with SIP says Claude checks the SIP schema and runs a Cypher query, and that enterprise workflows are still being built."
+    },
+    {
+      "claim_id": "c41",
+      "reason": "The recording presents SIP as an internal platform and names no public customer deployment. The homepage capture prints Gates Foundation Official Website and does not name a public SIP customer. The claim stays insufficient. Transcript text was not copied."
+    },
+    {
+      "claim_id": "c42",
+      "reason": "Direction scout.json files record empty Tavily shortlists. Parent-pass captures exist for YouTube, the talk page, the homepage, and MCP docs. Re-fetches confirmed the speaker page, organization page, About page, annual report, AI principles article, Neo4j MCP pages, and full-text index docs."
+    }
+  ],
+  "rejected": [
+    {
+      "claim_id": "c10",
+      "reason": "The talk-page capture prints tacit knowledge, and the recording says tacet knowledge. A speaker-page re-fetch does not print tacit knowledge. The claim cites s4 for that printed string."
+    },
+    {
+      "claim_id": "c16",
+      "reason": "The recording describes filtering, dduplication, semantic chunking, structured field extraction, tagging, figure-to-text conversion, PII masking, and entitlements. The claim rewrites heard dduplication to deduplication."
+    },
+    {
+      "claim_id": "c23",
+      "reason": "The recording says the chat interface was not defensible and that the platform is served through MCP. At the serving-path locator it says users themselves are included already or chat GPT. The claim rewrites that line to users are already in clawed or chat GPT."
+    },
+    {
+      "claim_id": "c37",
+      "reason": "No run capture records that Context7 MCP returned Monthly quota exceeded or that HTTPS selected /websites/neo4j. Direction docs.json files say Context7 was not called and Monthly quota was not tested."
+    }
+  ],
+  "accepted_snippets": [
+    {
+      "snippet_id": "sn1",
+      "reason": "The body pip install neo4j-mcp-server is in README.md at commit f46e72c94008ebab8e3500de93e66b40b3d75ed2."
+    },
+    {
+      "snippet_id": "sn2",
+      "reason": "The body uvx neo4j-mcp-server is on a re-fetch of https://neo4j.com/docs/mcp/current/installation/."
+    },
+    {
+      "snippet_id": "sn3",
+      "reason": "The JSON body is in README.md at commit f46e72c94008ebab8e3500de93e66b40b3d75ed2, including NEO4J_READ_ONLY."
+    },
+    {
+      "snippet_id": "sn4",
+      "reason": "The Cypher body is on a re-fetch of the cited full-text indexes page."
+    }
+  ],
+  "rejected_snippets": [],
+  "notes": "Heard tacet knowledge, Neo4j, Neoforj, clawed, chat GPT, clogged code, co-work, clawed chat, pass at one, dduplication, and dispersement were not equated to printed tacit knowledge, Neo4j, Claude, ChatGPT, Claude Code, pass@1, deduplication, or disbursement. The unnamed speaker was not equated to printed Mike Phipps. Gates Foundation is a nonprofit; no mega-company parent/division mismatch was found. Continuity match_count is 0; no speaker match rests on a shared surname. No paper abstract was used as a method explanation. sn1, sn2, sn3, and sn4 were found at the cited locators; no snippet was dropped. Status stays draft. The bundle is not marked accepted. guide.md was not rewritten.",
+  "snippet_dropped": false,
+  "snippets_to_drop": []
+}
