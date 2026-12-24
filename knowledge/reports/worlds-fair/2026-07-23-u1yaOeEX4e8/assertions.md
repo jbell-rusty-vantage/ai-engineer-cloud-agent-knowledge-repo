@@ -1,0 +1,35 @@
+# Assertions
+
+- `c1` asserted from the transcript: the speaker says myself Ritik and that he leads the payments team in JP Morgan.
+- `c2` asserted from catalog line 831.
+- `c3` asserted: heard Ritik and JP Morgan stay separate from printed Ritvik Pandya, JP Morgan Chase, JPMorgan Chase, and J.P. Morgan Payments.
+- `c4` asserted from the YouTube capture.
+- `c5` asserted from the talk page.
+- `c6` asserted: catalog date, YouTube upload fields, and storage time stay distinct. Storage time is cited from queue.json.
+- `c7` asserted from `intake/continuity.json`.
+- `c8` asserted from the intake Tavily record and the four direction scout files. Parent-pass tools are `c40`.
+- `c9`–`c18` asserted from the transcript locators named in `claims.jsonl`, using recording wording after verifier corrections to `c9`, `c12`, and `c17`.
+- `c19` contested: YouTube description figures are absent from the storage transcript.
+- `c20` contested: the talk page names DeathStarBench; the recording says star bench.
+- `c21` asserted from the speaker page.
+- `c22` asserted from the organization page.
+- `c23` asserted from the JPMorganChase about page.
+- `c24` asserted from the J.P. Morgan Payments developer-portal page.
+- `c25` asserted from the talk-page Resources list and the DeathStarBench repository.
+- `c26` asserted from the arXiv 1905.11055 abstract. The abstract supports existence, not this talk's detector.
+- `c27` asserted from OpenTelemetry documentation.
+- `c28` asserted from the 2022-09-26 tail-sampling post.
+- `c29` asserted from Kafka documentation.
+- `c30` asserted from Neo4j documentation.
+- `c31` asserted from the JMLR MMD paper. The abstract supports the MMD definition, not this talk's detector.
+- `c32` asserted: TADBench is a packet lead, not a talk-page resource and not a spoken repository. Packet README is `s24`.
+- `c33` asserted: if-opentelemetry-tracegen is a packet lead whose current README heading is Snowglobe. Packet README is `s24`.
+- `c34` insufficient: GitHub search total_count 0 is saved in the run capture.
+- `c35` asserted from the personal site and the YouTube LinkedIn URL.
+- `c36` asserted: heard Ritik stays separate from printed Ritvik Pandya.
+- `c37` asserted: Context7 MCP quota failed; HTTPS returned a .NET sample the talk did not name. The excerpt is saved in the run capture.
+- `c38` insufficient: no public customer deployment is named.
+- `c39` asserted: the talk-page TypeScript block is not a cited repository file.
+- `c40` asserted from the parent-pass captures.
+- `c41` asserted: heard technical strings stay beside packet spellings.
+- `c42` asserted: speaker-page JPMorgan Chase stays beside heard JP Morgan.

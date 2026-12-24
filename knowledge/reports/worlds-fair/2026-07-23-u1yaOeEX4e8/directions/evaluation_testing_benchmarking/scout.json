@@ -1,0 +1,614 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "run_id": "9426cbf1-4b17-47f0-a2ef-242a7fd653f4",
+  "category_code": "evaluation_testing_benchmarking",
+  "question": "What do opened sources establish about the benchmark and detection-method claims in u1yaOeEX4e8: heard open telemetry and star bench, 7 days of millions of injected traces, an injected problem or anomaly, training before live use, MMD or KL, and any public StarBench, TADBench, paper, or demonstration repository the talk depends on, keeping heard star bench separate from packet StarBench and from packet TADBench unless a captured page equates them?",
+  "entity_ids": [
+    "b-star-bench-heard",
+    "b-starbench-packet",
+    "r-tadbench-packet",
+    "c-seven-day-trace-benchmark-heard",
+    "proto-open-telemetry-heard"
+  ],
+  "do_not_equate": [
+    "Heard star bench was not equated to packet StarBench. Those strings were searched as separate queries. No Tavily URL returned, so no captured page equated them.",
+    "Heard star bench was not equated to packet TADBench. Packet TADBench was searched as TADBench, nkalgo TADBench, site:github.com TADBench, TADBench arxiv, site:arxiv.org TADBench, and https://github.com/nkalgo/TADBench. No Tavily URL returned.",
+    "Packet StarBench was not equated to packet TADBench. Those strings were searched as separate queries. No Tavily URL returned.",
+    "Heard open telemetry was not equated to packet OpenTelemetry. Those strings were searched as separate queries. No Tavily URL returned.",
+    "Packet URL https://github.com/nkalgo/TADBench was a lead only. Tavily returned no URL, so that string was not shortlisted.",
+    "Packet if-opentelemetry-tracegen is outside this direction's entity ids and was not hunted here."
+  ],
+  "tool": "tavily_search",
+  "http_status": 432,
+  "status": "plan_limit",
+  "cli": "not invoked; tvly was not on PATH and was not installed",
+  "https_fallback": "not called",
+  "firecrawl": "not called",
+  "extract_called": false,
+  "arxiv_mcp": "not connected",
+  "context7_called": false,
+  "snippets_written": false,
+  "packet_urls_opened": false,
+  "query_count": 26,
+  "mcp_attempt_count": 26,
+  "url_returned": false,
+  "stopped": true,
+  "stop_reason": "Tavily MCP tavily_search returned HTTP 432, a plan usage limit, on every sent query. No URL was returned. The shortlist is empty.",
+  "queries": [
+    {
+      "query": "star bench open telemetry 7 days injected traces",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-star-bench-heard",
+        "protocol_proto-open-telemetry-heard",
+        "case_study_c-seven-day-trace-benchmark-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard star bench and heard open telemetry with the 7 days injected-trace claim. Packet StarBench, packet TADBench, and packet OpenTelemetry were not used in this query."
+    },
+    {
+      "query": "star bench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-star-bench-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard star bench searched separately from packet StarBench and packet TADBench."
+    },
+    {
+      "query": "StarBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-starbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet StarBench searched separately from heard star bench and packet TADBench."
+    },
+    {
+      "query": "TADBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository_r-tadbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet TADBench searched separately from heard star bench and packet StarBench. The recording names no repository."
+    },
+    {
+      "query": "nkalgo TADBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository_r-tadbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet repository lead nkalgo/TADBench. The packet URL was not opened. Tavily returned no URL."
+    },
+    {
+      "query": "open telemetry star bench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "protocol_proto-open-telemetry-heard",
+        "benchmark_b-star-bench-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard open telemetry with heard star bench. Packet OpenTelemetry and packet StarBench were not used in this query."
+    },
+    {
+      "query": "7 days millions of injected traces anomaly",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-seven-day-trace-benchmark-heard",
+        "demonstration"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard 7 days of millions of injected traces and an injected anomaly. No repository or dataset URL is spoken."
+    },
+    {
+      "query": "MMD or KL anomaly detection",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "detection_method"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard MMD or KL. Packet KL divergence was not substituted as a settled expansion."
+    },
+    {
+      "query": "star bench arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-star-bench-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard star bench plus arxiv. Packet StarBench was not used. No arXiv MCP is connected."
+    },
+    {
+      "query": "StarBench arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-starbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet StarBench plus arxiv, searched separately from heard star bench."
+    },
+    {
+      "query": "TADBench arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "repository_r-tadbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet TADBench plus arxiv, searched separately from heard star bench and packet StarBench."
+    },
+    {
+      "query": "site:github.com star bench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-star-bench-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard star bench. Packet StarBench and packet TADBench were not used."
+    },
+    {
+      "query": "site:github.com StarBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "benchmark_b-starbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for packet StarBench, searched separately from heard star bench and packet TADBench."
+    },
+    {
+      "query": "site:github.com TADBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository_r-tadbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for packet TADBench, searched separately from heard star bench and packet StarBench."
+    },
+    {
+      "query": "site:arxiv.org star bench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-star-bench-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for heard star bench. No arXiv MCP is connected. No abs URL returned."
+    },
+    {
+      "query": "site:arxiv.org StarBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "benchmark_b-starbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for packet StarBench, separately from heard star bench."
+    },
+    {
+      "query": "site:arxiv.org TADBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "repository_r-tadbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "arxiv.org searched through Tavily for packet TADBench, separately from heard star bench and packet StarBench."
+    },
+    {
+      "query": "inject the problem or anomaly train before live",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "case_study_c-seven-day-trace-benchmark-heard",
+        "demonstration"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard injected problem or anomaly and training before live use."
+    },
+    {
+      "query": "open telemetry official documentation",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "protocol_proto-open-telemetry-heard",
+        "official_docs"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Heard open telemetry official docs. Packet OpenTelemetry was not substituted in this query."
+    },
+    {
+      "query": "maximum mean discrepancy KL divergence arxiv",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "paper",
+        "detection_method"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Paper hunt for the detection methods the talk names as MMD or KL. The recording names no paper title or arXiv id. No abs URL returned."
+    },
+    {
+      "query": "u1yaOeEX4e8",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for the assigned video_id. Tavily returned no URL. The YouTube watch URL was not invented onto the shortlist."
+    },
+    {
+      "query": "StarBench benchmarking OpenTelemetry traces anomaly injection",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "benchmark_b-starbench-packet",
+        "packet_lead"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet web-research query using packet StarBench and packet OpenTelemetry. Heard star bench and heard open telemetry were not rewritten into this query as settled identities."
+    },
+    {
+      "query": "https://github.com/nkalgo/TADBench",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository_r-tadbench-packet"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet repository URL searched as a lead. The URL was not opened. Tavily did not return it, so it was not shortlisted."
+    },
+    {
+      "query": "site:github.com open telemetry",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "repository",
+        "protocol_proto-open-telemetry-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Repository hunt for heard open telemetry. Packet OpenTelemetry was not used in this query."
+    },
+    {
+      "query": "OpenTelemetry",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "packet_open_telemetry"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Packet OpenTelemetry searched separately from heard open telemetry. No Tavily URL returned, so those strings were not equated."
+    },
+    {
+      "query": "injected traces anomaly detection demonstration",
+      "tool": "tavily_search",
+      "sent": true,
+      "http_status": 432,
+      "status": "plan_limit",
+      "search_depth": "advanced",
+      "max_results": 10,
+      "topic": "general",
+      "url_returned": false,
+      "urls": [],
+      "hunt": [
+        "demonstration",
+        "case_study_c-seven-day-trace-benchmark-heard"
+      ],
+      "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+      "note": "Demonstration hunt for injected traces and anomaly detection. No demonstration URL returned."
+    }
+  ],
+  "url_shortlist": [],
+  "shortlist": [],
+  "urls": [],
+  "not_shortlisted": [
+    {
+      "url": "https://github.com/nkalgo/TADBench",
+      "reason": "Packet repository lead. Tavily did not return this URL. Not opened. Not shortlisted. Heard star bench was not equated to packet TADBench."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com star bench",
+        "site:github.com StarBench",
+        "site:github.com TADBench",
+        "nkalgo TADBench",
+        "https://github.com/nkalgo/TADBench",
+        "site:github.com open telemetry"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Heard star bench, packet StarBench, and packet TADBench were searched as separate GitHub queries. Packet URL https://github.com/nkalgo/TADBench was not returned and was not added. The recording names no GitHub owner or repository path. No owner/repo was attached."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "star bench arxiv",
+        "StarBench arxiv",
+        "TADBench arxiv",
+        "site:arxiv.org star bench",
+        "site:arxiv.org StarBench",
+        "site:arxiv.org TADBench",
+        "MMD or KL anomaly detection",
+        "maximum mean discrepancy KL divergence arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Heard star bench, packet StarBench, and packet TADBench were searched separately. MMD or KL was searched without substituting a paper title the recording does not name. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. Context7 was not used. Intake records that the recording names no paper and no arXiv id."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "star bench open telemetry 7 days injected traces",
+        "7 days millions of injected traces anomaly",
+        "inject the problem or anomaly train before live"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. The heard seven-day injected-trace benchmark, the injected problem or anomaly, and training before live use were searched. No public dataset or named deployment URL was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "u1yaOeEX4e8",
+        "injected traces anomaly detection demonstration",
+        "7 days millions of injected traces anomaly",
+        "inject the problem or anomaly train before live"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. The assigned video_id and the injected-trace demonstration were searched. No page was scraped. The assigned YouTube watch URL was not shortlisted because Tavily returned no URL and this assignment says the shortlist is empty when no URL returns."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "star bench",
+        "StarBench",
+        "TADBench",
+        "open telemetry star bench",
+        "star bench open telemetry 7 days injected traces",
+        "StarBench benchmarking OpenTelemetry traces anomaly injection"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "reason": "Heard star bench was searched separately from packet StarBench and from packet TADBench. Heard open telemetry was searched separately from packet OpenTelemetry. Tavily returned HTTP 432 and no URL. No printed benchmark name was substituted for the heard star bench string."
+    },
+    "official_docs": {
+      "status": "insufficient",
+      "queries": [
+        "open telemetry official documentation",
+        "OpenTelemetry"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no official-docs URL. Heard open telemetry was searched separately from packet OpenTelemetry. No docs page was opened."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 26,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "url_returned": false,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "https_called": false,
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Parent intake already observed HTTP 432. This direction still sent 26 MCP tavily_search queries covering heard star bench, packet StarBench, and packet TADBench as separate strings, plus heard open telemetry separately from packet OpenTelemetry, the 7-day injected-trace claim, injected problem or anomaly, training before live use, MMD or KL, GitHub hunts, arxiv.org hunts, official docs, and the assigned video_id. Every MCP call returned HTTP 432 and no URL. HTTPS api.tavily.com/search was not called. Firecrawl was not used. tavily_extract was not used. Context7 was not used. No snippet was written. Packet URLs were not opened and were not invented onto the shortlist. Heard star bench was not equated to packet StarBench or packet TADBench. No transcript text is in this file. No mission was seeded."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark",
+    "official_docs"
+  ],
+  "url_count": 0,
+  "shortlist_count": 0,
+  "note": "MCP tavily_search returned HTTP 432 on every sent query. status is plan_limit. No Tavily URL was returned. The shortlist is empty. Heard star bench was searched separately from packet StarBench and from packet TADBench. Heard open telemetry was searched separately from packet OpenTelemetry. Packet URL https://github.com/nkalgo/TADBench stayed a lead. Firecrawl was not used. No snippet was written. Stopped after plan_limit."
+}

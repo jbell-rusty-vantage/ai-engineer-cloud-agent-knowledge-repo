@@ -1,0 +1,282 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "run_id": "9426cbf1-4b17-47f0-a2ef-242a7fd653f4",
+  "category_code": "evaluation_testing_benchmarking",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T00:41:14Z",
+  "question": "What do opened sources establish about the benchmark and detection-method claims in u1yaOeEX4e8: heard open telemetry and star bench, 7 days of millions of injected traces, an injected problem or anomaly, training before live use, MMD or KL, and any public StarBench, TADBench, paper, or demonstration repository the talk depends on, keeping heard star bench separate from packet StarBench and from packet TADBench unless a captured page equates them?",
+  "entity_ids": [
+    "b-star-bench-heard",
+    "b-starbench-packet",
+    "r-tadbench-packet",
+    "c-seven-day-trace-benchmark-heard",
+    "proto-open-telemetry-heard"
+  ],
+  "scout_path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/evaluation_testing_benchmarking/scout.json",
+  "scout_sha256": "7278b41b6153f346b130fb1bf87388168c8705571a201f8a1cbb8fff4af42c54",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "no_scout_url_existed": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on twenty-six direction queries. HTTPS was not called. Further Tavily queries were not sent by this extractor. No URL was invented. Packet leads were not fetched. YouTube was not fetched. Packet TADBench was not fetched. Guessed docs were not fetched.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_status": "plan_limit",
+  "scout_query_count": 26,
+  "scout_mcp_attempt_count": 26,
+  "scout_https_query_count": 0,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "guessed_docs_fetched": false,
+  "tadbench_opened": false,
+  "tadbench_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "page_opened": false,
+  "page_captured": false,
+  "page_fetched": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "fetched": [],
+  "urls_failed": [],
+  "packages_named": [],
+  "package_named_by_capture": false,
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/evaluation_testing_benchmarking/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; urls []; Tavily HTTP 432; no scout URL existed; no page was opened"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/evaluation_testing_benchmarking/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. HTTPS was not called. Packet leads, the YouTube watch URL, packet TADBench, and guessed docs are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages. No page was opened.",
+  "name_separation": {
+    "heard_star_bench_not_equated_to_packet_starbench": "Heard star bench stays separate from packet StarBench. No scout URL existed, so no captured page equated those strings.",
+    "heard_star_bench_not_equated_to_packet_tadbench": "Heard star bench stays separate from packet TADBench. Packet URL https://github.com/nkalgo/TADBench was not opened. No scout URL existed, so no captured page equated those strings.",
+    "packet_starbench_not_equated_to_packet_tadbench": "Packet StarBench stays separate from packet TADBench. No scout URL existed, so no captured page equated those strings.",
+    "heard_open_telemetry_not_equated_to_packet_opentelemetry": "Heard open telemetry stays separate from packet OpenTelemetry. No scout URL existed, so no captured page equated those strings.",
+    "heard_mmd_or_kl_kept": "Heard MMD or KL stays the spoken method string. Packet KL divergence was not substituted as a settled expansion. No scout URL existed.",
+    "packet_urls_not_scout_results": "August packet URLs, including https://github.com/nkalgo/TADBench, https://github.com/ImmersiveFusion/if-opentelemetry-tracegen, https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, and https://www.youtube.com/watch?v=u1yaOeEX4e8, are leads only. They were not opened. They were not treated as discovered. They are absent from the shortlist because Tavily did not return them.",
+    "youtube_url_not_invented": "The YouTube watch URL for u1yaOeEX4e8 was not returned by Tavily. It was not added from the catalog or packet. It was not opened.",
+    "tadbench_not_opened": "Packet TADBench URL https://github.com/nkalgo/TADBench was not on the scout shortlist. This extractor did not fetch it. The recording names no repository."
+  },
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "site:github.com star bench",
+        "site:github.com StarBench",
+        "site:github.com TADBench",
+        "nkalgo TADBench",
+        "https://github.com/nkalgo/TADBench",
+        "site:github.com open telemetry"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunts.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every repository query returned HTTP 432 and no URL. No GitHub URL was shortlisted. No README or example path was captured. Packet URL https://github.com/nkalgo/TADBench was not returned and was not opened. Intake records that the recording names no GitHub owner or repository path."
+    },
+    "paper": {
+      "status": "insufficient",
+      "queries": [
+        "star bench arxiv",
+        "StarBench arxiv",
+        "TADBench arxiv",
+        "site:arxiv.org star bench",
+        "site:arxiv.org StarBench",
+        "site:arxiv.org TADBench",
+        "MMD or KL anomaly detection",
+        "maximum mean discrepancy KL divergence arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunts.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL existed",
+      "reason": "No arXiv MCP tool is connected. Every paper query returned HTTP 432 and no arXiv abs URL. No abstract page was fetched. No PDF was saved. No method section was read. Intake records that the recording names no paper and no arXiv id. Context7 was not used as a paper source. Heard MMD or KL was not used to invent a paper title."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "star bench open telemetry 7 days injected traces",
+        "7 days millions of injected traces anomaly",
+        "inject the problem or anomaly train before live"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "The case-study queries returned HTTP 432 and no URL. No named deployment, customer, dataset, or internal-system page was opened. The heard seven-day injected-trace benchmark, the injected problem or anomaly, and training before live use were not established by an opened page."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "u1yaOeEX4e8",
+        "injected traces anomaly detection demonstration",
+        "7 days millions of injected traces anomaly",
+        "inject the problem or anomaly train before live"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every demonstration query returned HTTP 432 and no URL. The YouTube page was not on the shortlist and was not fetched. No notebook, runnable example, or repository walk-through was captured. A slide claim without a repo or paper stays provisional."
+    },
+    "benchmark": {
+      "status": "insufficient",
+      "queries": [
+        "star bench",
+        "StarBench",
+        "TADBench",
+        "open telemetry star bench",
+        "star bench open telemetry 7 days injected traces",
+        "StarBench benchmarking OpenTelemetry traces anomaly injection"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "named_benchmark": null,
+      "locator": "scout.json hunts.benchmark; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Heard star bench was kept separate from packet StarBench and from packet TADBench. Heard open telemetry was kept separate from packet OpenTelemetry. Tavily returned HTTP 432 and no URL. No printed benchmark name was substituted for the heard star bench string. No benchmark page was opened."
+    },
+    "official_docs": {
+      "status": "insufficient",
+      "queries": [
+        "open telemetry official documentation",
+        "OpenTelemetry"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunts.official_docs; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Every official-docs query returned HTTP 432 and no URL. Guessed OpenTelemetry docs URLs were not added and were not fetched. Heard open telemetry was not equated to packet OpenTelemetry."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "benchmark": "No benchmark URL was on the shortlist. None was fetched.",
+    "official_docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for u1yaOeEX4e8 was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://github.com/nkalgo/TADBench, https://github.com/ImmersiveFusion/if-opentelemetry-tracegen, and https://www.youtube.com/watch?v=u1yaOeEX4e8, stayed leads. None was opened.",
+    "tadbench": "Packet TADBench URL https://github.com/nkalgo/TADBench was not on the scout shortlist. This extractor did not fetch it.",
+    "guessed_docs": "Guessed OpenTelemetry, StarBench, TADBench, MMD, or KL documentation URLs were not added and were not fetched.",
+    "agent_orchestration": "This direction is evaluation_testing_benchmarking. No separate strategy, framework, or tooling capture was invented."
+  },
+  "packet_leads_not_opened": [
+    "https://github.com/nkalgo/TADBench",
+    "https://github.com/ImmersiveFusion/if-opentelemetry-tracegen",
+    "https://www.youtube.com/watch?v=u1yaOeEX4e8",
+    "https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+    "https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+    "https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/",
+    "https://immersivefusion.com/"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=u1yaOeEX4e8",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://github.com/nkalgo/TADBench",
+      "reason": "Packet TADBench repository lead. Scout did not shortlist this URL. Tavily did not return it. Not opened. Heard star bench was not equated to packet TADBench."
+    },
+    {
+      "url": "https://github.com/ImmersiveFusion/if-opentelemetry-tracegen",
+      "reason": "Packet repository lead. Outside this direction's entity ids. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+      "reason": "Packet talk-page lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+      "reason": "Packet talk OG lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/",
+      "reason": "Packet video-page lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://immersivefusion.com/",
+      "reason": "Packet organization lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://opentelemetry.io/",
+      "reason": "Guessed official OpenTelemetry host. Scout did not shortlist this URL. Heard open telemetry was not equated to packet OpenTelemetry. Not opened."
+    }
+  ],
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "benchmark",
+    "official_docs"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH and was not installed",
+    "query_count": 26,
+    "mcp_attempt_count": 26,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "captures": [
+    {
+      "path": "directions/evaluation_testing_benchmarking/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "d90d4693b2f76ccfaf1f001e0003182f13970e838d749d045208879b6abf87dd",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432; no scout URL existed; no page was opened"
+    }
+  ],
+  "note": "No scout URL existed. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no TADBench page, opened no guessed docs URL, opened no GitHub page, opened no arXiv page, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Firecrawl was not used to discover pages. Packet URLs were not opened. Heard star bench was not equated to packet StarBench or packet TADBench. Heard open telemetry was not equated to packet OpenTelemetry. Heard MMD or KL was not rewritten to packet KL divergence. No page was opened that could equate those strings. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No package was named by a capture. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

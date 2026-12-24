@@ -1,0 +1,103 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "finance_trading",
+    "general_purpose"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "agent_architecture_harnesses",
+      "reason": "The recording describes request-path graphs and statistical detection. Agent loops, planning, and harness control planes are not the subject."
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "reason": "The recording names kafka, a hot path, and a recon path as telemetry plumbing. Workflows, queues, retries, and a durable execution runtime are not the subject."
+    },
+    {
+      "category_code": "retrieval_search_knowledge",
+      "reason": "Neo4j is a contrast for persistence graphs and property graphs. Retrieval indexes and RAG are not the subject."
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "reason": "Authentication and authorization appear as one node on the request DAG. Prompt injection, identity, and guardrails are not the subject."
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "reason": "Trace injection is a benchmark setup. Dataset construction, labeling, and synthetic data as a data product are not the subject."
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The recording names no coding agent, IDE loop, or software-engineering product."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "The boarding-pass and health-score analogies support monitoring. Product UX without the observability system is not a separate team."
+    },
+    {
+      "category_code": "model_foundations_behavior",
+      "reason": "The recording says this talk is the statistical module of a bigger neuro specific system. Model architecture is not the subject."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0; organization_match_count 0. Heard Ritik and heard JP Morgan were not equated to printed Ritvik Pandya, JP Morgan Chase, JPMorgan Chase, or packet J.P. Morgan Payments. The division this talk is about is the heard payments team. Later same-day rows are not earlier matches.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": "not called by intake",
+    "cli": "intake recorded tvly not on PATH",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Packet URLs remain leads until a scout returns them."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the API and payments-platform claims in u1yaOeEX4e8: a heard payments team in JP Morgan watching API request processing, a request path through edge, gateways, ingress, authentication and authorization, orchestration, parallel systems, and client notification, and any public developer portal, SDK, repository, or API surface the talk depends on, keeping heard Ritik, JP Morgan, and payments team separate from printed Ritvik Pandya, JP Morgan Chase, JPMorgan Chase, and packet J.P. Morgan Payments unless a captured page equates them?",
+      "entity_ids": [
+        "p-ritik-heard",
+        "p-ritvik-pandya-printed",
+        "o-jp-morgan-heard",
+        "o-jp-morgan-chase-printed-title",
+        "o-jpmorgan-chase-printed-cell",
+        "o-jp-morgan-payments-packet",
+        "o-payments-team-heard",
+        "c-request-path-dag-heard",
+        "c-payments-monitoring-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "question": "What do opened sources establish about the monitoring claims in u1yaOeEX4e8: short-lived learn execution graphs distinct from persistence graphs and property graphs; tier-one boarding-pass checks; anomaly versus drift; structural, volume, and co-variate drift; node localization including a foreign transaction rate service; mean time to discovery; single-window comparison; explanability; deployment-aware rollback; and 5% or 10% then 100% rollout, keeping heard learn execution graphs, explanability, and tail by based system separate from packet Learned Execution Graphs, Explainability, and tail-based tracking unless a captured page equates them?",
+      "entity_ids": [
+        "pr-neo4j-heard",
+        "c-request-path-dag-heard",
+        "c-fx-rate-node-heard",
+        "c-payments-baselines-heard",
+        "c-payments-monitoring-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "question": "What do opened sources establish about the telemetry and streaming claims in u1yaOeEX4e8: heard open telemetry and later opal telemetry feeding data asynchronously, heard kafka and stream assessment, a hot path and a recon path, delayed node events, and a tail by based system, plus any official OpenTelemetry or Kafka setup the talk depends on, keeping heard open telemetry, opal telemetry, and kafka separate from packet OpenTelemetry and Kafka unless a captured page equates them?",
+      "entity_ids": [
+        "proto-open-telemetry-heard",
+        "proto-opal-telemetry-heard",
+        "pr-kafka-heard",
+        "r-if-opentelemetry-tracegen-packet"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened sources establish about the benchmark and detection-method claims in u1yaOeEX4e8: heard open telemetry and star bench, 7 days of millions of injected traces, an injected problem or anomaly, training before live use, MMD or KL, and any public StarBench, TADBench, paper, or demonstration repository the talk depends on, keeping heard star bench separate from packet StarBench and from packet TADBench unless a captured page equates them?",
+      "entity_ids": [
+        "b-star-bench-heard",
+        "b-starbench-packet",
+        "r-tadbench-packet",
+        "c-seven-day-trace-benchmark-heard",
+        "proto-open-telemetry-heard"
+      ],
+      "depends_on": []
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "run_id": "9426cbf1-4b17-47f0-a2ef-242a7fd653f4",
+  "category_code": "tools_protocols_integrations",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T00:41:26Z",
+  "question": "What do opened sources establish about the telemetry and streaming claims in u1yaOeEX4e8: heard open telemetry and later opal telemetry feeding data asynchronously, heard kafka and stream assessment, a hot path and a recon path, delayed node events, and a tail by based system, plus any official OpenTelemetry or Kafka setup the talk depends on, keeping heard open telemetry, opal telemetry, and kafka separate from packet OpenTelemetry and Kafka unless a captured page equates them?",
+  "entity_ids": [
+    "proto-open-telemetry-heard",
+    "proto-opal-telemetry-heard",
+    "pr-kafka-heard",
+    "r-if-opentelemetry-tracegen-packet"
+  ],
+  "scout_path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/tools_protocols_integrations/scout.json",
+  "scout_sha256": "451b82328b51c113941a49443f66f8ca0744e9d0a561a5bba39f7d46621771bf",
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "url_shortlist": [],
+  "scout_shortlist_empty": true,
+  "no_scout_url_existed": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 33 direction queries. Detail: This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. HTTPS was not called by the scout. No URL was invented. Packet leads were not fetched. OpenTelemetry, Kafka, YouTube, and guessed docs URLs were not opened.",
+  "url_returned": false,
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_query_count": 33,
+  "scout_mcp_attempt_count": 33,
+  "scout_https_query_count": 0,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_scrape_called": false,
+  "firecrawl_search_called": false,
+  "firecrawl_map_called": false,
+  "firecrawl_used_to_discover_pages": false,
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "new_urls_searched": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "opentelemetry_urls_opened": false,
+  "kafka_urls_opened": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "url_fetched": false,
+  "urls_fetched": [],
+  "urls_fetched_count": 0,
+  "no_url_fetched": true,
+  "fetched": [],
+  "urls_failed": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "locators": [
+    {
+      "id": "empty-shortlist",
+      "url": null,
+      "path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/tools_protocols_integrations/captures/empty-shortlist.md",
+      "locator": "scout.json shortlist []; shortlist_count 0; urls []; Tavily HTTP 432; no scout URL existed"
+    }
+  ],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": true,
+  "captures_dir": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/tools_protocols_integrations/captures/",
+  "arxiv_id": null,
+  "arxiv_abs_url": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "example_path": null,
+  "empty_captures_reason": "The scout shortlist is empty. Tavily MCP tavily_search returned HTTP 432 on every sent query and no URL. Packet leads, the YouTube watch URL, OpenTelemetry docs, Kafka docs, and guessed docs are not scout-returned URLs. Firecrawl was not called because there was no shortlisted URL to capture.",
+  "division": "heard payments team",
+  "division_note": "The talk is about the heard payments team. Heard JP Morgan was not equated to printed JPMorgan Chase or to packet J.P. Morgan Payments. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "heard_open_telemetry_not_equated_to_packet_OpenTelemetry": "Heard open telemetry stays separate from packet OpenTelemetry. No scout URL was available, so no captured page equated them.",
+    "heard_opal_telemetry_not_equated_to_heard_open_telemetry_or_packet_OpenTelemetry": "Heard opal telemetry stays separate from heard open telemetry and from packet OpenTelemetry. No scout URL was available, so no captured page equated those strings.",
+    "heard_kafka_not_equated_to_packet_Kafka": "Heard kafka stays separate from packet Kafka. No scout URL was available, so no captured page equated them.",
+    "heard_tail_by_based_system_not_equated_to_packet_tail_based_tracking": "Heard tail by based system stays separate from packet tail-based tracking. No scout URL was available, so no captured page equated them.",
+    "packet_urls_are_leads": "Packet URLs https://www.youtube.com/watch?v=u1yaOeEX4e8, https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/, https://github.com/ImmersiveFusion/if-opentelemetry-tracegen, https://immersivefusion.com/, and https://github.com/nkalgo/TADBench are leads. Tavily returned no URL, so those packet URLs were not shortlisted, were not opened, and were not treated as discovered.",
+    "division": "The talk is about the heard payments team. Heard JP Morgan was not equated to printed JPMorgan Chase or to packet J.P. Morgan Payments. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No searched page settled a division."
+  },
+  "packet_leads_not_opened": [
+    "https://www.youtube.com/watch?v=u1yaOeEX4e8",
+    "https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+    "https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+    "https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/",
+    "https://github.com/ImmersiveFusion/if-opentelemetry-tracegen",
+    "https://immersivefusion.com/",
+    "https://github.com/nkalgo/TADBench"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.youtube.com/watch?v=u1yaOeEX4e8",
+      "reason": "Assigned YouTube watch URL. Scout did not shortlist this URL because Tavily returned no URL. Not opened. Not invented."
+    },
+    {
+      "url": "https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+      "reason": "Packet talk-page lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+      "reason": "Packet talk-page image lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/",
+      "reason": "Packet talk-page lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://github.com/ImmersiveFusion/if-opentelemetry-tracegen",
+      "reason": "Packet repository lead. The recording names no repository and never says ImmersiveFusion. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://immersivefusion.com/",
+      "reason": "Packet organization lead. Scout did not shortlist this URL. Tavily did not return it. Not opened."
+    },
+    {
+      "url": "https://github.com/nkalgo/TADBench",
+      "reason": "Packet repository lead belonging to the evaluation direction. Scout did not shortlist this URL for tools_protocols_integrations. Not opened."
+    },
+    {
+      "host": "opentelemetry.io",
+      "reason": "Packet OpenTelemetry docs host was a scout hunt lead, not a returned URL. Heard open telemetry and heard opal telemetry were not equated to packet OpenTelemetry. Not opened."
+    },
+    {
+      "host": "kafka.apache.org",
+      "reason": "Printed Apache Kafka docs host was a scout hunt lead, not a returned URL. Heard kafka was not equated to packet Kafka. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "open telemetry GitHub",
+        "OpenTelemetry GitHub",
+        "ImmersiveFusion if-opentelemetry-tracegen",
+        "kafka GitHub",
+        "Kafka GitHub",
+        "if-opentelemetry-tracegen",
+        "apache kafka GitHub"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json hunt_notes.repository; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Repository hunt sent Tavily queries \"open telemetry GitHub\", \"OpenTelemetry GitHub\", \"kafka GitHub\", \"Kafka GitHub\", \"apache kafka GitHub\", \"ImmersiveFusion if-opentelemetry-tracegen\", and \"if-opentelemetry-tracegen\", with github.com include_domains where recorded. Every query returned HTTP 432 and no URL. Heard open telemetry and heard kafka were not equated to packet OpenTelemetry and packet Kafka. Intake records that the recording names no GitHub owner or repository path. Packet https://github.com/ImmersiveFusion/if-opentelemetry-tracegen remains a lead. No owner/repo, commit, or tag was returned. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "paper_hunt": "not_found",
+      "queries": [
+        "open telemetry arxiv",
+        "OpenTelemetry arxiv",
+        "opal telemetry arxiv",
+        "kafka stream assessment arxiv"
+      ],
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json hunt_notes.paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL existed",
+      "reason": "No arXiv MCP tool is connected. Paper hunt sent Tavily queries \"open telemetry arxiv\", \"OpenTelemetry arxiv\", \"opal telemetry arxiv\", and \"kafka stream assessment arxiv\", each with include_domains arxiv.org. Every query returned HTTP 432 and no URL. No arXiv abs URL was returned. No abstract page was fetched. No PDF was saved. No method section was read. Intake records that the recording names no paper title and no arXiv id. Context7 was not used as a paper source."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "open telemetry kafka case study",
+        "OpenTelemetry Kafka case study"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Case-study hunt sent Tavily queries \"open telemetry kafka case study\" and \"OpenTelemetry Kafka case study\". Both returned HTTP 432 and no URL. Heard open telemetry and heard kafka were not equated to packet OpenTelemetry and packet Kafka. Intake records a spoken payments-team telemetry pipeline, with no named public customer deployment. No named deployment URL was returned. No case-study page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "queries": [
+        "u1yaOeEX4e8",
+        "hot path recon path telemetry",
+        "delayed node events telemetry",
+        "tail by based system",
+        "stream assessment kafka",
+        "asynchronously feeding data opal telemetry",
+        "open telemetry keep feeding data",
+        "tail-based tracking",
+        "Learned Execution Graphs OpenTelemetry Kafka"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.demonstration; shortlist []; Tavily HTTP 432; urls []; no scout URL existed",
+      "reason": "Demonstration hunt sent Tavily queries covering the video id, heard hot path and recon path, delayed node events, tail by based system, stream assessment kafka, asynchronously feeding data to opal telemetry, open telemetry keep feeding data, packet tail-based tracking, and the catalog title with packet OpenTelemetry and packet Kafka. Every query returned HTTP 432 and no URL. Packet talk-page and YouTube URLs remain leads. No YouTube, talk-page, notebook, or repo walk-through URL was returned. Heard tail by based system was not equated to packet tail-based tracking."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries": [
+        "open telemetry official documentation",
+        "opal telemetry",
+        "OpenTelemetry official documentation",
+        "kafka official documentation",
+        "Kafka official documentation",
+        "open telemetry setup",
+        "OpenTelemetry setup",
+        "kafka setup",
+        "Kafka setup",
+        "OpenTelemetry",
+        "Apache Kafka"
+      ],
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json hunt_notes.docs; MCP HTTP 432; HTTPS not called; shortlist []; urls []; no scout URL existed",
+      "reason": "Official-docs hunt sent Tavily queries for heard open telemetry, heard opal telemetry, heard kafka, packet OpenTelemetry, packet Kafka, OpenTelemetry setup, Kafka setup, opentelemetry.io, and kafka.apache.org. Every query returned HTTP 432 and no URL. Heard open telemetry, heard opal telemetry, and heard kafka were not equated to packet OpenTelemetry and packet Kafka. No official OpenTelemetry or Kafka documentation or setup URL was returned."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for u1yaOeEX4e8 was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://www.youtube.com/watch?v=u1yaOeEX4e8, https://github.com/ImmersiveFusion/if-opentelemetry-tracegen, https://immersivefusion.com/, and the packet talk-page URLs, stayed leads. None was opened.",
+    "opentelemetry": "No OpenTelemetry documentation URL was on the shortlist. OpenTelemetry docs were not opened. Heard open telemetry and heard opal telemetry were not equated to packet OpenTelemetry.",
+    "kafka": "No Kafka documentation URL was on the shortlist. Kafka docs were not opened. Heard kafka was not equated to packet Kafka.",
+    "agent_orchestration": "This direction is tools_protocols_integrations. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "docs"
+  ],
+  "paper_hunt": "not_found",
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_fallback": "not called",
+    "https_endpoint": null,
+    "https_http_status": null,
+    "cli": "not invoked; tvly was not on PATH; MCP was connected",
+    "query_count": 33,
+    "mcp_attempt_count": 33,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false,
+    "detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com"
+  },
+  "captures": [
+    {
+      "path": "directions/tools_protocols_integrations/captures/empty-shortlist.md",
+      "url": null,
+      "piece": "empty_shortlist",
+      "tool": "direct",
+      "sha256": "5e96961fcc61fa7195b50b5bfcf6b09839e8bac2d87c80a133a52ffc21d2ba15",
+      "locator": "scout.json shortlist is empty; every query urls is empty; HTTP 432; no scout URL existed"
+    }
+  ],
+  "note": "No scout URL existed. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, opened no OpenTelemetry docs, opened no Kafka docs, opened no guessed docs, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Heard open telemetry, heard opal telemetry, and heard kafka stay separate from packet OpenTelemetry and packet Kafka. Heard tail by based system stays separate from packet tail-based tracking. No page was opened that could equate those strings. The August packet is a lead and is not evidence. The empty-shortlist note is a status record with url null, not a captured source page. capture_count is 0 because no page was opened. No package was named by a capture. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written."
+}

@@ -1,0 +1,134 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "run_id": "9426cbf1-4b17-47f0-a2ef-242a7fd653f4",
+  "category_code": "observability_reliability_llmops",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T00:42:26Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "Context7 was not called because no captured package exists. MCP quota was not checked. The HTTPS API was not called. The key was not printed.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because this direction's captures named no package, library, or SDK from an opened page. captures.json records packages_named [], packages_named_by_captures [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], pages_opened false, pages_captured false, owner_repo null, and scout_shortlist_empty true. The scout shortlist is empty because Tavily MCP tavily_search returned HTTP 432 on all 37 scout queries and no URL. The extractor fetched no URL, opened no packet URL, and wrote captures/empty-shortlist.md as a status record with url null. captures/empty-shortlist.md records that no package was named by a capture. Intake records heard Neo4j as an unresolved contrast product for persistence graphs and property graphs, but a heard or intake product name is not a package named by a capture. Question strings, scout queries, packet leads, heard product names, and intake entities were not treated as captured packages. Neo4j, guessed Neo4j drivers, OpenTelemetry, Kafka, TADBench, if-opentelemetry-tracegen, and any other guessed library were not queried.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "tavily_http_status": 432,
+  "named_but_not_queried": [
+    {
+      "name": "Neo4j",
+      "where": "captures.json entity_ids pr-neo4j-heard; captures.json hunts.repository query Neo4j GitHub; captures.json hunts.paper query Neo4j property graph arxiv; captures.json hunts.case_study query Neo4j persistence graph case study; captures.json hunts.docs queries Neo4j persistence graph property graphs, Neo4j official documentation property graph, and Neo4j persistence graph documentation; captures.json name_separation.neo4j_is_contrast_not_affiliation; captures/empty-shortlist.md; scout.json entity_ids pr-neo4j-heard; scout.json hunt_notes.docs; intake/entities.json pr-neo4j-heard",
+      "why": "Heard product name used as a contrast for persistence graphs and property graphs. Neo4j is not the affiliation this talk is about. No page was opened. Guessed Neo4j documentation URLs were not opened. A heard or intake product name is not a package named by a capture. Context7 was not queried for Neo4j or any guessed Neo4j driver. Not queried."
+    },
+    {
+      "name": "learn execution graphs",
+      "where": "captures.json question; captures.json hunts.repository query learn execution graphs GitHub; captures.json hunts.paper query learn execution graphs arxiv; captures.json name_separation.heard_learn_execution_graphs_not_equated_to_packet_learned_execution_graphs; scout.json heard_vs_printed; intake/entities.json c-payments-monitoring-heard",
+      "why": "Heard system string. Heard learn execution graphs was not equated to packet Learned Execution Graphs. No page was opened. A heard method or system string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Learned Execution Graphs",
+      "where": "captures.json question; captures.json hunts.repository query Learned Execution Graphs GitHub; captures.json hunts.paper query Learned Execution Graphs arxiv; captures.json hunts.demonstration query Learned Execution Graphs for Anomaly Detection Drift in APIs Ritvik Pandya JP Morgan Chase; captures.json name_separation.heard_learn_execution_graphs_not_equated_to_packet_learned_execution_graphs",
+      "why": "Printed packet and catalog title string kept separate from heard learn execution graphs. Packet names are not captures. No capture named a Learned Execution Graphs package, library, or SDK. Not queried."
+    },
+    {
+      "name": "persistence graph and property graphs",
+      "where": "captures.json question; captures.json name_separation.heard_persistence_graph_kept; captures.json hunts.docs; scout.json heard_vs_printed.heard_persistence_graph_kept",
+      "why": "Heard graph-type strings. Packet persistent/property graphs is a packet spelling. No page was opened. A graph-type string is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "JP Morgan",
+      "where": "captures.json division_note; captures.json name_separation.printed_speaker_and_org_kept_separate; scout.json heard_vs_printed.neo4j_is_contrast_not_affiliation; intake/entities.json o-jp-morgan-heard",
+      "why": "Heard affiliation string. Heard JP Morgan was not equated to printed JP Morgan Chase, printed JPMorgan Chase, or packet J.P. Morgan Payments. An affiliation is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "payments team",
+      "where": "captures.json division; captures.json hunts.case_study query payments team learn execution graphs case study; intake/entities.json o-payments-team-heard",
+      "why": "Heard division string. Heard payments team was not equated to packet J.P. Morgan Payments. A division name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "JP Morgan Chase, JPMorgan Chase, and J.P. Morgan Payments",
+      "where": "captures.json name_separation.printed_speaker_and_org_kept_separate; captures.json packet_leads_not_opened; scout.json heard_vs_printed.printed_speaker_and_org_kept_separate; intake/entities.json o-jp-morgan-chase-printed-title, o-jpmorgan-chase-printed-cell, o-jp-morgan-payments-packet",
+      "why": "Printed catalog and packet organization strings kept separate from heard JP Morgan and heard payments team. Packet JPMorgan URLs stayed leads and were not opened. An organization spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "nkalgo/TADBench",
+      "where": "captures.json packet_leads_not_opened https://github.com/nkalgo/TADBench; captures.json hunts.repository.unsent_queries nkalgo TADBench GitHub; captures.json not_opened; scout.json heard_vs_printed.packet_urls_are_leads; intake/entities.json r-tadbench-packet",
+      "why": "Packet repository lead. Scout recorded that this lead belongs outside this monitoring direction. The URL was not shortlisted and was not opened. A packet repository lead is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "ImmersiveFusion/if-opentelemetry-tracegen",
+      "where": "captures.json packet_leads_not_opened https://github.com/ImmersiveFusion/if-opentelemetry-tracegen; captures.json hunts.repository.unsent_queries ImmersiveFusion if-opentelemetry-tracegen GitHub; captures.json not_opened; scout.json heard_vs_printed.packet_urls_are_leads; intake/entities.json r-if-opentelemetry-tracegen-packet",
+      "why": "Packet repository lead. Scout recorded that this lead belongs outside this monitoring direction. The URL was not shortlisted and was not opened. A packet repository lead is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "ImmersiveFusion",
+      "where": "captures.json packet_leads_not_opened https://immersivefusion.com/; captures.json not_opened; intake/entities.json r-if-opentelemetry-tracegen-packet",
+      "why": "Packet organization lead. The recording never says ImmersiveFusion. The homepage was not opened. An unopened packet organization is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "open telemetry, opal telemetry, and kafka",
+      "where": "directions.json tools_protocols_integrations entity_ids; intake/entities.json proto-open-telemetry-heard, proto-opal-telemetry-heard, pr-kafka-heard",
+      "why": "Heard protocol and product strings assigned to tools_protocols_integrations. This direction's captures did not name them as packages. Heard open telemetry was not equated to packet OpenTelemetry. Heard kafka was not equated to packet Kafka. Not queried."
+    },
+    {
+      "name": "star bench and StarBench",
+      "where": "directions.json evaluation_testing_benchmarking entity_ids; intake/entities.json b-star-bench-heard and b-starbench-packet",
+      "why": "Heard and packet benchmark strings assigned to evaluation_testing_benchmarking. Heard star bench was not equated to packet StarBench. This direction's captures did not name them as packages. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=u1yaOeEX4e8, https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/, https://github.com/nkalgo/TADBench, https://github.com/ImmersiveFusion/if-opentelemetry-tracegen, https://immersivefusion.com/, https://www.jpmorganchase.com/, https://www.jpmorganchase.com/about, and https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_not_scout_results",
+      "why": "Packet URLs stayed leads. Tavily returned no URL, so those packet URLs were not shortlisted and were not fetched. Packet names are not captures. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json hunt_notes.repository",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake recorded that the recording names no GitHub owner or repository path. No owner, repository, or package was named by a capture. Not queried."
+    },
+    {
+      "name": "Ritik and Ritvik Pandya",
+      "where": "captures.json name_separation.printed_speaker_and_org_kept_separate; scout.json heard_vs_printed.printed_speaker_and_org_kept_separate; intake/entities.json p-ritik-heard and p-ritvik-pandya-printed",
+      "why": "Heard and printed speaker strings. Heard Ritik was not equated to printed Ritvik Pandya. A person name is not a package named by a capture. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/observability_reliability_llmops/captures.json",
+    "directions/observability_reliability_llmops/scout.json",
+    "directions/observability_reliability_llmops/captures/empty-shortlist.md",
+    "intake/entities.json",
+    "directions.json"
+  ],
+  "claims_checked": [],
+  "sources_checked": [],
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "note": "captures.json packages_named is [], packages_named_by_captures is [], package_named_by_capture is false, capture_count is 0, fetched is empty, and pages_opened is false. The scout shortlist is empty after Tavily HTTP 432. captures/empty-shortlist.md is a status record with url null and records that no package was named by a capture. No captured page named a package, so resolve-library-id and query-docs were not called. Neo4j, guessed Neo4j drivers, OpenTelemetry, Kafka, TADBench, if-opentelemetry-tracegen, and any other guessed library were not queried. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned. Heard learn execution graphs, explanability, tail by based system, and co-variate remain separate from packet Learned Execution Graphs, Explainability, tail-based tracking, and covariate. Neo4j remains a contrast example, not the affiliation this talk is about. Heard JP Morgan and heard payments team remain separate from printed JP Morgan Chase, printed JPMorgan Chase, and packet J.P. Morgan Payments. Packet YouTube, talk-page, TADBench, if-opentelemetry-tracegen, ImmersiveFusion, and JPMorgan URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file. No guide was written."
+}

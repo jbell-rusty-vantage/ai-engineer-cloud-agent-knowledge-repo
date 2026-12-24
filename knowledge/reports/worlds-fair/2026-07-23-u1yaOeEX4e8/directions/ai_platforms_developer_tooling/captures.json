@@ -1,0 +1,310 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "run_id": "9426cbf1-4b17-47f0-a2ef-242a7fd653f4",
+  "category_code": "ai_platforms_developer_tooling",
+  "role": "source-extractor",
+  "retrieved_at": "2026-12-24T00:41:24Z",
+  "question": "What do opened sources establish about the API and payments-platform claims in u1yaOeEX4e8: a heard payments team in JP Morgan watching API request processing, a request path through edge, gateways, ingress, authentication and authorization, orchestration, parallel systems, and client notification, and any public developer portal, SDK, repository, or API surface the talk depends on, keeping heard Ritik, JP Morgan, and payments team separate from printed Ritvik Pandya, JP Morgan Chase, JPMorgan Chase, and packet J.P. Morgan Payments unless a captured page equates them?",
+  "entity_ids": [
+    "p-ritik-heard",
+    "p-ritvik-pandya-printed",
+    "o-jp-morgan-heard",
+    "o-jp-morgan-chase-printed-title",
+    "o-jpmorgan-chase-printed-cell",
+    "o-jp-morgan-payments-packet",
+    "o-payments-team-heard",
+    "c-request-path-dag-heard",
+    "c-payments-monitoring-heard"
+  ],
+  "scout_path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/ai_platforms_developer_tooling/scout.json",
+  "scout_sha256": "b30004b61b56a5330e9f803c133aed1f85f026a2945d82397e8aa85605ece41c",
+  "https_response_path": null,
+  "https_response_sha256": null,
+  "scout_shortlist": [],
+  "scout_urls": [],
+  "scout_url_count": 0,
+  "shortlist_count": 0,
+  "shortlist": [],
+  "scout_shortlist_empty": true,
+  "no_scout_url_existed": true,
+  "empty_shortlist_reason": "The scout shortlist is empty because Tavily returned HTTP 432, a plan usage limit, and no URL. MCP tavily_search returned HTTP 432 on all 49 direction queries. HTTPS search was not called by this scout. Remaining unsent queries were not sent after the plan-limit stop. No URL was invented. Packet leads were not fetched. YouTube was not fetched. Guessed docs were not fetched.",
+  "tavily_http_status": 432,
+  "scout_http_status": 432,
+  "scout_status": "plan_limit",
+  "scout_detail": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+  "scout_query_count": 49,
+  "scout_sent_query_count": 49,
+  "scout_mcp_attempt_count": 49,
+  "scout_https_query_count": 0,
+  "scout_unsent_query_count": 6,
+  "url_returned": false,
+  "url_fetched": false,
+  "firecrawl_called": false,
+  "firecrawl_tool": null,
+  "firecrawl_cli": "not invoked; firecrawl was not on PATH; MCP firecrawl_scrape was preferred and was not called because no scout URL existed",
+  "search_called": false,
+  "search_performed": false,
+  "tavily_called": false,
+  "context7_called": false,
+  "new_urls_opened": false,
+  "new_url_added": false,
+  "packet_urls_opened": false,
+  "packet_urls_fetched": false,
+  "packet_used_as_evidence": false,
+  "youtube_fetched": false,
+  "talk_page_fetched": false,
+  "guessed_docs_fetched": false,
+  "developer_portal_opened": false,
+  "github_opened": false,
+  "github_fetched": false,
+  "arxiv_opened": false,
+  "arxiv_fetched": false,
+  "arxiv_mcp": "not connected",
+  "arxiv_mcp_connected": false,
+  "pdf_committed": false,
+  "transcript_text_copied": false,
+  "transcript_read": false,
+  "pages_opened": false,
+  "mission_seeded": false,
+  "guide_written": false,
+  "arxiv_id": null,
+  "pdf_url": null,
+  "owner_repo": null,
+  "commit_sha": null,
+  "commit_or_tag": null,
+  "packages_named": [],
+  "package_named_by_capture": false,
+  "fetched": [],
+  "captures": [],
+  "urls_fetched": [],
+  "urls_failed": [],
+  "locators": [],
+  "capture_count": 0,
+  "pages_captured": false,
+  "capture_markdown_written": false,
+  "captures_dir": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/ai_platforms_developer_tooling/captures/",
+  "division": "heard payments team",
+  "division_note": "The affiliation this talk is about is heard JP Morgan. The division this talk is about is the heard payments team. JPMorgan Chase is a mega-company. J.P. Morgan Payments is not automatically JPMorgan Chase. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No scout URL was available, so no searched page settled a division.",
+  "name_separation": {
+    "heard_ritik_not_equated_to_printed_ritvik_pandya": "Heard Ritik and printed Ritvik Pandya stay separate. No scout URL was available, so no captured page equated them.",
+    "heard_jp_morgan_not_equated_to_printed_jp_morgan_chase": "Heard JP Morgan and printed JP Morgan Chase stay separate. No scout URL was available, so no captured page equated them.",
+    "heard_jp_morgan_not_equated_to_printed_jpmorgan_chase_cell": "Heard JP Morgan and printed catalog cell JPMorgan Chase stay separate. JPMorgan Chase is a mega-company. Catalog cell JPMorgan Chase is not used as a resolved division. No scout URL was available, so no captured page equated them.",
+    "heard_jp_morgan_not_equated_to_packet_jp_morgan_payments": "Heard JP Morgan and packet J.P. Morgan Payments stay separate. J.P. Morgan Payments is not automatically JPMorgan Chase. No scout URL was available, so no captured page equated them.",
+    "heard_payments_team_not_equated_to_packet_jp_morgan_payments": "Heard payments team and packet J.P. Morgan Payments stay separate. The division this talk is about is the heard payments team. No scout URL was available, so no captured page equated them.",
+    "printed_jp_morgan_chase_not_equated_to_printed_jpmorgan_chase_or_packet_payments": "Printed JP Morgan Chase, printed JPMorgan Chase, and packet J.P. Morgan Payments stay separate strings. JP Morgan, JP Morgan Chase, JPMorgan Chase, and J.P. Morgan Payments are not automatically the same string. No captured page equated them.",
+    "heard_learn_execution_graphs_not_equated_to_printed_learned_execution_graphs": "Heard learn execution graphs stays separate from printed Learned Execution Graphs. No scout URL was available, so no captured page equated them.",
+    "packet_urls_are_leads": "Packet URLs, including https://www.jpmorganchase.com/, https://www.jpmorganchase.com/about, https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal, https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/, and https://www.youtube.com/watch?v=u1yaOeEX4e8, are leads. Tavily returned no URL, so those packet URLs were not shortlisted, were not opened, and were not treated as discovered. Packet TADBench and if-opentelemetry-tracegen URLs belong to other directions and were not opened here.",
+    "division": "The affiliation this talk is about is heard JP Morgan. The division this talk is about is the heard payments team. JPMorgan Chase is a mega-company. J.P. Morgan Payments is not automatically JPMorgan Chase. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. No searched page settled a division."
+  },
+  "packet_leads_not_opened": [
+    "https://www.jpmorganchase.com/",
+    "https://www.jpmorganchase.com/about",
+    "https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal",
+    "https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+    "https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+    "https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/",
+    "https://www.youtube.com/watch?v=u1yaOeEX4e8"
+  ],
+  "other_direction_packet_leads_not_opened": [
+    "https://github.com/nkalgo/TADBench",
+    "https://github.com/ImmersiveFusion/if-opentelemetry-tracegen"
+  ],
+  "not_opened": [
+    {
+      "url": "https://www.jpmorganchase.com/",
+      "reason": "Unconfirmed packet homepage lead. Scout listed packet jpmorganchase.com as a lead only. Tavily did not return it. shortlisted false. Packet leads are not scout-returned URLs. Heard JP Morgan was not equated to printed JPMorgan Chase. Not fetched."
+    },
+    {
+      "url": "https://www.jpmorganchase.com/about",
+      "reason": "Unconfirmed packet about-page lead. Scout did not shortlist this URL. Heard JP Morgan was not equated to printed JPMorgan Chase. Not opened."
+    },
+    {
+      "url": "https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal",
+      "reason": "Unconfirmed packet developer-portal lead. Scout did not shortlist this URL. Heard payments team was not equated to packet J.P. Morgan Payments. Guessed docs were not fetched. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+      "reason": "Unconfirmed packet talk-page lead. Scout did not shortlist this URL. Printed Ritvik Pandya and JP Morgan Chase were not equated to heard Ritik and JP Morgan. Not opened."
+    },
+    {
+      "url": "https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+      "reason": "Unconfirmed packet talk OG-image lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/",
+      "reason": "Unconfirmed packet frontiermodels talk-page lead. Scout did not shortlist this URL. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=u1yaOeEX4e8",
+      "reason": "Scout did not shortlist this URL. YouTube was not fetched. Not invented as a shortlist URL."
+    },
+    {
+      "url": "https://github.com/nkalgo/TADBench",
+      "reason": "Packet repository lead belonging to another direction. Scout recorded that TADBench was not hunted here. Not opened."
+    },
+    {
+      "url": "https://github.com/ImmersiveFusion/if-opentelemetry-tracegen",
+      "reason": "Packet repository lead belonging to another direction. Scout recorded that if-opentelemetry-tracegen was not hunted here. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "queries": [
+        "Ritik JP Morgan GitHub",
+        "Ritvik Pandya GitHub",
+        "JP Morgan payments GitHub",
+        "J.P. Morgan Payments GitHub",
+        "JPMorgan Chase payments API GitHub",
+        "payments team JP Morgan GitHub",
+        "JP Morgan Chase GitHub",
+        "JPMorgan Chase GitHub"
+      ],
+      "unsent_queries": [],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "commit_or_tag": null,
+      "example_path": null,
+      "locator": "scout.json queries hunt repository; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Repository hunt sent Tavily queries \"Ritik JP Morgan GitHub\", \"Ritvik Pandya GitHub\", \"JP Morgan payments GitHub\", \"J.P. Morgan Payments GitHub\", \"JPMorgan Chase payments API GitHub\", \"payments team JP Morgan GitHub\", \"JP Morgan Chase GitHub\", and \"JPMorgan Chase GitHub\", each with include_domains github.com. Every query returned HTTP 432 and no URL. Heard Ritik, JP Morgan, and payments team were not equated to printed Ritvik Pandya, JP Morgan Chase, JPMorgan Chase, or packet J.P. Morgan Payments. Intake records that the recording names no GitHub owner or repository path. No owner/repo, commit, or tag was returned. No README or example path was captured."
+    },
+    "paper": {
+      "status": "insufficient",
+      "paper_hunt": "not_found",
+      "queries": [
+        "Ritik JP Morgan arxiv",
+        "Ritvik Pandya arxiv",
+        "learn execution graphs anomaly detection API arxiv",
+        "Learned Execution Graphs API arxiv",
+        "JP Morgan payments API arxiv",
+        "J.P. Morgan Payments arxiv"
+      ],
+      "unsent_queries": [
+        "JPMorgan Chase arxiv",
+        "JP Morgan Chase arxiv"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "arxiv_id": null,
+      "arxiv_abs_url": null,
+      "arxiv_pdf_url": null,
+      "code_repository_named_by_paper": null,
+      "urls": [],
+      "locator": "scout.json queries hunt paper; shortlist []; Tavily HTTP 432; arxiv_id null; no scout URL was available",
+      "reason": "No arXiv MCP tool is connected. Paper hunt sent Tavily queries \"Ritik JP Morgan arxiv\", \"Ritvik Pandya arxiv\", \"learn execution graphs anomaly detection API arxiv\", \"Learned Execution Graphs API arxiv\", \"JP Morgan payments API arxiv\", and \"J.P. Morgan Payments arxiv\", each with include_domains arxiv.org. Every query returned HTTP 432 and no URL. \"JPMorgan Chase arxiv\" and \"JP Morgan Chase arxiv\" were not sent after repeated HTTP 432. Heard learn execution graphs was not equated to printed Learned Execution Graphs. Intake records that this direction's API and payments-platform claims name no paper and no arXiv id. Context7 was not used as a paper source. No arXiv abs URL was returned. No abstract page was fetched. No PDF was saved. No method section was read."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "queries": [
+        "JP Morgan payments API request processing",
+        "payments team API monitoring JP Morgan",
+        "JP Morgan payments API case study",
+        "J.P. Morgan Payments case study",
+        "JPMorgan Chase payments API case study",
+        "payments team JP Morgan case study"
+      ],
+      "unsent_queries": [
+        "JP Morgan Chase payments API case study"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt case_study; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Case-study hunt sent Tavily queries \"JP Morgan payments API request processing\", \"payments team API monitoring JP Morgan\", \"JP Morgan payments API case study\", \"J.P. Morgan Payments case study\", \"JPMorgan Chase payments API case study\", and \"payments team JP Morgan case study\". Every query returned HTTP 432 and no URL. \"JP Morgan Chase payments API case study\" was not sent after repeated HTTP 432. Heard payments team was not equated to packet J.P. Morgan Payments. Intake records a spoken payments-team API monitoring system and a request-path DAG with no named public customer deployment. No named deployment URL was returned. No case-study page was opened."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "scout_hunt": "demo",
+      "queries": [
+        "API request path edge gateways ingress authentication authorization orchestration",
+        "u1yaOeEX4e8",
+        "Learned Execution Graphs for Anomaly Detection Drift in APIs Ritvik Pandya JP Morgan Chase",
+        "ai.engineer learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+        "youtube u1yaOeEX4e8",
+        "frontiermodels.cc learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+        "JP Morgan payments request path DAG"
+      ],
+      "unsent_queries": [
+        "ai.engineer og talk learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase"
+      ],
+      "sent": true,
+      "http_status": 432,
+      "urls": [],
+      "locator": "scout.json queries hunt demo; shortlist []; Tavily HTTP 432; urls []; no scout URL was available",
+      "reason": "Demonstration hunt sent Tavily queries \"API request path edge gateways ingress authentication authorization orchestration\", \"u1yaOeEX4e8\", \"Learned Execution Graphs for Anomaly Detection Drift in APIs Ritvik Pandya JP Morgan Chase\", \"ai.engineer learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase\", \"youtube u1yaOeEX4e8\", \"frontiermodels.cc learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase\", and \"JP Morgan payments request path DAG\". Every query returned HTTP 432 and no URL. The packet OG talk-page query was not sent after repeated HTTP 432. Printed catalog title Ritvik Pandya and JP Morgan Chase were used only in the printed-title query. Heard Ritik and heard JP Morgan were not used in that printed-title query. The YouTube page and packet talk-page URLs were not on the shortlist and were not fetched. No notebook, repo walk-through, or talk-page URL was returned."
+    },
+    "docs": {
+      "status": "insufficient",
+      "queries_sent": [
+        "Ritik JP Morgan payments team",
+        "Ritik",
+        "Ritvik Pandya",
+        "Ritvik Pandya JP Morgan Chase",
+        "JP Morgan",
+        "JP Morgan Chase",
+        "JPMorgan Chase",
+        "J.P. Morgan Payments",
+        "payments team JP Morgan",
+        "learn execution graphs API",
+        "J.P. Morgan Payments developer portal",
+        "JPMorgan Chase payments API documentation",
+        "JP Morgan payments SDK",
+        "J.P. Morgan Payments SDK",
+        "jpmorganchase.com",
+        "jpmorgan.com discover developer portal payments",
+        "JP Morgan Chase payments developer portal",
+        "JPMorgan Chase developer portal",
+        "JP Morgan payments API",
+        "J.P. Morgan Payments API",
+        "JP Morgan Chase payments API",
+        "jpmorganchase.com about"
+      ],
+      "queries_unsent": [
+        "JPMorgan Chase payments SDK",
+        "JP Morgan Chase payments SDK"
+      ],
+      "http_status": 432,
+      "https_http_status": null,
+      "urls": [],
+      "locator": "scout.json queries hunt docs; MCP HTTP 432; HTTPS not called; shortlist []; urls []; no scout URL was available",
+      "reason": "Official-docs, developer-portal, SDK, and API-surface hunt sent Tavily queries for heard Ritik with heard JP Morgan and heard payments team, printed Ritvik Pandya, printed JP Morgan Chase, printed JPMorgan Chase, packet J.P. Morgan Payments, heard learn execution graphs API, packet J.P. Morgan Payments developer portal, printed JPMorgan Chase payments API documentation, heard JP Morgan payments SDK, packet J.P. Morgan Payments SDK, packet hosts jpmorganchase.com and jpmorgan.com discover developer portal payments, printed JP Morgan Chase payments developer portal, printed JPMorgan Chase developer portal, heard JP Morgan payments API, packet J.P. Morgan Payments API, printed JP Morgan Chase payments API, and packet about-page lead jpmorganchase.com about. Every sent query returned HTTP 432 and no URL. Remaining printed SDK queries were not sent after the plan-limit stop. Packet URLs remain leads until Tavily returns them. No developer portal, SDK, repository, or API-docs URL was returned. No official docs page was captured."
+    }
+  },
+  "not_on_shortlist": {
+    "repository": "No GitHub URL was on the shortlist. No README or example path was fetched.",
+    "paper": "No arXiv URL was on the shortlist. No abstract was fetched. No PDF was saved.",
+    "case_study": "No case-study URL was on the shortlist. None was fetched.",
+    "demonstration": "No demonstration URL was on the shortlist. None was fetched.",
+    "docs": "No official docs, developer-portal, SDK, or API-surface URL was on the shortlist. None was fetched.",
+    "youtube": "The YouTube watch URL for u1yaOeEX4e8 was not on the scout shortlist. This extractor did not fetch it.",
+    "talk_page": "No talk-page URL was on the scout shortlist. This extractor did not fetch one.",
+    "packet": "Packet URLs, including https://www.jpmorganchase.com/, https://www.jpmorganchase.com/about, https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal, https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/, and https://www.youtube.com/watch?v=u1yaOeEX4e8, stayed leads. None was opened.",
+    "guessed_docs": "No developer portal, SDK, or API-docs URL was on the scout shortlist. Guessed docs were not fetched.",
+    "agent_orchestration": "This direction is ai_platforms_developer_tooling. scout.json has no strategy, framework, or tooling hunts. No separate strategy, framework, or tooling capture was invented."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demo",
+    "docs"
+  ],
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_http_status": 432,
+    "https_endpoint": "https://api.tavily.com/search",
+    "https_http_status": null,
+    "https_fallback": "not called",
+    "https_response_path": null,
+    "cli": "not invoked; tvly was not on PATH; MCP was connected",
+    "query_count": 49,
+    "mcp_attempt_count": 49,
+    "https_attempt_count": 0,
+    "url_returned": false,
+    "firecrawl_called": false,
+    "packet_urls_added": false
+  },
+  "note": "No scout URL was available. The scout shortlist is empty because Tavily returned HTTP 432 and no URL. This extractor fetched no URL, opened no packet URL, opened no YouTube page, opened no GitHub page, opened no arXiv page, opened no guessed docs, and did not search. Firecrawl was not called because there was no shortlisted URL to capture. Packet URLs named in scout.json, including https://www.jpmorganchase.com/, https://www.jpmorganchase.com/about, https://www.jpmorgan.com/insights/payments/operations-optimization/discover-developer-portal, https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase, https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/, and https://www.youtube.com/watch?v=u1yaOeEX4e8, were leads only and were not fetched. Heard Ritik, JP Morgan, and payments team stay separate from printed Ritvik Pandya, JP Morgan Chase, JPMorgan Chase, and packet J.P. Morgan Payments. No page was opened that could equate them. The August packet is a lead and is not evidence. No capture markdown was written. The captures directory is empty. No PDF was committed. No transcript text is in this file. No mission was seeded. No guide was written. No package was named by a capture."
+}

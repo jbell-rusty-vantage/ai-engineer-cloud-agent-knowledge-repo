@@ -1,0 +1,195 @@
+{
+  "video_id": "u1yaOeEX4e8",
+  "category_code": "tools_protocols_integrations",
+  "run_id": "9426cbf1-4b17-47f0-a2ef-242a7fd653f4",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T00:42:19Z",
+  "question": "What do opened sources establish about the telemetry and streaming claims in u1yaOeEX4e8: heard open telemetry and later opal telemetry feeding data asynchronously, heard kafka and stream assessment, a hot path and a recon path, delayed node events, and a tail by based system, plus any official OpenTelemetry or Kafka setup the talk depends on, keeping heard open telemetry, opal telemetry, and kafka separate from packet OpenTelemetry and Kafka unless a captured page equates them?",
+  "captures_path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/tools_protocols_integrations/captures.json",
+  "scout_path": "artifacts/runs/9426cbf1-4b17-47f0-a2ef-242a7fd653f4/directions/tools_protocols_integrations/scout.json",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "package_named_by_capture": false,
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "docs_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], packages_named_by_captures [], package_named_by_capture false, capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], pages_opened false, and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md is a status note with url null, not a captured source page. Scout query strings, packet leads, the direction question, heard open telemetry, heard opal telemetry, heard kafka, packet OpenTelemetry, packet Kafka, and intake entity names are not captured packages. Heard open telemetry, heard opal telemetry, and heard kafka stay separate from packet OpenTelemetry and packet Kafka because no opened page equated them. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "open telemetry",
+      "where": "captures.json entity_ids proto-open-telemetry-heard; captures.json hunts.docs; captures.json name_separation.heard_open_telemetry_not_equated_to_packet_OpenTelemetry; scout.json queries open telemetry official documentation, open telemetry GitHub, open telemetry arxiv, open telemetry setup, open telemetry kafka case study, open telemetry keep feeding data; intake/entities.json proto-open-telemetry-heard",
+      "why": "Heard protocol string. Intake records an unresolved heard technology. Heard open telemetry was not equated to packet OpenTelemetry or to later heard opal telemetry. No capture named an open telemetry package because the scout shortlist was empty and no page was opened. Context7 was not queried for open telemetry."
+    },
+    {
+      "name": "opal telemetry",
+      "where": "captures.json entity_ids proto-opal-telemetry-heard; captures.json hunts.docs; captures.json hunts.demonstration; captures.json name_separation.heard_opal_telemetry_not_equated_to_heard_open_telemetry_or_packet_OpenTelemetry; scout.json queries opal telemetry, opal telemetry arxiv, asynchronously feeding data opal telemetry; intake/entities.json proto-opal-telemetry-heard",
+      "why": "Heard protocol string. Intake records an unresolved heard string. Heard opal telemetry was not equated to heard open telemetry or to packet OpenTelemetry. No capture named an opal telemetry package because the scout shortlist was empty and no page was opened. Context7 was not queried for opal telemetry."
+    },
+    {
+      "name": "kafka",
+      "where": "captures.json entity_ids pr-kafka-heard; captures.json hunts.docs; captures.json hunts.demonstration; captures.json name_separation.heard_kafka_not_equated_to_packet_Kafka; scout.json queries kafka official documentation, kafka GitHub, kafka setup, stream assessment kafka, kafka stream assessment arxiv; intake/entities.json pr-kafka-heard",
+      "why": "Heard product string. Intake records an unresolved heard product. Heard kafka was not equated to packet Kafka. No capture named a kafka package because the scout shortlist was empty and no page was opened. Context7 was not queried for kafka."
+    },
+    {
+      "name": "OpenTelemetry",
+      "where": "captures.json hunts.docs; captures.json hunts.repository; captures.json name_separation.heard_open_telemetry_not_equated_to_packet_OpenTelemetry; scout.json queries OpenTelemetry official documentation, OpenTelemetry GitHub, OpenTelemetry arxiv, OpenTelemetry setup, OpenTelemetry, OpenTelemetry Kafka case study; intake/entities.json proto-open-telemetry-heard packet_form",
+      "why": "Packet spelling. Heard open telemetry and heard opal telemetry were not equated to packet OpenTelemetry. No capture named an OpenTelemetry package because the scout shortlist was empty and no page was opened. A packet label is not a captured package. Context7 was not queried for OpenTelemetry."
+    },
+    {
+      "name": "Kafka",
+      "where": "captures.json hunts.docs; captures.json hunts.repository; captures.json name_separation.heard_kafka_not_equated_to_packet_Kafka; scout.json queries Kafka official documentation, Kafka GitHub, Kafka setup; intake/entities.json pr-kafka-heard packet_form",
+      "why": "Packet spelling. Heard kafka was not equated to packet Kafka. No capture named a Kafka package because the scout shortlist was empty and no page was opened. A packet label is not a captured package. Context7 was not queried for Kafka."
+    },
+    {
+      "name": "Apache Kafka",
+      "where": "captures.json hunts.docs; captures.json hunts.repository; scout.json queries Apache Kafka, apache kafka GitHub; captures.json not_opened host kafka.apache.org",
+      "why": "Printed hunt string. Heard kafka was not equated to packet Kafka or to Apache Kafka. No capture named an Apache Kafka package. A hunt string is not a captured package. Not queried."
+    },
+    {
+      "name": "ImmersiveFusion/if-opentelemetry-tracegen",
+      "where": "captures.json entity_ids r-if-opentelemetry-tracegen-packet; captures.json hunts.repository; captures.json packet_leads_not_opened https://github.com/ImmersiveFusion/if-opentelemetry-tracegen; scout.json queries ImmersiveFusion if-opentelemetry-tracegen, if-opentelemetry-tracegen; intake/entities.json r-if-opentelemetry-tracegen-packet",
+      "why": "Packet repository lead. The recording names no repository and never says ImmersiveFusion. The packet URL was not opened. A packet repository lead is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "if-opentelemetry-tracegen",
+      "where": "captures.json hunts.repository; scout.json query if-opentelemetry-tracegen; captures.json not_opened https://github.com/ImmersiveFusion/if-opentelemetry-tracegen",
+      "why": "Packet repository slug used as a scout hunt lead. The recording names no repository. The packet URL was not opened. A hunt slug is not a captured package. Not queried."
+    },
+    {
+      "name": "ImmersiveFusion",
+      "where": "captures.json hunts.repository; captures.json packet_leads_not_opened https://immersivefusion.com/; scout.json query ImmersiveFusion if-opentelemetry-tracegen; intake/entities.json r-if-opentelemetry-tracegen-packet resolution",
+      "why": "Packet organization lead. The recording never says ImmersiveFusion. The packet URL was not opened. An organization name is not a captured package. Not queried."
+    },
+    {
+      "name": "tail by based system",
+      "where": "captures.json hunts.demonstration; captures.json name_separation.heard_tail_by_based_system_not_equated_to_packet_tail_based_tracking; scout.json query tail by based system",
+      "why": "Heard surrounding-system string. Heard tail by based system was not equated to packet tail-based tracking. No capture named a tail-by-based-system package. A demonstration string is not a captured package. Not queried."
+    },
+    {
+      "name": "tail-based tracking",
+      "where": "captures.json hunts.demonstration; captures.json name_separation.heard_tail_by_based_system_not_equated_to_packet_tail_based_tracking; scout.json query tail-based tracking",
+      "why": "Packet spelling. Heard tail by based system was not equated to packet tail-based tracking. A packet label is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "stream assessment",
+      "where": "captures.json hunts.demonstration; captures.json hunts.paper; scout.json queries stream assessment kafka, kafka stream assessment arxiv",
+      "why": "Heard surrounding-system string. No capture named a stream-assessment package. A demonstration string is not a captured package. Not queried."
+    },
+    {
+      "name": "hot path",
+      "where": "captures.json hunts.demonstration; scout.json query hot path recon path telemetry",
+      "why": "Heard surrounding-system string. No capture named a hot-path package. A demonstration string is not a captured package. Not queried."
+    },
+    {
+      "name": "recon path",
+      "where": "captures.json hunts.demonstration; scout.json query hot path recon path telemetry",
+      "why": "Heard surrounding-system string. No capture named a recon-path package. A demonstration string is not a captured package. Not queried."
+    },
+    {
+      "name": "delayed node events",
+      "where": "captures.json hunts.demonstration; scout.json query delayed node events telemetry",
+      "why": "Heard surrounding-system string. No capture named a delayed-node-events package. A demonstration string is not a captured package. Not queried."
+    },
+    {
+      "name": "star bench",
+      "where": "intake/entities.json b-star-bench-heard; intake/entities.json proto-open-telemetry-heard resolution",
+      "why": "Heard benchmark string belonging to the evaluation direction. Heard star bench was not equated to packet StarBench. A benchmark name is not a captured package for this direction. Not queried."
+    },
+    {
+      "name": "Learned Execution Graphs",
+      "where": "captures.json hunts.demonstration; scout.json query Learned Execution Graphs OpenTelemetry Kafka; captures.json packet_leads_not_opened talk-page URLs",
+      "why": "Catalog-title demonstration hunt with packet OpenTelemetry and packet Kafka. Heard open telemetry, heard opal telemetry, and heard kafka were not used in that query. A catalog title is not a captured package. Not queried."
+    },
+    {
+      "name": "opentelemetry.io",
+      "where": "captures.json not_opened host opentelemetry.io; captures.json hunts.docs; scout.json hunt_notes.docs",
+      "why": "Packet OpenTelemetry docs host used as a scout hunt lead, not a returned URL. Heard open telemetry and heard opal telemetry were not equated to packet OpenTelemetry. The host was not opened. A hunt host is not a captured package. Not queried."
+    },
+    {
+      "name": "kafka.apache.org",
+      "where": "captures.json not_opened host kafka.apache.org; captures.json hunts.docs; scout.json hunt_notes.docs",
+      "why": "Printed Apache Kafka docs host used as a scout hunt lead, not a returned URL. Heard kafka was not equated to packet Kafka. The host was not opened. A hunt host is not a captured package. Not queried."
+    },
+    {
+      "name": "GitHub",
+      "where": "captures.json hunts.repository; scout.json queries open telemetry GitHub, OpenTelemetry GitHub, kafka GitHub, Kafka GitHub, apache kafka GitHub",
+      "why": "Repository hunt host. Scout repository queries returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or path. A platform name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://www.youtube.com/watch?v=u1yaOeEX4e8",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json name_separation.packet_urls_are_leads",
+      "why": "Assigned YouTube watch URL. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://ai.engineer/talks/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet talk-page lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://ai.engineer/api/og/talk/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet talk-page image lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://frontiermodels.cc/video/learned-execution-graphs-for-anomaly-detection-drift-in-apis-ritvik-pandya-jp-morgan-chase/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet talk-page lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://github.com/ImmersiveFusion/if-opentelemetry-tracegen",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened; captures.json hunts.repository",
+      "why": "Packet repository lead. The recording names no repository and never says ImmersiveFusion. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://immersivefusion.com/",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet organization lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://github.com/nkalgo/TADBench",
+      "where": "captures.json packet_leads_not_opened; captures.json not_opened",
+      "why": "Packet repository lead belonging to the evaluation direction. Tavily did not return this URL for tools_protocols_integrations. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/tools_protocols_integrations/captures.json",
+    "directions/tools_protocols_integrations/captures/empty-shortlist.md",
+    "directions/tools_protocols_integrations/scout.json",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], packages_named_by_captures is [], package_named_by_capture is false, and capture_count is 0. The scout shortlist is empty after Tavily HTTP 432. The empty-shortlist note is a status record with url null, not a captured source page. No captured page named a package, so resolve-library-id and query-docs were not called. Because the scout shortlist was empty, Context7 was not queried for OpenTelemetry, Kafka, open telemetry, opal telemetry, or kafka. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. Heard open telemetry, heard opal telemetry, and heard kafka were not equated to packet OpenTelemetry and packet Kafka. Heard tail by based system was not equated to packet tail-based tracking. Packet URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}
