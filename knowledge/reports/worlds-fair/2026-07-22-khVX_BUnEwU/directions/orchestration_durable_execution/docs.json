@@ -1,0 +1,213 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "category_code": "orchestration_durable_execution",
+  "run_id": "f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5",
+  "role": "docs-specialist",
+  "retrieved_at": "2026-12-24T03:41:47Z",
+  "libraries": [],
+  "packages": [],
+  "packages_named": [],
+  "packages_named_by_captures": [],
+  "library_ids_queried": [],
+  "library_id": null,
+  "query": null,
+  "version": null,
+  "versions": [],
+  "section": null,
+  "setup_section_found": false,
+  "snippet_may_copy": false,
+  "snippet_allowed": false,
+  "snippet_locator": null,
+  "status": "insufficient",
+  "queried": false,
+  "context7_called": false,
+  "resolve_library_id_called": false,
+  "query_docs_called": false,
+  "https_api_called": false,
+  "firecrawl_called": false,
+  "new_library_discovered": false,
+  "library_docs_retrieved": false,
+  "context7_adds_claim": false,
+  "quota_status": "not_called",
+  "quota_note": "Context7 MCP was not called because this direction's captures named no package. Monthly quota was not tested. CONTEXT7_API_KEY was not printed. The Context7 HTTPS API was not called.",
+  "context7_scope": "Setup and configuration locators only. Context7 was not called. These fields do not establish a paper, a case study, a company's revenue, or what the speaker said.",
+  "reason": "Context7 was not called because no captured package exists. This direction's captures.json records packages_named [], capture_count 0, fetched [], urls_fetched [], scout_shortlist [], scout_urls [], page_opened false, page_captured false, and scout_shortlist_empty true after Tavily HTTP 432. The extractor fetched no URL and opened no page. captures/empty-shortlist.md, captures/strategy.md, captures/framework.md, and captures/tools.md are insufficient notes with url null. orchestration.framework.named_framework is null. Intake entities.json absent_kinds.library says the recording names no library or package. Scout query strings, packet leads, the direction question, and intake entity names are not captured packages. resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No snippet locator was returned.",
+  "scout_shortlist_empty": true,
+  "captures_empty": false,
+  "capture_count": 0,
+  "page_captured": false,
+  "page_opened": false,
+  "tavily_http_status": 432,
+  "fetched": [],
+  "package_names_found_on_captures": [],
+  "named_but_not_queried": [
+    {
+      "name": "ActiveGraph",
+      "where": "captures.json entity_ids pr-activegraph-heard; captures.json question; captures.json hunts.repository; captures.json orchestration.framework; captures/framework.md; scout.json hunt entity_pr-activegraph-heard; intake/entities.json pr-activegraph-heard",
+      "why": "Heard runtime string. Intake records ActiveGraph as a product. No capture named ActiveGraph as a package, library, or SDK. Heard ActiveGraph was not equated to printed ActiveGraph, printed Active Graph, or catalog cell Activegraph. Not queried."
+    },
+    {
+      "name": "active graph",
+      "where": "intake/entities.json pr-active-graph-heard",
+      "why": "Heard product string kept separate from heard ActiveGraph. An intake entity name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Active Graph",
+      "where": "captures.json name_separation.heard_activegraph_not_equated_to_printed_activegraph_or_catalog_cell; intake/entities.json pr-active-graph-printed",
+      "why": "Printed packet string kept separate from heard ActiveGraph. A packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Activegraph",
+      "where": "captures.json printed_activegraph; captures.json division_note; captures.json orchestration.printed_activegraph_not_spoken_as_resolved; scout.json printed_activegraph_not_spoken_as_resolved; intake/entities.json o-activegraph-printed",
+      "why": "Printed catalog organization-cell string. Catalog cell Activegraph is not used as a resolved division. A catalog spelling is not a captured package. Heard Untapped Capital was not equated to printed catalog cell Activegraph. Not queried."
+    },
+    {
+      "name": "Actigraph DB",
+      "where": "captures.json entity_ids pr-actigraph-db-heard; captures.json name_separation.heard_actigraph_db_not_equated_to_printed_activegraph_db; captures/tools.md; intake/entities.json pr-actigraph-db-heard",
+      "why": "Heard product string. Heard Actigraph DB was not equated to printed ActiveGraph DB. No capture named Actigraph DB as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "ActiveGraph DB",
+      "where": "captures.json name_separation.heard_actigraph_db_not_equated_to_printed_activegraph_db; scout.json hunt printed_activegraph_db_separate",
+      "why": "Printed packet string kept separate from heard Actigraph DB. A packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Actigraph",
+      "where": "captures.json hunts.repository related query Actigraph GitHub repository; intake/entities.json pr-actigraph-heard",
+      "why": "Heard product string used in a scout repository query. No GitHub URL was returned. No capture named Actigraph as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "ActoGraph",
+      "where": "intake/entities.json pr-actograph-heard",
+      "why": "Heard product string. An intake entity name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "Auto graph",
+      "where": "intake/entities.json pr-auto-graph-heard",
+      "why": "Heard product string. An intake entity name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "ActiveGraph packs",
+      "where": "captures.json hunts.repository related query activegraph-packs GitHub; captures.json packet_leads_not_opened; intake/entities.json pr-activegraph-packs-heard",
+      "why": "Heard product string. Packet GitHub URL was not opened. No capture named ActiveGraph packs as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Kafka",
+      "where": "captures.json entity_ids pr-kafka-heard and o-kafka-heard; captures.json name_separation.heard_kafka_kept_as_shared_state_comparison; captures/tools.md; intake/entities.json pr-kafka-heard; intake/entities.json o-kafka-heard",
+      "why": "Heard shared-state comparison string. Heard Kafka was not equated to printed Apache Kafka. No capture named Kafka as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Apache Kafka",
+      "where": "captures.json hunts.repository related query Apache Kafka GitHub repository; captures.json name_separation.heard_kafka_kept_as_shared_state_comparison; scout.json hunts.repository",
+      "why": "Printed search string kept separate from heard Kafka. A scout query string is not a captured package. Not queried."
+    },
+    {
+      "name": "the log is the agent",
+      "where": "captures.json entity_ids paper-log-is-the-agent-heard; captures.json hunts.paper; captures.json name_separation.heard_archive_paper_not_equated_to_arxiv; intake/entities.json paper-log-is-the-agent-heard",
+      "why": "Heard paper title. A paper title is not a package named by a capture. Heard archive paper was not equated to arXiv. Context7 does not establish a paper. Not queried."
+    },
+    {
+      "name": "long mem eval",
+      "where": "captures.json entity_ids c-log-as-memory-heard; captures.json name_separation.heard_long_mem_eval_not_equated_to_printed_longmemeval; captures.json hunts.case_study; intake/entities.json b-long-mem-eval-heard",
+      "why": "Heard benchmark string. Heard long mem eval was not equated to printed LongMemEval. A benchmark name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "LongMemEval",
+      "where": "captures.json name_separation.heard_long_mem_eval_not_equated_to_printed_longmemeval; intake/entities.json b-longmemeval-printed",
+      "why": "Printed packet string kept separate from heard long mem eval. A packet spelling is not a captured package. Not queried."
+    },
+    {
+      "name": "Untapped Capital",
+      "where": "captures.json company; captures.json division; captures/strategy.md; captures/framework.md; captures/tools.md; scout.json company; intake/entities.json o-untapped-capital-heard",
+      "why": "Heard affiliation string. An organization name is not a package named by a capture. Untapped Capital is not Activegraph unless a source says so. Not queried."
+    },
+    {
+      "name": "LangSmith",
+      "where": "intake/entities.json pr-langsmith-heard",
+      "why": "Heard product string on intake. This direction's captures did not name LangSmith as a package, library, or SDK. An intake entity name is not a captured package. Not queried."
+    },
+    {
+      "name": "Claude Code",
+      "where": "intake/entities.json pr-claude-code-heard",
+      "why": "Heard product string on intake. This direction's captures did not name Claude Code as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Hermes",
+      "where": "intake/entities.json pr-hermes-heard",
+      "why": "Heard product string on intake. This direction's captures did not name Hermes as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "open claw",
+      "where": "intake/entities.json pr-open-claw-heard",
+      "why": "Heard product string on intake. This direction's captures did not name open claw as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "baby AGI",
+      "where": "intake/entities.json pr-baby-agi-heard",
+      "why": "Heard product string on intake. This direction's captures did not name baby AGI as a package, library, or SDK. Not queried."
+    },
+    {
+      "name": "Replit",
+      "where": "captures.json packet_leads_not_opened; intake/entities.json o-replit-heard; intake/entities.json pr-replit-heard",
+      "why": "Heard organization and product string. Packet Replit URLs were not opened. An organization or product name is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://docs.activegraph.ai/",
+      "where": "captures.json packet_leads_not_opened; captures.json name_separation.packet_urls_not_evidence; scout.json packet_leads",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a package named by a capture. Not queried. No new library was discovered from that lead."
+    },
+    {
+      "name": "https://docs.activegraph.ai/quickstart/",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.activegraph.ai/concepts/graph/",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://docs.activegraph.ai/reference/api/",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://activegraph.ai/",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://github.com/yoheinakajima/activegraph",
+      "where": "captures.json packet_leads_not_opened; captures.json hunts.repository related query yoheinakajima activegraph GitHub",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet repository URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://github.com/yoheinakajima/activegraph-packs",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet repository URL is not a captured package. Not queried."
+    },
+    {
+      "name": "https://pypi.org/project/activegraph/",
+      "where": "captures.json packet_leads_not_opened; intake/entities.json absent_kinds.library",
+      "why": "Packet PyPI lead. Intake records that this URL was not opened. Tavily did not return it. It was not shortlisted. A packet PyPI URL is not a package named by a capture. Not queried."
+    },
+    {
+      "name": "https://img.shields.io/pypi/v/activegraph",
+      "where": "captures.json packet_leads_not_opened",
+      "why": "Packet lead. Tavily did not return this URL. It was not shortlisted and was not opened. A packet URL is not a captured package. Not queried."
+    }
+  ],
+  "captures_checked": [
+    "directions/orchestration_durable_execution/captures.json",
+    "directions/orchestration_durable_execution/scout.json",
+    "directions/orchestration_durable_execution/captures/empty-shortlist.md",
+    "directions/orchestration_durable_execution/captures/strategy.md",
+    "directions/orchestration_durable_execution/captures/framework.md",
+    "directions/orchestration_durable_execution/captures/tools.md",
+    "intake/entities.json"
+  ],
+  "note": "captures.json packages_named is [], capture_count is 0, fetched is empty, and page_opened is false. The scout shortlist is empty after Tavily HTTP 432. Capture files are insufficient notes with url null. No captured page named a package, so resolve-library-id and query-docs were not called. The Context7 HTTPS API was not called. Firecrawl was not called. No new library was discovered. No framework was invented. Heard Actigraph DB was not equated to printed ActiveGraph DB. Heard ActiveGraph was not equated to printed ActiveGraph, printed Active Graph, or catalog cell Activegraph. Heard Untapped Capital was not equated to printed catalog cell Activegraph. Heard Kafka was not equated to printed Apache Kafka. Heard archive paper was not equated to arXiv. Packet docs.activegraph.ai, activegraph.ai, GitHub, and PyPI URLs were not opened and were not treated as named packages. Context7 does not establish a paper, a case study, a company's revenue, or what the speaker said. No mission was seeded. No transcript text is in this file. Nothing was committed.",
+  "transcript_text_copied": false,
+  "packet_used_as_evidence": false,
+  "mission_seeded": false
+}

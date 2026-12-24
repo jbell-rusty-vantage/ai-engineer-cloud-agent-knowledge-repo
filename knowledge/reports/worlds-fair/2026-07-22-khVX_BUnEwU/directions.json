@@ -1,0 +1,140 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "taxonomy_version": "1.0.0",
+  "primary_kept": "ai_platforms_developer_tooling",
+  "application_domain_facets": [
+    "general_purpose",
+    "developer_platforms"
+  ],
+  "dropped_facets": [
+    {
+      "category_code": "retrieval_search_knowledge",
+      "reason": "Heard graph rag rag, Instagraph, and Mindgraph are earlier-project asides. Graph queries in this talk are agent-state views, not a document-retrieval or RAG system."
+    },
+    {
+      "category_code": "coding_agents_software_engineering",
+      "reason": "The Replit coding-agent request and the lab pull request are demonstrations of the runtime. The talk is not a coding-agent product talk."
+    },
+    {
+      "category_code": "post_training_continual_learning",
+      "reason": "Regimes edits agent code and packs. The speaker says he does not know how to train models. Parameter updates are not the subject."
+    },
+    {
+      "category_code": "tools_protocols_integrations",
+      "reason": "The recording names no MCP, A2A, or function-calling contract. Tool packs are part of the runtime assembly."
+    },
+    {
+      "category_code": "observability_reliability_llmops",
+      "reason": "Debugging shifted from session logs to Actigraph DB is a surprise aside. Production tracing is not the subject."
+    },
+    {
+      "category_code": "ai_product_ux_human_factors",
+      "reason": "Human approval of a prompt change is a policy example. Product UX is not a separate team."
+    },
+    {
+      "category_code": "security_safety_identity_governance",
+      "reason": "A secret pack and identity pack are named as pack types. Security and identity are not the primary subject."
+    },
+    {
+      "category_code": "prompting_llm_programming",
+      "reason": "Prompt design is not the subject. The talk is about the log, the graph, and the runtime."
+    },
+    {
+      "category_code": "ai_data_engineering",
+      "reason": "The recording names no labeling, synthetic-data, or curation pipeline as the system under discussion."
+    }
+  ],
+  "continuity_gate": "intake/continuity.json exists; match_count 0; person_match_count 0; organization_match_count 0. Heard Yohei was not equated to printed Yohei Nakajima. Heard Untapped Capital was not equated to printed catalog cell Activegraph. Untapped Capital is not Activegraph. Later videos are not earlier matches.",
+  "tavily_status": {
+    "mcp": 432,
+    "https": null,
+    "cli": "tvly not on PATH",
+    "note": "Discovery is blocked by Tavily plan usage limit. Direction scouts must still attempt Tavily and record the failure. Packet URLs remain leads until a scout returns them."
+  },
+  "directions": [
+    {
+      "category_code": "ai_platforms_developer_tooling",
+      "question": "What do opened sources establish about the platform claims in khVX_BUnEwU: an experimental open-source runtime the speaker calls active graph, ActiveGraph, ActoGraph, Auto graph, and Actigraph, presented as a substrate other harnesses can be built on, plus any public docs, SDK, package, repository, or product page the talk depends on, keeping heard Yohei, Untapped Capital, baby AGI, and those runtime spellings separate from printed Yohei Nakajima, Activegraph, Active Graph, BabyAGI 4, and catalog cell Activegraph unless a captured page equates them?",
+      "entity_ids": [
+        "p-yohei-heard",
+        "p-yohei-nakajima-printed",
+        "o-untapped-capital-heard",
+        "o-untapped-capital-printed",
+        "o-activegraph-printed",
+        "pr-active-graph-heard",
+        "pr-activegraph-heard",
+        "pr-actograph-heard",
+        "pr-auto-graph-heard",
+        "pr-actigraph-heard",
+        "pr-active-graph-printed",
+        "pr-baby-agi-heard",
+        "pr-babyagi-4-printed",
+        "pr-baby-agi-wiki-heard",
+        "r-github-repo-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "agent_architecture_harnesses",
+      "question": "What do opened sources establish about the agent-architecture claims in khVX_BUnEwU: a runtime rather than a harness, behaviors that react to graph changes, policies, packs, LLMs communicating only through shared state, a React agent on Auto graph, and any repository, paper, or demonstration the talk depends on, keeping heard React agent, ActoGraph, Auto graph, open claw, Hermes, and Pox separate from printed ReAct, ActiveGraph, OpenClaw, and packs unless a captured page equates them? Record strategy, framework, and tools for this runtime, and name the division.",
+      "entity_ids": [
+        "pr-activegraph-heard",
+        "pr-actograph-heard",
+        "pr-auto-graph-heard",
+        "pr-activegraph-packs-heard",
+        "pr-open-claw-heard",
+        "pr-hermes-heard",
+        "pr-pox-heard",
+        "c-react-agent-heard",
+        "c-packs-heard",
+        "c-replit-coding-agent-heard",
+        "c-deep-research-agent-heard",
+        "paper-log-is-the-agent-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "context_engineering_memory",
+      "question": "What do opened sources establish about the memory and context claims in khVX_BUnEwU: views as graph queries that supply a behavior's working set, the log itself as memory, a long mem eval run with no semantic ingestion, fact extraction, or entity extraction, and any paper, repository, or demonstration the talk depends on, keeping heard long mem eval separate from printed LongMemEval unless a captured page equates them?",
+      "entity_ids": [
+        "b-long-mem-eval-heard",
+        "b-longmemeval-printed",
+        "c-log-as-memory-heard",
+        "pr-activegraph-heard",
+        "pr-activegraph-packs-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "orchestration_durable_execution",
+      "question": "What do opened sources establish about the durability claims in khVX_BUnEwU: one immutable typed event log as ground truth, native replays, rollbacks, and forks, an API-key failure around question 350 with resume at 353, Kafka and blackboard shared-state comparisons, and any repository, paper, or demonstration the talk depends on, keeping heard Actigraph DB and archive paper separate from printed ActiveGraph DB and arXiv unless a captured page equates them? Record strategy, framework, and tools for long-running recovery, and name the division.",
+      "entity_ids": [
+        "pr-activegraph-heard",
+        "pr-actigraph-db-heard",
+        "pr-kafka-heard",
+        "o-kafka-heard",
+        "paper-log-is-the-agent-heard",
+        "c-log-as-memory-heard"
+      ],
+      "depends_on": []
+    },
+    {
+      "category_code": "evaluation_testing_benchmarking",
+      "question": "What do opened sources establish about the evaluation claims in khVX_BUnEwU: long mem eval as the memory and Regimes test, Regimes gates that accept a patch only if accuracy rises, a Pokémon trading card Kaggle competition with simulated games and a Wilson score, and any public eval suite, paper, repository, or demonstration the talk depends on, keeping heard long mem eval, Pokémon trading card, Regimes, Regime de Scene, Claude Code, and cloud code separate from printed LongMemEval, Pokemon, and Claude Code unless a captured page equates them?",
+      "entity_ids": [
+        "b-long-mem-eval-heard",
+        "b-longmemeval-printed",
+        "pr-regimes-heard",
+        "pr-regime-de-scene-heard",
+        "pr-claude-code-heard",
+        "pr-cloud-code-heard",
+        "o-kaggle-heard",
+        "c-regimes-heard",
+        "c-pokemon-kaggle-heard",
+        "c-active-graph-lab-heard",
+        "paper-number-two-heard"
+      ],
+      "depends_on": []
+    }
+  ]
+}

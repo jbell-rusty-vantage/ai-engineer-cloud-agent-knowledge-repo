@@ -1,0 +1,516 @@
+{
+  "video_id": "khVX_BUnEwU",
+  "run_id": "f43c9964-0e4e-4b43-bd2e-f3d42fcf1ee5",
+  "category_code": "orchestration_durable_execution",
+  "question": "What do opened sources establish about the durability claims in khVX_BUnEwU: one immutable typed event log as ground truth, native replays, rollbacks, and forks, an API-key failure around question 350 with resume at 353, Kafka and blackboard shared-state comparisons, and any repository, paper, or demonstration the talk depends on, keeping heard Actigraph DB and archive paper separate from printed ActiveGraph DB and arXiv unless a captured page equates them? Record strategy, framework, and tools for long-running recovery, and name the division.",
+  "entity_ids": [
+    "pr-activegraph-heard",
+    "pr-actigraph-db-heard",
+    "pr-kafka-heard",
+    "o-kafka-heard",
+    "paper-log-is-the-agent-heard",
+    "c-log-as-memory-heard"
+  ],
+  "company": "Untapped Capital",
+  "division": "Untapped Capital",
+  "division_note": "Heard affiliation is Untapped Capital. Intake records that the speaker says he invested in agentic companies through Untapped Capital and that he also has an agent fund. The speaker never names a team or division inside Untapped Capital. Catalog organization cell prints Activegraph. Heard Untapped Capital was not equated to printed catalog cell Activegraph. Untapped Capital is not Activegraph unless a source says so. No Tavily URL returned, so no searched page said so. Untapped Capital is a venture fund the speaker names, not a mega-company division of another parent, unless a source says otherwise. No Tavily URL returned, so no searched page said otherwise. AWS is not Amazon. DeepMind is not Google. Azure is not Microsoft. Catalog cell Activegraph is not used as a resolved division. Heard ActiveGraph is the runtime string this direction hunts, not a spoken employer.",
+  "name_separation": {
+    "heard_actigraph_db_not_equated_to_printed_activegraph_db": "Heard Actigraph DB was searched as the recording string. Printed ActiveGraph DB was searched as a separate packet string. No Tavily URL returned. Heard Actigraph DB was not equated to printed ActiveGraph DB.",
+    "heard_archive_paper_not_equated_to_arxiv": "Heard first archive paper called the log is the agent was searched as the recording string. The same title plus arxiv was searched because the assignment required that hunt. No Tavily URL returned. Heard archive paper was not equated to arXiv. No arXiv abs URL was invented.",
+    "heard_activegraph_not_equated_to_printed_activegraph_or_catalog_cell": "Heard ActiveGraph was searched as the recording runtime string. Printed ActiveGraph, printed Active Graph, and catalog cell Activegraph were kept as separate printed strings. No Tavily URL returned. Those strings were not equated.",
+    "heard_untapped_capital_not_equated_to_catalog_cell_activegraph": "Heard Untapped Capital was searched as the spoken affiliation. Catalog cell Activegraph was searched separately. No Tavily URL returned. Untapped Capital is not Activegraph unless a source says so.",
+    "heard_kafka_kept_as_shared_state_comparison": "Heard Kafka was searched as a named shared-state comparison. Apache Kafka printed strings were searched as separate printed strings. No Tavily URL returned. Heard Kafka was not equated to a printed Apache Kafka identity.",
+    "heard_long_mem_eval_not_equated_to_printed_longmemeval": "Heard long mem eval was searched as the recording string. Printed LongMemEval was not substituted as the heard identity. No Tavily URL returned.",
+    "packet_urls_not_evidence": "Packet URLs, including docs.activegraph.ai, activegraph.ai, GitHub, PyPI, Replit, and YouTube, were leads. Tavily did not return them. They were not shortlisted and were not opened.",
+    "transcript_not_read": "The private transcript was not read and is not pasted. Intake summary, entities, continuity, directions.json, and packet files were the scout inputs. Packet is a lead."
+  },
+  "queries": [
+    {
+      "query": "ActiveGraph immutable typed event log replays rollbacks forks",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for one immutable typed event log as ground truth and native replays, rollbacks, and forks. HTTP 432, plan usage limit, no URL."
+    },
+    {
+      "query": "the log is the agent arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Assignment paper hunt: heard title the log is the agent plus arxiv. Heard archive paper was not equated to arXiv. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "ActiveGraph event-sourced graph runtime auditable agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_pr-activegraph-heard",
+      "note": "Heard ActiveGraph as an event-sourced graph runtime for auditable agents. Not equated to printed catalog cell Activegraph. HTTP 432, no URL."
+    },
+    {
+      "query": "Actigraph DB debugging session logs",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_pr-actigraph-db-heard",
+      "note": "Heard Actigraph DB. Not rewritten to printed ActiveGraph DB. HTTP 432, no URL."
+    },
+    {
+      "query": "ActiveGraph DB",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_activegraph_db_separate",
+      "note": "Printed ActiveGraph DB string. Kept separate from heard Actigraph DB. HTTP 432, no URL."
+    },
+    {
+      "query": "Kafka micro workers communicating through shared state",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_pr-kafka-heard",
+      "note": "Heard Kafka as a more recent shared-state comparison. HTTP 432, no URL."
+    },
+    {
+      "query": "blackboard architecture shared state agents 70s 80s",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Blackboard architecture from the '70s or '80s as a shared-state comparison. HTTP 432, no URL."
+    },
+    {
+      "query": "first archive paper the log is the agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_paper-log-is-the-agent-heard",
+      "note": "Heard archive paper title. Archive was not rewritten to arXiv. HTTP 432, no URL."
+    },
+    {
+      "query": "log as memory long mem eval API key question 350 resume 353",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_c-log-as-memory-heard",
+      "note": "Heard log-as-memory experiment and API-key failure around 350 with resume at 353. Heard long mem eval was not rewritten to printed LongMemEval. HTTP 432, no URL."
+    },
+    {
+      "query": "ActiveGraph GitHub repository event log",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard ActiveGraph. Intake records that the recording names no GitHub owner or repository path. HTTP 432, no URL. No repository URL invented."
+    },
+    {
+      "query": "the log is the agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt on arxiv.org for the heard title. Heard archive paper was not equated to arXiv. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Yohei Nakajima the log is the agent arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Printed speaker string Yohei Nakajima kept separate from heard Yohei. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Actigraph GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for heard Actigraph. Not rewritten to ActiveGraph. HTTP 432, no URL."
+    },
+    {
+      "query": "yoheinakajima activegraph GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Packet GitHub owner string as a lead query. Packet URL was not opened. Tavily did not return it. HTTP 432, no URL."
+    },
+    {
+      "query": "ActiveGraph API key ran out rolled back question 353",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for the API-key rollback and resume at 353. HTTP 432, no URL."
+    },
+    {
+      "query": "khVX_BUnEwU",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Talk video id hunt. The YouTube watch URL was not returned by Tavily and was not added."
+    },
+    {
+      "query": "Active Graph Agent Runtime BabyAGI 4 Yohei Nakajima Untapped Capital",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Printed catalog title hunt. Catalog title is a printed string. Heard Yohei, baby AGI, and ActiveGraph were not equated to those printed names. No talk-page URL returned."
+    },
+    {
+      "query": "Untapped Capital agent orchestration durable execution strategy",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "strategy",
+      "note": "Strategy hunt for heard Untapped Capital long-running recovery. HTTP 432, no URL."
+    },
+    {
+      "query": "ActiveGraph framework durable execution event log",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt for heard ActiveGraph durable execution. HTTP 432, no URL."
+    },
+    {
+      "query": "ActiveGraph tools replay rollback fork event log",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for replay, rollback, and fork on the event log. HTTP 432, no URL."
+    },
+    {
+      "query": "Apache Kafka official documentation",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "official_docs",
+      "note": "Official-docs hunt for printed Apache Kafka as a separate printed string from heard Kafka. HTTP 432, no URL. kafka.apache.org was not invented onto the shortlist."
+    },
+    {
+      "query": "Apache Kafka GitHub repository",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Repository hunt for printed Apache Kafka. Heard Kafka was not equated to that printed identity. HTTP 432, no URL."
+    },
+    {
+      "query": "Apache Kafka arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for printed Apache Kafka. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "Activegraph organization",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "printed_catalog_cell_separate",
+      "note": "Printed catalog cell Activegraph. Kept separate from heard Untapped Capital and heard ActiveGraph. HTTP 432, no URL."
+    },
+    {
+      "query": "active graph open-source experimental agents",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "heard_active_graph_separate",
+      "note": "Heard active graph kept separate from heard ActiveGraph. HTTP 432, no URL."
+    },
+    {
+      "query": "single immutable event log ground truth of the agent",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for one immutable event log as ground truth. HTTP 432, no URL."
+    },
+    {
+      "query": "Untapped Capital venture fund Yohei",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "division",
+      "note": "Heard affiliation Untapped Capital with heard speaker Yohei. Heard Yohei was not equated to printed Yohei Nakajima. HTTP 432, no URL. No searched page named a division inside Untapped Capital."
+    },
+    {
+      "query": "Untapped Capital Activegraph",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "division",
+      "note": "Hunt whether a source equates Untapped Capital to catalog cell Activegraph. HTTP 432, no URL. No searched page said so."
+    },
+    {
+      "query": "Kafka organization shared state",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "entity_o-kafka-heard",
+      "note": "Heard Kafka organization string. HTTP 432, no URL."
+    },
+    {
+      "query": "blackboard architecture arxiv",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["arxiv.org"],
+      "urls_returned": [],
+      "hunt": "paper",
+      "note": "Paper hunt for the blackboard shared-state comparison. HTTP 432, no arXiv abs URL."
+    },
+    {
+      "query": "ActiveGraph official documentation event log",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "official_docs",
+      "note": "Official-docs hunt for heard ActiveGraph. Packet docs URLs were not opened and were not added. HTTP 432, no URL."
+    },
+    {
+      "query": "ActiveGraph native replays rollbacks forks",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "direction",
+      "note": "Direction hunt for native replays, rollbacks, and forks. HTTP 432, no URL."
+    },
+    {
+      "query": "long mem eval log itself as memory",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for the log-as-memory run. Heard long mem eval was kept. HTTP 432, no URL."
+    },
+    {
+      "query": "activegraph-packs GitHub",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "include_domains": ["github.com"],
+      "urls_returned": [],
+      "hunt": "repository",
+      "note": "Packet packs repository string as a lead query. Packet URL was not opened. HTTP 432, no URL."
+    },
+    {
+      "query": "Untapped Capital agent framework event log",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "framework",
+      "note": "Framework hunt pairing heard Untapped Capital with the event log. HTTP 432, no URL."
+    },
+    {
+      "query": "Untapped Capital agent tools durable execution",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "tools",
+      "note": "Tools hunt for heard Untapped Capital durable execution. HTTP 432, no URL."
+    },
+    {
+      "query": "Kafka case study micro workers shared state",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "case_study",
+      "note": "Case-study hunt for the Kafka shared-state comparison. HTTP 432, no URL."
+    },
+    {
+      "query": "ActiveGraph demo replay rollback event log",
+      "tool": "tavily_search",
+      "http_status": 432,
+      "urls_returned": [],
+      "hunt": "demonstration",
+      "note": "Demonstration hunt for replay and rollback on the event log. HTTP 432, no URL."
+    }
+  ],
+  "query_count": {
+    "unique_queries": 38,
+    "mcp_calls": 38,
+    "https_calls": 0,
+    "total_tavily_calls": 38
+  },
+  "http_status": 432,
+  "url_returned": false,
+  "shortlist": [],
+  "shortlist_count": 0,
+  "already_captured_not_tavily": [],
+  "packet_leads_not_returned": [
+    {
+      "url": "https://docs.activegraph.ai/",
+      "reason": "Packet official documentation lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://docs.activegraph.ai/quickstart/",
+      "reason": "Packet documentation lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://docs.activegraph.ai/concepts/graph/",
+      "reason": "Packet documentation lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://docs.activegraph.ai/reference/api/",
+      "reason": "Packet documentation lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://activegraph.ai/",
+      "reason": "Packet homepage lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://github.com/yoheinakajima/activegraph",
+      "reason": "Packet GitHub lead. Intake records that the recording names no owner or path. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://github.com/yoheinakajima/activegraph-packs",
+      "reason": "Packet packs GitHub lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://pypi.org/project/activegraph/",
+      "reason": "Packet PyPI lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://replit.com/",
+      "reason": "Packet Replit lead. Outside this direction's durability question except as a packet lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://replit.com/@YoheiNakajima/Active-Graph-Packs",
+      "reason": "Packet Replit packs lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://img.shields.io/pypi/v/activegraph",
+      "reason": "Packet Shields lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=khVX_BUnEwU",
+      "reason": "Packet YouTube lead. Tavily did not return this URL. Not shortlisted. Not opened."
+    }
+  ],
+  "hunts": {
+    "repository": {
+      "status": "insufficient",
+      "query": "ActiveGraph GitHub repository event log",
+      "http_status": 432,
+      "urls": [],
+      "owner_repo": null,
+      "reason": "Tavily MCP returned HTTP 432 and no repository URL. Follow-up queries Actigraph GitHub repository, yoheinakajima activegraph GitHub, Apache Kafka GitHub repository, and activegraph-packs GitHub also returned HTTP 432 and no URL. Intake records that the recording names no GitHub owner or repository path. Packet GitHub URLs were not opened and were not added. No repository was filled from memory."
+    },
+    "paper": {
+      "status": "insufficient",
+      "query": "the log is the agent arxiv",
+      "http_status": 432,
+      "arxiv_abs_url": null,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no arXiv abs URL. Follow-up queries first archive paper the log is the agent, the log is the agent on arxiv.org, Yohei Nakajima the log is the agent arxiv, Apache Kafka arxiv, and blackboard architecture arxiv also returned HTTP 432 and no URL. Intake records heard first archive paper called the log is the agent and no spoken arXiv id. Heard archive paper was not equated to arXiv. No arXiv MCP tool is connected. arxiv.org was searched through Tavily. Firecrawl was not used. No arXiv abs URL was invented from memory."
+    },
+    "case_study": {
+      "status": "insufficient",
+      "query": "ActiveGraph API key ran out rolled back question 353",
+      "http_status": 432,
+      "urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no case-study URL. Follow-up queries log as memory long mem eval API key question 350 resume 353 and Kafka case study micro workers shared state also returned HTTP 432. Intake records a spoken API-key rollback around 350 with resume at 353, a spoken log-as-memory run, and no named public customer. Heard long mem eval was not equated to printed LongMemEval. Packet URLs were not opened and were not added."
+    },
+    "demonstration": {
+      "status": "insufficient",
+      "query": "ActiveGraph demo replay rollback event log",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no demonstration URL. Follow-up queries khVX_BUnEwU, Active Graph Agent Runtime BabyAGI 4 Yohei Nakajima Untapped Capital, and long mem eval log itself as memory also returned HTTP 432. The YouTube watch URL and packet talk-page URLs were not returned by Tavily and were not added."
+    }
+  },
+  "orchestration": {
+    "required": true,
+    "required_reason": "The direction is orchestration_durable_execution. The talk describes long-running recovery: one immutable typed event log as ground truth, native replays, rollbacks, and forks, an API-key failure around question 350 with resume at 353, and Kafka and blackboard shared-state comparisons. Strategy, framework, and tools were hunted. The affiliation is heard Untapped Capital. Catalog cell Activegraph is printed. Untapped Capital is not Activegraph unless a source says so.",
+    "company": "Untapped Capital",
+    "division": "Untapped Capital",
+    "printed_activegraph_not_spoken_as_resolved": "Activegraph catalog cell; ActiveGraph packet spelling",
+    "heard_untapped_capital_not_equated": "Untapped Capital",
+    "division_note": "Heard Untapped Capital is the affiliation this talk is about. The speaker never names a team or division inside Untapped Capital. Catalog cell Activegraph stays a separate printed string. Untapped Capital is a venture fund the speaker names, not a division of another parent. No source was returned for strategy, framework, or tools.",
+    "strategy": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "Untapped Capital agent orchestration durable execution strategy",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no strategy URL. Follow-up query single immutable event log ground truth of the agent also returned HTTP 432. Intake records the spoken log-centric construction and long-running recovery after an API-key failure. No Tavily page confirmed that strategy. The strategy piece was not filled from memory."
+    },
+    "framework": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "ActiveGraph framework durable execution event log",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "named_framework": null,
+      "reason": "Tavily MCP returned HTTP 432 and no framework URL. Follow-up query Untapped Capital agent framework event log also returned HTTP 432. Intake records heard ActiveGraph as an event-sourced graph runtime. No named public framework was returned. No framework name was filled from memory. Heard ActiveGraph was not equated to printed catalog cell Activegraph."
+    },
+    "tools": {
+      "status": "insufficient",
+      "candidate_url": false,
+      "query": "ActiveGraph tools replay rollback fork event log",
+      "http_status": 432,
+      "urls": [],
+      "tavily_urls": [],
+      "reason": "Tavily MCP returned HTTP 432 and no tools URL. Follow-up query Untapped Capital agent tools durable execution also returned HTTP 432. Intake records spoken replays, rollbacks, forks, heard Actigraph DB, and heard Kafka. Heard Actigraph DB was not rewritten to printed ActiveGraph DB. Packet docs and GitHub URLs were not opened and were not added. The tools piece was not filled from memory."
+    }
+  },
+  "tavily": {
+    "mcp_tool": "tavily_search",
+    "mcp_query_count": 38,
+    "mcp_http_status": 432,
+    "mcp_error": "This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com",
+    "mcp_documentation": "https://docs.tavily.com/documentation/api-reference/endpoint/search",
+    "url_returned": false,
+    "cli": "tvly: command not found",
+    "https_called": false,
+    "https_endpoint": null,
+    "https_http_status": null,
+    "https_note": "This scout attempted Tavily through MCP tavily_search only. Intake already recorded HTTP 432. The assignment required this scout to attempt Tavily and record the failure. HTTPS was not called. The key was not printed.",
+    "firecrawl_called": false,
+    "snippets_written": false,
+    "note": "Every tavily_search call returned HTTP 432, a plan usage limit, detail This request exceeds your plan's set usage limit. Please upgrade your plan or contact support@tavily.com. tvly was not on PATH and was not installed. HTTPS was not called. The key was not printed. No Tavily URL was returned. The shortlist is empty. Packet URLs and YouTube printed URLs were not invented onto the shortlist. Heard Actigraph DB was not equated to printed ActiveGraph DB. Heard archive paper was not equated to arXiv. Heard Untapped Capital was not equated to printed catalog cell Activegraph. Heard Kafka was not equated to printed Apache Kafka. No arXiv abs URL was invented. Firecrawl was not called. No snippets were written. No page was opened. The transcript was not read."
+  },
+  "insufficient": [
+    "repository",
+    "paper",
+    "case_study",
+    "demonstration",
+    "strategy",
+    "framework",
+    "tools"
+  ],
+  "candidate_urls_present": {
+    "strategy": false,
+    "framework": false,
+    "tools": false
+  },
+  "hunts_happened": {
+    "repository": true,
+    "paper": true,
+    "case_study": true,
+    "demonstration": true,
+    "strategy": true,
+    "framework": true,
+    "tools": true,
+    "actigraph_db_kept_separate_from_printed_activegraph_db": true,
+    "archive_paper_kept_separate_from_arxiv": true,
+    "untapped_capital_kept_separate_from_catalog_cell_activegraph": true
+  },
+  "stopped": true,
+  "stopped_reason": "Tavily MCP returned HTTP 432 and no URL on every query. The CLI was not installed. HTTPS was not called. The shortlist is empty. The scout stopped."
+}
