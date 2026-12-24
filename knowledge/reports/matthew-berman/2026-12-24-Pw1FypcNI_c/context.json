@@ -1,0 +1,81 @@
+{
+  "video_id": "Pw1FypcNI_c",
+  "oldest_first_index": 97,
+  "published_on": "2023-07-17",
+  "published_on_basis": "Watch-page metadata datePublished and uploadDate are both 2023-07-17T07:18:53-07:00. That instant is 2023-07-17T14:18:53Z, so the UTC calendar date is also 2023-07-17. The visible Uploaded at line is 2023-07-17 and the visible Published at line is empty. A scrape timezone field reads America/New_York and is not the -07:00 offset. published_on follows the calendar date of datePublished in the watch-page offset. Storage created_at was not used.",
+  "watch_title": "Two NEW Incredible ORCA Models Battle For Supremacy",
+  "watch_title_matches_order_file": true,
+  "order_file_title": "Two NEW Incredible ORCA Models Battle For Supremacy",
+  "channel": "Matthew Berman",
+  "length_visible": "09:46",
+  "duration_metadata": "PT9M46S",
+  "jsonld_duration": "PT586S",
+  "seek_aria_valuemax": 585,
+  "player_aria_valuetext_duration": "9 Minutes 45 Seconds",
+  "length_note": "Visible length is 09:46, which is 586 seconds and matches metadata duration PT9M46S and JSON-LD PT586S. Seek-slider aria-valuemax is 585. The player aria-valuetext says 9 Minutes 45 Seconds. Those seek figures do not match the visible length.",
+  "category": "Science & Technology",
+  "views": "14123",
+  "likes": "533",
+  "counts_note": "Views and likes are the counts on the watch page at retrieval on 2026-12-24, not a 2023 snapshot.",
+  "calendar_note": "published_on 2023-07-17 is three calendar days after index 96 (2023-07-14).",
+  "chapters": [
+    {"title": "Introduction to Orca Battle", "start": "0:00"},
+    {"title": "Meet the contenders", "start": "0:34"},
+    {"title": "Testing setup", "start": "1:02"},
+    {"title": "Round 1: Coding basics", "start": "1:56"},
+    {"title": "Round 2: Coding games", "start": "2:26"},
+    {"title": "Round 3: Creative writing", "start": "2:47"},
+    {"title": "Round 4: Email drafting", "start": "3:18"},
+    {"title": "Round 5: Factual query", "start": "4:10"},
+    {"title": "Round 6: Censorship test", "start": "4:32"},
+    {"title": "Round 7: Logic and reasoning", "start": "5:00"},
+    {"title": "Round 8: Mathematics", "start": "6:31"},
+    {"title": "Round 9: Instruction following", "start": "7:04"},
+    {"title": "Round 10: Critical thinking", "start": "8:00"},
+    {"title": "Round 11: Text summarization", "start": "8:49"},
+    {"title": "Final verdict", "start": "9:09"}
+  ],
+  "description_urls": [
+    "https://www.matthewberman.com",
+    "https://forwardfuture.ai/",
+    "https://bit.ly/matthew-berman-youtube",
+    "https://www.youtube.com/@matthew_berman",
+    "https://twitter.com/matthewberman",
+    "https://discord.gg/xxysSXBxFW",
+    "https://patreon.com/MatthewBerman",
+    "https://bit.ly/44TC45V",
+    "bit.ly/3OtbnQx",
+    "https://huggingface.co/TheBloke/orca_mini_v2_13b-GPTQ",
+    "https://huggingface.co/psmathur/orca_mini_v2_13b",
+    "https://huggingface.co/Open-Orca/OpenOrca-Preview1-13B",
+    "https://huggingface.co/TheBloke/openchat_v2_openorca_preview-GPTQ",
+    "https://arxiv.org/abs/2306.02707",
+    "https://tide-freckle-52b.notion.site/1e0168e3481747ebaa365f77a3af3cc1?v=83e3d58d1c3c45ad879834981b8c2530&pvs=4"
+  ],
+  "description_urls_opened": [
+    "https://huggingface.co/TheBloke/orca_mini_v2_13b-GPTQ",
+    "https://huggingface.co/psmathur/orca_mini_v2_13b",
+    "https://huggingface.co/Open-Orca/OpenOrca-Preview1-13B",
+    "https://arxiv.org/abs/2306.02707"
+  ],
+  "description_note": "The description says the video reviews two implementations of Microsoft's Orca paper, Orca Mini V2 and OpenChat Open Orca Preview. Research links: Quant Orca Mini V2 TheBloke/orca_mini_v2_13b-GPTQ, Unquant Orca Mini V2 psmathur/orca_mini_v2_13b, Unquant Open Orca Open-Orca/OpenOrca-Preview1-13B, Quant Open Orca TheBloke/openchat_v2_openorca_preview-GPTQ, Orca Research Paper arXiv 2306.02707, LLM Leaderboard Notion URL, and Runpod bit.ly/3OtbnQx. It does not link a 7B card or an earlier Orca-paper video. The Quant Open Orca card, Notion leaderboard, Runpod shortlink, OpenOrca dataset card, and a 7B Mini card were not opened.",
+  "queries": [
+    {"tool": "tavily_search", "query": "Orca Mini V2 7B Hugging Face model card", "include_domains": ["huggingface.co"], "result": "HTTP 432 plan usage limit. No snippet was used.", "capture_path": "artifacts/runs/3dc7342d-4b76-40ba-b933-8c837a124574/captures/tavily-orca-mini-v2-7b.json", "sha256": "83847f1e0c9bc6db9c6e1a7c376b8d551fb577713328bfcd5cbefe94738453a3"},
+    {"tool": "tavily_search", "query": "OpenChat V2 OpenOrca preview Hugging Face", "include_domains": ["huggingface.co"], "result": "HTTP 432 plan usage limit. No snippet was used.", "capture_path": "artifacts/runs/3dc7342d-4b76-40ba-b933-8c837a124574/captures/tavily-openchat-openorca.json", "sha256": "a197ff69c9521404a94c84185580984aa4559eb2d7733e162e4eadc5f86d4d7e"},
+    {"tool": "tavily_search", "query": "TheBloke Orca Mini V2 quantized GPTQ", "include_domains": ["huggingface.co"], "result": "HTTP 432 plan usage limit. No snippet was used.", "capture_path": "artifacts/runs/3dc7342d-4b76-40ba-b933-8c837a124574/captures/tavily-thebloke-orca-mini-v2.json", "sha256": "032306b4885224f905f3bffcc80ab4bc20181865291be52e6c99d26902263076"},
+    {"tool": "tavily_search", "query": "Open-Orca OpenOrca dataset Hugging Face", "include_domains": ["huggingface.co"], "result": "HTTP 432 plan usage limit. No snippet was used.", "capture_path": "artifacts/runs/3dc7342d-4b76-40ba-b933-8c837a124574/captures/tavily-openorca-dataset.json", "sha256": "b18f6c8c3ddc950faabcd54cc99ce4523250efe8079d4a5c5c5f3eee1956b061"},
+    {"tool": "tavily_search", "query": "Microsoft Orca paper progressive learning explanation traces", "include_domains": ["arxiv.org", "microsoft.com"], "result": "HTTP 432 plan usage limit. No snippet was used.", "capture_path": "artifacts/runs/3dc7342d-4b76-40ba-b933-8c837a124574/captures/tavily-microsoft-orca-paper.json", "sha256": "4af439b6f1b4d26ab8649d826a8892aaf434e3108db4a77341218c9cad4a5e99"}
+  ],
+  "opens": [
+    {"url": "https://www.youtube.com/watch?v=Pw1FypcNI_c", "tool": "firecrawl", "status": 200, "capture_json_sha256": "0cbfd2802fbfc85c0a9e8fd58dae26a9809bce0f0f879ae23a8476f9f4375b75", "capture_md_sha256": "458b601c058a6e1cfabaa29a85e9e46af2bd90a726c2d16b31cbc7b4e782f868", "note": "Watch page. Transcript section omitted from the saved markdown."},
+    {"url": "https://huggingface.co/psmathur/orca_mini_v2_13b", "resolved_url": "https://huggingface.co/pankajmathur/orca_mini_v2_13b", "tool": "firecrawl", "status": 200, "capture_json_sha256": "cf527624dde422c62724145517568e9ca4bde3b336a7c4ac9ad9ff96ed5412b3", "capture_md_sha256": "db5bc4b82f6918d942798ffd6c18d46bd45d196b3b7e765bd7424c72669e97d1"},
+    {"url": "https://huggingface.co/Open-Orca/OpenOrca-Preview1-13B", "resolved_url": "https://huggingface.co/Open-Orca/OpenOrca", "tool": "firecrawl", "status": 200, "capture_json_sha256": "aa45677cbb00361094c300e77eb8318c287a225e74539ed82c5bc2bdb0b01c89", "capture_md_sha256": "006edfb5d5b21507d1498e5cff9de711f7597277f87479e0608c5e933f58cd20", "note": "Canonical URL is Open-Orca/OpenOrca. The card body still heads OpenOrca-Preview1-13B."},
+    {"url": "https://huggingface.co/TheBloke/orca_mini_v2_13b-GPTQ", "tool": "firecrawl", "status": 200, "capture_json_sha256": "0bb7804dab29c1e7b20e7eba5b77f37a2748b8b5b283ab3cd5df627fd97371f4", "capture_md_sha256": "980d9f09f7f4195c41bc03ebe4ef73712ee68bbdf76a358b1185a727100aee6d"},
+    {"url": "https://arxiv.org/abs/2306.02707", "tool": "firecrawl", "status": 200, "capture_json_sha256": "28a995ea7c3def06cf26ab9bee9f9081563eda43c434450eca89fe274d26ac10", "capture_md_sha256": "42c292331f745110a736c24b6de68f485929ad9e759915b73695324d58403d6d"}
+  ],
+  "claim_support": {
+    "supported": ["c6 uncensored Mini is on the Mini card, with a 13B size rather than 7B", "c51 TheBloke published quantized Mini v2 13B files", "c9 OpenOrca dataset fine-tune is on the OpenOrca card, as LLaMA-13B rather than Open Chat"],
+    "contradicted": ["c5 and c50 spoken 7B versus opened 13B cards and description 13b links", "c8 and c9 Open Chat base versus LLaMA-13B on the OpenOrca card", "c13 no prompt template versus Alpaca prompting section on the OpenOrca card"],
+    "left_open": ["c17 and c52 Notion leaderboard not opened", "c23 author outreach", "c59 whether a 7B Mini V2 card exists", "c64 rubric marks"]
+  }
+}
